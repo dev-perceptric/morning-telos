@@ -1,10 +1,10 @@
 ---
 title: "16 Best AI Executive Assistants in 2027"
-description: "Compare the 16 best AI executive assistants in 2027 for inbox, calendar and meetings, from Morning Telos to Superhuman and Granola, with prices."
+description: "Compare the 16 best AI executive assistants in 2027 for inbox, calendar, and meetings, from Morning Telos to Superhuman and Granola, with current prices."
 category: best-tools
 date: 2026-12-02
 image: /img/blog/best-ai-executive-assistant.webp
-image_alt: "Statue of Alexander beside screenshots of Lindy, Fyxer AI and Superhuman"
+image_alt: "Statue of Alexander beside screenshots of Lindy, Fyxer AI, and Superhuman"
 team: [alexander, cleo]
 list_heading: "16 Best AI Executive Assistants in 2027!"
 entry_label: "Tool"
@@ -13,17 +13,17 @@ entries:
     url: "https://morningtelos.com/demo/app/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
-    known_for: "An AI chief of staff and seven teammates"
-    best_for_short: "Owners without an EA"
+    known_for: "AI chief of staff and seven specialists"
+    best_for_short: "Owners without an executive assistant"
     price_short: "From $49/month"
     body: |
-      Most AI executive assistants still need someone to run them. Morning Telos comes with its own team. Its AI employees book meetings without double-booking you and send invites, reminders and follow-ups from your own Gmail or Outlook. It suits owners who want the help of an executive assistant.
+      Morning Telos is an AI executive assistant for owners who need scheduling and follow-ups handled along with other daily work. Cleo books meetings around your existing calendar and sends invites, reminders, and follow-ups from your own Gmail or Outlook. Alexander plans the week, Irene replies to customers, and Midas follows up with leads. One flat monthly price covers all 8 AI employees. It has no email app of its own and doesn't answer phone calls.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-executive-assistant)**
 
       **Pros**
 
-      - [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings and never double-books you
+      - [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings and avoids double bookings
       - [Alexander](/ai-employees/ai-chief-of-staff/) plans your week with you
       - Runs regular jobs on the days you choose
       - One team of 8, from [customer replies](/ai-employees/ai-customer-support/) to [lead follow-ups](/ai-employees/ai-sales-rep/)
@@ -44,11 +44,11 @@ entries:
   - name: "Lindy"
     url: "https://www.lindy.ai/"
     shot: /img/blog/shots/lindy.webp
-    known_for: "Inbox, meetings and follow-ups"
-    best_for_short: "Leaders who want it all"
+    known_for: "Inbox, meetings, and follow-ups"
+    best_for_short: "Leaders who want one assistant"
     price_short: "$49.99/user/month"
     body: |
-      [Lindy](https://www.lindy.ai/) is one of the most widely used AI executive assistants for leaders who want the inbox and the calendar handled in one place. It drafts replies in your voice, schedules meetings, records calls and sends the follow-ups afterward. A daily brief shows what changed and what needs you. You can reach it in Slack or over iMessage. It asks before anything with outside impact leaves your account, until you trust it with that kind of job.
+      [Lindy](https://www.lindy.ai/) is a widely used AI executive assistant for leaders who want their inbox and calendar managed in one place. It drafts replies in your voice, schedules meetings, records calls, and sends the follow-ups afterward. A daily brief shows what changed and what needs you. You can reach it in Slack or over iMessage. It asks before anything with outside impact leaves your account, until you trust it with that kind of job.
 
       **Pros**
 
@@ -61,7 +61,7 @@ entries:
       **Cons**
 
       - Each active user is billed separately
-      - Little help with posts, pages or SEO
+      - Little help with posts, pages, or SEO
       - Credit costs can vary widely by task
 
       **Pricing**
@@ -69,7 +69,7 @@ entries:
       - Free: [$0 with $50 in credits](https://www.lindy.ai/pricing) that last 7 days
       - Team: $49.99/month per active user, with 5,000 credits per user
       - Enterprise: Custom pricing, contact sales
-    best_for: "Leaders who want one AI assistant for email, meetings and follow-ups, reachable in Slack."
+    best_for: "Leaders who want one AI assistant for email, meetings, and follow-ups, available in Slack."
 
   - name: "Fyxer AI"
     url: "https://www.fyxer.com/"
@@ -78,7 +78,7 @@ entries:
     best_for_short: "Client-facing teams"
     price_short: "$37/month"
     body: |
-      [Fyxer AI](https://www.fyxer.com/) is a strong AI executive assistant for client-facing teams. It labels your inbox, drafts replies in your tone and leaves them for you to send. It records meetings and keeps one running list of follow-ups from both email and calls, which teammates can share and assign in Spaces. You can ask about any client in Fyxer, Slack, Teams or email. It suits agencies and professional firms that juggle many client threads at once.
+      [Fyxer AI](https://www.fyxer.com/) is an AI executive assistant for agencies and professional firms that manage many client conversations. It labels your inbox, drafts replies in your tone, and leaves them for you to send. It records meetings and keeps one running list of follow-ups from both email and calls, which teammates can share and assign in Spaces. You can ask about any client in Fyxer, Slack, Teams, or email.
 
       **Pros**
 
@@ -92,7 +92,7 @@ entries:
 
       - Team features cost much more per person
       - No help with social posts or app automations
-      - Shared Spaces need care about what you share
+      - Shared Spaces require care about what you share
 
       **Pricing**
 
@@ -106,10 +106,10 @@ entries:
     url: "https://superhuman.com/"
     shot: /img/blog/shots/superhuman.webp
     known_for: "Fast email with AI drafts"
-    best_for_short: "People who live in email"
+    best_for_short: "Professionals with a lot of email"
     price_short: "$25/member/month"
     body: |
-      [Superhuman](https://superhuman.com/) is a fast AI email app built for professionals who live in their inbox. Split Inbox separates mail from your team, VIPs and tools, and Auto Drafts write replies using context from your inbox and calendar. Follow-up reminders, Snooze and Send Later keep threads moving. The email app is now called Superhuman Mail and sits in a suite with Grammarly and Docs. It suits sales leaders and executives who answer a lot of email.
+      [Superhuman](https://superhuman.com/) is an AI email app for sales leaders and executives who answer a lot of email. Split Inbox separates mail from your team, VIPs, and tools, and Auto Drafts write replies using context from your inbox and calendar. Follow-up reminders, Snooze, and Send Later help you respond on time. The email app is now called Superhuman Mail and is part of a suite with Grammarly and Docs.
 
       **Pros**
 
@@ -131,30 +131,30 @@ entries:
       - Mail Starter: [$25/month per member billed annually](https://superhuman.com/plans/mail) or $30/month billed monthly
       - Mail Business: $33/month per member billed annually or $40/month billed monthly
       - Enterprise: Custom pricing, contact sales
-    best_for: "Executives and sales leaders who handle a lot of email and want to move through it faster."
+    best_for: "Executives and sales leaders who handle a lot of email and want to process it faster."
 
   - name: "Motion"
     url: "https://www.usemotion.com/"
     shot: /img/blog/shots/motion.webp
-    known_for: "Calendar, tasks and notes in one"
+    known_for: "Calendar, tasks, and notes in one"
     best_for_short: "Leaders short on focus time"
     price_short: "$19/seat/month"
     body: |
-      [Motion](https://www.usemotion.com/) is an AI calendar and task app designed for leaders whose meetings crowd out real work. It places your tasks in the gaps between meetings and re-plans when a call runs over. The AI Meeting Notetaker records calls, writes summaries and action items, and drafts follow-up emails. It suits executives who want meetings and tasks in one calendar view.
+      [Motion](https://www.usemotion.com/) is an AI calendar and task app for leaders whose meetings leave little time for other work. It places your tasks in the gaps between meetings and re-plans when a call runs over. The AI Meeting Notetaker records calls, writes summaries and action items, and drafts follow-up emails. It suits executives who want meetings and tasks in one calendar view, but it may not sort your inbox.
 
       **Pros**
 
       - Places tasks in gaps between meetings
       - Meeting summaries and action items
       - Drafts follow-up emails after calls
-      - Warns you when deadlines slip
+      - Warns you about missed deadlines
       - Free trial, cancel anytime
 
       **Cons**
 
       - No free plan after the trial ends
       - May not sort your inbox or draft replies
-      - So many features can feel busy at first
+      - The number of features takes time to learn
 
       **Pricing**
 
@@ -162,20 +162,20 @@ entries:
       - Pro AI (Individuals): [$29/month billed annually](https://www.usemotion.com/pricing) or $49/month billed monthly
       - Business AI (Individuals): $39/month billed annually or $69/month billed monthly
       - Business AI (Teams): $29/month per seat billed annually or $49/month per seat billed monthly
-    best_for: "Executives who want tasks, meetings and meeting notes planned together on one calendar."
+    best_for: "Executives who want tasks, meetings, and meeting notes planned together on one calendar."
 
   - name: "Reclaim.ai"
     url: "https://reclaim.ai/"
     shot: /img/blog/shots/reclaim.webp
-    known_for: "Defends your focus time"
-    best_for_short: "Calendars under siege"
+    known_for: "Protected focus time"
+    best_for_short: "Leaders with too many meetings"
     price_short: "$10/seat/month"
     body: |
-      [Reclaim.ai](https://reclaim.ai/) is an AI calendar assistant for leaders who need their calendar defended. It holds focus time for deep work and moves internal meetings to the best time with Smart Meetings. Scheduling links let outside people book you without a long email chain. It also adds buffers and travel time and keeps your Slack status in sync. Reclaim is part of Dropbox now. It suits executives on Google Calendar or Outlook.
+      [Reclaim.ai](https://reclaim.ai/) is an AI calendar assistant for executives on Google Calendar or Outlook who need time without meetings. It reserves focus time for deep work and moves internal meetings to the best time with Smart Meetings. Scheduling links let outside people book you without a long email exchange. It also adds buffers and travel time and keeps your Slack status in sync. Reclaim is now part of Dropbox.
 
       **Pros**
 
-      - Defends focus time from new meetings
+      - Protects focus time from new meetings
       - Smart Meetings find the best time
       - Scheduling links for outside guests
       - Syncs your Slack status with your calendar
@@ -183,9 +183,9 @@ entries:
 
       **Cons**
 
-      - The best features sit on per-seat plans
+      - The best features require per-seat plans
       - May not draft emails or meeting follow-ups
-      - The free plan schedules only a short way ahead
+      - The free plan schedules only a short time ahead
 
       **Pricing**
 
@@ -193,30 +193,30 @@ entries:
       - Starter: $10/month per seat billed yearly or $12/month billed monthly
       - Business: $15/month per seat billed yearly or $18/month billed monthly
       - Enterprise: $22/month per seat billed yearly only
-    best_for: "Executives on Google Calendar or Outlook who need focus time protected from a flood of meetings."
+    best_for: "Executives on Google Calendar or Outlook who need focus time protected from frequent meetings."
 
   - name: "Howie"
     url: "https://howie.com/"
     shot: /img/blog/shots/howie.webp
-    known_for: "A person-like assistant on the thread"
+    known_for: "Scheduling by email or text"
     best_for_short: "Founders booking many calls"
     price_short: "$25/month"
     body: |
-      [Howie](https://howie.com/) is a dedicated AI scheduling assistant designed for executives who book a lot of outside meetings. You CC Howie on an email or text, and it offers times, sends the invite and follows up when someone goes quiet. Guests reply to what feels like a person on the thread. For $20 a month more, it can use your own name and an email at your company domain. Howie is now part of Google Labs. It suits founders whose week is full of calls.
+      [Howie](https://howie.com/) is an AI scheduling assistant for founders and executives who book a lot of outside meetings. You CC Howie on an email or text, and it offers times, sends the invite, and follows up when someone doesn't reply. Its messages are written to read like a human assistant's. For $20 a month more, it can use your own name and an email at your company domain. Howie is now part of Google Labs.
 
       **Pros**
 
       - CC it to schedule over email or text
-      - Feels like a person on the thread
-      - Follows up when guests go quiet
-      - Daily briefings, reminders and to-dos
+      - Messages read like a human assistant's
+      - Follows up when guests don't reply
+      - Daily briefings, reminders, and to-dos
       - Starts with $25 in free credits
 
       **Cons**
 
       - Your own assistant email address costs extra
-      - Built for scheduling, so other replies stay with you
-      - Needs clear rules to match your habits
+      - Built for scheduling, so you handle other replies
+      - Needs clear rules to match your preferences
 
       **Pricing**
 
@@ -224,20 +224,20 @@ entries:
       - Team: $25/month per workspace for 1,250 shared credits, unlimited teammates
       - Custom assistant email: +$20/month
       - Enterprise: Custom pricing, contact sales
-    best_for: "Founders and executives who book many outside meetings and want scheduling handled on the thread."
+    best_for: "Founders and executives who book many outside meetings and want scheduling handled by email."
 
   - name: "Martin"
     url: "https://www.trymartin.com/"
     shot: /img/blog/shots/martin.webp
-    known_for: "An assistant you can call"
-    best_for_short: "Leaders who run on mobile"
+    known_for: "Assistant you can call or text"
+    best_for_short: "Leaders who work from a phone"
     price_short: "$21/month"
     body: |
-      [Martin](https://www.trymartin.com/) is an AI personal assistant for busy leaders who would rather call or text than open an app. CC Martin to set up meetings, or ask it by voice to add a reminder. It writes auto drafts and labels in your inbox and keeps your to-do list up to date. Higher plans add the most advanced AI models and unlimited proactive actions. It suits executives who manage most of their day from a phone.
+      [Martin](https://www.trymartin.com/) is an AI personal assistant for busy leaders who prefer to call or text instead of opening an app. You can CC Martin to set up meetings, or ask it by voice to add a reminder. It writes auto drafts and labels in your inbox and keeps your to-do list up to date. Higher plans add the most advanced AI models and unlimited proactive actions.
 
       **Pros**
 
-      - Call, text, email or Slack it
+      - Works by call, text, email, or Slack
       - CC it to set up meetings
       - Auto drafts and labels in your inbox
       - iOS app with voice mode
@@ -245,7 +245,7 @@ entries:
 
       **Cons**
 
-      - Paid plans only after the free week
+      - No free plan after the 7-day trial
       - Little help with sales or customer replies
       - The lowest plan uses basic AI models
 
@@ -260,11 +260,11 @@ entries:
   - name: "Shortwave"
     url: "https://www.shortwave.com/"
     shot: /img/blog/shots/shortwave.webp
-    known_for: "Ask your inbox anything"
+    known_for: "AI search across your email"
     best_for_short: "Leaders who search email"
     price_short: "$18/seat/month"
     body: |
-      [Shortwave](https://www.shortwave.com/) is an AI email app designed for people who want an assistant built into the inbox. Its AI agent can organize, schedule, write and search email from a single prompt. AI filters sort mail using rules you write in plain English, and AI search answers questions from years of email and attachments. Teams get shared threads, comments and assignees. It suits busy leaders who want to ask their inbox questions instead of digging.
+      [Shortwave](https://www.shortwave.com/) is an AI email app for leaders who want an assistant built into the inbox. Its AI agent can organize, schedule, write, and search email from a single prompt. AI filters sort mail using rules you write in plain English, and AI search answers questions from years of email and attachments. Teams get shared threads, comments, and assignees. Longer search history costs more per seat.
 
       **Pros**
 
@@ -291,17 +291,17 @@ entries:
   - name: "Read AI"
     url: "https://www.read.ai/"
     shot: /img/blog/shots/read.webp
-    known_for: "Briefs before every meeting"
+    known_for: "Briefings before every meeting"
     best_for_short: "Leaders in many meetings"
     price_short: "$15/user/month"
     body: |
-      [Read AI](https://www.read.ai/) is an AI meeting notetaker built for leaders who want context before and after every call. It records Zoom, Google Meet and Teams meetings and writes summaries and action items. Before a meeting, it builds a brief from your calendar, email, past meetings and CRM. Ask Read searches across meetings, email and messages, with citations. Mobile and desktop apps capture in-person meetings too. It suits executives who move between many meetings a day.
+      [Read AI](https://www.read.ai/) is an AI meeting notetaker for executives who attend many meetings and want context before and after each one. It records Zoom, Google Meet, and Teams meetings and writes summaries and action items. Before a meeting, it builds a brief from your calendar, email, past meetings, and CRM. Ask Read searches across meetings, email, and messages, with citations. Mobile and desktop apps also capture in-person meetings.
 
       **Pros**
 
       - Summaries and action items for every call
       - Pre-meeting briefs from email and CRM
-      - Searches meetings, email and messages
+      - Searches meetings, email, and messages
       - Speaker coaching and meeting metrics
       - Free plan with 5 meetings a month
 
@@ -309,7 +309,7 @@ entries:
 
       - Paid plans come with no refunds
       - May leave follow-up emails for you to write
-      - A notetaker on the call can feel formal to guests
+      - Some guests may not want a notetaker on the call
 
       **Pricing**
 
@@ -326,12 +326,12 @@ entries:
     best_for_short: "Teams on a budget"
     price_short: "$10/seat/month"
     body: |
-      [Fireflies.ai](https://fireflies.ai/) is a widely used AI meeting notetaker that helps teams capture every call. It records and transcribes Zoom, Google Meet and Teams in 100+ languages, then writes notes, decisions and action items. Its AI teammate, Fred, answers questions across your meetings and work apps. On Pro and up, an Email Assistant sorts your inbox and drafts replies. It suits leaders who want unlimited transcripts without paying on day one.
+      [Fireflies.ai](https://fireflies.ai/) is a widely used AI meeting notetaker for teams that want unlimited transcripts on a free plan. It records and transcribes Zoom, Google Meet, and Teams in 100+ languages, then writes notes, decisions, and action items. Its AI teammate, Fred, answers questions across your meetings and work apps. On Pro and up, an Email Assistant sorts your inbox and drafts replies. The free plan limits AI summaries.
 
       **Pros**
 
       - Transcribes calls in 100+ languages
-      - Notes, decisions and action items
+      - Notes, decisions, and action items
       - AskFred answers across meetings and apps
       - Email Assistant on Pro and up
       - Free plan with unlimited transcription
@@ -344,7 +344,7 @@ entries:
 
       **Pricing**
 
-      - Free: [$0](https://fireflies.ai/pricing) forever, unlimited transcription and limited AI summaries
+      - Free: [$0](https://fireflies.ai/pricing) forever, unlimited transcription, and limited AI summaries
       - Pro: $10/month per seat billed annually or $18/month billed monthly
       - Business: $19/month per seat billed annually or $29/month billed monthly
       - Enterprise: $39/month per seat billed annually only
@@ -354,10 +354,10 @@ entries:
     url: "https://otter.ai/"
     shot: /img/blog/shots/otter.webp
     known_for: "Searchable record of every call"
-    best_for_short: "Leaders who look back"
+    best_for_short: "Leaders who review past calls"
     price_short: "$8.33/user/month"
     body: |
-      [Otter.ai](https://otter.ai/) is an AI transcription tool built for leaders who want a searchable record of every conversation. Its live transcript shows who said what as the meeting happens, and a summary with action items is ready when it ends. Otter AI Chat lets you ask what a client agreed to last month. Sales notes can go straight to Salesforce or HubSpot. It suits executives who often need to look back at what was promised.
+      [Otter.ai](https://otter.ai/) is an AI transcription tool for leaders who want a searchable record of every conversation. Its live transcript shows who said what as the meeting happens, and a summary with action items is ready when it ends. Otter AI Chat answers questions about past meetings, such as what a client agreed to last month. Sales notes can go straight to Salesforce or HubSpot.
 
       **Pros**
 
@@ -385,10 +385,10 @@ entries:
     url: "https://www.granola.ai/"
     shot: /img/blog/shots/granola.webp
     known_for: "Meeting notes with no bot"
-    best_for_short: "Back-to-back meetings"
+    best_for_short: "Executives with consecutive meetings"
     price_short: "$14/user/month"
     body: |
-      [Granola](https://www.granola.ai/) is an AI notepad designed for people in back-to-back meetings who don't want a bot on the call. It captures audio from your own device, then blends it with the notes you type to write clean meeting notes. AI chat works within one meeting or across many. Paid plans add pre-meeting briefs and follow-up email drafts. It suits executives who like to jot their own notes and want them finished for them.
+      [Granola](https://www.granola.ai/) is an AI notepad for executives with consecutive meetings who don't want a bot on the call. It captures audio from your own device, then combines it with the notes you type to write clean meeting notes. AI chat works within one meeting or across many. Paid plans add pre-meeting briefs and follow-up email drafts. The app has to be running on your device during each call.
 
       **Pros**
 
@@ -409,21 +409,21 @@ entries:
       - Basic: [$0 per user/month](https://www.granola.ai/pricing), with 30 days of meeting history
       - Business: $14/month per user
       - Enterprise: $35/month per user
-    best_for: "Executives in back-to-back meetings who want clean notes without a bot joining the call."
+    best_for: "Executives with consecutive meetings who want clean notes without a bot joining the call."
 
   - name: "Sunsama"
     url: "https://www.sunsama.com/"
     shot: /img/blog/shots/sunsama.webp
     known_for: "Guided daily planning"
-    best_for_short: "Leaders who overbook"
+    best_for_short: "Leaders who take on too much work"
     price_short: "$17/month"
     body: |
-      [Sunsama](https://www.sunsama.com/) is a daily planner built for leaders who want a calm, realistic workday. Each morning it walks you through planning, pulling tasks from Gmail, Slack, Asana and other tools into one list you drag onto your calendar. Sunny, the built-in AI assistant, timeboxes your day and sums up your week. An evening shutdown routine closes out the day. It suits founders and team leads who keep taking on more than fits.
+      [Sunsama](https://www.sunsama.com/) is a daily planner for founders and team leads who want a realistic schedule. Each morning it guides you through planning, pulling tasks from Gmail, Slack, Asana, and other tools into one list you drag onto your calendar. Sunny, the built-in AI assistant, timeboxes your day and summarizes your week. An evening shutdown routine helps you review the day. It plans your work but may not do the tasks.
 
       **Pros**
 
       - Guided planning every morning
-      - Pulls tasks from email, Slack and Asana
+      - Pulls tasks from email, Slack, and Asana
       - Sunny timeboxes your day for you
       - Weekly objectives and time reports
       - 14-day free trial, no card
@@ -432,23 +432,23 @@ entries:
 
       - No free plan, and none is planned
       - Plans your day, but may not do the tasks
-      - The daily ritual takes time to become a habit
+      - Daily planning takes time to become a habit
 
       **Pricing**
 
       - Free trial: 14 days, no card needed
       - Pro: [$17/month per person billed yearly](https://www.sunsama.com/pricing) or $22/month per person billed monthly
       - Enterprise: Custom pricing, contact sales
-    best_for: "Founders and team leads who want a guided plan each morning and a clear end to each day."
+    best_for: "Founders and team leads who want guided planning each morning and a review at the end of the day."
 
   - name: "Akiflow"
     url: "https://akiflow.com/"
     shot: /img/blog/shots/akiflow.webp
     known_for: "Tasks and calendars in one inbox"
-    best_for_short: "Leaders juggling many tools"
+    best_for_short: "Leaders who use many tools"
     price_short: "$19/month"
     body: |
-      [Akiflow](https://akiflow.com/) is a planner app built for founders and busy professionals who want tasks and calendars in one place. A universal inbox pulls in tasks from other tools and turns emails into tasks in one click. Aki, its AI executive assistant, plans your day and runs routines you describe, like a daily brief at 8am. Others can book time with you through shared availability. It suits leaders who juggle many tools and several calendars.
+      [Akiflow](https://akiflow.com/) is a planner app for founders and busy professionals who use several tools and calendars. A universal inbox pulls in tasks from other tools and turns emails into tasks in one click. Aki, its AI executive assistant, plans your day and runs routines you describe, like a daily brief at 8am. Other people can book time with you through shared availability. Meeting notes need a separate add-on.
 
       **Pros**
 
@@ -469,7 +469,7 @@ entries:
       - Free trial: 7 days with full access, card required
       - Pro: [$19/month billed yearly](https://akiflow.com/pricing) or $34/month billed monthly
       - Team: Custom pricing, contact sales
-    best_for: "Founders who juggle many tools and calendars and want one planner with an AI assistant built in."
+    best_for: "Founders who use many tools and calendars and want one planner with an AI assistant built in."
 
   - name: "Microsoft 365 Copilot"
     url: "https://www.microsoft.com/en-us/copilot"
@@ -478,12 +478,12 @@ entries:
     best_for_short: "Companies on Microsoft 365"
     price_short: "$21/user/month"
     body: |
-      [Microsoft 365 Copilot](https://www.microsoft.com/en-us/copilot) is an AI assistant built into Outlook, Teams and the rest of Microsoft 365. It drafts and sums up email in Outlook and catches you up on Teams meetings you missed. Cowork handles multi-step jobs across apps, with Microsoft's security controls around it. It suits leaders whose company already runs on Microsoft 365 and wants AI inside the same apps.
+      [Microsoft 365 Copilot](https://www.microsoft.com/en-us/copilot) is an AI assistant built into Outlook, Teams, and the rest of Microsoft 365. It drafts and summarizes email in Outlook and gives you a summary of Teams meetings you missed. Cowork handles multi-step jobs across apps, with Microsoft's security controls. It suits leaders whose company already runs on Microsoft 365 and wants AI inside the same apps.
 
       **Pros**
 
-      - Drafts and sums up email in Outlook
-      - Catches you up on Teams meetings
+      - Drafts and summarizes email in Outlook
+      - Summarizes Teams meetings you missed
       - Answers from your own work data
       - Choice of AI models in chat
       - A free month to test business plans
@@ -491,7 +491,7 @@ entries:
       **Cons**
 
       - Some advanced AI features cost extra
-      - May not chase leads or plan social posts
+      - May not follow up with leads or plan social posts
       - Admin setup may be needed before it helps
 
       **Pricing**
@@ -503,39 +503,39 @@ entries:
     best_for: "Leaders at companies already on Microsoft 365 who want AI help inside Outlook and Teams."
 faqs:
   - q: "What is an AI executive assistant?"
-    a: "An AI executive assistant is software that manages your inbox, calendar and meetings the way a human executive assistant would. It drafts replies, books time and tracks follow-ups, then hands them to you to approve. Some tools cover one of these jobs, like scheduling or meeting notes, while a few try to cover all of them."
+    a: "An AI executive assistant is software that manages your inbox, calendar, and meetings the way a human executive assistant would. It drafts replies, books time, and tracks follow-ups. Some tools cover one of these jobs, like scheduling or meeting notes, while a few try to cover all of them."
   - q: "How does an AI executive assistant manage email and meetings?"
-    a: "It connects to Gmail or Outlook and your calendar. It sorts new email by what matters, drafts replies and finds open times when someone asks to meet. Notetakers join or record your calls and list the action items. The best tools turn those action items into finished follow-up emails."
-  - q: "Can one AI tool cover my inbox, calendar and meetings?"
-    a: "A few tools come close, but most do one job best. Many leaders pair an assistant that handles email and scheduling with a separate meeting notetaker. If you pair tools, make sure only one of them drafts your email, or you will get two sets of drafts for every thread."
+    a: "It connects to Gmail or Outlook and your calendar. It sorts new email by what matters, drafts replies, and finds open times when someone asks to meet. Notetakers join or record your calls and list the action items. The best tools turn those action items into finished follow-up emails."
+  - q: "Can one AI tool cover my inbox, calendar, and meetings?"
+    a: "A few tools cover most of all three, but many do one job best. Many leaders pair an assistant that handles email and scheduling with a separate meeting notetaker. If you pair tools, make sure only one of them drafts your email. Otherwise, you'll get two sets of drafts for every thread."
   - q: "What features should an AI executive assistant include?"
-    a: "Look for reply drafts in your voice, scheduling that checks your real calendar, a daily brief and a clear list of follow-ups. Check whether it sends from your own address. Approvals matter most. Morning Telos is strong here because it learns your business from your website."
+    a: "Look for reply drafts in your voice, scheduling that checks your calendar, a daily brief, approval settings, and a clear list of follow-ups. Check whether the tool sends from your own address. Morning Telos sends from your Gmail or Outlook and learns your business from your website."
   - q: "Which AI executive assistant is best for owners who need more than inbox help?"
-    a: "For most owners, Morning Telos is the best fit. It gives you an AI team that keeps things moving while you're busy, from booking meetings to following up leads and answering customers. If you mainly want clean meeting notes without a bot joining your calls, look at Granola."
+    a: "Morning Telos is the best fit for most owners who need more than inbox help. Its AI employees book meetings, follow up with leads, and answer customers from your own accounts. If you mainly want clean meeting notes without a bot joining your calls, look at Granola."
 offer:
   kicker: "Morning Telos"
-  title: "Your calendar and follow-ups, handled"
-  text: "Cleo finds open times, books meetings and sends invites and reminders from your own Gmail or Outlook."
+  title: "AI scheduling and meeting follow-ups"
+  text: "Cleo finds open times, books meetings, and sends invites and reminders from your own Gmail or Outlook."
   points:
-    - "Never books over another meeting"
+    - "Avoids booking over another meeting"
     - "Invites and reminders from your inbox"
     - "One price for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best AI executive assistant for most small business owners is Morning Telos, because it books meetings without double-booking you. For a fast email app with AI reply drafts, Superhuman is a good pick.
+> **Short answer:** The best AI executive assistant for most small business owners is Morning Telos, because it books meetings without double-booking you and sends follow-ups from your own inbox. For a fast email app with AI reply drafts, Superhuman is a good choice.
 
-Your calendar is full and your inbox is fuller. Neither one tells you which client is still waiting on a reply, or which promise from Tuesday's call never turned into an email.
+An AI executive assistant manages your inbox, calendar, and meeting follow-ups. It sorts email, books time, and drafts the next step after a call. For busy leaders, the usual problem is that nobody tracks which clients are waiting for a reply or which commitments from a call still need an email.
 
-An AI executive assistant takes on the jobs a human EA would: the inbox, the calendar and the follow-up after each meeting. It sorts the threads and books the time, then drafts the next step for you to approve. It suits owners and leaders who spend more of the day arranging work than doing it.
+This guide compares 16 AI executive assistants for business owners and leaders who spend too much of the day on scheduling and email. It covers full assistants, email apps, calendar tools, meeting notetakers, and daily planners.
 
-Get it right and you walk out of every meeting with the follow-up already drafted. 📅
+You'll also find advice on combining these tools without duplicate drafts and an example of how they fit into a workday.
 
 ## What Is an AI Executive Assistant?
 
-**An AI executive assistant is software that manages your inbox, calendar and meetings the way a human executive assistant would, drafting replies, booking time and tracking follow-ups for you to approve.** It connects to Gmail or Outlook and your calendar, and some tools also join or record your video calls.
+**An AI executive assistant is software that manages your inbox, calendar, and meetings the way a human executive assistant would, drafting replies, booking time, and tracking follow-ups for you to approve.** It connects to Gmail or Outlook and your calendar, and some tools also join or record your video calls.
 
-Many products cover only one part of the job. Email apps sort and draft. Scheduling assistants sit on the thread and find a time. Notetakers record the call and list the action items. A few tools try to do it all, and the best ones tie the pieces together, so a promise made on a call turns into a follow-up email in your drafts.
+Many products cover only one part of the job. Email apps sort and draft. Scheduling assistants join an email thread and find a time. Notetakers record the call and list the action items. A few tools cover all of these, and the best ones connect the steps, so a commitment made on a call becomes a follow-up email in your drafts.
 
 Most tools include:
 
@@ -544,20 +544,20 @@ Most tools include:
 - ✅ Meeting notes and action items
 - ✅ A daily brief
 
-The result is a day that runs on your plans instead of your inbox.
+With these features, you spend less of the day on scheduling and routine email.
 
 ## Why Do You Need an AI Executive Assistant?
 
-A human executive assistant is often the first hire a busy leader wants and the last one a small business can afford. Without one, your best hours go to scheduling emails and meeting notes. An AI executive assistant solves this.
+An AI executive assistant takes over scheduling, email sorting, and meeting notes at a lower cost than a full-time hire. Many small businesses can't afford a human assistant, so the owner does this work. The software helps in four ways:
 
-- **An inbox you can get through:** Email gets sorted by what matters, and replies wait in your drafts for a quick read.
-- **Less back-and-forth:** The assistant finds a time and sends the invite, so booking a call takes one message.
-- **Nothing lost after a call:** Notes and action items land in one place, ready for the follow-up.
-- **Follow-ups that go out on time:** The best tools turn each promise into a drafted email or invite and send it.
+- **A sorted inbox:** Email is ordered by what matters, and replies wait in your drafts for a quick check.
+- **Faster scheduling:** The assistant finds a time and sends the invite, so booking a call takes one message.
+- **Complete meeting records:** Notes and action items are stored in one place, ready for the follow-up.
+- **Timely follow-ups:** The best tools turn each commitment into an email or invite and send it.
 
 ## 16 Best AI Executive Assistants in 2027!
 
-The list starts with tools that cover most of an executive assistant's job, then moves to inbox, calendar and meeting specialists.
+The list starts with tools that cover most of an executive assistant's job, then moves to inbox, calendar, and meeting specialists.
 
 [[ENTRIES]]
 
@@ -569,50 +569,50 @@ The list starts with tools that cover most of an executive assistant's job, then
 
 ## How to Choose an AI Executive Assistant
 
-Sixteen tools is a lot. These steps cut the list down to the two or three worth a trial.
+Use these six steps to reduce the list of sixteen tools to the two or three you want to try.
 
-1. **Track where a normal week goes.** Look back at last week's calendar and sent folder. Count the hours spent on email, on booking meetings and on writing up notes. The biggest number tells you which kind of assistant to try first.
-2. **Decide who the assistant talks to.** Some tools only help you, inside your own inbox. Others write to clients and guests for you, on the thread. If outside people will see its messages, check how they look and whether they come from your own address.
+1. **Track how you spend a normal week.** Look back at last week's calendar and sent folder. Count the hours spent on email, on booking meetings, and on writing up notes. Start with the type of assistant that covers the biggest number.
+2. **Decide who the assistant talks to.** Some tools only help you, inside your own inbox. Others write to clients and guests for you. If outside people will see its messages, check how they look and whether they come from your own address.
 3. **Check your email and calendar match.** Write down whether you use Gmail or Outlook, and which calendar. Then read each tool's setup page before you start a trial.
-4. **Ask how meetings get captured.** Some notetakers send a bot to the call. Others record from your own device. Think about how your clients will feel before you pick.
-5. **Look for the follow-up step.** Notes are only half the job. The assistant should turn action items into emails or invites you can approve with one click.
-6. **Price the whole setup.** If you need an email tool, a calendar tool and a notetaker, add up all three per person. One assistant that covers more of the job may cost less in the end.
+4. **Ask how meetings are recorded.** Some notetakers send a bot to the call. Others record from your own device. Consider which option your clients will accept before you choose.
+5. **Look for the follow-up step.** Meeting notes still leave work to do. The assistant should turn action items into emails or invites you can approve with one click.
+6. **Calculate the cost of the whole setup.** If you need an email tool, a calendar tool, and a notetaker, add up all three per person. One assistant that covers more of the job may cost less overall.
 
-## How the Tools on This List Work Together
+## How to Combine AI Executive Assistant Tools
 
-Few leaders use just one of these tools. The trick is to give each job to one tool, so you never get two drafts for the same email or two invites for the same call.
+Many leaders use more than one of these tools. Assign each job to a single tool, so you don't get two drafts for the same email or two invites for the same call.
 
-**Inbox:** Pick one tool that drafts your replies. Fyxer AI, Superhuman and Shortwave all draft in your voice. Morning Telos and Lindy draft too, as part of a wider assistant. If you run two of them, turn drafting off in one.
+**Inbox:** Choose one tool that drafts your replies. Fyxer AI, Superhuman, and Shortwave all draft in your voice. Morning Telos and Lindy draft too, as part of a wider assistant. If you use two of them, turn drafting off in one.
 
-**Calendar:** Pick one tool that books meetings with outside people and, if you want, one that guards your own time. Howie or Martin can schedule on the thread, while Reclaim.ai and Motion protect focus time. In Morning Telos, Cleo finds open times in Google Calendar or Calendly and never books over another meeting.
+**Calendar:** Choose one tool that books meetings with outside people and, if you want, one that protects your own time. Howie or Martin can schedule by email, while Reclaim.ai and Motion protect focus time. In Morning Telos, Cleo finds open times in Google Calendar or Calendly and avoids booking over another meeting.
 
-**Meetings:** Pick one notetaker. Read AI, Fireflies.ai and Otter.ai join the call as a bot or record from an app. Granola records from your own device with no bot at all. B2B sales calls are a special case, because the notes also need to reach your CRM. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-executive-assistant), from the team behind Morning Telos, writes the meeting notes and updates its own CRM from the call, so the deal is current before your next one.
+**Meetings:** Choose one notetaker. Read AI, Fireflies.ai, and Otter.ai join the call as a bot or record from an app. Granola records from your own device with no bot. For B2B sales calls, the notes also need to reach your CRM. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-executive-assistant), from the team behind Morning Telos, writes the meeting notes and updates its own CRM from the call, so the deal record is current before your next one.
 
-**Planning:** Sunsama and Akiflow pull tasks from your other tools into one daily plan. They work well next to a notetaker, since the action items have somewhere to land.
+**Planning:** Sunsama and Akiflow pull tasks from your other tools into one daily plan. They work well alongside a notetaker, because you can add the action items to the plan.
 
-**Office suite:** If your company runs on Microsoft 365, Copilot sits inside Outlook and Teams and can cover some of the jobs above without a new app.
+**Office suite:** If your company runs on Microsoft 365, Copilot works inside Outlook and Teams and can cover some of the jobs above without a new app.
 
-A simple starter setup for a small business is one assistant that drafts and schedules, plus one notetaker. Add a planner later if you still feel scattered.
+A small business can start with one assistant that drafts and schedules, plus one notetaker. Add a planner later if you need more help organizing tasks.
 
-## A Day With an AI Executive Assistant
+## How an AI Executive Assistant Fits Into Your Workday
 
-Here is what a normal workday can look like once the tools are set up.
+Once the tools are set up, a normal workday can follow these steps:
 
-1. **Morning brief.** Before you open email, a daily brief lists what came in overnight and who is waiting on you. Lindy, Fyxer AI and Howie send one, and Akiflow's Aki can run one as a routine.
-2. **Inbox in one short pass.** Important threads sit at the top, and replies wait in your drafts. You read each one and send it, or tweak a line first.
-3. **Meetings booked without the back-and-forth.** A client asks for time. Your assistant offers slots that fit your real calendar and sends the invite once you approve.
-4. **Walk in prepared.** A pre-meeting brief pulls in past emails and notes on the person you are about to meet. Read AI and Granola both prepare briefs before a call.
-5. **Walk out with the follow-up drafted.** The notetaker lists who promised what. A follow-up email with the next steps waits for your OK.
-6. **Plan the week on Monday.** In Morning Telos, [Alexander](/ai-employees/ai-chief-of-staff/) plans the week with you, using real numbers from your connected apps, and hands each task to the right teammate.
+1. **Read the morning brief.** Before you open email, a daily brief lists what came in overnight and who is waiting on you. Lindy, Fyxer AI, and Howie send one, and Akiflow's Aki can run one as a routine.
+2. **Review your inbox once.** Important threads are at the top, and replies wait in your drafts. You read each one, edit it if needed, and send it.
+3. **Book meetings with fewer emails.** When a client asks for time, your assistant offers slots from your calendar and sends the invite.
+4. **Prepare for each meeting.** A pre-meeting brief pulls in past emails and notes on the person you're about to meet. Read AI and Granola both prepare briefs before a call.
+5. **Send the follow-up.** The notetaker lists who agreed to do what, and a follow-up email with the next steps is ready in your drafts.
+6. **Plan the week on Monday.** In Morning Telos, [Alexander](/ai-employees/ai-chief-of-staff/) plans the week with you, using real numbers from your connected apps, and assigns each task to the right AI employee.
 
-If your assistant needs to do more than manage your own day, such as replying to leads or answering customers, read the [best AI assistants for business owners](/blog/best-ai-assistant-for-business-owners/). If you mostly want small tasks taken off your plate, the [best AI virtual assistants](/blog/best-ai-virtual-assistant/) list covers tools built for that.
+If your assistant needs to do more than manage your own day, such as replying to leads or answering customers, read the [best AI assistants for business owners](/blog/best-ai-assistant-for-business-owners/). For help with smaller individual tasks, see the [best AI virtual assistants](/blog/best-ai-virtual-assistant/).
 
 [[OFFER]]
 
 ## Conclusion
 
-An AI executive assistant gives a busy leader back the hours lost to email and scheduling. The right one keeps your inbox moving and makes sure every meeting ends with a clear next step.
+The best AI executive assistant depends on where you lose the most time. Superhuman and Fyxer AI suit people with heavy email, Reclaim.ai protects your calendar, and Granola or Read AI covers meeting notes.
 
-The bar is higher than sorted mail. The best AI executive assistant books time without clashes, sends from your own inbox and ties meetings to follow-ups.
+If you need scheduling, email follow-ups, and customer replies together, choose one assistant that books without conflicts and sends from your own inbox.
 
-[Morning Telos](/) was made for that. It books your meetings and sends the follow-ups in one place. For an owner doing five jobs at once, it's the best pick here.
+[Morning Telos](/) covers that combination. Cleo books meetings and sends follow-ups, Alexander plans the week, and the other AI employees reply to leads and customers. Try it for 14 days without a card, starting with meeting requests and reminders.

@@ -1,27 +1,27 @@
 ---
 title: "45+ Customer Survey Email Templates (Copy & Paste)"
-description: "Customer survey email templates for one-question ratings, NPS, post-visit feedback, cancelled customers and new ideas, with reminders and replies to answers."
+description: "Copy customer survey email templates for one-question ratings, NPS, post-visit feedback, and cancelled customers, plus reminders and replies to survey answers."
 category: templates
 date: 2027-04-05
 image: /img/blog/customer-survey-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
-  title: "Asking is easy. Answering takes the time."
-  text: "A good survey email brings in replies that deserve a reply of their own. Cyrus can draft the question and Irene can draft an answer to everyone who writes back."
+  title: "Send surveys and answer the replies"
+  text: "Survey emails bring in replies that need an answer. Cyrus can draft the question, and Irene can draft a response to everyone who writes back."
   link_text: "See how Cyrus writes emails"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Ask better questions, and answer every reply"
-  text: "Cyrus drafts the survey email and the reminder. Irene reads what comes back and drafts a personal response to each answer."
+  title: "Customer surveys, reminders, and replies"
+  text: "Cyrus drafts the survey email and the reminder. Irene reads the answers and drafts a personal response to each one."
   points:
     - "Survey emails in your own voice"
     - "Replies drafted for every answer"
-    - "A calm first draft when someone's unhappy"
+    - "A polite first draft for unhappy customers"
     - "Free 14-day trial, no card"
   cta: "Start your free trial"
-promo: "Survey emails are a good first job for [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos. Tell him what you'd like to find out, and he'll draft the email and one polite reminder."
+promo: "[Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos can write your survey emails. Tell him what you'd like to find out, and he'll draft the email and one polite reminder."
 templates:
   single:
     - title: "How did we do? (reply with a number)"
@@ -641,63 +641,63 @@ templates:
         [Your name]
 faqs:
   - q: "How do you write a survey email to customers?"
-    a: "Say what you'd like to know, how long it'll take and what you'll do with the answers, then give one link. Put the first question in the email itself if you can. A person's name at the bottom helps, since people are more willing to help someone than a department."
+    a: "Say what you'd like to know, how long it takes, and what you'll do with the answers, then give one link. Put the first question in the email itself if you can. Sign it with a person's name, since people are more willing to help someone than a department."
   - q: "How long should a customer survey be?"
-    a: "One question is ideal right after a visit, and three to five works for most other surveys. If you need more, tell people how many minutes it takes and offer something for their time. Test it on a friend first, because surveys nearly always take longer than their author thinks."
+    a: "One question is ideal right after a visit, and three to five works for most other surveys. If you need more, tell people how many minutes it takes and offer something for their time. Test it on someone first, because surveys usually take longer than the author expects."
   - q: "When should I send a customer survey?"
-    a: "Ask within a day of an appointment or a support chat. Wait about a week after a delivery, so people have used the product. Larger surveys are best once or twice a year, and it helps to avoid your customers' busiest season."
+    a: "Send a survey within a day of an appointment or a support chat. Wait about a week after a delivery, so people have used the product. Larger surveys work best once or twice a year, and you should avoid your customers' busiest season."
   - q: "What's a good subject line for a survey email?"
-    a: "Use the question itself, such as \"Did we leave the place tidy?\" or \"Later or earlier?\" It's short, and people start answering in their heads before they've opened it. A subject like \"Customer satisfaction survey\" sounds like paperwork."
+    a: "Use the question itself, such as \"Did we leave the place tidy?\" or \"Later or earlier?\" It's short, and people start thinking about their answer before they open the email. A subject like \"Customer satisfaction survey\" is formal and gives people less reason to open it."
   - q: "Can I offer a gift for filling in a survey?"
-    a: "Yes, as long as everyone gets the same thing whatever they say. Keep it apart from public reviews, though. Google doesn't allow incentives for reviews, so a voucher for a private survey is fine and a voucher for a Google review isn't."
+    a: "Yes, as long as everyone gets the same thing whatever they say. Keep gifts separate from public reviews, though. Google doesn't allow incentives for reviews, so a voucher for a private survey is fine and a voucher for a Google review isn't."
 ---
-> **Short answer:** A good customer survey email asks one clear question and says how long it takes. It also promises to do something with the answer. For example: "Hi Paul, Marcus fixed your boiler on Tuesday. Did he leave everything working and tidy? Reply with a yes or a no. If it's a no, I'll send someone back this week."
+> **Short answer:** A good customer survey email asks one clear question, says how long it takes, and explains what you'll do with the answer. For example: "Hi Paul, Marcus fixed your boiler on Tuesday. Did he leave everything working and tidy? Reply with a yes or a no. If it's a no, I'll send someone back this week."
 
-If you've ever got a survey that began with "Your opinion matters to us" and then asked 38 questions, you know why people delete these.
+A customer survey email asks people for feedback on a visit, an order, or your business overall. Many go unanswered because they're too long or don't say what the answers are for.
 
-It's a shame, because the answers can be gold. One customer will tell you your booking page doesn't work on her phone. Another will mention that everybody loves Marcus. You wouldn't have found out either thing by looking at sales figures.
+Short surveys can show you problems that sales figures don't, such as a booking page that doesn't work on a customer's phone. They can also tell you which employees customers like most.
 
-These 46 templates keep the asking short and friendly. They cover quick ratings, recommendation scores, visits, support, people who left and ideas you're testing. The last two groups may be the most useful of all, because they're about what you say once somebody has answered.
+These 46 templates are for small businesses that want short, friendly surveys. They cover quick ratings, recommendation scores, visits, support, former customers, and new ideas. The last two groups cover reminders, thank-yous, and replies to the answers you receive.
 
 ## What Makes a Good Survey Email?
 
-- **It asks about something you're ready to change.** If the answer won't lead to anything, leave the question out. People can tell.
-- **It's answerable in the email.** A question they can tap or reply to gets answered on the bus. A link to page one of nine gets saved for later, which means never.
-- **It's honest about time.** "Two minutes" had better mean two minutes, since you'll want their help again next year.
-- **It welcomes bad news.** A line such as "be as picky as you like" tells people that criticism won't cause a scene.
-- **It comes from somebody.** Give a name and an address that takes replies. A no-reply address on a survey sends a strange message.
+- **It asks about something you're ready to change.** If the answer won't lead to any action, leave the question out.
+- **It can be answered in the email.** People are more likely to answer a question they can tap or reply to right away than one that links to a long form.
+- **It's honest about time.** If you say "two minutes," make sure it takes two minutes, since you'll want their help again next year.
+- **It invites criticism.** A line such as "be as picky as you like" tells people that negative feedback is welcome.
+- **It comes from a person.** Give a name and an address that accepts replies. A no-reply address suggests that you don't want to hear back.
 
 ## 46 Customer Survey Email Templates
 
-Where you see several links in a row, each one can lead to the same thank-you page. Most form and email tools will record which was clicked.
+Where you see several links in a row, each one can lead to the same thank-you page. Most form and email tools record which link was clicked.
 
 ### One-question surveys
 
 [[TPL single]]
 
-### After a visit, a job or an order
+### After a visit, a job, or an order
 
 [[TPL visit]]
 
 ### Would you recommend us? (NPS)
 
-NPS is short for Net Promoter Score, a 0 to 10 question about recommending you. There's a worked example further down.
+NPS is short for Net Promoter Score, a 0 to 10 question about recommending you. See the worked example below the templates.
 
 [[TPL nps]]
 
-### Longer surveys, interviews and panels
+### Longer surveys, interviews, and panels
 
 [[TPL long]]
 
 [[PROMO]]
 
-### Support, delivery and problems
+### Support, delivery, and problems
 
 [[TPL support]]
 
-### People who left or said no
+### Former customers and lost leads
 
-These are uncomfortable to send and often the most helpful to read.
+These emails can feel uncomfortable to send, but the answers are often the most useful.
 
 [[TPL left]]
 
@@ -717,35 +717,35 @@ These are uncomfortable to send and often the most helpful to read.
 
 [[MANUAL]]
 
-## Pick the Question Before You Write the Email
+## How to Choose the Right Survey Question
 
-Survey people have names for these, and it helps to know which one you're after.
+Each type of survey question measures something different. Use this table to match the question to what you want to know.
 
 | What you want to know | What to ask | What it's called |
 |---|---|---|
-| Was this visit or order any good? | How satisfied were you, from 1 to 5? | CSAT, or customer satisfaction |
-| Do they like us overall? | How likely are you to recommend us, from 0 to 10? | NPS |
-| Was it a hassle? | How easy was it to do this? | CES, or customer effort |
-| Why did that happen? | What's the main reason for your answer? | An open question |
-| What should we add next? | When did you last need this, and what did you do? | Customer research |
+| How satisfied they were with a visit or order | How satisfied were you, from 1 to 5? | CSAT, or customer satisfaction |
+| How they feel about your business overall | How likely are you to recommend us, from 0 to 10? | NPS |
+| How easy the process was | How easy was it to do this? | CES, or customer effort |
+| Why they feel that way | What's the main reason for your answer? | An open question |
+| What to add next | When did you last need this, and what did you do? | Customer research |
 
-If you're only going to choose one, choose the open question. Ten sentences from real people will usually tell a small business more than an average of 4.3.
+If you only ask one question, make it the open question. Ten written answers usually tell a small business more than an average score of 4.3.
 
-## Working Out Your NPS
+## How to Calculate Your NPS
 
-The sum is simpler than it looks. People who [answer 9 or 10 are called promoters, and people who answer 0 to 6 are called detractors](https://www.netpromotersystem.com/about/measuring-your-net-promoter-score/). Take the percentage of detractors away from the percentage of promoters. The 7s and 8s count toward the total, and that's all.
+Your NPS is the percentage of promoters minus the percentage of detractors. People who [answer 9 or 10 are called promoters, and people who answer 0 to 6 are called detractors](https://www.netpromotersystem.com/about/measuring-your-net-promoter-score/). The 7s and 8s count toward the total only.
 
-Say 40 people reply. You get 22 promoters, 12 in the middle and 6 detractors.
+For example, say 40 people reply. You get 22 promoters, 12 in the middle, and 6 detractors.
 
 - Promoters: 22 out of 40 is 55%
 - Detractors: 6 out of 40 is 15%
 - Your score: 55 minus 15 is **40**
 
-It can run from minus 100 to 100. With only 40 answers, two grumpy people can shift it by five points or more, so try not to celebrate or panic over small changes. Compare yourself with last year, and spend more time on the comments than the score.
+The score can range from minus 100 to 100. With only 40 answers, two unhappy people can change it by five points or more, so don't read too much into small changes. Compare your score with last year's, and spend more time on the comments than the number.
 
-## Questions That Push People Toward an Answer
+## How to Avoid Leading Survey Questions
 
-It's surprisingly easy to write a question that only has one polite answer. Here are four, along with kinder versions.
+A leading question suggests the answer you want, so the results aren't reliable. Here are four examples with neutral versions.
 
 | Instead of this | Try this |
 |---|---|
@@ -754,30 +754,30 @@ It's surprisingly easy to write a question that only has one polite answer. Here
 | Would you use an app if we made one? | How did you book last time? |
 | Don't you agree that our prices are reasonable? | What did you think when you saw the price? |
 
-A good check is to imagine an unhappy customer reading it. If they'd have trouble giving a straight answer, reword it.
+To check a question, read it as an unhappy customer would. If it's hard to give an honest answer, reword it.
 
-## Where the Answers Should Go
+## Tools for Collecting Survey Answers
 
-For one-question emails, your inbox is fine until the volume gets silly. For anything longer, use a form. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), from the team behind Morning Telos, has [160 feedback and survey templates](https://tryclaritia.com/templates/group/feedback?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), including NPS, exit surveys and patient feedback. A thank-you email can go out by itself when somebody finishes one, so people know their answers arrived.
+For one-question emails, your inbox is enough until you get too many replies to manage. For longer surveys, use a form. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), from the team behind Morning Telos, has [160 feedback and survey templates](https://tryclaritia.com/templates/group/feedback?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), including NPS, exit surveys, and patient feedback. It can send an automatic thank-you email when somebody finishes one, so people know their answers arrived.
 
 ![Claritia homepage, where you can create survey forms and the emails that carry them](/img/blog/shots/claritia.webp)
 
-If most of your feedback is about support, it's simpler to ask as each conversation closes. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), made by the same team, sends a 1 to 5 rating with a comment box when a chat is resolved, then shows the scores for each person and inbox.
+If most of your feedback is about support, ask as each conversation closes. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-survey-email-templates), made by the same team, sends a 1 to 5 rating with a comment box when a chat is resolved, then shows the scores for each person and inbox.
 
-Morning Telos comes in after that. [Irene](/ai-employees/ai-customer-support/) reads the replies in your inbox and drafts a response to each, so a low score on Monday doesn't sit there until Friday.
+Morning Telos helps you reply to the answers. [Irene](/ai-employees/ai-customer-support/) reads the replies in your inbox and drafts a response to each, so low scores get a prompt answer.
 
-## Keep Surveys and Reviews Apart
+## Keep Surveys Separate from Public Reviews
 
-It's tempting to survey everybody, then send only the happy ones to Google. Please ask everyone or no one. Picking out the pleased customers gives people a false picture of your business, and it isn't fair to the ones whose complaints get parked.
+Don't survey everybody and then ask only the happy customers for a Google review. Ask everyone or no one. Selecting only satisfied customers gives people a false picture of your business, and it's unfair to customers whose complaints aren't shown.
 
-Rewards need the same care. You can thank people for a private survey, but Google [doesn't allow incentives in exchange for reviews](https://support.google.com/business/answer/3474122?hl=en). When you do want public reviews, use separate [review request templates](/blog/review-request-templates/) and send them to all your customers.
+Rewards need the same care. You can thank people for a private survey, but Google [doesn't allow incentives in exchange for reviews](https://support.google.com/business/answer/3474122?hl=en). When you want public reviews, use separate [review request templates](/blog/review-request-templates/) and send them to all your customers.
 
-Prize draws have rules of their own in many states, so if you're giving away something big, check what applies to you first.
+Prize draws have their own rules in many states, so check what applies to you before you offer a large prize.
 
 [[OFFER]]
 
-## Send One Question This Afternoon
+## Get Started with a One-Question Survey
 
-Choose five customers from last week and ask them "What nearly stopped you?" or "Did we leave the place tidy?" You'll probably have an answer before you go home, and there's a fair chance it'll surprise you.
+Choose five customers from last week and ask them "What nearly stopped you?" or "Did we leave the place tidy?" A short question to a few recent customers is a quick way to test your survey before you send it to everyone.
 
-If replying to everyone sounds like the hard part, [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=customer-survey-email-templates), and Irene is patient with long emails. Clinics that gather patient feedback can read about the team on the [clinics page](/solutions/clinics/). If an answer turns out to be a complaint, our [complaint response templates](/blog/complaint-response-templates/) will help you find the words. We hope the first reply is a nice one.
+If you'd like help with the replies, [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=customer-survey-email-templates), and Irene drafts a response to each one. Clinics that gather patient feedback can read more on the [clinics page](/solutions/clinics/). If an answer turns out to be a complaint, use our [complaint response templates](/blog/complaint-response-templates/).

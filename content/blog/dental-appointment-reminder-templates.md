@@ -1,29 +1,29 @@
 ---
 title: "30+ Dental Appointment Reminder Templates (Text & Email)"
-description: "Copy-and-paste dental appointment reminder texts and emails for new patients, cleanings, confirmations, missed visits, recall and family bookings."
+description: "Dental appointment reminder templates for text and email: new patients, cleanings, confirmations, missed visits, recall, insurance forms, and family bookings."
 category: templates
 date: 2026-11-16
 image: /img/blog/reduce-no-shows.webp
 image_alt: "Marble statue of a smiling Greek woman holding a small brass hourglass"
 team: [cleo, irene, cyrus]
 manual:
-  title: "Sending these by hand?"
-  text: "Emailing every patient before every visit can take your front desk hours each week. Cleo can send reminder emails from your schedule, right on time."
+  title: "Do you send patient reminders by hand?"
+  text: "Emailing every patient before every visit can take your front desk hours each week. Cleo can send reminder emails from your schedule, at the right time."
   link_text: "See how it works for clinics"
   link: "/solutions/clinics/"
 offer:
   kicker: "Your AI team at Morning Telos"
-  title: "Fewer empty chairs for dental practices"
+  title: "Fewer missed visits for dental practices"
   text: "Cleo sends reminder emails and offers new times when patients need to move. Cyrus reminds patients when a checkup is due."
   points:
     - "Reminder emails before each visit"
     - "New times offered from your calendar"
-    - "A friendly note after a missed visit"
+    - "A polite follow-up after a missed visit"
     - "Recall emails for overdue patients"
   cta: "Start your free trial"
-  side_title: "Want fewer empty chairs?"
-  side_text: "Cleo and Cyrus handle reminders and recalls."
-promo: "If your front desk can't keep up with confirmations, [Cleo](/ai-employees/ai-scheduling-assistant/) and [Irene](/ai-employees/ai-customer-support/) from Morning Telos handle the reminder emails and patient questions while your team is busy."
+  side_title: "Reduce missed dental appointments"
+  side_text: "Cleo and Cyrus handle reminder and recall emails."
+promo: "If your front desk can't keep up with confirmations, [Cleo](/ai-employees/ai-scheduling-assistant/) and [Irene](/ai-employees/ai-customer-support/) from Morning Telos can handle reminder emails and patient questions while your team is busy."
 templates:
   new-patient:
     - title: "New patient welcome (text)"
@@ -235,15 +235,15 @@ templates:
         Hi [Name], this is [Business]. [Child's name] has a visit on [Day] at [Time]. Please plan for a parent or guardian to come along. Reply C to confirm or R to reschedule.
 faqs:
   - q: "How far ahead should a dental office send appointment reminders?"
-    a: "Most offices send a first reminder 2 to 3 days before the visit and a second one the day before. For new patients and longer visits, add an email about a week ahead with forms and details."
+    a: "Most dental offices send a first reminder 2 to 3 days before the visit and a second one the day before. For new patients and longer visits, add an email about a week ahead with forms and details."
   - q: "Is it okay to text dental patients?"
     a: "Yes, as long as the patient has agreed to get texts from your office. Ask for consent at intake, keep texts to scheduling details, and stop texting anyone who replies STOP. If you're in the U.S., check with your compliance lead on how HIPAA applies to your messages."
   - q: "What should a dental reminder text leave out?"
-    a: "Leave out diagnoses, treatment notes, tooth numbers, medications and balances. Name the appointment type, like cleaning or follow-up visit, and stop there. Texts can show up on a locked screen or a shared family phone."
+    a: "A dental reminder text should leave out diagnoses, treatment notes, tooth numbers, medications, and balances. Name only the appointment type, like cleaning or follow-up visit. Texts can appear on a locked screen or a shared family phone, where other people may read them."
   - q: "How do I get more patients to confirm?"
     a: "Ask for a one-letter reply, like C to confirm or R to reschedule. Send a short follow-up to anyone who hasn't replied by the afternoon before the visit, and call the few who still don't answer."
   - q: "How often should I send recall reminders?"
-    a: "Start 2 to 4 weeks before the patient is due. If they don't book, follow up every month or two, and stop after three or four tries. Always make it easy to opt out."
+    a: "Send the first recall reminder 2 to 4 weeks before the patient is due. If they don't book, follow up every month or two, and stop after three or four tries. Always make it easy to opt out."
 sources:
   - title: "U.S. Bureau of Labor Statistics, Receptionists (May 2025 pay data)"
     url: "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm"
@@ -251,22 +251,22 @@ sources:
 
 > **Short answer:** A good dental appointment reminder gives the office name, the day and time, and an easy way to confirm or reschedule. Send one 2 to 3 days before the visit and one the day before. For example: "Hi [Name], this is [Business]. Reminder: your cleaning is [Day], [Date] at [Time]. Reply C to confirm or R to reschedule."
 
-This guide is for dental offices that want fewer empty chairs and less time on the phone. Every template below is ready to copy, paste and send.
+Dental appointment reminders tell patients when their visit is, who it's with, and how to confirm or reschedule. They help dental offices reduce missed visits and spend less time on confirmation calls. Every template below is ready to copy, paste, and send.
 
-You'll find texts and emails for new patients, cleanings, treatment visits, confirmations, missed appointments, overdue recall, forms and family bookings. Swap the words in [brackets] for your own details.
+This guide has texts and emails for new patients, cleanings, treatment visits, confirmations, missed appointments, overdue recall, forms, and family bookings. Replace the words in [brackets] with your own details. A schedule after the templates shows when to send each message.
 
-## What makes a good dental appointment reminder?
+## What Makes a Good Dental Appointment Reminder?
 
 - **Lead with your office name:** Patients may not have your number saved. Put [Business] in the first line so they know who's texting.
-- **Give the day, date and time:** Write "Tuesday, March 4 at 9:30 AM." The day of the week helps people spot mistakes.
-- **Keep health details out:** Name the appointment type, like "cleaning" or "follow-up visit," and nothing more.
+- **Give the day, date, and time:** Write "Tuesday, March 4 at 9:30 AM." The day of the week helps people spot mistakes.
+- **Keep health details out:** Name only the appointment type, like "cleaning" or "follow-up visit."
 - **Make confirming easy:** Ask for a one-letter reply, like C to confirm or R to reschedule.
-- **Only add what matters:** Mention forms, insurance cards or parking only when the patient needs them for this visit.
+- **Add only what the visit requires:** Mention forms, insurance cards, or parking only when the patient needs them.
 - **Use the channel they prefer:** Short reminders work well as texts. Save email for longer details like forms and first-visit info.
 
 ## 35 dental appointment reminder templates
 
-Each group below covers one moment in the patient's visit, from the first booking to recall. In every template, [Service] should only be the appointment type, like "cleaning," "checkup" or "treatment visit."
+Each group below covers one stage of the patient's visit, from the first booking to recall. In every template, [Service] should only be the appointment type, like "cleaning," "checkup," or "treatment visit."
 
 ### New patient welcome
 
@@ -278,7 +278,7 @@ Each group below covers one moment in the patient's visit, from the first bookin
 
 ### Treatment appointments
 
-Use these for longer visits. Keep the message to the time, the length and who they'll see.
+Use these for longer visits. Limit the message to the time, the length, and who they'll see.
 
 [[TPL treatment]]
 
@@ -296,7 +296,7 @@ Send these replies automatically when a patient texts back C or R.
 
 ### Missed appointment
 
-A missed visit is a chance to rebook. Keep the tone kind so the patient feels welcome to come back.
+Use these messages to rebook a missed visit. Keep the tone polite and avoid blame, so the patient is comfortable booking again.
 
 [[TPL missed]]
 
@@ -316,7 +316,7 @@ When the patient is a child, send the message to the parent or guardian's phone.
 
 [[MANUAL]]
 
-## When to send dental reminders
+## When to Send Dental Appointment Reminders
 
 | Message | When to send | Channel |
 |---|---|---|
@@ -330,20 +330,22 @@ When the patient is a child, send the message to the parent or guardian's phone.
 | Cleaning recall | 2 to 4 weeks before they're due | Text and email |
 | Overdue recall | Every 1 to 2 months, up to 3 or 4 tries | Text and email |
 
-## Tips and mistakes to avoid
+## Dental Reminder Tips and Common Mistakes
 
-- **Keep health details out of every message.** Texts can pop up on a locked screen or land on a shared family phone. Name the appointment type and stop there. Skip diagnoses, tooth numbers, treatment notes and balances. If you're in the U.S., ask your compliance lead how HIPAA applies to your reminders.
+- **Keep health details out of every message.** Texts can appear on a locked screen or a shared family phone. Name only the appointment type, and leave out diagnoses, tooth numbers, treatment notes, and balances. If you're in the U.S., ask your compliance lead how HIPAA applies to your reminders.
 - **Get consent first.** Ask patients at intake if they want texts, and note it in their file.
-- **Don't over-send.** Two or three reminders per visit is plenty. More than that starts to feel like nagging.
+- **Don't send too many.** Two or three reminders per visit is enough. More than that can annoy patients.
 - **Send during normal hours.** Aim for about 8 AM to 8 PM in the patient's time zone.
-- **Text from a number that takes replies.** If a patient replies R and nobody sees it, you've lost the visit anyway.
+- **Text from a number that takes replies.** If a patient replies R and nobody sees it, the visit is still missed.
 - **Honor STOP right away.** Add "Reply STOP to opt out" to recall and follow-up texts.
-- **Check your templates every few months.** Update them when your hours, address or policies change.
+- **Check your templates every few months.** Update them when your hours, address, or policies change.
 
 [[OFFER]]
 
-## Put dental reminders on autopilot
+## How to Automate Dental Reminders
 
-Front desk time adds up. The median U.S. receptionist earns $18.27 an hour ([BLS, May 2025](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm)), and every reminder call made by hand takes some of those hours.
+Manual reminders use paid front desk time. The median U.S. receptionist earns $18.27 an hour ([BLS, May 2025](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm)), and every reminder call made by hand takes part of those hours.
 
-If you'd like these messages to send themselves from your schedule, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup). You can also see how we help [clinics and dental offices](/solutions/clinics/), or grab our [missed call text back templates](/blog/missed-call-text-back-templates/) for the calls your team can't pick up.
+Morning Telos can send the email reminders from your schedule. Cleo handles reminders and new times, and Cyrus emails patients who are due for a checkup. It doesn't send texts or answer calls. For calls your team can't pick up, use the [missed call text back templates](/blog/missed-call-text-back-templates/).
+
+To learn more, see the page for [clinics and dental offices](/solutions/clinics/), or [start a free Morning Telos trial](https://chat.morningtelos.com/#signup).

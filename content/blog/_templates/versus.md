@@ -39,7 +39,7 @@ offer:
 
 [What each tool is, one sentence each, and who this post is for.]
 
-[Payoff line, ending with one emoji.] ⚖️
+[What else the reader will find in this guide, in one or two sentences.]
 
 **[A] is a [category] that [does X], while [B] is a [category] that [does Y].**
 

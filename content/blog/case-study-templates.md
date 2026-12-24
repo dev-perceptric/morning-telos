@@ -1,27 +1,27 @@
 ---
 title: "25+ Case Study Templates (Copy & Paste)"
-description: "Copy-and-paste case study templates: permission emails, interview questions, full and one-page layouts, headlines, industry versions and ways to share them."
+description: "Copy-and-paste case study templates, including permission emails, interview questions, full and one-page layouts, headlines, and versions for six industries."
 category: templates
 date: 2027-01-19
 image: /img/blog/case-study-templates.webp
 image_alt: "Statue of Theseus beside sample templates from this post"
 team: [theseus, midas, leo]
 manual:
-  title: "Not sure which story to write first?"
-  text: "Picking a topic is often the slowest part. Theseus looks up what your customers search for and suggests which stories would answer them, so you can start with the one most likely to be found."
+  title: "Choose which customer story to write first"
+  text: "Theseus researches what your customers search for and suggests which stories would answer those searches, so you can start with the one most likely to be found."
   link_text: "See how Theseus works"
   link: "/ai-employees/ai-seo-specialist/"
 offer:
   kicker: "Morning Telos"
-  title: "Get more from every customer story"
-  text: "You write the case study, and your AI team helps around it. Theseus finds the searches it could answer, Leo drafts the social posts and Midas works it into sales follow-ups."
+  title: "Get more use from every case study"
+  text: "You write the case study, and AI employees help you share it. Theseus finds the searches it could answer, Leo drafts the social posts, and Midas refers to it in sales follow-ups."
   points:
-    - "Topics picked from real searches"
-    - "Follow-up emails that cite the right story"
-    - "Social posts drafted from one page"
+    - "Topics based on real searches"
+    - "Follow-up emails that cite a relevant story"
+    - "Social posts drafted from one case study"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Wondering which of your projects people would search for? [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist at Morning Telos, can check the keywords and put your best story ideas in a content plan."
+promo: "To find out which of your projects people search for, ask [Theseus](/ai-employees/ai-seo-specialist/), the SEO specialist at Morning Telos. It checks the keywords and adds your best story ideas to a content plan."
 templates:
   ask:
     - title: "Ask a happy customer"
@@ -502,54 +502,54 @@ templates:
         [Your name]
 faqs:
   - q: "How long should a case study be?"
-    a: "Most small business case studies read well at 400 to 800 words, with a short summary at the top for people in a hurry. If you're sending it as a PDF, one page is plenty. Longer pieces make sense for expensive or technical work, where the buyer wants to see every step before they commit."
+    a: "Most small business case studies should be 400 to 800 words, with a short summary at the top. If you're sending it as a PDF, one page is enough. Longer case studies make sense for expensive or technical work, where buyers want to see every step before they commit."
   - q: "What's the usual format for a case study?"
-    a: "The classic order is the problem, what you did, and the results, with a customer quote near the end. A small box at the top with the customer, the problem and the main result helps skimmers. You can also tell it as a diary or an interview when that suits the story better."
+    a: "The usual format for a case study is the problem, what you did, and the results, with a customer quote near the end. A small box at the top with the customer, the problem, and the main result helps people who skim. You can also use a diary or interview format when that suits the project better."
   - q: "Do I need permission to write a case study about a customer?"
-    a: "Yes, get it in writing before you use a name, a logo, a quote or photos. An email reply is a good record for most small businesses. Check your contract too, since some clients have a confidentiality clause. If they'd like privacy, ask whether they'd approve an anonymous version."
+    a: "Yes. Get permission in writing before you use a name, a logo, a quote, or photos. An email reply is a good record for most small businesses. Check your contract too, since some clients have a confidentiality clause. If the customer wants privacy, ask whether they'd approve an anonymous version."
   - q: "What's the difference between a case study and a testimonial?"
-    a: "A testimonial is what a customer says about you, often in a sentence or two. A case study explains how you got there: the starting point, the choices along the way and the result. They work well together, because the quote brings warmth and the case study gives it proof."
+    a: "A testimonial is what a customer says about you, often in a sentence or two. A case study explains how you reached the result: the starting point, the decisions along the way, and the outcome. They work well together, because the case study provides evidence for what the quote says."
   - q: "Can AI help me write a case study?"
-    a: "AI is handy for turning interview notes into a first draft and for finding topics people search for. The facts, figures and quotes have to come from your customer. In Morning Telos, Theseus helps choose the topic and Leo and Midas help share the story, while the case study itself is written by you or your writer."
+    a: "AI can help you turn interview notes into a first draft and find topics people search for. The facts, figures, and quotes have to come from your customer. In Morning Telos, Theseus helps choose the topic, and Leo and Midas help share the finished story. You or your writer still write the case study itself."
 sources:
   - title: "16 CFR 255.2, consumer endorsements (Cornell Legal Information Institute)"
     url: "https://www.law.cornell.edu/cfr/text/16/255.2"
 ---
-> **Short answer:** A good case study says who the customer is, what was going wrong, what you did about it and what changed, with one real quote. A short version could read: "[Customer] was losing [number] hours a week to [problem]. We [what you did]. By [month], it was down to [number], and [Name] says, '[quote].'"
+> **Short answer:** A good case study says who the customer is, what the problem was, what you did about it, and what changed, with one real quote. A short version could read: "[Customer] was losing [number] hours a week to [problem]. We [what you did]. By [month], it was down to [number], and [Name] says, '[quote].'"
 
-Before most people get in touch, they want to know one thing: "Have they done this for a business like mine?" A case study is how you answer them. It lets a stranger follow a real project from the first phone call to the finished result, and that tends to be more convincing than anything you could say about yourself.
+Case study templates give you a structure for showing how you solved a real customer's problem. Buyers often want to know whether you've done similar work for a business like theirs. A case study answers that with a real project, which tends to be more convincing than claims about yourself.
 
-The hard part is usually the blank page, along with the slightly awkward email asking a customer to take part. So this collection begins there. You'll get the request and the interview questions before you reach a single layout, plus a note for the final sign-off.
+This collection starts with the steps before you write: the email asking a customer to take part, the interview questions, and the final approval request.
 
-After that come full-length formats, short ones for slides and PDFs, six industry versions and some help for stories with no numbers. Pick one, fill in the brackets and you'll have a draft to show your customer this week.
+It then covers full-length layouts, short versions for slides and PDFs, six industry versions, and templates for projects with no numbers. Choose one, replace the brackets, and you'll have a draft to send your customer.
 
 ## What Makes a Good Case Study?
 
-- **The reader can see themselves in it.** Mention the size of the business, the town or the trade early on, because people look for someone like them before they read any further.
-- **It starts before you arrived.** Give the problem a good paragraph. Readers with the same headache will nod along, and the result means more when they know what came first.
-- **It shows your thinking.** "We started with the booking form because that's where people gave up" tells a buyer how you'd treat their project too.
-- **One number carries it.** A single figure with a date and a source is easier to believe than a wall of percentages.
-- **It admits a bump or two.** Projects rarely go perfectly, so a small setback makes the rest of the story feel true.
+- **It names the type of customer.** Mention the size of the business, the town, or the trade early on, because readers look for a company similar to theirs.
+- **It describes the problem first.** Give the problem a full paragraph. The result means more when readers know what the situation was before.
+- **It explains your decisions.** "We started with the booking form because that's where people gave up" shows a buyer how you'd approach their project.
+- **It focuses on one number.** A single figure with a date and a source is easier to believe than a long list of percentages.
+- **It mentions a setback.** Projects rarely go perfectly, so including a small problem makes the rest of the case study more credible.
 
 ## 34 Case Study Templates
 
-Swap the [brackets] for details from your own project. If a line doesn't fit, feel free to drop it, since a shorter case study with true details beats a complete one with filler.
+Replace the [brackets] with details from your own project. If a line doesn't fit, delete it. A shorter case study with accurate details is better than a longer one with filler.
 
 ### Getting the Customer On Board
 
-The best time to ask is soon after a win, while your customer still remembers how things used to be. These take you from that first request to a signed-off draft.
+Ask soon after a successful project, while your customer still remembers the situation before. These templates cover the steps from the first request to an approved draft.
 
 [[TPL ask]]
 
 ### Full-Length Layouts
 
-Five ways to tell the same story. Try reading the headings out loud with your project in mind, and you'll usually hear which one fits.
+These five layouts present the same information in different ways. Compare the headings with your project notes and choose the one that matches the material you have.
 
 [[TPL full]]
 
 ### Short Versions
 
-Once the long version exists, these are quick to make. They're handy for proposals and for people who'd never read a full page.
+Short versions are quick to make once you have the full case study. Use them in proposals and for readers who won't read a full page.
 
 [[TPL short]]
 
@@ -557,23 +557,23 @@ Once the long version exists, these are quick to make. They're handy for proposa
 
 ### By Industry
 
-Each trade has its own details that buyers look for. A homeowner wants to know if the floors were covered, while a software buyer cares how long setup took.
+Buyers in each industry look for different details. A homeowner wants to know if the floors were covered, while a software buyer cares how long setup took.
 
 [[TPL industry]]
 
-### When the Story Isn't Picture Perfect
+### When the Results Are Mixed or Limited
 
-Plenty of good projects have no tidy statistic, or a client who'd rather not be named. You can still write about them honestly.
+Some good projects have no clear statistic, or the client prefers not to be named. These templates help you write about them accurately.
 
 [[TPL tricky]]
 
-### Headlines, Summaries and Endings
+### Headlines, Summaries, and Endings
 
 [[TPL parts]]
 
-### Sharing It Once It's Live
+### Sharing a Published Case Study
 
-A case study does most of its work when you send it to the right person. The first email here may be the most useful template on the page.
+Sending a case study directly to the right person is often the most effective way to use it. Start with the first email here, which is written for a lead with a similar problem.
 
 [[TPL share]]
 
@@ -581,9 +581,9 @@ A case study does most of its work when you send it to the right person. The fir
 
 [[MANUAL]]
 
-## How to Find a Number When Nobody Kept One
+## How to Find Results When the Customer Has No Data
 
-"It's so much better now" is lovely to hear and tricky to write up. Most customers do have a figure in mind, though, and a gentle follow-up question will often bring it out.
+Customers often describe results in general terms, such as "It's so much better now." Most of them do have a figure in mind, and a specific follow-up question will often bring it out.
 
 | They say | You could ask | You might end up with |
 |---|---|---|
@@ -591,63 +591,63 @@ A case study does most of its work when you send it to the right person. The fir
 | "We're much busier." | "How many weeks ahead are you booked today? And last year?" | "Booked three weeks out, up from four days." |
 | "Fewer things go wrong." | "When was the last time it happened? How often was it before?" | "One complaint since March. It used to be weekly." |
 | "It paid for itself." | "What did you stop paying for?" | "They dropped a $300 tool and a Saturday shift." |
-| "The team is happier." | "What have they stopped grumbling about?" | "Nobody dreads stock day anymore." |
+| "The team is happier." | "Which tasks did the team complain about before?" | "Nobody complains about stock day anymore." |
 
-The answers in the last column are invented to show the idea. Yours should come from the customer, along with a note on where the figure came from, so you can back it up if anyone asks.
+The answers in the last column are invented examples. Yours should come from the customer, along with a note on where the figure came from, so you can support it if anyone asks.
 
-One caution about big wins. US advertising guidance says readers will probably take one customer's result as [what most people can expect](https://www.law.cornell.edu/cfr/text/16/255.2), and a line like "results not typical" doesn't do much to change that. If your star customer did far better than the rest, tell readers the usual range as well. The results box above has a line for it.
+Be careful with unusually strong results. US advertising guidance says readers will probably take one customer's result as [what most people can expect](https://www.law.cornell.edu/cfr/text/16/255.2), and a line like "results not typical" doesn't do much to change that. If your featured customer did far better than the rest, tell readers the usual range as well. The results box above has a line for it.
 
-## What a Finished One Looks Like
+## Case Study Example
 
-Here's the 100-word version filled in for a made-up company, so you can hear how it sounds.
+This example uses the 100-word template for an invented company.
 
-> Harbor Lane Bakery supplies 14 cafes around Portland. By last spring, taking orders by voicemail was eating up two hours every evening, and at least one order a week went out wrong.
+> Harbor Lane Bakery supplies 14 cafes around Portland. By last spring, taking orders by voicemail took two hours every evening, and at least one order a week was wrong.
 >
-> We moved their orders to a simple online form over three weeks, starting with the four friendliest cafes so the bakers could get used to it.
+> We moved their orders to an online form over three weeks, starting with four cafes so the bakers could get used to it.
 >
-> Now the order list is ready at 6 PM. Wrong orders are down to about one a month. Priya, who owns the bakery, told us, "I ate dinner with my kids on a Tuesday. I'd forgotten we could do that."
+> Now the order list is ready at 6 PM. Wrong orders are down to about one a month. Priya, who owns the bakery, told us, "I used to spend my evenings on voicemail. Now I go home on time."
 
-The numbers do their job here, and the dinner is probably what you'll remember. When you're choosing between a second statistic and a small human moment, the moment is often the better pick.
+The numbers show the result, and the quote shows what it meant for the owner. If you have to choose between a second statistic and a personal detail from the customer, the personal detail is often more memorable.
 
 ## How to Help People Find Your Case Study
 
-A PDF tucked away in a shared folder only helps the people you send it to. Give each story its own page on your site, and it can bring in readers for years.
+Publish each case study on its own page on your site. A PDF in a shared folder only helps the people you send it to, while a web page can attract readers for years.
 
-**Name the page after a search.** Few people look up your customer's company name, but they do search for "warehouse cleaning case study" or "kitchen remodel in Tacoma." Put the service and the type of customer in the title, and keep the customer's name for the first line.
+**Name the page after a search.** Few people search for your customer's company name, but they do search for "warehouse cleaning case study" or "kitchen remodel in Tacoma." Put the service and the type of customer in the title, and use the customer's name in the first line.
 
-**Link to it from the matching service page.** That's where a buyer is weighing you up, so a line like "See how this worked for a 12-person dental lab" gives them proof at the right moment.
+**Link to it from the matching service page.** Buyers compare providers on that page, so a line like "See how this worked for a 12-person dental lab" gives them evidence at the right time.
 
-**Answer one real question in full.** Pick the thing buyers always ask, like the cost range or how long it takes, and answer it in one plain sentence. It helps a busy reader, and it gives AI tools such as ChatGPT a clear line to quote.
+**Answer one real question in full.** Choose something buyers always ask, such as the cost range or how long it takes, and answer it in one plain sentence. It helps readers who skim, and it gives AI tools such as ChatGPT a clear line to quote.
 
-Choosing which story to write first can be a guess, and [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates), from the team behind Morning Telos, gives you something to go on. It finds searches where your competitors appear and you don't yet, and it tracks whether AI answers mention your business and which pages they cite. You can try it for 7 days without a card. After that, it's [from $29 a month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates).
+[Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates), from the team behind Morning Telos, can help you decide which story to write first. It finds searches where your competitors appear and you don't yet, and it tracks whether AI answers mention your business and which pages they cite. You can try it for 7 days without a card. After that, it's [from $29 a month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=case-study-templates).
 
 ![Arrowsterr homepage](/img/blog/shots/arrowsterr.webp)
 
-You'll find more ideas for the page's search listing in these [meta description templates](/blog/meta-description-templates/).
+To write the page's search listing, use these [meta description templates](/blog/meta-description-templates/).
 
-## Which Template to Use When
+## Which Case Study Template to Use
 
-| Where you are | Good template to start with | Why it helps |
+| Your situation | Template to start with | Why it helps |
 |---|---|---|
-| A project ended well this week | Ask a happy customer | The details are fresh, and so is the goodwill |
-| A proposal is due tomorrow | One-page PDF or One slide | The reader can take it in at a glance |
-| A lead went silent | Email to a lead with the same problem | It gives you a helpful reason to write |
+| A project ended well this week | Ask a happy customer | The customer still remembers the details |
+| A proposal is due tomorrow | One-page PDF or One slide | The reader can review it quickly |
+| A lead stopped replying | Email to a lead with the same problem | It gives you a helpful reason to write |
 | Buyers keep comparing you with others | Why they chose you | It answers the question they're asking |
-| You have photos and few words | Photo gallery caption | The pictures do most of the telling |
+| You have photos and little text | Photo gallery caption | The photos show most of the project |
 | You're new, with one or two clients | The work is still going | You can publish before the final result is in |
 
-## Small Slips That Are Easy to Make
+## Common Case Study Mistakes
 
-- **Making your company the hero.** It happens to everyone on the first draft. Try swapping some of the "we" sentences for ones that begin with the customer's name, and the story will feel warmer.
-- **Tidying up the quote.** A slightly clumsy sentence in someone's own voice is more believable than a polished one, so fix the typos and leave the rest.
-- **Waiting for a famous client.** Readers trust stories about people like themselves. For a local business, the hardware store down the road may be more persuasive than a national chain.
-- **Leaving out the date.** "Sales doubled" raises questions. "Between January and June" settles them, and it reminds you when it's time for an update.
-- **Publishing before the final OK.** Even a customer who said yes on the phone may spot a figure they'd like to keep private, which is why the approval email is worth sending every time.
+- **Writing mostly about your company.** Many first drafts do this. Rewrite some of the "we" sentences so they begin with the customer's name.
+- **Overediting the quote.** An imperfect sentence in the customer's own words is more believable than a polished one. Fix the typos and leave the rest.
+- **Waiting for a famous client.** Readers trust stories about businesses like theirs. For a local business, a nearby hardware store may be more persuasive than a national chain.
+- **Leaving out the date.** "Sales doubled" raises questions. "Between January and June" answers them, and it reminds you when the case study needs an update.
+- **Publishing before final approval.** A customer who agreed by phone may still find a figure they want to keep private, so send the approval email every time.
 
 [[OFFER]]
 
-## Start With One Email
+## Next Steps
 
-Think of the customer you'd most like to have ten more of. Send them the first template on this page today, and put a 20-minute call on the calendar while they're feeling good about the work.
+Choose a customer who represents the kind of work you want more of. Send them the first template on this page today, and schedule a 20-minute call while the project is recent.
 
-Once the story is written, your AI team can help it travel. [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=case-study-templates), and [agencies](/solutions/agencies/) in particular may enjoy having the sharing taken care of. For short customer quotes to go alongside your case study, take a look at these [testimonial post templates](/blog/customer-testimonial-post-templates/). We hope your customer says yes.
+After you write the case study, Morning Telos can help you share it. Leo drafts social posts, and Midas uses the story in follow-up emails. The [free trial lasts 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=case-study-templates), and the [agencies](/solutions/agencies/) page explains how it works for client teams. For short customer quotes to use alongside your case study, see these [testimonial post templates](/blog/customer-testimonial-post-templates/).

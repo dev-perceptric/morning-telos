@@ -1,27 +1,27 @@
 ---
 title: "45+ LinkedIn Post Templates (Copy & Paste)"
-description: "Copy-and-paste LinkedIn post templates for small business owners: founder stories, tips, client wins, hiring, company news, polls and posts by industry."
+description: "Copy-and-paste LinkedIn post templates for small business owners, with founder stories, tips, client wins, hiring, company news, polls, and industry posts."
 category: templates
 date: 2027-03-06
 image: /img/blog/linkedin-post-templates.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, theseus]
 manual:
-  title: "Writing LinkedIn posts by hand?"
-  text: "Getting one LinkedIn post right can eat an hour, so most owners post once and vanish for months. An AI teammate can turn your notes into a week of posts, each one held."
+  title: "Get help writing LinkedIn posts"
+  text: "One LinkedIn post can take an hour to write. Leo, the AI social media manager in Morning Telos, turns your notes into a week of posts for you to review."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
   title: "LinkedIn posts, drafted for you"
-  text: "Leo turns your news and know-how into LinkedIn posts that sound like you, then schedules them to your profile or company page."
+  text: "Leo turns your news and expertise into LinkedIn posts in your voice, then schedules them to your profile or company page."
   points:
     - "Profile and company page posts"
     - "Built from your own wins and lessons"
     - "Reports on which posts do best"
     - "Learns your business from your website"
   cta: "Start your free trial"
-promo: "Haven't posted on LinkedIn since spring? At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can turn last month's projects into a week of LinkedIn drafts."
+promo: "At Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can turn last month's projects into a week of LinkedIn drafts."
 templates:
   intro:
     - title: "First post on a new company page"
@@ -444,58 +444,58 @@ templates:
         Thanks to [Subcontractor or supplier] for a great week on site.
 faqs:
   - q: "What should a small business post on LinkedIn?"
-    a: "Post what you know and what you've learned: tips from your field, client results, team news and lessons from running the business. LinkedIn readers want ideas they can use at work, so share more knowledge than sales pitches."
+    a: "Post what you know and what you've learned, such as tips from your field, client results, team news, and lessons from running the business. LinkedIn readers want ideas they can use at work, so share more knowledge than sales pitches."
   - q: "Should I post from my personal profile or my company page?"
-    a: "Use both. Posts from a person's profile often reach more people, so share stories, lessons and opinions there. Use the company page for news, hiring and client wins, then reshare those posts from your profile."
+    a: "Use both. Posts from a person's profile often reach more people, so share stories, lessons, and opinions there. Use the company page for news, hiring, and client wins, then reshare those posts from your profile."
   - q: "How often should a small business post on LinkedIn?"
-    a: "Two or three times a week is plenty for most owners. Pick a pace you could keep up in your busiest month, since people notice when a profile goes dark."
+    a: "Two or three times a week is enough for most owners. Choose a pace you can keep up in your busiest month, since long gaps can make a business look inactive."
   - q: "How long should a LinkedIn post be?"
-    a: "Most good posts run from a few lines to a few short paragraphs. LinkedIn cuts posts off after the opening lines with a see more link, so your hook has to fit up top."
+    a: "Most good posts run from a few lines to a few short paragraphs. LinkedIn cuts posts off after the opening lines with a see more link, so put your main point there."
   - q: "Can AI write LinkedIn posts for my business?"
-    a: "Yes. AI can turn your notes, client wins and past posts into drafts. Treat each one as a first draft: check names and numbers, add a detail only you know and cut anything you wouldn't say out loud."
+    a: "Yes. AI can turn your notes, client wins, and past posts into drafts. Treat each one as a first draft. Check names and numbers, add a detail only you know, and cut anything that doesn't sound like you."
 ---
-> **Short answer:** A good LinkedIn post shares one useful idea, story or result in plain words, with the main point in the first two lines. For example: "A quick tip for [type of reader]: [the tip]. Most people skip this because [reason]. It takes [time] and saves you [result]."
+> **Short answer:** A good LinkedIn post shares one useful idea, story, or result in plain words, with the main point in the first two lines. For example: "A quick tip for [type of reader]: [the tip]. Most people skip this because [reason]. It takes [time] and saves you [result]."
 
-LinkedIn is where clients, partners and future hires check who you are before they reply to your email. For a small business, a profile with no posts can look like nobody is home. A few honest posts a week fix that.
+LinkedIn post templates help small business owners post regularly without starting from a blank page. Clients, partners, and job candidates often check your profile before they reply to an email, and a profile with no posts can make a business look inactive.
 
-This guide is for owners, founders and managers who know they should post on LinkedIn but stall on what to say. Each template is short and uses everyday words, so you can fill one in over coffee.
+This guide is for owners, founders, and managers who want to post on LinkedIn but don't know what to write. Each template is short and uses everyday words, so you can fill one in within a few minutes.
 
-There are 54 templates below, sorted into 9 groups: introductions, lessons from running a business, tips, client wins, company news, hiring, polls and questions, networking posts and a set by industry.
+The 54 templates are sorted into 9 groups: introductions, lessons from running a business, tips, client wins, company news, hiring, polls and questions, networking posts, and a set by industry. You'll also find a posting schedule and a list of common mistakes.
 
 ## What Makes a Good LinkedIn Post?
 
-- **Put the point up top:** LinkedIn shows the first two or three lines before "see more." If those lines don't give people a reason to keep reading, the rest won't get seen.
-- **Share what you know:** people scroll LinkedIn at work. A tip, a number or a lesson they can use beats a plain ad.
-- **Write like a person:** use "I" and "we." Short lines and white space make a post easy to read on a phone.
-- **Use real details:** a real client result, a real mistake or a real number makes a post believable. Ask clients before you name them.
-- **End with one next step:** a question to answer, a link to click or an invite to message you. Pick one.
-- **Reply to comments:** answer every comment within a day. It starts conversations, and people notice who replies.
+- **Start with the main point:** LinkedIn shows the first two or three lines before "see more." If those lines don't give people a reason to keep reading, they won't open the rest.
+- **Share what you know:** People read LinkedIn at work. A tip, a number, or a lesson they can use works better than an ad.
+- **Write in the first person:** Use "I" and "we." Short lines and white space make a post easy to read on a phone.
+- **Use real details:** A real client result, mistake, or number makes a post believable. Ask clients before you name them.
+- **End with one next step:** Ask a question, share a link, or invite people to message you. Choose one.
+- **Reply to comments:** Answer every comment within a day to keep the conversation going.
 
 ## 54 LinkedIn Post Templates
 
-Fill in the parts in square brackets. [Link] means your website, booking page or event page.
+Fill in the parts in square brackets. [Link] means your website, booking page, or event page.
 
 ### Introduce Yourself and Your Business
 
-Start here if your profile or company page is new or has gone quiet. Feature the best one at the top of your profile.
+Start here if your profile or company page is new or hasn't been updated recently. Feature the best post at the top of your profile.
 
 [[TPL intro]]
 
 ### Lessons and Stories From Running a Business
 
-Personal stories tend to do well on LinkedIn. Keep them honest and end with what you learned.
+Personal stories tend to do well on LinkedIn. Keep them honest, and end with what you learned.
 
 [[TPL lessons]]
 
 ### Tips and Know-How
 
-These show you know your field. Pick one tip per post so it's easy to remember and share.
+These posts show your expertise. Use one tip per post so it's easy to remember and share.
 
 [[TPL expertise]]
 
 ### Client Wins and Case Studies
 
-Proof from real work helps people trust you before they ever call. Get the client's OK before you name them or share photos.
+Results from real work help people trust you before they contact you. Get the client's permission before you name them or share photos.
 
 [[TPL wins]]
 
@@ -503,13 +503,13 @@ Proof from real work helps people trust you before they ever call. Get the clien
 
 ### Company News and Events
 
-Post news the week it happens. These work well on your company page, then reshared from your own profile.
+Post news the week it happens. These posts work well on your company page, and you can reshare them from your own profile.
 
 [[TPL news]]
 
 ### Hiring and Your Team
 
-Job posts and team shout-outs often reach people who'd never see a job board listing.
+Job posts and team recognition often reach people who don't use job boards.
 
 [[TPL hiring]]
 
@@ -521,64 +521,64 @@ Use these when you want comments. LinkedIn polls allow up to four choices, so ke
 
 ### Networking and Thank-You Posts
 
-Thanking someone in public costs nothing and builds goodwill. Tag people only when you know they'd be happy to be tagged.
+Thanking someone publicly is free and builds goodwill. Tag people only when you know they'd be happy to be tagged.
 
 [[TPL networking]]
 
 ### By Industry
 
-Starters for common kinds of business that sell to other businesses or to professionals. Rotate them with posts from the other groups.
+These templates suit common businesses that sell to other businesses or to professionals. Rotate them with posts from the other groups.
 
 [[TPL industry]]
 
 ## How Leo Drafts LinkedIn Posts in Morning Telos
 
-Morning Telos gives LinkedIn to [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager. Mention a finished project, a new hire or an upcoming event in chat, and Leo turns it into a plan for the week. He writes the posts to sound like you and schedules them to your personal profile, your company page or both. You see every draft first and can approve it, change a line or send it back.
+In Morning Telos, [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager, writes and schedules LinkedIn posts. Mention a finished project, a new hire, or an upcoming event in chat, and Leo turns it into a plan for the week. He writes the posts in your voice and schedules them to your personal profile, your company page, or both. You can edit a draft or ask for changes in chat.
 
-Leo also covers Facebook, Instagram, Pinterest, Threads, TikTok, X and YouTube, and he tells you which posts got the most response. His teammate [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, researches the words your clients search for, which is useful for your LinkedIn headline and About section.
+Leo also covers Facebook, Instagram, Pinterest, Threads, TikTok, X, and YouTube, and he tells you which posts got the most response. [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, researches the words your clients search for, which you can use in your LinkedIn headline and About section.
 
 ![Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-social.webp)
 
 [[MANUAL]]
 
-## When to Post on LinkedIn
+## LinkedIn Posting Schedule
 
-Nobody uses all nine groups in a single week. For two or three posts a week, a rough rhythm like this works.
+You don't need all nine groups in a single week. For two or three posts a week, use a schedule like this one.
 
-| Template group | How often | Good moments |
+| Template group | How often | When to use it |
 |---|---|---|
 | Introduce Yourself | Once, then every few months | New page, new role, many new connections |
-| Lessons and Stories | Once a week | After a hard week, a mistake or a client chat |
-| Tips and Know-How | Once a week | When a client asks a good question |
+| Lessons and Stories | Once a week | After a hard week, a mistake, or a client chat |
+| Tips and Know-How | Once a week | When a client asks a useful question |
 | Client Wins | Two or three times a month | When a project ends and the client agrees to share |
-| Company News and Events | When something happens | New service, new office, events, year end |
+| Company News and Events | When something happens | New service, new office, events, or year end |
 | Hiring and Your Team | Monthly, or weekly while hiring | Job openings, new hires, anniversaries |
-| Polls and Questions | Every other week | Slow weeks, or when you want to learn something |
+| Polls and Questions | Every other week | Slow weeks, or when you want feedback |
 | Networking and Thank-You | After events and referrals | Conferences, introductions, partner wins |
 
-Post on weekdays, when your clients are at work. Then test a few days and times and keep what gets the most replies. You could write on a quiet Sunday and let a scheduler post midweek. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=linkedin-post-templates), from the team behind Morning Telos, does that for LinkedIn and 13 other networks, and its analytics show how each post did.
+Post on weekdays, when your clients are at work. Test a few days and times, and keep the ones that get the most replies. You can also write posts in advance and let a scheduler publish them. [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=linkedin-post-templates), from the team behind Morning Telos, does that for LinkedIn and 13 other networks, and its analytics show how each post performed.
 
 ## Personal Profile or Company Page?
 
-Most small businesses should use both, for different jobs.
+Most small businesses should use both, for different types of posts.
 
-Your personal profile is where people connect with you. Stories, lessons, opinions and thank-you posts belong there, because people would rather hear from a person than a logo.
+Use your personal profile for stories, lessons, opinions, and thank-you posts. People usually respond better to a person than to a company page.
 
-Your company page is where people check that the business is real and active. Put news, job openings, events and client wins there, then reshare the best ones from your own profile with a line or two of your own.
+Use your company page for news, job openings, events, and client wins, because people check it to confirm that the business is real and active. Reshare the best posts from your own profile with a short comment.
 
-If you post the same news on Facebook, start from these [Facebook post templates](/blog/facebook-post-templates/), since posts there lean more local and casual. And if you're weighing tools that write and schedule posts for you, this list of the [best AI social media managers](/blog/best-ai-social-media-manager/) compares the main options.
+For Facebook, start from these [Facebook post templates](/blog/facebook-post-templates/), since posts there are usually more local and casual. If you're comparing tools that write and schedule posts for you, see the list of the [best AI social media managers](/blog/best-ai-social-media-manager/).
 
-## Mistakes to Avoid
+## LinkedIn Posting Mistakes to Avoid
 
-- **Hiding the point.** If your first line is "I'm thrilled to share," most people stop there. Start with the news or the lesson.
-- **Selling in every post.** A feed full of pitches gets ignored. Aim for mostly helpful posts with the odd offer.
-- **Too many hashtags.** A few that fit the post are enough. A long block of them looks like spam.
-- **Naming clients without asking.** Get a clear OK before you name a client or share their logo, photos or numbers.
-- **Sharing private details.** Law firms, clinics and accountants should never hint at who a client is in a public post.
-- **Posting and leaving.** Reply to comments and messages within a day. A post with no replies from you looks abandoned.
+- **Hiding the point.** Many people stop reading at an opening like "I'm thrilled to share." Start with the news or the lesson.
+- **Selling in every post.** People ignore a feed made up of sales pitches. Post mostly helpful content, with an occasional offer.
+- **Using too many hashtags.** A few that fit the post are enough. A long list looks like spam.
+- **Naming clients without asking.** Get clear permission before you name a client or share their logo, photos, or numbers.
+- **Sharing private details.** Law firms, clinics, and accountants should never hint at who a client is in a public post.
+- **Not replying.** Answer comments and messages within a day, so people know you read them.
 
 [[OFFER]]
 
-## Show Up on LinkedIn Every Week
+## Start Posting on LinkedIn Every Week
 
-A few honest posts a week keep your business in front of the people who send you work. If LinkedIn always lands at the bottom of your to-do list, hand the first drafts to an AI teammate. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=linkedin-post-templates) and ask Leo for a week of LinkedIn posts from your recent work. If you run a trade business, you can also read how the team helps [home services](/solutions/home-services/) companies.
+Two or three useful posts a week keep your business visible to the people who send you work. Choose one template from this list and post it this week. If you don't have time to write regularly, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=linkedin-post-templates) and ask Leo for a week of LinkedIn posts from your recent work. If you run a trade business, you can also read how the AI employees help [home services](/solutions/home-services/) companies.

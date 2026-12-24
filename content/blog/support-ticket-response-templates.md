@@ -1,27 +1,27 @@
 ---
 title: "50+ Support Ticket Response Templates (Copy & Paste)"
-description: "Support ticket replies for every status, from new to solved: triage questions, updates, escalations, outages, internal notes and reopened tickets to copy."
+description: "Copy 55 support ticket response templates for every status, from new to solved, with triage questions, updates, escalations, outages, and internal notes."
 category: templates
 date: 2027-03-07
 image: /img/blog/support-ticket-response-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, archon]
 manual:
-  title: "Is your queue longer than your day?"
-  text: "Copying a macro is quick. Reading the ticket, checking the policy and changing the details is the slow part. Irene does that first pass inside Zendesk or Help Scout and leaves a draft for you to check."
+  title: "Get help drafting ticket replies"
+  text: "Reading the ticket, checking the policy, and changing the details take longer than pasting a macro. Irene does that work inside Zendesk or Help Scout and writes a draft reply."
   link_text: "How Irene works your help desk"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Open your help desk to drafts, ready to send"
-  text: "Irene reads each new ticket, looks up the answer in what you've taught her and writes the reply. If she can't find it, she asks you. Anything about refunds or legal trouble goes to you, and so do upset customers."
+  title: "Draft ticket replies in your help desk"
+  text: "Irene reads each new ticket, finds the answer in the knowledge you've given her, and writes the reply. If she can't find it, she asks you. She passes refunds, legal issues, and upset customers to you."
   points:
     - "Drafts inside Zendesk and Help Scout"
     - "Answers only from your own knowledge"
-    - "Hard tickets handed to a person"
-    - "Free 14-day trial, no card"
+    - "Difficult tickets passed to a person"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If you use Zendesk or Help Scout, [Irene](/ai-employees/ai-customer-support/) from Morning Telos can draft ticket replies right where your team already works. [Archon](/ai-employees/ai-automation-builder/) can pass new form entries into your help desk, too."
+promo: "If you use Zendesk or Help Scout, [Irene](/ai-employees/ai-customer-support/) from Morning Telos can draft ticket replies inside your help desk. [Archon](/ai-employees/ai-automation-builder/) can also send new form entries to it."
 templates:
   new:
     - title: "Urgent: we've dropped everything"
@@ -555,58 +555,58 @@ templates:
         [Your name]
 faqs:
   - q: "What should the first reply to a support ticket say?"
-    a: "Give the ticket number, the name of the person or team looking at it and the time of the next update. If you can add one detail from their message, do, since it shows a human has read it. You don't need the answer yet."
+    a: "Give the ticket number, the name of the person or team looking at it, and the time of the next update. If you can, add one detail from the customer's message to show that a person has read it. You don't need to have the answer yet."
   - q: "What's the difference between pending and on hold?"
-    a: "In most help desks, pending means you're waiting for the customer, and on hold means you're waiting for someone else, like a supplier or a developer. Keeping them apart matters because on-hold tickets still need regular updates from you."
+    a: "In most help desks, pending means you're waiting for the customer, and on hold means you're waiting for someone else, like a supplier or a developer. Use them separately, because customers with on-hold tickets still need regular updates from you."
   - q: "How long should I wait before closing a ticket with no reply?"
-    a: "Around a week works for most small teams, with two friendly nudges along the way. Always say that a reply will open it again. For bigger issues, like billing or lost data, it's kinder to wait longer or pick up the phone."
+    a: "About a week works for most small teams, with two friendly reminders during that time. Always say that a reply will reopen the ticket. For bigger issues, like billing or lost data, wait longer or call the customer."
   - q: "Should I send the same reply to everyone during an outage?"
-    a: "Yes, for the updates. People mostly want to know that you know, and when they'll hear more. Save the personal notes for afterward, especially for anyone who missed a deadline because of it."
+    a: "Yes, send everyone the same updates during an outage. Customers mainly want to know that you're aware of the problem and when they'll hear more. Send personal messages afterward, especially to anyone who missed a deadline because of the outage."
   - q: "Can AI write support ticket replies?"
-    a: "It can, and it works best when it has your real policies to draw on. Morning Telos is an AI team that handles sales, support, scheduling and marketing. Irene drafts replies in Zendesk, Help Scout or your inbox, asks you when she isn't sure and sends refunds and complaints your way."
+    a: "Yes, AI can write support ticket replies, and it works best when it can use your real policies. In Morning Telos, Irene drafts replies in Zendesk, Help Scout, or your inbox. She asks you when she isn't sure and passes refunds and complaints to you."
 ---
 > **Short answer:** A good support ticket response says who has the ticket and what's happening now, then gives a time for the next update. For example: "Hi [Name], I'm Priya and your ticket is mine now. I've read everything you sent. I'll write to you by 3 p.m. with what I find."
 
-When people open a ticket, they're usually in the middle of something. They were trying to pay staff or print a label, and now they can't. So every reply you send has two jobs. It moves the fix along, and it lets them get back to their day without wondering whether anyone's looking at it.
+Support ticket response templates help your team send clear, consistent replies at every stage of a ticket. A good reply moves the fix forward and tells the customer when to expect the next update, so they don't have to write again to check.
 
-These 55 templates follow a ticket from the moment it lands to the day it closes. Most are replies to customers, and there's a group of internal notes for your own team as well. They leave out subject lines, because a ticket reply lands in the same email thread.
+These 55 templates cover each stage, from a new ticket to a closed or reopened one. Most are replies to customers, and one group contains internal notes for your team. They don't include subject lines, because a ticket reply arrives in the same email thread.
 
-For quick answers to everyday questions, like password resets and invoice copies, see our [canned response templates](/blog/canned-response-templates/). This page is for the back-and-forth around a problem.
+You'll also find suggested reply times and the codes that fill in names automatically in Zendesk and Help Scout. For everyday questions, like password resets and invoice copies, use these [canned response templates](/blog/canned-response-templates/).
 
-## What Each Ticket Status Owes the Customer
+## What to Say for Each Ticket Status
 
-If you're ever unsure what to write, look at the status. It nearly always tells you what the customer needs to hear.
+The ticket status tells you what the customer needs to know. Use this table to decide what your reply should include.
 
 | Status | What it means | What your reply should do |
 |---|---|---|
 | New | Nobody has picked it up | Confirm you have it and give a time |
 | Open | Someone is working on it | Name that person and share progress |
-| Pending | You need something from the customer | Ask for one clear thing, and make it easy |
+| Pending | You need something from the customer | Ask for one specific thing, and make it easy to answer |
 | On hold | You need something from someone else | Say who, and when you'll check again |
 | Solved | You believe it's fixed | Say what you did and ask them to test it |
 | Reopened | It wasn't fixed | Apologize, and try something different |
 
 ## What Makes a Good Support Ticket Response?
 
-- **The next update has a time on it.** Even "Thursday by noon" lets someone stop checking their inbox.
-- **One person's name is attached.** "The team is looking into it" can feel like nobody is. A name fixes that.
-- **It explains the cause in everyday words.** "Your card had expired in our system" beats "a payment token error."
-- **It never asks for the same thing twice.** Scroll up before you ask, because being asked again is one of the fastest ways to lose someone's trust.
-- **It's easy to answer from a phone.** If you need a decision, set up the reply so one word will do.
+- **It gives a time for the next update.** Even "Thursday by noon" means the customer doesn't have to keep checking.
+- **It names one person.** "The team is looking into it" doesn't tell the customer who is responsible. A name does.
+- **It explains the cause in everyday words.** "Your card had expired in our system" is clearer than "a payment token error."
+- **It never asks for the same thing twice.** Read the earlier messages before you ask, because repeated questions quickly reduce a customer's trust.
+- **It's easy to answer from a phone.** If you need a decision, write the message so the customer can reply with one word.
 
 ## 55 Support Ticket Response Templates
 
-Everything in [brackets] is yours to fill in. Further down, you'll find the codes that let Zendesk and Help Scout fill in names and ticket numbers for you.
+Fill in everything in [brackets]. A later section lists the codes that let Zendesk and Help Scout fill in names and ticket numbers for you.
 
 ### New tickets
 
-Match the first reply to the priority. A calm "it's in line" is reassuring for a small question and maddening for a big one.
+Match the first reply to the priority. Telling a customer the ticket is in a queue is fine for a small question but frustrating for an urgent problem.
 
 [[TPL new]]
 
 ### Triage questions
 
-Good questions here can save days later. Try to ask only what you'll use.
+Good questions at this stage can save days later. Ask only for information you'll use.
 
 [[TPL triage]]
 
@@ -616,7 +616,7 @@ Good questions here can save days later. Try to ask only what you'll use.
 
 ### Escalations and priority changes
 
-Customers sometimes hear "escalated" as "passed around." Say who has it and why that's good news for them.
+Customers may think an escalated ticket is being passed around. Say who has it and how that helps them.
 
 [[TPL escalate]]
 
@@ -624,7 +624,7 @@ Customers sometimes hear "escalated" as "passed around." Say who has it and why 
 
 ### Internal notes for your team
 
-Notes are for the next person who opens the ticket, and on a bad day that could be you at 8 a.m. with no memory of it. Double-check that the note is set to internal before you save it.
+Internal notes help the next person who opens the ticket understand what has happened. Check that the note is set to internal before you save it.
 
 [[TPL internal]]
 
@@ -634,7 +634,7 @@ Notes are for the next person who opens the ticket, and on a bad day that could 
 
 ### Outages and big incidents
 
-Write the first notice as soon as you know something's wrong, even if you don't know what. Then keep every update time you promise.
+Write the first notice as soon as you know there's a problem, even if you don't know the cause. Then send every update at the time you promised.
 
 [[TPL outage]]
 
@@ -644,7 +644,7 @@ Write the first notice as soon as you know something's wrong, even if you don't 
 
 ### Reopened tickets
 
-A reopened ticket is a second chance, so it's worth slowing down. Read the whole history before you type.
+A reopened ticket means the first fix didn't work. Read the whole history before you reply.
 
 [[TPL reopened]]
 
@@ -652,9 +652,9 @@ A reopened ticket is a second chance, so it's worth slowing down. Read the whole
 
 [[TPL teams]]
 
-## Let Your Help Desk Fill In the Names
+## How to Fill In Names Automatically in Zendesk and Help Scout
 
-Once you've picked your favorites, save them as macros in Zendesk or saved replies in Help Scout. Swap the brackets for these codes and the details will fill themselves in:
+Save the templates you use most as macros in Zendesk or saved replies in Help Scout. Replace the brackets with these codes, and the help desk fills in the details:
 
 | In our templates | Zendesk | Help Scout |
 |---|---|---|
@@ -662,37 +662,37 @@ Once you've picked your favorites, save them as macros in Zendesk or saved repli
 | [Ticket number] | `{{ticket.id}}` | `{%conversation.number%}` |
 | [Your name] | `{{current_user.first_name}}` | `{%user.firstName%}` |
 
-The "fallback" part in the Help Scout code is handy. If you don't have someone's name on file, the greeting becomes "Hi there," so there's no awkward gap. Both companies keep full lists: here's [Zendesk's](https://support.zendesk.com/hc/en-us/articles/4408886858138-Zendesk-Support-placeholders-reference) and here's [Help Scout's](https://docs.helpscout.com/article/468-variables).
+The "fallback" part in the Help Scout code sets a default. If you don't have someone's name on file, the greeting becomes "Hi there" instead of leaving a gap. Both companies publish full lists of codes: [Zendesk's](https://support.zendesk.com/hc/en-us/articles/4408886858138-Zendesk-Support-placeholders-reference) and [Help Scout's](https://docs.helpscout.com/article/468-variables).
 
-It's worth sending yourself a test ticket for each one. A code with a missing bracket goes out to customers exactly as you typed it.
+Send yourself a test ticket for each template. If a code is missing a bracket, customers will see the code itself.
 
-If you're still running support from a shared Gmail login and don't have a help desk yet, take a look at [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=support-ticket-response-templates), from the team behind Morning Telos. It keeps email, website chat and WhatsApp in one shared inbox, with macros for templates like these and AI answers written from your help center. The [Starter plan is $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=support-ticket-response-templates) for three seats and 300 AI conversations. For a team of one with a handful of tickets a week, a labeled inbox is still perfectly fine.
+If you run support from a shared Gmail login and don't have a help desk, consider [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=support-ticket-response-templates), from the team behind Morning Telos. It keeps email, website chat, and WhatsApp in one shared inbox, with macros for templates like these and AI answers written from your help center. The [Starter plan is $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=support-ticket-response-templates) for three seats and 300 AI conversations. If you work alone and get only a few tickets a week, a labeled inbox is enough.
 
-![MagpieReply homepage, a shared inbox and AI helpdesk for small teams](/img/blog/shots/magpiereply.webp)
+![MagpieReply homepage, a shared inbox, and AI helpdesk for small teams](/img/blog/shots/magpiereply.webp)
 
-## Set Reply Times You Can Keep
+## Support Ticket Response Times by Priority
 
-Customers judge you against what you promised, so a slower promise you keep beats a faster one you miss. Here's a starting point for a small team that works weekdays:
+Set reply times you can meet consistently, because customers judge you against what you promised. These targets are a starting point for a small team that works weekdays:
 
 | Priority | Looks like | First reply | Updates |
 |---|---|---|---|
-| Urgent | Nobody can work, or data is at risk | Within 1 hour | Every 30 to 60 minutes |
-| High | One person is fully stuck | Within 4 working hours | Daily |
-| Normal | Something's wrong, but there's a way around it | Within 1 working day | Every 2 to 3 days |
-| Low | A question or a nice-to-have | Within 3 working days | When something changes |
+| Urgent | Customers can't work, or data is at risk | Within 1 hour | Every 30 to 60 minutes |
+| High | One person can't continue working | Within 4 working hours | Daily |
+| Normal | Something's wrong, but there's a workaround | Within 1 working day | Every 2 to 3 days |
+| Low | A question or a minor request | Within 3 working days | When something changes |
 
-Try these for a month, then look at how often you hit them. If you're missing one regularly, change the promise first and work on the speed after.
+Try these targets for a month, then check how often you meet them. If you regularly miss one, change the promise first, then work on your speed.
 
-## When to Put the Template Away
+## When Not to Use a Template
 
-Templates are great for the parts of support that repeat. A few tickets deserve a blank page:
+Templates work well for routine tickets. Write a personal reply in these cases:
 
 - The customer has written three times about the same thing
-- Someone lost money or an important day because of you
-- The message mentions a death, an illness or another hard event
-- You're about to say no to a loyal customer
+- Someone lost money or missed an important event because of your mistake
+- The message mentions a death, an illness, or another difficult event
+- You need to refuse a request from a loyal customer
 
-For these, write as if you were talking to them across a counter. It'll take ten minutes, and it's often the reply they remember. If they're angry as well as stuck, our [complaint response templates](/blog/complaint-response-templates/) can give you a gentle first line.
+Allow about ten minutes for these replies, and write them in a natural, conversational tone. If the customer is also angry, these [complaint response templates](/blog/complaint-response-templates/) can help with the opening line.
 
 [[MANUAL]]
 
@@ -700,8 +700,8 @@ For these, write as if you were talking to them across a counter. It'll take ten
 
 [[OFFER]]
 
-## Tidy Up One Status This Week
+## Start With One Ticket Status
 
-Rather than loading all 55 at once, pick the status where tickets tend to get stuck. For many teams that's pending, so the three nudges make a nice first batch. Add them and use them for a week, then change any line that doesn't sound like you.
+Add templates for one status first, instead of loading all 55 at once. Choose the status where your tickets are delayed most often. For many teams that's pending, so start with the three reminders. Use them for a week, then change any line that doesn't sound like you.
 
-If you'd like Irene to write the first drafts, [Morning Telos has a 14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=support-ticket-response-templates), and you can connect Zendesk or Help Scout to see how her drafts read. Managing support for clients as well as yourself? Here's how it works for [agencies](/solutions/agencies/). Wishing you a short queue and a kind Monday.
+If you'd like Irene to write the first drafts, [Morning Telos has a 14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=support-ticket-response-templates), and you can connect Zendesk or Help Scout to test it. If you manage support for clients, see how Morning Telos works for [agencies](/solutions/agencies/).

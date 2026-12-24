@@ -1,27 +1,27 @@
 ---
 title: "30+ Follow-Up Email Templates for Lawn Care Businesses"
-description: "Copy-and-paste follow-up emails for lawn care: open quotes, first cuts, rain and drought skips, spring renewals, aeration, failed cards and past customers."
+description: "Use these follow-up email templates for lawn care businesses to cover open quotes, first cuts, weather skips, spring renewals, aeration, and failed payments."
 category: templates
 date: 2027-05-04
 image: /img/blog/follow-up-email-templates-for-lawn-care-business.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
-  title: "Will you write to every customer before spring?"
-  text: "Most lawn companies plan to send renewals in January and get to it in March. Cyrus can draft yours from your customer list and last season's notes, so you only have to read them and say go."
+  title: "Get your renewal emails drafted before spring"
+  text: "Many lawn care companies plan to send renewals in January and don't start until March. Cyrus drafts yours from your customer list and last season's notes, so you have them ready on time."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Fill next season before the grass grows"
-  text: "Cyrus drafts renewals, aeration reminders and win-back notes. Midas keeps after the quotes that are still open. Every email goes out from your Gmail or Outlook."
+  title: "Fill your schedule before the season starts"
+  text: "Cyrus drafts renewals, aeration reminders, and win-back emails. Midas follows up on open quotes. Every email goes out from your Gmail or Outlook."
   points:
     - "Renewal emails drafted in winter"
     - "Open quotes checked every week"
-    - "Lost customers invited back"
+    - "Win-back emails for past customers"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "It's hard to write emails with a trimmer in your hands. [Cyrus](/ai-employees/ai-email-marketing/), who looks after email in Morning Telos, drafts the seasonal ones for your past customers and sends you a test copy first."
+promo: "Need help with seasonal emails? [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer in Morning Telos, drafts them for your past customers and sends you a test copy first."
 templates:
   quotes:
     - title: "Price from the address"
@@ -459,38 +459,38 @@ templates:
         [Phone]
 faqs:
   - q: "When should a lawn care company send renewal emails?"
-    a: "Six to eight weeks before your first mow is a good time to start, so January or February in much of the country. Send a second note two or three weeks later and a last call just before you set the route. People who get an early email from someone they like often say yes without shopping around."
+    a: "Start sending renewal emails six to eight weeks before your first mow, which means January or February in much of the country. Send a second email two or three weeks later and a final one just before you set the route. Customers who hear from you early often renew without comparing other companies."
   - q: "How many times should I follow up on a mowing quote?"
-    a: "Two or three times within a week or so. Lawn quotes are quick decisions, and a homeowner with tall grass will hire whoever answers first. Send the price, check in after two days, and then offer a real opening on your route. After that, save their name for next spring."
+    a: "Follow up on a mowing quote two or three times within a week or so. Homeowners decide quickly on lawn quotes, and someone with tall grass often hires whoever answers first. Send the price, check in after two days, and then offer a specific opening on your route. After that, save their name for next spring."
   - q: "Should I charge when I skip a visit because of drought?"
-    a: "Many companies don't, and telling people so earns a lot of goodwill. If your plan is a flat monthly price spread over the season, explain that skipped mows are already built in. Either way, write your rule into the welcome email so no one's surprised in August."
+    a: "Many companies don't charge for a visit they skip because of drought, and telling customers so builds goodwill. If your plan is a flat monthly price spread over the season, explain that skipped mows are already included. Either way, put your rule in the welcome email so customers know it before August."
   - q: "What's the best way to get lawn customers back?"
-    a: "Ask why they left, and mean it. Then offer something specific, like their old day at a set price. Early spring works best, because that's when last year's plan has worn off and the mower won't start. Write once or twice, then let it go if they don't answer."
+    a: "Ask past customers why they left, then offer something specific, such as their old day at a set price. Early spring works best, because last year's arrangement may have ended or their mower may not start. Write once or twice, and stop if they don't answer."
   - q: "Can AI send follow-up emails to my lawn care customers?"
-    a: "Yes. Cyrus in Morning Telos drafts renewals and seasonal emails to your past customers, and Midas checks in on open quotes. It doesn't plan mowing routes or take card payments, so keep your usual app for those. Starter is $49 a month."
+    a: "Yes. Cyrus in Morning Telos drafts renewals and seasonal emails to your past customers, and Midas follows up on open quotes. Morning Telos doesn't plan mowing routes or take card payments, so keep your usual app for those. Starter is $49 a month."
 sources:
   - title: "15 U.S. Code 7704: rules for commercial email"
     url: "https://www.law.cornell.edu/uscode/text/15/7704"
 ---
-> **Short answer:** A good lawn care follow-up email talks about one yard and asks for a one-word answer. For example: "Hi [Name], I'm building next year's route and I'd like to keep your Tuesday spot. Same price, same crew, first mow around April 5. Reply 'I'm in' and you're done."
+> **Short answer:** A good lawn care follow-up email mentions the customer's own yard and asks for a one-word answer. For example: "Hi [Name], I'm building next year's route and I'd like to keep your Tuesday spot. Same price, same crew, first mow around April 5. Reply 'I'm in' and you're done."
 
-You might see a customer's yard 30 times a year and talk to the customer twice. That's a lovely setup until something changes. They sell the house, the price goes up, a neighbor's kid buys a mower, and you find out when the gate's locked.
+Follow-up emails help lawn care businesses win open quotes, keep customers informed, and renew them for the next season. You may visit a yard 30 times a year and speak to the customer only twice. Without regular contact, you might not hear about a problem, a move, or a cheaper competitor until the customer cancels.
 
-A few short emails keep that from happening. The 33 on this page follow a yard through the whole year: the quote, the first cuts, the weeks you skip, the aeration in fall and the renewal in winter, which is the one that decides how your spring goes.
+This page has 33 templates for the full year. They cover quotes, first cuts, skipped visits, fall aeration, and winter renewals, which have the biggest effect on your spring schedule.
 
-They're written for owners who mow, and for the person at home or in the office who handles everything else. Swap the brackets and send them as they are, or make them sound more like you.
+They're written for owners who also mow, and for the person who handles the office work. Replace the text in brackets and send them as they are, or edit them to match your voice. You'll also find a renewal schedule and a checklist for your skip rules.
 
 ## What Makes a Good Lawn Care Follow-Up Email?
 
-- **It proves you know the yard.** "The thin patch under the maple" is worth more than any discount, because the next company doesn't know about it.
-- **It can be answered from a phone in one word.** "I'm in," "yes" or "skip." The less typing you ask for, the more answers you'll get.
-- **It says what happens if they do nothing.** "I'm holding your spot until Friday" is helpful. A vague "let me know" gets forgotten.
-- **It tells people about the bill before the bill does.** Skipped visits, half visits and new prices are all easier to accept from an email than from a card statement.
-- **It's short.** This is grass. Four or five lines will do nicely.
+- **It mentions the customer's yard.** "The thin patch under the maple" is worth more than a discount, because a competitor doesn't know about it.
+- **It can be answered in one word.** Ask for "I'm in," "yes," or "skip." The less customers have to type, the more replies you'll get.
+- **It says what happens if they do nothing.** "I'm holding your spot until Friday" is helpful. A vague "let me know" is easy to forget.
+- **It explains charges before the bill arrives.** Skipped visits, half visits, and new prices are all easier to accept in an email than on a card statement.
+- **It's short.** Four or five lines are enough.
 
 ## 33 Follow-Up Email Templates for Lawn Care
 
-You'll use the first three groups from spring to fall. The renewal group is worth setting up on a slow day, well before you need it.
+The first three groups are for spring through fall. Set up the renewal group on a slow day, well before you need it.
 
 ### Open Quotes
 
@@ -498,25 +498,25 @@ You'll use the first three groups from spring to fall. The renewal group is wort
 
 ### The First Few Cuts
 
-New customers decide in the first month if they'll stay. These emails catch small annoyances while they're still small.
+New customers usually decide in the first month whether to stay. These emails help you find small problems early.
 
 [[TPL first_cuts]]
 
-### Rain, Drought and Locked Gates
+### Rain, Drought, and Locked Gates
 
 [[TPL skips]]
 
 ### Renewals and Prices
 
-Most of the emails from here on count as marketing. They need [your mailing address and a clear way to opt out](https://www.law.cornell.edu/uscode/text/15/7704), so you'll see both in the sign-offs.
+Most of the emails from here on count as marketing. They need [your mailing address and a clear way to opt out](https://www.law.cornell.edu/uscode/text/15/7704), so the sign-offs include both.
 
 [[TPL renewals]]
 
 [[PROMO]]
 
-### Aeration, Weeds, Leaves and Mulch
+### Aeration, Weeds, Leaves, and Mulch
 
-The best add-on emails start with something your crew saw. Ask them to text you one photo a day, and you'll always have a real reason to write.
+The best add-on emails start with something your crew noticed. Ask them to text you one photo a day, so you have a specific reason to write.
 
 [[TPL extras]]
 
@@ -528,19 +528,19 @@ The best add-on emails start with something your crew saw. Ask them to text you 
 
 [[TPL street]]
 
-### Customers Who Left, and New Owners
+### Past Customers and New Homeowners
 
 [[TPL comeback]]
 
-### HOAs, Offices and Property Managers
+### HOAs, Offices, and Property Managers
 
 [[TPL managers]]
 
 [[MANUAL]]
 
-## A Renewal Plan You Can Start in the Off-Season
+## Lawn Care Renewal Email Schedule
 
-Your spring depends a lot on renewals, and four or five emails usually cover them. Count back from your own first mow, since that might be February in Georgia and late April in Michigan.
+Renewals decide much of your spring schedule, and four or five emails usually cover them. Count back from your own first mow, which might be February in Georgia and late April in Michigan.
 
 | When | Send this | To whom |
 |---|---|---|
@@ -548,39 +548,39 @@ Your spring depends a lot on renewals, and four or five emails usually cover the
 | 8 weeks before the first mow | Renewal, first email | Everyone you'd like to keep |
 | 6 weeks before | Pay for the season up front | People who've said yes |
 | 5 weeks before | Renewal, second email | People who haven't answered |
-| 1 week before | Last call before the season | The last few |
+| 1 week before | Last call before the season | Anyone who still hasn't answered |
 
-A few things make this work better. Keep a simple list with three columns (yes, no and waiting), so nobody who's already said yes gets a second nudge. Put price changes in the first email, where people expect them. And if your plan renews by itself, say so clearly along with how to cancel, because many states have rules about automatic renewals.
+To keep renewals organized, use a list with three columns (yes, no, and waiting), so nobody who has already said yes gets a second email. Put price changes in the first email, where people expect them. If your plan renews automatically, say so clearly along with how to cancel, because many states have rules about automatic renewals.
 
-It's also fine not to renew someone. If a yard is far off your route or a customer is unkind to your crew, a polite note in winter gives them time to find someone else.
+You don't have to renew every customer. If a yard is far off your route or a customer is rude to your crew, a polite note in winter gives them time to find someone else.
 
-## Write Down Your Skip Rules Once
+## Set Clear Rules for Skipped Visits
 
-More lawn customers get upset about skipped visits than about uneven stripes, and it's usually because nobody told them how it works. Decide on your answers to these four, then put them in your welcome email:
+Skipped visits cause more complaints than uneven mowing, usually because nobody told the customer how they work. Decide on your answers to these four questions, then put them in your welcome email:
 
 1. **Rain:** Do you come the next day, or does the whole route shift?
 2. **Drought:** Do you skip and not charge, or is it built into a flat monthly price?
 3. **Customer skips:** How much notice do you need, and is there a fee without it?
 4. **Locked gate or dog outside:** Do you do the front and charge half, or come back?
 
-Once they're written down, "Rained out" and "Locked gate" take you ten seconds to send, and nobody feels singled out.
+Once the rules are written down, "Rained out" and "Locked gate" take about ten seconds to send, and every customer gets the same policy.
 
-## Planning a Bigger Spring Push
+## Planning a Larger Spring Campaign
 
-If you'd like to go beyond emails to the people you already know, say with a sign-up form, a set of emails and matching social posts, that's more of a campaign. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-lawn-care-business), from the team behind Morning Telos, plans those from a single goal, like "fill 20 spring spots on the east side." It drafts the emails, the posts and the form together, and you review everything before it goes live. You get 30 days free without a card, and the [Growth plan is $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-lawn-care-business) with 10,000 emails. For a list of 80 customers it may be more than you need.
+If you want a sign-up form, a set of emails, and matching social posts, you need a full campaign. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-lawn-care-business), from the team behind Morning Telos, plans one from a single goal, like "fill 20 spring spots on the east side." It drafts the emails, the posts, and the form together, and you review them before they go live. You get 30 days free without a card, and the [Growth plan is $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=follow-up-email-templates-for-lawn-care-business) with 10,000 emails. It may be more than you need for a list of 80 customers.
 
 ![Claritia homepage](/img/blog/shots/claritia.webp)
 
-For day-to-day follow-ups, Morning Telos fits the way a small lawn company works. You tell Cyrus who you'd like to hear from again, and he drafts the note, sends you a test and shows you how it did afterward.
+For regular follow-ups, Morning Telos is a better fit for a small lawn care company. You tell Cyrus which customers you want to contact, and he drafts the email, sends you a test, and shows you the results afterward.
 
 ![Cyrus's page in Morning Telos with a customer newsletter to review and results from past emails (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-For more on winning back old customers, see our [win-back email templates](/blog/win-back-email-templates/). And if you're about to raise prices across the board, these [price increase email templates](/blog/price-increase-email-templates/) go into more detail.
+For more on winning back old customers, see our [win-back email templates](/blog/win-back-email-templates/). If you're raising prices for every customer, these [price increase email templates](/blog/price-increase-email-templates/) go into more detail.
 
 [[OFFER]]
 
-## Ask One Customer a Question Today
+## Start With One Follow-Up Email Today
 
-Choose somebody you started mowing for this spring and send them "After a month." It takes about 30 seconds, and you'll either get a kind word or find out about something you can fix by Tuesday. Both are good news.
+Choose a customer you started mowing for this spring and send them the "After a month" template. It takes about 30 seconds, and it can bring you positive feedback or an early warning about a problem you can still fix.
 
-When you're ready for help with the rest, [start a free 14-day trial of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=follow-up-email-templates-for-lawn-care-business) and let Cyrus draft your next seasonal email. You can also see how the team helps [other home service companies](/solutions/home-services/). Here's to full routes and dry Tuesdays.
+For help with the rest, [start a free 14-day trial of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=follow-up-email-templates-for-lawn-care-business) and have Cyrus draft your next seasonal email. You can also see how the team helps [other home service companies](/solutions/home-services/).

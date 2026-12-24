@@ -1,27 +1,27 @@
 ---
 title: "45+ Win-Back Email Templates (Copy & Paste)"
-description: "Win-back email templates for customers who stopped coming in: first notes with no offer, reasons they left, comeback deals, cancelled members and trades."
+description: "Copy and paste 47 win-back email templates for lapsed customers: check-ins, reasons people left, comeback offers, canceled members, and business accounts."
 category: templates
 date: 2027-01-07
 image: /img/blog/win-back-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
-  title: "Hunting for lost customers in a spreadsheet?"
-  text: "Working out who hasn't been back takes an evening, and then you still have to write to them. Cyrus can check for customers with no recent visit each week and draft the note."
+  title: "Need Help Finding Inactive Customers?"
+  text: "Finding out who hasn't been back takes time, and then you still have to write to them. Each week, Cyrus can check for customers with no recent visit and draft the email."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Win-back emails, drafted every week"
-  text: "Cyrus looks for customers who've drifted away and writes to them in your voice."
+  title: "Get Win-Back Emails Written Every Week"
+  text: "Cyrus, the AI email marketer in Morning Telos, finds inactive customers and writes to them in your voice."
   points:
-    - "A list of who hasn't been back"
-    - "Notes that match how long they've been gone"
+    - "A list of customers who haven't been back"
+    - "Emails based on how long they've been away"
     - "Sent from your own Gmail or Outlook"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "At Morning Telos, winning back old customers can be a weekly routine. [Cyrus](/ai-employees/ai-email-marketing/) finds the people with no visit in 12 months and drafts the note."
+promo: "Win-back emails can run as a weekly routine in Morning Telos. [Cyrus](/ai-employees/ai-email-marketing/) finds the customers with no visit in 12 months and drafts the email."
 templates:
   hello:
     - title: "The plain check-in"
@@ -591,55 +591,55 @@ templates:
         [Business]
 faqs:
   - q: "What is a win-back email?"
-    a: "It's a message to someone who used to buy from you and stopped. The aim is to restart the relationship, or at least find out why it ended. That makes it different from a re-engagement email, which goes to a subscriber who has stopped opening what you send."
+    a: "A win-back email is a message to someone who used to buy from you and stopped. The aim is to restart the relationship, or at least find out why it ended. That makes it different from a re-engagement email, which goes to a subscriber who has stopped opening what you send."
   - q: "How long should I wait before sending a win-back email?"
-    a: "Look at how often that customer used to come in, then add about half again. Someone who booked every six weeks is late at nine. If you don't have enough history to tell, 90 days works for frequent purchases and a year works for annual services."
+    a: "Wait until the customer is about half again past their usual gap between visits. For example, someone who booked every six weeks is late at nine. If you don't have enough history to tell, 90 days works for frequent purchases and a year works for annual services."
   - q: "What's a good subject line for a win-back email?"
-    a: "One that mentions something real, such as \"How's the new deck holding up?\" or \"Your color formula is still on file.\" A line like \"We miss you\" could come from any company, so people tend to skim past it."
+    a: "A good win-back subject line mentions something specific, such as \"How's the new deck holding up?\" or \"Your color formula is still on file.\" A line like \"We miss you\" could come from any company, so people tend to ignore it."
   - q: "Should a win-back email include a discount?"
-    a: "It can, but try leaving it out of the first note. Some people only needed a reminder, and others left over something money won't fix. Save the offer for the second or third message, and give it a real end date."
+    a: "It can, but leave the discount out of the first email. Some people only needed a reminder, and others left over a problem that money won't fix. Save the offer for the second or third message, and give it a real end date."
   - q: "Do win-back emails need an unsubscribe link?"
-    a: "Yes, if you're promoting your business. [US law](https://www.law.cornell.edu/uscode/text/15/7704) asks commercial emails to include a clear way to opt out and your postal address, and to honor opt-outs within 10 business days. Past customers get the same rights as everyone else on your list."
+    a: "Yes, if you're promoting your business. [US law](https://www.law.cornell.edu/uscode/text/15/7704) requires commercial emails to include a clear way to opt out and your postal address, and to honor opt-outs within 10 business days. The same rules apply to past customers as to everyone else on your list."
 ---
-> **Short answer:** A good win-back email mentions something real about the customer's last visit and asks one easy question. Any discount can wait for a later note. For example: "Hi Priya, we fixed your back gate last spring. How's it holding up? If it's sagging again, reply here and I'll come take a look."
+> **Short answer:** A good win-back email mentions something specific about the customer's last visit and asks one easy question. Any discount can wait for a later email. For example: "Hi Priya, we fixed your back gate last spring. How's it holding up? If it's sagging again, reply here and I'll come take a look."
 
-Every business has a list like this, even if nobody has written it down. It's the couple who came in every Friday until last summer, and the client who loved the work and then went silent.
+Win-back emails help you reconnect with customers who used to buy from you and stopped. Most businesses have customers like this, even if nobody has made a list of them.
 
-Most of them didn't leave in anger. They moved, had a baby, got busy or forgot the name of the place. A friendly note from someone who remembers them can be enough to bring a few back, and the ones who left unhappy will sometimes tell you why.
+Many of them didn't leave because they were unhappy. They moved, got busy, or forgot the name of the business. A friendly email can bring some of them back, and the ones who left unhappy will sometimes tell you why.
 
-There are 47 emails here. They start with a hello that asks for nothing, then cover how long someone has been gone and the reason they stopped. After that you'll find offers, cancelled members, business accounts, what to say when people write back and a set for five kinds of business.
+This guide has 47 templates for small businesses. They cover first check-ins, how long the customer has been away, and why they stopped. You'll also find offers, canceled members, business accounts, replies to answers, and a set for five types of business.
 
 ## What Makes a Good Win-Back Email?
 
-- **It proves you remember them.** Mention the job, the month or the person who helped them. One true detail does more than a paragraph about how valued they are.
-- **It gives them an easy way to answer.** A yes-or-no question gets more replies than "let us know how we can help," because people can answer it while they're waiting in line.
-- **It leaves their dignity alone.** People don't owe you an explanation for leaving. Lines like "Was it something we said?" can come across as guilt, even when you mean them kindly.
-- **It says what's different.** If they left for a reason, they'll want to know that the reason has gone away.
-- **It has an exit.** Tell them when you'll stop writing, and then stop.
+- **It shows you remember them.** Mention the job, the month, or the person who helped them. One true detail is more effective than a paragraph about how much you value them.
+- **It's easy to answer.** A yes-or-no question gets more replies than "let us know how we can help," because people can answer it quickly.
+- **It doesn't create guilt.** People don't owe you an explanation for leaving. Lines like "Was it something we said?" can sound like blame, even when you don't mean them that way.
+- **It says what's different.** If they left for a reason, tell them what has changed.
+- **It has an end point.** Tell them when you'll stop writing, and then stop.
 
 ## 47 Win-Back Email Templates
 
 Fill in the brackets from your own records. If you can't fill in the personal detail, choose a different template, since a wrong guess is worse than no detail at all.
 
-### A first hello that asks for nothing
+### First check-ins with no offer
 
-Start here. These go out before any offer, and they work best from a person's own address.
+Start with these. Send them before any offer, and send them from a person's own address if you can.
 
 [[TPL hello]]
 
-### Matched to how long they've been gone
+### Based on how long they've been away
 
-Three weeks late and three years gone are very different letters.
+A customer who's three weeks late needs a different message from one who left three years ago.
 
 [[TPL gone]]
 
-### Matched to why they left
+### Based on why they left
 
-Use these when you know the reason or can make a fair guess from your notes.
+Use these when you know the reason or can make a reasonable guess from your notes.
 
 [[TPL reasons]]
 
-### Something new to come back for
+### New services and products to announce
 
 [[TPL fresh]]
 
@@ -647,11 +647,11 @@ Use these when you know the reason or can make a fair guess from your notes.
 
 ### Comeback offers
 
-One offer per email is plenty, and a real end date tells people where they stand. If someone turns up a day late, honoring it anyway will be remembered for longer than the discount.
+Use one offer per email, and give it a real end date. If someone asks a day late, consider honoring the offer anyway, because customers remember that.
 
 [[TPL offers]]
 
-### Cancelled members and subscribers
+### Canceled members and subscribers
 
 These people made a decision, so respect it. The best reason to write is that something they disliked has changed.
 
@@ -661,13 +661,13 @@ These people made a decision, so respect it. The best reason to write is that so
 
 [[TPL business]]
 
-### The last note, and answers to the replies
+### The final email, and answers to replies
 
 [[TPL last]]
 
-### Five kinds of business
+### Templates for five types of business
 
-If you run a clinic, keep the email general. Leave out treatments, conditions and results, because anyone in the house might read it.
+If you run a clinic, keep the email general. Leave out treatments, conditions, and results, because someone else in the household might read it.
 
 [[TPL trades]]
 
@@ -675,11 +675,11 @@ If you run a clinic, keep the email general. Leave out treatments, conditions an
 
 [[MANUAL]]
 
-## When Is a Customer Really Gone?
+## When to Send a Win-Back Email
 
-It depends on how often people normally buy from you. A cafe regular who's been away for a month has changed a habit. A roofing customer who's been away for five years is right on schedule.
+The right time depends on how often people normally buy from you. A cafe regular who hasn't visited for a month has changed a habit. A roofing customer who hasn't called for five years may not need you yet.
 
-Here's a starting point you can adjust once you've looked at your own bookings.
+Use this table as a starting point, and adjust it after you check your own bookings.
 
 | Business | A normal gap | Send the first note at |
 |---|---|---|
@@ -692,42 +692,42 @@ Here's a starting point you can adjust once you've looked at your own bookings.
 | Accountant or tax preparer | 12 months | The January after a missed year |
 | Refillable products | Depends on the size | A week after it should have run out |
 
-These are rules of thumb, so trust your own numbers over ours where they disagree.
+These are general guidelines, so use your own numbers where they differ.
 
-## Three Emails, Then Let Go
+## How Many Win-Back Emails to Send
 
-One note is easy to miss. Five starts to feel like being followed. Three, spread over about five weeks, is a comfortable middle.
+Send three emails over about five weeks. One is easy to miss, and five can feel like too many.
 
-1. **Week 1: say hello.** Send a check-in with no offer. Keep it to four or five lines, so it reads like something you typed yourself.
-2. **Week 3: give a reason.** This is the place for what's new, or for an offer if you want to make one.
-3. **Week 5: close the loop.** Send "The last note" and mean it. After that, they only hear from you if they're still on your regular newsletter.
+1. **Week 1: check in.** Send an email with no offer. Keep it to four or five lines, so it reads like a personal message.
+2. **Week 3: give a reason.** Share what's new, or make an offer if you want to.
+3. **Week 5: send the final email.** Use "The last note," and don't write again after it. After that, they only hear from you if they're still on your regular newsletter.
 
-Anyone who answers should come out of the sequence right away, because getting "Come back!" an hour after you've booked makes the first email look fake.
+Remove anyone who answers from the sequence right away. A customer who gets "Come back!" an hour after booking will know the first email was automated.
 
-## Think Before You Discount
+## Should You Offer a Discount?
 
-It's tempting to open with money off, and sometimes it works. There are two catches. You'll give a discount to people who would have come back for free, and regulars may hear that leaving is how you get a better price.
+A discount can work, but it has two drawbacks if you use it first. You'll give money off to people who would have come back anyway, and regular customers may learn that leaving gets them a better price.
 
-A gentler order is to ask first, then add something that costs you little, such as a free extra or an early appointment. If you do cut the price, tie it to one visit so nobody feels tricked by the next bill.
+Ask first, then add something that costs you little, such as a free extra or an early appointment. If you do lower the price, tie it to one visit so the next bill isn't a surprise.
 
-## Some People Will Call Instead
+## How to Handle Customers Who Call
 
-A note like this tends to bring back the customers who prefer talking. They'll see your number at the bottom and ring it, often while you're with someone else.
+Some customers will call instead of replying to the email. They'll use the number at the bottom, often while you're with someone else.
 
-If those calls usually go to voicemail, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=win-back-email-templates), from the team behind Morning Telos, is worth knowing about. It's an AI phone agent that answers day and night in English or Spanish, books the visit and texts a confirmation, and you keep the number people already have. Morning Telos itself covers email and your calendar, so the two do different jobs.
+If those calls usually go to voicemail, consider [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=win-back-email-templates), from the team behind Morning Telos. It's an AI phone agent that answers day and night in English or Spanish, books the visit, and texts a confirmation, and you keep your current number. Morning Telos covers email and your calendar, so the two do different jobs.
 
 ![RiseLocale homepage, an AI phone agent for local businesses](/img/blog/shots/riselocale.webp)
 
-## What the Replies Can Teach You
+## How to Use the Replies
 
-Keep a simple tally as answers come in: moved, too expensive, bad visit, forgot, found someone else. After 20 or so, you'll usually see one word more than the others.
+Record the reason in each reply: moved, too expensive, bad visit, forgot, or found someone else. After about 20 replies, you'll usually see one reason more than the others.
 
-If it's "forgot," you may only need better reminders, and these [appointment reminder emails](/blog/appointment-reminder-email-templates/) can prevent the next batch of lost customers. If it's "bad visit," the [complaint response templates](/blog/complaint-response-templates/) will help you answer well. And when somebody hasn't bought but also hasn't opened a newsletter in months, that's a slightly different problem, which our [re-engagement email templates](/blog/re-engagement-email-templates/) are written for.
+If the main reason is "forgot," better reminders may help, and these [appointment reminder emails](/blog/appointment-reminder-email-templates/) can prevent more lost customers. If it's "bad visit," the [complaint response templates](/blog/complaint-response-templates/) will help you answer well. For people who haven't bought and haven't opened a newsletter in months, use our [re-engagement email templates](/blog/re-engagement-email-templates/) instead.
 
 [[OFFER]]
 
-## Write to Five People This Week
+## Start With Five Customers This Week
 
-You don't need the whole list to begin. Think of five customers you'd be happy to see walk in tomorrow and send each of them "The plain check-in." It'll take about 15 minutes, and you'll probably enjoy it more than you expect.
+You don't need the whole list to begin. Choose five past customers you'd like to have back, and send each of them "The plain check-in." It takes about 15 minutes.
 
-When you're ready to do it for everyone, [a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=win-back-email-templates) gives you 14 days with Cyrus and the rest of the team, with no card needed. Gyms and studios can see how it fits on the [fitness page](/solutions/fitness/). We hope a few old faces turn up again soon.
+When you're ready to do it for everyone, [a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=win-back-email-templates) gives you 14 days with Cyrus and the other AI employees, with no card needed. Gyms and studios can see how it works for them on the [fitness page](/solutions/fitness/).

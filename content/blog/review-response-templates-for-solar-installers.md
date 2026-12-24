@@ -1,27 +1,27 @@
 ---
 title: "30+ Review Response Templates for Solar Installers (Copy & Paste)"
-description: "Copy-and-paste review replies for solar installers: smooth installs, utility delays, high bills, low production, roof leaks, sales promises and tax credits."
+description: "Copy-and-paste review responses for solar installers: smooth installs, utility delays, high bills, low production, roof leaks, sales promises, and tax credits."
 category: templates
 date: 2027-04-26
 image: /img/blog/review-response-templates-for-solar-installers.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, theseus]
 manual:
-  title: "Solar complaints take a while to answer well?"
-  text: "A review about a high bill can need the contract, the design and a year of production before you say a word. Irene can write the careful first reply while you look those up, and she brings anything heated straight to you."
+  title: "Need help answering solar reviews?"
+  text: "A review about a high bill can require the contract, the design, and a year of production data before you answer. Irene can draft the first reply while you look those up, and she sends serious complaints to you."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Calm, careful replies"
-  text: "Irene drafts review replies and answers homeowner emails from your own policies. Theseus watches how your company shows up on Google and in AI answers."
+  title: "An AI assistant for review replies"
+  text: "Irene drafts review replies and answers homeowner emails based on your own policies. Theseus tracks how your company appears on Google and in AI answers."
   points:
     - "Drafts that make no new promises"
-    - "Heated reviews handed to you"
+    - "Serious complaints sent to you"
     - "Your name tracked in AI answers"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "One frustrated solar review can eat an hour of your evening. [Irene](/ai-employees/ai-customer-support/), who handles customer support in Morning Telos, drafts a first version from the review and your own policies, so you can spend that hour on the homeowner's real problem."
+promo: "A single negative solar review can take an hour to answer. [Irene](/ai-employees/ai-customer-support/), the AI customer support employee in Morning Telos, drafts a first version from the review and your own policies, so you can focus on fixing the homeowner's problem."
 templates:
   smooth:
     - title: "Happy from quote to switch-on"
@@ -135,15 +135,15 @@ templates:
         Thank you for coming back to tell the rest of the story, [Name]. You had every reason to be upset in [month], and you gave us the chance to fix it. We'll see you at the one-year check.
 faqs:
   - q: "How should a solar company respond to a review about high electric bills?"
-    a: "Say you're sorry, and offer to go through the bill and the production numbers together on a call. Keep possible reasons out of the public reply, since it could be new appliances, a cloudy stretch, rate changes or a fault. When you've found the cause, you can add a short line saying it's been sorted out."
+    a: "Apologize, and offer to go through the bill and the production numbers together on a call. Keep possible reasons out of the public reply, since the cause could be new appliances, cloudy weather, rate changes, or a fault. When you've found the cause, you can add a short line saying the issue has been resolved."
   - q: "Is it OK to mention production or savings numbers in a reply?"
-    a: "It's best to avoid them. A figure in a public reply can be read as a promise by the next homeowner, and it shares details about this one. Say that you'll compare the system's output with the estimate, and do that by phone or email, with the design and the contract open in front of you."
+    a: "It's best to avoid them. A figure in a public reply can be read as a promise by the next homeowner, and it shares details about this one. Say that you'll compare the system's output with the estimate. Then do that by phone or email, with the design and the contract in front of you."
   - q: "What if the delay was the utility's fault?"
-    a: "You can say the project is waiting for the utility's permission, because that helps readers understand the process. Begin with how it feels for the customer, though, and add what you're doing in the meantime. A weekly update email costs you a minute and takes away most of the frustration."
+    a: "You can say the project is waiting for the utility's permission, because that helps readers understand the process. First acknowledge the customer's frustration, then add what you're doing in the meantime. A weekly update email takes a minute to send and prevents most of the frustration."
   - q: "Can I ask a customer to remove a negative solar review?"
-    a: "You can fix the problem and mention that they're free to update their review if they wish. Offering money or a discount for a change goes against Google's rules, and a groundless legal threat over a review can break a federal rule. If a post is spam or about another company, report it to Google."
+    a: "You can fix the problem and mention that they're free to update their review if they wish. Offering money or a discount for a change goes against Google's rules, and an unfounded legal threat over a review can break a federal rule. If a post is spam or about another company, report it to Google."
   - q: "Can AI write replies to my solar reviews?"
-    a: "It can give you a solid first draft. With Morning Telos, you paste the review into the chat, Irene writes a reply for you to check, and you post it on Google or wherever it appeared. Bill, roof and contract complaints come to you. Plans are $49 or $149 a month after a 14-day free trial."
+    a: "Yes, AI can write a solid first draft. With Morning Telos, you paste the review into the chat, Irene writes a reply for you to check, and you post it on Google or wherever it appeared. Bill, roof, and contract complaints come to you. Plans are $49 or $149 a month after a 14-day free trial."
 sources:
   - title: "IRS: Residential Clean Energy Credit"
     url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit"
@@ -152,33 +152,33 @@ sources:
   - title: "Google Business Profile Help: tips to get more reviews"
     url: "https://support.google.com/business/answer/3474122"
 ---
-> **Short answer:** For a happy solar customer, mention something about their system. For an unhappy one, say you're sorry, make no promises about numbers and offer a call. For example: "I'm sorry, [Name]. That's not the bill you were hoping for. I'd like to go through it with you line by line. I'm at [Phone]."
+> **Short answer:** For a happy solar customer, mention something about their system. For an unhappy one, apologize, make no promises about numbers, and offer a call. For example: "I'm sorry, [Name]. That's not the bill you were hoping for. I'd like to go through it with you line by line. I'm at [Phone]."
 
-Solar reviews can arrive at any point over 20 years. A homeowner might love the crew in June, get annoyed with the utility in July and wonder about a bill the following February. Each of those can become a review, and only one of them is about the thing you did with your own hands.
+Review responses for solar installers often have to cover issues outside your control, such as permits, utility approval, financing, and electric bills. A solar system can last over 20 years, so reviews can arrive months or years after the install.
 
-That makes replies trickier than in most trades. You're often answering for a permit office, a lender or a power company, in public, with a stranger reading along who is about to spend a good deal of money.
+Public replies need care. Future customers read them before making a large purchase, and a number or explanation you haven't checked can look like a promise.
 
-You'll find 34 replies below to make it easier. They were written for installers, office managers and service teams, and they cover smooth installs, batteries, long waits, high bills, leaks, sales promises and a few unusual situations. The harder ones are worded so they don't admit or promise something you haven't checked yet.
+This guide includes 34 replies for installers, office managers, and service teams. They cover smooth installs, batteries, long waits, high bills, leaks, sales promises, and unusual situations. The replies to complaints are worded so they don't admit or promise something you haven't checked yet.
 
-## What to Keep in Mind Before You Reply
+## How to Respond to Solar Reviews
 
-- **Say what the homeowner is feeling first.** Paying a loan on panels that aren't switched on is maddening. One sentence about that goes further than three about the process.
-- **Leave out kilowatts and dollars.** A number in a review reply can look like a guarantee to the next reader.
-- **Explain waiting in plain words.** "The utility has to give permission" is clear. "We're pending PTO" isn't, unless you work in solar.
-- **Own the handoff.** Even if the fault lies with a lender or a maker, you're the one they know. "I'll join you on the call" is a generous thing to offer.
-- **Put a person on it.** Solar customers deal with a lot of departments. A single name and number feels like a rescue.
+- **Acknowledge the homeowner's frustration first.** Paying a loan on panels that aren't switched on is frustrating. One sentence about that helps more than three about the process.
+- **Leave out kilowatts and dollar amounts.** A number in a review reply can look like a guarantee to the next reader.
+- **Explain delays in plain words.** "The utility has to give permission" is clear. Most homeowners won't understand "We're pending PTO."
+- **Stay involved when another company is responsible.** Even if the fault lies with a lender or a manufacturer, the customer knows you. Offer to join the call with them.
+- **Name a contact person.** Solar customers deal with many departments, so give them one name and one phone number.
 
 ## 34 Review Response Templates for Solar Installers
 
-Fill in the brackets and read each one against the customer's file before you post it. For anything about a leak, a contract or a dispute, it's worth calling first.
+Fill in the brackets and check each reply against the customer's file before you post it. For a leak, a contract issue, or a dispute, call the customer first.
 
 ### Smooth Installs
 
 [[TPL smooth]]
 
-### Batteries, Cars and Bigger Projects
+### Batteries, Cars, and Bigger Projects
 
-These customers often know their system very well. They'll enjoy a reply that shows you do too.
+These customers often know their system very well, so include a specific detail about it.
 
 [[TPL extras]]
 
@@ -188,19 +188,19 @@ These customers often know their system very well. They'll enjoy a reply that sh
 
 ### Long Waits and Mixed Feelings
 
-Most three-star solar reviews are about time. The panels can go up in a couple of days, and then everyone waits on paperwork.
+Most three-star solar reviews are about time. The panels can go up in a couple of days, but permits and utility approval take longer.
 
 [[TPL waiting]]
 
 [[PROMO]]
 
-### Bills, Loans and the Tax Credit
+### Bills, Loans, and the Tax Credit
 
-Keep these short and gentle. The real answer belongs in a phone call with the paperwork open.
+Keep these replies short and polite. Discuss the details by phone, with the paperwork in front of you.
 
 [[TPL money]]
 
-### Leaks, Outages and Broken Parts
+### Leaks, Outages, and Broken Parts
 
 [[TPL technical]]
 
@@ -214,49 +214,49 @@ Keep these short and gentle. The real answer belongs in a phone call with the pa
 
 [[MANUAL]]
 
-## Whose Problem Is It? A Table for Your Team
+## Who Handles Each Type of Solar Complaint
 
-Homeowners see one company, and it's yours. Inside your office, it helps to know quickly who holds the answer, so your reply can say something true about what happens next.
+Homeowners contact you about every problem, even when another company is responsible. This table helps your team find out quickly who can answer, so your reply describes the next step accurately.
 
 | The complaint | Who often holds the answer | What you can offer today | A term to explain |
 |---|---|---|---|
 | Panels are up but switched off | The utility | A weekly update, by name | PTO: the utility's permission to operate |
 | Bill is higher than expected | You, with the utility's bill | A call to read it together | Net metering: credit for the power they send back |
 | Big bill once a year | The utility's billing plan | Show them where it comes from | True-up: a yearly settling of credits and charges |
-| Panels work, app is blank | Their home internet, or the inverter's maker | A five-minute phone check | Inverter: the box that turns panel power into house power |
+| Panels work, app is blank | Their home internet, or the inverter's manufacturer | A five-minute phone check | Inverter: the box that turns panel power into house power |
 | Payment went up | The finance company | A three-way call | Escalator: a yearly rise written into some leases |
-| Water in the attic | You, until proven otherwise | A visit within days | Flashing: the metal that seals each mount |
+| Water in the attic | You, unless another cause is found | A visit within days | Flashing: the metal that seals each mount |
 
-A copy of this by the phone will help a new hire sound like they've been with you for years.
+Keep a copy near the phone so new employees can answer these questions correctly.
 
-## Reviews About the Tax Credit
+## How to Respond to Reviews About the Tax Credit
 
-You may see more of these than you'd like. The federal credit for home solar [isn't available for systems placed in service after December 31, 2025](https://www.irs.gov/credits-deductions/residential-clean-energy-credit). Some homeowners signed or paid before that date and had the work finished after it, and others heard about "30% back" from an old ad.
+Some reviews may mention the federal tax credit. The federal credit for home solar [isn't available for systems placed in service after December 31, 2025](https://www.irs.gov/credits-deductions/residential-clean-energy-credit). Some homeowners signed or paid before that date and had the work finished after it, and others saw "30% back" in an old ad.
 
-If one of them writes a review, check what your proposal said and the date it was sent before you reply. Say you're sorry, because it's a real loss for them. Then suggest a tax professional for the question of what they can claim, since that isn't yours to answer. It's also a good week to look through your old web pages, brochures and saved emails for any mention of the credit, so it doesn't happen to the next family.
+Before you reply, check what your proposal said and the date it was sent. Apologize, because the customer has lost money they expected. Then suggest a tax professional for questions about what they can claim, since you can't answer that for them. Check your old web pages, brochures, and saved emails for any mention of the credit, and remove it.
 
-## When a Dispute Gets Heated
+## How to Handle Disputes in Reviews
 
-Contract fights sometimes spill into reviews, and it's natural to want to defend your company. Two rules are helpful to know. The FTC treats it as a violation to use [an unfounded legal threat or a knowingly false public accusation](https://www.law.cornell.edu/cfr/text/16/465.7) to get a review taken down. And Google [doesn't allow discounts or free work in exchange for changing one](https://support.google.com/business/answer/3474122).
+Contract disputes sometimes lead to negative reviews, and two rules apply to how you respond. The FTC treats it as a violation to use [an unfounded legal threat or a knowingly false public accusation](https://www.law.cornell.edu/cfr/text/16/465.7) to get a review taken down. Google [doesn't allow discounts or free work in exchange for changing one](https://support.google.com/business/answer/3474122).
 
-So for a customer who has mentioned a lawyer, one calm sentence is plenty: "We want to put this right, [Name], and I've emailed you to set up a time to talk." Let your own attorney read anything longer.
+If a customer has mentioned a lawyer, post one short sentence: "We want to put this right, [Name], and I've emailed you to set up a time to talk." Ask your own attorney to review anything longer.
 
-## People Are Asking AI About You Too
+## How AI Tools Describe Your Solar Company
 
-Homeowners look up a solar company several times before they sign, and more of them now ask a chatbot something like "Is [your company] any good?" It's worth knowing what they're told. [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-solar-installers), from the team behind Morning Telos, shows you how ChatGPT, Gemini, Perplexity and others describe your company, and which web pages they lean on when they do. If one of those pages is an old complaint without a reply, you'll know where to begin. There's a 7-day free trial, and [plans start at $29 a month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-solar-installers).
+Homeowners research a solar company several times before they sign, and more of them now ask a chatbot questions like "Is [your company] any good?" [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-solar-installers), from the team behind Morning Telos, shows you how ChatGPT, Gemini, Perplexity, and others describe your company, and which web pages they use as sources. If one of those pages is an old complaint without a reply, answer it first. There's a 7-day free trial, and [plans start at $29 a month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-solar-installers).
 
 ![Arrowsterr homepage](/img/blog/shots/arrowsterr.webp)
 
-Morning Telos brings a slice of that into your weekly routine. Theseus, the SEO teammate, checks your rankings and AI mentions and suggests what to write next, while Irene works on the replies themselves.
+Morning Telos also covers part of this work. Theseus, its AI SEO specialist, checks your rankings and AI mentions and suggests topics to write about, while Irene drafts the review replies.
 
-![Theseus's page in Morning Telos with search rankings, AI mentions and a content plan to review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
+![Theseus's page in Morning Telos with search rankings, AI mentions, and a content plan to review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-If you'd like a tool to gather reviews from every site in one place, we compared the [best review management tools for solar installers](/blog/best-review-management-for-solar-installers/). For complaints that arrive by email, our [complaint response templates](/blog/complaint-response-templates/) have longer versions to work from.
+To collect reviews from every site in one place, compare the [best review management tools for solar installers](/blog/best-review-management-for-solar-installers/). For complaints that arrive by email, use the longer [complaint response templates](/blog/complaint-response-templates/).
 
 [[OFFER]]
 
-## Call First, Then Type
+## Next Steps
 
-If you've got an unhappy review waiting right now, try calling that homeowner before you write a word. You'll learn more in ten minutes than the review can tell you, and your public reply can then say something real, like "It was good to speak with you today."
+If you have an unhappy review waiting, call that homeowner before you reply. A ten-minute call will tell you more than the review does, and your public reply can then mention it: "It was good to speak with you today."
 
-For the rest, Morning Telos can help you keep pace. You can [start a 14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-solar-installers) without a card, or look at what the team does for [home service companies](/solutions/home-services/) first. Wishing you clear skies and quick permits.
+Morning Telos can help you keep up with the rest. Irene drafts review replies and answers homeowner emails. [Start a 14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-solar-installers) without a card, or see how it works for [home service companies](/solutions/home-services/).

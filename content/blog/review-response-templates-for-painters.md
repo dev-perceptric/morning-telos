@@ -1,19 +1,19 @@
 ---
 title: "30+ Review Response Templates for Painters (Copy & Paste)"
-description: "Copy-and-paste review replies for painters: interiors, exteriors, cabinets, color choices, crew praise, touch-ups, drips, peeling paint and no-show complaints."
+description: "Review response templates for painters to copy and paste: interiors, exteriors, cabinets, color choices, crew praise, touch-ups, peeling paint, and no-shows."
 category: templates
 date: 2027-03-23
 image: /img/blog/review-response-templates-for-painters.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, theseus, leo]
 manual:
-  title: "Brushes cleaned, reviews still waiting?"
-  text: "Copy a new review into the chat and Irene drafts a thank-you that mentions the room, the color or the crew. Unhappy ones come to you with a summary."
+  title: "Get painting review replies drafted for you"
+  text: "Copy a new review into the chat and Irene drafts a thank-you that mentions the room, the color, or the crew. Unhappy reviews come to you with a summary."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Keep your painting reviews warm and answered"
+  title: "Reply to reviews and follow up on quotes"
   text: "Irene drafts replies in your voice, Leo turns a great review and an after photo into a post, and Midas follows up on the quotes those reviews bring in."
   points:
     - "Reply drafts in minutes"
@@ -21,7 +21,7 @@ offer:
     - "Open quotes followed up by email"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If replies always slide to Sunday night, [Irene](/ai-employees/ai-customer-support/) can lighten the load. She's the support teammate at Morning Telos, and she'll have a draft ready for each kind review by the time you've washed out your rollers."
+promo: "Need help keeping up with review replies? [Irene](/ai-employees/ai-customer-support/), the AI customer support employee at Morning Telos, drafts a reply to each review in your voice."
 templates:
   interior:
     - title: "Living room or bedroom repaint"
@@ -135,128 +135,128 @@ templates:
         Thank you, [Name]. You didn't have to come back and update this, and I'm grateful you did. I'm glad the [touch-up / second coat] sorted it out. If anything else catches your eye, my number hasn't changed.
 faqs:
   - q: "How do I respond to a review about peeling paint?"
-    a: "Say you're sorry, tell them you'd like to see it in person and give your direct number. Leave the cause open until you've looked, because moisture, old coatings and poor prep can all look alike in a photo. Once it's fixed, edit your reply with a short line about how it was settled."
+    a: "Apologize, tell them you'd like to see it in person, and give your direct number. Don't state a cause until you've looked, because moisture, old coatings, and poor prep can all look alike in a photo. Once it's fixed, edit your reply with a short line about how it was settled."
   - q: "What do I say when a customer hates the color they picked?"
-    a: "Be kind about it, even if they signed off on the shade. Mention that light changes how a color looks, and offer to talk through options by phone. Then add a step to your process, like brushing a sample on two walls and getting a written OK, so it's less likely next time."
+    a: "Be polite and understanding, even if they signed off on the shade. Mention that light changes how a color looks, and offer to discuss options by phone. Then add a step to your process, like brushing a sample on two walls and getting a written OK, so it's less likely next time."
   - q: "How long should a painter's review reply be?"
-    a: "Two to four sentences is plenty for praise, and a complaint rarely needs more than five. Google's own advice is to keep replies short, honest and conversational. Say one thing about the job, one thing about the person, and stop there."
+    a: "Two to four sentences is enough for praise, and a complaint rarely needs more than five. Google's own advice is to keep replies short, honest, and conversational. Mention one detail about the job and one about the person."
   - q: "Should I mention a discount or another service in my reply?"
-    a: "It's better to leave offers out. The person reading has already hired you, and a sales line can make a thank-you feel less sincere. If you'd like the next job, send a personal email a few weeks later asking how the paint is holding up."
+    a: "It's better to leave offers out. The reviewer has already hired you, and a sales line can make a thank-you feel less sincere. If you'd like more work from them, send a personal email a few weeks later asking how the paint is holding up."
   - q: "Can AI help painters answer reviews?"
-    a: "Yes. Irene in Morning Telos can turn a review into a reply draft in your own tone, and she passes complaints to you with a short summary. You post it on Google, Yelp or Facebook yourself, because the team doesn't post to review sites."
+    a: "Yes. Irene in Morning Telos can turn a review into a reply draft in your own tone, and she passes complaints to you with a short summary. You post the reply on Google, Yelp, or Facebook yourself, because Morning Telos doesn't post to review sites."
 sources:
   - title: "Google Business Profile Help: tips to write better review replies"
     url: "https://support.google.com/business/answer/3474122"
   - title: "EPA: Lead Renovation, Repair and Painting Program"
     url: "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"
 ---
-> **Short answer:** A good reply to a painting review mentions the room, the color or the painter, and offers a visit if something isn't right. For example: "Thank you, [Name], and thanks for pointing out those spots by the window. They're easy to miss until the sun hits them. I'd like to send [Staff name] back this week."
+> **Short answer:** A good reply to a painting review mentions the room, the color, or the painter, and offers a visit if something isn't right. For example: "Thank you, [Name], and thanks for pointing out those spots by the window. They're easy to miss until the sun hits them. I'd like to send [Staff name] back this week."
 
-Picture someone with three painting quotes on the kitchen table. The prices are close, the brochures look the same, and so they open Google and read. What they're really trying to find out is what it's like to have you in the house for four days, and what you do when they spot a drip on day five.
+Review responses help painters win work, because homeowners often read reviews when they're choosing between similar quotes. They want to know what it's like to have your crew in the house for several days, and how you handle a problem after the job is done. Your replies answer both questions.
 
-Your replies answer both. This page has 34 of them for painting companies, from a quick thank-you for a nursery to a calm answer about paint on the hardwood. Each one is short enough to finish while the kettle boils.
+This guide includes 34 review response templates for painting companies, from a quick thank-you for a nursery to a calm answer about paint on a hardwood floor. Each one is short enough to edit and post in a few minutes.
 
-You'll also find a table of small details that make a reply sound like you, and a plan for the first two days after a complaint. That second part is where a lot of three-star reviews get turned around.
+You'll also find a table of details that make a reply more personal, and a plan for the first two days after a complaint.
 
-## What Makes a Painter's Reply Sound Real?
+## What Makes a Good Painter Review Response?
 
-- **A detail only you would know.** The tall stairwell, the three layers of wallpaper, the coffee. It takes five seconds to add and it can't be copied from anyone else.
-- **Credit to the person with the brush.** Homeowners get to know your painters during the job, so they like seeing them thanked.
-- **Care tips in small doses.** One line on curing time or a spring rinse is useful to everyone who reads it.
-- **Ownership without excuses.** "We slipped up" is disarming. A paragraph about the humidity usually has the opposite effect.
-- **An invitation to look together.** Most paint complaints can only be judged in person, in daylight, so offer to go.
+- **A specific detail about the job.** Mention the tall stairwell or the three layers of wallpaper. It takes a few seconds to add, and it shows the reply was written for that customer.
+- **Credit to the painter.** Homeowners get to know your painters during the job, so they like seeing them thanked.
+- **A short care tip.** One line on curing time or a spring rinse is useful to everyone who reads it.
+- **Ownership without excuses.** Say "We slipped up" when you did. A long explanation about the humidity usually makes a complaint worse.
+- **An offer to visit.** Most paint complaints can only be judged in person, in daylight, so offer to go.
 
 ## 34 Review Response Templates for Painters
 
-Read each one against the review first. If the customer mentioned something by name, use their word for it.
+Compare each template with the review before you post it. If the customer mentioned something by name, use their word for it.
 
 ### Interior Jobs
 
 [[TPL interior]]
 
-### Exteriors, Doors and Decks
+### Exteriors, Doors, and Decks
 
-People look at an exterior every time they pull into the driveway. A care tip fits nicely here, since the weather will test the work.
+Homeowners see their exterior paint every day. Include a care tip in these replies, since the weather will test the work.
 
 [[TPL exterior]]
 
 ### Color Choices
 
-Choosing a color makes many customers nervous. When it works out, let them have the credit.
+Choosing a color makes many customers nervous. When it works out, give them the credit.
 
 [[TPL color]]
 
-### Neat, On Time and Good Company
+### Neat, On-Time, and Friendly Crews
 
-Reviews like these can win a job as surely as a good photo, because they speak to the worry about having strangers in the house.
+Reviews like these can help win a job as much as a good photo, because many homeowners worry about having strangers in the house.
 
 [[TPL crew]]
 
-### Offices, Rentals and Listings
+### Offices, Rentals, and Listings
 
 [[TPL business]]
 
 [[PROMO]]
 
-### Almost Perfect
+### 4-Star Reviews and Small Fixes
 
-There's usually a small fix hiding in a four-star review. Offer it plainly, and you may well earn a call back.
+A four-star review often points to a small fix. Offer it directly, and the customer may hire you again.
 
 [[TPL lukewarm]]
 
-### Drips, Peeling, Color Regrets and Other Complaints
+### Drips, Peeling, Color Regrets, and Other Complaints
 
-Use these as a starting point and add what you know. Signing with your own name shows the owner has read it.
+Use these as a starting point and add the details you know. Sign with your own name to show that the owner has read the review.
 
 [[TPL complaints]]
 
-### Everything Else
+### Other Reviews
 
 [[TPL unusual]]
 
 [[MANUAL]]
 
-## Small Details to Drop Into a Reply
+## Details to Add to a Painting Review Reply
 
-When you're answering ten reviews in a row, they can start to sound alike. Keep this list handy and pick one detail that matches the job.
+Replies can start to sound alike when you answer many reviews at once. Choose one detail from this table that matches the job.
 
 | They mention | You could add |
 |---|---|
 | The finish looks smooth | How much sanding or priming went into it |
 | The color | Where in the room it looks best, or what it was before |
 | The crew was tidy | Who did the taping and the final sweep |
-| It was quick | What helped, like the furniture being moved |
+| It was quick | What helped, such as the furniture being moved |
 | Kids or pets | A name, if they used one in the review |
 | An old house | Something you liked about it, such as the trim or the tall windows |
 
-[Google suggests](https://support.google.com/business/answer/3474122) saving your energy for replies that share something useful, and steering clear of promotions. That's good news for busy painters: a handful of thoughtful replies does more than a wall of identical ones.
+[Google suggests](https://support.google.com/business/answer/3474122) replying when you have something useful to share, and avoiding promotions. A few thoughtful replies do more than many identical ones.
 
-## The First Two Days After a Complaint
+## How to Handle a Painting Complaint in Two Days
 
-**Within a few hours, call the crew.** Ask what happened and look at the photos from the last day. You want the full story before you write anything.
+**Within a few hours, call the crew.** Ask what happened and look at the photos from the last day. Get the full story before you write anything.
 
-**The same day, post a short public reply.** Pick one from the complaints group above, sign it and stop there. The details can wait for the phone.
+**The same day, post a short public reply.** Choose one from the complaints group above and sign it. Save the details for the phone call.
 
-**By the next day, get on the phone or knock on the door.** Bring the original quote, the color codes and a flashlight. Held flat against the wall, it shows roller marks and thin spots clearly.
+**By the next day, call or visit the customer.** Bring the original quote, the color codes, and a flashlight. Held flat against the wall, a flashlight shows roller marks and thin spots clearly.
 
-**Before you leave, agree on one date.** A promise like "Thursday at nine" calms people down far more than "soon."
+**Before you leave, agree on one date.** A specific time like "Thursday at nine" reassures people far more than "soon."
 
-One case needs extra care. If the complaint is about dust or scraping in a house built before 1978, check your records right away. The [EPA requires lead-safe certification](https://www.epa.gov/lead/lead-renovation-repair-and-painting-program) for paid work that disturbs paint in homes that old, so keep the public reply brief and talk through the rest directly with the homeowner.
+Complaints about older homes need extra care. If the complaint is about dust or scraping in a house built before 1978, check your records right away. The [EPA requires lead-safe certification](https://www.epa.gov/lead/lead-renovation-repair-and-painting-program) for paid work that disturbs paint in homes that old, so keep the public reply brief and discuss the rest directly with the homeowner.
 
-## Making Good Reviews Work Harder
+## How to Use Good Painting Reviews in Your Marketing
 
-A kind review can do more than sit on your profile. Leo, the social media teammate in Morning Telos, can pair it with an after photo and draft a post. The whole team also shares one list of contacts, so when someone leaves five stars, you can see it next to their job history and remember to say hello in the spring.
+You can also use good reviews in your social media and customer follow-up. Leo, the social media manager in Morning Telos, can pair a review with an after photo and draft a post. All the AI employees share one list of contacts, so when someone leaves five stars, you can see it next to their job history and remember to contact them in the spring.
 
 ![Contacts in Morning Telos, including a customer who left a 5-star review (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-People have also started asking ChatGPT and Google's AI which painter to call. If you're curious what they say about you, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-painters), from the team behind Morning Telos, shows whether AI answers name your company, who they name instead and which web pages they rely on. It has a 7-day free trial without a card, and plans [start at $29 a month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-painters).
+Some homeowners now ask ChatGPT and Google's AI which painter to call. [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-painters), from the team behind Morning Telos, shows whether AI answers name your company, who they name instead, and which web pages they rely on. It has a 7-day free trial without a card, and plans [start at $29 a month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-painters).
 
 ![Arrowsterr homepage](/img/blog/shots/arrowsterr.webp)
 
-If you'd like software that collects and tracks reviews for you, have a look at the [best review tools for painters](/blog/best-review-management-for-painters/). And when you're ready to ask more customers, these [review request templates](/blog/review-request-templates/) include texts and emails.
+If you want software that collects and tracks reviews for you, see the [best review tools for painters](/blog/best-review-management-for-painters/). To ask more customers for reviews, use these [review request templates](/blog/review-request-templates/), which include texts and emails.
 
 [[OFFER]]
 
-## Start With the Last Three Jobs
+## Start With Your Last Three Painting Jobs
 
-Look up the last three customers you painted for and check whether they've left a review. Answer the ones who have, and send a friendly note to the ones who haven't. That's a nice way to spend the time while a coat dries. If you'd like company on the admin side, Morning Telos has a [free 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-painters), and you can see how it supports [painters and other home service businesses](/solutions/home-services/).
+Check whether your last three customers have left a review. Reply to the ones who have, and send a short request to the ones who haven't. If you want help with replies and follow-up, Morning Telos has a [free 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-painters), and you can see how it supports [painters and other home service businesses](/solutions/home-services/).

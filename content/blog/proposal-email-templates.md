@@ -1,27 +1,27 @@
 ---
 title: "40+ Proposal Email Templates (Copy & Paste)"
-description: "Copy-and-paste proposal email templates for sending a proposal, answering an RFP, following up, changing the scope and closing the deal, with timing tips."
+description: "Copy-and-paste proposal email templates for sending a proposal, answering an RFP, following up, changing the scope, and closing the deal, with timing tips."
 category: templates
 date: 2027-01-10
 image: /img/blog/proposal-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cleo]
 manual:
-  title: "Proposal done, email still blank?"
-  text: "After hours on the document, the cover note is easy to put off until tomorrow. Tell Midas who it's for and what they care about, and he'll have a draft ready for you to check."
+  title: "Get Your Proposal Email Drafted"
+  text: "The cover email is easy to delay after hours of work on the proposal. Tell Midas who it's for and what they care about, and he drafts it for you."
   link_text: "Meet Midas, the AI sales rep"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Proposal emails, written and followed up"
-  text: "Midas drafts the email that carries your proposal, then plans the check-ins that come after it. You read each one first, and it leaves your inbox."
+  title: "Write and Follow Up Proposals With AI"
+  text: "Midas drafts the email that introduces your proposal, then plans the follow-ups. Everything is sent from your own inbox."
   points:
     - "Cover emails based on your own notes"
-    - "Check-ins drafted for every open proposal"
-    - "One list showing who still owes you an answer"
+    - "Follow-ups drafted for every open proposal"
+    - "One list of clients who haven't replied"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Have a few proposals out at once? [Midas](/ai-employees/ai-sales-rep/) in Morning Telos keeps track of who has gone silent and drafts the next email for each one."
+promo: "Do you have several open proposals? [Midas](/ai-employees/ai-sales-rep/) in Morning Telos tracks which clients haven't replied and drafts the next email for each one."
 templates:
   before:
     - title: "Ask for what you need to write it"
@@ -746,52 +746,52 @@ templates:
         [Business]
 faqs:
   - q: "How do you write a proposal email?"
-    a: "Name the project in the subject line, then say what the client gets, what it costs and when it'll be done. Keep it to one phone screen, because the details belong in the attached proposal. Close with one clear step, such as signing on the last page or picking a time to talk."
+    a: "Name the project in the subject line, then say what the client gets, what it costs, and when it'll be done. Keep it to one phone screen, because the details belong in the attached proposal. Close with one clear step, such as signing on the last page or picking a time to talk."
   - q: "What's a good subject line for a proposal email?"
-    a: "Use the word \"Proposal\" along with the project or company name, for example \"Proposal: spring cleanup for Oak Street Apartments.\" People often search for it days later or forward it to someone else, so a plain subject line works better than a clever one."
+    a: "A good subject line uses the word \"Proposal\" with the project or company name, for example \"Proposal: spring cleanup for Oak Street Apartments.\" People often search for it days later or forward it to someone else, so a descriptive subject line works better than a creative one."
   - q: "Should a proposal be attached or written in the email?"
-    a: "For a small job, writing the whole proposal in the email is often faster for everyone. Once you have several pages, options or legal terms, attach a PDF or share a link, and keep a short summary in the email so people can decide whether to open it now."
+    a: "It depends on the size of the job. For a small job, writing the whole proposal in the email is often faster for everyone. Once you have several pages, options, or legal terms, attach a PDF or share a link. Keep a short summary in the email so people can decide whether to open it now."
   - q: "How long should I wait before following up on a proposal?"
-    a: "Two business days is a good rule for a first check that it arrived. After that, leave three to five days between emails. If the client told you when they'd decide, wait until the day after that date, so they don't feel rushed."
+    a: "Wait two business days before you check that the proposal arrived. After that, leave three to five days between emails. If the client told you when they'd decide, wait until the day after that date, so they don't feel rushed."
   - q: "What's the difference between a proposal email and a quote email?"
-    a: "A quote email gives a price for work the customer has already described. A proposal email also explains the problem, your plan and why it suits them, so it fits larger or less defined projects. If you only need to send a price, our [quote email templates](/blog/quote-email-templates/) are a better match."
+    a: "A quote email gives a price for work the customer has already described. A proposal email also explains the problem, your plan, and why it suits them, so it fits larger or less defined projects. If you only need to send a price, our [quote email templates](/blog/quote-email-templates/) are a better match."
 ---
 
-> **Short answer:** A good proposal email tells the client what they'll get, what it costs, when it'll be finished and how to say yes, all on one phone screen. For example: "Hi [Name], here's our proposal for [Project]. You'll get [result] by [Date] for [Amount]. If it looks right, sign on the last page and we'll start on [Date]. If something's off, reply here and I'll fix it."
+> **Short answer:** A good proposal email tells the client what they'll get, what it costs, when it'll be finished, and how to say yes, all on one phone screen. For example: "Hi [Name], here's our proposal for [Project]. You'll get [result] by [Date] for [Amount]. If it looks right, sign on the last page and we'll start on [Date]. If something's off, reply here and I'll fix it."
 
-You've done the hard part. The plan is worked out, the price is right, and now the whole thing depends on a few lines in an email. Those lines matter because they're often the only part a busy client reads before deciding whether to open the file.
+A proposal email introduces your proposal and tells the client what they'll get, what it costs, and how to accept. It's often the only part a busy client reads before deciding whether to open the file, so the summary needs to be clear on its own.
 
-These 47 proposal email templates follow a deal from the first questions to the final answer. You'll find cover emails for finished proposals, short proposals that fit in the email itself, replies to RFPs (requests for proposals, where a company asks several businesses to bid) and kind ways to talk about money. There are also versions for property managers, offices and other common clients.
+This guide includes 47 proposal email templates that cover a deal from the first questions to the final answer. You'll find cover emails for finished proposals, short proposals written in the email itself, and messages about budgets and terms. There are also replies to RFPs (requests for proposals, where a company asks several businesses to bid), plus versions for property managers, offices, and other common clients.
 
 ## What Makes a Good Proposal Email?
 
-- **It leads with their goal.** Start with the problem the client described, in their words if you can. That way they know the proposal was written for them.
-- **The price is easy to find.** People look for it first anyway, so putting it in the email saves them a search and shows you're comfortable with it.
-- **It points to the right page.** A ten-page file feels lighter when you say, "Page 3 is the one to read first."
-- **It asks for one thing.** Signing, picking an option or booking a call are all fine. Choose one, since two requests in the same email usually means neither gets done.
-- **It has an end date.** Costs and calendars change. A date protects you, and it gives the client a fair reason to decide.
+- **It starts with the client's goal.** Open with the problem the client described, in their words if you can. This shows the proposal was written for them.
+- **The price is easy to find.** Most people look for it first, so putting it in the email saves them a search and shows you're confident in it.
+- **It points to the right page.** A ten-page file is easier to review when you say, "Page 3 is the one to read first."
+- **It asks for one thing.** Ask the client to sign, choose an option, or book a call. Two requests in the same email often mean neither gets done.
+- **It has an end date.** Costs and schedules change. A date protects you and gives the client a fair reason to decide.
 
-## Write It for the Person Who Wasn't on the Call
+## Write for Every Decision Maker
 
-Your contact may love the idea and still need a yes from an owner, a spouse or a finance manager. That person never heard your friendly explanation. All they have is the email, forwarded with "thoughts?" at the top.
+Write your proposal email so that someone who wasn't on the call can understand it. Your contact may need approval from an owner, a spouse, or a finance manager. That person often sees only the forwarded email.
 
-So it helps to read your draft as if you were them. Could someone who's never met you tell what's being bought, for how much and why now? This small table can help you decide what goes where.
+Before you send it, check that a new reader could tell what's being bought, for how much, and why now. This table shows what to put in the email and what to leave for the proposal.
 
 | Keep in the email | Leave for the proposal itself |
 |---|---|
 | The goal, in one sentence | Background and what you found |
 | Total price, or the price of each option | Line items and payment schedule |
 | Start and finish dates | The week-by-week plan |
-| The one page worth reading first | Terms, insurance and references |
+| The most important page to read | Terms, insurance, and references |
 | How to say yes | Signature page |
 
 ## 47 Proposal Email Templates
 
-Swap anything in [brackets] for your own details, and read the result out loud once before you send it. If a line doesn't sound like you, change it.
+Replace anything in [brackets] with your own details, and read the email aloud before you send it. Change any line that doesn't sound like you.
 
 ### Before You Write the Proposal
 
-A short email now can save a full rewrite later, especially if the budget or the scope is still fuzzy.
+A short email at this stage can prevent a full rewrite later, especially if the budget or the scope is still unclear.
 
 [[TPL before]]
 
@@ -801,15 +801,15 @@ A short email now can save a full rewrite later, especially if the budget or the
 
 ### Proposals That Fit in the Email
 
-For smaller jobs, a client may prefer to read five lines and reply "yes." These work well when there's one decision maker and no legal review.
+For smaller jobs, a client may prefer to read five lines and reply "yes." These templates work well when there's one decision maker and no legal review.
 
 [[TPL inbody]]
 
-If you're also juggling the notes from every sales call, [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=proposal-email-templates), from the team behind Morning Telos, may be worth a look. It's a CRM for B2B sales teams that takes notes during the call and drafts the follow-up email afterward, so what the client said is in front of you when you write.
+If you also need to track notes from sales calls, consider [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=proposal-email-templates), from the team behind Morning Telos. It's a CRM for B2B sales teams that takes notes during the call and drafts the follow-up email afterward, so you have the client's comments available when you write.
 
 ### Proposals Nobody Asked For
 
-Here you're suggesting something new, so keep the ask small and make it easy to say no.
+These emails suggest work the client hasn't asked for, so keep the request small and make it easy to decline.
 
 [[TPL ownidea]]
 
@@ -817,17 +817,17 @@ Here you're suggesting something new, so keep the ask small and make it easy to 
 
 ### Replies to an RFP
 
-Formal bids often have strict rules. It's safest to follow the instructions in the request exactly, even where they differ from the wording below.
+Formal bids often have strict rules. Follow the instructions in the request exactly, even where they differ from the wording below.
 
 [[TPL rfp]]
 
 ### While You Wait for an Answer
 
-Silence usually means the client is busy. Each of these gives them a reason to write back. For written price quotes on smaller jobs, our [quote follow-up templates](/blog/quote-follow-up-templates/) go into more detail.
+No reply usually means the client is busy. Each of these templates gives them a reason to write back. For price quotes on smaller jobs, see our [quote follow-up templates](/blog/quote-follow-up-templates/).
 
 [[TPL waiting]]
 
-### Changes, Budgets and Terms
+### Changes, Budgets, and Terms
 
 [[TPL changes]]
 
@@ -839,23 +839,23 @@ Silence usually means the client is busy. Each of these gives them a reason to w
 
 [[TPL trade]]
 
-## How Midas Can Help With Proposal Emails
+## How Midas Helps With Proposal Emails
 
-Midas is the sales rep on the Morning Telos team. You still write the proposal, since you know the job and the price. What he takes on is the email around it. Tell him in chat, "Write a note to Dana for the kitchen proposal, and mention she wants it done before June," and he drafts it in your voice.
+Midas is the AI sales rep in Morning Telos. You write the proposal, and he drafts the emails around it. For example, tell him in chat, "Write a note to Dana for the kitchen proposal, and mention she wants it done before June," and he drafts it in your voice.
 
-The draft sits in your approvals list until you've read it. You can approve it, change a line first or skip it.
+Drafts are collected in one list, where you can edit, send, or skip each one.
 
 ![Morning Telos approvals screen with a sales follow-up drafted by Midas, waiting for the owner's OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Later, the Contacts page shows where each deal stands, which helps when five proposals are out and you can't remember who asked about payment terms.
+The Contacts page shows where each deal stands, which helps when you have five open proposals with different questions and payment terms.
 
 ![Morning Telos Contacts page showing each customer's stage and history (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
 [[MANUAL]]
 
-## How Long to Wait at Each Stage
+## When to Send and Follow Up on a Proposal
 
-Treat these as starting points. If the client gave you a decision date, their date wins.
+Use these times as a starting point. If the client gave you a decision date, follow that date instead.
 
 | Stage | When to write | What to send |
 |---|---|---|
@@ -863,21 +863,21 @@ Treat these as starting points. If the client gave you a decision date, their da
 | Proposal ready | By the date you promised, in the morning if you can | Cover email with price and dates |
 | No reply yet | 2 business days later | A check that it arrived |
 | Still no reply | 3 to 5 days after that | An offer to walk through it |
-| Price about to expire | A week before the date | A heads-up, with room for more time |
+| Price about to expire | A week before the date | A reminder, with the option of more time |
 | Three or four emails with no answer | About a month in | The last note |
 
-## A Few Slips That Are Easy to Make
+## Common Proposal Email Mistakes
 
-- **Sending the file with "see attached."** It's tempting when you're tired, but the client then has to work out what matters. Two lines of summary fix that.
-- **Apologizing for the price.** Phrases like "I know it's a lot" plant a worry that may not have been there. State the number and what it covers.
-- **Dropping your rate at the first pushback.** Try trimming the scope instead, so the client can see what the money pays for.
-- **Forgetting the file name.** "Proposal_final_v3.pdf" gets lost in a downloads folder. Your business name and the project make it easy to find again.
-- **Promising a date you haven't checked.** Look at your calendar before you type a start date, because clients tend to remember it.
+- **Sending the file with only "see attached."** The client then has to work out what matters. Add a two-line summary.
+- **Apologizing for the price.** Phrases like "I know it's a lot" can raise a concern the client didn't have. State the number and what it covers.
+- **Lowering your rate at the first objection.** Offer a smaller scope instead, so the client can see what the money pays for.
+- **Using an unclear file name.** "Proposal_final_v3.pdf" is hard to find in a downloads folder. Use your business name and the project.
+- **Promising a date you haven't checked.** Check your calendar before you type a start date, because clients tend to remember it.
 
 [[OFFER]]
 
-## Send the One You've Been Sitting On
+## Send Your Next Proposal
 
-If there's a finished proposal on your desktop right now, pick the standard cover email, fill in the four lines and send it before you start anything else. It'll take you a few minutes, and the client may be waiting for it.
+If you have a finished proposal that hasn't gone out, start with the standard cover email. Fill in the four details, attach the file, and send it. It only takes a few minutes.
 
-When you'd like help with the emails that come next, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=proposal-email-templates) without a card. Agencies and studios that live on proposals can see how the team works for them on our [agencies page](/solutions/agencies/). Good luck with this one. We hope it's a yes.
+Morning Telos can then help with the follow-up. Midas drafts each check-in and tracks which clients haven't replied. You can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=proposal-email-templates) without a card. Agencies and studios that send proposals regularly can see how the team works on our [agencies page](/solutions/agencies/).

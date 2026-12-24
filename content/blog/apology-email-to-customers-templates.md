@@ -1,27 +1,27 @@
 ---
 title: "45+ Apology Email to Customers Templates (Copy & Paste)"
-description: "Apology emails to customers for wrong links, outages, late work, rude moments and billing errors, with phrases to avoid and what to do before serious ones."
+description: "48 apology email to customers templates for wrong links, outages, late work, rude service, and billing errors, with phrases to avoid and when to get advice."
 category: templates
 date: 2027-05-02
 image: /img/blog/apology-email-to-customers-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
-  title: "Hard to write when you're upset too?"
-  text: "The day something goes wrong is a bad day to find the right words. Tell Irene or Cyrus what happened, in whatever order it comes out, and you'll get back a calm draft to check."
+  title: "Draft an apology email in minutes"
+  text: "Finding the right words is harder when you're upset about a mistake. Tell Irene or Cyrus what happened, and you'll get a calm draft to check."
   link_text: "See what Cyrus can draft"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "A calm first draft on a bad day"
-  text: "Irene brings upset customers straight to you and drafts a reply. Cyrus drafts the note to your whole list."
+  title: "Clear apology drafts when something goes wrong"
+  text: "Irene passes upset customers straight to you and drafts a reply. Cyrus drafts the email to your whole list."
   points:
     - "Upset emails flagged for you"
-    - "Drafts that own the mistake"
+    - "Drafts that take responsibility for the mistake"
     - "A test copy before a big send"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "When a mistake reaches your whole list, [Cyrus](/ai-employees/ai-email-marketing/) in Morning Telos can draft the correction and send you a test copy first. You'll see it exactly as your customers will, which is a comfort after a slip."
+promo: "When a mistake reaches your whole list, [Cyrus](/ai-employees/ai-email-marketing/) in Morning Telos can draft the correction and send you a test copy first, so you can check it exactly as your customers will see it."
 templates:
   slips:
     - title: "The link was wrong"
@@ -646,53 +646,53 @@ templates:
         [Your name]
 faqs:
   - q: "How do you apologize to a customer in an email?"
-    a: "Say what went wrong in plain words, say you're sorry, and tell them what you've done about it. Then give one next step and your name. Keep it short, and send it before they have to write to you if you can."
+    a: "To apologize to a customer by email, say what went wrong in plain words, say you're sorry, and explain what you've done about it. Then give one next step and your name. Keep it short, and send it before the customer contacts you if you can."
   - q: "What should you not say in an apology email?"
-    a: "Leave out \"if,\" as in \"sorry if you were upset,\" because it suggests they might be imagining it. \"But\" tends to cancel the sorry that came before it. Long explanations about how busy you were can wait until someone asks."
+    a: "Avoid \"if\" in an apology email, as in \"sorry if you were upset,\" because it suggests the customer might be imagining the problem. Avoid \"but\" too, since it tends to cancel the apology before it. Leave out long explanations about how busy you were unless someone asks."
   - q: "Should I offer a refund or discount when I apologize?"
-    a: "Fix the problem first, since that's what most people want. If it cost them money or a good part of their day, add something that matches, such as a refund of what went wrong. For a broken link or a typo, a quick correction is enough."
+    a: "Fix the problem first, since that's what most people want. If it cost them money or a large part of their day, add something that matches, such as a refund of what went wrong. For a broken link or a typo, a quick correction is enough."
   - q: "Should I send an apology to every customer or only those affected?"
-    a: "Write only to the people it touched, as closely as you can work out. A mass apology alarms customers who hadn't noticed anything. If you can't tell who was affected, or safety is involved, tell everyone."
+    a: "Send an apology only to the customers who were affected, as closely as you can identify them. A mass apology can worry customers who hadn't noticed anything. If you can't tell who was affected, or safety is involved, tell everyone."
   - q: "Can an AI write an apology email for me?"
-    a: "It can give you a calm first draft, which helps when you're upset. In Morning Telos, Irene drafts the reply. Always check the facts yourself and add a detail only you would know, because people can tell when an apology is generic."
+    a: "Yes, AI can write a first draft of an apology email, which helps when you're upset. In Morning Telos, Irene drafts the reply. Always check the facts yourself and add a detail only you would know, because people can tell when an apology is generic."
 ---
-> **Short answer:** A good apology email to a customer says what went wrong, says sorry without an excuse and explains what you've done to fix it. For example: "Hi Lena, we were due at 9 and didn't get to you until 11, and nobody called. I'm sorry. I've taken $40 off the bill, and from now on we ring before the slot starts."
+> **Short answer:** A good apology email to a customer says what went wrong, says sorry without an excuse, and explains what you've done to fix it. For example: "Hi Lena, we were due at 9 and didn't get to you until 11, and nobody called. I'm sorry. I've taken $40 off the bill, and from now on we ring before the slot starts."
 
-If you're reading this with a knot in your stomach, take a breath. Something has gone wrong with a customer, and you'd like to put it right. That already puts you ahead of many of the companies they deal with.
+An apology email to a customer should say what went wrong, take responsibility, and explain how you've fixed it. That's difficult to write when you're upset or short of time, and a vague apology can make the problem worse.
 
-Most people don't expect a business to be perfect. They do notice how it behaves afterward. A plain "that was our fault" can leave someone trusting you more than they did the week before, as long as something gets fixed as well.
+Most customers don't expect a business to be perfect, but they do notice how it responds to a mistake. A direct "that was our fault" can increase a customer's trust, as long as you also fix the problem.
 
-There are 48 apologies here, starting with small slips and going up to serious ones. If a customer has already written to you in anger, our [complaint response templates](/blog/complaint-response-templates/) are a better place to begin. These are mostly for the times when you're the one who writes first.
+This guide has 48 templates for businesses that need to apologize, from small slips to serious problems. Most are for situations where you contact the customer first. If a customer has already sent an angry message, start with our [complaint response templates](/blog/complaint-response-templates/). You'll also find phrases to avoid, advice on what to offer, and a list of situations where you should get advice before you write.
 
-## The Five Lines of a Good Apology
+## What to Include in an Apology Email
 
-Here's a short one, taken apart. You can build almost any of the others from the same five pieces.
+A good apology email has five parts. This short example shows what each one does:
 
 | Line | What it does |
 |---|---|
-| "We were booked for Tuesday at 2, and nobody came." | Names what happened, with no softening |
-| "You'd taken the afternoon off work for it." | Shows you know what it cost them |
-| "I'm sorry." | Stands on its own, with nothing attached |
-| "The booking never reached the crew, so every job now gets a text the night before." | Says why, and what's changed |
+| "We were booked for Tuesday at 2, and nobody came." | States what happened, without softening it |
+| "You'd taken the afternoon off work for it." | Shows you know how it affected them |
+| "I'm sorry." | Apologizes without adding an excuse |
+| "The booking never reached the crew, so every job now gets a text the night before." | Explains why it happened and what's changed |
 | "I can come myself tomorrow at 8 or Friday at 4. Which is better?" | Gives them an easy next step |
 
-The second line is the easiest one to leave out, and it's often the one people remember. It takes a moment of picturing their day.
+Many people leave out the second line, but customers often remember it because it shows you understand the effect on them.
 
-## Phrases That Make It Worse
+## Phrases to Avoid in an Apology Email
 
-These slip in when we're embarrassed, and nearly everybody has used one. It helps to look for them before you press send.
+These phrases are common in apology emails, and they can make a customer feel dismissed. Check for them before you send.
 
-| It's tempting to write | How it can sound | Try this |
+| Avoid | How it can sound | Use instead |
 |---|---|---|
-| "We're sorry if you were upset" | Maybe you're being touchy | "I'm sorry we let you down" |
-| "Mistakes were made" | Nobody's owning up | "I forgot to order the part" |
-| "We're sorry, but we've been very busy" | Other people came first | "I'm sorry. We took on too much that week" |
-| "We apologize for any inconvenience" | A sign on a broken elevator | "I know you had to drive back twice" |
-| "As per our policy" | We'll be hiding behind this now | "Here's what I can do" |
+| "We're sorry if you were upset" | The customer is overreacting | "I'm sorry we let you down" |
+| "Mistakes were made" | Nobody is taking responsibility | "I forgot to order the part" |
+| "We're sorry, but we've been very busy" | Other customers mattered more | "I'm sorry. We took on too much that week" |
+| "We apologize for any inconvenience" | A generic notice | "I know you had to drive back twice" |
+| "As per our policy" | The business is hiding behind its rules | "Here's what I can do" |
 
 ## 48 Apology Email Templates
 
-Find the one closest to what happened, then change at least one sentence so it could only be about this customer.
+Choose the template closest to what happened, then change at least one sentence so it applies only to this customer.
 
 ### Small slips in an email
 
@@ -706,7 +706,7 @@ Find the one closest to what happened, then change at least one sentence so it c
 
 [[TPL orders]]
 
-### Late, missed or poor work
+### Late, missed, or poor work
 
 [[TPL work]]
 
@@ -716,13 +716,13 @@ Find the one closest to what happened, then change at least one sentence so it c
 
 [[PROMO]]
 
-### Money mistakes
+### Billing and payment mistakes
 
 [[TPL money]]
 
 ### Serious problems
 
-Please read "When to Get Advice First," further down, before you use these four.
+Read "When to Get Advice First," further down, before you use these four.
 
 [[TPL serious]]
 
@@ -730,59 +730,59 @@ Please read "When to Get Advice First," further down, before you use these four.
 
 [[TPL clients]]
 
-### In the weeks afterward
+### Follow-ups in the weeks afterward
 
 [[TPL followup]]
 
-![The Morning Telos Approvals page, where a drafted email waits with Approve, Edit and Skip buttons (example data)](/img/blog/shots/morning-telos-approvals.webp)
+![The Morning Telos Approvals page, where a drafted email waits with Approve, Edit, and Skip buttons (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[MANUAL]]
 
-## How Much Is Enough?
+## What to Offer With an Apology
 
-An apology that's too small feels cold. One that's too big can be strange, like flowers for a typo. Try to match it to the trouble you caused.
+Match the apology to the trouble you caused. One that's too small can seem uncaring, and one that's too big can seem out of place, such as a refund for a typo.
 
 | What happened | How to say it | What to offer |
 |---|---|---|
-| A broken link, a typo | One short email | The right link |
+| A broken link or a typo | One short email | The right link |
 | An hour of their time wasted | A personal email, the same day | Something off the bill |
 | Money taken by mistake | Email at once | The money back, plus any fees it caused |
-| A day spoiled, or something damaged | Phone first, then email | Whatever it takes to make it good |
-| It keeps happening | The owner calls | A real change, with a date on it |
+| A day spoiled, or something damaged | Phone first, then email | Whatever it takes to put it right |
+| It keeps happening | The owner calls | A specific change, with a date |
 
-For anything in the bottom half of that table, try to speak to the person. An email is a good record of what you agreed, and your voice does the rest.
+For anything in the bottom half of that table, try to speak to the customer first. Then use the email as a record of what you agreed.
 
 ## When to Get Advice First
 
-Most apologies are safe to send right away. A few need a phone call before you write, so you don't make things harder for the customer or for yourself.
+Most apologies are safe to send right away. In these situations, get advice before you write, so you don't make things harder for the customer or for your business.
 
-- **Someone was hurt, or property was badly damaged.** Make sure they're all right, then call your insurer and ask how to put things in writing. You can still be kind on the phone in the meantime.
-- **Private information got out.** Many places have laws about who you have to tell and how soon. In California, for example, the notice has to be titled ["Notice of Data Breach," use five set headings and go out within 30 days](https://california.public.law/codes/civil_code_section_1798.82) of finding out. Our template uses those headings. Talk to a lawyer about the rules where your customers live.
-- **A product could be dangerous.** Tell people to stop using it straight away, and ask your national product safety agency what else it needs from you.
+- **Someone was hurt, or property was badly damaged.** Make sure they're all right, then call your insurer and ask how to put things in writing. You can still speak to the customer kindly by phone in the meantime.
+- **Private information was exposed.** Many places have laws about who you have to tell and how soon. In California, for example, the notice has to be titled ["Notice of Data Breach," use five set headings, and go out within 30 days](https://california.public.law/codes/civil_code_section_1798.82) of finding out. Our template uses those headings. Talk to a lawyer about the rules where your customers live.
+- **A product could be dangerous.** Tell people to stop using it immediately, and ask your national product safety agency what else it needs from you.
 - **You take orders and can't ship in time.** US rules say online sellers have to [offer a choice between waiting and a refund](https://www.law.cornell.edu/cfr/text/16/435.2). Our [shipping delay emails](/blog/shipping-delay-email-templates/) have the wording.
 
-## Say It Where They'll See It
+## Post the Apology on Social Media Too
 
-When your site is down or the shop's shut, plenty of people will never see your email. They'll go to your Facebook or Instagram page to find out what's going on, and they'll leave comments while they're there.
+Post an update on social media when your site is down or your shop is closed, because many customers won't see your email. They'll check your Facebook or Instagram page, and some will leave comments.
 
-So post a short version too, and stay around to answer. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=apology-email-to-customers-templates), from the team behind Morning Telos, lets you put one message on every network you use from a single calendar, and it gathers the comments in one inbox so you can answer them without hopping between apps. It's also a good moment to check what else is scheduled. A cheerful "Happy Friday!" going out in the middle of an outage can sting. Plans start at [$15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=apology-email-to-customers-templates), with a 14-day free trial.
+Keep the post short, and reply to the comments. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=apology-email-to-customers-templates), from the team behind Morning Telos, lets you publish one message to every network you use from a single calendar, and it collects the comments in one inbox. Check what else is scheduled too, since a cheerful post during an outage can look careless. Plans start at [$15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=apology-email-to-customers-templates), with a 14-day free trial.
 
 ![Capybaroar homepage, for posting to every network from one calendar](/img/blog/shots/capybaroar.webp)
 
-If you already use Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can draft the post while Cyrus drafts the email, so the two say the same thing.
+If you already use Morning Telos, [Leo](/ai-employees/ai-social-media-manager/) can draft the post while Cyrus drafts the email, so both give the same message.
 
-## Who Should Sign It
+## Who Should Sign an Apology Email
 
-Use the name of the person who can fix the problem. For a wrong link, that's whoever sent the email. For a crew that didn't show up, it's the manager. When a customer has been treated badly, or it's the third time, it should come from the owner.
+An apology email should come from the person who can fix the problem. For a wrong link, that's whoever sent the email. For a crew that didn't show up, it's the manager. When a customer has been treated badly, or it's the third time, it should come from the owner.
 
-Whoever it is, let the reply come back to them. An apology from "no-reply" undoes itself.
+Send it from an address that accepts replies. A "no-reply" address makes the apology seem insincere.
 
-It's kind to tell your team before you send it, too. If somebody on staff made the mistake, they'll feel better hearing the wording from you than finding it in the sent folder, and the email never needs to name them.
+Tell your team before you send it, too. If a staff member made the mistake, let them know what the email says. It doesn't need to name them.
 
 [[OFFER]]
 
-## Send the One You've Been Avoiding
+## Send Your First Apology Email
 
-There may be a customer who comes to mind as you read this. Write them two sentences, even if it's been a while. The relief on both sides is usually worth the awkward minute it takes.
+If you already owe a customer an apology, choose the closest template and send it today, even if some time has passed. Two sentences are enough.
 
-For the busy weeks, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=apology-email-to-customers-templates) and have upset emails brought to you with a draft beside them. Companies that handle deliveries can see more on the [logistics page](/solutions/logistics/). Be kind to yourself about it as well. Everyone who runs a business has a story like this one.
+If you'd like help with future ones, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=apology-email-to-customers-templates). Irene passes upset emails to you with a drafted reply, and Cyrus drafts corrections to your whole list. Companies that handle deliveries can see more on the [logistics page](/solutions/logistics/).

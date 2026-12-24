@@ -1,27 +1,27 @@
 ---
 title: "35+ Abandoned Cart Email Templates (Copy & Paste)"
-description: "Abandoned cart email templates matched to the reason people leave: shipping cost, sizing, a declined card or a distraction. Also for bookings and quote forms."
+description: "Copy 39 abandoned cart email templates sorted by the reason people leave, including shipping cost, sizing, and declined cards, plus bookings and quote forms."
 category: templates
 date: 2027-04-20
 image: /img/blog/abandoned-cart-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
-  title: "Still using the default cart email?"
-  text: "The one that came with your store says the same thing as everybody else's. Tell Cyrus what you sell and what shoppers tend to ask, and he'll draft a version that sounds like your shop for you to paste in."
+  title: "Replace your store's default cart email"
+  text: "The default cart email in your store software uses generic wording. Tell Cyrus what you sell and what shoppers tend to ask, and he drafts a version in your shop's voice for you to paste in."
   link_text: "See how Cyrus writes"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Cart emails in your shop's own voice"
-  text: "Cyrus drafts the reminder, the follow-up and the last note. Irene drafts answers when shoppers write back with a question."
+  title: "Cart emails in your shop's voice"
+  text: "Cyrus drafts the reminder, the follow-up, and the final email. Irene drafts answers when shoppers reply with a question."
   points:
-    - "Drafts that answer real shopper questions"
+    - "Emails that answer common shopper questions"
     - "Replies to sizing and shipping emails"
     - "Win-back emails for past buyers"
     - "14-day trial, no card needed"
   cta: "Start your free trial"
-promo: "Your store's software knows who left a cart. What it can't do is sound like you. In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) learns how your business talks and drafts the wording, and you paste it into your store's email settings once you're happy."
+promo: "Your store's software detects abandoned carts, but its default emails use generic wording. In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) learns how your business writes and drafts the emails, and you paste them into your store's email settings."
 templates:
   first:
     - title: "Did something go wrong?"
@@ -523,49 +523,49 @@ templates:
         [Shop name]
 faqs:
   - q: "When should I send an abandoned cart email?"
-    a: "Send the first one within a few hours, while they still remember what they were doing. If they don't come back, follow up the next day with something helpful, and finish with a last note two or three days after that. Stop as soon as they order."
+    a: "Send the first abandoned cart email within a few hours, while the shopper still remembers the visit. If they don't come back, follow up the next day with something helpful, and send a last email two or three days after that. Stop as soon as they order."
   - q: "How many abandoned cart emails should I send?"
-    a: "Two or three is enough for most shops. The first is a reminder, the second answers a doubt, and the third says it's the last. Low-cost items may only need one."
+    a: "Two or three abandoned cart emails are enough for most shops. The first is a reminder, the second answers a common question, and the third tells the shopper it's the last one. Low-cost items may only need one."
   - q: "Should I offer a discount in an abandoned cart email?"
-    a: "Leave it out of the first email, because many people were coming back anyway. If you do use one, save it for the last message, give it an end date and limit it to one use. Free shipping or a small extra often feels just as kind and protects your prices."
+    a: "Leave the discount out of the first email, because many people were coming back anyway. If you use one, save it for the last message, give it an end date, and limit it to one use. Free shipping or a small extra often works just as well and protects your prices."
   - q: "What should the subject line say?"
-    a: "Name the thing they left, such as \"You left a blue raincoat behind.\" It's clear, and it jogs their memory. You could also lead with the answer to a common worry, like \"Not sure about the size?\""
+    a: "Name the item they left, such as \"You left a blue raincoat behind.\" It's clear and reminds them what they wanted. You could also lead with the answer to a common concern, like \"Not sure about the size?\""
   - q: "Can I send an abandoned cart email if I don't have an online store?"
-    a: "Yes. A half-finished booking, a quote form that stopped at question four or an unpaid deposit is much the same thing. If you have the person's email address and they were clearly trying to book, a short offer of help is usually welcome."
+    a: "Yes. You can use the same approach for a half-finished booking, a quote form that stopped at question four, or an unpaid deposit. If you have the person's email address and they were clearly trying to book, a short offer of help is usually welcome."
 ---
-> **Short answer:** A good abandoned cart email names what they left, takes them straight back to it and offers to help. For example: "Hi Jo, your green rain boots are still in your cart in a size 7. They run a little big, so some people size down. Exchanges are free either way. Here's your cart: [Link]."
+> **Short answer:** A good abandoned cart email names the item the shopper left, links straight back to the cart, and offers to help. For example: "Hi Jo, your green rain boots are still in your cart in a size 7. They run a little big, so some people size down. Exchanges are free either way. Here's your cart: [Link]."
 
-People leave carts for ordinary reasons. The baby woke up, or the shipping cost popped up on the last screen and made them wince. Most of them liked what they saw enough to get that far.
+Abandoned cart email templates help you contact shoppers who added items to a cart but didn't finish the order. People leave for different reasons, such as an interruption or a shipping cost that appears on the last screen, so one generic reminder doesn't suit everyone.
 
-A reminder works well for the ones who got distracted. It does little for someone who's worried about the size, and it can annoy someone whose card was turned down. So these 39 emails are sorted by why the person stopped, along with a few for bigger purchases and for businesses that take bookings instead of orders.
+These 39 templates are sorted by the reason the shopper stopped. A basic reminder works for someone who was distracted. A shopper with a sizing question needs an answer, and one whose card was declined needs a way to pay. You'll also find emails for larger purchases, bookings, quotes, and deposits, plus a sending schedule and advice on discounts.
 
-## Find Out Why They Left
+## Why Shoppers Abandon Their Carts
 
-Before you write a word, go and buy something from your own shop. Use your phone, somewhere with a weak signal, and note each moment you feel like giving up. It takes about ten minutes, and it usually turns up at least one thing you can fix today.
+To find out why shoppers leave, buy something from your own shop. Use your phone on a weak signal, and note each point where you want to give up. It takes about ten minutes and usually shows at least one thing you can fix today.
 
-Then look at the questions customers have emailed you this month. Those are the same questions that people in your checkout had and didn't ask.
+Then review the questions customers have emailed you this month. Shoppers in your checkout likely have the same questions and don't ask them.
 
 | What you notice | Which email to send | What to fix on the site |
 |---|---|---|
 | Shipping cost shows up at the very end | Shipping cost | Show it on the product page |
 | Lots of "what size am I?" emails | Will it fit? | Add a staff member's height and size |
 | People drop out when asked to make an account | Did something go wrong? | Let them check out as a guest |
-| Payments fail | The card was declined | Add a second way to pay |
+| Payments fail | The card was declined | Add a second payment method |
 | Carts sit for days on expensive items | Someone else has a say | Offer samples or a phone call |
 
-An email can bring back some of the people who left. The fix in the last column stops others from leaving, so it's worth doing both.
+An email can bring back some of the people who left. Fixing the site helps prevent others from leaving, so do both.
 
 ## What Makes a Good Abandoned Cart Email?
 
-- **A picture and a name.** "The items in your cart" could be anything. "Your green boots, size 7" is something they wanted this morning.
-- **A link that opens the cart.** If it goes to your home page, they have to start over, and few will.
-- **One answer to one doubt.** Pick the worry you hear most and settle it.
-- **An invitation to reply.** A shopper with a question is often one good answer away from ordering.
-- **A light touch.** They haven't promised you anything, so there's no reason to sound let down.
+- **A picture and a name.** "Your green boots, size 7" is clearer than "The items in your cart."
+- **A link that opens the cart.** If it goes to your home page, shoppers have to start over, and few will.
+- **One answer to one concern.** Choose the question you hear most and answer it.
+- **An invitation to reply.** A shopper with a question may order once you answer it.
+- **A friendly, neutral tone.** Shoppers haven't promised to buy, so don't sound disappointed.
 
 ## 39 Abandoned Cart Email Templates
 
-A good first set is one from the opening group, one that answers your most common question, and "Last one, no offer."
+For a first set, choose one email from the opening group, one that answers your most common question, and "Last one, no offer."
 
 ### The first email
 
@@ -593,7 +593,7 @@ A good first set is one from the opening group, one that answers your most commo
 
 [[TPL goods]]
 
-### Bookings, quotes and deposits
+### Bookings, quotes, and deposits
 
 [[TPL bookings]]
 
@@ -605,57 +605,57 @@ A good first set is one from the opening group, one that answers your most commo
 
 [[MANUAL]]
 
-## What Shopify Sends for You, and What It Skips
+## How Shopify's Abandoned Cart Emails Work
 
-If your shop runs on Shopify, you already have a recovery email. You'll find it under Apps, then Messaging, then Automations, where you can choose [who gets it and how long to wait](https://help.shopify.com/en/manual/orders/abandoned-checkouts), and change the wording.
+Shopify includes an automatic recovery email. You'll find it under Apps, then Messaging, then Automations. There you can choose [who gets it and how long to wait](https://help.shopify.com/en/manual/orders/abandoned-checkouts), and change the wording.
 
-Shopify is moving shops to a newer version of that screen, so yours may look a little different.
+Shopify is moving shops to a newer version of that screen, so yours may look different.
 
-It helps to know what the automatic email leaves out. A checkout counts as abandoned ten minutes after someone gives their email address and stops. No email goes out if:
+The automatic email doesn't reach everyone. A checkout counts as abandoned ten minutes after someone gives their email address and stops. Shopify sends no email if:
 
-- the payment hit a processing error
-- they gave a phone number and no email
+- the payment had a processing error
+- the shopper gave a phone number and no email
 - everything in the cart has since sold out
 - you don't ship to their address
 
-The first of those is the interesting one. Somebody who tried to pay and couldn't is as keen as a customer gets, and they hear nothing. Open Orders, then Abandoned checkouts, once a day and look for them. You can email each one by hand with "The card was declined."
+Payment errors deserve the most attention, because those shoppers tried to buy and received no follow-up. Open Orders, then Abandoned checkouts, once a day to find them. You can email each one by hand with "The card was declined."
 
-Look at least every few weeks, too, because Shopify clears out abandoned checkouts after three months.
+Check the list at least every few weeks, because Shopify deletes abandoned checkouts after three months.
 
 ![Shopify Messaging homepage, the email tool built into Shopify](/img/blog/shots/shopify-messaging.webp)
 
-## A Simple Three-Email Timetable
+## When to Send Abandoned Cart Emails
 
 | Email | When | What it does |
 |---|---|---|
 | First | 1 to 4 hours after they leave | Reminds them and offers help |
-| Second | The next day, at a different time | Answers one doubt |
-| Third | 2 to 3 days later | Says goodbye, with an offer if you use one |
+| Second | The next day, at a different time | Answers one question |
+| Third | 2 to 3 days later | Closes the series, with an offer if you use one |
 
-Give expensive things more room. Nobody decides on a sofa in four hours, so you might wait a day for the first email and a week for the last.
+Allow more time for expensive items. For furniture, for example, you might wait a day for the first email and a week for the last.
 
-Treat all three as marketing. US law asks for [a way to opt out and your postal address](https://www.law.cornell.edu/uscode/text/15/7704) in marketing email, and many other countries want people to agree before you write at all. Your store's settings usually let you send only to those who signed up.
+Treat all three as marketing. US law requires [a way to opt out and your postal address](https://www.law.cornell.edu/uscode/text/15/7704) in marketing email, and many other countries require people to agree before you write at all. Your store's settings usually let you send only to those who signed up.
 
-## Go Easy on Coupons
+## When to Offer a Discount in a Cart Email
 
-A discount in the first email will bring orders in. It also teaches regulars to fill a cart, close the tab and wait for the code to arrive, and they'll tell their friends.
+A discount in the first email can bring in orders, but it also teaches regular customers to leave a cart and wait for the code.
 
-You can avoid that with a little care. Send offers to first-time buyers only, or put them in the third email, or give free shipping in place of money off. If someone has ordered from you four times, they don't need a coupon. "Your usual is in the cart" will do.
+To avoid that, send offers to first-time buyers only, save them for the third email, or offer free shipping instead of a discount. Repeat customers usually don't need a coupon. If someone has ordered from you four times, a line like "Your usual is in the cart" is enough.
 
-## Answer the Question Before They Leave
+## How to Prevent Abandoned Carts With Website Chat
 
-The best cart email is one you never need. When someone's hovering over a product with a question, a quick answer on the spot can settle it.
+Answering questions while shoppers are still on your site can prevent some abandoned carts. A chat tool can answer product questions right away.
 
-[MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=abandoned-cart-email-templates), from the team behind Morning Telos, puts a chat on your site that answers product, shipping and price questions from your own help pages. It checks each answer against them first, and it passes the tricky ones to you. The Starter plan is [$49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=abandoned-cart-email-templates) and covers 300 AI conversations, so have a rough idea of your monthly questions before you pick a plan.
+[MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=abandoned-cart-email-templates), from the team behind Morning Telos, adds a chat to your site that answers product, shipping, and price questions from your own help pages. It checks each answer against them first, and it passes harder questions to you. The Starter plan is [$49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=abandoned-cart-email-templates) and covers 300 AI conversations, so estimate your monthly questions before you pick a plan.
 
-Morning Telos doesn't do website chat. It takes care of the email side, so when a shopper replies to a cart reminder, [Irene](/ai-employees/ai-customer-support/) can draft the answer from what you've taught her about your sizes and policies.
+Morning Telos doesn't include website chat. It handles email, so when a shopper replies to a cart reminder, [Irene](/ai-employees/ai-customer-support/) can draft the answer from the size and policy information you've given her.
 
 ![MagpieReply homepage, an AI help desk that answers shoppers' questions](/img/blog/shots/magpiereply.webp)
 
 [[OFFER]]
 
-## Change One Email Today
+## Update Your Abandoned Cart Email
 
-Open your store's cart email, read it aloud, and swap the first two lines for something you'd say to a customer standing at your counter. That's a real improvement, and it'll take you five minutes.
+Start with your store's current cart email. Rewrite the first two lines in the words you'd use with a customer in person, name the item, and link to the cart. It takes about five minutes.
 
-To get a full set drafted, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=abandoned-cart-email-templates) and tell Cyrus what you sell. There's more for online shops on the [ecommerce page](/solutions/ecommerce/). For the emails that come after they buy, see our [order confirmation templates](/blog/order-confirmation-email-templates/). Happy selling.
+To get a full set drafted, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=abandoned-cart-email-templates) and tell Cyrus what you sell. The [ecommerce page](/solutions/ecommerce/) covers other tasks for online shops. For emails after the purchase, see our [order confirmation templates](/blog/order-confirmation-email-templates/).

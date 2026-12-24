@@ -1,27 +1,27 @@
 ---
 title: "25+ Positive Review Response Templates (Copy & Paste)"
-description: "Thank happy customers without repeating yourself: replies for star-only ratings, long stories, 4-star reviews, eight kinds of business and product pages."
+description: "Copy 32 positive review response templates for star-only ratings, detailed reviews, 4-star reviews, product pages, and eight types of business."
 category: templates
 date: 2027-02-24
 image: /img/blog/positive-review-response-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, leo]
 manual:
-  title: "Got a pile of kind reviews you never answered?"
-  text: "It happens to nearly everyone. Paste them into a chat with Irene, and she'll draft a different thank-you for each one so you can tidy them up and post them in one sitting."
+  title: "Draft Replies to Unanswered Reviews"
+  text: "Paste your unanswered reviews into a chat with Irene, and she drafts a different thank-you for each one. You can then edit and post them in one session."
   link_text: "Say hello to Irene"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Do more with the nice things people say"
-  text: "Irene drafts your thank-you replies, and Leo turns the best reviews into social posts. You look over everything before it goes anywhere."
+  title: "Get Help With Review Replies and Social Posts"
+  text: "Irene drafts your thank-you replies, and Leo turns your best reviews into social posts."
   points:
-    - "Fresh wording for every reply"
+    - "Different wording for every reply"
     - "Review posts for Instagram and Facebook"
     - "Review requests by email after a job"
-    - "Two weeks free, no card asked for"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Once a review is answered, it can keep working for you. [Leo](/ai-employees/ai-social-media-manager/), the social media teammate in Morning Telos, turns a good one into a post in your brand voice."
+promo: "You can also reuse good reviews in your marketing. [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in Morning Telos, turns a review into a social post in your brand voice."
 templates:
   short:
     - title: "Five stars, no comment"
@@ -149,25 +149,27 @@ templates:
         Notes like this keep us going. Thank you, [Name].
 faqs:
   - q: "Do I need to reply to every positive review?"
-    a: "You don't have to. Google's own advice is to focus on replies where you can add something useful, and skip sending the same thank-you to everyone. A good plan is to answer every review that has words in it, and pick a handful of the star-only ones each month."
+    a: "No, you don't have to reply to every positive review. Google's own advice is to focus on replies where you can add something useful, and skip sending the same thank-you to everyone. A practical approach is to answer every review that includes text, and a few of the star-only ones each month."
   - q: "What's a good short reply to a 5-star review?"
-    a: "Use their name and pick up one detail, then stop there. Something like \"Thanks, Ana. Marco will be thrilled you liked the tiramisu\" says more than a full paragraph of thank-yous. If there's no detail to pick up, one friendly line is enough."
+    a: "A good short reply uses the customer's name and mentions one detail from the review. For example, \"Thanks, Ana. Marco will be thrilled you liked the tiramisu\" is more personal than a full paragraph of thank-yous. If the review doesn't include a detail, one friendly line is enough."
   - q: "Should I add keywords or my city to review replies?"
-    a: "Only when it fits the sentence naturally. A reply that lists your services and three nearby towns reads like an ad, and the customer you're thanking will notice. Write for the person first."
+    a: "Only add keywords or your city when they fit the sentence naturally. A reply that lists your services and three nearby towns reads like an ad, and the customer you're thanking will notice. Write the reply for that customer first."
   - q: "Can I offer a discount to someone who left a good review?"
-    a: "It's safer to leave it out. US rules [bar rewards in exchange for reviews](https://www.law.cornell.edu/cfr/text/16/465.4) that take a certain side, and Google bans incentives for reviews too. A public \"here's 10% off\" can look like a reward even when you meant it kindly, so save offers for your regular emails."
+    a: "It's safer not to offer one. US rules [bar rewards in exchange for reviews](https://www.law.cornell.edu/cfr/text/16/465.4) that take a certain side, and Google bans incentives for reviews too. A public \"here's 10% off\" can look like a reward even when you didn't intend it that way, so save offers for your regular emails."
   - q: "Is there an AI that can reply to good reviews for me?"
-    a: "Irene, the AI customer support teammate in Morning Telos, can draft a thank-you for each review you paste in, in your voice and with different wording each time. You check them and post them yourself. Leo can then turn your favorites into social posts."
+    a: "Yes. Irene, the AI customer support employee in Morning Telos, can draft a thank-you for each review you paste in, in your voice and with different wording each time. You check the replies and post them yourself. Leo can then turn your favorite reviews into social posts."
 ---
-> **Short answer:** The best reply to a positive review is a sentence or two with the person's name and one detail they mentioned. For example: "You spotted the handwritten note! Hardly anyone mentions those. Thank you, Dana. I'll tell Luis, who started it." One detail is enough to show a real person read it.
+> **Short answer:** The best reply to a positive review is a sentence or two with the person's name and one detail they mentioned. For example: "You spotted the handwritten note! Hardly anyone mentions those. Thank you, Dana. I'll tell Luis, who started it." One detail is enough to show that a real person read the review.
 
-Good reviews feel wonderful for about a minute, and then you have to think of something to say back. After the tenth "Thank you for your kind words!" it's easy to run dry, and that's usually when owners stop replying.
+Positive review response templates help you thank happy customers without writing every reply from scratch. Many owners start with "Thank you for your kind words!", repeat it on every review, and then stop replying because they run out of things to say.
 
-This page gives you 32 thank-yous that don't sound alike. Some are for bare 5-star ratings and others answer long stories, and eight are written for particular kinds of business. At the end there are three for after the reply, because a great review can do more for you than sit on a profile.
+This page includes 32 templates that you can copy and edit. They cover star-only ratings, short comments, detailed reviews, 4-star reviews, and eight types of business. Three more messages help you follow up after the reply, such as asking permission to share a review.
 
-## The One-Detail Rule
+You'll also learn how to personalize a template, how to catch up on old reviews, and which mistakes to avoid.
 
-If you only remember one thing from this page, try this: find the most specific word in the review and build your reply around it. It takes ten seconds, and it makes even a copied template sound personal.
+## How to Personalize a Positive Review Response
+
+To personalize a reply, find the most specific word in the review and build your reply around it. It takes about ten seconds, and it makes a copied template sound personal.
 
 | They wrote | The detail to use | Your reply starts with |
 |---|---|---|
@@ -176,18 +178,18 @@ If you only remember one thing from this page, try this: find the most specific 
 | "Quick and easy" | Quick | "Quick is what we aim for." |
 | "Wish I'd found you years ago" | Years ago | "Better late than never. Welcome!" |
 
-When there's no detail at all, don't force one. A warm line and their name will do.
+If the review doesn't include a detail, don't invent one. Use the customer's name and one friendly line.
 
 ## What Makes a Good Positive Review Response?
 
-- **It's brief.** One to three sentences feels like a conversation. A paragraph feels like a press release.
-- **It gives credit.** Naming the person who did the work makes their day, and it shows customers who they'll meet.
-- **It adds something small.** A care tip or a quieter time to visit gives readers a reason to keep going.
-- **It doesn't sell.** This person already bought from you. Google suggests [keeping deals and promotions out of replies](https://support.google.com/business/answer/3474122?hl=en), and most customers would agree.
+- **It's brief.** One to three sentences sounds conversational. A long paragraph sounds formal.
+- **It gives credit.** Naming the employee who did the work recognizes them, and it tells other customers who they'll meet.
+- **It adds something useful.** A care tip or a less busy time to visit gives other readers helpful information.
+- **It doesn't sell.** This person already bought from you. Google suggests [keeping deals and promotions out of replies](https://support.google.com/business/answer/3474122?hl=en).
 
 ## 32 Positive Review Response Templates
 
-Copy one and drop in your detail, then read it once before posting. If two replies in a row start the same way, change the second.
+Copy a template, add your detail, and read it once before posting. If two replies in a row start the same way, change the second.
 
 ### Star ratings and one-liners
 
@@ -199,13 +201,13 @@ Copy one and drop in your detail, then read it once before posting. If two repli
 
 ### Longer reviews with a story
 
-When someone has written three paragraphs about you, give them a little more than a line. Mention the part that stayed with you.
+Give a detailed review a slightly longer reply than a one-line review. Mention one specific part of the customer's story.
 
 [[TPL stories]]
 
 ### Four-star reviews
 
-Four stars is a good review. Thank them as warmly as you would for five, and treat any suggestion as a gift.
+Four stars is a good review. Thank the customer as you would for five stars, and thank them for any suggestion they include.
 
 [[TPL four]]
 
@@ -213,13 +215,13 @@ Four stars is a good review. Thank them as warmly as you would for five, and tre
 
 ### By type of business
 
-The clinic reply is plain on purpose. If you run a health practice, even a cheerful "great to see you Tuesday" can reveal that someone is a patient, so it's safest to keep every public reply general.
+The clinic reply is deliberately general. If you run a health practice, even a friendly "great to see you Tuesday" can reveal that someone is a patient, so keep every public reply general.
 
 [[TPL business]]
 
 ### By where the review was left
 
-Your tone can shift a little from place to place. Facebook is chatty, while a product page is a handy spot for a care tip.
+Adjust your tone to the platform. Facebook replies can be more conversational, while a product page is a useful place for a care tip.
 
 [[TPL places]]
 
@@ -229,46 +231,46 @@ Your tone can shift a little from place to place. Facebook is chatty, while a pr
 
 ## How to Catch Up on Old Reviews
 
-If you have 60 unanswered reviews, please don't do them all tonight. A profile with 60 replies posted in one evening looks odd, and your wording will get tired by number twelve. Try this instead:
+If you have a large number of unanswered reviews, such as 60, spread the replies over several weeks. Posting 60 replies in one evening looks unusual, and your wording is likely to become repetitive. Follow these steps instead:
 
-1. **Start with the newest ten.** They're at the top, so more people see them.
-2. **Next, answer the long ones.** Anyone who wrote a story deserves a reply, even a year later. You can say so: "I'm sorry it took me this long to thank you."
-3. **Do five a week after that.** Put it on your calendar for a calm morning, and you'll be caught up in a couple of months.
-4. **Leave the old star-only ones.** Nobody will mind.
+1. **Start with the newest ten.** They're at the top of your profile, so more people see them.
+2. **Answer the detailed reviews next.** A customer who wrote a detailed review deserves a reply, even a year later. You can say so: "I'm sorry it took me this long to thank you."
+3. **Reply to five a week after that.** Schedule a regular time for it, and you'll be caught up in a couple of months.
+4. **Skip old star-only ratings.** They don't need a reply.
 
-From then on, a ten-minute check every Friday keeps you up to date.
+After you catch up, a ten-minute check every Friday keeps your replies current.
 
-## Where Good Reviews Can Go Next
+## How to Reuse Positive Reviews in Your Marketing
 
-Most people will never scroll far enough to see your best review, so it helps to carry it to them. Ask permission first with the template above, since a review on Google isn't automatically yours to print on a banner. Then you could:
+Most people won't scroll far enough to see your best review, so reuse it where customers will see it. Ask permission first with the template above, because a review on Google isn't automatically yours to print on a banner. Then you can:
 
 - Put one short quote next to the "Book now" button on your site
-- Read a new one aloud at your weekly team meeting
+- Read a new review at your weekly team meeting
 - Add a line to the bottom of your quotes and invoices
 - Post one a week on social media, with a photo of the work
 
-That last idea is where most owners get stuck, because making the post takes longer than writing the reply did. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=positive-review-response-templates), from the team behind Morning Telos, can help there. Its agent drafts a week of posts for you to check, and you can schedule a review post to Instagram, Facebook, LinkedIn and more from one calendar. There's a 14-day free trial without a card, and plans [start at $15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=positive-review-response-templates).
+Turning a review into a social post usually takes longer than writing the reply. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=positive-review-response-templates), from the team behind Morning Telos, can help with that step. Its agent drafts a week of posts for you to check, and you can schedule a review post to Instagram, Facebook, LinkedIn, and more from one calendar. It has a 14-day free trial without a card, and plans [start at $15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=positive-review-response-templates).
 
 ![Capybaroar homepage with sample social posts on a weekly calendar](/img/blog/shots/capybaroar.webp)
 
-For ready-made captions, borrow from our [customer testimonial post templates](/blog/customer-testimonial-post-templates/). If you'd like more reviews to work with in the first place, the [review request templates](/blog/review-request-templates/) are a friendly place to start.
+For ready-made captions, use these [customer testimonial post templates](/blog/customer-testimonial-post-templates/). To get more reviews in the first place, use these [review request templates](/blog/review-request-templates/).
 
 ![Leo's page in Morning Telos, with a batch of social posts waiting for review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
 [[MANUAL]]
 
-## Small Things That Spoil a Nice Reply
+## Common Mistakes in Positive Review Responses
 
-- **Getting the name wrong.** Check the spelling twice. It's the first word they'll look for.
-- **Sharing more than they did.** If someone wrote "great visit," don't mention what they bought or why they came in.
-- **Turning it into an advert.** Leave the sale and the booking link for another day.
-- **Thanking people for "choosing us."** It's a phrase from a call-center recording. "Glad you came in" sounds like you.
-- **Only answering the bad ones.** When owners reply to complaints and skip the praise, the page starts to feel tense. If you have a few of those to answer as well, here are our [negative review response templates](/blog/negative-review-response-templates/).
+- **Getting the name wrong.** Check the spelling twice, because it's the first thing the customer will notice.
+- **Sharing more than the customer did.** If someone wrote "great visit," don't mention what they bought or why they came in.
+- **Adding a promotion.** Leave sales and booking links out of the reply.
+- **Thanking people for "choosing us."** The phrase sounds scripted. "Glad you came in" is more natural.
+- **Only answering negative reviews.** If you reply to complaints and skip the praise, readers see mostly complaints and responses to them. For those replies, use these [negative review response templates](/blog/negative-review-response-templates/).
 
 [[OFFER]]
 
-## Thank One Person Today
+## Start Replying to Your Positive Reviews
 
-Pick the kindest review you've had this year and reply to it now. It's a nice way to end the day, and the person who wrote it will get a little surprise.
+Start with your most recent detailed review. Choose the template that fits, add the customer's name and one detail, and post it today. Then work through the rest with the steps above.
 
-If you'd like company for the rest of the pile, [start your free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=positive-review-response-templates) and let Irene draft while you pour a coffee. Studio and gym owners can see their version of the team on the [fitness page](/solutions/fitness/). Enjoy the good ones. You earned them.
+Morning Telos can help with the remaining replies. Irene drafts a thank-you for each review you paste in, and Leo turns the best reviews into social posts. You can [start your free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=positive-review-response-templates) without a card. If you own a studio or gym, the [fitness page](/solutions/fitness/) shows how the AI team works for that type of business.

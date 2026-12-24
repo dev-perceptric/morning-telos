@@ -37,7 +37,7 @@ offer:
 
 [What this review covers.]
 
-[Payoff line, ending with one emoji.] 🔍
+[What else the reader will find in this guide, in one or two sentences.]
 
 **[X] is a [category] that [does what] for [whom].**
 

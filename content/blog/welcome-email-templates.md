@@ -1,27 +1,27 @@
 ---
 title: "40+ Welcome Email Templates (Copy & Paste)"
-description: "42 welcome email templates for new customers, subscribers, patients and clients, with versions for salons, clinics, shops, agencies and home services."
+description: "Copy and paste 42 welcome email templates for new customers, subscribers, patients, and clients, with versions for salons, clinics, shops, and home services."
 category: templates
 date: 2027-01-04
 image: /img/blog/welcome-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
-  title: "Writing these by hand?"
-  text: "A good welcome email takes time to get right, and a welcome series takes even longer. Cyrus can draft each one in your voice."
+  title: "Need Help Writing Welcome Emails?"
+  text: "Writing a full welcome series takes time. Cyrus, the AI email marketer in Morning Telos, can draft each email in your voice."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Welcome emails, drafted for you"
+  title: "Get Your Welcome Emails Written and Sent"
   text: "Cyrus writes welcome emails and short welcome series in your voice, then sends them from your own Gmail or Outlook."
   points:
     - "Written in your own voice"
     - "Sent from your own inbox"
-    - "Only to people who know you"
-    - "Gets to know your tone as you edit"
+    - "Sent only to people who know your business"
+    - "Learns your tone from your edits"
   cta: "Start your free trial"
-promo: "Short on time? [Cyrus](/ai-employees/ai-email-marketing/), the Morning Telos email marketer and can turn any of these into a welcome email for your business."
+promo: "Short on time? [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer in Morning Telos, can turn any of these templates into a welcome email for your business."
 templates:
   new_customer:
     - title: "After a first purchase"
@@ -602,53 +602,53 @@ templates:
         [Business]
 faqs:
   - q: "What should a welcome email include?"
-    a: "Say thank you, tell people what happens next and give them one clear next step, like a booking link or a form. Add a way to reach a real person. Keep it short enough to read in under a minute."
+    a: "A welcome email should thank the person, tell them what happens next, and give them one clear next step, like a booking link or a form. Add a way to reach a real person. Keep it short enough to read in under a minute."
   - q: "When should I send a welcome email?"
-    a: "Right away. Send it within minutes of a sign-up, purchase or booking, while the person is still thinking about your business. A welcome email that arrives days later feels like an afterthought."
+    a: "Send a welcome email right away, within minutes of a sign-up, purchase, or booking, while the person is still thinking about your business. A welcome email that arrives days later can seem like an afterthought."
   - q: "How many emails should a welcome series have?"
-    a: "Three to five emails over about two weeks works for most small businesses. Start with the most useful email first, and stop the series as soon as the person books, buys or replies."
+    a: "Three to five emails over about two weeks works for most small businesses. Put the most useful email first, and stop the series as soon as the person books, buys, or replies."
   - q: "Should I add a discount to my welcome email?"
-    a: "Only if it makes sense for your margins. A small first-order or next-visit offer can help shops and salons. Service businesses with long jobs often do better with a helpful tip or a clear next step."
+    a: "Add a discount only if it makes sense for your margins. A small first-order or next-visit offer can help shops and salons. Service businesses with long jobs often do better with a helpful tip or a clear next step."
   - q: "Can I send welcome emails to people I added to my list myself?"
-    a: "Only to people who gave you their email and asked to hear from you, such as customers or sign-ups. Never add bought or scraped addresses. Always include a way to unsubscribe in marketing emails."
+    a: "You can send welcome emails only to people who gave you their email and asked to hear from you, such as customers or sign-ups. Never add bought or scraped addresses. Always include a way to unsubscribe in marketing emails."
 ---
 
-> **Short answer:** A good welcome email thanks the person, tells them what happens next and gives one clear next step. For example: "Hi [Name], thanks for choosing [Business]. Your first visit is on [Date] at [Time]. Questions before then? Just reply to this email."
+> **Short answer:** A good welcome email thanks the person, tells them what happens next, and gives one clear next step. For example: "Hi [Name], thanks for choosing [Business]. Your first visit is on [Date] at [Time]. Questions before then? Just reply to this email."
 
-A welcome email is often the first message a new customer opens from you, and it's one of the few emails people actually expect. It sets the tone for everything that follows.
+A welcome email confirms a sign-up, purchase, or booking and tells the customer what happens next. It's often the first message a new customer opens from you, and one of the few emails people expect to receive.
 
-This guide is for small business owners who want welcome emails that sound like a real person wrote them. You'll find templates for new customers, new subscribers, new clients and new patients.
+This guide has 42 welcome email templates for small business owners. They cover new customers, new subscribers, new clients, and new patients.
 
-There are also versions built for salons, clinics, shops, agencies and home service companies. Copy one, fill in the brackets and send.
+There are also versions for salons, clinics, shops, agencies, and home service companies. Copy one, fill in the brackets, and send it.
 
 ## What Makes a Good Welcome Email?
 
-- **Send it fast:** a welcome email works best within minutes of a sign-up, booking or first order.
-- **Say what happens next:** dates, times, shipping or the next step. Remove the guesswork.
-- **Give one clear action:** one link or one request. More than that and people do nothing.
-- **Sound like you:** write the way you'd talk to a customer at the counter.
-- **Make it easy to reply:** send from a real inbox and invite questions.
-- **Keep it short:** most of these templates take less than a minute to read.
+- **Send it fast:** A welcome email works best within minutes of a sign-up, booking, or first order.
+- **Say what happens next:** Include dates, times, shipping details, or the next step, so the customer doesn't have to ask.
+- **Give one clear action:** Include one link or one request. With more than that, people often do nothing.
+- **Use your normal voice:** Write the way you'd speak to a customer in person.
+- **Make it easy to reply:** Send from a real inbox and invite questions.
+- **Keep it short:** Most of these templates take less than a minute to read.
 
 ## 42 Welcome Email Templates
 
-Swap anything in square brackets for your own details. [Discount] can be a percent off, a free add-on or anything else that fits your business.
+Replace anything in square brackets with your own details. [Discount] can be a percent off, a free add-on, or anything else that fits your business.
 
 ### New customer welcome emails
 
-Use these after a first purchase or a first booking.
+Use these templates after a first purchase or a first booking.
 
 [[TPL new_customer]]
 
 ### New subscriber welcome emails
 
-These go to people who joined your email list. If your sign-up form promised a free guide or a code, deliver it in the first email.
+Send these to people who joined your email list. If your sign-up form promised a free guide or a code, include it in the first email.
 
 [[TPL subscriber]]
 
 ### A 5-email welcome series
 
-A series spreads your welcome over two weeks, so the first email can stay short. Stop the series when someone books, buys or replies. Sending all five on the right day gets hard once sign-ups pick up, so it helps to let software handle the timing. With [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=welcome-email-templates), from the team behind Morning Telos, you can build the series as an email workflow and use one of its form templates to collect the sign-ups.
+A welcome series spreads your message over two weeks, so the first email can stay short. Stop the series when someone books, buys, or replies. As sign-ups increase, it's hard to send all five emails on the right day by hand, so use software for the timing. With [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=welcome-email-templates), from the team behind Morning Telos, you can build the series as an email workflow and use one of its form templates to collect the sign-ups.
 
 [[TPL series]]
 
@@ -662,17 +662,17 @@ When a new client signs, a clear welcome email answers their first questions bef
 
 ### New patient welcome emails for clinics
 
-Keep private health details out of email. Point to a secure forms link instead.
+Keep private health details out of email. Link to a secure form instead.
 
 [[TPL clinic]]
 
-### Salons, spas and barbershops
+### Salons, spas, and barbershops
 
 [[TPL salon]]
 
 ### Home service companies
 
-These work for HVAC, plumbing, electrical, cleaning and lawn care. If you're writing your website's story too, these about us page templates pair well with the "From the owner" email above.
+These templates work for HVAC, plumbing, electrical, cleaning, and lawn care companies. If you're also writing an About Us page for your website, the "From the owner" email above is a useful starting point.
 
 [[TPL home_services]]
 
@@ -682,7 +682,7 @@ These work for HVAC, plumbing, electrical, cleaning and lawn care. If you're wri
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-In Morning Telos, welcome emails are a job for [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He drafts them in your voice and sends you a test. He only emails people who already know your business, never a bought list.
+In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, handles welcome emails. Cyrus drafts them in your voice and sends you a test. The emails go only to people who already know your business, never to a bought list.
 
 [[MANUAL]]
 
@@ -691,24 +691,24 @@ In Morning Telos, welcome emails are a job for [Cyrus](/ai-employees/ai-email-ma
 | Who it's for | When to send | What to include |
 |---|---|---|
 | New customer after a purchase | Within minutes | Thanks, what happens next, how to reach you |
-| New customer after a booking | Within minutes | Date, time, address and prep notes |
+| New customer after a booking | Within minutes | Date, time, address, and prep notes |
 | New email subscriber | Right after sign-up | Thanks, what to expect, any promised guide or code |
-| Welcome series | Day 0, 2, 5, 9 and 14 | One idea per email, stop when they act |
-| New client (agency or consultant) | The day they sign | Kickoff date, contacts and what you need from them |
+| Welcome series | Days 0, 2, 5, 9, and 14 | One idea per email, stop when they act |
+| New client (agency or consultant) | The day they sign | Kickoff date, contacts, and what you need from them |
 | New patient | When the first visit is booked | Forms link, what to bring, how to reschedule |
 
-## Mistakes to Avoid
+## Welcome Email Mistakes to Avoid
 
-- **Waiting too long.** A welcome email sent a week later reads like a newsletter. Set it to go out right away.
-- **Sending from a no-reply address.** New customers often reply with questions. Let those replies reach a person.
-- **Asking for too much.** One email, one request. Save the review ask for later.
+- **Waiting too long.** A welcome email sent a week later reads like a newsletter. Set it to send right away.
+- **Sending from a no-reply address.** New customers often reply with questions. Make sure those replies reach a person.
+- **Asking for too much.** Make one request per email. Save the review request for later.
 - **Adding people who never signed up.** Only email customers and people who asked to hear from you.
 - **Leaving out the unsubscribe link.** Marketing emails need a clear way to opt out.
 - **Putting private details in email.** Clinics and accountants should use a secure portal link for forms and documents.
-- **Forgetting the welcome series exists.** Read it again every few months. Update old dates, offers and links.
+- **Letting the welcome series go out of date.** Read it again every few months. Update old dates, offers, and links.
 
 [[OFFER]]
 
-## Make Every New Customer Feel Welcome
+## Send Welcome Emails Automatically
 
-The best welcome email is the one that actually goes out, every time, on your busiest days too. If you'd like help writing and sending them, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=welcome-email-templates). You can also see how the team works for [home service businesses](/solutions/home-services/).
+A welcome email works only if it goes out every time, including on your busiest days. Start with one template, add your details, and send it to your next new customer. If you'd like help writing and sending them, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=welcome-email-templates). You can also see how Morning Telos works for [home service businesses](/solutions/home-services/).

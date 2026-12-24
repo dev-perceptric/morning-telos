@@ -1,27 +1,27 @@
 ---
 title: "21+ Product Launch Email Templates (Copy & Paste)"
-description: "Product launch email templates for teasers, early access, launch day and the week after, plus notes to press and shops and what to send if something breaks."
+description: "Product launch email templates for teasers, early access, launch day, and follow-ups, plus messages for press and shops and a two-week launch calendar."
 category: templates
 date: 2027-04-16
 image: /img/blog/product-launch-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, leo]
 manual:
-  title: "Launching and running the shop at once?"
-  text: "Launch week is the worst week to be writing emails at midnight. Give Cyrus the facts early, and he'll draft the whole run in one sitting, so you can read it all together and change what you like."
+  title: "Need help writing your launch emails?"
+  text: "Cyrus, the AI email marketer at Morning Telos, drafts your full series of launch emails from the product details you give him. You can read all the emails together and edit any of them."
   link_text: "See what Cyrus does"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Your launch emails, written before launch week"
-  text: "Tell Cyrus what you're selling and who it's for. He drafts each email and sends you a test."
+  title: "Get your launch emails written early"
+  text: "Tell Cyrus what you're selling and who it's for. He drafts each email and sends you a test copy."
   points:
-    - "Teaser, launch and follow-up drafts"
-    - "A test email to you before each send"
+    - "Teaser, launch, and follow-up drafts"
+    - "Test copy before each send"
     - "Matching social posts from Leo"
-    - "14 days free, no card"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Have the product but not the words? In Morning Telos, you describe it to [Cyrus](/ai-employees/ai-email-marketing/) in chat, the way you'd tell a friend. He turns that into a draft, and you're the one who decides when it goes."
+promo: "In Morning Telos, you can describe your product to [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, in a chat. He turns the details into launch emails written in your voice."
 templates:
   before:
     - title: "The first hint"
@@ -403,35 +403,35 @@ templates:
         [Your name]
 faqs:
   - q: "How many emails should I send for a product launch?"
-    a: "For a small business, four to six over about two weeks is usually plenty: a hint, a reminder the day before, the launch itself, an answer to common questions and a last note before any early price ends. People who asked for early access can get one or two more."
+    a: "Four to six emails over about two weeks is usually enough for a small business. Send a teaser, a reminder the day before, the launch email, an answer to common questions, and a last note before any early price ends. People who asked for early access can get one or two more."
   - q: "What should a product launch email say?"
-    a: "Say what the product is, what problem it solves, what it costs and when it arrives. Add one good photo and a single link. If someone could read only the subject line and the first two sentences, they should still know what you're selling."
+    a: "A product launch email should say what the product is, what problem it solves, what it costs, and when it arrives. Add one good photo and a single link. Someone who reads only the subject line and the first two sentences should still know what you're selling."
   - q: "What is a good subject line for a product launch email?"
-    a: "Plain ones do well because people can see what's inside, like \"Our new travel mug is here\" or \"You can now book by the hour.\" For a teaser, name something specific such as a photo or a date. Save the mystery for one email at most."
+    a: "A good subject line for a product launch email says what's inside, like \"Our new travel mug is here\" or \"You can now book by the hour.\" For a teaser, name something specific, such as a photo or a date. Use a subject line that holds back details for one email at most."
   - q: "What's the best day to send a launch email?"
-    a: "Pick a weekday when you'll be at your desk to answer replies and fix problems. Tuesday to Thursday mornings are a sensible place to start. Your own past emails are the best guide, so check which days your customers tend to answer."
+    a: "The best day is a weekday when you'll be available to answer replies and fix problems. Tuesday to Thursday mornings are a sensible place to start. Your own past emails are the best guide, so check which days your customers tend to answer."
   - q: "How do I launch a product to a small email list?"
-    a: "A short list is an advantage, because you can write to people one at a time. Start with those who've bought something similar or asked about it, and send them a personal note. Ask what they think, then use their answers in the email to everyone else."
+    a: "Write to people one at a time, which is practical with a small list. Start with those who've bought something similar or asked about it, and send them a personal note. Ask what they think, then use their answers in the email to everyone else."
 ---
-> **Short answer:** A good product launch email says what the thing is, what it fixes, what it costs and when it arrives, with one link. For example: "Hi Sam, our new lunch bag is out today. It keeps food cold for a full shift and fits under a truck seat. It's $34 and ships Monday. Here's what it looks like: [Link]."
+> **Short answer:** A good product launch email says what the product is, what problem it solves, what it costs, and when it arrives, with one link. For example: "Hi Sam, our new lunch bag is out today. It keeps food cold for a full shift and fits under a truck seat. It's $34 and ships Monday. Here's what it looks like: [Link]."
 
-After months of making something, writing about it can feel oddly hard. You know every screw and stitch of it. Your customers know nothing yet, and they'll give your email a few seconds between other things.
+Product launch emails tell customers what you're selling, why it's useful, and how to buy it. They can be hard to write because you know the product well and your readers don't. Most people give a launch email only a few seconds, so the main facts need to come first.
 
-It helps to think of a launch as a short run of small emails to different people: those who asked for it, those who've bought from you before, and the rest of your list, who may be hearing about it for the first time.
+This guide has 26 product launch email templates for small businesses, in the order you'd send them. They cover three groups of readers: people who asked for the product, past customers, and the rest of your list.
 
-You'll find 26 of those emails below, in the order you'd send them. There's a calendar as well, a way to write the main one in about half an hour, and a few emails for the day something goes wrong.
+You'll also find a two-week launch calendar, steps for writing the main email in about half an hour, and templates for problems on launch day.
 
 ## What Makes a Good Product Launch Email?
 
-- **You can tell what it is from the first line.** "Meet the future of mornings" leaves people guessing. "A coffee grinder that won't wake the baby" doesn't.
-- **It gives the price.** Leaving it out makes people assume it's high, and some won't click to check.
-- **It has one link.** If the email also mentions your sale, your podcast and your new office, the product gets lost.
-- **It shows the thing in use.** A photo of your lunch bag on a truck seat tells more than one on a white background.
-- **A person signed it.** People like to buy new things from someone they can write back to.
+- **The first line says what it is.** "Meet the future of mornings" is vague. "A coffee grinder that won't wake the baby" is clear.
+- **It gives the price.** If you leave it out, people may assume it's high, and some won't click to check.
+- **It has one link.** Leave out other news, such as a sale or a podcast, because it draws attention away from the product.
+- **It shows the product in use.** A photo of a lunch bag on a truck seat tells customers more than one on a white background.
+- **It's signed by a person.** Readers can see who to reply to if they have a question.
 
 ## 26 Product Launch Email Templates
 
-You won't need all of these. Five or six will carry most launches, and the calendar further down suggests which.
+You won't need all of these. Five or six emails are enough for most launches, and the calendar below suggests which ones to send.
 
 ### Before the launch
 
@@ -443,7 +443,7 @@ You won't need all of these. Five or six will carry most launches, and the calen
 
 ### Launch day
 
-Send one of these to your whole list. If you can't choose, "Start with the problem" suits most products.
+Send one of these to your whole list. If you aren't sure which to use, "Start with the problem" suits most products.
 
 [[TPL day]]
 
@@ -453,13 +453,13 @@ Send one of these to your whole list. If you can't choose, "Start with the probl
 
 [[TPL week]]
 
-### Press, shops, your team and the people who asked
+### Press, shops, your team, and people who asked
 
 [[TPL others]]
 
 ### When something goes wrong
 
-Write these before launch day, while you're calm. You may never need them, but it's a comfort to have them ready.
+Prepare these before launch day, so you can respond quickly if there's a problem.
 
 [[TPL trouble]]
 
@@ -467,9 +467,9 @@ Write these before launch day, while you're calm. You may never need them, but i
 
 [[MANUAL]]
 
-## A Two-Week Launch Calendar
+## Two-Week Product Launch Email Calendar
 
-This is a starting point for a small company with one product and one list. Stretch it if yours takes more explaining.
+This calendar is a starting point for a small company with one product and one list. Allow more time if your product needs more explanation.
 
 | Day | Who gets it | Which email |
 |---|---|---|
@@ -482,52 +482,52 @@ This is a starting point for a small company with one product and one list. Stre
 | 4 days after | Everyone who hasn't bought | The question everyone asked |
 | 7 days after | Everyone who hasn't bought | Intro price ends, if you have one |
 
-Take buyers off the list as they order. Few things sour a new purchase like being asked to buy it again the next morning.
+Remove buyers from the list as they order, so they don't get another email asking them to buy the same product.
 
-## Write the Main Email Backwards
+## How to Write the Main Launch Email
 
-If you start at "Hi there," you'll probably spend an hour on the opening. Try working from the bottom of the page.
+The main launch email is easier to write in reverse order. Start with the action you want, then add the facts, the problem, and the subject line.
 
-1. **Start with the button.** Decide what you want people to do, such as order, book or join a list, and write those words first.
-2. **Then the facts.** Put down the price, the ship date, the sizes and how returns work. That's the information people need before they'll press the button.
-3. **Next, one sentence about the problem.** Describe a moment your customer would recognize. Skip the adjectives and say what happens.
-4. **Now the subject line.** By this point you know what the email is about, so say that.
+1. **Start with the button.** Decide what you want people to do, such as order, book, or join a list, and write those words first.
+2. **Add the facts.** Include the price, the ship date, the sizes, and how returns work. People need that information before they click the button.
+3. **Describe the problem in one sentence.** Choose a situation your customer would recognize. Say what happens, and leave out the adjectives.
+4. **Write the subject line last.** By now you know what the email is about, so say that.
 
-Read it to someone who hasn't seen the product and ask them what you're selling. If they get it wrong, the first two sentences need another go.
+Read the email to someone who hasn't seen the product, and ask them what you're selling. If they get it wrong, rewrite the first two sentences.
 
-## Check Your Sending Limit and Your Stock
+## Check Your Email Sending Limit and Stock
 
-Two practical snags catch out a lot of first launches, and both are easy to look up the week before.
+Check two things the week before you launch: how many emails your account can send, and how many units you have.
 
-The first is your email account. Personal Gmail stops you at about [500 emails a day](https://support.google.com/mail/answer/22839?hl=en), and Google Workspace accounts are [capped at 2,000](https://support.google.com/a/answer/166852?hl=en), or 1,500 if you use its mail merge. If your list is longer than that, split it over several days or use an email service built for bigger sends.
+Your email account has a daily limit. Personal Gmail stops you at about [500 emails a day](https://support.google.com/mail/answer/22839?hl=en), and Google Workspace accounts are [capped at 2,000](https://support.google.com/a/answer/166852?hl=en), or 1,500 if you use its mail merge. If your list is longer than that, split it over several days or use an email service built for larger sends.
 
-The second is stock. Say you have 60 units and 3,000 people on your list. If only 1 in 40 orders, that's 75 orders, and you've oversold by lunchtime. In that case, tell the early list first, wait a day, and see what's left before you write to everyone.
+Your stock may also limit how many people you should email at once. Say you have 60 units and 3,000 people on your list. If only 1 in 40 orders, that's 75 orders, which is more than you have. In that case, tell the early list first, wait a day, and check what's left before you write to everyone.
 
-## Getting the Same News Everywhere at Once
+## How to Coordinate Launch Emails, Social Posts, and Forms
 
-Your email is one part of a launch. You'll likely want social posts to match it and a page where people can leave their name, and it's a surprising amount of work to keep the dates in step across all of them.
+Most launches also need social posts that match the emails and a page where people can sign up. The dates and details have to stay the same across all of them, which takes time to manage by hand.
 
-[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=product-launch-email-templates), from the team behind Morning Telos, was made for this kind of week. You tell it what you're launching, and it plans the campaign and drafts the emails, the posts and the sign-up form on one calendar. When a date moves, the other pieces stay in step. Plans go by how many emails you send, starting at [$49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=product-launch-email-templates) for 10,000, after a 30-day free trial.
+[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=product-launch-email-templates), from the team behind Morning Telos, handles these pieces together. You tell it what you're launching, and it plans the campaign and drafts the emails, posts, and sign-up form on one calendar. When a date moves, the other pieces update to match. Pricing depends on how many emails you send, starting at [$49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=product-launch-email-templates) for 10,000, after a 30-day free trial.
 
 ![Claritia homepage, where you describe a launch and get a campaign to review](/img/blog/shots/claritia.webp)
 
-If your list is small and you'd like the emails to come from your own Gmail or Outlook, Morning Telos may suit you better. Cyrus writes and sends the campaign, and [Leo](/ai-employees/ai-social-media-manager/) drafts the posts to go with it.
+If your list is small and you want the emails to come from your own Gmail or Outlook, Morning Telos may suit you better. Cyrus writes and sends the campaign, and [Leo](/ai-employees/ai-social-media-manager/) drafts the posts to go with it.
 
-## What to Look At on Day Eight
+## What to Review After the Launch
 
-Once the rush is over, sit down with a cup of tea and answer these while you still remember:
+Review the results about a week after launch, and write down the answers to these questions:
 
-- Which email brought in the most orders? Do that one again next time.
-- What did people ask? Those answers belong on your product page.
-- Did anyone unsubscribe? A few is normal. A lot in one day means that email came too soon after the last one.
-- Who bought within the first hour? Write their names down, because they're your early list for the next launch.
+- Which email brought in the most orders? Use it again for your next launch.
+- What did people ask? Add those answers to your product page.
+- Did anyone unsubscribe? A few is normal. A lot in one day may mean that email came too soon after the last one.
+- Who bought within the first hour? Add them to the early list for your next launch.
 
-If you're opening a new service instead of selling a product, these [new service announcement templates](/blog/new-service-announcement-templates/) will fit better. For ordinary offers between launches, try the [promotional email templates](/blog/promotional-email-templates/).
+If you're opening a new service instead of selling a product, use these [new service announcement templates](/blog/new-service-announcement-templates/). For regular offers between launches, use the [promotional email templates](/blog/promotional-email-templates/).
 
 [[OFFER]]
 
-## Send the First Hint
+## Start Your Product Launch Emails
 
-Take a photo of the product as it is today, even if it's half finished, and send "Behind the scenes" to your list this week. You'll find out who's curious, and you'll have your early list started.
+Start with the "Behind the scenes" template. Take a photo of the product as it is today, even if it isn't finished, and send it to your list this week. The replies show you who's interested, and those people can form your early list.
 
-When you're ready for the rest, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=product-launch-email-templates) and let Cyrus draft the run. Online shops can see how the team fits together on the [ecommerce page](/solutions/ecommerce/). Good luck with it. We hope you run out of boxes.
+For help with the rest, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=product-launch-email-templates). Cyrus drafts the full series of launch emails, and the [ecommerce page](/solutions/ecommerce/) shows how the rest of the AI team works for online shops.

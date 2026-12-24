@@ -1,27 +1,27 @@
 ---
 title: "21+ Booking Policy Templates (Copy & Paste)"
-description: "Copy-and-paste booking policy templates covering deposits, late arrivals, date changes, guests and group sizes, with versions for salons, trades and studios."
+description: "Copy and paste 28 booking policy templates covering deposits, late arrivals, date changes, guests, and group sizes, for salons, trades, and studios."
 category: templates
 date: 2027-03-10
 image: /img/blog/booking-policy-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo]
 manual:
-  title: "Playing referee with your own calendar?"
-  text: "Checking for clashes, chasing deposits and moving people around takes patience you may not have at 6 PM. Cleo checks every request against your calendar and drafts an answer."
+  title: "Get help managing your bookings"
+  text: "Checking for conflicts, following up on deposits, and moving appointments takes time. Cleo checks every request against your calendar and drafts an answer."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
   title: "Bookings that follow your rules"
-  text: "Tell Cleo how you like to book: your hours, the gap you need and who should come when. She offers times that fit, writes the invite and drafts the reminder."
+  text: "Tell Cleo how you take bookings: your hours, the gap you need between visits, and which days suit each type of visit. She offers times that fit, writes the invite, and drafts the reminder."
   points:
     - "Checks your calendar before every offer"
     - "Works with Google Calendar and Calendly"
-    - "Reminder emails ahead of each visit"
-    - "A look at your week every Monday"
+    - "Reminder emails before each visit"
+    - "A summary of your week every Monday"
   cta: "Start your free trial"
-promo: "Rules are easier to keep when someone checks them for you. Before [Cleo](/ai-employees/ai-scheduling-assistant/) in Morning Telos offers a time, she looks at your calendar for clashes."
+promo: "In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) checks your calendar for conflicts before she offers a time."
 templates:
   full:
     - title: "Short booking policy (fits on a phone screen)"
@@ -281,28 +281,28 @@ templates:
         [ ] I've read the booking policy, including the deposit, late arrival and cancellation rules, and I agree to it.
 faqs:
   - q: "What should a booking policy include?"
-    a: "It should tell people how to book, what they pay and when, what happens if they're late and how to change a booking. Add rules about guests, children or groups if those come up in your business. One page is plenty for most small companies."
+    a: "A booking policy should tell people how to book, what they pay and when, what happens if they're late, and how to change a booking. Add rules about guests, children, or groups if they apply to your business. One page is enough for most small companies."
   - q: "What is the difference between a booking policy and a cancellation policy?"
-    a: "A booking policy covers the whole visit, from reserving a time to arriving on the day. A cancellation policy is the part about calling it off, including notice and fees. Small businesses often keep both on one page, with a heading for each."
+    a: "A booking policy covers the whole visit, from reserving a time to arriving on the day. A cancellation policy only covers what happens when someone cancels, including notice and fees. Small businesses often keep both on one page, with a heading for each."
   - q: "How much deposit should I ask for?"
-    a: "Think about what you'd lose if the person didn't come. For a short visit, a small flat amount may be enough to show they're serious. For custom or full-day work, a percentage that covers your materials and set-up time makes more sense."
+    a: "Base your deposit on what you'd lose if the person didn't come. For a short visit, a small flat amount may be enough to show they're serious. For custom or full-day work, a percentage that covers your materials and setup time makes more sense."
   - q: "How do I tell clients about my booking policy without sounding strict?"
-    a: "Lead with what's free and easy, like moving a visit the day before. Then give the reason behind each limit, such as keeping the next client from waiting. Reading it aloud helps, because anything you'd be embarrassed to say in person probably needs softer words."
+    a: "Start with what's free and easy, such as moving a visit the day before. Then give the reason behind each limit, such as keeping the next client from waiting. Read the policy aloud, and soften any line you wouldn't say to a client in person."
   - q: "Can AI manage bookings and still follow my rules?"
-    a: "Yes, for the calendar and email side. In Morning Telos, Cleo offers times that are open, never books over another meeting and drafts the invite and reminders."
+    a: "Yes, AI can manage the calendar and email side of bookings and follow your rules. In Morning Telos, Cleo offers times that are open, avoids double bookings, and drafts the invite and reminders."
 ---
 
-> **Short answer:** A booking policy tells people how to reserve a time, what they pay up front, what happens if they're late and how to change it. A short one might read: "Book at least 4 hours ahead. A $20 deposit saves your spot and comes off your bill. After 15 minutes we may need to rebook you. Move your booking free until 24 hours before."
+> **Short answer:** A booking policy tells people how to reserve a time, what they pay up front, what happens if they're late, and how to change it. A short one might read: "Book at least 4 hours ahead. A $20 deposit saves your spot and comes off your bill. After 15 minutes we may need to rebook you. Move your booking free until 24 hours before."
 
-Every business with a calendar already has booking rules. They just tend to live in the owner's head, and they come out one at a time, usually in the middle of an awkward phone call. ("Oh, sorry, we do need a deposit for Saturdays.")
+A booking policy puts your appointment rules in writing, so clients know about deposits, late arrivals, and date changes before they book. Many small businesses only explain these rules when a problem comes up, which leads to awkward calls and different answers from each staff member.
 
-Writing them down is kinder to everyone. New clients know what to expect, your staff give the same answer you would, and you stop having the same conversation on a loop.
+This guide includes 28 booking policy templates for salons, trades, studios, and other businesses that take appointments. It starts with complete policies, followed by single clauses on deposits, timing, and guests. There are also versions for seven types of business, plus short wording for emails, calls, and social media.
 
-Here are 28 booking policy templates to work from. The first few are complete policies. After those come single clauses on deposits, timing and who can come along, then versions for seven kinds of business, and finally short wording for the places people will see it.
+You'll also learn how a booking policy differs from a cancellation policy, how to match your calendar settings to your rules, and which mistakes to avoid.
 
-## Booking Policy, Cancellation Policy or Terms of Service?
+## Booking Policy, Cancellation Policy, or Terms of Service?
 
-These three overlap, so mixing them up is common. This table should help you tell which one you need to write.
+These three documents overlap, so they're easy to confuse. This table shows which one you need.
 
 | Document | The question it answers | How long it runs |
 |---|---|---|
@@ -310,19 +310,19 @@ These three overlap, so mixing them up is common. This table should help you tel
 | Cancellation policy | "What if I can't come?" | A few lines to a page |
 | Terms of service | "What have we both legally agreed to?" | Several pages, checked by a lawyer |
 
-If your main headache is people backing out at the last minute, start with our [cancellation policy templates](/blog/cancellation-policy-templates/). They go deeper on notice windows and fees. This page covers everything around that.
+If your main problem is late cancellations, start with our [cancellation policy templates](/blog/cancellation-policy-templates/), which cover notice windows and fees in more detail. This page covers the rest of the booking process.
 
 ## What Makes a Good Booking Policy?
 
-- **It follows the client's day.** Put the rules in the order people meet them: booking, paying, arriving, changing. They'll find the line they need without reading the rest.
-- **It tells people when they're officially booked.** Many mix-ups start with someone who thought a DM counted. Say what a real confirmation looks like.
-- **It's honest about time.** If a two-hour window is the best you can do, say so. People can plan around a window, and they get upset about a promise you miss.
-- **It uses "we" for limits and "you" for choices.** "We can hold your table for 15 minutes" lands more gently than "You must arrive on time."
-- **It has a date on it.** When you update the policy, the date shows clients which version they agreed to.
+- **It follows the order of the visit.** List the rules in the order clients need them: booking, paying, arriving, and changing. They can find the line they need without reading the rest.
+- **It explains when a booking is confirmed.** Many mix-ups start with someone who thought a DM counted as a booking. Describe what a real confirmation looks like.
+- **It's honest about time.** If a two-hour window is the best you can offer, say so. Clients can plan around a window, but they get upset when you miss a promised time.
+- **It uses "we" for limits and "you" for choices.** "We can hold your table for 15 minutes" sounds more polite than "You must arrive on time."
+- **It includes a date.** When you update the policy, the date shows clients which version they agreed to.
 
 ## 28 Booking Policy Templates
 
-Numbers and names in [brackets] are there for you to change. If you take large deposits or store card details, it's a good idea to have a lawyer look over the final wording.
+Replace the numbers and names in [brackets] with your own. If you take large deposits or store card details, ask a lawyer to review the final wording.
 
 ### Complete Booking Policies
 
@@ -332,9 +332,9 @@ Numbers and names in [brackets] are there for you to change. If you take large d
 
 [[TPL money]]
 
-### Arrivals, Changes and Waitlists
+### Arrivals, Changes, and Waitlists
 
-People forgive a lot when the rule goes both ways, so try to include the clause about you running late too.
+Include the clause about what happens if you're running late too. Clients are more likely to accept a rule that applies to both sides.
 
 [[TPL timing]]
 
@@ -342,7 +342,7 @@ People forgive a lot when the rule goes both ways, so try to include the clause 
 
 ### Who Can Book and Who Can Come Along
 
-A "no pets" rule is fine, as long as it doesn't apply to service dogs. Under the ADA, staff [may ask only two questions](https://www.ada.gov/resources/service-animals-faqs/) about a service dog, and they can't ask for paperwork.
+You can have a "no pets" rule, as long as it doesn't apply to service dogs. Under the ADA, staff [may ask only two questions](https://www.ada.gov/resources/service-animals-faqs/) about a service dog, and they can't ask for paperwork.
 
 [[TPL people]]
 
@@ -350,15 +350,15 @@ A "no pets" rule is fine, as long as it doesn't apply to service dogs. Under the
 
 [[TPL industry]]
 
-### Short Wording for Emails, Calls and Social Media
+### Short Wording for Emails, Calls, and Social Media
 
 [[TPL placement]]
 
-## Match Your Calendar Settings to Your Policy
+## How to Match Your Calendar Settings to Your Policy
 
-This step is easy to miss, and it saves the most trouble. If your policy says "book at least a day ahead" but your booking page still offers 3 PM today, the page wins. Clients will book what it lets them book.
+Your booking page needs to follow the same rules as your policy. If your policy says "book at least a day ahead" but your booking page still offers 3 PM today, clients will book the 3 PM slot.
 
-Go through your policy line by line and look for a setting that does the same job.
+Go through your policy line by line and find the setting that matches each rule.
 
 | If your policy says... | Look for this setting |
 |---|---|
@@ -370,51 +370,51 @@ Go through your policy line by line and look for a setting that does the same jo
 | "A deposit saves your spot" | Payment at booking |
 | "We confirm by email" | Confirmation and reminder emails |
 
-Google Calendar's booking pages have most of these. You'll find the minimum notice and the booking window under [Scheduling window](https://support.google.com/calendar/answer/11423292?hl=en), with buffer time and the daily limit under booked appointment settings. Calendly and Cal.com can do this as well, and our [Calendly vs Cal.com](/blog/calendly-vs-cal-com/) comparison may help if you're choosing between them.
+Google Calendar's booking pages have most of these. You'll find the minimum notice and the booking window under [Scheduling window](https://support.google.com/calendar/answer/11423292?hl=en), with buffer time and the daily limit under booked appointment settings. Calendly and Cal.com can do this as well, and our [Calendly vs Cal.com](/blog/calendly-vs-cal-com/) comparison can help you choose between them.
 
-When you're done, book a visit with yourself from your phone. Try to break a rule on purpose, and you'll see which ones your calendar really enforces.
+When you're done, make a test booking from your phone. Try to break a rule on purpose, so you can see which ones your calendar enforces.
 
-## Six Decisions to Make First
+## Six Decisions to Make Before You Write Your Policy
 
-You'll fill in the brackets faster if you settle these before you start. A chat with whoever answers your phone is a good way to do it, because they know which questions come up every day.
+You'll fill in the brackets faster if you settle these six questions first. Ask the person who answers your phone for input, because they know which questions come up every day.
 
-1. **What's the shortest notice you can handle without stress?** Think about your worst Tuesday.
-2. **How long can one late client wait before the next one suffers?** That's your grace period.
-3. **Which bookings hurt when they fall through?** Those are the ones that need a deposit. The rest may not.
-4. **How many times can someone move a date?** Two is generous, and it still stops the endless shuffle.
-5. **Who has to be there?** An adult to approve work, a parent to sign, or everyone in the group.
-6. **What will you do for a regular who breaks a rule once?** Decide now, so it isn't up to whoever's on shift.
+1. **What's the shortest notice you can handle?** Base it on your busiest day.
+2. **How long can you wait for a late client before the next one is delayed?** That's your grace period.
+3. **Which bookings cost you the most when they're canceled?** Those need a deposit. The rest may not.
+4. **How many times can someone move a date?** Two is generous, and it still prevents repeated changes.
+5. **Who has to be there?** It could be an adult to approve work, a parent to sign, or everyone in the group.
+6. **What will you do when a regular client breaks a rule once?** Decide now, so every staff member gives the same answer.
 
-## What About People Who Call to Book?
+## How to Share Your Booking Policy by Phone
 
-Plenty of clients will skip your lovely booking page and pick up the phone. They won't have read a word of your policy, so the person who answers needs to share the key points in a friendly way. The phone script above takes about 20 seconds.
+Clients who call to book usually haven't read your policy, so the person who answers needs to share the key points. The phone script above takes about 20 seconds.
 
-If nobody's free to answer, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=booking-policy-templates), from the team behind Morning Telos, can take the call. It reads your website to learn your hours and policies, so callers hear the same rules your booking page shows. Then it books the visit by voice, in English or Spanish, and texts the client a confirmation. The first 14 days are free. Morning Telos itself doesn't answer calls, so the two cover different sides of your front desk.
+If nobody's free to answer, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=booking-policy-templates), from the team behind Morning Telos, can take the call. It reads your website to learn your hours and policies, so callers hear the same rules your booking page shows. Then it books the visit by voice, in English or Spanish, and texts the client a confirmation. The first 14 days are free. Morning Telos itself doesn't answer calls.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
-## How Cleo Keeps Bookings in Line
+## How Morning Telos Helps You Follow Your Booking Policy
 
-Morning Telos has a scheduling teammate named Cleo. When you ask her to set up a visit, or a client replies to a form in your inbox, she checks your calendar first and drafts an email with times that are open. She won't book over something that's already there.
+Cleo is the AI scheduling employee in Morning Telos. When you ask her to set up a visit, or a client replies to a form in your inbox, she checks your calendar first and drafts an email with times that are open. She won't book over an existing appointment.
 
-You can also set up different kinds of visits, each with its own length and hours. In the sample below, quick calls run Monday to Saturday, while install consults are only offered on Tuesdays and Thursdays. That's a booking policy at work, without anyone having to explain it.
+You can also set up different types of visits, each with its own length and hours. In the sample below, quick calls run Monday to Saturday, while install consults are only offered on Tuesdays and Thursdays. Clients are only offered times that follow your rules.
 
 ![Morning Telos Meetings page with three booking links, each with its own length and hours (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
 [[MANUAL]]
 
-## Where a Booking Policy Can Go Wrong
+## Booking Policy Mistakes to Avoid
 
-- **It's written for the worst client you've ever had.** Most people are lovely. Write for them, and keep one firm line for the rare exception.
-- **It hides the deposit.** Surprises at checkout make people close the page. Mention it next to the price.
-- **It uses a lot of capital letters.** "NO REFUNDS. NO EXCEPTIONS." may be meant for one person, and everybody else reads it too.
-- **Staff can't explain it.** If someone new can't give the reason for a rule, it may be time to drop the rule.
-- **It never gets looked at again.** Put a reminder on your calendar for the start of your slow season, and check whether each line still earns its place.
+- **It's written for your most difficult client.** Most clients follow the rules. Write for them, and include one firm line for exceptions.
+- **It hides the deposit.** Unexpected costs at checkout make people leave. Mention the deposit next to the price.
+- **It uses a lot of capital letters.** "NO REFUNDS. NO EXCEPTIONS." may be meant for one person, but every client reads it.
+- **Staff can't explain it.** If a new employee can't give the reason for a rule, consider removing the rule.
+- **It never gets updated.** Set a calendar reminder for the start of your slow season, and check whether you still need each line.
 
 [[OFFER]]
 
-## Your First Draft Can Be Five Lines
+## Start with a Short Booking Policy
 
-Start with the short version at the top and live with it for a month. Each time someone asks a question it doesn't answer, add one clause from this page. Before long you'll have a policy that fits your business, because your own clients helped write it.
+Start with the short version at the top of this page and use it for a month. Each time a client asks a question it doesn't answer, add one clause from the templates above.
 
-When you're ready for help with the calendar side, you can [start with 14 free days of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=booking-policy-templates). If your bookings happen at people's homes, have a look at how it fits crews on the road on the [home services page](/solutions/home-services/). Happy booking, and may everyone arrive on time.
+For help with the calendar side, [start a 14-day free trial of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=booking-policy-templates). If your bookings take place at clients' homes, the [home services page](/solutions/home-services/) explains how it works for mobile crews.

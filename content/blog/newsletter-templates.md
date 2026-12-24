@@ -1,27 +1,27 @@
 ---
 title: "50+ Newsletter Templates (Copy & Paste)"
-description: "54 email newsletter templates for small businesses: monthly updates, tips, offers, seasonal news and win-backs, with versions for shops, salons and clinics."
+description: "54 email newsletter templates for small businesses: monthly updates, tips, offers, seasonal news, and win-backs, with versions for shops, salons, and clinics."
 category: templates
 date: 2027-01-26
 image: /img/blog/newsletter-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
-  title: "Writing a newsletter every month?"
-  text: "Finding something to say, writing it and checking every link can eat a whole afternoon. Cyrus can draft each issue in your voice and send it."
+  title: "Do you write a newsletter every month?"
+  text: "Planning topics, writing the issue, and checking every link takes time. Cyrus can draft each issue in your voice and send it."
   link_text: "See how Cyrus works"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Your newsletter, drafted every month"
-  text: "Cyrus plans and writes your newsletter in your voice, sends you a test, and sends it from your own Gmail or Outlook."
+  title: "Get your newsletter drafted every month"
+  text: "Cyrus plans and writes your newsletter in your voice, then sends it from your own Gmail or Outlook."
   points:
     - "Ideas and drafts every month"
     - "Written in your own voice"
     - "A test email before it sends"
     - "Only to people who signed up"
   cta: "Start your free trial"
-promo: "Out of ideas this month? [Cyrus](/ai-employees/ai-email-marketing/), the Morning Telos email marketer and can draft your next issue from your notes."
+promo: "Need ideas for this month's issue? [Cyrus](/ai-employees/ai-email-marketing/), the Morning Telos email marketer, can draft your next newsletter from your notes."
 templates:
   monthly:
     - title: "Classic monthly update"
@@ -755,33 +755,33 @@ templates:
         [Business]
 faqs:
   - q: "How often should a small business send a newsletter?"
-    a: "Once a month is a good start for most small businesses. Shops with frequent new products may send weekly. Pick a schedule you can keep, because a regular monthly email beats a weekly one that stops after a month."
+    a: "Once a month is a good start for most small businesses. Shops with frequent new products may send weekly. Pick a schedule you can keep, because a regular monthly email works better than a weekly one that stops after a month."
   - q: "What should I put in my newsletter?"
-    a: "One or two things your readers care about: a useful tip, news about your business, an offer or a customer story. Add one clear link to book, buy or reply. Leave out anything you wouldn't say to a customer in person."
+    a: "Include one or two things your readers care about: a useful tip, news about your business, an offer, or a customer story. Add one clear link to book, buy, or reply. Leave out anything you wouldn't say to a customer in person."
   - q: "How long should a newsletter be?"
     a: "Aim for 100 to 300 words for most issues. Readers skim on their phones, so use short paragraphs, a clear subject line and one main link."
   - q: "Who can I send my newsletter to?"
-    a: "Only people who gave you their email and agreed to hear from you, like customers who opted in and website sign-ups. Never add bought lists. Every newsletter needs an unsubscribe link and your mailing address."
+    a: "You can send it only to people who gave you their email and agreed to hear from you, such as customers who opted in and website sign-ups. Never add bought lists. Every newsletter needs an unsubscribe link and your mailing address."
   - q: "What's the best subject line for a newsletter?"
-    a: "A short, honest one that tells readers what's inside, like \"Our holiday hours\" or \"Is your furnace ready for winter?\" Use the same tone you use in the email itself."
+    a: "The best subject line is short, honest, and tells readers what's inside, such as \"Our holiday hours\" or \"Is your furnace ready for winter?\" Use the same tone you use in the email itself."
 ---
 
-> **Short answer:** A good newsletter shares one or two useful things, sounds like you and ends with one clear link. For example: "Hi [Name], here's what's new at [Business] this month: [update]. Tip of the month: [tip]. Ready to book? [Link]"
+> **Short answer:** A good newsletter shares one or two useful things, sounds like you, and ends with one clear link. For example: "Hi [Name], here's what's new at [Business] this month: [update]. Tip of the month: [tip]. Ready to book? [Link]"
 
-A newsletter keeps your business in front of people who already know you. It brings back past customers and gives them a reason to book again.
+Newsletter templates give you a ready structure for the emails you send to customers and subscribers. A regular newsletter reminds past customers about your business and gives them a reason to book again, but writing a new one every month takes time.
 
-The hard part is starting from a blank page every month. This guide gives you 54 newsletter templates you can copy, fill in and send.
+This guide includes 54 newsletter templates that you can copy, fill in, and send. They cover monthly updates, tips, seasonal emails, offers, announcements, events, and win-back emails.
 
-You'll find monthly updates, tips, seasonal emails, offers, announcements and win-back emails, plus versions for home services, clinics, salons, agencies, shops and gyms.
+There are also versions for home services, clinics, salons, agencies, shops, and gyms, along with a sending schedule by industry and a list of common mistakes.
 
 ## What Makes a Good Newsletter?
 
-- **One main idea:** pick one or two things to say. Save the rest for next month.
-- **A clear subject line:** tell readers what's inside. Plain words beat clever ones.
-- **Your own voice:** write the way you talk to customers. Use "you" and "we."
-- **One clear link:** to book, buy, read or reply. Don't make readers choose from ten.
-- **A steady schedule:** same week, same day, every month. People start to expect it.
-- **The legal basics:** send only to people who signed up, and include an unsubscribe link and your mailing address.
+- **One main idea:** Pick one or two things to say, and save the rest for next month.
+- **A clear subject line:** Tell readers what's inside. Plain wording works better than clever wording.
+- **Your own voice:** Write the way you talk to customers. Use "you" and "we."
+- **One clear link:** Ask readers to book, buy, read, or reply. Too many links make the next step unclear.
+- **A steady schedule:** Send in the same week and on the same day every month, so people know when to expect it.
+- **The legal basics:** Send only to people who signed up, and include an unsubscribe link and your mailing address.
 
 ## 54 Newsletter Templates
 
@@ -793,19 +793,19 @@ Fill in the brackets with your own details. Your email tool or inbox should add 
 
 ### Tips and how-to newsletters
 
-Tips are the easiest way to give readers something useful, even when you have no news.
+Tips give readers something useful, even in months when you have no news to share.
 
 [[TPL tips]]
 
 ### Seasonal and holiday newsletters
 
-If you close for the holidays, update your phone greeting too. These after-hours voicemail scripts include holiday versions.
+If you close for the holidays, update your phone greeting too. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) include holiday versions.
 
 [[TPL seasonal]]
 
 ### Offers and promotions
 
-Keep offers to one or two issues a quarter. If every email has a deal, people start to wait for one.
+Limit offers to one or two issues a quarter. If every email includes a deal, people start to wait for one before they buy.
 
 [[TPL offers]]
 
@@ -817,13 +817,13 @@ Keep offers to one or two issues a quarter. If every email has a deal, people st
 
 ### Stories and behind the scenes
 
-People like to know who they're buying from. The same story you tell on your website works here too. These about us page templates can help you find it.
+Stories help readers get to know the people behind your business. You can reuse the story from your website here.
 
 [[TPL stories]]
 
-### Events, classes and open houses
+### Events, classes, and open houses
 
-An event usually takes more than one email, plus somewhere to sign up. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=newsletter-templates), from the team behind Morning Telos, plans the whole campaign and then drafts the emails and the form together, so your date and details match everywhere.
+An event usually needs more than one email, plus a sign-up form. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=newsletter-templates), from the team behind Morning Telos, plans the whole campaign and then drafts the emails and the form together, so your date and details match everywhere.
 
 [[TPL events]]
 
@@ -839,7 +839,7 @@ Send these to people who haven't opened or booked in a while. A clean list helps
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-In Morning Telos, newsletters are a job for [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer. He writes each issue in your voice and sends you a test. Then he sends it from your own Gmail or Outlook, a few emails at a time, so he suits small lists of customers better than very large ones.
+In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, handles newsletters. He writes each issue in your voice and sends it from your own Gmail or Outlook. Emails go out a few at a time, so he suits small customer lists better than very large ones.
 
 [[MANUAL]]
 
@@ -854,20 +854,20 @@ In Morning Telos, newsletters are a job for [Cyrus](/ai-employees/ai-email-marke
 | Shops and boutiques | Weekly or every 2 weeks | New arrivals, offers, events |
 | Gyms and studios | Monthly | New classes, member shout-outs, challenges |
 
-Plan your topics a few months ahead. A simple list of 12 ideas, one per month, makes the writing much faster.
+Plan your topics a few months ahead. A list of 12 ideas, one per month, makes the writing much faster.
 
-## Mistakes to Avoid
+## Newsletter Mistakes to Avoid
 
 - **Sending to people who never signed up.** Only email customers who opted in and people who joined your list.
-- **Packing in too much.** A newsletter with ten updates gets skimmed and closed.
+- **Including too much.** Readers tend to skim a newsletter with ten updates and then close it.
 - **Forgetting the link.** Every issue needs one clear next step.
-- **Going silent for months.** If you skip too long, people forget why they're getting your email.
-- **Only selling.** Mix in tips, stories and news so people want to open the next one.
-- **Not sending a test.** Check the subject line, links and names on your own phone before it goes out.
+- **Stopping for months.** After a long gap, people forget why they're getting your email.
+- **Only selling.** Include tips, stories, and news so people have a reason to open the next issue.
+- **Not sending a test.** Check the subject line, links, and names on your own phone before it goes out.
 - **Sharing private details.** Clinics should keep newsletters general and never mention a patient's visit or health.
 
 [[OFFER]]
 
-## Keep Your Newsletter Going
+## Start Sending Your Newsletter
 
-The newsletter that works is the one you actually send, month after month. If you'd like help writing each issue, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=newsletter-templates). You can also see how it helps [home service businesses](/solutions/home-services/) stay in touch with past customers.
+A newsletter works best when you send it on a regular schedule, so choose a template you can fill in quickly and repeat every month. If you'd like help writing each issue, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=newsletter-templates). You can also see how it helps [home service businesses](/solutions/home-services/) stay in touch with past customers.

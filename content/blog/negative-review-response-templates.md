@@ -1,27 +1,27 @@
 ---
 title: "21+ Negative Review Response Templates (Copy & Paste)"
-description: "Copy-and-paste replies to bad reviews: fair complaints, price gripes, 3-star reviews, fakes and mix-ups, plus what to report and what to say after the fix."
+description: "Negative review response templates to copy and paste for fair complaints, price disputes, 3-star reviews, and fakes, plus when to report a review to Google."
 category: templates
 date: 2027-02-11
 image: /img/blog/negative-review-response-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene]
 manual:
-  title: "Is a bad review sitting there right now?"
-  text: "They're hard to answer when you're tired and a little hurt. Paste the review into your chat with Irene, tell her your side of it, and she'll write a calm first draft for you to edit and post."
+  title: "Need to reply to a bad review?"
+  text: "Paste the review into your chat with Irene and add your side of what happened. She writes a calm first draft for you to edit and post."
   link_text: "See how Irene helps"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Catch the problem before it turns into a review"
-  text: "Many bad reviews start as an email nobody answered. Irene sorts your inbox every morning and brings unhappy customers to you first. She drafts answers to the simple questions, too."
+  title: "Handle complaints before they become reviews"
+  text: "Many bad reviews start as an unanswered email. Irene sorts your inbox every morning, puts unhappy customers at the top, and drafts answers to simple questions."
   points:
     - "Upset customers flagged for you"
-    - "Calm drafts in your own voice"
+    - "Calm drafts written in your voice"
     - "Works in the apps you already use"
-    - "Try it for 14 days without a card"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "It's easier to write a kind reply when someone else goes first. In Morning Telos, you can hand [Irene](/ai-employees/ai-customer-support/) a review with a line about what happened. She drafts the reply, you change what you like, then you post it yourself on Google or Yelp."
+promo: "Morning Telos can write the first draft of a review reply. Give [Irene](/ai-employees/ai-customer-support/), its AI customer support employee, the review and a line about what happened. She drafts the reply, and you edit it and post it on Google or Yelp."
 templates:
   bare:
     - title: "One star, no words"
@@ -142,74 +142,74 @@ faqs:
   - q: "Should I reply to every negative review?"
     a: "Reply to almost all of them, because future customers read your answers as closely as the complaints. The main exceptions are reviews with threats or demands for money, which you should report without replying. For a legal matter, check with your lawyer before you post anything."
   - q: "Can I get a bad Google review removed?"
-    a: "Only if it breaks Google's rules, such as spam, hate speech or a fake experience. Google says it won't step into disagreements between businesses and customers. You can report a review from your Business Profile and appeal once if the first answer is no."
+    a: "You can get a bad Google review removed only if it breaks Google's rules, such as spam, hate speech, or a fake experience. Google says it won't step into disagreements between businesses and customers. You can report a review from your Business Profile and appeal once if the first answer is no."
   - q: "Can I offer a refund if they delete the review?"
-    a: "It's best not to link the two. Google bans offering money, discounts or free items in exchange for changing or removing a review. You can still refund someone because it's the right thing to do, as long as it doesn't depend on what they write."
+    a: "No. Google bans offering money, discounts, or free items in exchange for changing or removing a review, so keep the two separate. You can still refund a customer when a refund is the right response, as long as it doesn't depend on what they write."
   - q: "How long should a reply to a bad review be?"
-    a: "Two to five sentences is plenty. Say sorry and name the problem, then mention what changed and how to reach you. Longer replies tend to sound defensive, and most people stop reading before the end."
+    a: "Two to five sentences is enough for most replies. Apologize, name the problem, then mention what changed and how to reach you. Longer replies tend to sound defensive, and most people stop reading before the end."
   - q: "Can AI answer negative reviews for me?"
-    a: "It can write the first draft, which is often the hardest part. In Morning Telos, Irene drafts a reply from the review and your notes, then you edit it and post it yourself. A person should always read these before they go public, since a wrong detail can make things worse."
+    a: "AI can write the first draft, which is often the hardest part. In Morning Telos, Irene drafts a reply from the review and your notes, then you edit it and post it yourself. A person should always read these replies before they go public, since a wrong detail can make things worse."
 ---
-> **Short answer:** A good reply to a negative review says sorry, names the exact problem, says what you've changed and gives a direct way to reach you. For example: "[Name], 40 minutes past your appointment time is too long. We were a person short and didn't tell people at the door. We do now. I'm sorry. You can reach me at [Email address]. [Your name], owner."
+> **Short answer:** A good reply to a negative review says sorry, names the exact problem, says what you've changed, and gives a direct way to reach you. For example: "[Name], 40 minutes past your appointment time is too long. We were a person short and didn't tell people at the door. We do now. I'm sorry. You can reach me at [Email address]. [Your name], owner."
 
-A bad review can ruin your lunch. You worked hard, and now someone's worst day with you is sitting on your profile where everyone can see it. If you're feeling a bit stung, that's normal, and it's a good reason to start from a template instead of a blank box.
+A negative review response is a public reply to a customer complaint on Google, Yelp, or another review site. It's hard to write well when you're upset, and a defensive answer can do more damage than the review. A template gives you a calm starting point.
 
-It may help to know who you're writing for. The reviewer will see your reply, but so will every person who looks you up next month. They're trying to work out what happens at your business when something goes wrong, and a calm answer tells them.
+The reviewer will see your reply, and so will everyone who looks up your business later. Those future customers want to know how you handle problems, so write with them in mind.
 
-Below are 29 replies you can copy, from fair complaints to fakes. You'll also find a table to help you decide when to reply and when to report it instead.
+This guide has 29 replies you can copy, from fair complaints to fake reviews. It also includes a table to help you decide when to reply and when to report, the steps for reporting a review on Google, and the mistakes that make a bad review worse.
 
 ## Should You Reply or Report It?
 
-Before you write anything, take a minute to work out what kind of review you have.
+Before you write anything, identify which kind of review you have. The right first step depends on it.
 
-| What you're looking at | What to do first |
+| Type of review | What to do first |
 |---|---|
 | A real customer with a real problem | Reply within a day or two, then fix it privately |
-| A real customer, but the details are wrong | Reply once, politely, and offer to compare notes |
-| A review that seems to be for someone else | Reply kindly, then report it |
-| Spam, hate speech or a made-up visit | Report it, and add a short, neutral reply while you wait |
+| A real customer, but the details are wrong | Reply once, politely, and offer to compare records |
+| A review that seems to be for another business | Reply politely, then report it |
+| Spam, hate speech, or a made-up visit | Report it, and add a short, neutral reply while you wait |
 | A burst of 1-star reviews, then a demand for money | Don't reply and don't pay. Save the evidence and use Google's [extortion report form](https://support.google.com/business/answer/16404809?hl=en) |
 | Anything involving a lawyer | Talk to your lawyer first |
 
-That fifth row is a known scam. Google's advice is to avoid engaging with the people behind it, because paying can invite more of the same.
+The burst of 1-star reviews in the fifth row is a known scam. Google advises businesses to avoid engaging with the people behind it, because paying can invite more of the same.
 
 ## What Makes a Good Negative Review Response?
 
-- **It uses their words.** If they wrote "cold soup," say "cold soup." It shows a person read the whole thing.
-- **It owns the part that's yours.** You can be sorry about the wait without taking blame for the weather.
+- **It uses the customer's words.** If they wrote "cold soup," say "cold soup." It shows that a person read the whole review.
+- **It takes responsibility for your part.** You can apologize for the wait without accepting blame for things you don't control, such as the weather.
 - **It mentions a change.** "We've added a second person on Fridays" gives the next reader a reason to try you.
-- **It moves the details elsewhere.** Bills, health and personal history all belong in a private message.
-- **It's signed.** On Google, your reply [appears under the business name](https://support.google.com/business/answer/3474050?hl=en), so adding your first name is the only way people will know who's talking.
+- **It moves private details elsewhere.** Bills, health information, and personal history belong in a private message.
+- **It's signed.** On Google, your reply [appears under the business name](https://support.google.com/business/answer/3474050?hl=en), so adding your first name is the only way readers will know who wrote it.
 
 ## 29 Negative Review Response Templates
 
-Swap in your own details, and change at least one sentence so it could only be about this review.
+Add your own details, and change at least one sentence so the reply fits only this review.
 
 ### Low ratings with little to go on
 
-You can't fix what you can't see, so the goal here is to open a door.
+These reviews don't explain what went wrong. The goal of your reply is to ask for details and offer a way to get in touch.
 
 [[TPL bare]]
 
 ### Fair complaints
 
-These are the most useful reviews you'll get, even though they sting. Say what happened in plain words and what you did about it.
+Fair complaints are the most useful reviews you'll get, because they point to something you can fix. Say what happened in plain words and what you did about it.
 
 [[TPL fair]]
 
-A quick note on that phone complaint, since it comes up so often for local businesses. If people keep telling you they can't get through, the reply only helps once. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=negative-review-response-templates), from the team behind Morning Telos, picks up every call, including the ones that come in while you're with a customer. It speaks English and Spanish, books people in and texts them the details, all on your current number. You can test it free for 14 days and see how many calls you've been missing.
+Missed calls are a common complaint for local businesses, and a reply won't fix the cause. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=negative-review-response-templates), from the team behind Morning Telos, picks up every call, including the ones that come in while you're with a customer. It speaks English and Spanish, books appointments, and texts callers the details, all on your current number. It has a 14-day free trial, which also shows you how many calls you've been missing.
 
 ![RiseLocale homepage showing a 24/7 AI phone agent for service businesses](/img/blog/shots/riselocale.webp)
 
 ### Complaints about money
 
-Look at the bill before you reply. If you got it wrong, say so and skip the explanation.
+Check the bill before you reply. If you got it wrong, say so and skip the explanation.
 
 [[TPL money]]
 
 ### Three-star reviews
 
-Three stars often means "I nearly liked it." These people are the easiest to win back, so they deserve a real answer.
+A three-star review often means the customer nearly liked the experience. These customers are the easiest to win back, so give them a specific answer.
 
 [[TPL middle]]
 
@@ -217,37 +217,37 @@ Three stars often means "I nearly liked it." These people are the easiest to win
 
 ### Reviews you don't agree with
 
-Keep these short and neutral. Even when you're sure it's fake, accusing someone in public tends to look worse than the review itself.
+Keep these replies short and neutral. Even when you're sure a review is fake, accusing someone in public tends to look worse than the review itself.
 
 [[TPL disputed]]
 
 ### Reviews that need extra care
 
-For all four of these, it's wise to slow down and have someone else read your reply. If you run a health practice, take the last one seriously: the US health department has reached settlements with practices that shared patient details in review replies, including one that [paid $30,000](https://www.techtarget.com/healthtechsecurity/news/366594301/HHS-Reaches-Settlement-With-NJ-Provider-Over-Potential-HIPAA-Privacy-Rule-Violations).
+For all four of these, take your time and have someone else read your reply before you post it. The last one matters most for health practices. The US health department has reached settlements with practices that shared patient details in review replies, including one that [paid $30,000](https://www.techtarget.com/healthtechsecurity/news/366594301/HHS-Reaches-Settlement-With-NJ-Provider-Over-Potential-HIPAA-Privacy-Rule-Violations).
 
 [[TPL careful]]
 
 ### After you've made it right
 
-The public reply is only half the job. A private follow-up is often what changes someone's mind.
+After the public reply, follow up in private. The private message is often what changes a customer's mind.
 
 [[TPL after]]
 
-## Turning a Defensive Reply Into a Good One
+## How to Rewrite a Defensive Review Reply
 
-Most of us write the defensive version first. That's fine, as long as it stays in your notes. Here's one for a made-up café:
+A first draft often comes out defensive. Keep that version in your notes, then rewrite it. Here's an example from a made-up café:
 
 > **First draft:** "We're sorry you feel that way, but we were extremely busy and most customers were happy. Your coffee was remade twice and you still complained. Our reviews speak for themselves."
 
-Every fact in it might be true. Still, a stranger reading it sees a café that argues with customers. Here's the same story with the heat taken out:
+Every fact in this draft might be true, but a stranger reading it sees a café that argues with customers. Here's the same reply without the defensive tone:
 
 > **Second draft:** "Hi Marcus, we remade your flat white twice and still didn't get it right. I'm sorry. It was a packed Saturday and we rushed. If you give us another go, ask for Lena and I'll make it myself."
 
-The second draft admits the same facts. It works because Lena talks about the coffee and leaves the customer's behavior out of it. If you write yours in the morning, try coming back to it after lunch before you post.
+The second draft admits the same facts. It works because it talks about the coffee and leaves the customer's behavior out of it. If you can, wait a few hours and reread your own reply before you post it.
 
 ## How to Report a Review on Google
 
-If a review breaks the rules, reporting it is free and takes a couple of minutes:
+Reporting a review that breaks Google's rules is free and takes a couple of minutes:
 
 1. Open your Business Profile and choose **Read reviews**.
 2. Find the review and select **Report**.
@@ -255,15 +255,15 @@ If a review breaks the rules, reporting it is free and takes a couple of minutes
 4. Check back in a few days, since Google says a decision [usually takes several days](https://support.google.com/business/answer/4596773?hl=en).
 5. If the answer is no and you still disagree, send your one appeal through the Reviews Management Tool.
 
-Google asks businesses not to report a review only because they dislike it. A fair but painful review will stay up, so your time is better spent on the reply.
+Google asks businesses not to report a review only because they dislike it. A fair but critical review will stay up, so your time is better spent on the reply.
 
-## Things That Make It Worse
+## Mistakes That Make a Negative Review Worse
 
 - **Threatening the reviewer.** In the US, using false claims or groundless legal threats to get a review taken down [breaks a federal rule](https://www.law.cornell.edu/cfr/text/16/465.7).
 - **Offering a gift for a better rating.** It's against Google's policy, and a screenshot of the offer can easily end up online.
-- **Asking friends to bury it.** Google can [block new reviews or show a warning](https://support.google.com/business/answer/14114287?hl=en) on a profile caught with fake ones, which hurts far more than a single bad rating.
-- **Pasting the same reply everywhere.** People scroll. When they see "We apologize for any inconvenience" six times in a row, the apology stops meaning anything.
-- **Replying again and again.** One public answer is enough, with a short update once it's fixed. Everything in between is better in private.
+- **Asking friends to post positive reviews.** Google can [block new reviews or show a warning](https://support.google.com/business/answer/14114287?hl=en) on a profile caught with fake ones, which does far more harm than a single bad rating.
+- **Pasting the same reply everywhere.** Readers see several of your replies at once. When "We apologize for any inconvenience" appears six times in a row, the apology loses its meaning.
+- **Replying again and again.** Post one public answer, then add a short update once the problem is fixed. Handle everything in between in private.
 
 [[MANUAL]]
 
@@ -271,8 +271,8 @@ Google asks businesses not to report a review only because they dislike it. A fa
 
 [[OFFER]]
 
-## Answer the Oldest One First
+## Start With Your Oldest Unanswered Review
 
-Open your reviews, sort by lowest and find the oldest one you never answered. A reply six months late still helps the people reading today, and starting there makes the next one easier.
+Open your reviews, sort by lowest, and find the oldest one you never answered. A reply that's six months late still helps people reading your profile today. Then work forward to the newest.
 
-When you're ready for some lighter work, our [positive review response templates](/blog/positive-review-response-templates/) will help you thank the people who love you. And if unanswered emails are where your bad reviews begin, [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=negative-review-response-templates). Local trades can see how the team fits on the [home services page](/solutions/home-services/). You've got this, and one bad review won't undo your good work.
+For happy customers, use our [positive review response templates](/blog/positive-review-response-templates/). If unanswered emails are causing your bad reviews, Morning Telos can help: Irene sorts your inbox, flags upset customers, and drafts replies. You can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=negative-review-response-templates). Local trades can see how the AI employees fit their work on the [home services page](/solutions/home-services/).

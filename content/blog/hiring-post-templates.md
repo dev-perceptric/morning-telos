@@ -1,27 +1,27 @@
 ---
 title: "40+ Hiring Post Templates (Copy & Paste)"
-description: "Hiring post templates for small businesses: short job posts, posts with pay and hours, referrals, first jobs, seasonal help, five platforms and six trades."
+description: "Copy 45 hiring post templates for small businesses, including short job posts, posts with pay and hours, referrals, seasonal roles, platforms, and trades."
 category: templates
 date: 2027-02-10
 image: /img/blog/hiring-post-templates.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, cleo]
 manual:
-  title: "Hiring on top of your actual job?"
-  text: "Posting the opening, reposting it, answering questions and finding interview times can fill whole evenings. Your AI team can draft the posts and set up the interviews while you keep the business running."
+  title: "Save time on hiring"
+  text: "Writing job posts, answering questions, and scheduling interviews takes hours. Your AI team can draft the posts and set up the interviews while you run the business."
   link_text: "See how the posts get made"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "Fill the role without living in your inbox"
-  text: "Leo drafts a run of hiring posts from your job notes, and Cleo offers interview times that fit your calendar."
+  title: "Get help with hiring posts and interviews"
+  text: "Leo drafts a series of hiring posts from your job notes, and Cleo offers interview times that fit your calendar."
   points:
-    - "Fresh wording for every repost"
+    - "New wording for every repost"
     - "Pay and hours stated the same way each time"
-    - "Interview times that fit your day"
+    - "Interview times that fit your schedule"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
-promo: "Reposting the same opening gets stale by week two. [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos can write new versions from one set of job notes."
+promo: "Need fresh wording each time you repost an opening? [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos can write new versions from one set of job notes."
 templates:
   quick:
     - title: "The plain one"
@@ -356,65 +356,65 @@ templates:
         [He/She/They] comes to us from [background], is very good at [skill] and has strong opinions about [harmless topic]. You'll see [him/her/them] from [Day].
 faqs:
   - q: "What should I write in a hiring post?"
-    a: "Lead with the job title and the town, then give the pay range, the hours and how to apply. Add one true detail about the work so people can picture it. Anything longer, like the full list of duties, can sit on the page your link opens."
+    a: "Start a hiring post with the job title and the town, and then give the pay range, the hours, and how to apply. Add one true detail about the work so people know what to expect. Put longer information, such as the full list of duties, on the page your link opens."
   - q: "Should I put the pay in a hiring post?"
-    a: "Yes, if you can. It saves you and the applicant a wasted call, and a number of states now require a pay range in job ads. The rules differ by state and company size, and remote jobs can fall under them too, so check yours before you post."
+    a: "Yes, include the pay if you can. It saves time for you and the applicant, and a number of states now require a pay range in job ads. The rules differ by state and company size, and they can also cover remote jobs, so check the rules that apply to you before you post."
   - q: "What words should I avoid in a job post?"
-    a: "Avoid wording that hints at a preferred age, sex, religion or background, such as \"recent graduates,\" \"young team\" or \"waitress.\" Describe the task and the skill, and use neutral titles like server or technician. If you're unsure about a line, an employment lawyer can check it quickly."
+    a: "Avoid wording that suggests a preferred age, sex, religion, or background, such as \"recent graduates,\" \"young team,\" or \"waitress.\" Describe the task and the skill, and use neutral titles such as server or technician. If you're unsure about a phrase, ask an employment lawyer to check it."
   - q: "How often should I repost a job opening?"
-    a: "Once or twice a week while the role is open is reasonable. Change the angle each time, so one post leads with pay, the next with the schedule and another with the team. When you fill the job, post that as well, so people stop applying."
+    a: "Repost a job opening once or twice a week while the role is open. Change the focus each time, so one post starts with pay, the next with the schedule, and another with the team. When you fill the job, post an update so people stop applying."
   - q: "Where should a small business post a job?"
-    a: "Start where your customers and staff already are, which is usually your Facebook Page, local groups, Instagram and a sign in the window. LinkedIn suits office and management roles. A job board widens the pool, and the wording from these templates works there too."
+    a: "Start where your customers and staff already are, which is usually your Facebook Page, local groups, Instagram, and a sign in the window. LinkedIn works well for office and management roles. A job board reaches more people, and you can use these templates there too."
 ---
-> **Short answer:** A good hiring post gives the job title, the town, the pay range, the hours and one easy way to apply, all in the first few lines. For example: "We're hiring a front desk assistant in Boise. $19 to $22 an hour, Monday to Thursday, 8 to 4. Send your name and number to apply. No resume needed yet."
+> **Short answer:** A good hiring post gives the job title, the town, the pay range, the hours, and one easy way to apply, all in the first few lines. For example: "We're hiring a front desk assistant in Boise. $19 to $22 an hour, Monday to Thursday, 8 to 4. Send your name and number to apply. No resume needed yet."
 
-Good people scroll past job posts all day. A lot of them say "join our dynamic team" and leave out the pay, so there's nothing to stop for.
+Hiring post templates help you write clear job posts that show applicants the pay, the hours, and how to apply. Many job posts use general phrases such as "join our dynamic team" and leave out the pay, so qualified people don't stop to read them.
 
-A small business can do much better, because you know things a big company would never put in an ad. You know the shift ends at 3:30. You know who trains the new person and what the van smells like.
+Small businesses can include details that larger companies often leave out. You can explain who trains the new person, what the work is like each day, and that the shift ends at 3:30.
 
-These 45 hiring post templates are built around details like that. Some take thirty seconds to fill in. Others go deeper, for roles that are harder to fill. There are versions for different platforms and trades, plus what to post once you've found someone.
+This guide includes 45 hiring post templates for small business owners. Some take thirty seconds to fill in, and others give more detail for roles that are harder to fill. You'll also find versions for different platforms and trades, messages to send after people apply, and a two-week posting plan.
 
 ## What Makes a Good Hiring Post?
 
-- **The facts come first.** Someone reading on a lunch break wants to know if the pay and the hours work for their life. If they do, they'll read the rest.
-- **It describes one real thing about the job.** "You'll work in pairs" tells a cleaner more than a paragraph about company culture.
-- **Applying is easy on a phone.** A resume lives on a laptop at home. A name, a number and two questions can be typed on the bus.
-- **It lists only true must-haves.** Every extra requirement gives a good person a reason to rule themselves out, so keep the list to what they can't learn on the job.
-- **It says when you'll reply.** People remember the places that wrote back, even when the answer was no.
+- **It starts with the facts.** Applicants want to know if the pay and the hours suit them before they read the rest.
+- **It describes one real detail about the job.** "You'll work in pairs" tells a cleaner more than a paragraph about company culture.
+- **It's easy to apply on a phone.** Many people don't keep a resume on their phone, but they can type a name, a number, and two short answers.
+- **It lists only true requirements.** Every extra requirement can discourage a qualified person, so leave out anything they can learn on the job.
+- **It says when you'll reply.** Applicants remember the businesses that wrote back, even when the answer was no.
 
 ## 45 Hiring Post Templates
 
-Replace the [brackets] with your own details. If you're short on time, use "The plain one" today and a longer version later in the week.
+Replace the [brackets] with your own details. If you're short on time, use "The plain one" today and post a longer version later in the week.
 
-### Short posts for this afternoon
+### Short posts to publish today
 
 [[TPL quick]]
 
-### Posts with pay, hours and the full picture
+### Posts with pay, hours, and full details
 
 [[TPL details]]
 
 ### Show what the job is like
 
-A phone photo of the workspace helps these along. It lets people imagine themselves there, which is half of deciding to apply.
+Add a phone photo of the workspace to these posts. It shows applicants where they'd be working and can help them decide to apply.
 
 [[TPL inside]]
 
-### Posts in someone's own voice
+### Posts from your team
 
-Applicants trust the people who'd be sitting next to them. Ask a team member to write theirs in their own words, and try to resist tidying it up too much.
+Applicants trust the people they'd work with. Ask a team member to write the post in their own words, and keep your edits light.
 
 [[TPL voices]]
 
 [[PROMO]]
 
-### First jobs, fresh starts and career changes
+### First jobs, fresh starts, and career changes
 
 [[TPL first_jobs]]
 
-### Seasonal, part-time and urgent roles
+### Seasonal, part-time, and urgent roles
 
-For a lot of parents, students and second-job holders, the schedule is the whole decision. Put it in the first line.
+For many parents, students, and people with other jobs, the schedule decides whether they apply. Put it in the first line.
 
 [[TPL timing]]
 
@@ -426,17 +426,17 @@ For a lot of parents, students and second-job holders, the schedule is the whole
 
 [[TPL trades]]
 
-### After you've had replies
+### Messages for applicants and updates
 
-These take a minute each, and they're a kindness to everyone who applied. They also mean your next opening starts with a warmer audience.
+Each of these takes about a minute to send. Replying to everyone who applied is considerate, and it makes people more likely to consider your next opening.
 
 [[TPL after]]
 
 [[MANUAL]]
 
-## Wording to Check Before You Post
+## Job Post Wording to Check Before You Publish
 
-Trouble in job ads often comes from phrases that sound friendly. [The EEOC](https://www.eeoc.gov/prohibited-employment-policiespractices) says a job ad can't show a preference based on things like age, sex, religion or national origin, and it gives "recent college graduates" as an example of wording that may break the law. Swapping in the skill you're after usually makes the post clearer too.
+Some common phrases in job ads can cause legal problems. [The EEOC](https://www.eeoc.gov/prohibited-employment-policiespractices) says a job ad can't show a preference based on things like age, sex, religion, or national origin, and it gives "recent college graduates" as an example of wording that may break the law. Naming the skill you need is safer, and it usually makes the post clearer too.
 
 | If you were going to write | Try this |
 |---|---|
@@ -446,17 +446,17 @@ Trouble in job ads often comes from phrases that sound friendly. [The EEOC](http
 | Native English speaker | Clear spoken and written English |
 | Must have a car | Must be able to get to [Area] by 7 a.m. |
 
-Pay is the other thing to check. [Paychex's state guide](https://www.paychex.com/articles/compliance/pay-transparency-laws-by-state) counts 17 states plus Washington, D.C. with pay transparency laws as of August 2026, and some of them apply to very small teams. Even where it isn't required, a range up front saves everyone a phone call that ends at "oh, I see."
+Check the pay rules as well. [Paychex's state guide](https://www.paychex.com/articles/compliance/pay-transparency-laws-by-state) counts 17 states plus Washington, D.C. with pay transparency laws as of August 2026, and some of them apply to very small teams. Even where it isn't required, a pay range helps you avoid calls with applicants who need a different salary.
 
-This is general information, so for your own situation it's worth asking an employment lawyer or your state labor office.
+This is general information. For advice on your own situation, ask an employment lawyer or your state labor office.
 
 ## Make It Easy to Apply
 
-Picture somebody reading your post at the bus stop, then again at home on the couch. If the next step is "email your resume and cover letter," the couch wins.
+Many people read job posts on their phone. If you ask for a resume and cover letter by email, some of them won't finish the application.
 
-A short form gets around that. Ask for a name, a phone number, their town, when they could start and one question about the work, such as "What do you like about working with customers?" You can always ask for a resume later, once you've both decided it's worth a call.
+Use a short form instead. Ask for a name, a phone number, their town, when they could start, and one question about the work, such as "What do you like about working with customers?" You can ask for a resume later, once you've both decided to schedule a call.
 
-[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hiring-post-templates), from the team behind Morning Telos, is handy for this part. You describe the form in a sentence and it builds one you can share as a link, or you can begin with one of its 1,000 form templates. It can also send people an email when they fill the form in, so nobody is left wondering if it went through. There's a 30-day trial with no card, and plans [start at $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=hiring-post-templates).
+[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hiring-post-templates), from the team behind Morning Telos, can build this form for you. You describe the form in a sentence and share it as a link, or you can start with one of its 1,000 form templates. It can also email people when they submit the form, so they know you received it. There's a 30-day trial with no card, and plans [start at $49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=hiring-post-templates).
 
 ![Claritia homepage, a marketing platform with forms and email](/img/blog/shots/claritia.webp)
 
@@ -472,20 +472,20 @@ A short form gets around that. Ask for a name, a phone number, their town, when 
 | 11 | Schedule first or Pay first | Everywhere |
 | 14 | Still looking, or Role filled | Everywhere you posted |
 
-If you've had plenty of views and few applications by the end of week one, look at the pay and the hours before you rewrite the words. Those two things decide more than any sentence will.
+If you have plenty of views and few applications by the end of week one, review the pay and the hours before you rewrite the post. They usually affect applications more than the wording does.
 
-## How Morning Telos Helps While You're Hiring
+## How Morning Telos Helps with Hiring Posts
 
-You'd give Leo, the AI social media manager, the job notes once: title, pay, hours and what the day is like. He drafts the two weeks of posts and brings them to you to check. [Cleo](/ai-employees/ai-scheduling-assistant/), the scheduling assistant, handles the calendar side by offering interview times around your existing appointments. Choosing the person is still entirely yours.
+Morning Telos can write your hiring posts and schedule interviews. Give Leo, the AI social media manager, the job title, pay, hours, and a short description of the work, and Leo drafts two weeks of posts. [Cleo](/ai-employees/ai-scheduling-assistant/), the AI scheduling assistant, offers interview times around your existing appointments. You choose who to hire.
 
 ![The approvals list in Morning Telos, where drafts wait for the owner to say yes (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-For everyday Page updates between openings, these [Facebook post templates](/blog/facebook-post-templates/) keep things active, which matters because applicants will look you up. Once your new person starts, you could adapt one of these [welcome email templates](/blog/welcome-email-templates/) for their first day.
+Applicants often look up your business, so keep your Page active between openings. These [Facebook post templates](/blog/facebook-post-templates/) can help. When your new employee starts, adapt one of these [welcome email templates](/blog/welcome-email-templates/) for their first day.
 
 [[OFFER]]
 
-## Post the Plain One Now
+## Start with a Simple Hiring Post
 
-You can refine the wording all month, and the role will stay open the whole time. Put up the simplest version today, then use the rest of these to keep it fresh.
+Publish the simplest template today, with the job title, pay, hours, and how to apply. Then use the other templates to keep the opening visible until you fill it.
 
-If you'd like the reposting and interview times taken care of, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hiring-post-templates). Agencies that hire on behalf of others can see how it works for [recruiting teams](/solutions/recruiting/). We hope your next great teammate is reading your post tonight.
+If you want help with reposting and interview scheduling, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hiring-post-templates). Agencies that hire on behalf of others can see how it works for [recruiting teams](/solutions/recruiting/).

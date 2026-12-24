@@ -32,6 +32,11 @@ N_OK = {11, 12, 14, 15, 16}
 
 PAGES_MADE = r"(?i)\b(?:writes?|builds?|publish(?:es)?) (?:and (?:writes?|builds?) )?(?:the|your|those|a|missing|new) (?:\w+ ){0,3}pages?\b(?! (?:you|yourself))"
 
+# The blog uses a plain professional voice. These lines come from the old chatty one.
+CHATTY = re.compile(r"(?i)\b(off your plate|shines?|closest thing here|earned the top spot|leads this list\.|eats? your (?:day|evening|week|morning|time)"
+    r"|under one roof|without lifting a finger|kind place|deserve an answer|worth knowing about|(?:every|all the) hats?|night job|your future self"
+    r"|a good while|in good company|breathing room|sweet spot|sounds? familiar|kitchen table|picture this|swiss army|no-brainer|think back|the trick is)\b")
+
 def retired(slug, raw):
     """Sentences that pitch Morning Telos on the owner's approval. Screenshot captions describe the picture, so they don't count."""
     if SIGN_OFF_OK.search(slug): return []
@@ -83,6 +88,8 @@ def check(slug, typ):
             near = " ".join(parts[max(0, k - 1):k + 1])
             if re.search(r"Claude|Perplexity", x) and re.search(r"\b(daily|every day|each day|every morning)\b", near, re.I) and not re.search(r"week|most of them", near):
                 out.append("may say Claude or Perplexity answers are checked daily (it's weekly)"); break
+    if typ != "templates":
+        for m in sorted({m.group(0).lower() for m in CHATTY.finditer(prose)}): out.append(f"old chatty voice: {m}")
     for m in retired(slug, raw): out.append(f"pitches Morning Telos on approval: {m}")
     if "**Short answer:**" not in body: out.append("no short answer")
     if len(fm.get("faqs") or []) != 5: out.append(f"{len(fm.get('faqs') or [])} FAQs, needs 5")

@@ -1,27 +1,27 @@
 ---
 title: "21+ Introduction Email Templates (Copy & Paste)"
-description: "Copy-and-paste introduction email templates for new clients, a new job, new staff and connecting two people, with advice on asking first and replying well."
+description: "Copy 24 introduction email templates for new clients, a new job, new staff, and connecting two people, with tips on what to write and when to send it."
 category: templates
 date: 2027-02-07
 image: /img/blog/introduction-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, irene]
 manual:
-  title: "Meeting new people every week?"
-  text: "Each new lead, client and supplier deserves a proper hello, and it's easy to fall behind when the phone keeps ringing. Midas can write the first draft of each one while you get on with your day."
+  title: "Introduce Your Business to Every New Lead"
+  text: "Replying to each new lead takes time, and it's easy to fall behind on busy days. Midas, the AI sales rep at Morning Telos, writes the first draft of each introduction for you."
   link_text: "Get to know Midas"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "A warm hello for every new lead"
-  text: "When someone new writes to you, Midas drafts the reply that introduces your business and suggests a time to talk. It goes out after you've read it and said OK."
+  title: "AI Introduction Emails for New Leads"
+  text: "When someone new writes to you, Midas drafts a reply that introduces your business and suggests a time to talk."
   points:
     - "First replies drafted within minutes"
-    - "Your tone, learned from your edits"
+    - "Learns your tone from your edits"
     - "Call times taken from your calendar"
     - "Each new contact added to your list"
   cta: "Start your free trial"
-promo: "New leads are introductions too. When one arrives, [Midas](/ai-employees/ai-sales-rep/) in Morning Telos drafts a hello from your business and offers a time to talk."
+promo: "New leads need an introduction to your business too. When one arrives, [Midas](/ai-employees/ai-sales-rep/) in Morning Telos drafts a reply that introduces you and offers a time to talk."
 templates:
   customers:
     - title: "Hello to a new client"
@@ -353,51 +353,51 @@ templates:
         [Business]
 faqs:
   - q: "How do you introduce yourself in an email?"
-    a: "Give your name, your role and the reason you're writing in the first two lines. Follow with one detail that matters to the reader, such as what you'll be doing for them, and end with the next step. You can save your full background for when they ask."
+    a: "Give your name, your role, and the reason you're writing in the first two lines. Follow with one detail that matters to the reader, such as what you'll be doing for them, and end with the next step. Leave your full background for when they ask."
   - q: "What's a good subject line for an introduction email?"
-    a: "Say who's writing or who's meeting whom. \"I'll be taking over from Maria\" and \"Sam, meet Priya\" both tell the reader what's inside. If someone they know connected you, put that person's name first, since it's the one they'll recognize."
+    a: "A good subject line says who's writing or who's meeting whom. \"I'll be taking over from Maria\" and \"Sam, meet Priya\" both tell the reader what's inside. If someone they know connected you, put that person's name first, since it's the one they'll recognize."
   - q: "How do you introduce two people over email?"
-    a: "Check with each person privately first. Then send one email to both, with a sentence or two about who each one is, why you thought they should meet and who should write next. After that, you can step out of the conversation."
+    a: "Check with each person privately first. Then send one email to both, with a sentence or two about who each one is, why you thought they should meet, and who should write next. After that, you don't need to stay in the conversation."
   - q: "How long should an introduction email be?"
-    a: "Between 60 and 120 words is comfortable for most readers. A note to a whole new team can run a little longer because people like to know who's joining them. If you find yourself listing past jobs, link to your profile instead."
+    a: "An introduction email should be between 60 and 120 words for most readers. A note to a whole new team can be a little longer, because people want to know who's joining them. If you're listing past jobs, link to your profile instead."
   - q: "When should you reply to an introduction?"
-    a: "Within one business day if you can. The person who introduced you has put their name behind you, so a quick answer looks after them as well. If you're too busy to talk, reply anyway and say when you'll be free."
+    a: "Reply to an introduction within one business day if you can. The person who introduced you has recommended you, so a quick answer reflects well on them too. If you're too busy to talk, reply anyway and say when you'll be free."
 ---
 
-> **Short answer:** A good introduction email says who you are, why you're writing and what happens next, in about 100 words. For example: "Hi [Name], I'm [Your name], and I'm taking over your account from [Colleague]. They've walked me through [current project], so you won't have to repeat yourself. Could we have a short call on [Day] so I can say hello?"
+> **Short answer:** A good introduction email says who you are, why you're writing, and what happens next, in about 100 words. For example: "Hi [Name], I'm [Your name], and I'm taking over your account from [Colleague]. They've walked me through [current project], so you won't have to repeat yourself. Could we have a short call on [Day] so I can say hello?"
 
-Introducing yourself in writing can feel stiff. You don't have a handshake or a smile to help you, and it's hard to know how much to say. The good news is that readers want very little: your name, your reason for writing and what they should do about it.
+An introduction email tells someone who you are, why you're writing, and what you'd like them to do next. Many people write too much, because it's hard to know how much background to include. Most readers only need those three things.
 
-You'll find 24 introduction email templates here. Some introduce you to a client, a new team or the shop next door. Others connect two people who ought to meet, or help you ask for that kind of favor. Pick the one that's closest and add a detail only you would know, because that's what makes it feel like it came from a person.
+This page has 24 introduction email templates. Some introduce you to a client, a new team, or a nearby business. Others connect two people or help you ask someone for an introduction. Choose the closest one and add a specific detail, so it doesn't read like a form letter. You'll also find advice on describing yourself, timing, and common mistakes.
 
-## Which Kind of Introduction Do You Need?
+## Choose an Introduction Email Template
 
 | You want to... | Go to |
 |---|---|
-| Say hello to a client or lead | Introducing yourself to clients |
-| Start well at a new job | Introducing yourself at work |
-| Present someone on your team | Introducing your staff |
-| Help two people meet | Connecting two people |
-| Meet someone through a friend | Asking for an introduction |
-| Answer one you've received | Replying to an introduction |
-| Meet neighbors, suppliers or groups | Introducing your business locally |
+| Introduce yourself to a client or lead | Introducing yourself to clients |
+| Introduce yourself at a new job | Introducing yourself at work |
+| Introduce someone on your team | Introducing your staff |
+| Connect two people | Connecting two people |
+| Meet someone through a mutual contact | Asking for an introduction |
+| Answer an introduction you've received | Replying to an introduction |
+| Meet neighbors, suppliers, or groups | Introducing your business locally |
 
 ## How to Describe Yourself in Two Lines
 
-This is the part that slows people down, so here's a pattern to borrow. The first line is what you do and for whom. The second is a detail that helps this reader trust you or picture you.
+Use a two-part pattern to describe yourself. The first line says what you do and for whom. The second gives a detail that helps the reader trust you or remember you.
 
 - **A plumber:** "I look after the plumbing for about 40 apartment buildings in Oak Park. I live six blocks away, so I'm usually the one who turns up at night."
 - **A bookkeeper:** "I do the books for restaurants. I used to manage one, so I know what a Friday looks like."
 - **A yoga teacher:** "I teach beginners, mostly people with desk jobs. My first class was at 45, and I couldn't touch my knees."
 
-These are made-up people, but you can hear them. Try writing yours the way you'd say it at a barbecue, then check that the second line has something real in it.
+These examples are fictional, but each one includes a specific detail. Write yours the way you'd say it in conversation, then check that the second line includes a real fact.
 
 ## What Makes a Good Introduction Email?
 
-- **The reason comes early.** Someone who doesn't know you is wondering, "Why is this in my inbox?" Answer that before you share your story.
-- **It's about their next week.** A client meeting a new contact mainly wants to know what will change for them. Tell them what stays the same as well, because that's often the bigger relief.
-- **There's one easy next step.** It could be a call, a reply or no action at all. If they don't need to do anything, say so.
-- **It's easy to reach you.** Put your phone number and your hours under your name, so nobody has to search for them later.
+- **It gives the reason early.** Someone who doesn't know you wants to know why you're writing. Explain that before you describe your background.
+- **It explains what changes for the reader.** A client meeting a new contact mainly wants to know what will be different. Tell them what stays the same as well.
+- **It has one clear next step.** This could be a call, a reply, or no action at all. If they don't need to do anything, say so.
+- **It includes contact details.** Put your phone number and your hours under your name, so nobody has to search for them later.
 
 ## 24 Introduction Email Templates
 
@@ -405,7 +405,7 @@ These are made-up people, but you can hear them. Try writing yours the way you'd
 
 [[TPL customers]]
 
-After an email like this, many people look you up before they answer. Some of them ask ChatGPT or Google's AI, "Is this company any good?" [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=introduction-email-templates), from the team behind Morning Telos, shows you what those AI tools say about your business, so you can find out before a new client does.
+Many people look up your business before they reply to an introduction, and some ask ChatGPT or Google's AI whether the company is any good. [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=introduction-email-templates), from the team behind Morning Telos, shows you what those AI tools say about your business, so you can check it before a new client does.
 
 ### Introducing Yourself at Work
 
@@ -413,7 +413,7 @@ After an email like this, many people look you up before they answer. Some of th
 
 ### Introducing Your Staff
 
-Clients get attached to the people they deal with. Giving them a name, a face and a start date makes a change feel planned.
+Clients often build a relationship with the person they deal with. When that person changes, include the new contact's name, photo, and start date so the change looks planned.
 
 [[TPL staff]]
 
@@ -425,7 +425,7 @@ Clients get attached to the people they deal with. Giving them a name, a face an
 
 ### Asking for an Introduction
 
-You're borrowing someone's good name here, so give them something short to forward and an easy way to refuse.
+When you ask for an introduction, you're relying on someone else's reputation. Give them something short to forward and an easy way to say no.
 
 [[TPL askfor]]
 
@@ -437,31 +437,31 @@ You're borrowing someone's good name here, so give them something short to forwa
 
 [[TPL outside]]
 
-If you're writing to a company to sell something, a friendly hello may be too soft on its own. Our [sales pitch email templates](/blog/sales-pitch-email-templates/) and [cold email templates](/blog/cold-email-templates/) are made for that.
+If you're writing to a company to sell something, you need a different kind of message. Use these [sales pitch email templates](/blog/sales-pitch-email-templates/) and [cold email templates](/blog/cold-email-templates/) instead.
 
-## Why It's Kind to Ask Both People First
+## Why You Should Ask Both People Before an Introduction
 
-You may have seen this called a "double opt-in" introduction. It means each person says yes in private before you put them in the same email.
+A "double opt-in" introduction means each person agrees in private before you put them in the same email.
 
-It takes a few extra minutes, and here's why it's worth it. When you connect two people without warning, the busier one is stuck: they either take a meeting they don't want or look rude in front of you. If you ask first, they can say no to you alone, and nobody's feelings get hurt. The people who do say yes tend to reply faster, too, because they were expecting it.
+It takes a few extra minutes, but it avoids an awkward situation. When you connect two people without asking, one of them may have to take a meeting they don't want or refuse in front of you. If you ask first, they can say no to you privately. People who agree also tend to reply faster, because they're expecting the email.
 
-You can skip this step when both people have already told you they'd like to meet, or when a customer asks you straight out for a name.
+You can skip this step when both people have already told you they'd like to meet, or when a customer asks you directly for a name.
 
-## Let Midas Handle the Hellos to New Leads
+## How Morning Telos Introduces You to New Leads
 
-Some introductions are worth writing yourself, like the note to a team you're about to lead. Others happen five times a week. For new leads, Midas, the sales rep in Morning Telos, drafts the first email with your business name, a line about what you do and an answer to what they asked.
+Some introductions are best written yourself, such as a note to a team you're about to lead. Emails to new leads follow a pattern, so they're easier to hand over. Midas, the AI sales rep in Morning Telos, drafts the first email with your business name, a line about what you do, and an answer to what they asked.
 
-You'll see each draft on the Approvals page, where you can add a personal touch before it goes.
+Each draft appears on the Approvals page, where you can edit it or add a personal detail.
 
 ![Email draft from Midas on the Morning Telos approvals page, ready for the owner to check (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-When they'd like to talk, Cleo finds a free time and books it, and the visit shows up on your Meetings page.
+When a lead wants to talk, Cleo finds a free time and books it, and the visit appears on your Meetings page.
 
 ![Morning Telos Meetings page with booking links and this week's upcoming visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
 [[MANUAL]]
 
-## When to Send an Introduction
+## When to Send an Introduction Email
 
 | Situation | Good timing |
 |---|---|
@@ -473,20 +473,20 @@ When they'd like to talk, Cleo finds a free time and books it, and the visit sho
 | Connecting two people | As soon as both have said yes |
 | New shop opening | Two to three weeks before you open |
 
-If you want a full message for new customers, with what to expect in their first weeks, our [welcome email templates](/blog/welcome-email-templates/) pick up where these leave off.
+For a longer message to new customers that explains what to expect in their first weeks, use these [welcome email templates](/blog/welcome-email-templates/).
 
-## Easy Slips to Watch For
+## Introduction Email Mistakes to Avoid
 
-- **Telling your life story.** It's natural to want to prove yourself. Leave a little out, so there's something to talk about when you meet.
-- **Speaking poorly of the last person.** Even if your client complained about them, stay gracious. It tells the client how you'd talk about them one day.
-- **Getting a name wrong.** Copy it from their own signature. A misspelled name is the first thing they'll see.
-- **Leaving out who goes next.** When you connect two people and nobody's asked to write first, both wait politely and nothing happens.
-- **Copying everyone forever.** Once you've been introduced, moving the introducer to bcc spares them the scheduling emails.
+- **Including your full background.** Share only what's relevant now. You can cover the rest when you meet.
+- **Criticizing the previous contact.** Stay polite even if your client complained about them. Criticism can make the client wonder how you'd talk about them.
+- **Getting a name wrong.** Copy it from their own signature. A misspelled name is one of the first things they'll notice.
+- **Not saying who writes next.** When you connect two people, ask one of them to write first. Otherwise, both may wait for the other.
+- **Copying the introducer on every email.** Once you've been introduced, move the introducer to bcc so they don't receive the scheduling emails.
 
 [[OFFER]]
 
-## If You Think It's Too Late to Say Hello
+## How to Send a Late Introduction
 
-Many of us have one of these: a client we took over in the spring and never wrote to, or a neighbor we've nodded at for a year. A late introduction is still welcome. Add a line like "I should have written sooner," leave the excuse out, and carry on with the template as normal. People tend to remember that you wrote, and they forget when.
+A late introduction is still useful, such as one to a client you took over months ago and never wrote to. Add a line like "I should have written sooner," leave out the excuse, and use the template as normal. Most people care more that you wrote than when.
 
-If new leads are the ones waiting on you, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=introduction-email-templates) and let Midas draft the first hello. Insurance agencies, where new business often starts with an introduction, can see how the team fits on our [insurance page](/solutions/insurance/). It's nice to meet you, by the way.
+If you don't have time to answer new leads, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=introduction-email-templates) and let Midas draft the first reply. Insurance agencies, where new business often starts with an introduction, can see how the team works on the [insurance page](/solutions/insurance/).

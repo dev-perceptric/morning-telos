@@ -1,27 +1,27 @@
 ---
 title: "50+ Customer Thank You Email Templates (Copy & Paste)"
-description: "Customer thank you email templates for orders, finished jobs, first visits, regulars, referrals, reviews, business clients and milestones, ready to copy."
+description: "Copy 52 customer thank you email templates for orders, finished jobs, first visits, repeat customers, referrals, reviews, business clients, and more."
 category: templates
 date: 2027-02-05
 image: /img/blog/customer-thank-you-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
-  title: "Meaning to send that thank-you?"
-  text: "Good intentions tend to lose to the next phone call. Tell Cyrus who you worked with this week and what stood out, and he'll have a note for each of them ready for you to read."
+  title: "Get Your Thank You Emails Drafted"
+  text: "Tell Cyrus, the AI email marketer at Morning Telos, who you worked with this week and what stood out. He drafts a personal note for each customer."
   link_text: "Meet Cyrus, your email teammate"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Thank-yous that go out while you still remember why"
-  text: "Give Cyrus a name and one detail. He writes the note the way you'd say it, and you get the final read."
+  title: "Send Thank You Emails on Time"
+  text: "Give Cyrus a name and one detail about the customer. He writes a short thank you email that matches how you write."
   points:
-    - "Personal notes from a few words"
-    - "Sent from the address customers know"
+    - "Personal notes from a few details"
+    - "Sent from your own email address"
     - "Works in the apps you already use"
-    - "Two weeks free, no card"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If the note never gets written, [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos can start it. Send him a line like \"Thank the Garcias, their dog kept us company all day,\" and he'll draft the email."
+promo: "If you don't have time to write thank you emails, [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos can draft them. Send him a line like \"Thank the Garcias, their dog kept us company all day,\" and he'll write the email."
 templates:
   order:
     - title: "Small shop, small order"
@@ -588,35 +588,35 @@ templates:
         [Your name], [Business]
 faqs:
   - q: "How do you say thank you to a customer in an email?"
-    a: "Thank them for something only they did, say what it meant to you and stop. Three or four sentences signed by one person is plenty. \"Thanks for moving to Tuesday at such short notice, you saved our week\" will be remembered longer than \"Thank you for your continued support.\""
+    a: "Thank the customer for something specific they did, say how it helped, and end the email there. Three or four sentences signed by one person is enough. For example, \"Thanks for moving to Tuesday at such short notice, you saved our week\" is more memorable than \"Thank you for your continued support.\""
   - q: "When should I send a thank you email?"
-    a: "The same day is ideal after a visit or a purchase, while the details are fresh for both of you. After a big project, wait until the final walk-through is done. If you're late, send it anyway, because hardly anyone has ever been annoyed by an overdue thank-you."
+    a: "Send a thank you email the same day after a visit or a purchase, while the details are fresh for both of you. After a big project, wait until the final walk-through is done. If you're late, send it anyway, because a late thank you is still better than none."
   - q: "Can I put a discount in a thank you email?"
-    a: "You can, although a coupon turns the note into a promotion in many people's eyes. If you do include one, add an unsubscribe link and your postal address like any marketing email. For your best customers, try applying a credit without fanfare and telling them it's done."
+    a: "You can, although many people will read a note with a coupon as a promotion. If you do include one, add an unsubscribe link and your postal address, as you would in any marketing email. For your best customers, try applying a credit first and then telling them it's done."
   - q: "Can I thank someone for a review with a gift card?"
-    a: "It's safer to send only words. Google doesn't allow incentives in exchange for reviews, and US rules ban paying for reviews that express a particular opinion. A warm note after the fact is fine, as long as nobody was promised anything for writing it."
+    a: "It's safer to send only a written thank you. Google doesn't allow incentives in exchange for reviews, and US rules ban paying for reviews that express a particular opinion. Thanking someone after they post a review is fine, as long as nobody was promised anything for writing it."
   - q: "Who should sign a customer thank you email?"
-    a: "The person the customer dealt with, when you can. A note from the stylist or the lead carpenter carries more weight than one from \"The Team.\" The owner's name works well for large purchases, long-time customers and apologies that turned into thank-yous."
+    a: "The person the customer dealt with should sign it when possible. A note from the stylist or the lead carpenter is more personal than one from \"The Team.\" The owner's name works well for large purchases, long-time customers, and situations where you resolved a complaint."
 ---
-> **Short answer:** The best customer thank you emails mention one thing that customer did and are signed by a real person. They leave the selling for another day. For example: "Hi Dana, thank you for moving to Tuesday with almost no warning. The Ortiz family had no heat, and your yes meant we could get to them. Tom."
+> **Short answer:** The best customer thank you emails mention one thing that customer did and are signed by a real person. They don't include a sales pitch. For example: "Hi Dana, thank you for moving to Tuesday with almost no warning. The Ortiz family had no heat, and your yes meant we could get to them. Tom."
 
-Think of the last thank-you you kept. It was probably short, and it probably mentioned something nobody else would have known.
+Customer thank you emails help you build repeat business by showing customers that you noticed something specific about them. Generic messages don't have the same effect, because they could have gone to anyone.
 
-That's what these 52 emails try to do. Each one is built around a small detail, such as the dog who followed the crew around or the client who always pays before the invoice is filed. Your job is to swap in your own.
+This page has 52 thank you email templates for small businesses. Each one is built around a small detail, such as a client who always pays early or a customer who changed an appointment. Replace that detail with your own.
 
-You'll find notes for orders, jobs, first-timers, regulars, favors, business clients and milestones. There's also a set of two-line versions for busy days, plus five written for particular trades.
+The templates cover orders, jobs, first-time customers, regulars, favors, business clients, and milestones. There's also a set of two-line versions, plus five written for particular trades. After the templates, you'll find advice on timing, format, and asking for reviews.
 
 ## What Makes a Good Customer Thank You Email?
 
-- **It could only have gone to one person.** Before you send it, imagine another customer opening it by mistake. If it would make sense to them, add a detail.
-- **It comes from someone.** "Sam, who fitted your blinds" beats a company name, because people like to picture who's writing.
-- **It ends when it's finished.** Four sentences feel sincere. By the third paragraph, the reader starts waiting for the pitch.
-- **It lets them do nothing.** A thank-you that also asks for a review and a survey is a to-do list. If you need something, send that request in another email later in the week.
-- **It sounds like you talk.** If you've never said "we value your patronage" out loud, leave it out.
+- **It's specific to one person.** Before you send it, check whether it would make sense to another customer. If it would, add a detail.
+- **It comes from a named person.** "Sam, who fitted your blinds" is better than a company name, because it reminds the customer who helped them.
+- **It's short.** Four sentences are enough. A longer message can read like the start of a sales pitch.
+- **It doesn't ask for anything.** If you also want a review or a survey response, send that request in another email later in the week.
+- **It uses your normal language.** If you wouldn't say "we value your patronage" in conversation, leave it out.
 
 ## 52 Customer Thank You Email Templates
 
-Copy the closest match and change at least one line, so it has your fingerprints on it.
+Copy the closest match and change at least one line so it refers to that customer.
 
 ### After an order
 
@@ -628,13 +628,13 @@ Copy the closest match and change at least one line, so it has your fingerprints
 
 ### First-time customers
 
-A first visit is when people are deciding what they think of you. A note the next day catches them at the right moment.
+Send these the day after a first visit, while customers are still forming an opinion of your business.
 
 [[TPL first]]
 
 ### Regulars and long-time customers
 
-It's easy to pour attention into new people and forget the ones who pay the rent. A few of these a month can fix that.
+Repeat customers are easy to overlook when you're focused on new ones. Sending a few of these a month helps you stay in touch.
 
 [[TPL regulars]]
 
@@ -654,7 +654,7 @@ It's easy to pour attention into new people and forget the ones who pay the rent
 
 ### Two-line versions
 
-Short is fine. In fact, a two-line note sent today is better than the lovely long one you'll never get to.
+Use these when you're short on time. A two-line note sent today is better than a longer one you never send.
 
 [[TPL short]]
 
@@ -666,53 +666,53 @@ Short is fine. In fact, a two-line note sent today is better than the lovely lon
 
 [[MANUAL]]
 
-## Turning a Flat Thank-You Into a Real One
+## How to Personalize a Thank You Email
 
-Here's a note that thousands of businesses send some version of:
+Many businesses send a version of this generic note:
 
 > Dear valued customer, thank you for your recent purchase. We appreciate your business and look forward to serving you again.
 
-There's nothing rude in it. It's only that nobody's in it, either. Now ask yourself what you remember about that customer. Say it was a woman buying a kettle, who mentioned that her old one had lasted 19 years.
+The message is polite, but it could have gone to anyone. To improve it, add something you remember about the customer. In this example, a woman bought a kettle and mentioned that her old one had lasted 19 years.
 
 > Hi Ruth, thank you for buying the blue kettle on Saturday. Nineteen years is a lot to live up to, and I'll expect a report in 2046. Ben
 
-The second version is about as long as the first. The only difference is that Ben was listening, then wrote it down before he forgot.
+The second version is about as long as the first. The difference is one detail that Ben wrote down after the sale.
 
-If remembering is the hard part, keep a notes column next to each customer's name and add two or three words after every visit: "19-year kettle," "daughter starts college," "hates the hold music." That column will write most of your thank-yous for you.
+To remember details, keep a notes column next to each customer's name and add two or three words after every visit: "19-year kettle," "daughter starts college," "hates the hold music." You can use those notes in your next thank you email.
 
-## Email, Card or Phone Call?
+## Email, Card, or Phone Call: Which to Use
 
-Email suits most days, since it's quick and people can keep it. Some moments deserve a little more effort.
+Email works for most thank you messages, since it's quick and customers can keep it. For larger jobs, referrals, and long-term clients, a card, call, or visit may be more appropriate.
 
-| Moment | What tends to feel right | When to do it |
+| Moment | Best format | When to do it |
 |---|---|---|
 | Everyday order or visit | Email | Same day or the next |
 | First visit | Email from the person who served them | Next morning |
 | Job worth thousands | Handwritten card, with an email for the paperwork | Within a week |
 | Referral that became a customer | Phone call or card | The day the friend books |
 | Tough but fair feedback | Email, then a call once it's fixed | Within 24 hours |
-| Client of ten years | A visit, or lunch | Whenever you think of it |
+| Client of ten years | A visit, or lunch | Any time |
 
-## Making It a Habit
+## How to Send Thank You Emails Regularly
 
-Waiting for inspiration doesn't work very well, because the days you're proudest of are also the days you're most tired. A small routine helps. You could keep a "thank" list on your phone, add a name whenever something nice happens and clear it on Friday with a coffee.
+Thank you emails are easier to send when they're part of a weekly routine. Keep a "thank" list on your phone, add a name whenever a customer does something helpful, and write the notes every Friday.
 
-For online orders, some of this can run by itself. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-thank-you-email-templates), from the team behind Morning Telos, can start an email when a Shopify order or a Stripe payment comes in, so every buyer gets a proper thank-you with your look and wording. We'd still write to your top 20 customers by hand, since they'll be able to tell.
+For online orders, you can automate some of this. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-thank-you-email-templates), from the team behind Morning Telos, can start an email when a Shopify order or a Stripe payment comes in, so every buyer gets a thank you with your branding and wording. Write to your top 20 customers individually, since they're likely to notice the difference.
 
 ![Claritia homepage, where a small shop can set up emails that follow an order](/img/blog/shots/claritia.webp)
 
-Whichever way you send them, watch for answers. People often reply to a thank-you with the question they'd been meaning to ask, and that can turn into the next booking. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) reads the replies that land in your inbox and drafts an answer to each.
+Check for replies too. Customers often answer a thank you email with a question, and that can lead to the next booking. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) reads the replies that arrive in your inbox and drafts an answer to each.
 
-## What About Asking for a Review?
+## Should You Ask for a Review in a Thank You Email?
 
-It's best to separate the two. Send the thank-you today, then ask in a few days with one of these [review request templates](/blog/review-request-templates/).
+It's best to keep the two separate. Send the thank you first, then ask in a few days with one of these [review request templates](/blog/review-request-templates/).
 
-When someone does leave a review, thank them with words. Google's rules say businesses can't offer [incentives such as discounts or free goods in exchange for reviews](https://support.google.com/business/answer/3474122?hl=en), and a federal rule bans [paying for reviews that take a particular side](https://www.law.cornell.edu/cfr/text/16/465.4). A referral is different, and a small gift is normal in many trades. You'll find notes for that in our [referral request email templates](/blog/referral-request-email-templates/).
+When someone leaves a review, thank them in writing only. Google's rules say businesses can't offer [incentives such as discounts or free goods in exchange for reviews](https://support.google.com/business/answer/3474122?hl=en), and a federal rule bans [paying for reviews that take a particular side](https://www.law.cornell.edu/cfr/text/16/465.4). Referrals are different, and a small gift is normal in many trades. For those notes, see the [referral request email templates](/blog/referral-request-email-templates/).
 
 [[OFFER]]
 
-## Who Comes to Mind?
+## Start with One Customer
 
-There's probably one customer you thought of while reading this. Write to them first, before you do anything else with this page, and don't worry about getting it perfect.
+Choose one customer you worked with recently, pick the closest template, and change the details. A short, specific note is enough.
 
-If you'd like some help keeping it going, [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=customer-thank-you-email-templates). Online shops can see what the team does for them on the [ecommerce page](/solutions/ecommerce/). And thank you for reading this far. We mean it.
+If you want help writing them regularly, [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=customer-thank-you-email-templates). Its AI employees draft customer emails and reply to messages in your inbox. Online shops can see what the team does for them on the [ecommerce page](/solutions/ecommerce/).

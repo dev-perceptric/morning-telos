@@ -1,28 +1,28 @@
 ---
 title: "30+ Quote Follow-Up Text & Email Templates to Win More Jobs"
-description: "Copy-and-paste quote follow-up texts and emails for every stage, from the day you send the quote to the final check-in, plus what to send after you win or lose."
+description: "Quote follow-up templates for text and email, from the day you send the quote to the final check-in, plus what to send after you win or lose the job."
 category: templates
 date: 2026-11-16
 image: /img/blog/quote-follow-up-templates.webp
 image_alt: "Marble statue of a young Greek man holding a rolled scroll tied with a red ribbon"
 team: [midas, cyrus]
 manual:
-  title: "Following up by hand?"
-  text: "Keeping track of every open quote and remembering who to email on which day can take hours each week, and a few always slip through. Midas can draft every follow-up on time."
+  title: "Do you track quote follow-ups by hand?"
+  text: "Tracking every open quote and remembering who to email on which day can take hours each week, and some follow-ups get missed. Midas can draft every follow-up on time."
   link_text: "See how it works for home service businesses"
   link: "/solutions/home-services/"
 offer:
   kicker: "Your AI team at Morning Telos"
-  title: "Quote follow-up, handled"
-  text: "Midas follows up on every open quote on day 3, 7 and 14 from your own inbox. When a customer replies, he stops and tells you."
+  title: "AI sales rep for quote follow-ups"
+  text: "Midas follows up on every open quote from your own inbox: on days 3, 7, and 14. When a customer replies, he stops and tells you."
   points:
     - "Follow-ups on every open quote"
     - "Stops as soon as the customer replies"
     - "Sent from your own email"
     - "Works with your CRM or his leads list"
   cta: "Start your free trial"
-  side_title: "Want quotes that never go quiet?"
-  side_text: "Midas follows up on every one."
+  side_title: "Follow up on every open quote"
+  side_text: "Midas sends each follow-up on schedule."
 promo: "With Morning Telos, [Midas](/ai-employees/ai-sales-rep/) follows up on every open quote on time from your own inbox, so nobody has to keep a list."
 templates:
   same-day:
@@ -247,37 +247,37 @@ templates:
         Hi [Name], it's [Staff name] at [Business]. I sent your [type] insurance quote on [Day]. Your current policy renews on [Date], so we have time to set this up with no gap in coverage. Want to go over it by phone? Reply STOP to opt out.
 faqs:
   - q: "How soon should you follow up on a quote?"
-    a: "Send a short text the same day you send the quote, or the next morning at the latest. Then check in again about 2 days later and once more after a week."
+    a: "Send a short text the same day you send the quote, or the next morning at the latest. Then check in again about 2 days later and once more after a week. Stop as soon as the customer replies."
   - q: "How many times should you follow up on a quote?"
-    a: "Three to five follow-ups over two to four weeks is a good range. Each one should add something new, like an answer, an option or a reason to book now. End with a polite final message so the customer can give you a clear yes or no."
+    a: "Three to five follow-ups over two to four weeks is a good range. Each one should add something new, like an answer, an option, or a reason to book now. End with a polite final message so the customer can give you a clear yes or no."
   - q: "Should I follow up on a quote by text or email?"
-    a: "Use both. Texts work well for quick check-ins and yes or no questions. Email is better for details, like options, prices and next steps."
+    a: "Use both. Texts work well for quick check-ins and yes or no questions. Email is better for details, like options, prices, and next steps."
   - q: "What do you say when a customer says your quote is too high?"
-    a: "Thank them and ask what number they had in mind. Then offer ways to lower the price, like a smaller scope, different materials or a payment plan. Ask questions before you cut your price."
+    a: "Thank them and ask what number they had in mind. Then offer ways to lower the price, like a smaller scope, different materials, or a payment plan. Ask questions before you cut your price."
   - q: "Is it OK to text customers about a quote?"
     a: "Yes, if they gave you their number and agreed to hear from you by text. Send texts during business hours, include your business name, and let people reply STOP to opt out of follow-ups."
 ---
 
-> **Short answer:** A good quote follow-up is short, friendly and goes out on a schedule: the same day you send the quote, 2 days later, about a week later, and one final check-in. For example: "Hi [Name], just making sure the quote for [Service] came through OK. Any questions I can answer?" Or: "Are you still interested in [Service]? Reply 1 for yes, 2 for not right now."
+> **Short answer:** A good quote follow-up is short, friendly, and sent on a schedule: the same day you send the quote, 2 days later, about a week later, and one final check-in. For example: "Hi [Name], just making sure the quote for [Service] came through OK. Any questions I can answer?" Or: "Are you still interested in [Service]? Reply 1 for yes, 2 for not right now."
 
-This guide is for contractors, home service pros, insurance agents and anyone else who sends quotes for a living.
+A quote follow-up is a short text or email that asks a customer about a price you've already sent. Many quotes never get an answer because the customer got busy, forgot, or is waiting to hear from you. A polite message at the right time is often enough to win the job.
 
-Plenty of quotes end in silence. The customer got busy, forgot, or is waiting for a nudge. A polite follow-up at the right time is often all it takes to win the job.
+This guide has 33 quote follow-up templates for contractors, home service businesses, insurance agents, and anyone else who sends quotes regularly. They're grouped by when to send them, so you can copy one, add your details, and send it.
 
-Below you'll find 33 quote follow-up templates, grouped by when to send them. Copy them, swap in your details, and send.
+It also includes a follow-up schedule, advice on what to say about price, and the mistakes to avoid.
 
-## What makes a good quote follow-up?
+## What Makes a Good Quote Follow-Up?
 
-- **Send the first one the same day.** The visit and the price are still fresh in the customer's mind.
-- **Keep texts short.** One or two sentences is plenty. Make the next step obvious.
+- **Send the first one the same day.** The customer still remembers the visit and the price.
+- **Keep texts short.** One or two sentences is enough. Make the next step obvious.
 - **Make it easy to reply.** Ask a yes or no question, or give them a number or word to reply with.
-- **Add something useful each time.** Answer a common question or offer another option. "Just checking in" gets old after the first try.
-- **Use your own name.** People say yes to a person they've met, so sign texts and emails as yourself.
+- **Add something useful each time.** Answer a common question or offer another option. Repeating "just checking in" gives the customer no reason to reply.
+- **Use your own name.** Customers are more likely to say yes to a person they've met, so sign texts and emails as yourself.
 - **Know when to stop.** After three or four tries, send a polite last message and close the file.
 
 ## 33 quote follow-up templates
 
-Each group below matches a step in a simple follow-up schedule. Replace anything in [brackets] with your own details.
+Each group below matches a step in the follow-up schedule. Replace anything in [brackets] with your own details.
 
 ### Same day: when you send the quote
 
@@ -319,34 +319,34 @@ Each group below matches a step in a simple follow-up schedule. Replace anything
 
 [[MANUAL]]
 
-## When to send quote follow-ups
+## When to Send Quote Follow-Ups
 
-Here's a simple schedule that works for most service businesses. Stop the follow-ups as soon as the customer replies.
+The schedule below works for most service businesses. Stop the follow-ups as soon as the customer replies.
 
 | When | What to send | Best channel |
 |---|---|---|
 | Same day | The quote, plus a short text so they know it's there | Email and text |
 | Day 2 | A friendly check-in or answers to common questions | Text |
 | Day 7 | "Still interested?" with an easy reply | Text or email |
-| Day 10 to 14 | Options, a payment plan or a seasonal reason to book | Email |
+| Day 10 to 14 | Options, a payment plan, or a seasonal reason to book | Email |
 | Day 21 to 30 | A polite final follow-up | Text and email |
-| After they decide | Next steps if you win, thanks and a feedback ask if you lose | Text or email |
+| After they decide | Next steps if you win, or thanks and a feedback request if you lose | Text or email |
 
-For bigger jobs, like a new roof or a remodel, you can space these out a bit more. Customers often need time to talk it over at home.
+For bigger jobs, like a new roof or a remodel, you can leave more time between messages. Customers often need time to discuss the decision at home.
 
-## Mistakes to avoid
+## Common Quote Follow-Up Mistakes
 
 - **Waiting too long.** If your first follow-up goes out a week later, the customer may have already hired someone else.
-- **Sending "just checking in" every time.** Give a reason for each message, like an answer, a photo or an opening on your schedule.
+- **Sending "just checking in" every time.** Give a reason for each message, like an answer, a photo, or an opening on your schedule.
 - **Writing long texts.** Save the details for email.
-- **Cutting your price right away.** Ask what's driving the concern first. Often a smaller scope or a payment plan solves it.
+- **Cutting your price right away.** Ask what's behind the concern first. A smaller scope or a payment plan often resolves it.
 - **Losing track of open quotes.** Keep every quote in a CRM or at least a shared spreadsheet with the next follow-up date.
 - **Texting at odd hours.** Send texts during business hours, and always honor STOP requests.
 
 [[OFFER]]
 
-## Win more of the quotes you already send
+## Win More of the Quotes You Already Send
 
-You've already done the hard part by visiting, measuring and pricing the job. Follow-up is how you get paid for that work.
+Start with a same-day text, a check-in on day 2, and a message on day 7. You've already done the visit, the measurements, and the pricing, so following up costs little compared with finding a new customer.
 
-If you'd like your follow-ups to run on their own, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup) and let Midas follow up for you. Insurance agencies can see how we handle renewals and quotes on our [insurance page](/solutions/insurance/).
+Morning Telos can run the email follow-ups for you. Midas, its AI sales rep, follows up on open quotes from your own inbox and stops when the customer replies. Insurance agencies can read about renewals and quotes on the [insurance page](/solutions/insurance/), and any business can [start a free Morning Telos trial](https://chat.morningtelos.com/#signup).

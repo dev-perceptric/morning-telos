@@ -1,27 +1,27 @@
 ---
 title: "40+ Grand Opening Post Templates (Copy & Paste)"
-description: "Grand opening post templates for every stage: teasers, countdowns, invites, opening day, offers, thank-yous and what to post if your opening date slips."
+description: "Grand opening post templates for every stage: teasers, countdowns, invites, opening day, offers, and thank-yous, plus what to post if your opening is delayed."
 category: templates
 date: 2027-03-28
 image: /img/blog/grand-opening-post-templates.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, cyrus]
 manual:
-  title: "Opening a business is enough work already"
-  text: "You're chasing the sign company and waiting on the inspector. Leo can draft the whole run of opening posts from your date and a few notes, so all you do is check them."
+  title: "Get Your Opening Posts Written for You"
+  text: "Give Leo your opening date and a few notes, and he drafts the full series of opening posts for you."
   link_text: "See what Leo can take on"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "Six weeks of opening posts"
-  text: "Leo plans the countdown and Cyrus drafts the invitation email. If the date moves, tell them once and look over the new drafts."
+  title: "Six Weeks of Grand Opening Posts"
+  text: "Leo plans the countdown and Cyrus drafts the invitation email. If the date moves, tell them once and they update the drafts."
   points:
-    - "Teasers, countdown and thank-yous planned"
-    - "Social posts and emails that agree"
+    - "Teasers, countdown, and thank-yous planned"
+    - "Consistent social posts and emails"
     - "Works in the apps you already use"
     - "Free for your first 14 days"
   cta: "Start your free trial"
-promo: "Give [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos your opening date and the story behind the place. He'll draft the countdown posts for you."
+promo: "Give [Leo](/ai-employees/ai-social-media-manager/) at Morning Telos your opening date and the story of your business. He'll draft the countdown posts for you."
 templates:
   teasers:
     - title: "Paper on the windows"
@@ -318,44 +318,44 @@ templates:
         First openings: [Link]
 faqs:
   - q: "What do you say in a grand opening post?"
-    a: "Give the name, what you sell, the address, the date and the opening time. Add one reason to come on that day, such as a taster or a small gift for early arrivals. Save the full story of how you got here for a separate post, so the details stay easy to find."
+    a: "A grand opening post should give the name, what you sell, the address, the date, and the opening time. Add one reason to come on that day, such as a tasting or a small gift for early arrivals. Save the full story of how you started for a separate post, so the details stay easy to find."
   - q: "How early should I announce my grand opening?"
-    a: "Start teasing the space about six weeks ahead, and announce the exact date two to three weeks out, once your inspections and deliveries look solid. If you announce too early, there's a good chance you'll have to move it, and people lose track of a date that keeps changing."
+    a: "Start posting teasers about six weeks ahead, and announce the exact date two to three weeks out, once your inspections and deliveries look certain. If you announce too early, you may have to move the date, and people lose track of a date that keeps changing."
   - q: "What's the difference between a soft opening and a grand opening?"
-    a: "A soft opening is a practice run with short hours, a smaller menu or invited guests. A grand opening is the public celebration, usually one to four weeks later. The gap gives you time to fix slow checkouts and missing signs before the crowd arrives."
+    a: "A soft opening is a practice run with short hours, a smaller menu, or invited guests. A grand opening is the public celebration, usually one to four weeks later. The gap gives you time to fix slow checkouts and missing signs before you expect a larger crowd."
   - q: "What should I post if my opening is delayed?"
-    a: "Tell people as soon as you're sure, give a short reason and share the new date if you have one. If you don't, say when you'll update them. Change your Google listing and event page the same day, because some people will only look there before driving over."
+    a: "Tell people about the delay as soon as you're sure, give a short reason, and share the new date if you have one. If you don't, say when you'll update them. Change your Google listing and event page the same day, because some people only check there before they visit."
   - q: "How do I run a grand opening giveaway on Facebook?"
-    a: "Ask people to comment on the post to enter. Facebook doesn't allow asking them to share it on their timeline or tag friends as an entry. Include who can enter, when it closes and a line saying Facebook isn't involved, and check whether your state has its own contest rules."
+    a: "To run a grand opening giveaway on Facebook, ask people to comment on the post to enter. Facebook doesn't allow asking them to share it on their timeline or tag friends as an entry. Include who can enter, when it closes, and a line saying Facebook isn't involved, and check whether your state has its own contest rules."
 ---
-> **Short answer:** A good grand opening post gives the name, the address, the date, the time and one reason to be there on day one. For example: "It's official. Maple Street Bakes opens Saturday, May 8 at 8 a.m., next to the library. First 50 people get a warm cinnamon roll." Tease it for a few weeks first, and keep posting after the doors open.
+> **Short answer:** A good grand opening post gives the name, the address, the date, the time, and one reason to be there on day one. For example: "It's official. Maple Street Bakes opens Saturday, May 8 at 8 a.m., next to the library. First 50 people get a warm cinnamon roll." Publish teasers for a few weeks first, and keep posting after you open.
 
-Right now you're probably holding a paint roller in one hand and your phone in the other. The opening is weeks away, or maybe days, and you know you should be telling people about it.
+A grand opening post announces a new business and gives people the date, address, and a reason to visit. One post usually isn't enough, so you need a series that starts weeks before you open and continues afterward.
 
-These 44 grand opening post templates cover the whole stretch, from paper on the windows to your first month in business. They include the ones people often need in a hurry, like what to say when the inspection slips or when you've sold out by noon.
+This guide has 44 grand opening post templates for small businesses, from the first teaser to your first month. They also cover common problems, such as a delayed inspection or selling out early on opening day.
 
-There are versions for second locations, moves and new owners too, along with seven kinds of business. Even a one-van operation gets its own opening day.
+You'll find versions for second locations, moves, and new owners, along with seven types of business. There's also a six-week posting plan and a checklist for opening day.
 
 ## What Makes a Good Grand Opening Post?
 
-- **The address is easy to spot.** You know where it is. Everyone else needs the street and the landmark next to it, in every single post.
-- **It shows the real place.** A photo of a half-tiled floor makes people feel like they're in on it, and they'll want to see how it turns out.
-- **It gives a reason to come that day.** "Now open" can wait until next month. "First 50 people get a cinnamon roll" gets someone out of bed.
-- **It sounds like the owner.** This is one of the few times people are as interested in you as in what you sell. Let them see you're a bit nervous.
+- **The address is easy to find.** Include the street and a nearby landmark in every post, because new customers don't know where you are.
+- **It shows the real place.** Photos of the work in progress, such as a half-tiled floor, get people interested in the finished result.
+- **It gives a reason to come that day.** "First 50 people get a cinnamon roll" is a stronger reason to visit on opening day than "Now open."
+- **It sounds like the owner.** People want to know who runs a new local business, so write in your own voice.
 
 ## 44 Grand Opening Post Templates
 
-Work through them roughly in order, or jump to the stage you're at. Everything in [brackets] is yours to fill in.
+Use the templates roughly in order, or go to the stage you're at. Replace everything in [brackets] with your own details.
 
-### Teasers, while the paper's still up
+### Teasers before you open
 
-You don't need a date for these. You only need something to photograph.
+You don't need a confirmed date for these. You only need a photo.
 
 [[TPL teasers]]
 
 ### Announcing the date (or moving it)
 
-Hold off on the date until the things you can't control are nearly done. Permits and final inspections are the usual culprits.
+Wait to announce the date until the things you can't control are nearly done. Permits and final inspections are the most common causes of delay.
 
 [[TPL date]]
 
@@ -365,7 +365,7 @@ Hold off on the date until the things you can't control are nearly done. Permits
 
 ### Invitations
 
-Some of the best opening-day guests are the people right next door. These are written to be sent personally, one at a time.
+Neighboring businesses can be some of your best opening-day guests. Send these messages personally, one at a time.
 
 [[TPL invites]]
 
@@ -373,23 +373,23 @@ Some of the best opening-day guests are the people right next door. These are wr
 
 ### Opening day
 
-You'll be busy, so hand your phone to someone you trust and give them these before the doors open. Five short posts across a day is plenty.
+Opening day is busy, so ask someone you trust to handle your phone, and give them these posts in advance. Five short posts across the day is enough.
 
 [[TPL day]]
 
 ### Offers and giveaways
 
-A small gift for lots of people usually brings a better crowd than one giant prize. For a contest on Facebook, [its Page rules](https://www.facebook.com/policies/pages_groups_events/) don't allow "share to enter" or "tag a friend to enter," so ask for a comment.
+Small gifts for many people usually bring a better crowd than one large prize. For a contest on Facebook, [its Page rules](https://www.facebook.com/policies/pages_groups_events/) don't allow "share to enter" or "tag a friend to enter," so ask for a comment.
 
 [[TPL offers]]
 
-### After the doors open
+### After opening day
 
-The second week can feel slow compared with the first day. These help you stay in people's minds once the balloons are gone.
+The second week can be slow compared with opening day. Use these posts to remind people to visit.
 
 [[TPL after]]
 
-### Second locations, moves and fresh starts
+### Second locations, moves, and new owners
 
 [[TPL again]]
 
@@ -399,64 +399,64 @@ The second week can feel slow compared with the first day. These help you stay i
 
 [[MANUAL]]
 
-## A Six-Week Posting Plan
+## Six-Week Grand Opening Posting Plan
 
-Your own timeline may be shorter, and that's okay. If you only have ten days, begin at the announcement row and post every other day.
+This plan starts six weeks before you open, but you can shorten it. If you only have ten days, begin at the announcement row and post every other day.
 
 | When | What to post | What to get done that week |
 |---|---|---|
 | 6 weeks before | Paper on the windows, the name reveal | Claim your page names and set up your Google listing |
-| 4 to 5 weeks | Progress photo, the vote | Book the photographer or a friend with a good phone |
+| 4 to 5 weeks | Progress photo, the vote | Book a photographer or a friend with a good phone camera |
 | 3 weeks | The big announcement | Create the event page and message nearby businesses |
 | 2 weeks | Two weeks out, hours and parking | Write to local press, order gifts and signs |
-| 1 week | Meet the team, offers | Friends and family night, then fix what they found |
-| Day before | Tomorrow | Charge the card reader and the spare phone |
-| Opening day | Three to five short posts | Give the phone to one person |
+| 1 week | Meet the team, offers | Hold a friends and family night, then fix the problems they found |
+| Day before | Tomorrow | Charge the card reader and a spare phone |
+| Opening day | Three to five short posts | Put one person in charge of the phone |
 | Week after | Thank-you, day one in numbers | Reply to every comment and message |
-| 2 to 4 weeks after | What we're changing, first review | Look at which posts brought people in |
+| 2 to 4 weeks after | What we're changing, first review | Check which posts brought people in |
 
-## Get on Google Before You Open
+## How to Add Your Opening Date to Google
 
-This one is easy to miss, and it's free. Google lets you [add a future opening date](https://support.google.com/business/answer/9174409?hl=en) to a new Business Profile, up to a year ahead. Once you're verified, the profile starts showing 90 days before you open, so people who search your name see when you'll be there.
+Google lets you [add a future opening date](https://support.google.com/business/answer/9174409?hl=en) to a new Business Profile for free, up to a year ahead. Once you're verified, the profile starts showing 90 days before you open, so people who search your name see your opening date.
 
-You can post updates and construction photos during those 90 days, which gives your teasers a second home. Customers can't leave reviews until you're open. After that, Google adds a "Recently opened" tag to your profile for another 90 days.
+You can post updates and construction photos during those 90 days, so you can use your teasers there too. Customers can't leave reviews until you're open. After that, Google adds a "Recently opened" tag to your profile for another 90 days.
 
-## Things People Forget on Opening Day
+## Grand Opening Day Checklist
 
-You can do everything right and still miss one of these, because there's so much going on. A quick look the night before helps.
+Check these five items the night before you open, because they're easy to miss on a busy day.
 
-- **Your hours on Google.** Check them the night before, because that's the first place a driver looks.
-- **The link in your bio.** If your posts say "book here," make sure "here" goes to the right page.
-- **Who's answering comments.** "Are you open today?" will come in all day long, and a quick yes brings people through the door.
-- **Photos of customers.** Put up a small sign saying you're taking pictures, especially a child's.
-- **Asking for reviews the right way.** Please ask everyone, and leave gifts out of it. A free coffee in exchange for a five-star review [isn't allowed](https://www.law.cornell.edu/cfr/text/16/465.4) in the US.
+- **Your hours on Google.** Many people check them before they drive to you.
+- **The link in your bio.** If your posts say "book here," make sure the link goes to the right page.
+- **Who's answering comments.** People will ask "Are you open today?" all day, and a fast reply can bring them in.
+- **Photos of customers.** Put up a small sign saying you're taking pictures. Take extra care with photos of children.
+- **Review requests.** Ask every customer, and don't offer gifts in return. A free item in exchange for a five-star review [isn't allowed](https://www.law.cornell.edu/cfr/text/16/465.4) in the US.
 
-## When the Phone Rings and Your Hands Are Full
+## How to Handle Phone Calls on Opening Day
 
-Opening posts bring phone calls. People want to know if you're open yet, if there's parking and if you can fit six at noon. On your busiest day, there may be nobody free to pick up.
+Opening posts bring phone calls. People ask whether you're open yet, whether there's parking, and whether you can take a group of six at noon. On your busiest day, you may not have anyone free to answer.
 
-[RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=grand-opening-post-templates), from the team behind Morning Telos, was made for that. It's an AI phone agent that learns your hours and services from your website, answers around the clock and can take bookings or orders. Anything it can't handle gets passed to your team. It comes with a 14-day trial, so you could switch it on for your first two weeks and see how many calls you'd have missed.
+[RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=grand-opening-post-templates), from the team behind Morning Telos, can answer those calls. It's an AI phone agent that learns your hours and services from your website, answers around the clock, and can take bookings or orders. It passes anything it can't handle to your team. It comes with a 14-day trial, which would cover your first two weeks.
 
 ![RiseLocale homepage, showing an AI phone agent for local businesses](/img/blog/shots/riselocale.webp)
 
-## Getting the Neighborhood Involved
+## Promote Your Grand Opening in Local Groups
 
-Local groups are where word spreads quickest. A free [Nextdoor](https://business.nextdoor.com/) business page lets you share your news with homes nearby, and people can recommend you there after their first visit. For Facebook groups, it's polite to check the rules or message the admin before you post.
+Local groups help news about a new business spread quickly. A free [Nextdoor](https://business.nextdoor.com/) business page lets you share your news with nearby homes, and people can recommend you there after their first visit. For Facebook groups, check the rules or message the admin before you post.
 
 ![Nextdoor Business homepage, where local businesses can create a free page](/img/blog/shots/nextdoor.webp)
 
-If you're still building your team, some of these [hiring post templates](/blog/hiring-post-templates/) were written for a brand-new location. For your regular updates once life settles down, we've collected [Facebook posts](/blog/facebook-post-templates/) and [Google Business Profile posts](/blog/google-business-profile-post-templates/) as well.
+If you're still building your team, some of these [hiring post templates](/blog/hiring-post-templates/) were written for new locations. For regular updates after you open, use these [Facebook posts](/blog/facebook-post-templates/) and [Google Business Profile posts](/blog/google-business-profile-post-templates/).
 
-## Let Leo Carry the Countdown
+## Get Help with Grand Opening Posts
 
-A countdown only works if every post goes out, and the last two weeks before opening are when you'll have the least time. Leo, the AI social media manager at Morning Telos, takes your date and your notes and drafts the full run. Cyrus writes the invitation email to match.
+A countdown only works if every post goes out, and you'll have the least time in the last two weeks before opening. Leo, the AI social media manager at Morning Telos, takes your date and notes and drafts the full series. Cyrus writes the matching invitation email.
 
 ![The approvals list in Morning Telos, with a week of posts and a newsletter waiting for the owner (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[OFFER]]
 
-## Take the First Photo Today
+## Start with Your First Teaser
 
-Go and stand outside, take a picture of the papered-up windows and post the first template. It'll feel strange to announce something unfinished, and that's exactly what people enjoy following.
+Take a photo of the outside of your new location today and publish the first teaser template. You don't have to wait until the space is finished, because people like to follow the progress.
 
-When you'd like the rest of the countdown drafted for you, [Morning Telos gives you 14 days free](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=grand-opening-post-templates), with no card needed. Opening a studio or gym? Have a look at the page for [fitness businesses](/solutions/fitness/). Congratulations on the new place, and we hope there's a line.
+If you want help with the rest of the countdown, [Morning Telos gives you 14 days free](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=grand-opening-post-templates), with no card needed. If you're opening a studio or gym, see the page for [fitness businesses](/solutions/fitness/).

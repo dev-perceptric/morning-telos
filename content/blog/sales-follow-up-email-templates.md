@@ -1,27 +1,27 @@
 ---
 title: "50+ Sales Follow-Up Email Templates (Copy & Paste)"
-description: "54 sales follow-up email templates for every stage: new leads, after the call, after the proposal, objections and after the sale, for small businesses."
+description: "54 sales follow-up email templates for small businesses, covering new leads, calls, proposals, objections, and the thank-you after the sale. Copy and paste."
 category: templates
 date: 2027-01-28
 image: /img/blog/sales-follow-up-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]
 manual:
-  title: "Keeping track of every lead by hand?"
-  text: "Remembering who to email, and when, takes hours each week, and a few good leads always slip. Midas can draft each follow-up on time."
+  title: "Do you track every lead by hand?"
+  text: "Remembering who to email, and when, takes hours each week, and it's easy to miss a good lead. Midas can draft each follow-up on time."
   link_text: "See how Midas works"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Sales follow-ups, drafted on time"
-  text: "Midas replies to new leads, books the call and follows up from your own Gmail or Outlook. He keeps your CRM or leads list current."
+  title: "Get sales follow-ups drafted on time"
+  text: "Midas replies to new leads, books the call, and follows up from your own Gmail or Outlook. He also keeps your CRM or leads list current."
   points:
     - "Fast replies to new leads"
-    - "Follow-ups that never slip"
-    - "Works with HubSpot, Pipedrive or Salesforce"
+    - "Follow-ups drafted on schedule"
+    - "Works with HubSpot, Pipedrive, or Salesforce"
     - "All eight AI employees included"
   cta: "Start your free trial"
-promo: "Leads go cold when follow-ups wait. [Midas](/ai-employees/ai-sales-rep/), the Morning Telos sales rep, drafts each follow-up on time from your own inbox."
+promo: "Leads can lose interest when follow-ups are late. [Midas](/ai-employees/ai-sales-rep/), the Morning Telos sales rep, drafts each follow-up on time from your own inbox."
 templates:
   inquiry:
     - title: "Reply to a website inquiry"
@@ -656,55 +656,55 @@ templates:
         [Business]
 faqs:
   - q: "How soon should I follow up after a sales call?"
-    a: "The same day. Send a short thank-you with a recap and the next step while the call is still fresh. If you promised a proposal or an answer, give a date and keep it."
+    a: "Follow up the same day as the sales call. Send a short thank-you with a recap and the next step while the conversation is still recent. If you promised a proposal or an answer, give a date and keep it."
   - q: "How many times should I follow up with a lead?"
     a: "Four to six follow-ups over a few weeks is common for a warm lead. Space them out and add something useful each time. If there's still no reply, send a polite last email and close the file."
   - q: "What's the difference between a sales follow-up and a quote follow-up?"
-    a: "A quote follow-up checks on a price you already sent. A sales follow-up covers every stage, from a new inquiry to the call, the proposal, objections and the thank-you after the sale."
+    a: "A quote follow-up checks on a price you already sent. A sales follow-up covers every stage, from a new inquiry to the call, the proposal, objections, and the thank-you after the sale."
   - q: "How do I follow up without being pushy?"
-    a: "Give the person an easy way to say no, and add something useful in each email. Ask simple yes-or-no questions. Stop when they ask you to, and thank them either way."
+    a: "Add something useful in each email, and give the person an easy way to say no. Ask simple yes-or-no questions. Stop when they ask you to, and thank them either way."
   - q: "Should I follow up by email or phone?"
-    a: "Use both if the lead is happy with both. Email is easy to read when it suits them and leaves a record. A call can help when a deal is close or the email thread has gone quiet."
+    a: "Use both if the lead is comfortable with both. The lead can read an email at any time, and it leaves a record. A call can help when a deal is close or the lead has stopped replying to emails."
 ---
 
-> **Short answer:** A good sales follow-up is short, comes at the right time and gives the person one easy next step. For example: "Hi [Name], thanks for your time today. As promised, your proposal will be in your inbox by [Date]. Any questions before then? Just reply."
+> **Short answer:** A good sales follow-up is short, arrives at the right time, and gives the person one easy next step. For example: "Hi [Name], thanks for your time today. As promised, your proposal will be in your inbox by [Date]. Any questions before then? Just reply."
 
-Most sales don't close on the first call. They close after a clear recap or a helpful answer to a question the buyer didn't want to ask. The business that follows up well often wins the job.
+Sales follow-up email templates help you contact leads on time at every stage, from the first inquiry to the thank-you after the sale. Most sales don't close on the first call. A clear recap or a helpful answer to a question often comes first, so regular follow-up can decide who wins the job.
 
-This guide gives you 54 sales follow-up email templates for small businesses. They cover new inquiries, the call, the proposal, quiet leads, common objections and what to send after the sale.
+This guide includes 54 sales follow-up email templates for small businesses. They cover new inquiries, calls, proposals, leads who stop replying, common objections, and messages to send after the sale.
 
-There are also versions for home services, clinics, salons, agencies, wholesale shops and gyms. Copy the one that fits and fill in the brackets.
+There are also versions for home services, clinics, salons, agencies, wholesale shops, and gyms, plus a sending schedule and a list of common mistakes. Copy the template that fits and fill in the brackets.
 
 ## What Makes a Good Sales Follow-Up Email?
 
-- **Good timing:** follow up the same day after a call, and every few days after that.
-- **A reason to write:** a recap, an answer, a resource or a deadline. Never "just checking in" with nothing new.
-- **One next step:** a call, a reply or a signature. Make it easy to say yes.
-- **An easy way to say no:** people reply more when they don't feel trapped.
-- **Short and clear:** most of these templates are under 100 words.
-- **A clear end:** after several tries with no reply, close the file politely.
+- **Good timing:** Follow up the same day after a call, and every few days after that.
+- **A reason to write:** Include a recap, an answer, a resource, or a deadline. Don't write "just checking in" with nothing new.
+- **One next step:** Ask for a call, a reply, or a signature, and make it easy to say yes.
+- **An easy way to say no:** People reply more often when they don't feel pressured.
+- **Short and clear:** Most of these templates are under 100 words.
+- **A clear end:** After several tries with no reply, close the file politely.
 
 ## 54 Sales Follow-Up Email Templates
 
-Swap the brackets for your own details. [Price] is your real price or price range.
+Replace the brackets with your own details. [Price] is your actual price or price range.
 
 ### Following up on a new lead or inquiry
 
-Speed matters with new leads. Reply the same day if you can. If leads often call after you close, these after-hours voicemail scripts help you catch them.
+Reply to new leads the same day if you can, because a fast response matters most at this stage. If leads often call after you close, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help you capture their details.
 
 [[TPL inquiry]]
 
-### After a call, consult or demo
+### After a call, consult, or demo
 
 [[TPL after_call]]
 
 ### After you send a proposal
 
-If you work from written quotes, these [quote follow-up templates](/blog/quote-follow-up-templates/) go deeper on that stage.
+If you work from written quotes, these [quote follow-up templates](/blog/quote-follow-up-templates/) cover that stage in more detail.
 
 [[TPL proposal]]
 
-### When a lead goes quiet
+### When a lead stops replying
 
 [[TPL no_reply]]
 
@@ -714,7 +714,7 @@ If you work from written quotes, these [quote follow-up templates](/blog/quote-f
 
 [[TPL objections]]
 
-### After events, networking and referrals
+### After events, networking, and referrals
 
 [[TPL networking]]
 
@@ -724,7 +724,7 @@ If you work from written quotes, these [quote follow-up templates](/blog/quote-f
 
 ### After the sale
 
-The sale is the start of the next one. Happy customers buy again and send friends.
+Following up after the sale can lead to repeat purchases and referrals from satisfied customers.
 
 [[TPL after_sale]]
 
@@ -734,7 +734,7 @@ The sale is the start of the next one. Happy customers buy again and send friend
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-In Morning Telos, sales follow-ups belong to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. He replies to new leads, books calls on Google Calendar or Calendly and follows up from your Gmail or Outlook. He also keeps HubSpot, Pipedrive, Salesforce or his own leads list up to date.
+In Morning Telos, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, handles sales follow-ups. He replies to new leads, books calls on Google Calendar or Calendly, and follows up from your Gmail or Outlook. He also keeps HubSpot, Pipedrive, Salesforce, or his own leads list up to date.
 
 [[MANUAL]]
 
@@ -743,27 +743,27 @@ In Morning Telos, sales follow-ups belong to [Midas](/ai-employees/ai-sales-rep/
 | Moment | When | What to send |
 |---|---|---|
 | New inquiry | Within an hour or two | A reply with questions or a booking link |
-| After a call or demo | Same day | Thanks, a recap and the next step |
+| After a call or demo | Same day | Thanks, a recap, and the next step |
 | After the proposal | 2 days later | Check it arrived and offer to walk through it |
-| No reply | Every 3 to 5 days | A bump, a useful link, a yes-or-no question |
+| No reply | Every 3 to 5 days | A reminder, a useful link, a yes-or-no question |
 | Final email | About 3 weeks in | Close the file politely |
-| After the sale | Day 1 and day 7 | Thanks, what's next and a check-in |
+| After the sale | Day 1 and day 7 | Thanks, what's next, and a check-in |
 | Old leads | Each season or after a change | A new reason to talk |
 
-The first row is the hardest one to hit on a busy day, above all when the inquiry is a phone call. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sales-follow-up-email-templates), from the team behind Morning Telos, can pick up for you and book the caller right then. That leaves your emails to cover everyone else.
+New inquiries are the hardest to answer on time, especially when they come by phone. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sales-follow-up-email-templates), from the team behind Morning Telos, can answer the call for you and book the caller right away. You can then use email to follow up with everyone else.
 
-## Mistakes to Avoid
+## Sales Follow-Up Mistakes to Avoid
 
 - **Waiting too long.** A lead who waits a few days for a reply often books someone else.
-- **"Just checking in" with nothing new.** Bring a recap, a tip or a question every time.
-- **Writing long emails.** If it doesn't fit on a phone screen, cut it.
-- **Burying the next step.** Put the link or the question near the end, on its own line.
+- **"Just checking in" with nothing new.** Include a recap, a tip, or a question every time.
+- **Writing long emails.** If the email doesn't fit on a phone screen, shorten it.
+- **Hiding the next step.** Put the link or the question near the end, on its own line.
 - **Sounding annoyed.** Never write "as I said before" or "I've emailed you three times."
-- **Never stopping.** After your last email, close the file. You can check back next season.
-- **Losing track.** Log every lead and every follow-up in one place, like a CRM or a simple list.
+- **Never stopping.** After your last email, close the file. You can contact the lead again next season.
+- **Not tracking leads.** Log every lead and every follow-up in one place, such as a CRM or a simple list.
 
 [[OFFER]]
 
-## Close More Deals With Better Follow-Up
+## Follow Up With Every Lead on Time
 
-Good follow-up is mostly about doing it every time, on time. If you'd like help drafting replies and follow-ups for every lead, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sales-follow-up-email-templates). You can also see how it works for [home service businesses](/solutions/home-services/).
+Good sales follow-up depends on contacting every lead on schedule, so choose one template for each stage and use it every time. If you'd like help drafting replies and follow-ups for every lead, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sales-follow-up-email-templates). You can also see how it works for [home service businesses](/solutions/home-services/).

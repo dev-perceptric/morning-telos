@@ -1,27 +1,27 @@
 ---
 title: "25+ Review Response Templates for Dentists (Copy & Paste)"
-description: "Privacy-minded review replies for dental offices: praise, nervous visitors, kids, waits, billing, insurance and care complaints, plus phrases to avoid."
+description: "Privacy-minded review response templates for dentists: replies for praise, nervous visitors, kids, waits, billing, and care complaints, plus phrases to avoid."
 category: templates
 date: 2027-05-07
 image: /img/blog/review-response-templates-for-dentists.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, leo, theseus]
 manual:
-  title: "Stuck on the wording?"
-  text: "Describe the review to Irene in general terms, such as \"someone was unhappy about the wait,\" and she'll draft a calm reply about your office. Leave out names and anything about treatment. You read it, change what you like and post it yourself."
+  title: "Get help wording your review replies"
+  text: "Describe the review to Irene in general terms, such as \"someone was unhappy about the wait,\" and she drafts a calm reply about your office. Leave out names and anything about treatment. You read it, make your changes, and post it yourself."
   link_text: "See how the team fits a dental office"
   link: "/solutions/clinics/"
 offer:
   kicker: "Morning Telos"
-  title: "Help with your practice's public side"
-  text: "Leo drafts posts about your team and your tips, Theseus finds what people nearby search for, and Irene helps with wording for general questions like hours, parking and plans accepted."
+  title: "AI help for your practice's public marketing"
+  text: "Leo drafts posts about your team and your tips, Theseus finds what people nearby search for, and Irene helps with wording for general questions about hours, parking, and accepted plans."
   points:
     - "Social posts for families in your area"
     - "Answers to everyday office questions"
     - "Local search ideas each month"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "If finding the right tone takes longer than it should, [Irene](/ai-employees/ai-customer-support/) can suggest some wording. She's the support teammate at Morning Telos. Tell her the theme of the review, leave the person out of it, and she'll draft a general reply for you to approve."
+promo: "If you need help with the wording of a review reply, [Irene](/ai-employees/ai-customer-support/) can draft one. She's the AI customer support employee at Morning Telos. Tell her the theme of the review, leave out anything about the person, and she'll draft a general reply for you to approve."
 templates:
   praise:
     - title: "Five stars and no words"
@@ -134,15 +134,15 @@ templates:
         We'd like to help, and a phone call is the best way to do that. [Staff name] can be reached at [Phone], [days and hours].
 faqs:
   - q: "Can a dentist break HIPAA by saying thank you?"
-    a: "\"Thank you!\" by itself is fine, and it's what the American Dental Association suggests. Trouble starts when the reply shows the person was in your office, such as \"Thank you for coming in\" or \"We loved seeing your kids.\" Keep it to thanks and a general line about your team."
+    a: "\"Thank you!\" by itself is fine, and it's what the American Dental Association suggests. The risk starts when the reply shows the person was in your office, such as \"Thank you for coming in\" or \"We loved seeing your kids.\" Limit the reply to thanks and a general line about your team."
   - q: "Should dental offices use the reviewer's name in a reply?"
-    a: "It's safer to leave it out, even when the name is right there on the review. Google suggests greeting people by name, which is good advice for a restaurant or a plumber. A dental office has privacy rules to think about, and \"Thank you so much\" is just as warm."
+    a: "It's safer to leave the name out, even when it appears on the review. Google suggests greeting people by name, which is good advice for a restaurant or a plumber. A dental office has privacy rules to follow, and \"Thank you so much\" is just as warm."
   - q: "What can I say if the review isn't true?"
-    a: "You can explain how your office works in general, for example \"We give written estimates before treatment begins,\" and invite a call. Correcting the story with details from the chart would share private information. If the review breaks Google's content rules, such as spam or hate speech, you can also report it."
+    a: "You can explain how your office works in general, for example \"We give written estimates before treatment begins,\" and invite a call. Correcting the reviewer with details from the chart would share private information. If the review breaks Google's content rules, such as spam or hate speech, you can also report it."
   - q: "Do I have to answer every review?"
-    a: "There's no rule that says so. Many offices answer all the critical ones and a good share of the positive ones. If you have a big backlog, begin with the most recent complaints, because that's what a new visitor to your profile is likely to read first."
+    a: "No rule requires it. Many offices answer all the critical reviews and many of the positive ones. If you have a large backlog, begin with the most recent complaints, because a new visitor to your profile is likely to read those first."
   - q: "Can AI write review replies for a dental practice?"
-    a: "It can help with wording, as long as a person checks each reply. An AI draft that says \"So glad the crown feels better\" would confirm someone is a patient. In Morning Telos, describe the review without names or treatment, then approve the draft and post it yourself. Ask about a HIPAA agreement first if you plan to share anything about a patient."
+    a: "Yes, AI can help with wording, as long as a person checks each reply. An AI draft that says \"So glad the crown feels better\" would confirm someone is a patient. In Morning Telos, describe the review without names or treatment, then approve the draft and post it yourself. Ask about a HIPAA agreement first if you plan to share anything about a patient."
 sources:
   - title: "American Dental Association: managing online reviews"
     url: "https://www.ada.org/resources/practice/legal-and-regulatory/managing-dental-practice-online-reviews"
@@ -153,39 +153,39 @@ sources:
   - title: "Google Business Profile Help: report inappropriate reviews"
     url: "https://support.google.com/business/answer/4596773"
 ---
-> **Short answer:** A good dental review reply says thank you or sorry, talks about your office in general and never hints that the reviewer is a patient. For praise: "Thank you so much. We share kind words like these at our morning huddle." For a complaint: "We're sorry to read this. Please call [Staff name] at [Phone] so we can hear more."
+> **Short answer:** A good dental review reply says thank you or sorry, talks about your office in general, and never hints that the reviewer is a patient. For praise: "Thank you so much. We share kind words like these at our morning huddle." For a complaint: "We're sorry to read this. Please call [Staff name] at [Phone] so we can hear more."
 
-Dentists get a harder version of this job than almost anyone else on Google. A roofer can write, "So glad the new gutters worked out!" If you write the same thing about a crown, you've told the whole internet who your patient is.
+Dental review replies have to follow privacy rules that most businesses don't face. A roofer can write, "So glad the new gutters worked out!" The same sentence about a crown would publicly identify someone as your patient.
 
-That worry keeps a lot of caring offices silent. In an [American Dental Association survey](https://adanews.ada.org/ada-news/2025/march/5-best-practices-for-responding-to-online-reviews/), 39% of dentists who get reviews said they couldn't answer them because of HIPAA, the US health privacy law. The good news is that you can. It takes a slightly different way of writing, which starts to feel natural after the first few.
+In an [American Dental Association survey](https://adanews.ada.org/ada-news/2025/march/5-best-practices-for-responding-to-online-reviews/), 39% of dentists who get reviews said they couldn't answer them because of HIPAA, the US health privacy law. You can reply, as long as you write in general terms and never confirm that the reviewer is a patient.
 
-All 33 replies here are written that way, so none of them confirms that someone has ever been in your chair. They cover happy reviews, families, long waits, bills and the ones that make your stomach drop. Further down there's a list of innocent-sounding phrases to watch for, along with a short routine your front desk can follow.
+This guide has 33 replies written that way. They cover positive reviews, families, long waits, bills, and serious complaints. You'll also find a list of common phrases that reveal too much, and a short review routine for your front desk.
 
 ## What Makes a Good Dental Review Reply?
 
-- **It would be true if a stranger had written the review.** That's the easiest test. "We aim to run on time" passes, and "We're sorry your cleaning started late" doesn't.
-- **It speaks about everyone.** Phrases like "anyone who'd like extra breaks" let you answer the point warmly while keeping the person out of it.
-- **It's written for the next reader.** Someone new to town is deciding whether to call you, and a kind, steady tone tells them a lot about your chairside manner.
-- **It gives a name and a number.** "Call our office" sounds like a brush-off, while "ask for Denise" sounds like someone's waiting to help.
-- **It's short.** Two or three sentences leave less room for a private detail to slip in.
+- **It would be true if a stranger had written the review.** Use this as your main test. "We aim to run on time" passes, and "We're sorry your cleaning started late" doesn't.
+- **It speaks about patients in general.** Phrases like "anyone who'd like extra breaks" let you address the point without referring to the reviewer.
+- **It's written for the next reader.** People new to the area read your replies when they decide whether to call, so keep the tone kind and steady.
+- **It gives a name and a number.** "Ask for Denise" is more helpful than "Call our office," because it tells the reader who will help.
+- **It's short.** Two or three sentences leave less room for a private detail.
 
 ## 33 Review Response Templates for Dentists
 
-You'll notice there's no [Name] for the reviewer anywhere below. That's on purpose, and it's worth keeping that way when you edit. Fill in the other brackets with details about your own office.
+These templates leave out the reviewer's [Name] to protect privacy, so don't add it when you edit. Fill in the other brackets with details about your own office.
 
-### Happy Reviews
+### Positive Reviews
 
 [[TPL praise]]
 
-### When They Praise Something Specific
+### Praise for Something Specific
 
-It's tempting to answer these with a detail from the day. Try a general truth about your team instead, which still shows you read every word.
+Avoid replying with details from the visit. A general statement about your team still shows you read the whole review.
 
 [[TPL specific]]
 
 ### Reviews From Parents
 
-A child's information is private too, so a sweet line about someone's daughter is one to save for the waiting room.
+A child's information is private too, so don't mention a reviewer's son or daughter in a public reply.
 
 [[TPL kids]]
 
@@ -195,89 +195,89 @@ A child's information is private too, so a sweet line about someone's daughter i
 
 [[PROMO]]
 
-### Waits, Phones and the Front Desk
+### Waits, Phones, and the Front Desk
 
-These are often about a rough morning at the office. Say what you aim for, and let them know who's listening.
+These complaints often follow a busy day at the office. Say what you aim for, and tell the reviewer who to contact.
 
 [[TPL access]]
 
-### Bills, Insurance and Cost
+### Bills, Insurance, and Cost
 
-Money complaints often come from surprise. A calm explanation of how estimates work can help this reader and the next fifty.
+Many cost complaints come from an unexpected bill. A calm explanation of how estimates work can help this reviewer and the next fifty people who read it.
 
 [[TPL money]]
 
 ### Concerns About Care
 
-Have the dentist read these before anything goes up. If there's any chance of a claim, check with your malpractice carrier first.
+Have the dentist read these replies before you post them. If there's any chance of a claim, check with your malpractice carrier first.
 
 [[TPL care]]
 
-### Tricky Ones
+### Difficult Situations
 
 [[TPL tricky]]
 
 [[MANUAL]]
 
-## Friendly Phrases That Say Too Much
+## Phrases That Can Break Patient Privacy
 
-Most privacy slips in review replies are kind ones. The ADA points out that even ["Thank you for coming in"](https://www.ada.org/resources/practice/legal-and-regulatory/managing-dental-practice-online-reviews) can be a problem, because it confirms the person was there. The same goes when they've shared the details themselves, since that doesn't give your office permission to do it too.
+Most privacy mistakes in review replies are well-meant. The ADA points out that even ["Thank you for coming in"](https://www.ada.org/resources/practice/legal-and-regulatory/managing-dental-practice-online-reviews) can be a problem, because it confirms the person was there. The same applies when reviewers have shared the details themselves, since that doesn't give your office permission to repeat them.
 
-| It's natural to write | What it gives away | You could write |
+| Avoid | What it reveals | You could write |
 |---|---|---|
 | "It was great seeing you Tuesday!" | A visit, and the day | "Thank you! This made our day." |
 | "Glad the Invisalign is going well." | The treatment | "Thank you! We love what we do." |
-| "Your kids are always a delight." | The whole family | "Thank you! Families are a big part of our practice." |
-| "We have no record of you." | Who is and isn't on your list | "We'd like to look into this. Please call us." |
+| "Your kids are always a delight." | That the whole family are patients | "Thank you! Families are a big part of our practice." |
+| "We have no record of you." | Who is and isn't a patient | "We'd like to look into this. Please call us." |
 | "Your plan denied the claim." | Insurance details | "The insurer decides the final amount, and we're glad to explain how it works." |
 | "Sorry about the numbness." | A symptom | "We take concerns about care seriously. Please call us." |
 
-A slip can be expensive. In 2022, a North Carolina dental practice received a [$50,000 penalty](https://adanews.ada.org/ada-news/2022/may/three-dental-practices-subject-to-enforcement-actions-for-potential-hipaa-violations/) over its public answer to a negative review, which regulators said gave away a patient's information. Your state may have stricter rules as well, so it's a good idea to show your standard replies to whoever advises you on compliance.
+A privacy mistake can be expensive. In 2022, a North Carolina dental practice received a [$50,000 penalty](https://adanews.ada.org/ada-news/2022/may/three-dental-practices-subject-to-enforcement-actions-for-potential-hipaa-violations/) over its public answer to a negative review, which regulators said revealed a patient's information. Your state may have stricter rules as well, so show your standard replies to whoever advises you on compliance.
 
-## A Ten-Minute Routine for Your Office
+## A Ten-Minute Review Routine for Your Office
 
-Replies go more smoothly when one person owns them and everybody knows the steps. This works well on a Tuesday and a Friday, right after the huddle.
+Assign one person to manage reviews, and make sure everyone knows the steps. Twice a week is a good schedule, such as every Tuesday and Friday after the morning meeting.
 
-1. **Open your Google and Yelp profiles** and copy any new reviews into a list. The ADA suggests keeping an eye on Facebook too.
-2. **Sort them into two piles.** Praise and small gripes can be answered by the office manager. Anything about pain, results or safety goes to the dentist.
-3. **Pick a template and change a few words,** so ten replies in a row don't sound like the same recording.
-4. **Read the reply out loud to a coworker** and ask, "Does this tell you if they're a patient?" A second pair of ears catches things a tired brain won't.
-5. **If you know who wrote it, follow up in private.** A phone call from the dentist does more to mend things than any public answer. Happy reviewers can be thanked in person at their next visit.
+1. **Open your Google and Yelp profiles** and copy any new reviews into a list. The ADA suggests monitoring Facebook too.
+2. **Sort them into two groups.** The office manager can answer praise and minor complaints. Anything about pain, results, or safety goes to the dentist.
+3. **Choose a template and change a few words,** so ten replies in a row don't read the same.
+4. **Read the reply out loud to a coworker** and ask, "Does this tell you if they're a patient?" A second person can catch details you missed.
+5. **If you know who wrote it, follow up in private.** A phone call from the dentist helps more than any public answer. You can thank happy reviewers in person at their next visit.
 
-A reply within two or three days is a kind goal. When you're upset about a review, waiting until the next morning is time well spent.
+Aim to reply within two or three days. If a review upsets you, wait until the next morning before you answer.
 
-## When a Public Reply Isn't the Best Move
+## When Not to Post a Public Reply
 
-Some reviews call for something other than a template.
+Some reviews need a different response from a template.
 
-**It mentions a lawyer, an injury or a complaint to the state board.** Hold off on posting and call your malpractice carrier. They handle this regularly, and they'll often want to guide what you say.
+**It mentions a lawyer, an injury, or a complaint to the state board.** Don't post anything yet, and call your malpractice carrier. They handle this regularly, and they'll often want to guide what you say.
 
-**It breaks the site's rules.** Spam, slurs and reviews of the wrong business can be [reported to Google](https://support.google.com/business/answer/4596773), which usually takes several days to look at each one. Google won't remove a review because you disagree with it, so it helps to post a calm reply while you wait.
+**It breaks the site's rules.** You can [report spam, slurs, and reviews of the wrong business to Google](https://support.google.com/business/answer/4596773), which usually takes several days to look at each one. Google won't remove a review because you disagree with it, so post a calm reply while you wait.
 
-**Someone offers to remove it for money.** That's a known scam, and Google has a [separate way to report it](https://support.google.com/business/answer/4596773). Save the messages, and hold on to your wallet.
+**Someone offers to remove it for money.** That's a known scam, and Google has a [separate way to report it](https://support.google.com/business/answer/4596773). Save the messages and don't pay.
 
-**It comes from a former employee.** One polite line is plenty, and it's fine to leave it alone. Get some advice before you mention that they worked for you.
+**It comes from a former employee.** One polite line is enough, and it's fine not to reply. Get some advice before you mention that they worked for you.
 
-## Let Your Reviews Tell You What to Fix
+## How to Use Reviews to Improve Your Practice
 
-Read your last thirty reviews in one sitting and tally the complaints. In many offices one theme comes up again and again, and it may have little to do with dentistry.
+Read your last thirty reviews in one sitting and count the complaints by theme. In many offices one theme comes up repeatedly, and it may have little to do with dentistry.
 
-If the theme is "I couldn't get through," the phone is worth a look. The front desk can't check someone out and pick up line two at once. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-dentists), from the team behind Morning Telos, has an AI agent that picks up when your team can't, at any hour and in English or Spanish. It suits general calls, such as "Are you open Saturday?" or "Do you take my plan?" Callers may mention their health, though, so ask RiseLocale about a HIPAA agreement before you let it handle patient calls. The trial is free for 14 days.
+If the theme is "I couldn't get through," review how your office answers calls. The front desk can't check someone out and answer line two at once. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-dentists), from the team behind Morning Telos, has an AI agent that answers when your team can't, at any hour and in English or Spanish. It suits general calls, such as "Are you open Saturday?" or "Do you take my plan?" Callers may mention their health, though, so ask RiseLocale about a HIPAA agreement before you let it handle patient calls. The trial is free for 14 days.
 
 ![RiseLocale homepage](/img/blog/shots/riselocale.webp)
 
-If the theme is "I didn't know what to expect," your social pages can help. Leo, the social media teammate in Morning Telos, can draft posts that introduce your hygienists, show the parking lot or explain what happens at a first cleaning. Nobody has to share a patient's story for those to work.
+If the theme is "I didn't know what to expect," your social pages can help. Leo, the AI social media manager in Morning Telos, can draft posts that introduce your hygienists, show the parking lot, or explain what happens at a first cleaning. Those posts don't need any patient stories.
 
 ![Leo, the social media teammate in Morning Telos, with a week of posts waiting for approval (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-Before you share any patient details with Morning Telos, ask about a HIPAA agreement. Until that's settled, it's best kept to the public side of your practice, like social posts and everyday questions.
+Before you share any patient details with Morning Telos, ask about a HIPAA agreement. Until that's settled, use it only for the public side of your practice, such as social posts and everyday questions.
 
-To bring in more reviews, you can adapt these [review request templates](/blog/review-request-templates/) and take out any mention of the treatment. For fewer empty chairs, there are [dental appointment reminder templates](/blog/dental-appointment-reminder-templates/) too.
+To get more reviews, you can adapt these [review request templates](/blog/review-request-templates/) and remove any mention of the treatment. To reduce missed appointments, use the [dental appointment reminder templates](/blog/dental-appointment-reminder-templates/).
 
 [[OFFER]]
 
-## Begin With the Kindest One
+## Where to Start with Your Dental Reviews
 
-Find the nicest unanswered review on your profile and reply with a plain "Thank you so much." It takes a few seconds, and it gets you past the hardest part, which is starting.
+Start with the most positive unanswered review on your profile and reply with a plain "Thank you so much." It takes a few seconds. Then move on to the most recent complaints.
 
-When you'd like a hand with posts and everyday questions, [Morning Telos has a free 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-dentists), and the [clinics page](/solutions/clinics/) shows the teammates you'd meet. You look after people all day, and it's nice when your reviews get to say so.
+For help with posts and everyday questions, [Morning Telos has a free 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-dentists). The [clinics page](/solutions/clinics/) explains what each AI employee does for a practice.

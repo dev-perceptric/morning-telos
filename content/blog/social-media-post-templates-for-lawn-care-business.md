@@ -1,27 +1,27 @@
 ---
 title: "35+ Social Media Post Templates for Lawn Care Businesses"
-description: "Copy-and-paste social media posts for lawn care: first cuts, mowing tips, weeds, brown summer grass, aeration, leaves, open route spots, reviews and hiring."
+description: "36 social media post templates for lawn care businesses: first cuts, mowing tips, weeds, brown summer grass, aeration, leaves, open route spots, and hiring."
 category: templates
 date: 2027-05-02
 image: /img/blog/social-media-post-templates-for-lawn-care-business.webp
 image_alt: "Statue of Leo beside sample templates from this post"
 team: [leo, midas]
 manual:
-  title: "Too tired to post after twenty yards?"
-  text: "By the time you've hosed down the mowers, nobody feels like writing. Send Leo a photo from the route and a few words, and he'll have next week's posts drafted before you've finished dinner."
+  title: "Lawn care posts, drafted from your route photos"
+  text: "Send Leo a photo from the route and a few words about the job. He drafts next week's posts for you, so you don't have to write them after a full day of mowing."
   link_text: "See how Leo works"
   link: "/ai-employees/ai-social-media-manager/"
 offer:
   kicker: "Morning Telos"
-  title: "Posts that keep up with the season"
-  text: "Leo plans a week of posts around what's happening on local lawns, writes them in your voice and schedules them. When somebody emails for a price, Midas drafts the reply."
+  title: "Seasonal posts, planned and written"
+  text: "Leo plans a week of posts around what's happening on local lawns, writes them in your voice, and schedules them. When someone emails for a price, Midas drafts the reply."
   points:
     - "Seasonal tips planned ahead"
     - "Posts from your own route photos"
-    - "A Monday report on what people liked"
+    - "A Monday report on your best posts"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "You could write a month of posts in one rainy afternoon, or let [Leo](/ai-employees/ai-social-media-manager/) do the drafting. He's the social media teammate at Morning Telos, and he won't publish a thing until you've said yes."
+promo: "You can write a month of posts in one afternoon, or have [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager at Morning Telos, draft them for you. He works from your photos and notes."
 templates:
   spring:
     - title: "First cut of the year"
@@ -235,15 +235,15 @@ templates:
         We cut that same yard this morning. Some things are worth keeping.
 faqs:
   - q: "What should a lawn care business post on Facebook?"
-    a: "Post whatever you're answering in people's front yards this week. In April that might be when to start mowing, and in July it's why the grass is brown. Mix in photos from the route, a crew member now and then and a clear post when you have open spots. Local names help it spread."
+    a: "A lawn care business should post answers to the questions customers are asking this week. In April that might be when to start mowing, and in July it's why the grass is brown. Add photos from the route, an occasional crew introduction, and a clear post when you have open spots. Mention local place names to reach nearby homeowners."
   - q: "How often should a lawn care company post?"
-    a: "Twice a week is a good habit during the season, and once a week is fine in winter. It helps to write several on a rainy day, because in May you won't feel like it at 7 p.m. A steady trickle keeps you in mind for the neighbor who finally gives up on their mower."
+    a: "Post twice a week during the season and once a week in winter. It helps to write several posts on a rainy day, because you'll have less time in May. Regular posts keep your name visible to homeowners who may decide to hire a lawn care company later."
   - q: "Is it OK to post photos of customers' lawns?"
-    a: "Ask first, even for a front yard anyone can see. A line in your service agreement makes it easy. Keep house numbers, license plates and children out of the shot, and use the street or neighborhood name only when the customer says that's fine."
+    a: "You can post photos of customers' lawns if you ask first, even for a front yard anyone can see. Adding a line to your service agreement makes this easy. Keep house numbers, license plates, and children out of the photo, and use the street or neighborhood name only when the customer agrees."
   - q: "Can I post tips about weed killer and fertilizer?"
-    a: "General tips are welcome, but be careful with product advice. Labels set the rules for use, and most states want a license before you apply weed killer for pay. If you have that license, mention it in the post. If you don't, stick to mowing, watering and seeding, which you can speak about freely."
+    a: "You can post general tips about weed killer and fertilizer, but be careful with product advice. Labels set the rules for use, and most states require a license before you apply weed killer for pay. If you have that license, mention it in the post. If you don't, post about mowing, watering, and seeding instead."
   - q: "Can AI write lawn care posts for me?"
-    a: "Yes. Leo, the social media teammate in Morning Telos, plans the week, writes posts from your photos and notes and schedules the ones you like on Facebook, Instagram and other networks. Check any lawn tip against your own climate first. It's free for 14 days, then from $49 a month."
+    a: "Yes, AI can write lawn care posts. Leo, the AI social media manager in Morning Telos, plans the week, writes posts from your photos and notes, and schedules the ones you like on Facebook, Instagram, and other networks. Check any lawn tip against your own climate first. It's free for 14 days, then from $49 a month."
 sources:
   - title: "University of Illinois Extension: Mowing your lawn"
     url: "https://extension.illinois.edu/lawns/mowing-your-lawn"
@@ -252,23 +252,23 @@ sources:
 ---
 > **Short answer:** The best social media posts for a lawn care business answer the question people are asking about their own grass this week. For example: "Lawn turned brown? Give a handful a gentle tug. If it holds on, it's likely sleeping and will green up when it cools down. If it lifts out, send us a photo."
 
-Your job has something most businesses would love to have: everyone on the street can see your work, and it changes every week. The first cut, the weeds, the brown patch in August, the leaves. There's always something to talk about, as long as you've got the words ready when the season turns.
+Social media posts for lawn care businesses work best when they match the season and answer the questions homeowners have about their own grass. Lawn care gives you new topics all year, including first cuts, weeds, brown patches in August, and leaves. Finding time to write about them during a busy season is harder.
 
-Below are 36 posts, sorted by the time of year and then by the everyday things, like open spots on the route, rain delays, your crew and hiring. They're for solo mowers and multi-crew companies alike, and most work on Facebook, Instagram or Nextdoor with a photo from your phone.
+This guide has 36 copy-and-paste posts for solo operators and multi-crew companies. They're sorted by season, then by everyday topics such as open spots on the route, rain delays, your crew, and hiring. Most work on Facebook, Instagram, or Nextdoor with a photo from your phone.
 
-The tips are general. Lawns in Minnesota and Florida live very different lives, so there's a table further down to help you match the post to your grass.
+The tips are general, and lawns in Minnesota and Florida need different care. Use the table further down to match each post to your grass type. You'll also find steps for scheduling a month of posts in one day.
 
 ## What Makes a Good Lawn Care Post?
 
-- **It matches what people see out the window.** A post about brown grass gets read in a dry July and scrolled past in May.
-- **It gives a tip that doesn't need you.** Teaching someone to water early makes them trust you with the bigger jobs.
-- **It mentions a street or neighborhood.** You want customers close together, and local names bring in the houses next door.
-- **It has a photo taken low down.** Crouch at the edge of the lawn with the sun behind you. Stripes and edges show up far better from there.
-- **It's kind about messy yards.** Somebody reading it hasn't mowed in three weeks, and you'd like them to call.
+- **It matches current conditions.** A post about brown grass is useful in a dry July and easy to ignore in May.
+- **It gives a tip people can use themselves.** Teaching someone to water early helps them trust you with bigger jobs.
+- **It mentions a street or neighborhood.** Local names help you reach nearby homes, which keeps your route compact.
+- **It has a photo taken from a low angle.** Crouch at the edge of the lawn with the sun behind you, so stripes and edges are easier to see.
+- **It doesn't criticize messy yards.** Some readers haven't mowed in three weeks, and you want them to call.
 
 ## 36 Social Media Post Templates for Lawn Care
 
-Fill in the brackets, trade our jokes for your own and check the tips against your climate.
+Fill in the brackets, adjust the wording to match your own voice, and check the tips against your climate.
 
 ### Early Spring
 
@@ -276,7 +276,7 @@ Fill in the brackets, trade our jokes for your own and check the tips against yo
 
 ### Mowing Season
 
-The two tips here come straight from turf experts. University of Illinois Extension recommends [never removing more than a third of the blade in one cut and leaving the clippings where they fall](https://extension.illinois.edu/lawns/mowing-your-lawn).
+The two tips in this section come from turf experts. University of Illinois Extension recommends [never removing more than a third of the blade in one cut and leaving the clippings where they fall](https://extension.illinois.edu/lawns/mowing-your-lawn).
 
 [[TPL mowing]]
 
@@ -284,9 +284,9 @@ The two tips here come straight from turf experts. University of Illinois Extens
 
 [[TPL weeds]]
 
-### The Hot, Dry Weeks
+### Hot, Dry Weeks
 
-This is when worried customers search for answers, so a calm post can save you a dozen phone calls.
+Customers worry about brown grass during hot, dry weeks, so a clear post can reduce the number of calls you get.
 
 [[TPL summer]]
 
@@ -298,7 +298,7 @@ This is when worried customers search for answers, so a calm post can save you a
 
 ### Winter
 
-It's tempting to go silent until March. A post every week or so keeps you in people's minds when they start choosing someone for spring.
+Keep posting during winter. One post every week or so reminds people about your business before they choose a lawn care company for spring.
 
 [[TPL winter]]
 
@@ -312,44 +312,44 @@ It's tempting to go silent until March. A post every week or so keeps you in peo
 
 [[MANUAL]]
 
-## Match the Post to Your Grass
+## Match Lawn Care Posts to Your Grass Type
 
-Cool-season grasses, like tall fescue and Kentucky bluegrass, do most of their growing in spring and fall. Warm-season grasses, like bermuda and zoysia, love the summer and go tan in winter. If you post fall seeding tips to bermuda owners, they'll be confused, so it's worth checking which one most of your customers have.
+Check which grass type most of your customers have before you schedule posts. Cool-season grasses, like tall fescue and Kentucky bluegrass, do most of their growing in spring and fall. Warm-season grasses, like bermuda and zoysia, grow best in summer and turn tan in winter. Fall seeding tips, for example, don't suit bermuda lawns.
 
 | Time of year | Cool-season lawns | Warm-season lawns |
 |---|---|---|
-| Early spring | First cut of the year, Blade day | It's a bit too soon |
+| Early spring | First cut of the year, Blade day | Too early for these posts |
 | Late spring | The one-third rule, In defense of dandelions | First cut of the year, What are those plugs? |
 | Summer | Brown or dead?, Why we skipped you this week | How we get the stripes, Water early, water deep |
 | Early fall | What are those plugs?, Seed and patience | Edges, Rescue mow |
 | Late fall and winter | Mow the leaves, Snow list | Last mow of the season, What we do in January |
 
-The timing for aeration is the one to get right. For cool-season lawns, University of Missouri Extension suggests [September, just ahead of fall seeding](https://extension.missouri.edu/publications/g6749). Warm-season lawns usually do better once they're growing strongly, often in late spring or early summer. Your state's extension office can tell you what suits your area.
+Aeration timing matters most. For cool-season lawns, University of Missouri Extension suggests [September, just ahead of fall seeding](https://extension.missouri.edu/publications/g6749). Warm-season lawns usually do better once they're growing strongly, often in late spring or early summer. Your state's extension office can tell you what suits your area.
 
-## Save Your Writing for a Rainy Day
+## How to Schedule a Month of Posts in One Day
 
-You already lose a day here and there to weather. Turn one of them into a month of posts, and May gets a lot easier.
+Use a rainy day, when you can't mow, to prepare a month of posts. That saves you time in May, when your schedule is full.
 
-1. **Scroll through your camera roll** and pick eight photos from the last few weeks. A muddy boot counts.
-2. **Match each photo to a template.** Two tips, two route posts, two people posts and two before-and-afters make a nice mix.
-3. **Change one line in each** so it's about that yard, that street or that crew member.
-4. **Schedule them** for the next four weeks, on Tuesday and Friday mornings, say.
-5. **Leave the weather ones out.** "Rain moved the route" and "Why we skipped you" work best on the day itself.
+1. **Review your recent photos** and pick eight from the last few weeks. Everyday pictures work too, such as a muddy boot.
+2. **Match each photo to a template.** Use two tips, two route posts, two people posts, and two before-and-afters.
+3. **Change one line in each** so it mentions that yard, street, or crew member.
+4. **Schedule them** for the next four weeks, for example on Tuesday and Friday mornings.
+5. **Leave out the weather posts.** "Rain moved the route" and "Why we skipped you" work best on the day itself.
 
-For the scheduling, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-lawn-care-business), from the team behind Morning Telos, puts Facebook, Instagram, TikTok and 11 other networks on one calendar. You can load a month in one sitting, or let its agent draft a week for you to check. The [Solo plan is $15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-lawn-care-business) and there's a 14-day trial with no card. Nextdoor isn't one of its networks, so you'd paste those posts in yourself.
+To schedule them, you can use [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-lawn-care-business), from the team behind Morning Telos, which puts Facebook, Instagram, TikTok, and 11 other networks on one calendar. You can load a month of posts in one session, or let its agent draft a week for you to check. The [Solo plan is $15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=social-media-post-templates-for-lawn-care-business), and there's a 14-day trial with no card. Nextdoor isn't one of its networks, so you'd paste those posts in yourself.
 
 ![Capybaroar homepage](/img/blog/shots/capybaroar.webp)
 
-Leo in Morning Telos goes a step further and does the writing too, as part of a team that also handles email and quotes. The picture shows how his week looks: what's waiting for a yes, and what's already gone out.
+Leo in Morning Telos also writes the posts, as part of a team that handles email and quotes. The picture shows his weekly view, with posts waiting for approval and posts already published.
 
 ![Leo's page in Morning Telos with posts published this week and a batch waiting for approval (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-If you'd like to plan further out, our [social media content calendar templates](/blog/social-media-content-calendar-templates/) are a good companion to this page. And to see what else can bring in yards, there's our guide to [marketing tools for lawn care businesses](/blog/best-marketing-tools-for-lawn-care-business/).
+To plan further ahead, use our [social media content calendar templates](/blog/social-media-content-calendar-templates/). For other ways to find customers, see our guide to [marketing tools for lawn care businesses](/blog/best-marketing-tools-for-lawn-care-business/).
 
 [[OFFER]]
 
-## Take One Photo on Tomorrow's Route
+## Publish Your First Lawn Care Post
 
-Pick the yard you're proudest of tomorrow. Crouch down at the edge, take one picture and post it with the template that fits the season. It doesn't need to be clever. Your neighbors like seeing a familiar street, and one of them has a mower that won't start.
+Start with one photo from tomorrow's route. Choose a yard that shows your best work, take the picture from a low angle at the edge of the lawn, and post it with the template that fits the season.
 
-Whenever you'd like someone else to do the writing, [Leo and the team are free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-lawn-care-business). You can also read how Morning Telos helps [home service businesses](/solutions/home-services/) of every size. Have a green, easy season.
+If you'd like the posts written for you, [Leo and the team are free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=social-media-post-templates-for-lawn-care-business). You can also read how Morning Telos helps [home service businesses](/solutions/home-services/) of every size.

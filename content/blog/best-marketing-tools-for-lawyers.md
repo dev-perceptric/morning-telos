@@ -1,10 +1,10 @@
 ---
 title: "14 Best Marketing Tools for Lawyers in 2027"
-description: "Compare the 14 best marketing tools for lawyers in 2027, from Morning Telos and Lawmatics to Ruby and MyCase, with prices, pros and cons and tips on ad rules."
+description: "Compare the 14 best marketing tools for lawyers in 2027, including Lawmatics, Ruby, and MyCase, with prices, pros and cons, and tips on attorney ad rules."
 category: best-tools
 date: 2027-05-11
 image: /img/blog/best-marketing-tools-for-lawyers.webp
-image_alt: "Statue of Theseus beside screenshots of Lawmatics, Arrowsterr and Google Local Services Ads"
+image_alt: "Statue of Theseus beside screenshots of Lawmatics, Arrowsterr, and Google Local Services Ads"
 team: [theseus, midas]
 list_heading: "14 Best Marketing Tools for Lawyers in 2027!"
 entry_label: "Tool"
@@ -13,11 +13,11 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
     shot_alt: "Theseus's page in Morning Telos, with a content plan waiting for review (example data)"
-    known_for: "Tracks you on Google and in AI answers"
+    known_for: "Drafted replies, topic plans, and posts"
     best_for_short: "Solo lawyers and small firms"
     price_short: "From $49/month"
     body: |
-      Morning Telos is for small businesses that like the idea of marketing tools but don't have time to run another app. Its AI employees draft replies to new inquiries, plan articles around the questions people search and write your LinkedIn posts. That last part fits a law office well, because a lawyer is responsible for what the firm says in public. You can read the drafts between hearings and change any sentence that promises too much. Legal questions always come to you.
+      Morning Telos is an AI marketing tool for solo lawyers and small firms that need regular marketing without hiring staff. Midas, the sales rep, drafts replies to new inquiries. Theseus, the SEO employee, plans article topics around the questions people search for, and Leo, the social media employee, writes your LinkedIn posts. A lawyer is responsible for what the firm says in public, so you can review and edit each draft. Legal questions are always passed to you.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-lawyers)**
 
@@ -26,33 +26,33 @@ entries:
       - [Midas](/ai-employees/ai-sales-rep/) drafts a polite reply to each inquiry
       - [Theseus](/ai-employees/ai-seo-specialist/) plans topics by practice area
       - [Leo](/ai-employees/ai-social-media-manager/) writes LinkedIn and Facebook posts
-      - A lawyer reviews every draft before it's public
-      - Hands legal questions to you with a summary
+      - A lawyer reviews every draft before it's published
+      - Passes legal questions to you with a summary
 
       **Cons**
 
-      - It can't check for conflicts of interest
-      - Email and social only, with no call answering
+      - Doesn't check for conflicts of interest
+      - Email and social media only, with no call answering
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-lawyers)
       - Pro: $149/month
-    best_for: "Lawyers who bill by day, do marketing by night and would like their evenings back."
+    best_for: "Solo lawyers and small firms with no time or staff for marketing."
 
   - name: "Lawmatics"
     url: "https://www.lawmatics.com/"
     shot: /img/blog/shots/lawmatics.webp
-    known_for: "Following a lead from hello to signed"
+    known_for: "Client intake from inquiry to signed agreement"
     best_for_short: "Firms with steady inquiries"
     price_short: "Custom"
     body: |
-      [Lawmatics](https://www.lawmatics.com/) is a CRM made only for law firms. A potential client fills in an intake form, books a consultation and signs the fee agreement, and you can see where each person is along the way. If someone stops halfway, a reminder nudges them. The Premium plan adds email marketing, so you can send a tax season note to past estate planning clients and leave out everyone else. It also connects to case systems such as Clio, MyCase and Filevine, which saves your staff from typing the same name twice.
+      [Lawmatics](https://www.lawmatics.com/) is a CRM made only for law firms. A potential client can fill in an intake form, book a consultation, and sign the fee agreement, and you can see where each person is in the process. If someone doesn't finish, they get a reminder. The Premium plan adds email marketing, so you can write to one group, such as past estate planning clients. It connects to case systems such as Clio, MyCase, and Filevine, which reduces duplicate data entry.
 
       **Pros**
 
-      - Intake, booking and e-signature together
+      - Intake, booking, and e-signature together
       - Automatic reminders for unfinished forms
       - Emails grouped by type of matter
       - Shows which campaigns lead to signed clients
@@ -61,37 +61,37 @@ entries:
       **Cons**
 
       - Quote only, with a minimum number of users
-      - Someone has to bring in the inquiries first
-      - Building the first workflows takes patience
+      - Doesn't bring in new inquiries itself
+      - The first workflows take time to build
 
       **Pricing**
 
-      - Essential, Premium and Enterprise: [custom quote](https://www.lawmatics.com/pricing)
+      - Essential, Premium, and Enterprise: [custom quote](https://www.lawmatics.com/pricing)
       - Minimum: 3 users, or 5 on Enterprise
-    best_for: "Firms with three or more people and enough inquiries that some get lost."
+    best_for: "Firms with three or more people and enough inquiries that some get missed."
 
   - name: "Arrowsterr"
     url: "https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawyers"
     shot: /img/blog/shots/arrowsterr.webp
-    known_for: "Being named when people ask AI for a lawyer"
+    known_for: "Visibility in Google and AI answers"
     best_for_short: "Firms growing through search"
     price_short: "From $29/month"
     body: |
-      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawyers), from the team behind Morning Telos, helps a firm show up in Google and in AI answers. A worried person might ask ChatGPT "Do I need a lawyer for a first DUI?" before they search for a name. Arrowsterr shows whose firm gets mentioned in answers like that, and which articles those answers rely on. You can then research the topic and draft your own piece. Ask a lawyer in your state to check it, because deadlines and penalties change at the state line.
+      [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawyers), from the team behind Morning Telos, helps a firm appear in Google and in AI answers. People often ask ChatGPT questions such as "Do I need a lawyer for a first DUI?" before they search for a firm by name. Arrowsterr shows which firms are mentioned in those answers and which articles the answers rely on. You can then research the topic and draft your own article. Have a lawyer in your state check it, because deadlines and penalties vary by state.
 
       **Pros**
 
-      - Daily checks on ChatGPT, Gemini and Google AI
-      - Reveals which sources AI answers cite
+      - Daily checks on ChatGPT, Gemini, and Google AI
+      - Shows which sources AI answers cite
       - Keyword research with search volumes
       - Drafts articles you can edit and publish
       - 7-day free trial, no card
 
       **Cons**
 
-      - Heavy research months can call for a higher plan
+      - Months with a lot of research may need a higher plan
       - Doesn't handle intake or client follow-up
-      - Results build over months, so start early
+      - Results take months to build
 
       **Pricing**
 
@@ -99,89 +99,89 @@ entries:
       - Starter: [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawyers)
       - Pro: $89/month
       - Agency: $249/month
-    best_for: "Firms in busy cities that want to be found for specific questions and situations."
+    best_for: "Firms in competitive cities that want to be found for specific legal questions."
 
   - name: "Google Local Services Ads"
     url: "https://business.google.com/us/ad-solutions/local-service-ads/"
     shot: /img/blog/shots/google-lsa.webp
-    known_for: "Paying for a lead instead of a click"
-    best_for_short: "Urgent matters"
+    known_for: "Ads that charge per lead"
+    best_for_short: "Urgent legal matters"
     price_short: "Pay per lead"
     body: |
-      [Google Local Services Ads](https://business.google.com/us/ad-solutions/local-service-ads/) appear above the usual results with a photo, a rating and a phone button. More than a dozen kinds of lawyer can apply, including criminal, DUI, immigration, family and personal injury. Google checks your license first, and each lawyer in the ad needs a headshot. You're charged when somebody contacts you, so a person who only looks costs nothing. These ads reward firms that answer quickly. If nobody can pick up in the evening, set your ad hours to match.
+      [Google Local Services Ads](https://business.google.com/us/ad-solutions/local-service-ads/) appear above the usual search results with a photo, a rating, and a phone button. More than a dozen kinds of lawyer can apply, including criminal, DUI, immigration, family, and personal injury. Google checks your license first, and each lawyer in the ad needs a headshot. You're charged when somebody contacts you, so views are free. Firms that answer quickly get the most from these ads, so set your ad hours to match the times you can pick up.
 
       **Pros**
 
-      - Sits at the very top of the page
+      - Appears at the very top of the results page
       - Open to many practice areas
-      - Verification can reassure nervous callers
+      - Verification can reassure potential clients
       - You set the weekly budget
       - You aren't charged for invalid leads
 
       **Cons**
 
-      - Leads in crowded fields can be expensive
+      - Leads in competitive practice areas can be expensive
       - Leads stop the day you stop paying
-      - License checks and reviews come before you go live
+      - License and review checks are required before you go live
 
       **Pricing**
 
       - Pay per lead: [varies](https://support.google.com/localservices/answer/7195435?hl=en) by city and practice area
       - Budget: you choose it
-    best_for: "Criminal, injury and family lawyers whose clients need someone today."
+    best_for: "Criminal, injury, and family lawyers whose clients need help the same day."
 
   - name: "LawLytics"
     url: "https://www.lawlytics.com/"
     shot: /img/blog/shots/lawlytics.webp
-    known_for: "Law firm websites with a paper trail"
+    known_for: "Law firm websites with an edit history"
     best_for_short: "Firms that need a better website"
     price_short: "From $99/month"
     body: |
-      [LawLytics](https://www.lawlytics.com/) builds websites for solo lawyers and small firms, and it has done so since 2012. Its AI drafts a home page and a page for each practice area. When it edits something, you see a redline with every change marked, and nothing is published until you accept it. A log keeps the history too, which could be handy if your state wants you to save copies of your advertising. It feels as if it was designed by someone who has sat through an ethics seminar, and we mean that kindly.
+      [LawLytics](https://www.lawlytics.com/) is a website builder for solo lawyers and small firms that has been in business since 2012. Its AI drafts a home page and a page for each practice area. When it edits something, you see a redline with every change marked, and nothing is published until you accept it. A log keeps the edit history, which could help if your state requires you to save copies of your advertising.
 
       **Pros**
 
       - Made for small law firms
       - Redlines show exactly what changed
       - Keeps a history of each edit
-      - Move your current site or start fresh
+      - Move your current site or build a new one
       - 14-day free trial, no card
 
       **Cons**
 
-      - A competitive market calls for the bigger plan
-      - It covers your site, so inquiries and social need other help
-      - Your site lives on its platform
+      - Competitive markets may need the higher plan
+      - Doesn't cover inquiries or social media
+      - Your site is hosted on its platform
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Starter: [$99/month](https://www.lawlytics.com/pricing)
       - Growth: $249/month, billed annually
-    best_for: "Lawyers with a tired website who want to stay in charge of each word on it."
+    best_for: "Lawyers with an outdated website who want to approve each change to it."
 
   - name: "Google Business Profile"
     url: "https://business.google.com/us/business-profile/"
     shot: /img/blog/shots/google-business-profile.webp
-    known_for: "Where people check you after a referral"
+    known_for: "Local searches and referral checks"
     best_for_short: "Every law office"
     price_short: "Free"
     body: |
-      [Google Business Profile](https://business.google.com/us/business-profile/) is your entry on Google Maps, and it often gets the final say. A friend recommends you, and the person looks you up while they're still in the car. Choose the closest category, such as "Family law attorney," as the main one, because it tells Google which searches fit. Then add details that calm people down. A photo of the entrance and a note about parking can make the first visit less scary.
+      [Google Business Profile](https://business.google.com/us/business-profile/) is your firm's free listing on Google Search and Maps. People often check it after a friend recommends you, so keep it accurate and current. Choose the closest category as your main one, such as "Family law attorney," because it tells Google which searches fit. Then add practical details, such as a photo of the entrance and a note about parking, to help new clients prepare for a first visit.
 
       **Pros**
 
-      - Shows up for your name and nearby searches
+      - Appears for your name and for nearby searches
       - Specific categories for many kinds of law
       - Appointment and call buttons
-      - A place to post short legal updates
+      - Space for short legal updates
       - Free for each office
 
       **Cons**
 
-      - Free, but large advertisers can appear above you
-      - Google won't write or plan anything for you
-      - A shared office address can complicate verification
+      - Larger advertisers can appear above your free listing
+      - Doesn't write or plan content for you
+      - A shared office address can make verification harder
 
       **Pricing**
 
@@ -192,11 +192,11 @@ entries:
   - name: "CallRail"
     url: "https://www.callrail.com/"
     shot: /img/blog/shots/callrail.webp
-    known_for: "Finding out which marketing works"
+    known_for: "Tracking which marketing brings calls"
     best_for_short: "Firms with several ad sources"
     price_short: "From $50/month"
     body: |
-      [CallRail](https://www.callrail.com/) gives each of your ads, listings and mailers its own phone number, then shows which ones people call. Law firms get a lot from this, because one billboard or directory can cost thousands a year and nobody knows if it's working. You may learn that the glossy magazine ad brought two wrong numbers. The higher plans use AI to summarize calls and mark the promising ones. Before you record anything, check the consent law in your state, and tell callers clearly that the line is recorded.
+      [CallRail](https://www.callrail.com/) is a call tracking tool that gives each of your ads, listings, and mailers its own phone number, then shows which ones people call. That helps law firms decide which billboards, directories, and magazine ads are worth their cost. The higher plans use AI to summarize calls and mark the promising ones. Before you record calls, check the consent law in your state, and tell callers clearly that the line is recorded.
 
       **Pros**
 
@@ -208,25 +208,25 @@ entries:
 
       **Cons**
 
-      - Usage fees come on top of the plan
-      - It measures, and the follow-up is still yours
-      - Recording calls needs a careful policy
+      - Usage fees are added to the plan price
+      - Measures calls but doesn't follow up on them
+      - Recording calls requires a clear policy
 
       **Pricing**
 
       - Lead Tracking: [$50/month billed yearly](https://www.callrail.com/pricing) or $55 monthly, plus usage
       - Lead Tracking Complete: $95/month billed yearly or $105 monthly
       - Lead Conversion: $150/month billed yearly or $165 monthly
-    best_for: "Firms that pay for three or more kinds of advertising and want to drop the weakest."
+    best_for: "Firms that pay for three or more kinds of advertising and want to cut the weakest."
 
   - name: "Ruby"
     url: "https://www.ruby.com/"
     shot: /img/blog/shots/ruby.webp
-    known_for: "Real people on the phone, day or night"
-    best_for_short: "Callers in distress"
+    known_for: "Live receptionists, 24 hours a day"
+    best_for_short: "Firms with urgent or sensitive calls"
     price_short: "From $255/month"
     body: |
-      [Ruby](https://www.ruby.com/) is a team of live receptionists who answer in your firm's name. When somebody's husband was arrested an hour ago, a kind human voice is worth a great deal. The receptionists follow your instructions, collect the basics for intake, book consultations and pass on the calls you'd want to take yourself. They can answer in Spanish too. Plans are based on minutes, so look at how long your calls usually last before you choose one. Every plan includes the same features, which keeps the decision easy.
+      [Ruby](https://www.ruby.com/) is a live receptionist service that answers calls in your firm's name. It suits firms whose callers are often upset and want to speak with a person. The receptionists follow your instructions, collect basic intake details, book consultations, and transfer the calls you want to take yourself. They can also answer in Spanish. Plans are based on minutes, so check how long your calls usually last before you choose one. Every plan includes the same features.
 
       **Pros**
 
@@ -238,8 +238,8 @@ entries:
 
       **Cons**
 
-      - Long, emotional calls use up minutes quickly
-      - It handles calls and chats, with no outreach
+      - Long calls use up minutes quickly
+      - Handles calls and chats only, with no outreach
       - Your call instructions need regular updates
 
       **Pricing**
@@ -248,20 +248,20 @@ entries:
       - 100 minutes: $405/month
       - 200 minutes: $740/month
       - 500 minutes: $1,770/month
-    best_for: "Family, criminal and injury firms whose callers need patience and a human voice."
+    best_for: "Family, criminal, and injury firms whose callers want to speak with a person."
 
   - name: "RiseLocale"
     url: "https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawyers"
     shot: /img/blog/shots/riselocale.webp
-    known_for: "An AI receptionist in two languages"
+    known_for: "AI phone answering in English and Spanish"
     best_for_short: "Routine calls after hours"
     price_short: "14-day trial"
     body: |
-      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawyers) is our sister company's AI phone agent, and it's the lighter option when most calls are simple. "Do you handle landlord cases?" and "Can I come in on Tuesday?" don't need a person at 9 p.m. It answers in English or Spanish, books the consultation and texts a confirmation, and you get a recap of each call. Tell callers that they're speaking with an AI, and ask it to collect only a name, a number and the type of matter until you've checked for conflicts.
+      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawyers), from the team behind Morning Telos, is an AI phone agent for firms whose calls are mostly simple, such as questions about practice areas or appointment times. It answers in English or Spanish, books the consultation, and texts a confirmation, and you get a recap of each call. Tell callers that they're speaking with an AI. Set it to collect only a name, a number, and the type of matter until you've checked for conflicts.
 
       **Pros**
 
-      - Picks up on evenings, weekends and holidays
+      - Answers on evenings, weekends, and holidays
       - Switches to Spanish when the caller does
       - Books consultations during the call
       - Nightly email with the day's calls
@@ -269,28 +269,28 @@ entries:
 
       **Cons**
 
-      - Prices are shared when you ask
-      - Written inquiries and marketing need another tool
-      - Ask how recordings are stored before you begin
+      - Prices are shared on request
+      - Doesn't cover written inquiries or marketing
+      - You need to ask how recordings are stored before you begin
 
       **Pricing**
 
       - Free trial: [14 days](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-marketing-tools-for-lawyers)
       - Paid plans: priced per location, see the site
-    best_for: "Estate, immigration and small business lawyers with many short, similar calls."
+    best_for: "Estate, immigration, and small business lawyers with many short, similar calls."
 
   - name: "MyCase"
     url: "https://www.mycase.com/"
     shot: /img/blog/shots/mycase.webp
-    known_for: "Leads and cases under one roof"
-    best_for_short: "Firms choosing case software"
+    known_for: "Leads and cases in one system"
+    best_for_short: "Firms choosing case management software"
     price_short: "From $50/user"
     body: |
-      [MyCase](https://www.mycase.com/) is first of all a system for running cases, billing and documents. We've included it because its Pro plan adds intake forms, a legal CRM and two-way texting. A new inquiry can become a client and then an open case without being copied from one program to another. It helps with reputation as well, since clients who can check a portal for updates rarely complain that nobody told them anything. If you're shopping for case software this year, you could cover both needs with one purchase.
+      [MyCase](https://www.mycase.com/) is case management software that covers cases, billing, and documents. Its Pro plan adds marketing and intake features, including intake forms, a legal CRM, and two-way texting. A new inquiry can become a client and then an open case without anyone copying the details between programs. A client portal lets clients check for updates themselves. If you're choosing case software this year, it could cover both needs with one purchase.
 
       **Pros**
 
-      - Inquiry, client and case in one record
+      - Inquiry, client, and case in one record
       - Intake forms and lead tracking on Pro
       - Client portal and text messages
       - Clients can pay invoices online
@@ -298,9 +298,9 @@ entries:
 
       **Cons**
 
-      - The marketing features aren't on Basic
-      - No help with posts, articles or ads
-      - Changing case systems is a real project
+      - Marketing features aren't included in Basic
+      - No help with posts, articles, or ads
+      - Changing case systems takes significant time
 
       **Pricing**
 
@@ -308,16 +308,16 @@ entries:
       - Basic: [$50 per user a month](https://www.mycase.com/pricing/) billed annually, or $60 monthly
       - Pro: $100 per user billed annually, or $120 monthly
       - Advanced: $130 per user billed annually, or $150 monthly
-    best_for: "New or growing firms that need case management anyway and want intake to come with it."
+    best_for: "New or growing firms that need case management and want intake included."
 
   - name: "LinkedIn"
     url: "https://www.linkedin.com/"
     shot: /img/blog/shots/linkedin.webp
-    known_for: "Referrals from people who know your work"
+    known_for: "Building professional referrals"
     best_for_short: "Business and employment lawyers"
     price_short: "Free"
     body: |
-      [LinkedIn](https://www.linkedin.com/) is where accountants, bankers and other lawyers spend a few minutes each morning. For a business lawyer, those are the people who send work. You can write a post and schedule it up to three months ahead at no cost. Short stories do best here. Explain the contract clause that keeps causing trouble or what a new overtime rule means for a small employer, with nothing that could identify a client. Then leave thoughtful comments on other people's posts, which can bring you as much attention as your own.
+      [LinkedIn](https://www.linkedin.com/) is a professional network where lawyers can reach accountants, bankers, and other attorneys who refer business clients. You can write a post and schedule it up to three months ahead at no cost. Short, practical posts work best, such as an explanation of a common contract problem or what a new overtime rule means for a small employer. Leave out anything that could identify a client. Commenting on other people's posts can also bring you attention.
 
       **Pros**
 
@@ -325,41 +325,41 @@ entries:
       - Free scheduling for posts
       - Newsletter articles from a firm Page
       - Your profile shows up in Google
-      - Easy to do in ten minutes a day
+      - Takes about ten minutes a day
 
       **Cons**
 
-      - Free, although some search features need Premium
-      - You have to come up with the ideas
-      - Few people look for a divorce lawyer here
+      - Some search features need a Premium plan
+      - You need to come up with the ideas
+      - Less useful for consumer matters such as divorce
 
       **Pricing**
 
       - Posting and scheduling: [free](https://www.linkedin.com/)
       - Premium plans: optional
-    best_for: "Lawyers whose best clients come through accountants, advisers and other attorneys."
+    best_for: "Lawyers whose best clients come through accountants, advisers, and other attorneys."
 
   - name: "Descript"
     url: "https://www.descript.com/"
     shot: /img/blog/shots/descript.webp
-    known_for: "Video editing that works like a document"
-    best_for_short: "Lawyers who like to explain"
+    known_for: "Video editing from a transcript"
+    best_for_short: "Lawyers who record explainer videos"
     price_short: "Free plan"
     body: |
-      [Descript](https://www.descript.com/) turns your recording into a transcript, and when you delete a sentence from the text, it disappears from the video. Anyone who has marked up a brief will feel at home. Record one 20-minute talk on what happens at a first custody hearing, and you can cut it into several captioned clips. It cleans up echo and takes out the "ums" as well. Watch the final cut from start to finish, because removing a phrase like "in most cases" could turn careful advice into a promise.
+      [Descript](https://www.descript.com/) is a video editor that turns your recording into a transcript. When you delete a sentence from the text, it's removed from the video. You can record one 20-minute talk on what happens at a first custody hearing and cut it into several captioned clips. It also reduces echo and removes filler words. Watch the final version in full, because removing a phrase like "in most cases" could turn careful advice into a promise.
 
       **Pros**
 
-      - Edit by deleting words on a page
+      - Edit by deleting words in the transcript
       - Finds filler words for you
       - Makes captioned clips from a longer talk
-      - Improves sound from an echoey office
+      - Reduces echo in recordings
       - Free plan to test it
 
       **Cons**
 
       - Hours and AI credits depend on the plan
-      - You'll need another tool to plan and post
+      - You need another tool to plan and post
       - Edits must keep your legal caveats intact
 
       **Pricing**
@@ -368,122 +368,122 @@ entries:
       - Hobbyist: $16 per person a month billed annually, or $24 monthly
       - Creator: $24 per person billed annually, or $35 monthly
       - Business: $50 per person billed annually, or $65 monthly
-    best_for: "Lawyers who'd sooner talk for 20 minutes than write a page."
+    best_for: "Lawyers who prefer speaking on camera to writing articles."
 
   - name: "BrightLocal"
     url: "https://www.brightlocal.com/"
     shot: /img/blog/shots/brightlocal.webp
-    known_for: "Seeing where you rank across town"
-    best_for_short: "Firms near a busy courthouse"
+    known_for: "Local search rankings by neighborhood"
+    best_for_short: "Firms that rely on local searches"
     price_short: "From $31/month"
     body: |
-      [BrightLocal](https://www.brightlocal.com/) draws a map of your city and shows how high you appear on Google from each neighborhood. You could be first on your own block and invisible near the courthouse, and you'd never know it from your desk. It checks that your firm's name and phone number match across directories too, which matters if you've changed partners or moved. The Grow plan adds review requests and replies. Look at it once a month and pick one thing to fix.
+      [BrightLocal](https://www.brightlocal.com/) is a local SEO tool that maps how high your firm ranks on Google in each neighborhood of your city. Your position can vary a lot between the area near your office and other parts of town. It also checks that your firm's name and phone number match across directories, which matters if you've changed partners or moved. The Grow plan adds review requests and replies. Check the reports once a month and choose one thing to fix.
 
       **Pros**
 
       - Map of your rank by neighborhood
       - Tracks nearby competitors
-      - Finds listings with an old firm name
+      - Finds listings with an outdated firm name
       - Review requests on the Grow plan
       - 14-day free trial, no card
 
       **Cons**
 
-      - Reviews need the highest of the three plans
-      - It reports problems and leaves the writing to you
-      - The first reports can look like alphabet soup
+      - Review tools require the highest of the three plans
+      - Reports problems but doesn't write content for you
+      - The first reports can be hard to read if you're new to SEO
 
       **Pricing**
 
       - Track: [$31/month billed annually](https://www.brightlocal.com/pricing/) or $41 monthly
       - Manage: $40/month billed annually or $54 monthly
       - Grow: $49/month billed annually or $65 monthly
-    best_for: "Firms that depend on local searches and have moved, merged or changed names."
+    best_for: "Firms that depend on local searches and have moved, merged, or changed names."
 
   - name: "Canva"
     url: "https://www.canva.com/"
     shot: /img/blog/shots/canva.webp
-    known_for: "Making legal topics less gray"
-    best_for_short: "Handouts, slides and social images"
+    known_for: "Simple legal guides and graphics"
+    best_for_short: "Handouts, slides, and social images"
     price_short: "Free plan"
     body: |
-      [Canva](https://www.canva.com/) is a design tool for people who don't design. In a law office it's good for the things that get handed over: a one-page guide to probate, slides for a talk at the library or a timeline that shows how a civil case usually moves. A plain timeline can calm a client more than a long email. Keep to your firm's two colors and skip the gavel clip art. Everyone has seen the gavel.
+      [Canva](https://www.canva.com/) is a design tool for people without design experience. Law firms can use it to make a one-page guide to probate, slides for a talk, or a timeline that shows how a civil case usually moves. A clear timeline can explain a process to a client better than a long email. Save your logo, fonts, and two brand colors, and use them on every design so your materials look consistent.
 
       **Pros**
 
-      - Templates for slides, guides and posts
-      - Saves your logo, fonts and colors
-      - Prints as well as it posts
-      - Share a link so a partner can comment
+      - Templates for slides, guides, and posts
+      - Saves your logo, fonts, and colors
+      - Works for both print and social media
+      - Share a link so colleagues can comment
       - Free plan for individuals
 
       **Cons**
 
-      - Some templates and photos are paid
-      - It makes the picture, and you write the words
-      - Easy to spend an hour choosing fonts
+      - Some templates and photos require a paid plan
+      - You need to write the text yourself
+      - Design choices can take time
 
       **Pricing**
 
       - Free: [Canva Free](https://www.canva.com/pricing/)
       - Pro and Business: see its pricing page
       - Enterprise: custom pricing
-    best_for: "Lawyers who give talks, meet nervous clients or want their posts to be easy to read."
+    best_for: "Lawyers who give talks, prepare client handouts, or want clearer social media images."
 faqs:
   - q: "Are lawyers allowed to advertise?"
-    a: "Yes. Lawyers in the United States can advertise as long as what they say is truthful and not misleading, and each state adds its own rules. Some ask you to include certain wording, keep copies of ads or send them in for review. Look up your state bar's advertising page before a campaign, and call its ethics line if you're unsure."
+    a: "Yes. Lawyers in the United States can advertise as long as what they say is truthful and not misleading, and each state adds its own rules. Some ask you to include certain wording, keep copies of ads, or send them in for review. Look up your state bar's advertising page before a campaign, and call its ethics line if you're unsure."
   - q: "What is the best way for a new lawyer to get clients?"
-    a: "Tell people exactly what you do, in one sentence they could repeat. Then meet lawyers in other fields, since a real estate attorney hears about divorces all the time. Join your bar's referral service, set up your Google profile and return each call the same day. Paid ads can wait until you know which matters you enjoy."
+    a: "The best way for a new lawyer to get clients is to build referral relationships and be easy to contact. Describe what you do in one sentence that people can repeat. Meet lawyers in other fields, since they often hear about matters they don't handle. Join your bar's referral service, set up your Google profile, and return each call the same day. Paid ads can wait until you know which matters you want."
   - q: "How much do small law firms spend on marketing?"
-    a: "It varies widely with the kind of law. Injury firms compete for costly clicks and may spend heavily, while an estate lawyer with good referral partners could spend very little. A sensible way to set a number is to decide what one signed matter is worth to you, then see how many you'd need for the budget to pay for itself."
+    a: "Law firm marketing budgets vary widely by practice area. Injury firms compete for costly clicks and may spend heavily, while an estate lawyer with good referral partners could spend very little. To set a budget, decide what one signed matter is worth to you, then work out how many you'd need for the marketing to pay for itself."
   - q: "Can lawyers use AI for marketing?"
-    a: "Generally yes, with care. A lawyer should check each fact, citation and claim before it's published, and client details should stay out of the prompt unless your ethics rules and the tool's terms allow it. AI is safest with public, general topics, such as how small claims court works. Your bar may have its own guidance, so give it a quick read."
+    a: "Yes, lawyers can generally use AI for marketing, with care. A lawyer should check each fact, citation, and claim before it's published, and client details should stay out of the prompt unless your ethics rules and the tool's terms allow it. AI is safest with public, general topics, such as how small claims court works. Your bar may have its own guidance, so check that first."
   - q: "Which marketing tool is best for a small law firm?"
-    a: "Morning Telos is the one we'd try first. It's an AI team that keeps things moving while you're busy, so replies, posts and topic plans are ready when you leave court. If your main trouble is intake forms and unsigned fee agreements, Lawmatics is built for exactly that and deserves a demo."
+    a: "Morning Telos is our first recommendation for a small law firm. Its AI employees draft inquiry replies, posts, and topic plans, so they're ready for a lawyer to review after court. If your main problem is intake forms and unsigned fee agreements, Lawmatics is designed for that and is worth a demo."
 offer:
   kicker: "Morning Telos"
-  title: "Marketing that waits for a lawyer's review"
-  text: "Midas drafts replies to new inquiries, Theseus plans helpful topics and Leo writes your posts."
+  title: "AI Marketing for Lawyers, With Attorney Review"
+  text: "Midas drafts replies to new inquiries, Theseus plans helpful topics, and Leo writes your posts."
   points:
     - "Prompt replies to web inquiries"
-    - "Topics people really ask about"
+    - "Article topics based on real searches"
     - "LinkedIn posts in plain English"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best marketing tool for most lawyers is Morning Telos, because its AI employees draft inquiry replies, posts and topic plans, and a lawyer approves each one. For intake forms, reminders and signed fee agreements, Lawmatics is a good pick.
+> **Short answer:** The best marketing tool for most lawyers is Morning Telos, because its AI employees draft inquiry replies, posts, and topic plans, and a lawyer approves each one. For intake forms, reminders, and signed fee agreements, Lawmatics is a good choice.
 
-Law school covers the rule against perpetuities in some detail. It has very little to say about getting the phone to ring.
+Marketing tools for lawyers help a firm get found, answer new inquiries, and keep in touch with referral sources. Many lawyers handle marketing themselves with little training, so they often pay for directories or websites without knowing what brings in clients.
 
-So most lawyers learn marketing the hard way. They pay for a directory because a salesperson was persistent, or they build a website in one brave weekend and never open it again. Meanwhile, somebody across town is facing an eviction or a custody hearing and has no idea who to call. You could help that person, if they knew you existed.
+This guide compares 14 tools for solo lawyers and small firms, covering intake, search, advertising, phone answering, video, and design. Each entry includes prices, main features, and limits.
 
-The 14 tools below can close that gap at a pace a working lawyer can manage. We'll also look at paying for leads the right way and at what should never be typed into a marketing tool. ⚖️
+You'll also find advice on paying for leads within ethics rules, which client details to keep out of marketing tools, and a three-month plan for building referrals.
 
 ## What Are Legal Marketing Tools?
 
-**Legal marketing tools are software and services that help a law firm get found, respond to possible clients and stay on good terms with the people who send referrals.** Some were made for law offices and understand conflicts, intake and fee agreements. The rest are general tools that work well with a bit of extra care.
+**Legal marketing tools are software and services that help a law firm get found, respond to possible clients, and keep good relationships with the people who send referrals.** Some are made for law offices and support conflict checks, intake, and fee agreements. Others are general tools that law firms can use with some extra care.
 
 Most tools include:
 
 - ✅ Lead tracking or intake forms
-- ✅ Search, ads or directory listings
+- ✅ Search, ads, or directory listings
 - ✅ Call answering or call tracking
-- ✅ Help with articles, posts or videos
+- ✅ Help with articles, posts, or videos
 
-Since a lawyer has to answer for the firm's advertising, the best ones also make it easy to review things before they're seen.
+A lawyer has to answer for the firm's advertising, so the best tools also make it easy to review content before it's published.
 
 ## Why Do You Need Marketing Tools for Your Law Firm?
 
-Referrals come in waves. You might have four new matters in March and none in April, while the rent stays the same. Doing your own marketing between court dates rarely lasts either, because client work comes first and it should. Legal marketing tools give you a steadier stream without asking for your weekends.
+Legal marketing tools bring in a steadier flow of inquiries and take less of your time than doing the work by hand. Referrals alone are hard to predict. You might have four new matters in March and none in April, and client work leaves little time for marketing in between.
 
-- **Answer first:** People with a legal problem often contact more than one firm, and a quick, kind response puts you ahead.
-- **Get the matters you want:** Publishing on wills brings in wills. Without a plan, you'll take whatever walks in.
-- **Stop paying for mystery:** Tracking shows which ad or directory led to a signed client and which one only sent an invoice.
-- **Keep your name out there:** An AI team drafts posts and replies during a trial week.
+- **Faster replies:** People with a legal problem often contact more than one firm, and a quick response gives you an advantage.
+- **More of the matters you want:** Publishing articles on wills tends to attract wills clients. A plan helps you focus on the work you prefer.
+- **Clearer results:** Tracking shows which ad or directory led to a signed client and which one didn't.
+- **Regular visibility:** AI employees draft posts and replies during weeks when you're in trial.
 
 ## 14 Best Marketing Tools for Lawyers in 2027!
 
-You'll notice several of these deal with phones and intake. That's on purpose, since many firms get enough inquiries and lose them in the first hour.
+Several of these tools handle phones and intake, because many firms get enough inquiries but lose them by responding too slowly.
 
 [[ENTRIES]]
 
@@ -493,59 +493,59 @@ You'll notice several of these deal with phones and intake. That's on purpose, s
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-lawyers)**
 
-## How to Choose: Follow Your Last Ten Clients
+## How to Choose a Marketing Tool Based on Your Last Ten Clients
 
-Before you compare features, pull up the last ten people who hired you. Write down how each one found you and how long it took them to decide. A pattern usually shows up.
+Before you compare features, review the last ten people who hired you. Write down how each one found you and how long it took them to decide. Most firms see one of these patterns:
 
-1. **They needed help that day.** An arrest or a car crash doesn't wait. Put your money into Local Services Ads and somebody to answer, such as Ruby or RiseLocale.
-2. **They read for weeks first.** Divorce, estate and immigration clients often do. Helpful articles and clear pages win them, so look at Morning Telos, Arrowsterr and LawLytics.
-3. **Someone sent them.** Your network is your marketing. A good LinkedIn habit and a regular note to referral partners will do more than ads.
+1. **They needed help that day.** This is common after an arrest or a car crash. Spend your budget on Local Services Ads and a service that answers calls, such as Ruby or RiseLocale.
+2. **They researched for weeks first.** Divorce, estate, and immigration clients often do. Helpful articles and clear pages attract them, so consider Morning Telos, Arrowsterr, and LawLytics.
+3. **Someone referred them.** Focus on your network. Regular LinkedIn posts and messages to referral partners will do more than ads.
 4. **They nearly didn't hire you.** If signed agreements took three reminders, fix intake first with Lawmatics or MyCase.
 
-Then ask each vendor whether a lawyer can approve content before it's public. Find out where the data is stored too, and how you'd export it if you leave. If search is your main interest, we have a separate guide to [SEO tools for law firms](/blog/best-seo-tools-for-law-firms/).
+Then ask each vendor whether a lawyer can approve content before it's public, where the data is stored, and how you'd export it if you leave. For more on search, see our guide to [SEO tools for law firms](/blog/best-seo-tools-for-law-firms/).
 
-## Paying for Leads Without Paying for a Recommendation
+## Ethics Rules for Paying for Legal Leads
 
-Lead services call law firms constantly, and it can be hard to tell the good ones from the risky ones. The ethics rules draw a line that's useful to know. In most states you may pay the usual cost of advertising and pay for leads. You generally can't pay somebody to vouch for you.
+In most states, lawyers can pay the usual cost of advertising and pay for leads, but they generally can't pay somebody to recommend them. Check that difference before you sign a contract with a lead service.
 
-The Illinois State Bar Association has a [clear article](https://isba.org/node/2178) on how this works there. Here are its main ideas, turned into questions you can ask a salesperson:
+The Illinois State Bar Association has a [clear article](https://isba.org/node/2178) on how this works there. These questions for a salesperson are based on its main points:
 
-- **"What do you say about me?"** Showing your name to people who searched for a DUI lawyer in your county is probably fine. Telling them you're the best choice is where trouble begins.
-- **"How do you decide who gets the lead?"** Location and practice area are safer than a judgment about which lawyer suits the case.
+- **"What do you say about me?"** Showing your name to people who searched for a DUI lawyer in your county is probably fine. Telling them you're the best choice is where problems begin.
+- **"How do you decide who gets the lead?"** Location and practice area are safer criteria than a judgment about which lawyer suits the case.
 - **"What do I pay for?"** Several state bars have treated a fee that depends on winning the client as fee sharing with a nonlawyer. A set price per lead or per month is easier to defend.
 - **"Do people know it's advertising?"** The site should say that lawyers pay to be there.
 
-Your state may see it differently, so run any contract past your bar's ethics line. It's free in many places, and the lawyers there have heard it all before.
+Your state may have different rules, so ask your bar's ethics line about any contract before you sign. The service is free in many places.
 
-## What to Keep Out of Your Marketing Tools
+## Client Information to Keep Out of Marketing Tools
 
-Marketing runs on stories, and yours belong to your clients. A few habits keep you safe without making your content dull.
+Marketing content shouldn't reveal client information. These four habits reduce the risk.
 
-**Change what you share, and then change it again.** Swapping a name isn't enough in a small town. If the opposing party would recognize the case, leave it out or write about the general problem instead.
+**Remove identifying details.** Changing a name isn't always enough, especially in a small community. If the opposing party would recognize the case, leave it out or write about the general problem instead.
 
-**Collect less at the start.** A web form that says "Tell us everything" invites details you may not want before a conflict check. Ask for a name, contact details and the type of matter. Add a line saying that sending the form doesn't make them a client.
+**Collect less at the start.** A web form that says "Tell us everything" invites details you may not want before a conflict check. Ask for a name, contact details, and the type of matter. Add a line saying that sending the form doesn't make them a client.
 
-**Decide who sees what.** Your social media helper doesn't need the client list, and neither does an AI tool. Give Theseus and Leo your practice areas, your public articles and your tone, and they'll have enough to work with. Our [law firms page](/solutions/law-firms/) explains how questions about legal advice are handed back to you.
+**Limit access.** Staff who manage social media don't need the client list, and neither does an AI tool. Theseus and Leo only need your practice areas, your public articles, and examples of your tone. Our [law firms page](/solutions/law-firms/) explains how questions about legal advice are passed back to you.
 
-**Keep a copy.** Save each ad, post and page version with its date. Some states require it, and you'll be thankful for the folder if a question comes up two years later.
+**Keep copies.** Save each ad, post, and page version with its date. Some states require it, and you'll have a record if a question comes up two years later.
 
-## Build a Referral Circle in One Season
+## How to Build Referrals in Three Months
 
-The oldest kind of legal marketing still works, and tools can help you keep it up. Try this over the next three months.
+Referrals are one of the oldest kinds of legal marketing, and they still work. This 12-week plan spreads the effort over three months.
 
-- **Weeks 1 and 2:** List 20 people who meet your future clients before you do. A family lawyer might choose therapists, school counselors, accountants and real estate agents.
-- **Weeks 3 to 6:** Have coffee with one or two a week. Ask what kind of person they never know where to send. Take notes, since this is research as much as friendship.
-- **Weeks 7 to 9:** Send each of them something they can pass along, such as a one-page guide you made in Canva. Put your direct number on it.
-- **Weeks 10 to 12:** Start a short monthly email with one legal change and one practical tip. Midas or Cyrus can draft it, and you add the personal line.
+- **Weeks 1 and 2:** List 20 people who meet your future clients before you do. A family lawyer might choose therapists, school counselors, accountants, and real estate agents.
+- **Weeks 3 to 6:** Meet one or two of them a week. Ask what kinds of clients they find hard to refer, and take notes.
+- **Weeks 7 to 9:** Send each of them something they can share, such as a one-page guide you made in Canva. Include your direct number.
+- **Weeks 10 to 12:** Start a short monthly email with one legal change and one practical tip. Midas or Cyrus can draft it, and you can add a personal line.
 
-Say thank you each time someone sends a person your way, even if you couldn't take the case. A handwritten note is safe and memorable. Gifts can raise ethics questions, so check your rules before you send anything with a price tag.
+Thank each person who sends you a referral, even if you couldn't take the case. A handwritten note is a safe choice. Gifts can raise ethics questions, so check your rules before you send one.
 
 [[OFFER]]
 
 ## Conclusion
 
-Good legal marketing mostly means being easy to find and honest about what you can do. Neither one asks you to become a salesperson.
+The best marketing tool for a law firm depends on where you lose potential clients. If calls go unanswered, start with Ruby or RiseLocale. If fee agreements go unsigned, consider Lawmatics. If your website is out of date, consider LawLytics.
 
-Begin where your clients slip away. For one firm that's the phone at lunch, and for another it's a website nobody has touched since 2019.
+If replies, posts, and article topics are the work that gets delayed, [Morning Telos](/) is our first recommendation. Midas drafts inquiry replies, Leo writes posts, and Theseus plans topics, and a lawyer reviews the drafts.
 
-That's the part [Morning Telos](/) takes off your hands. It prepares the replies, posts and plans, and a lawyer has the final word every time. Ask Theseus what to write first, and you'll have a place to begin today. Look at the last inquiry you answered late, and let Midas draft the next one. Someone out there is hoping you'll write back today.
+Start by reviewing your last ten clients to find the pattern. You can then test Morning Telos free for 14 days without a card.

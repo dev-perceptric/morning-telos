@@ -1,27 +1,27 @@
 ---
 title: "35+ Canned Response Templates (Copy & Paste)"
-description: "Copy-and-paste canned responses for support inboxes, help desks, chat and social DMs: greetings, holds, logins, bugs, billing, handoffs and closing lines."
+description: "Copy-and-paste canned response templates for support inboxes, help desks, chat, and social DMs, including greetings, logins, bugs, billing, and closing lines."
 category: templates
 date: 2027-02-02
 image: /img/blog/canned-response-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, midas]
 manual:
-  title: "Pasting the same reply all day?"
-  text: "Finding the right saved reply, then fixing the name and details, still takes a few minutes per message. Your AI team can draft each answer from your own help content."
+  title: "Get Help Answering Support Emails"
+  text: "Finding the right saved reply and adding the name and details still takes a few minutes per message. Your AI team can draft each answer from your own help content."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Support replies that fit the question"
-  text: "Irene reads each customer email and drafts a reply from what she knows about your business. Refunds, legal questions and upset customers go to you."
+  title: "Support Replies Based on Each Question"
+  text: "Irene reads each customer email and drafts a reply from what she knows about your business. She passes refunds, legal questions, and upset customers to you."
   points:
-    - "Drafts from your own help content"
-    - "Works in Gmail, Outlook, Zendesk and Help Scout"
-    - "Hard cases handed to you"
+    - "Replies based on your help content"
+    - "Works in Gmail, Outlook, Zendesk, and Help Scout"
+    - "Difficult cases passed to you"
     - "Repeat questions turned into an FAQ"
   cta: "Start your free trial"
-promo: "Saved replies still need someone to pick one and fill it in. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts the reply from your own help content."
+promo: "Someone still has to pick each saved reply and fill it in. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts the reply from your own help content."
 templates:
   openers:
     - title: "Warm hello"
@@ -216,36 +216,36 @@ templates:
         [Your name]
 faqs:
   - q: "What is a canned response?"
-    a: "A canned response is a reply you write once, save and reuse when the same question comes up again. You paste it into an email, help desk ticket, chat or social message, then add the customer's name and details."
+    a: "A canned response is a reply you write once, save, and reuse when the same question comes up again. You paste it into an email, help desk ticket, chat, or social message, then add the customer's name and details."
   - q: "Do canned responses sound robotic?"
-    a: "They can if you paste them word for word. Keep each one short, use the customer's name, and add one line about their order, account or problem. That small change makes a saved reply feel written for them."
+    a: "They can if you paste them word for word. Keep each one short, use the customer's name, and add one line about their order, account, or problem. That change makes a saved reply read as a personal answer."
   - q: "How many canned responses should a small business have?"
-    a: "Start with 15 to 20 for the questions you get every week. Add a new one when you notice you've typed the same answer three times, and delete any you haven't used in a few months."
+    a: "Start with 15 to 20 for the questions you get every week. Add a new one when you've typed the same answer three times, and delete any you haven't used in a few months."
   - q: "Where do I save canned responses?"
-    a: "Most email apps and help desks let you save replies. They may be called templates, macros, snippets or saved replies. Pick one place, give each reply a clear name, and share the set with your team so everyone answers the same way."
+    a: "Save canned responses in your email app or help desk, since most let you store replies. They may be called templates, macros, snippets, or saved replies. Pick one place, give each reply a clear name, and share the set with your team so everyone answers the same way."
   - q: "Can AI write my canned responses for me?"
     a: "Yes. Morning Telos can draft a reply to each customer email from your own help content, so you don't have to pick and edit a saved reply."
 ---
-> **Short answer:** A good canned response is short, uses the customer's name and leaves room for one line about their problem. For example: "Hi [Name], thanks for the details. I'm checking this now and I'll write back by [Time] today with an answer or an update."
+> **Short answer:** A good canned response is short, uses the customer's name, and leaves room for one line about their problem. For example: "Hi [Name], thanks for the details. I'm checking this now and I'll write back by [Time] today with an answer or an update."
 
-Most support inboxes see the same few questions over and over. Where's my login link? Why was I charged twice? Typing a fresh answer each time is slow, and the answer changes a little every time you write it.
+Canned responses are saved replies that help you answer common customer questions quickly. Most support inboxes receive the same few questions about logins, charges, and problems. Typing a new answer each time is slow, and the wording changes every time.
 
-Canned responses fix that. You write the best version once, save it, and reuse it in seconds. This guide is for small business owners and support staff who answer customers by email, help desk, chat or social messages.
+With canned responses, you write the best version once, save it, and reuse it. This guide is for small business owners and support staff who answer customers by email, help desk, chat, or social messages.
 
-Inside are 51 canned response templates in 9 groups. Most are only a few lines long, so you can drop them into a reply you've already started. They cover openers, holding replies, account help, tech problems, feature requests, billing, handoffs, chat and social, and closing lines.
+You'll find 51 canned response templates in 9 groups. They cover openers, holding replies, account help, tech problems, feature requests, billing, handoffs, chat and social, and closing lines. Most are only a few lines long, so you can add them to a reply you've already started.
 
 ## What Makes a Good Canned Response?
 
-- **Short enough to paste mid-reply:** a canned response is a building block. Two to four lines is plenty for most.
-- **A gap for the personal detail:** leave one bracket for the order, account or problem so the reply never feels pasted.
-- **A time or next step:** "I'll write back by 3 p.m." gives people something to count on.
-- **Written the way you talk:** read it out loud. If it sounds like a legal notice, rewrite it.
-- **One job per reply:** a reply that resets a password shouldn't also pitch an upgrade.
-- **A clear name:** save each one with a name your team can find fast, like "Billing: charged twice."
+- **Short length:** Most canned responses need only two to four lines, because you paste them into a longer reply.
+- **Space for a personal detail:** Leave one bracket for the order, account, or problem so the reply fits the customer.
+- **A time or next step:** "I'll write back by 3 p.m." tells people when to expect an answer.
+- **Conversational wording:** Read it out loud. If it sounds like a legal notice, rewrite it.
+- **One purpose per reply:** A reply that resets a password shouldn't also promote an upgrade.
+- **A clear name:** Save each one with a name your team can find quickly, such as "Billing: charged twice."
 
 ## 51 Canned Response Templates
 
-Swap anything in [brackets] for your own details. Most of these work as the middle of a reply, so add a greeting and sign-off from the first and last groups.
+Replace anything in [brackets] with your own details. Most of these work as the middle of a reply, so add a greeting and sign-off from the first and last groups.
 
 ### Openers and Greetings
 
@@ -255,13 +255,13 @@ Start with one of these, then paste the answer below it.
 
 ### Holding Replies While You Look Into It
 
-Send one of these when the full answer will take a while. A quick update keeps people from writing in again.
+Send one of these when the full answer will take a while. A quick update means customers are less likely to write in again.
 
 [[TPL holding]]
 
 ### Account and Login Help
 
-Account questions are the most common canned replies for any business with an online portal. Check who you're talking to before you change anything.
+Account questions are the most common use of canned replies for any business with an online portal. Confirm the customer's identity before you change anything.
 
 [[TPL account]]
 
@@ -273,27 +273,27 @@ Account questions are the most common canned replies for any business with an on
 
 ### Feature Requests and "Can It Do This?"
 
-Saying no kindly is a skill. These replies thank the customer and give them something useful either way.
+These replies thank the customer and offer a next step, even when the answer is no.
 
 [[TPL features]]
 
 ### Billing and Plan Changes
 
-Always double-check the dates and amounts before you send a billing reply. For longer refund and return emails, these [customer service email templates](/blog/customer-service-email-templates/) go into more detail.
+Check the dates and amounts before you send a billing reply. For longer refund and return emails, these [customer service email templates](/blog/customer-service-email-templates/) go into more detail.
 
 [[TPL billing]]
 
 ### Handoffs and Escalations
 
-A good handoff tells the customer who has their message now and when they'll hear back.
+A good handoff tells the customer who has their message now and when they'll get a reply.
 
 [[TPL handoffs]]
 
 ### Live Chat and Social Media Replies
 
-Chat and social replies should be even shorter than email. If you're weighing a move off a chat-first help desk like Intercom, these [Intercom alternatives](/blog/intercom-alternatives/) compare the options.
+Chat and social replies should be even shorter than email. If you're considering a move from a chat-first help desk like Intercom, these [Intercom alternatives](/blog/intercom-alternatives/) compare the options.
 
-Chat moves fast, so even pasting can fall behind. On website chat and WhatsApp, [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=canned-response-templates), from the team behind Morning Telos, can answer from your help content and check each answer, which leaves these templates for the conversations that need a person.
+Even with saved replies, it can be hard to keep up with live chat. On website chat and WhatsApp, [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=canned-response-templates), from the team behind Morning Telos, can answer from your help content and check each answer. You can then use these templates for the conversations that need a person.
 
 [[TPL chat_social]]
 
@@ -301,11 +301,11 @@ Chat moves fast, so even pasting can fall behind. On website chat and WhatsApp, 
 
 [[TPL closing]]
 
-## Who Drafts These Replies in Morning Telos
+## How Morning Telos Drafts Support Replies
 
-In Morning Telos, support email belongs to [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate. Instead of picking a saved reply, she reads each message in Gmail, Outlook, Zendesk or Help Scout and drafts an answer from your own knowledge, like your prices, hours and policies. Refunds, legal questions and upset customers go to you. When the same question keeps coming in, she turns it into an FAQ.
+In Morning Telos, [Irene](/ai-employees/ai-customer-support/), the AI customer support specialist, handles support email. She reads each message in Gmail, Outlook, Zendesk, or Help Scout and drafts an answer from your own knowledge, such as your prices, hours, and policies. Refunds, legal questions, and upset customers go to you. When the same question keeps coming in, she turns it into an FAQ.
 
-Sales questions that land in the support inbox go to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. Irene works in email and help desk tools only. Phone calls and website chat stay with you.
+Sales questions that arrive in the support inbox go to [Midas](/ai-employees/ai-sales-rep/), the AI sales rep. Irene works in email and help desk tools only, so your team still handles phone calls and website chat.
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -313,31 +313,31 @@ Sales questions that land in the support inbox go to [Midas](/ai-employees/ai-sa
 
 ## When to Use Each Canned Response
 
-| Moment | Group to use | Tip |
+| Situation | Group to use | Tip |
 |---|---|---|
 | First reply in a thread | Openers and Greetings | Add the answer right below |
-| The answer needs research | Holding Replies | Give a real time, then keep it |
-| Login, email or user changes | Account and Login Help | Confirm who they are first |
+| The answer needs research | Holding Replies | Give a specific time, then keep to it |
+| Login, email, or user changes | Account and Login Help | Confirm who they are first |
 | Something isn't working | Bugs and Technical Problems | Ask for steps and a screenshot |
-| A customer asks for something new | Feature Requests | Thank them, then give a path |
+| A customer asks for something new | Feature Requests | Thank them, then give a next step |
 | A question about a charge or plan | Billing and Plan Changes | Check the amount twice |
 | Someone else should answer | Handoffs and Escalations | Name the person and the day |
-| A chat, comment or DM | Live Chat and Social Media | Keep it to one or two lines |
+| A chat, comment, or DM | Live Chat and Social Media | Keep it to one or two lines |
 | The problem is solved | Closing the Conversation | Ask if there's anything else |
 
-When you're closed for the day or on holiday, an automatic reply covers the gap better than a canned one. These [auto reply message templates](/blog/auto-reply-message-templates/) have versions for nights, weekends and holidays.
+When you're closed for the day or on holiday, use an automatic reply instead of a canned one. These [auto reply message templates](/blog/auto-reply-message-templates/) have versions for nights, weekends, and holidays.
 
-## Mistakes to Avoid
+## Canned Response Mistakes to Avoid
 
-- **Pasting without reading the question.** A fast reply to the wrong question costs more time than a slow right one.
-- **Leaving a bracket in.** "Hi [Name]" in a sent email tells the customer it was copied. Search for brackets before you hit send.
-- **Letting replies go stale.** Prices, links and steps change. Review your saved replies every few months.
-- **Using a canned reply on an angry customer.** Upset people need a real answer from a person. Write that one fresh.
-- **Too many near copies.** Five versions of the same reply confuse your team. Keep the best one and delete the rest.
-- **Different answers from different people.** Share one set with your whole team so customers hear the same thing each time.
+- **Pasting without reading the question.** A fast reply to the wrong question takes more time to fix than a slower, correct one.
+- **Leaving a bracket in.** "Hi [Name]" in a sent email tells the customer it was copied. Search for brackets before you send.
+- **Using outdated replies.** Prices, links, and steps change. Review your saved replies every few months.
+- **Using a canned reply for an angry customer.** Upset customers need a personal answer, so write that one yourself.
+- **Keeping too many similar versions.** Five versions of the same reply confuse your team. Keep the best one and delete the rest.
+- **Giving different answers.** Share one set with your whole team so customers get the same information each time.
 
 [[OFFER]]
 
-## Spend Less Time on Repeat Questions
+## Save Time on Repeat Questions
 
-Canned responses save minutes on every reply, and those minutes add up over a busy week. If you'd rather have each reply drafted for you, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=canned-response-templates) and see Irene's first drafts from your own inbox. Running a trade business? See how it works for [home services](/solutions/home-services/).
+Canned responses save a few minutes on every reply. Start with the questions you answer every week, and add new ones as they come up. If you want each reply drafted for you, Irene in Morning Telos writes them from your own help content. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=canned-response-templates) to see her drafts for your inbox. If you run a trade business, see how it works for [home services](/solutions/home-services/).

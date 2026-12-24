@@ -1,27 +1,27 @@
 ---
 title: "30+ Re-Engagement Email Templates (Copy & Paste)"
-description: "Re-engagement email templates for subscribers who stopped opening: gentle nudges, preference choices, one-question emails, stay-or-go notes and goodbyes."
+description: "33 re-engagement email templates for inactive subscribers: friendly check-ins, preference choices, one-question emails, stay-or-go notes, and goodbyes."
 category: templates
 date: 2027-01-23
 image: /img/blog/re-engagement-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus]
 manual:
-  title: "Putting off your list cleanup?"
-  text: "Sorting readers from non-readers is dull work, so it tends to wait until emails start landing in spam. Ask Cyrus for a short series to the people who've drifted, and he'll draft it."
+  title: "Need to clean up your email list?"
+  text: "Inactive subscribers can hurt your deliverability if you keep emailing them. Ask Cyrus for a short re-engagement series, and he'll draft it for you."
   link_text: "See what Cyrus can write"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
   title: "A re-engagement series in your own voice"
-  text: "Tell Cyrus who's gone silent and what you'd like to say. He drafts every step and sends you a test."
+  text: "Tell Cyrus who has stopped responding and what you'd like to say. He drafts every step and sends you a test."
   points:
     - "The full series drafted together"
     - "A test email to you first"
     - "Your edits teach him how you write"
     - "14 days free, no card needed"
   cta: "Start your free trial"
-promo: "Morning Telos has an AI email marketer named [Cyrus](/ai-employees/ai-email-marketing/) who can draft your nudge, your question and your goodbye in one go. You read all of them before the first one leaves."
+promo: "Morning Telos has an AI email marketer named [Cyrus](/ai-employees/ai-email-marketing/) who can draft your check-in, question, and goodbye emails as one series."
 templates:
   nudge:
     - title: "The best thing you missed"
@@ -448,35 +448,35 @@ templates:
         [Business]
 faqs:
   - q: "What is a re-engagement email?"
-    a: "It's an email to subscribers who are still on your list but have stopped opening or clicking. It asks if they'd like to keep hearing from you, and often offers a choice, such as fewer emails or different topics. People who don't answer usually come off the list."
+    a: "A re-engagement email is a message to subscribers who are still on your list but have stopped opening or clicking. It asks if they'd like to keep hearing from you, and often offers a choice, such as fewer emails or different topics. People who don't answer usually come off the list."
   - q: "How many re-engagement emails should I send?"
-    a: "Three or four over about a month is a fair try. Begin with something useful, follow with a question or a choice, and finish with a clear stay-or-go message. Past that point, more email tends to bring spam complaints and very few returning readers."
+    a: "Send three or four re-engagement emails over about a month. Begin with something useful, follow with a question or a choice, and finish with a clear stay-or-go message. After that, more email tends to bring spam complaints and very few returning readers."
   - q: "When does a subscriber count as inactive?"
-    a: "If you send every week, 90 days without a click is a sensible line. If you send once a month, wait six months, since they've only had a handful of chances. Check for purchases, bookings and replies too, because a loyal customer might never click."
+    a: "A subscriber counts as inactive after 90 days without a click if you send every week. If you send once a month, wait six months, since they've only received a few emails. Check for purchases, bookings, and replies too, because a loyal customer might never click."
   - q: "Should I delete subscribers who don't respond?"
-    a: "Stop emailing them, but keep a record that says why. Most email tools let you suppress or archive a contact, which means the address stays on file and gets no marketing. That way they won't slip back in when you upload an old spreadsheet."
+    a: "Stop emailing subscribers who don't respond, but keep a record that says why. Most email tools let you suppress or archive a contact, which means the address stays on file and gets no marketing. This prevents you from adding them again when you upload an old spreadsheet."
   - q: "Can re-engagement emails hurt my deliverability?"
-    a: "They can if you send them all at once to people who haven't heard from you in years. Old addresses bounce, and surprised readers hit the spam button. Work in small groups, starting with the most recently active, and stop if bounces or complaints climb."
+    a: "Yes, re-engagement emails can hurt deliverability if you send them all at once to people who haven't heard from you in years. Old addresses bounce, and some readers will mark the email as spam. Work in small groups, starting with the most recently active, and stop if bounces or complaints rise."
 ---
-> **Short answer:** A re-engagement email asks a subscriber who's gone silent if they still want to hear from you, and makes both answers easy. For example: "Hi Marcus, you haven't clicked anything from us since June. Would you like to stay on the list? Keep me on: [link]. If I don't hear from you by Friday, we'll stop writing."
+> **Short answer:** A re-engagement email asks an inactive subscriber if they still want to hear from you, and makes both answers easy. For example: "Hi Marcus, you haven't clicked anything from us since June. Would you like to stay on the list? Keep me on: [link]. If I don't hear from you by Friday, we'll stop writing."
 
-An email list gets a little stale every month. People change jobs, lose interest or set up a filter one tired evening and forget it's there.
+Re-engagement emails help you find out which inactive subscribers still want to hear from you. Every email list loses active readers over time, because people change jobs, lose interest, or filter your messages out of the inbox.
 
-You could keep sending to all of them, and the total at the top of your dashboard would look nice. The trouble is that some of them will hit the spam button instead of unsubscribing. Inbox providers keep score of that, so the readers who do love your emails can start missing them as well.
+Continuing to email everyone can cause problems. Some inactive subscribers will mark your message as spam instead of unsubscribing. Inbox providers track those complaints, so your emails may stop reaching the readers who want them.
 
-These 33 templates help you find out who's still listening. They're for subscribers and users more than for lost buyers. If somebody used to spend money with you and stopped, our [win-back email templates](/blog/win-back-email-templates/) are a closer fit.
+This guide includes 33 templates for inactive subscribers and users, along with a four-week sending plan and advice on how to identify inactive contacts. If you want to contact former customers who stopped buying, use our [win-back email templates](/blog/win-back-email-templates/) instead.
 
 ## What Makes a Good Re-Engagement Email?
 
-- **It offers a real choice.** "Stay" and "go" should be equally easy to tap. A tiny gray unsubscribe line under a giant yellow button makes people reach for the spam button instead.
-- **It's short enough to read in the preview.** These readers have been skipping you, so your first sentence may be the only one they see.
-- **It asks for a click.** A click or a reply tells you someone's there. An open, as you'll see below, can't be trusted.
-- **It takes some of the blame.** "We've been sending you everything" lands better than "You haven't been reading."
-- **It keeps its word.** If you say you'll remove people on Friday, do it. The whole point is a list you can believe in.
+- **It offers a real choice.** Make "stay" and "go" equally easy to tap. If the unsubscribe link is hard to find, people are more likely to mark the email as spam.
+- **It's short enough to read in the preview.** These readers haven't been opening your emails, so your first sentence may be the only one they see.
+- **It asks for a click.** A click or a reply shows that someone is active. Opens aren't reliable, as explained below.
+- **It doesn't blame the reader.** "We've been sending you everything" works better than "You haven't been reading."
+- **It follows through.** If you say you'll remove people on Friday, do it, so your list stays accurate.
 
 ## 33 Re-Engagement Email Templates
 
-The groups run in the order you'd send them. You could take one from each and have a full series by lunchtime.
+The groups follow the order you'd send them. To build a full series, take one template from each group.
 
 ### Gentle nudges
 
@@ -484,7 +484,7 @@ The groups run in the order you'd send them. You could take one from each and ha
 
 ### Let them change what they get
 
-Plenty of people don't want to leave. They want less, or something different, and nobody ever offered.
+Many inactive subscribers don't want to leave. They want fewer emails or different topics, so give them that option.
 
 [[TPL choose]]
 
@@ -496,13 +496,13 @@ Plenty of people don't want to leave. They want less, or something different, an
 
 ### Send something worth opening
 
-Choose your most helpful piece here, even if it's old. It's new to anyone who missed it.
+Choose your most helpful content here, even if it's old. It's new to anyone who missed it.
 
 [[TPL useful]]
 
 ### Stay or go
 
-This is the message that does the sorting. It should reach everyone who hasn't clicked on the earlier ones.
+This message separates the people who want to stay from the rest. Send it to everyone who hasn't clicked on the earlier emails.
 
 [[TPL stay]]
 
@@ -510,9 +510,9 @@ This is the message that does the sorting. It should reach everyone who hasn't c
 
 [[TPL goodbye]]
 
-### Users, students, donors and members
+### Users, students, donors, and members
 
-Being on a list is one kind of silence. Here are six others.
+These six templates cover people who have stopped using a product, course, or membership, along with inactive donors.
 
 [[TPL special]]
 
@@ -520,61 +520,61 @@ Being on a list is one kind of silence. Here are six others.
 
 [[MANUAL]]
 
-## Why Open Rates Can Fool You
+## Why Open Rates Aren't Reliable
 
-You'd think the easiest way to spot a sleeping subscriber is to check who hasn't opened anything. It used to be. Then Apple added a setting called Mail Privacy Protection, which [stops senders from seeing whether you've opened an email](https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios).
+Open rates no longer show accurately who reads your emails. Apple added a setting called Mail Privacy Protection, which [stops senders from seeing whether you've opened an email](https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios).
 
-So a person marked as "opened" may never have looked, and someone who reads every word may look absent. That's why the templates above ask for a click or a reply.
+As a result, a person marked as "opened" may never have looked, and someone who reads every email may appear inactive. That's why the templates above ask for a click or a reply.
 
-When you build your inactive group, try combining a few signs:
+To build your inactive group, combine several signs:
 
 - No clicks in the last 90 days, or six months if you send monthly
-- No purchase, booking or reply in the same period
+- No purchase, booking, or reply in the same period
 - Not a brand new subscriber, who may still be on their first few emails
 - Not someone you spoke to in person last week
 
-That last one sounds silly until you ask your best client whether they still want to hear from you.
+Check that last point before you send, so you don't ask an active client whether they still want to hear from you.
 
-## The Numbers Gmail Watches
+## Gmail Spam Rate Limits
 
-Gmail tells senders to keep their reported spam rate [below 0.10% and to avoid ever reaching 0.30%](https://support.google.com/mail/answer/81126?hl=en). To picture that, 0.30% is three complaints for every 1,000 emails delivered to Gmail inboxes. A few annoyed people on an old list can get you there.
+Gmail tells senders to keep their reported spam rate [below 0.10% and to avoid ever reaching 0.30%](https://support.google.com/mail/answer/81126?hl=en). A rate of 0.30% is three complaints for every 1,000 emails delivered to Gmail inboxes, so a few complaints from an old list can put you over the limit.
 
-There's also the matter of accounts that no longer exist. Google says it may [delete an account that hasn't been used for two years](https://support.google.com/accounts/answer/12418290?hl=en), so addresses you collected long ago can start to bounce even though they were real when you got them.
+Old addresses can also stop working. Google says it may [delete an account that hasn't been used for two years](https://support.google.com/accounts/answer/12418290?hl=en), so addresses you collected long ago can start to bounce even though they were real when you got them.
 
-Both are good reasons to do this cleanup twice a year, while it's still a small job.
+For both reasons, clean your list twice a year, while the number of inactive contacts is still small.
 
-## A Four-Week Plan
+## Four-Week Re-Engagement Email Plan
 
 | Week | What to send | Who gets it |
 |---|---|---|
-| 1 | One of the gentle nudges | Everyone in your inactive group |
+| 1 | One of the friendly check-ins | Everyone in your inactive group |
 | 2 | A question, or a choice of topics and timing | People who didn't click in week 1 |
-| 3 | Something worth opening | People who still haven't clicked |
-| 4, early in the week | "Keep me or drop me" | Whoever is left |
-| 4, a few days later | "Second and last ask," then remove | Whoever is left after that |
+| 3 | Your most helpful content | People who still haven't clicked |
+| 4, early in the week | "Keep me or drop me" | Everyone who still hasn't clicked |
+| 4, a few days later | "Second and last ask," then remove | Everyone who didn't respond to the previous email |
 
-As soon as someone clicks, move them back to your normal list. They've answered, and asking again would be a bit odd.
+As soon as someone clicks, move them back to your normal list. They've answered, so they don't need the rest of the series.
 
-If your inactive group has thousands of people in it, it's safer to split them up and start with those who clicked most recently. A sudden burst of mail to very old addresses can look suspicious to inbox providers.
+If your inactive group has thousands of people, split it into smaller groups and start with those who clicked most recently. A sudden increase in mail to very old addresses can look suspicious to inbox providers.
 
-## Where to Send the Clicks
+## Tools for Preference Forms and Email Testing
 
-The choice emails need somewhere to land, such as a small form where people pick topics or switch to monthly. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=re-engagement-email-templates), from the team behind Morning Telos, has the form and the email in one place. It can also write a few versions of an email, test them on part of your list and send the winner to everyone else, which is handy when you can't decide between two subject lines. The trial runs for 30 days without a card, and plans start at [$49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=re-engagement-email-templates).
+Emails that offer a choice need a form where people can pick topics or switch to monthly. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=re-engagement-email-templates), from the team behind Morning Telos, includes the form and the email in one place. It can also write a few versions of an email, test them on part of your list, and send the winner to everyone else, which helps you choose between subject lines. The trial runs for 30 days without a card, and plans start at [$49 a month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=re-engagement-email-templates).
 
-![Claritia homepage, an agentic marketing platform for email, forms and social posts](/img/blog/shots/claritia.webp)
+![Claritia homepage, an agentic marketing platform for email, forms, and social posts](/img/blog/shots/claritia.webp)
 
-Morning Telos suits a different situation. Cyrus sends from your own Gmail or Outlook, a few at a time, so he's a good match for a few hundred customers who know you by name. For a newsletter with tens of thousands of readers, you'd want a sending platform.
+Morning Telos suits smaller lists. Cyrus sends from your own Gmail or Outlook, a few at a time, so he's a good match for a few hundred customers who already know you. For a newsletter with tens of thousands of readers, use a sending platform.
 
-## After the Cleanup
+## What to Do After the Cleanup
 
-Your list will be smaller, and that can sting a little. Give it a month and compare the number of clicks, since the total is what matters to your business and the percentage will rise on its own.
+Your list will be smaller after the cleanup, but the remaining contacts are more active. Wait a month, then compare the number of clicks. The total matters most to your business, and the percentage will rise on its own.
 
-It also helps to look at how people arrive. If most of the ones who left had joined through the same giveaway or the same checkout tickbox, that source is bringing you people who never wanted a newsletter. A friendlier start can help too, and these [welcome email templates](/blog/welcome-email-templates/) set expectations from the first day. For what to send to the readers who stayed, have a look at our [newsletter templates](/blog/newsletter-templates/).
+Next, check how inactive people joined. If most of them came from the same giveaway or checkout checkbox, that source may be adding people who never wanted a newsletter. A clear first message also helps, and these [welcome email templates](/blog/welcome-email-templates/) set expectations from the first day. For the readers who stayed, see our [newsletter templates](/blog/newsletter-templates/).
 
 [[OFFER]]
 
-## Begin With the Easy One
+## Start With a Small Test
 
-Send "Three-line hello" to 50 people who haven't clicked lately and see what comes back. The replies are often kinder than you'd expect, and they'll shape everything you send next.
+Send "Three-line hello" to 50 people who haven't clicked recently, and read the replies. They can help you decide what to send next.
 
-If you'd like a hand with the writing, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=re-engagement-email-templates) and ask Cyrus for the whole four-week series. Software companies can read about the team on our [SaaS page](/solutions/saas/). Here's to a shorter list full of people who like hearing from you.
+If you'd like help with the writing, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=re-engagement-email-templates) and ask Cyrus to draft the whole four-week series. Software companies can read more on our [SaaS page](/solutions/saas/).

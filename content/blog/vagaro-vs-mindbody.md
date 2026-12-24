@@ -1,6 +1,6 @@
 ---
 title: "Vagaro vs Mindbody: Which Salon App Is Best? (2027)"
-description: "Vagaro vs Mindbody for 2027: see where the two prices cross, what a new client from each app costs you, and five questions to bring to a Mindbody call."
+description: "Vagaro vs Mindbody in 2027: compare monthly prices by team size, marketplace fees for new clients, plan features, and questions for Mindbody's sales team."
 category: comparisons
 date: 2027-04-27
 image: /img/blog/vagaro-vs-mindbody.webp
@@ -8,19 +8,19 @@ image_alt: "Statue of Cyrus beside screenshots of Vagaro and Mindbody"
 team: [cyrus, cleo]
 faqs:
   - q: "Is Mindbody better than Vagaro for a salon?"
-    a: "For most hair, nail and barber shops, Vagaro is the easier fit, because it's priced for small teams and you can try it alone for 30 days. Mindbody makes more sense when classes are a big part of the week, or when you plan to open more locations. Its strengths, such as spot booking and memberships at scale, don't do much for a two-chair salon."
+    a: "For most hair, nail, and barber shops, Vagaro is the better fit, because it's priced for small teams and you can try it on your own for 30 days. Mindbody makes more sense when classes are a big part of the week, or when you plan to open more locations. Its strengths, such as spot booking and memberships at scale, are less useful for a two-chair salon."
   - q: "How much is Mindbody compared with Vagaro?"
-    a: "Mindbody starts at $79 a month per location with unlimited staff logins, and you'd ask its sales team for prices on the two higher plans. Vagaro is $30 a month for one bookable calendar and adds $10 for each one after that, up to $90. So Vagaro costs less for up to five people, and from six people the starting prices are close."
+    a: "Mindbody starts at $79 a month per location with unlimited staff logins, and prices for the two higher plans come from its sales team. Vagaro is $30 a month for one bookable calendar and adds $10 for each one after that, up to $90. Vagaro costs less for up to five people, and from six people the starting prices are close."
   - q: "Does Mindbody take a cut of my bookings?"
-    a: "Only in one case. When its app brings you someone who's brand new to your business, Mindbody keeps 20% of their first purchase, up to $30. Later visits are free of that fee, and so are clients who already knew you. Vagaro doesn't charge a booking fee on its marketplace in the US. Normal card processing costs apply with both."
+    a: "Only in one case. When its app brings you someone who's new to your business, Mindbody keeps 20% of their first purchase, up to $30. The fee doesn't apply to later visits or to clients who already knew you. Vagaro doesn't charge a booking fee on its marketplace in the US. Normal card processing costs apply with both."
   - q: "Can I run classes and one-to-one appointments together?"
-    a: "Both let you do that. Vagaro handles classes, live streams and appointments in one calendar, which suits a salon with a small yoga room. Mindbody goes further for studios, with room management and a map where members choose their mat or bike on its Accelerate plan. If classes fill most of your week, that extra depth is worth paying for."
+    a: "Yes, both let you do that. Vagaro handles classes, live streams, and appointments in one calendar, which suits a salon with a small yoga room. Mindbody offers more for studios, with room management and a map where members choose their mat or bike on its Accelerate plan. If classes fill most of your week, those extra features are worth paying for."
   - q: "What can I add if I need help with marketing too?"
-    a: "Try Morning Telos beside either one. It's an AI team that keeps things moving while you're busy, so win-back emails, social posts and replies to questions get drafted for you. It can't run your class schedule. If you'd like texts and lead tracking inside the same system as your bookings, Mindbody's Ultimate plan has them."
+    a: "Morning Telos can add marketing help to either tool. Its AI employees draft win-back emails, social posts, and replies to customer questions. It can't run your class schedule. If you'd like texts and lead tracking inside the same system as your bookings, Mindbody's Ultimate plan has them."
 offer:
   kicker: "Morning Telos"
-  title: "Bring back the members who drifted off"
-  text: "Cyrus drafts a kind note to people who haven't visited lately, and Leo keeps your page lively between classes."
+  title: "Win back inactive clients and members"
+  text: "Cyrus drafts emails to people who haven't visited lately, and Leo writes your social posts."
   points:
     - "Win-back emails sent from your own inbox"
     - "Posts about new classes and staff"
@@ -28,48 +28,48 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Vagaro is the better choice for most salons, barbers and small spas, thanks to a low starting price and a trial you can run on your own. Mindbody is the stronger pick for yoga, Pilates and fitness studios, and for wellness businesses with several locations, because classes and memberships are what it does best.
+> **Short answer:** Vagaro is the better choice for most salons, barbers, and small spas, because it has a low starting price and a trial you can run on your own. Mindbody is the better choice for yoga, Pilates, and fitness studios, and for wellness businesses with several locations, because it has more features for classes and memberships.
 
-Vagaro and Mindbody turn up in the same searches, and it's easy to see why. Both book clients, take payments and list you in an app where new people can find you. Yet they come from different corners of the same world. Vagaro feels at home behind a salon chair, and Mindbody feels at home at the front desk of a busy studio.
+Vagaro and Mindbody are booking and business management tools for salons, spas, and studios. Both book clients, take payments, and list you in an app where new clients can find you. The main difference is their focus: Vagaro is designed mostly for appointments, and Mindbody is designed mostly for classes and memberships.
 
-That matters for more than looks. It shapes what you pay when you hire, how a client books, and which plan has the tools you'll want in six months.
+This guide compares how each one charges as your team grows, what a new client from each app costs, and which plan includes the features you need.
 
-We'll keep the numbers simple, and you'll leave with a short list of questions for the sales call if Mindbody makes your shortlist. 🧘
+It also includes five questions to ask on a Mindbody sales call and advice for businesses that offer both classes and appointments.
 
-**Vagaro is salon, spa and fitness software priced by the bookable calendar, while Mindbody is studio and wellness software priced by location, with unlimited staff and a large client app.**
+**Vagaro is salon, spa, and fitness software priced by the bookable calendar, while Mindbody is studio and wellness software priced by location, with unlimited staff and a large client app.**
 
 ## Vagaro vs Mindbody at a Glance
 
 | | Vagaro | Mindbody |
 |---|---|---|
-| Best for | Hair, nails, barbers and small spas | Yoga, Pilates, gyms and multi-location wellness |
+| Best for | Hair, nails, barbers, and small spas | Yoga, Pilates, gyms, and multi-location wellness |
 | Starting price | [$30/month, one calendar](https://www.vagaro.com/pro/pricing) | [From $79/month per location](https://www.mindbodyonline.com/business/pricing) |
-| Adding staff | $10 per calendar, stops at $90 | No charge for more users |
-| Higher plans | Extras sold one by one | Accelerate and Ultimate, by quote |
+| Adding staff | $10 per calendar, up to $90 | No charge for more users |
+| Higher plans | Extras sold individually | Accelerate and Ultimate, by quote |
 | How you try it | 30 days free, no card | Demo with its team |
 | New client fee | None in the US marketplace | 20% of the first purchase, up to $30 |
 | Business website | $20/month add-on | Included |
-| Support | 24/7 | 24/7 by phone, chat or email |
+| Support | 24/7 | 24/7 by phone, chat, or email |
 
 ![Vagaro homepage](/img/blog/shots/vagaro.webp)
 
 ![Mindbody homepage](/img/blog/shots/mindbody.webp)
 
-## Are You Selling Hours or Spots?
+## Appointments vs Classes
 
-This question does most of the sorting.
+The first thing to consider is whether you mostly sell appointments or class spots.
 
-A salon sells hours. A client wants Tanya, for 90 minutes, on Friday. The software has to know who's free, how long a balayage takes and what Tanya charges. Vagaro is built around that kind of day. It also tracks inventory, runs a loyalty program and keeps SOAP notes, which are short treatment records that massage therapists use.
+Salons sell time with a specific person. A client might want Tanya, for 90 minutes, on Friday, so the software has to know who's free, how long a balayage takes, and what Tanya charges. Vagaro is designed for this type of booking. It also tracks inventory, runs a loyalty program, and keeps SOAP notes, which are short treatment records that massage therapists use.
 
-A studio sells spots. There are 18 mats at 6 p.m., and it doesn't matter who fills them as long as somebody does. The software has to count places, sell packs and memberships, and spot when a regular stops coming. Mindbody lives for this. On its Accelerate plan, members can even choose their favorite mat or bike before they arrive.
+Studios sell spots in a class. If there are 18 mats at 6 p.m., the software has to count places, sell packs and memberships, and identify regulars who stop coming. Mindbody is designed for this. On its Accelerate plan, members can also choose their favorite mat or bike before they arrive.
 
-If you sell both, look at which one pays the rent. A day spa with two yoga classes a week will be comfortable on Vagaro. A yoga studio with one massage room will probably feel squeezed there.
+If you sell both, choose based on which one brings in more revenue. Vagaro has enough class features for a day spa with two yoga classes a week. A yoga studio with one massage room will probably need Mindbody.
 
-**Goes to:** Vagaro for hours, Mindbody for spots.
+**Better choice:** Vagaro for appointments, Mindbody for classes.
 
-## Where the Two Prices Cross
+## Vagaro vs Mindbody Pricing by Team Size
 
-Vagaro's price climbs with your team and then stops. Mindbody's starting price stays the same however many people you hire, so the lines meet sooner than you might think.
+Vagaro's price rises with your team up to a maximum. Mindbody's starting price stays the same no matter how many people you hire, so the gap closes as your team grows.
 
 | Bookable staff | Vagaro | Vagaro with its website add-on | Mindbody Starter |
 |---|---|---|---|
@@ -81,31 +81,31 @@ Vagaro's price climbs with your team and then stops. Mindbody's starting price s
 
 ![Vagaro pricing page with its new-customer rate](/img/blog/shots/vagaro-pricing.webp)
 
-Up to five people, Vagaro is cheaper. At six they're a dollar apart. If you need a website as well, Mindbody catches up at around four people, because a site comes with every plan. The Vagaro picture above shows a lower rate that new customers get for six months, so use the regular $30 when you plan further ahead.
+For up to five people, Vagaro is cheaper. At six, the two are a dollar apart. If you need a website as well, Mindbody costs about the same from around four people, because a site comes with every plan. The Vagaro picture above shows a lower rate that new customers get for six months, so use the regular $30 for long-term planning.
 
-The word "from" matters on the Mindbody side. Starter is the entry plan, and many studios will want something from the next one up. Those prices come from its sales team, so your real comparison starts once you have a quote in hand.
+Mindbody's prices are listed as "from" because Starter is the entry plan, and many studios will need the next one up. Those prices come from its sales team, so get a quote before you make a final comparison.
 
-**Goes to:** Vagaro for small teams, Mindbody Starter for a bigger team that needs only the basics.
+**Better choice:** Vagaro for small teams, Mindbody Starter for a bigger team that needs only the basics.
 
-## What a New Face From the App Costs
+## Marketplace Fees for New Clients
 
-Both companies run an app where people search for a class or a treatment. Mindbody says its app reaches more than 3 million shoppers, and listing is free. When it brings you somebody new, you pay 20% of their first purchase, with a $30 ceiling. Here's how that looks:
+Both companies run an app where people search for a class or a treatment. Mindbody says its app reaches more than 3 million shoppers, and listing is free. When it brings you a new client, you pay 20% of their first purchase, up to $30. For example:
 
 - A $25 drop-in class costs you $5.
 - A $90 facial costs you $18.
-- A $200 class pack costs you $30, because the cap kicks in.
+- A $200 class pack costs you $30, because the cap applies.
 
-After that first purchase, nothing. People who already know you don't trigger the fee either. For a studio where a new member might stay for years, $30 is a small price. For a barbershop with $30 cuts, a $6 fee on each new face is easy to live with, though it does add up in a busy month.
+There's no fee after that first purchase, and people who already know you don't trigger it. For a studio where a new member might stay for years, $30 is a small cost. For a barbershop with $30 cuts, the fee is $6 per new client, which can add up in a busy month.
 
-Vagaro has no booking fee for its marketplace in the US. If you're a new salon hoping to be discovered, that's one less thing to work out.
+Vagaro has no booking fee for its marketplace in the US, which helps new salons that need to be discovered.
 
-It also helps to be easy to find outside both apps, since those clients come with no fee at all. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=vagaro-vs-mindbody), from the team behind Morning Telos, shows what Google's AI and ChatGPT say when someone asks for a studio like yours, then helps you write articles that fill the gaps. It's $29 a month after a 7-day free trial.
+You can also attract clients outside both apps, with no marketplace fee. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=vagaro-vs-mindbody), from the team behind Morning Telos, shows what Google's AI and ChatGPT say when someone asks for a studio like yours, then helps you write articles on the topics you don't cover yet. It's $29 a month after a 7-day free trial.
 
-**Goes to:** Vagaro on fees, Mindbody on the size of its fitness crowd.
+**Better choice:** Vagaro for lower fees, Mindbody for the size of its fitness audience.
 
-## Which Plan Has the Thing You Want?
+## Marketing and AI Features by Plan
 
-This is where Mindbody takes some careful reading. Good tools are spread over three plans, so match them to your list.
+Mindbody's features are spread over three plans, so check which plan includes the ones you need.
 
 | You'd like to... | Vagaro | Mindbody |
 |---|---|---|
@@ -115,61 +115,61 @@ This is where Mindbody takes some careful reading. Good tools are spread over th
 | Have AI answer clients | $10/month, for messages | Add-on, or included in Ultimate |
 | Offer your own branded app | $100/month plus a setup fee | Add-on from Accelerate |
 
-Vagaro lets you add one thing at a time, which keeps the bill low when you're small. The flip side is that five small extras can turn a $50 plan into a $120 one before you notice.
+Vagaro lets you add one feature at a time, which keeps the cost low for small businesses. The extras add up, though, and five small ones can turn a $50 plan into a $120 one.
 
-Mindbody bundles more, and its AI Concierge can respond to missed calls as well as messages. If you'd use most of what's in Ultimate, a single price for everything may work out better than buying pieces.
+Mindbody bundles more, and its AI Concierge can respond to missed calls as well as messages. If you'd use most of what's in Ultimate, one price for everything may cost less than buying features separately.
 
-**Goes to:** Vagaro for picking and choosing, Mindbody for a full set.
+**Better choice:** Vagaro for adding features individually, Mindbody for a full set.
 
-## Five Questions for the Mindbody Call
+## Five Questions to Ask Mindbody's Sales Team
 
-You can't see every Mindbody price online, so the call matters. It goes better when you arrive with your own agenda. Try asking these:
+Mindbody doesn't list every price online, so prepare these questions before the sales call:
 
 1. "What would Accelerate cost for my one location, with tax and any fees?" Then ask for the same number for Ultimate, so you can compare both with Vagaro.
-2. "How long is the contract, and how much notice do I need to give?" The terms depend on the plan and any promotion, and it's far easier to read them now than later.
+2. "How long is the contract, and how much notice do I need to give?" The terms depend on the plan and any promotion, so read them before you sign.
 3. "Is moving my client list free?" Mindbody says a fee may apply, while Vagaro moves your data at no charge.
-4. "Which of my clients would count as new from your app?" You'd like a clear answer before the first 20% fee shows up.
-5. "Can I speak with a studio my size?" A ten-minute chat with another owner is worth more than a slide deck.
+4. "Which of my clients would count as new from your app?" Get a clear answer before you're charged the first 20% fee.
+5. "Can I speak with a studio my size?" A ten-minute conversation with another owner will tell you more than a sales presentation.
 
-Setup help is a bright spot. One-on-one onboarding comes with every plan, with no setup fee. You're also free to keep your own card processor if you have a good rate.
+Mindbody includes one-on-one onboarding with every plan, with no setup fee. You can also keep your own card processor if you have a good rate.
 
-With Vagaro, the best question to ask is about classes. Find out if each instructor counts as a bookable calendar, since that can change your total.
+For Vagaro, ask whether each class instructor counts as a bookable calendar, since that can change your total.
 
-## Who Might Outgrow Which?
+## Which One Fits Your Growth Plans?
 
-Think two years ahead for a moment, because moving a whole client list twice is tiring.
+Consider your plans for the next two years, because moving a full client list twice takes a lot of work.
 
-A salon that plans to stay in one building can live happily on Vagaro for as long as it likes. The price stops at $90 and there's no annual contract to worry about. If you'd rather compare it with apps made only for beauty, have a look at [Vagaro vs Fresha](/blog/vagaro-vs-fresha/) or [Vagaro vs Booksy](/blog/vagaro-vs-booksy/).
+Vagaro suits a salon that plans to stay in one location. The price stops at $90, and there's no annual contract. To compare it with apps made only for beauty businesses, read [Vagaro vs Fresha](/blog/vagaro-vs-fresha/) or [Vagaro vs Booksy](/blog/vagaro-vs-booksy/).
 
-A studio that dreams of a second and third location may find Mindbody saves a move later. It works with ClassPass, it can report on all your locations in one place, and it makes custom plans for franchises. And if you rent a room on your own a few days a week, even Mindbody says its software may be more than you need. In that case, Vagaro's one-calendar plan will do nicely.
+Mindbody suits a studio that plans to open a second or third location, and choosing it now may save you a move later. It works with ClassPass, reports on all your locations in one place, and makes custom plans for franchises. If you rent a room on your own a few days a week, even Mindbody says its software may be more than you need. Vagaro's one-calendar plan is a better fit.
 
-**Goes to:** Vagaro for one good shop, Mindbody for a growing chain of studios.
+**Better choice:** Vagaro for one location, Mindbody for a growing group of studios.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=vagaro-vs-mindbody)**
 
-## When Regulars Go Missing
+## How to Win Back Inactive Clients
 
-Every studio and salon knows the feeling. Someone came every Tuesday, and then in April they didn't. You mean to write, and it's June before you think of it again.
+Regular clients sometimes stop coming, and busy owners often don't get around to contacting them.
 
-[Cyrus, the AI email marketer](/ai-employees/ai-email-marketing/) at Morning Telos, drafts those notes for you. They go out from your own Gmail or Outlook, so they read like you wrote them between classes. [Irene](/ai-employees/ai-customer-support/) drafts answers to the "What should I bring?" emails, and [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), books the meetings around your business, such as a trial shift for a new instructor.
+[Cyrus, the AI email marketer](/ai-employees/ai-email-marketing/) at Morning Telos, drafts win-back emails and sends them from your own Gmail or Outlook. [Irene](/ai-employees/ai-customer-support/) drafts answers to common questions such as "What should I bring?" [Cleo, the AI scheduling assistant](/ai-employees/ai-scheduling-assistant/), books other business meetings, such as a trial shift for a new instructor.
 
 ![Cyrus the AI email marketer in Morning Telos, with a campaign ready to review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos doesn't manage class schedules, sell memberships or answer your phone, so it sits next to Vagaro or Mindbody and leaves the bookings to them. The first 14 days are free, and it's $49 a month after that for your whole workspace.
+Morning Telos doesn't manage class schedules, sell memberships, or answer your phone, so you'd use it alongside Vagaro or Mindbody. The first 14 days are free, and it's $49 a month after that for your whole workspace.
 
-## Which Should You Pick?
+## Which Should You Choose?
 
-- **Pick Vagaro if:** you run a salon, barbershop or small spa, you have up to five people, or you want to test everything before you talk to sales.
-- **Pick Mindbody if:** classes fill your calendar, you want members to choose their spot, or a second location is on the way.
-- **Get a quote from Mindbody and try Vagaro anyway if:** you're a day spa with a real class schedule. You're right on the line, and your own numbers will settle it.
-- **Add Morning Telos if:** the bookings are fine and the marketing isn't, and you'd like an AI team that handles sales, support, scheduling and marketing.
+- **Choose Vagaro if:** you run a salon, barbershop, or small spa, you have up to five people, or you want to test everything before you talk to sales.
+- **Choose Mindbody if:** classes fill your calendar, you want members to choose their spot, or you plan to open a second location.
+- **Get a quote from Mindbody and try Vagaro if:** you're a day spa with a full class schedule. Either could fit, so compare the costs with your own numbers.
+- **Add Morning Telos if:** your booking system works well, but you need help with sales, support, scheduling, and marketing.
 
 [[OFFER]]
 
 ## Conclusion
 
-Vagaro keeps things affordable and easy to test, and it understands how a salon day runs. Mindbody asks for more time up front and gives studios deeper tools for classes and members.
+Vagaro is the better choice for most salons, barbers, and small spas, because it's affordable and easy to test. Mindbody takes more time to buy and set up, but it gives studios more features for classes and members.
 
-Your next step could be a small one. Count last week's appointments and last week's class spots, and see which number is bigger. Start with the tool made for that one.
+If you're not sure, count last week's appointments and last week's class spots. Start with the tool designed for the larger number.
 
-And for the Tuesday regular you've been meaning to write to, Morning Telos is an AI team for the work that piles up while you're with customers. We hope they're back on the mat, or in the chair, very soon.
+Neither tool writes your marketing emails or social posts for you. [Morning Telos](/) helps with that work: Cyrus drafts win-back emails, Leo writes social posts, and Irene drafts replies to client questions. Its free trial lasts 14 days, and you don't need a card.

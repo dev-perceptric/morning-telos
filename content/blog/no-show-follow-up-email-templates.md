@@ -1,27 +1,27 @@
 ---
 title: "30+ No-Show Follow-Up Email Templates (Copy & Paste)"
-description: "Copy-and-paste no-show follow-up emails for same day, a week later, repeat no-shows, fees, missed calls, in-home visits and replies, plus versions by industry."
+description: "No-show follow-up email templates for same-day messages, repeat no-shows, fees, missed calls, in-home visits, and replies, plus versions for each industry."
 category: templates
 date: 2027-03-14
 image: /img/blog/no-show-follow-up-email-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, irene]
 manual:
-  title: "Chasing no-shows by hand?"
-  text: "Checking who didn't show, finding new times and writing each email can eat the end of every day. Your AI team can draft the follow-up with open times from your calendar."
+  title: "Automate your no-show follow-ups"
+  text: "Following up on a no-show means checking who missed a visit, finding new times, and writing each email. Your AI team can draft the follow-up with open times from your calendar."
   link_text: "See how Cleo works"
   link: "/ai-employees/ai-scheduling-assistant/"
 offer:
   kicker: "Morning Telos"
-  title: "No-show follow-ups, drafted for you"
+  title: "Get no-show follow-ups drafted for you"
   text: "Cleo finds open times in Google Calendar or Calendly and drafts a friendly follow-up with new slots. It goes out from your own inbox."
   points:
     - "New times pulled from your calendar"
     - "Sent from your Gmail or Outlook"
-    - "Never books over another meeting"
+    - "Prevents double-booking"
     - "One price for the whole team"
   cta: "Start your free trial"
-promo: "Most no-shows never get a second email because nobody has time to write it. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) drafts the follow-up with real open times from your calendar."
+promo: "Many no-shows never get a second email because nobody has time to write it. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/), the AI scheduling employee, drafts the follow-up with open times from your calendar."
 templates:
   same_day:
     - title: "Kind check-in, same day"
@@ -508,32 +508,32 @@ templates:
         [Business]
 faqs:
   - q: "How soon should I follow up after a no-show?"
-    a: "Send the first email the same day, within an hour or two of the missed time. Follow up again a day later and a week later. After two or three emails, send a last check-in and stop."
+    a: "Send the first no-show email the same day, within an hour or two of the missed time. Follow up again a day later and a week later. After two or three emails, send a last check-in and stop."
   - q: "What should a no-show follow-up email say?"
-    a: "Keep it kind and short. Say you missed them, skip any blame, and give a booking link or two new times. If a fee applies, mention it once in plain words."
+    a: "A no-show follow-up email should say you missed the client, avoid any blame, and give a booking link or two new times. Keep it short and polite. If a fee applies, mention it once in plain words."
   - q: "Should I charge a no-show fee?"
-    a: "Many businesses do, as long as the policy was shared at booking and in the reminder. Lots of owners waive the first one and charge for repeats. A deposit for future bookings is another option."
+    a: "Yes, you can charge a no-show fee as long as you shared the policy at booking and in the reminder. Many businesses do this. Some waive the first fee and charge for repeat no-shows. You can also ask for a deposit on future bookings."
   - q: "How do I reduce no-shows in the first place?"
-    a: "Send a reminder email a few days before and the day before, with an easy way to reschedule. Clients who can move a visit with one click are less likely to skip it."
+    a: "To reduce no-shows, send a reminder email a few days before and the day before, with an easy way to reschedule. Clients who can move a visit with one click are less likely to miss it."
   - q: "Can AI send no-show follow-up emails for me?"
-    a: "Yes. Morning Telos's Cleo finds open times in Google Calendar or Calendly and drafts the follow-up email with new slots. It goes out from your Gmail or Outlook."
+    a: "Yes, AI can send no-show follow-up emails for you. In Morning Telos, Cleo finds open times in Google Calendar or Calendly and drafts the follow-up email with new times. It goes out from your Gmail or Outlook."
 ---
-> **Short answer:** A good no-show follow-up email is kind, goes out the same day and makes rebooking easy. For example: "Hi [Name], we had you booked for [Time] today and didn't see you. I hope everything's okay. Here are two new times: [Day] at [Time] or [Day] at [Time]."
+> **Short answer:** A good no-show follow-up email is polite, goes out the same day, and makes rebooking easy. For example: "Hi [Name], we had you booked for [Time] today and didn't see you. I hope everything's okay. Here are two new times: [Day] at [Time] or [Day] at [Time]."
 
-A no-show costs you twice. You lose the slot, and you often lose the client too, because many people feel awkward after missing a visit and never book again. A quick, friendly email gives them an easy way back.
+A no-show follow-up email asks a client who missed an appointment to choose a new time. Without one, you can lose the client as well as the appointment, because many people feel awkward after a missed visit and never book again.
 
-This guide is for clinics, salons, home service companies, consultants, trainers and anyone else who runs on a calendar. The templates help you follow up without sounding annoyed, and they keep your policy clear when you need to.
+These templates are for clinics, salons, home service companies, consultants, trainers, and other businesses that work by appointment. They help you follow up politely and state your policy clearly when you need to.
 
-Inside are 42 no-show follow-up email templates in 9 groups. They cover same-day check-ins, later follow-ups, first-time and repeat no-shows, fees, missed calls and video meetings, in-home visits, replies when the client explains, and a set by industry.
+You'll find 42 no-show follow-up email templates in 9 groups. They cover same-day check-ins, later follow-ups, first-time and repeat no-shows, fees, missed calls and video meetings, in-home visits, replies when the client explains, and a set by industry. There's also a schedule for when to send each one.
 
 ## What Makes a Good No-Show Follow-Up Email?
 
-- **Same-day timing:** send the first note within an hour or two. The longer you wait, the less likely they rebook.
-- **No blame:** assume something came up. Many no-shows are forgotten visits, and a friendly tone makes it easy to come back.
-- **A way to rebook in the email:** give a booking link or two real times so they can answer in one reply.
-- **Policy only when it applies:** mention a fee once and plainly. Skip it for a first miss if you can.
-- **A clear stopping point:** two or three emails, then a last check-in. More than that starts to feel like chasing.
-- **The right channel:** send it from the same inbox your booking emails come from, so it looks familiar.
+- **Same-day timing:** Send the first email within an hour or two. The longer you wait, the less likely the client is to rebook.
+- **No blame:** Assume something came up. Many no-shows are forgotten visits, and a friendly tone makes it easier for the client to come back.
+- **An easy way to rebook:** Give a booking link or two specific times, so the client can answer in one reply.
+- **Policy only when it applies:** Mention a fee once and clearly. Skip it for a first missed visit if you can.
+- **A clear stopping point:** Send two or three emails, then a last check-in. More than that can feel like pressure.
+- **The right channel:** Send it from the same inbox as your booking emails, so the client recognizes it.
 
 ## 42 No-Show Follow-Up Email Templates
 
@@ -541,25 +541,25 @@ Replace anything in [brackets]. [Price] stands for your fee or deposit amount.
 
 ### Same Day: Right After the Missed Visit
 
-Send one of these within a couple of hours. Keep it light, since you don't know what happened yet.
+Send one of these within a couple of hours. Keep it friendly, since you don't know what happened yet.
 
 [[TPL same_day]]
 
 ### Next Day and One Week Later
 
-If the first email gets no answer, space out the next ones. Each note should be shorter than the last.
+If the first email gets no answer, wait before you send the next ones. Make each email shorter than the last.
 
 [[TPL later]]
 
 ### First-Time No-Shows
 
-A first miss is usually an honest mistake. These keep the door wide open and explain your policy gently.
+A first missed visit is usually a mistake. These emails invite the client to rebook and explain your policy politely.
 
 [[TPL first_time]]
 
 ### Repeat No-Shows
 
-When the same client keeps missing visits, it's time to change how you book them. These say so kindly and clearly.
+When the same client keeps missing visits, change how you book them. These emails explain the new terms clearly and politely.
 
 [[TPL repeat]]
 
@@ -567,25 +567,25 @@ When the same client keeps missing visits, it's time to change how you book them
 
 ### No-Show Fees and Trip Charges
 
-Only charge a fee your client saw when they booked. Point to where they saw it, and leave room for a good reason. For late cancellations, as opposed to no-shows, these [appointment cancellation email templates](/blog/appointment-cancellation-email-templates/) cover fees, credits and policy notes.
+Only charge a fee your client saw when they booked. Tell them where they saw it, and make exceptions for a good reason. For late cancellations instead of no-shows, these [appointment cancellation email templates](/blog/appointment-cancellation-email-templates/) cover fees, credits, and policy notes.
 
 [[TPL fees]]
 
-### Missed Calls, Video Meetings and Consults
+### Missed Calls, Video Meetings, and Consults
 
-Online meetings get missed for all kinds of reasons, from a broken link to a busy day. Send a fresh link with the new time.
+People miss online meetings for many reasons, such as a broken link or a busy day. Send a new link with the new time.
 
 [[TPL calls]]
 
 ### Missed Estimates and In-Home Visits
 
-For home service businesses, a no-show means a wasted drive. Ask for access details so the next visit works.
+For home service businesses, a no-show means wasted driving time. Ask for access details so the next visit goes as planned.
 
 [[TPL home_visit]]
 
 ### When They Reply With a Reason
 
-Most clients who reply have a fair reason. A warm answer here is often what decides whether they come back.
+Most clients who reply have a fair reason. A polite answer makes them more likely to come back.
 
 [[TPL replies]]
 
@@ -593,42 +593,42 @@ Most clients who reply have a fair reason. A warm answer here is often what deci
 
 [[TPL industry]]
 
-## Who Drafts These Emails in Morning Telos
+## How Morning Telos Handles No-Show Follow-Ups
 
-In Morning Telos, scheduling belongs to [Cleo](/ai-employees/ai-scheduling-assistant/), the forms and scheduling teammate. When a visit is missed, she finds open times in Google Calendar or Calendly and drafts the follow-up with new slots. She never books over another meeting, and the email goes out from your own Gmail or Outlook.
+[Cleo](/ai-employees/ai-scheduling-assistant/), the AI employee for forms and scheduling, drafts no-show follow-ups in Morning Telos. When a client misses a visit, she finds open times in Google Calendar or Calendly and drafts the email with those times. She doesn't double-book, and the email goes out from your own Gmail or Outlook.
 
-When the client writes back with a reason or a question about a fee, [Irene](/ai-employees/ai-customer-support/), the AI customer support teammate, drafts the reply from your own policies. Fee disputes and upset clients come to you. Both work by email and calendar, so they don't call or text clients.
+When the client replies with a reason or a question about a fee, [Irene](/ai-employees/ai-customer-support/), the AI customer support employee, drafts the answer from your own policies. Fee disputes and upset clients come to you. Both work by email and calendar, so they don't call or text clients.
 
 ![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
 
 [[MANUAL]]
 
-## When to Send No-Show Follow-Ups
+## When to Send No-Show Follow-Up Emails
 
 | When | Email to send | Goal |
 |---|---|---|
 | 1 to 2 hours after the missed time | Same-day check-in | Find out if they're okay and offer a new time |
 | Next day | Next-day follow-up | Share the next open times |
 | 1 week later | One-week check-in | Ask if they still need the service |
-| 2 to 3 weeks later | Last check-in | Leave the door open, then stop |
+| 2 to 3 weeks later | Last check-in | Offer to rebook at any time, then stop |
 | After a second or third no-show | Repeat no-show email | Change how you book them |
 | When they reply | The matching reply | Thank them and rebook |
 
-The best follow-up is the one you never have to send. Clear reminders a few days before and the day before catch most forgotten visits. These [appointment reminder email templates](/blog/appointment-reminder-email-templates/) are a good place to start. If you book through Cal.com and want a booking tool with more follow-up help, see these [Cal.com alternatives](/blog/cal-com-alternatives/).
+Reminders prevent many no-shows, so send one a few days before and one the day before. These [appointment reminder email templates](/blog/appointment-reminder-email-templates/) are a good place to start. If you book through Cal.com and want a booking tool with more follow-up help, see these [Cal.com alternatives](/blog/cal-com-alternatives/).
 
-Voicemail can turn a small change of plans into a no-show. Salons and home service companies can have an AI agent answer calls around the clock with [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=no-show-follow-up-email-templates), from the team behind Morning Telos, so a client who rings at 9 p.m. to change plans can still book a new time.
+Missed phone calls can also lead to no-shows, because clients who reach voicemail may not call back to change a time. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=no-show-follow-up-email-templates), from the team behind Morning Telos, is an AI phone agent for salons and home service companies. It answers calls around the clock, so clients can book a new time outside business hours.
 
-## Mistakes to Avoid
+## No-Show Follow-Up Mistakes to Avoid
 
-- **Sounding annoyed.** Even if you're frustrated, a cold email makes it less likely they'll come back.
-- **Waiting days to follow up.** By then the client has moved on, and the awkward feeling has grown.
-- **Charging a fee you never mentioned.** It turns a missed visit into a fight and often a bad review.
+- **Sounding annoyed.** A cold email makes the client less likely to come back.
+- **Waiting days to follow up.** The longer you wait, the harder it is for the client to rebook.
+- **Charging a fee you never mentioned.** It can lead to a dispute and often a bad review.
 - **Sending five emails in a week.** Space them out and stop after a last check-in.
-- **Leaving out the booking link.** "Let us know when you're free" puts the work back on the client.
-- **Forgetting to update the calendar.** Mark the visit as a no-show so you can spot repeat patterns later.
+- **Leaving out the booking link.** "Let us know when you're free" makes the client do more work.
+- **Forgetting to update the calendar.** Mark the visit as a no-show so you can see repeat patterns later.
 
 [[OFFER]]
 
-## Turn Missed Visits Into Booked Ones
+## Start Rebooking Missed Appointments
 
-A kind email on the same day gives a missed client an easy way back. If you'd like each one drafted with open times from your own calendar, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=no-show-follow-up-email-templates). Running a trade business? See how it works for [home services](/solutions/home-services/).
+A polite email on the same day gives clients an easy way to rebook. To have each one drafted with open times from your own calendar, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=no-show-follow-up-email-templates). If you run a trade business, see how it works for [home services](/solutions/home-services/).

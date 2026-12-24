@@ -1,27 +1,27 @@
 ---
 title: "30+ Partnership Email Templates (Copy & Paste)"
-description: "Copy-and-paste partnership email templates for referral deals, joint events, shops, nonprofits and creators, plus how to agree on terms and part kindly."
+description: "Copy-and-paste partnership email templates for referral deals, joint events, resellers, nonprofits, and creators, plus how to agree on terms and follow up."
 category: templates
 date: 2027-03-27
 image: /img/blog/partnership-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cleo]
 manual:
-  title: "Good partner ideas, no time to write?"
-  text: "Most partnerships stall at \"I should email them.\" Give Midas the name and the idea, and he'll have a first draft waiting for you after lunch."
+  title: "Get Partnership Emails Written for You"
+  text: "Give Midas the partner's name and your idea, and he drafts the first email for you."
   link_text: "See how Midas opens doors"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Partner outreach that keeps moving"
-  text: "Midas drafts the first email, the follow-up and the monthly check-in for each partner. Cleo finds a time for you both to talk."
+  title: "AI Help with Partner Outreach"
+  text: "Midas drafts the first email, the follow-up, and the monthly check-in for each partner. Cleo finds a time for you both to talk."
   points:
-    - "First emails written around your idea"
-    - "Follow-ups so good leads don't fade"
+    - "First emails based on your idea"
+    - "Follow-ups when partners don't reply"
     - "Partners and referrals in one contact list"
     - "Try it free for 14 days, no card"
   cta: "Start your free trial"
-promo: "Partnerships often fade because nobody sends the second email. [Midas](/ai-employees/ai-sales-rep/) in Morning Telos drafts it for you a few days later, and you decide whether it goes."
+promo: "Many partnership emails need a second message to get a reply. [Midas](/ai-employees/ai-sales-rep/) in Morning Telos drafts that follow-up for you a few days later."
 templates:
   first:
     - title: "The standard first email"
@@ -499,48 +499,48 @@ templates:
         [Business]
 faqs:
   - q: "How do you write a partnership email?"
-    a: "Say who you are and why you picked them, then describe one idea in a sentence or two. Spell out what they'd get before what you'd get. Finish with a small next step, such as coffee or a 20-minute call, and keep the terms for when you meet."
+    a: "To write a partnership email, say who you are and why you picked them, then describe one idea in a sentence or two. Explain what they'd get before what you'd get. Finish with a small next step, such as a short meeting or a 20-minute call, and leave the detailed terms for that meeting."
   - q: "What's a good subject line for a partnership email?"
-    a: "Put both business names or the idea in it, like \"An idea for Rosa's Bakery and Elm Street Coffee.\" It shows the email is personal. The word \"partnership\" alone can sound like a sales pitch, so pair it with something specific."
+    a: "A good subject line includes both business names or the idea, like \"An idea for Rosa's Bakery and Elm Street Coffee.\" It shows the email is personal. The word \"partnership\" alone can sound like a sales pitch, so pair it with something specific."
   - q: "How do you ask another business to refer customers to you?"
-    a: "It's easiest when you've already sent them someone. Tell them who makes a good customer for you, promise to look after the people they send, and offer to do the same for them. If you'd like to pay a fee, check that your industry allows it first."
+    a: "Asking for referrals is easiest when you've already sent them a customer. Tell them who makes a good customer for you, promise to look after the people they send, and offer to do the same for them. If you'd like to pay a fee, check that your industry allows it first."
   - q: "Do I need a contract for a small partnership?"
-    a: "A friendly email that lists what each of you will do is often enough for trading referrals. Once money, customer data or a shared brand is involved, a short signed agreement protects you both. A lawyer can usually check a page or two without much cost."
+    a: "You often don't need a contract just to trade referrals. An email that lists what each of you will do is often enough. Once money, customer data, or a shared brand is involved, a short signed agreement protects you both. A lawyer can usually check a page or two without much cost."
   - q: "How long should I wait before following up on a partnership email?"
-    a: "Give it about a week, since there's rarely a deadline on their side. One or two follow-ups is plenty. If you still hear nothing, stop by in person or wait a season, then come back with a new idea instead of the old one."
+    a: "Wait about a week, since there's rarely a deadline on their side. Send one or two follow-ups at most. If you still don't hear back, stop by in person or wait a few months, then suggest a new idea instead of repeating the old one."
 ---
 
-> **Short answer:** A good partnership email shows why you picked them, describes one simple idea and says what they'd get out of it before it mentions you. For example: "Hi [Name], a lot of our customers ask where to find a good [their trade], and I'd like to send them to you. Could we meet for 20 minutes on [Day]? I'll bring a one-page outline of how it could work."
+> **Short answer:** A good partnership email shows why you picked them, describes one simple idea, and says what they'd get out of it before it mentions you. For example: "Hi [Name], a lot of our customers ask where to find a good [their trade], and I'd like to send them to you. Could we meet for 20 minutes on [Day]? I'll bring a one-page outline of how it could work."
 
-The wedding florist who knows a good baker, the vet who recommends a dog trainer, the plumber and the kitchen fitter who share a phone number: a lot of small businesses grow this way. It usually starts with one of them being brave enough to write.
+A partnership email introduces your business to another one and proposes a specific way to work together, such as trading referrals or running a joint event. The difficult part is explaining the idea clearly and showing what the other business gains.
 
-If that's going to be you, here are 33 partnership email templates to make the writing easier. The early ones help you start a conversation. After those come referral deals, joint events, shops and resellers, community groups and creators. The last two groups cover what people often forget, which is agreeing on terms, checking in and ending things on good terms.
+This guide has 33 partnership email templates for small businesses. They cover first emails, referral deals, joint events, shops and resellers, community groups, and creators. The last two groups help you agree on terms, check in, and end a partnership professionally. You'll also find advice on referral payment rules and a six-month schedule.
 
-## Work Out the Trade Before You Write
+## Decide What Each Partner Gets Before You Write
 
-A partner's first thought will be, "What would I have to do?" The second is, "What's in it for me?" If you can answer both on a sticky note, the email will nearly write itself.
+A potential partner wants to know what they'd have to do and what they'd get in return. Work out both answers first, and the email will be much easier to write.
 
 | Kind of partner | What you might bring | What you might get |
 |---|---|---|
-| A trade next to yours | The jobs you turn away | Theirs |
-| A shop or cafe | Stock on trial, a display, foot traffic | Shelf space and new customers |
-| A nonprofit or school | Money, time or a paid placement | Goodwill and people who know your name |
-| A local creator | Payment, or something worth filming | An honest look at your business |
-| A bigger company | Local hands and happy customers | A steady stream of leads |
-| An office nearby | A perk for the staff | Regulars at lunchtime |
+| A related trade | The jobs you turn away | The jobs they turn away |
+| A shop or cafe | Stock on trial, a display, or foot traffic | Shelf space and new customers |
+| A nonprofit or school | Money, time, or a paid placement | Goodwill and local recognition |
+| A local creator | Payment, or something worth filming | An honest review of your business |
+| A bigger company | Local staff and satisfied customers | A steady stream of leads |
+| A nearby office | A perk for the staff | Regular lunchtime customers |
 
-If the first column feels thin when you fill it in, that's worth knowing before you hit Send. You could start smaller, or do them a favor first and ask later.
+If you don't have much to offer yet, start with a smaller request, or help them first and ask later.
 
 ## What Makes a Good Partnership Email?
 
-- **It proves you chose them.** Mention the job they did for a customer of yours, or the talk they gave. Business owners get plenty of "Dear partner" emails, so a real detail stands out.
-- **It has one idea in it.** You may have six. Pick the easiest to try, because a small yes is how most of the bigger ones begin.
-- **The work is fairly split, or tilted your way.** Since you're the one asking, it's gracious to offer to do the setup.
-- **It's easy to picture.** "Two workshops in May for 20 people at your place" gives them something to say yes or no to. "Exploring synergies" doesn't.
+- **It explains why you chose them.** Mention the job they did for a customer of yours, or the talk they gave. Business owners get plenty of "Dear partner" emails, so a specific detail stands out.
+- **It has one idea in it.** If you have several ideas, pick the easiest to try. A small first project often leads to a bigger one.
+- **The work is fairly split, or you do more of it.** Since you're the one asking, offer to do the setup.
+- **It's specific.** "Two workshops in May for 20 people at your place" gives them something to say yes or no to. "Exploring synergies" doesn't.
 
 ## 33 Partnership Email Templates
 
-The brackets are yours to fill. Please check that every number in the email is true, because partners tend to find out.
+Replace the text in brackets with your own details. Check that every number in the email is accurate, because partners may verify it.
 
 ### First Emails to a Possible Partner
 
@@ -550,23 +550,23 @@ The brackets are yours to fill. Please check that every number in the email is t
 
 [[TPL referral]]
 
-### Events, Bundles and Joint Offers
+### Events, Bundles, and Joint Offers
 
-A shared project with an end date is a good way to learn how someone works before you promise more.
+A shared project with an end date lets you see how a partner works before you commit to more.
 
 [[TPL together]]
 
-For the online class or the giveaway, you'll need a sign-up form, a few emails and some posts. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=partnership-email-templates), from the team behind Morning Telos, plans that kind of campaign from one goal and drafts all the pieces for you to review. It's helpful when two busy owners have each assumed the other was making the form.
+For an online class or a giveaway, you'll need a sign-up form, a few emails, and some posts. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=partnership-email-templates), from the team behind Morning Telos, plans that kind of campaign from one goal and drafts all the pieces for you to review.
 
 ![Claritia homepage](/img/blog/shots/claritia.webp)
 
-### Shops, Resellers and Suppliers
+### Shops, Resellers, and Suppliers
 
 [[TPL selling]]
 
 [[PROMO]]
 
-### Nonprofits, Schools and Community Groups
+### Nonprofits, Schools, and Community Groups
 
 [[TPL community]]
 
@@ -574,61 +574,61 @@ For the online class or the giveaway, you'll need a sign-up form, a few emails a
 
 [[TPL creators]]
 
-### Terms, Yes and No
+### Agreeing on Terms, Accepting, and Declining
 
 [[TPL terms]]
 
-### Following Up, Checking In and Ending Well
+### Following Up, Checking In, and Ending a Partnership
 
 [[TPL later]]
 
-## Check the Rules Before You Pay for Referrals
+## Rules for Paying Referral Fees
 
-In many trades, a thank-you payment for a referral is perfectly normal. A few fields have strict limits in the US, and it's easy to cross a line without meaning to.
+Paying for referrals is normal in many trades, but a few fields have strict limits in the US. Check the rules for your industry before you offer a fee.
 
 - **Home buying:** [federal law](https://www.law.cornell.edu/uscode/text/12/2607) bans giving or taking anything of value for referring settlement services, such as title or mortgage work, on most home loans. There are exceptions, including referral arrangements between real estate agents and brokers.
 - **Health care:** paying for patient referrals is [a crime under federal programs](https://oig.hhs.gov/compliance/physician-education/fraud-abuse-laws/) such as Medicare and Medicaid, and states may have rules of their own.
 - **Reviews and posts:** when someone is paid or given something free to recommend you, [they need to say so clearly](https://www.law.cornell.edu/cfr/text/16/255.5). That's why the creator templates ask for a label.
 
-Law, insurance and finance have their own rules as well. If you're in one of these fields, a short call with a lawyer or your licensing board is time well spent. Trading names with no money involved is often simpler, though it's still wise to ask.
+Law, insurance, and finance have their own rules as well. If you're in one of these fields, ask a lawyer or your licensing board first. Trading names with no money involved is often simpler, though it's still wise to ask.
 
-## Keeping a Partnership Alive With Morning Telos
+## Managing Partnerships with Morning Telos
 
-The first email gets all the attention, but it's the fourth one that keeps a partner. That's the note in month three saying, "You sent us five people, thank you, and here's how they're doing."
+Regular check-ins after the first agreement help a partnership last. For example, in month three you could write, "You sent us five people, thank you, and here's how they're doing."
 
-Midas can take that on. He drafts the outreach, the thank-yous and the check-ins, and he keeps partners in the same contact list as your customers, so you can see who sent whom. You could ask, "Which partners haven't we written to since spring?" and work down the list together.
+[Morning Telos](/) can help you keep up with those emails. Midas, its AI sales rep, drafts the outreach, thank-you notes, and check-ins. He keeps partners in the same contact list as your customers, so you can see who sent whom. You can ask, "Which partners haven't we written to since spring?" and work through the list together.
 
 ![Morning Telos Contacts page with a history for each person and what happens next (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-You'll read each email first. With partners that matters even more, since you may have seen them at the school gate that morning and have something better to say.
+You can edit each draft before it's sent. That's useful with partners you know well, because you can add personal details.
 
 ![Morning Telos Approvals page showing a Midas draft that's waiting for a yes (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[MANUAL]]
 
-## What the First Six Months Can Look Like
+## Partnership Email Schedule for the First Six Months
 
 | When | What to send or do |
 |---|---|
 | Week 1 | First email with one idea |
 | Week 2 | A short follow-up if there's no answer |
-| Within a day of meeting | What you agreed, in writing |
+| Within a day of meeting | A written summary of what you agreed |
 | Weeks 3 to 6 | One small project, or the first few referrals |
-| After every referral | A thank-you, the same day if you can |
+| After every referral | A thank-you, on the same day if possible |
 | Month 3 | A check-in with real numbers |
-| Month 6 | Decide together: grow it, change it or stop |
+| Month 6 | A joint decision to grow it, change it, or stop |
 
-## Where Partnerships Tend to Go Wrong
+## Common Partnership Problems
 
-- **It's lopsided and nobody says so.** One side sends ten customers and gets one back. A quick look at the numbers every few months keeps small grudges from growing.
-- **Nobody owns the next step.** "We should do something together!" is a lovely thing to say and a hard thing to act on. End each call with a name and a date.
-- **Customer details get passed around.** Always ask people before you share their number. It takes one sentence, and it's their trust on the line.
-- **You promise for someone else.** Saying "They'll fit you in this week" can put your partner in a spot. Tell customers when they'll get a call, and leave the rest to your partner.
+- **One side gives more than the other.** One business sends ten customers and gets one back. Review the numbers together every few months so you can fix an imbalance early.
+- **Nobody owns the next step.** Ideas stall when no one is responsible for them. End each call with a name and a date.
+- **Customer details get shared without permission.** Always ask people before you share their number.
+- **You make promises for your partner.** Saying "They'll fit you in this week" can cause problems for your partner. Tell customers when they'll get a call, and let your partner confirm the rest.
 
 [[OFFER]]
 
-## Write to the Business You Already Recommend
+## Start with a Business You Already Recommend
 
-You probably have a name you give out all the time, for a good electrician or the only bakery that does eggless cakes. Write to them today and tell them. The template called "You've already been sending people their way" was made for exactly that, and it's about the nicest business email anyone can get.
+The easiest first partner is a business you already recommend, such as a good electrician or bakery. Use the template called "You've already been sending people their way" to tell them and suggest a next step.
 
-When you have a few partners and want help staying in touch, [Morning Telos is free for your first 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=partnership-email-templates), and you don't need a card to begin. Agents and brokers, who live on introductions, can see how the team helps on our [real estate page](/solutions/real-estate/). Here's to good neighbors.
+When you have a few partners and need help staying in touch, [Morning Telos is free for your first 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=partnership-email-templates), and you don't need a card to begin. Agents and brokers, who often depend on introductions, can see how the team helps on the [real estate page](/solutions/real-estate/).

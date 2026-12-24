@@ -1,27 +1,27 @@
 ---
 title: "50+ Referral Request Email Templates (Copy & Paste)"
-description: "Referral request email templates for happy customers, past clients, partners and B2B contacts, plus reward offers, notes to forward and thank-yous for trades."
+description: "Referral request email templates for happy customers, past clients, partners, and B2B contacts, plus reward offers, notes to forward, and trade versions."
 category: templates
 date: 2027-03-24
 image: /img/blog/referral-request-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, midas]
 manual:
-  title: "Always forgetting to ask?"
-  text: "The best moment to ask for a referral lasts about a day, and you're usually on the next job by then. Tell Cyrus who was thrilled this week, and he'll have the request drafted before the feeling fades."
+  title: "Send referral requests on time"
+  text: "The best time to ask for a referral is right after a job goes well, when you're often busy with the next one. Tell Cyrus which customers were happy this week, and he drafts the request for you."
   link_text: "See how Cyrus can help"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Referral requests that sound like you"
-  text: "Cyrus drafts the ask, and Midas drafts the reply when a referred friend writes in."
+  title: "Referral requests in your own voice"
+  text: "Cyrus drafts the referral request, and Midas drafts the reply when a referred friend emails you."
   points:
     - "Requests tied to the job you just finished"
-    - "Quick replies to referred leads"
-    - "Thank-you notes to the person who sent them"
+    - "Fast replies to referred leads"
+    - "Thank-you notes to the customers who referred them"
     - "14 days to try it, no card"
   cta: "Start your free trial"
-promo: "Morning Telos can take the awkward part off your plate. [Cyrus](/ai-employees/ai-email-marketing/) writes the referral request in your voice from a line or two about the customer, and you read it before they do."
+promo: "Morning Telos can write your referral requests for you. Give [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, a line or two about the customer, and he drafts the email in your voice."
 templates:
   simple:
     - title: "The plain ask"
@@ -588,47 +588,47 @@ templates:
         [Phone]
 faqs:
   - q: "How do you politely ask for a referral?"
-    a: "Mention the work you did together, describe the kind of person you can help and make it easy to say no. \"Does anyone on your street have an older furnace? If not, no problem at all\" is friendly and specific, and it doesn't put the customer on the spot."
+    a: "Mention the work you did together, describe the kind of person you can help, and make it easy to say no. For example, \"Does anyone on your street have an older furnace? If not, no problem at all\" is friendly and specific, and it doesn't pressure the customer."
   - q: "When is the best time to ask for a referral?"
-    a: "Ask soon after something has gone well, such as a finished job, a kind message, a goal reached or a renewal. The good feeling is fresh then. If you missed that moment, an anniversary of the work gives you a natural second chance."
+    a: "Ask soon after something has gone well, such as a finished job, a kind message, a goal reached, or a renewal. Customers are most willing to recommend you then. If you missed that moment, an anniversary of the work gives you a natural second chance."
   - q: "Should I pay customers for referrals?"
-    a: "Many local businesses give a credit or a small gift, and it can help. Some fields have strict limits, though, including mortgages, law, insurance and healthcare. Check the rules for your profession first, and ask people who get a reward to mention it when they recommend you."
+    a: "Many local businesses give a credit or a small gift, and it can help. Some fields have strict limits, though, including mortgages, law, insurance, and healthcare. Check the rules for your profession first, and ask people who get a reward to mention it when they recommend you."
   - q: "What's the difference between a referral and a review?"
-    a: "A review is public and speaks to strangers. A referral is private and goes to one person the customer already knows. The rules differ as well, because rewarding referrals is common in many trades, while Google doesn't allow incentives for reviews."
+    a: "A review is public and anyone can read it. A referral is private and goes to one person the customer already knows. The rules differ as well, because rewarding referrals is common in many trades, while Google doesn't allow incentives for reviews."
   - q: "How many times can I ask the same customer?"
-    a: "Once per job or milestone, with one gentle reminder, is about right. After somebody has sent you a friend, let thanks be the only thing they hear from you for a while. People who feel appreciated often do it again without being asked."
+    a: "Ask once per job or milestone, with one polite reminder. After a customer has referred a friend, send only a thank-you for a while. People who feel appreciated often refer someone again without being asked."
 ---
 > **Short answer:** The best referral request emails go out soon after good work and describe the exact person you can help. They also make it easy to say no. For example: "Hi Beth, I'm so glad you like the deck. We're back on Maple Street next week. Is there a neighbor who's mentioned wanting one? If not, no worries at all."
 
-Asking for referrals feels a little like asking to be liked. That's probably why so many good businesses never do it, even though their customers would happily help.
+A referral request email asks a satisfied customer to recommend your business to someone they know. Many businesses never send one because asking feels uncomfortable, even though their customers would often be glad to help.
 
-Look at it from the other side for a moment. When a friend asks you for a decent electrician and you have a name to give them, you feel useful. A referral request is a way of handing people that name before they need it.
+This guide includes 52 templates for service businesses, trades, agencies, and other companies that rely on recommendations. They cover direct requests, good times to ask, rewards, business introductions, and messages your customers can forward.
 
-These 52 templates cover the ask itself, the moments that suit it, rewards, business introductions and messages your customers can forward. There are eight trade versions as well, and a group for what comes afterward, which is where a lot of good referrals get dropped.
+You'll also find eight trade versions and a group for follow-ups and thank-yous. After the templates, the guide explains the rules on rewards, how to choose who to ask, and how to reply to a referred lead.
 
 ## What Makes a Good Referral Request Email?
 
-- **It describes one person.** "Do you know anyone who needs an accountant?" makes people think of everybody, and so of nobody. "Do you know someone who does their own books and hates it?" brings up a face.
-- **It arrives at a good moment.** People recommend you most easily when they've just been pleased by something.
-- **It asks for something small.** Passing on a number is easy. Writing an introduction from scratch is homework, so write it for them.
-- **It protects the relationship.** Let them know you'll be careful with their friend, because that's what they're worried about.
-- **It leaves room for a no.** A line like "if nobody comes to mind, that's fine" keeps the next conversation comfortable.
+- **It describes one person.** "Do you know anyone who needs an accountant?" is too broad to bring anyone to mind. "Do you know someone who does their own books and hates it?" is specific enough to answer.
+- **It arrives at a good time.** People are most likely to recommend you right after a good experience.
+- **It asks for something small.** Passing on a phone number is easy. Writing an introduction takes effort, so write it for them.
+- **It protects the relationship.** Tell customers you'll treat their friend well, because that's often their main concern.
+- **It makes it easy to say no.** A line like "if nobody comes to mind, that's fine" keeps the next conversation comfortable.
 
 ## 52 Referral Request Email Templates
 
-If you're nervous about asking, start with the second group. Those come after something nice has happened, so the asking feels natural.
+If you're nervous about asking, start with the second group. Those emails follow a good result, so the request feels natural.
 
 ### Simple asks
 
 [[TPL simple]]
 
-### Right after a good moment
+### Right after a good result
 
 [[TPL moment]]
 
 ### Asking for one kind of person
 
-The narrower you make these, the better they work. You can always send a different one next time.
+Specific requests work better than general ones. You can describe a different kind of customer next time.
 
 [[TPL exact]]
 
@@ -654,7 +654,7 @@ The narrower you make these, the better they work. You can always send a differe
 
 [[TPL trades]]
 
-### Follow-ups, thank-yous and the friend's first email
+### Follow-ups, thank-yous, and the friend's first email
 
 [[TPL follow]]
 
@@ -662,52 +662,52 @@ The narrower you make these, the better they work. You can always send a differe
 
 [[MANUAL]]
 
-## Before You Offer a Reward
+## Referral Reward Rules to Check First
 
-For a cleaner, a gym or a landscaper, a credit or a gift is usually fine. In other lines of work, it can get you into trouble, so it's worth a quick look before you print the cards.
+A credit or a gift is usually fine for a cleaner, a gym, or a landscaper. Other professions have legal limits, so check the rules before you announce a reward.
 
 - **Mortgages and home closings:** US law says nobody may give or accept [a fee or "thing of value"](https://www.law.cornell.edu/uscode/text/12/2607) for sending settlement business on a federally related home loan. There are exceptions, including for agents splitting commissions with each other.
-- **Law, insurance and healthcare:** Each has its own rules, and many of them are set by the state. Ask your licensing board or a lawyer before you offer anything, even a gift card.
+- **Law, insurance, and healthcare:** Each has its own rules, and many of them are set by the state. Ask your licensing board or a lawyer before you offer anything, even a gift card.
 - **Everyone else:** If a customer gets something for recommending you, that should be clear to the person hearing it. Federal guidance calls this a [material connection](https://www.law.cornell.edu/cfr/text/16/255.5), and a line such as "we both get $25 if you book" covers it.
 
-If any of that makes you uneasy, skip the reward. Plenty of people prefer a handwritten card, and nobody needs a lawyer for one.
+If you're unsure about the rules, skip the reward. Many customers appreciate a handwritten thank-you card just as much.
 
-## Choosing Who to Ask First
+## How to Choose Who to Ask for a Referral
 
-You don't have to email everyone. Go through your last 30 customers and give each a tick for any of these:
+You don't have to email everyone. Go through your last 30 customers and check which of these apply to each one:
 
-- They thanked you without being prompted.
+- They thanked you without being asked.
 - They've bought from you more than once.
-- They seem to know everybody, or run something locally.
-- They came to you through a friend, so they already know how it works.
-- They paid without a fuss.
+- They know many people locally, or run a local group or business.
+- They came to you through a referral, so they already know how it works.
+- They paid on time without problems.
 
-Anyone with three ticks or more is a good person to start with. You'll probably end up with five or six names, which is a pleasant half hour of writing.
+Start with anyone who meets three or more. You'll probably have five or six names, which takes about half an hour of writing.
 
-## Making It Easy to Pass You On
+## How to Make Referrals Easier for Customers
 
-A customer who'd like to help can still forget by dinnertime. Two things make it more likely to happen.
+Customers who want to help can still forget. Give them a message to forward and a simple way to send you a friend's name.
 
-The first is a message they can forward, and there are five above. The second is a page or form where they can drop in a friend's name. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=referral-request-email-templates), from the team behind Morning Telos, has [10 referral forms](https://tryclaritia.com/templates/category/referral?utm_source=morningtelos&utm_medium=blog&utm_campaign=referral-request-email-templates) to begin with, including a "refer a friend" one, a client introduction and one for real estate. It can email the person who filled it in as soon as they press send, so they know it arrived.
+There are five messages to forward in the templates above. For names, use a page or form. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=referral-request-email-templates), from the team behind Morning Telos, has [10 referral forms](https://tryclaritia.com/templates/category/referral?utm_source=morningtelos&utm_medium=blog&utm_campaign=referral-request-email-templates) to begin with, including a "refer a friend" form, a client introduction, and one for real estate. It can email the person as soon as they submit the form, so they know it arrived.
 
 ![Claritia homepage, for building referral forms and the emails that follow](/img/blog/shots/claritia.webp)
 
-If your form asks for a friend's phone or email, add a tickbox that says the friend is happy to be contacted. It's polite, and it means your first message isn't a surprise.
+If your form asks for a friend's phone or email, add a checkbox that says the friend is happy to be contacted. It's polite, and it means your first message isn't a surprise.
 
-## When the Friend Gets in Touch
+## How to Reply to a Referred Lead
 
-A referred person arrives with some trust already, and it's easy to waste. If they wait three days for an answer, you've let down two people.
+Reply to referred leads quickly, because they already have some trust in you. If they wait three days for an answer, you've disappointed both the lead and the customer who referred them.
 
-Try to reply the same day and mention the person who sent them in your first line. Then write down who referred whom, because in six months you won't remember, and you'll want to say thank you. A column in a spreadsheet does the job.
+Try to reply the same day and mention the person who referred them in your first line. Then record who referred whom, so you can thank the right customer later. A column in a spreadsheet is enough.
 
-In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts a reply when a new lead emails you, and each contact keeps a timeline, so you can see where they came from. Many referred friends will phone instead of writing, and that's a job for you or your front desk, since Morning Telos doesn't answer calls.
+In Morning Telos, [Midas](/ai-employees/ai-sales-rep/) drafts a reply when a new lead emails you, and each contact has a timeline, so you can see where they came from. Many referred friends will call instead of writing. You or your front desk still need to answer those calls, since Morning Telos doesn't answer the phone.
 
-For what to say next, these [lead follow-up emails](/blog/lead-follow-up-email-templates/) pick up from the first reply. If you'd like public praise as well, send one of our [review request templates](/blog/review-request-templates/) a week or two apart from this one, so nobody gets both on the same day.
+For later messages, use these [lead follow-up emails](/blog/lead-follow-up-email-templates/). If you'd also like a public review, send one of these [review request templates](/blog/review-request-templates/) a week or two apart from the referral request, so nobody gets both on the same day.
 
 [[OFFER]]
 
-## Ask One Person Before Lunch
+## Send Your First Referral Request
 
-Choose the happiest customer you've had this month and send them "The plain ask." The worst likely outcome is a friendly "I'll keep you in mind," and that's worth having too.
+Choose the happiest customer you've had this month and send them "The plain ask." If they don't know anyone right now, they may still remember you later.
 
-If you'd like asking to become part of the week, [open a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=referral-request-email-templates) and tell Cyrus about your last three jobs. Agencies that grow by word of mouth can see how the team works on the [agencies page](/solutions/agencies/). Good luck. We think more people will say yes than you expect.
+To make referral requests a regular part of your week, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=referral-request-email-templates) and tell Cyrus about your last three jobs. Agencies that grow through referrals can see how its AI employees work on the [agencies page](/solutions/agencies/).

@@ -1,27 +1,27 @@
 ---
 title: "45+ Birthday Email Templates (Copy & Paste)"
-description: "Birthday email templates for customers, clients, kids, pets and staff, with gifts, funny wishes, belated notes, customer anniversaries and industry versions."
+description: "Birthday email templates to copy for customers, clients, kids, pets, and staff, including gifts, funny wishes, belated notes, and versions by industry."
 category: templates
 date: 2027-04-09
 image: /img/blog/birthday-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus]
 manual:
-  title: "Finding out about birthdays a day late?"
-  text: "Checking dates every morning is nobody's idea of fun. At the start of each month, give Cyrus the names on your birthday list and he'll draft a note for each one."
+  title: "Birthday emails drafted for you"
+  text: "At the start of each month, give Cyrus the names on your birthday list, and he drafts a note for each person."
   link_text: "See what Cyrus writes"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "A month of birthday notes in one sitting"
-  text: "Hand Cyrus this month's names and a detail about each person. He drafts the wishes, and you read them over a coffee."
+  title: "A month of birthday emails at once"
+  text: "Give Cyrus this month's names and a detail about each person, and he drafts the birthday emails for you."
   points:
     - "A different note for each person"
     - "Sent from your own email address"
     - "Runs on the days you choose"
     - "14 days free, no card"
   cta: "Start your free trial"
-promo: "If you keep a list of birthdays, [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos can turn it into a batch of drafts. Tell him \"Nadia, 12th, loves the lemon cake,\" and he'll write something Nadia would smile at."
+promo: "If you keep a list of birthdays, [Cyrus](/ai-employees/ai-email-marketing/) at Morning Telos can turn it into a batch of drafts. Tell him \"Nadia, 12th, loves the lemon cake,\" and he writes a personal note for her."
 templates:
   plain:
     - title: "Warm and short"
@@ -570,47 +570,47 @@ templates:
         [Your name]
 faqs:
   - q: "What should I write in a birthday email to a customer?"
-    a: "Two or three lines are plenty: happy birthday, one friendly or personal thought, and your name. If you're giving a gift, say what it is, when it ends and how to claim it. Leave news and other offers for a different email, so the wish feels sincere."
+    a: "A birthday email to a customer needs two or three lines: happy birthday, one friendly or personal thought, and your name. If you're giving a gift, say what it is, when it ends, and how to claim it. Leave news and other offers for a different email, so the wish feels sincere."
   - q: "Should a birthday email include a discount?"
-    a: "It doesn't have to. A small gift with no strings, such as a free coffee or a dessert, often feels warmer than a percentage off. If you do offer money off, make it good for the whole month, since people are usually busy on the day."
+    a: "A birthday email doesn't have to include a discount. A small gift with no conditions, such as a free drink or a dessert, often feels more personal than a percentage off. If you do offer money off, make it valid for the whole month, since people are usually busy on the day."
   - q: "When should I send a birthday email?"
-    a: "Send a wish on the morning of the day. If you'd like people to celebrate at your business, write about a week before, because plans get made early. When you've missed the date, a cheerful belated note within a week or so still goes down well."
+    a: "Send a birthday wish on the morning of the day. If you want people to celebrate at your business, write about a week before, because they make plans early. If you've missed the date, a friendly belated note within a week or so still works well."
   - q: "How do I collect customer birthdays?"
-    a: "Ask for the month and day on your sign-up or booking form, make it optional and say what it's for. \"So we can send you a treat\" is reason enough. Skip the year unless you need it, because people are more relaxed about sharing a date than an age."
+    a: "Ask for the month and day on your sign-up or booking form, make it optional, and say what it's for. \"So we can send you a treat\" is enough of a reason. Don't ask for the year unless you need it, because people are more willing to share a date than an age."
   - q: "Do birthday emails count as marketing?"
-    a: "They usually do if they carry an offer, so include an unsubscribe link and your postal address, and leave out anyone who's opted out. A plain wish between two people who know each other is a different thing, though it's wise to respect opt-outs there too."
+    a: "Birthday emails usually count as marketing if they include an offer, so add an unsubscribe link and your postal address, and leave out anyone who has opted out. A plain wish between two people who know each other is different, though it's wise to respect opt-outs there too."
 ---
-> **Short answer:** A good birthday email is two or three warm lines from a real person, with one small gift at most. For example: "Hi Nadia, happy birthday from all of us at the bakery! There's a slice of lemon cake here with your name on it, any day this week. You don't need to buy a thing. Tess."
+> **Short answer:** A good birthday email is two or three friendly lines from a real person, with one small gift at most. For example: "Hi Nadia, happy birthday from all of us at the bakery! There's a slice of lemon cake here with your name on it, any day this week. You don't need to buy a thing. Tess."
 
-Most of the birthday emails people get are from companies they'd forgotten about, offering 10% off something they don't want. That sets the bar pleasantly low.
+Birthday email templates help you send a short, personal wish to customers, clients, and staff without writing each one from the beginning. Many birthday emails are automated discounts, such as 10% off, from companies people barely remember. A short note from a business they know stands out.
 
-A few kind words from the person who cuts your hair or looks after your dog feel different. They cost next to nothing, and they're one of the few emails a business can send that nobody minds getting.
+This page has 47 templates you can copy. They include plain wishes, gifts, jokes, client notes, messages for children and pets, customer anniversaries, late wishes, and versions for eight types of business.
 
-Here are 47 of them to borrow. You'll find plain wishes, presents, jokes, notes for clients, messages for children and pets, customer anniversaries, late ones and versions for eight kinds of places.
+You'll also find advice on collecting birthdays, choosing an affordable gift, and knowing when not to send a birthday email.
 
 ## What Makes a Good Birthday Email?
 
-- **It's mostly about them.** One line on your gift is fine. If the offer takes up more room than the wish, it becomes an ad wearing a party hat.
-- **The gift is easy to use.** Skip minimum spends and long lists of exceptions, because a present with conditions is a bit deflating.
-- **It gives them time.** Few people can come in on the actual day, so let the treat last a few weeks.
+- **It focuses on the person.** One line about your gift is fine. If the offer takes up more space than the wish, the email reads like an ad.
+- **The gift is easy to use.** Don't add a minimum spend or a long list of exceptions.
+- **It gives them time.** Few people can visit on the actual day, so make the offer valid for a few weeks.
 - **It never mentions age.** Even if you know it, leave it out unless they brought it up themselves.
-- **It's okay to be plain.** "Happy birthday, hope it's a good one" from someone they know is enough.
+- **It can be plain.** "Happy birthday, hope it's a good one" from someone they know is enough.
 
 ## 47 Birthday Email Templates
 
-Read each one out loud before you use it. If you'd feel silly saying it to the person, tone it down a little.
+Read each one aloud before you use it. If it doesn't sound like something you'd say to the person, simplify it.
 
 ### Plain birthday wishes
 
 [[TPL plain]]
 
-### With a present
+### With a gift
 
 [[TPL gifts]]
 
 ### Light and funny
 
-These suit people you've joked with before. When you're unsure, a plain wish is always safe.
+These suit people you've joked with before. If you're unsure, use a plain wish.
 
 [[TPL funny]]
 
@@ -620,48 +620,48 @@ These suit people you've joked with before. When you're unsure, a plain wish is 
 
 [[PROMO]]
 
-### Children, pets and family
+### Children, pets, and family
 
-Write to the parent, and keep the child's details to a first name.
+Address the email to the parent, and only use the child's first name.
 
 [[TPL little]]
 
-### Customer anniversaries and other excuses
+### Customer anniversaries and other occasions
 
-If you don't know anyone's birthday, you still know the day they first bought from you.
+If you don't know a customer's birthday, you can use the date they first bought from you.
 
 [[TPL anniversary]]
 
-### Early, late and leap-year birthdays
+### Early, late, and leap-year birthdays
 
 [[TPL timing]]
 
-### Eight kinds of places
+### Birthday emails for eight types of business
 
 [[TPL places]]
 
-![Routines in Morning Telos, showing emails and posts set to run through the week (example data)](/img/blog/shots/morning-telos-routines.webp)
+![Routines in Morning Telos, showing emails, and posts set to run through the week (example data)](/img/blog/shots/morning-telos-routines.webp)
 
 [[MANUAL]]
 
-## How to Ask for a Birthday
+## How to Collect Customer Birthdays
 
-Asking for a full date of birth can make people wary, and you rarely need it. Month and day will do. Here are a few places where the question feels natural:
+Ask for the month and day only. A full date of birth can make people wary, and you rarely need it. These are good places to ask:
 
 - On a booking or loyalty form, as an optional box marked "Birthday (day and month), so we can treat you"
-- At the counter, when someone mentions they're celebrating
+- In person, when someone mentions they're celebrating
 - In your welcome email, as a question they can answer by replying
-- On a table card in a restaurant, with a pen
+- On a table card in a restaurant
 
-Children need more care. If your website collects details directly from kids under 13, US rules say you need [a parent's consent that you can verify](https://www.law.cornell.edu/cfr/text/16/312.5) first. The easy way around that is to have the parent sign up and tell you the month.
+Children's details need more care. If your website collects details directly from kids under 13, US rules say you need [a parent's consent that you can verify](https://www.law.cornell.edu/cfr/text/16/312.5) first. The simplest way to handle this is to have the parent sign up and tell you the month.
 
-Keep the dates somewhere safe, too. A birthday is one of the things banks ask for when they check who someone is, so it doesn't belong in a spreadsheet that the whole company can open.
+Store the dates securely too. Banks use birthdays to check who someone is, so don't keep them in a spreadsheet that the whole company can open.
 
-## What Can You Afford to Give?
+## How Much Does a Birthday Gift Cost?
 
-It's less than most owners fear. Suppose you have 600 birthdays on file. That's about 50 a month. If half of those people come in for a free dessert that costs you $4 to make, you'll spend $100 a month, and most of them will have ordered dinner.
+A birthday gift usually costs less than owners expect. For example, 600 birthdays on file is about 50 a month. If half of those people come in for a free dessert that costs you $4 to make, you spend $100 a month, and most of them will also order a meal.
 
-Here are some ideas by the kind of business you run.
+These ideas are grouped by type of business.
 
 | Business | A gift that costs little | A gift for your best customers |
 |---|---|---|
@@ -673,41 +673,41 @@ Here are some ideas by the kind of business you run.
 | Vet or groomer | A nail trim | A bath |
 | Accountant or agency | A handwritten card | Lunch |
 
-If you're choosing between a discount and a small free thing, try the free thing. It feels like a present, and you know what it costs you.
+If you're choosing between a discount and a small free item, try the free item. It feels more like a gift, and you know exactly what it costs.
 
-## When It's Kinder Not to Send One
+## When Not to Send a Birthday Email
 
-This is the part that can go wrong, and it's easy to avoid once you've thought about it.
+A birthday email can upset someone in a few situations. Check for these before you send.
 
-- **Someone has died.** Take the name off every list the same day you hear, because a birthday email to a grieving family is hard to forget.
-- **They've cancelled or complained recently.** Look at the last thing that happened between you. If it was a fight about a bill, skip this year.
-- **They're a patient.** Keep the note plain and leave out anything about their care, since other people may see it.
-- **They've asked for fewer emails.** Take them at their word.
+- **Someone has died.** Take the name off every list the same day you hear, because a birthday email can hurt a grieving family.
+- **They've canceled or complained recently.** Check your last contact with them. If it was a dispute about a bill, skip this year.
+- **They're a patient.** Keep the note plain, and leave out anything about their care, since other people may see it.
+- **They've asked for fewer emails.** Respect the request, and don't send one.
 
-A quick look through the month's list before anything's sent will catch nearly all of these. It's one reason we like a system where a person says yes to each message.
+A quick review of the month's list before you send will catch nearly all of these.
 
-## When They Want to Book a Table for Ten
+## How to Handle Birthday Bookings by Phone
 
-A birthday email a week ahead does something the others don't. It starts people planning, and for a big group they'll often call, usually at the busiest moment of your Friday night.
+A birthday email sent a week ahead encourages people to plan. For a big group, they'll often call, usually during your busiest hours.
 
-If you run a restaurant, a salon or a play center, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=birthday-email-templates), from the team behind Morning Telos, can pick up those calls. It's an AI phone agent that learns your hours and policies, takes the booking and texts the guest a confirmation, in English or Spanish. You can give it rules for special cases as well, such as asking big groups for a deposit.
+If you run a restaurant, a salon, or a play center, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=birthday-email-templates), from the team behind Morning Telos, can answer those calls. It's an AI phone agent that learns your hours and policies, takes the booking, and texts the guest a confirmation, in English or Spanish. You can also give it rules for special cases, such as asking big groups for a deposit.
 
 ![RiseLocale homepage, an AI phone agent that takes bookings around the clock](/img/blog/shots/riselocale.webp)
 
-Morning Telos doesn't answer the phone. It handles the written side, such as birthday notes from Cyrus and replies from [Irene](/ai-employees/ai-customer-support/) when somebody emails to ask if you can do gluten-free.
+Morning Telos doesn't answer the phone. It handles the written messages, such as birthday notes from Cyrus and replies from [Irene](/ai-employees/ai-customer-support/) when a customer emails a question, for example about gluten-free options.
 
-## Setting Aside Ten Minutes a Month
+## How to Send Birthday Emails Each Month
 
-You don't need special software to begin. On the first of the month, sort your customer list by birthday and copy out the names. Write one line you remember about each person, choose a template for each and schedule them all in one go. Gmail and Outlook can both send an email at a time you pick.
+You don't need special software to begin. On the first of the month, sort your customer list by birthday and copy the names. Write one detail you remember about each person, choose a template for each, and schedule them all together. Gmail and Outlook can both send an email at a time you choose. The whole task can take about ten minutes.
 
-Regulars deserve a few words that are only theirs. For everyone else, a warm standard note is perfectly good.
+Write a personal line for regular customers. For everyone else, a friendly standard note is enough.
 
-If you enjoy this sort of email, there are more in our [customer thank you email templates](/blog/customer-thank-you-email-templates/). For the ones with a sale attached, have a look at the [promotional email templates](/blog/promotional-email-templates/).
+For similar emails, see our [customer thank you email templates](/blog/customer-thank-you-email-templates/). For emails with a sale attached, see the [promotional email templates](/blog/promotional-email-templates/).
 
 [[OFFER]]
 
-## Whose Birthday Is Next?
+## Send Your First Birthday Email
 
-Have a look at who's coming up this week and send one of the plain wishes. It'll take you two minutes, and there's a good chance you'll get a happy reply.
+Check whose birthday is coming up this week and send one of the plain wishes. It takes about two minutes.
 
-If the list is longer than your lunch break, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=birthday-email-templates) and let Cyrus draft the month. Studios and gyms can see how the team works on the [fitness page](/solutions/fitness/). And if today happens to be yours, happy birthday from us.
+If you have a long list, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=birthday-email-templates) and have Cyrus draft the month's emails. Studios and gyms can see how the team works on the [fitness page](/solutions/fitness/).

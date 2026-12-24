@@ -1,27 +1,27 @@
 ---
 title: "25+ Email Templates for Contractors (Copy & Paste)"
-description: "Copy-and-paste emails for contractors: new inquiries, budgets, estimates, kickoffs, weekly updates, change orders, payments, subs, punch lists and warranty."
+description: "Copy-and-paste email templates for contractors: new inquiries, estimates, kickoffs, weekly updates, change orders, payments, subs, punch lists, and warranty."
 category: templates
 date: 2027-04-01
 image: /img/blog/email-templates-for-contractors.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cleo, cyrus]
 manual:
-  title: "Updates you meant to send on Friday?"
-  text: "Client updates tend to lose out to deliveries and inspections. Leave a few notes about each job in the chat, and your AI team drafts the emails for you to check over coffee."
+  title: "AI-Written Client Updates for Contractors"
+  text: "Client updates are easy to miss when you're handling deliveries and inspections. Add a few notes about each job in the chat, and your AI employees draft the emails for you."
   link_text: "See how it works for home services"
   link: "/solutions/home-services/"
 offer:
   kicker: "Morning Telos"
-  title: "Office help for contractors who are never in the office"
-  text: "Midas answers new inquiries and follows up on estimates, Cleo books site visits on your calendar, and Cyrus keeps past clients warm."
+  title: "AI Office Help for Contractors"
+  text: "Midas answers new inquiries and follows up on estimates, Cleo books site visits on your calendar, and Cyrus writes to past clients."
   points:
     - "Fast replies to new inquiries"
     - "Site visits booked on your calendar"
     - "Estimates followed up on time"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "The first reply to a new inquiry often waits until you're off the job site. [Midas](/ai-employees/ai-sales-rep/), the sales teammate at Morning Telos, drafts it within minutes, using the prices and service area you've given him."
+promo: "New inquiries often wait until you're off the job site. [Midas](/ai-employees/ai-sales-rep/), the sales rep at Morning Telos, drafts the first reply within minutes, using the prices and service area you've given him."
 templates:
   inquiry:
     - title: "First reply to a project inquiry"
@@ -396,35 +396,35 @@ templates:
         [Your name]
 faqs:
   - q: "What should a contractor's first email to a new client say?"
-    a: "Thank them, show you've read their message and ask four or five questions about the scope, plans, timing and budget. Add your license number if your state has one. The aim is to learn enough to decide whether a site visit makes sense, for you and for them."
+    a: "A contractor's first email should thank the client, show you've read their message, and ask four or five questions about the scope, plans, timing, and budget. Add your license number if your state has one. The aim is to learn enough to decide whether a site visit makes sense for both of you."
   - q: "How often should contractors email clients during a project?"
-    a: "Once a week on the same day works well for most jobs, even if the update is short. Between those, write only when you need a decision or something has changed. Clients worry most in the quiet weeks, so a four-line note on a slow Friday is worth sending."
+    a: "Once a week on the same day works well for most jobs, even if the update is short. Between those updates, write only when you need a decision or something has changed. Clients often worry when they don't hear from you, so send a four-line note even in weeks with little progress."
   - q: "Is an email approval enough for a change order?"
-    a: "It's a helpful record, but your contract decides what counts. Many contracts ask for a signed change order, and some states have rules for home improvement work. A safe habit is to ask for both: a quick \"approved\" by email and a signature on the form before the work begins."
+    a: "An email approval is a helpful record, but your contract decides what counts. Many contracts ask for a signed change order, and some states have rules for home improvement work. To be safe, ask for both: a quick \"approved\" by email and a signature on the form before the work begins."
   - q: "How do I email a client about a delay?"
-    a: "Tell them the same day you find out. Give the old date, the new date and the reason, then say what you'll do in the meantime. Offer a choice if there is one, like a similar product that's in stock. Bad news with a plan attached is much easier to take."
+    a: "Email the client the same day you learn about the delay. Give the old date, the new date, and the reason, then say what you'll do in the meantime. Offer a choice if there is one, like a similar product that's in stock. Clients usually accept a delay more easily when you include a plan."
   - q: "Can AI handle emails for a contracting business?"
-    a: "It can do a good share of the writing. In Morning Telos, Midas drafts replies to inquiries and estimate follow-ups, Cleo books site visits, and Cyrus writes to past clients. Decisions about price, scope and problems on site still belong with you."
+    a: "Yes, AI can do much of the writing. In Morning Telos, Midas drafts replies to inquiries and estimate follow-ups, Cleo books site visits, and Cyrus writes to past clients. You still make the decisions about price, scope, and problems on site."
 ---
-> **Short answer:** A good contractor email tells the client what happened, what's next and what you need from them. For example: "Done this week: framing and rough plumbing. Coming next week: inspection on Tuesday. Need from you: a tile choice by Friday. Schedule: on track. Photos are here: [Link]."
+> **Short answer:** A good contractor email tells the client what happened, what's next, and what you need from them. For example: "Done this week: framing and rough plumbing. Coming next week: inspection on Tuesday. Need from you: a tile choice by Friday. Schedule: on track. Photos are here: [Link]."
 
-Building work is stressful for the people living through it. There's a hole where the kitchen was, money is going out, and they can't tell whether a silent week is normal. A short, steady stream of emails does more for their peace of mind than anything else you can do from the truck.
+Email templates for contractors help you keep clients informed at every stage of a project, from the first inquiry to the warranty. Regular updates matter because clients are often living with the work, spending a lot of money, and unsure whether progress is normal.
 
-It protects you too. When someone asks in month four who agreed to move that wall, you'll have the answer in your sent folder.
+Emails also give you a written record. If a client asks months later who agreed to a change, you can find the answer in your sent folder.
 
-Here are 27 emails for general contractors, remodelers and builders, in the order a project runs. Two groups you won't often find in lists like this are the ones for money and for your subs, since those emails tend to be the hardest to word.
+This guide has 27 emails for general contractors, remodelers, and builders, in the order a project runs. It includes templates for payments and for subs, which are often the hardest emails to word. You'll also find a list of the emails that need a clear approval and tips for organizing your inbox.
 
 ## What Makes a Good Contractor Email?
 
-- **It starts with the job name.** You may have six projects and your client has one inbox. "[Smith kitchen]: tile choice by Friday" is easy to find again in the spring.
-- **It asks for one decision, with a date.** Clients want to help. They just need to know what you're waiting for, and when it starts to cost them time.
-- **It puts numbers in the message.** Cost, days and the new total belong in the email itself, so nobody has to dig through an attachment.
-- **It explains the trade words.** "Rough-in," "allowance" and "lien release" are everyday terms for you. A short explanation saves a worried phone call.
-- **It tells the bad news early.** A delay is easier to forgive on the day you learn about it than on the day they notice.
+- **It starts with the job name.** A subject line like "[Smith kitchen]: tile choice by Friday" is easy for you and your client to find months later.
+- **It asks for one decision, with a date.** Clients need to know what you're waiting for and when a late answer will delay the job.
+- **It puts numbers in the message.** Include the cost, the days, and the new total in the email itself, so nobody has to open an attachment to find them.
+- **It explains trade terms.** Clients may not know "rough-in," "allowance," or "lien release." A short explanation can prevent a worried phone call.
+- **It gives bad news early.** Clients accept a delay more easily if you tell them the day you learn about it.
 
 ## 27 Email Templates for Contractors
 
-If you only set up three of these today, make them the first reply, the Friday update and the change order. You'll use those on every job.
+If you only set up three of these today, start with the first reply, the Friday update, and the change order. You'll use those on every job.
 
 ### New Inquiries and Site Visits
 
@@ -432,7 +432,7 @@ If you only set up three of these today, make them the first reply, the Friday u
 
 ### Estimates and Contracts
 
-A big part of your job here is helping people understand what they're buying. If you'd like more wording for the price itself, we have a full set of [quote email templates](/blog/quote-email-templates/).
+These emails help clients understand what they're buying. For more wording about the price itself, see our full set of [quote email templates](/blog/quote-email-templates/).
 
 [[TPL estimate]]
 
@@ -440,7 +440,7 @@ A big part of your job here is helping people understand what they're buying. If
 
 ### Before Work Starts
 
-The weeks between signing and demo can feel like nothing is happening. These keep the excitement going and the orders moving.
+Clients may see little activity in the weeks between signing and demo. These emails tell them what's happening and keep material orders on schedule.
 
 [[TPL prep]]
 
@@ -450,57 +450,57 @@ The weeks between signing and demo can feel like nothing is happening. These kee
 
 ### Payments and Paperwork
 
-Be plain and friendly about money. Tying each payment to something the client can see finished makes the email easier to write and to receive.
+Be clear and friendly about money. Connect each payment to a finished stage the client can see, so they understand what they're paying for.
 
 [[TPL money]]
 
 ### Subs and Suppliers
 
-Good subs have choices about whose jobs they take. Clear dates and a ready site are a big part of why they'll pick yours.
+Good subs can choose which jobs they take. Clear dates and a ready site are a big part of why they'll pick yours.
 
 [[TPL subs]]
 
-### Punch List, Handover and Beyond
+### Punch List, Handover, and Warranty
 
-The last two weeks shape what people say about you afterward, so they deserve as much care as the first two.
+The last two weeks affect what clients say about you afterward, so communicate as carefully then as you did in the first two.
 
 [[TPL closeout]]
 
 [[MANUAL]]
 
-## Which Emails Need a Clear "Yes" Back
+## Contractor Emails That Need Client Approval
 
-Some emails are for information, and others are only finished once the client has answered. It's worth keeping a simple list on the office wall.
+Some emails only share information, while others need an answer from the client before you can continue. Use this table to track which is which.
 
 | Email | What you need back | What to do until you have it |
 |---|---|---|
 | Estimate | A signed contract | Don't order materials or book subs |
-| Selections | The exact product, color and size in writing | Hold that order and warn them about the date |
+| Selections | The exact product, color, and size in writing | Hold that order and warn them about the date |
 | Change order | "Approved" plus a signature | Keep working on everything else |
 | Hidden damage | A chosen option, by phone or email | Move the crew to another room |
 | Delay with a choice | Wait, or switch products | Give them a day or two, then call |
 | Punch list | Agreement that the list is complete | Start the easy items |
 
-If you talk it through by phone, send a two-line recap right after: "Thanks for the call. You chose option B at [Price], and it adds two days." That small habit has settled plenty of disagreements before they began.
+If you discuss it by phone, send a two-line recap right after: "Thanks for the call. You chose option B at [Price], and it adds two days." A written recap can prevent disagreements later.
 
-## Set Up Your Inbox Once
+## How to Organize Project Emails
 
-A little sorting at the start of each job will save you hours at the end of it. Try one label or folder per project, named by street or client, and use the same name at the front of each subject line. Send change orders and payment emails to both homeowners when two people are paying. And at closeout, export the folder to PDF and keep it with the contract, because warranty questions can turn up years later.
+Set up your inbox at the start of each job, so you can find records easily at the end. Create one label or folder per project, named by street or client, and use the same name at the front of each subject line. Send change orders and payment emails to both homeowners when two people are paying. At closeout, export the folder to PDF and keep it with the contract, because warranty questions can come up years later.
 
-For site visits, a booking link stops the "does Tuesday work?" chain. In Morning Telos, Cleo runs yours: she offers only the times that are open on your calendar, sends the invite and emails a reminder before you drive over.
+For site visits, a booking link saves you from emailing back and forth about times. In Morning Telos, Cleo manages this for you. She offers only the times that are open on your calendar, sends the invite, and emails a reminder before the visit.
 
 ![The Meetings page in Morning Telos with booking links for estimate visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
-## If You Need More Inquiries to Reply To
+## How to Get More Contractor Inquiries
 
-Great emails help you win the projects that find you. If too few are finding you, that's a marketing job, and some contractors would rather hire it out. [Perceptric](https://perceptric.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-contractors), from the team behind Morning Telos, is an AI marketing agency that handles search, showing up in AI answers, social and paid ads, with reporting on what brings in leads. It suits companies with a marketing budget who want people to run it for them.
+If you don't get enough inquiries, you need more marketing, and you can hire a company to run it. [Perceptric](https://perceptric.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=email-templates-for-contractors), from the team behind Morning Telos, is an AI marketing agency that handles search, visibility in AI answers, social, and paid ads, with reporting on what brings in leads. It suits companies with a marketing budget that want people to manage the work.
 
 ![Perceptric homepage](/img/blog/shots/perceptric.webp)
 
-If you'd rather do it yourself, begin with the people who already know you. Our guide to [email marketing for contractors](/blog/best-email-marketing-for-contractors/) covers tools for staying in touch with past clients, and these [lead follow-up templates](/blog/lead-follow-up-email-templates/) help with inquiries that went silent.
+If you'd rather do it yourself, start with past clients. Our guide to [email marketing for contractors](/blog/best-email-marketing-for-contractors/) covers tools for staying in touch with them, and these [lead follow-up templates](/blog/lead-follow-up-email-templates/) help with inquiries that stopped replying.
 
 [[OFFER]]
 
-## This Friday, Send One Update
+## Next Steps
 
-Choose one job, fill in the four lines of the Friday update and add two photos. It takes about five minutes. If the client writes back with a thank-you, you'll see why it's worth repeating. Whenever you'd like the drafts done for you, [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-contractors), and the [home services page](/solutions/home-services/) walks through a typical day with the team.
+Start with one job this week. Fill in the four lines of the Friday update, add two photos, and send it, which takes about five minutes. If you'd like the drafts written for you, [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=email-templates-for-contractors). The [home services page](/solutions/home-services/) shows what its AI employees do for contractors in a typical day.

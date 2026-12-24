@@ -1,10 +1,10 @@
 ---
 title: "15 Best CRMs for Solar Installers in 2027"
-description: "See the 15 best CRMs for solar installers in 2027, from Morning Telos to Enerflo and OpenSolar, with honest pros, cons, prices and lead tips that help."
+description: "Compare the 15 best CRMs for solar installers in 2027, including Morning Telos, Enerflo, and OpenSolar, with pros, cons, prices, and tips for managing leads."
 category: best-tools
 date: 2027-04-20
 image: /img/blog/best-crm-for-solar-installers.webp
-image_alt: "Statue of Midas beside screenshots of Enerflo, Sunbase and OpenSolar"
+image_alt: "Statue of Midas beside screenshots of Enerflo, Sunbase, and OpenSolar"
 team: [midas, cleo]
 list_heading: "15 Best CRMs for Solar Installers in 2027!"
 entry_label: "Tool"
@@ -17,21 +17,21 @@ entries:
     best_for_short: "Installers with unsigned proposals"
     price_short: "From $49/month"
     body: |
-      Morning Telos is a natural pick among CRMs for solar installers with more work than hours. Instead of only moving a homeowner from "proposal sent" to "stalled," its AI employees answer their questions by email, book the consult and check in on a schedule you set. It's made for local installers who sell on trust and have no sales floor to chase quotes.
+      Morning Telos is a team of AI employees for local solar installers that need every lead and proposal followed up without a dedicated sales team. Midas, the sales rep, follows up on proposals on a schedule you set. Cleo, the scheduling employee, books consultations and site surveys. Irene, the customer support employee, drafts answers to customer emails. It works alongside your existing CRM and design software, and it doesn't include solar design, permits, or crew dispatch.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-solar-installers)**
 
       **Pros**
 
-      - [Midas](/ai-employees/ai-sales-rep/) follows up proposals on a steady schedule
-      - [Cleo](/ai-employees/ai-scheduling-assistant/) books consults and site surveys
-      - You read each message before a homeowner does
-      - [Irene](/ai-employees/ai-customer-support/) drafts answers to "where's my permit?" emails
-      - Keeps HubSpot, Pipedrive or Salesforce current
+      - [Midas](/ai-employees/ai-sales-rep/) follows up on proposals on a regular schedule
+      - [Cleo](/ai-employees/ai-scheduling-assistant/) books consultations and site surveys
+      - Works alongside your design software
+      - [Irene](/ai-employees/ai-customer-support/) drafts answers to permit status emails
+      - Keeps HubSpot, Pipedrive, or Salesforce up to date
 
       **Cons**
 
-      - No solar design, permits or crew dispatch
+      - No solar design, permits, or crew dispatch
       - No phone answering or texting
 
       **Pricing**
@@ -39,58 +39,58 @@ entries:
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-solar-installers)
       - Pro: $149/month, with more AI credits each month
-    best_for: "Small and mid-size solar companies whose best leads go silent after the proposal."
+    best_for: "Small and mid-size solar companies whose leads often stop replying after the proposal."
 
   - name: "Enerflo"
     url: "https://www.enerflo.com/"
     shot: /img/blog/shots/enerflo.webp
-    known_for: "First knock to power-on"
+    known_for: "Tracking from first contact to power-on"
     best_for_short: "Residential solar with sales reps"
     price_short: "Custom"
     body: |
-      [Enerflo](https://www.enerflo.com/) is a platform for home solar that ties together the tools you already sell with. Your design can come from Aurora, Scanifly, Solargraf or Solo, the financing choices show up beside it, and the contract goes out from the same deal. After the signature, an install tracker follows the project until the utility lets it run. It can even sit next to the CRM you have now, which is good news if your reps would grumble about changing.
+      [Enerflo](https://www.enerflo.com/) is a residential solar platform that connects the tools you already sell with. Designs can come from Aurora, Scanifly, Solargraf, or Solo, and financing options and contracts are part of the same deal record. After the customer signs, an install tracker follows the project until the utility approves operation. It can also run alongside your current CRM, so your reps don't have to switch.
 
       **Pros**
 
       - Works with several design tools
-      - Loans, leases and PPAs in one view
+      - Loans, leases, and PPAs in one view
       - Tracks each project through to power-on
       - Customer portal for updates
       - 150+ integrations
 
       **Cons**
 
-      - The price may take a discovery call
-      - Answering unsure homeowners can stay on your list
-      - Commercial solar firms might not find a fit
+      - Pricing may require a discovery call
+      - Your team may still need to answer undecided homeowners
+      - May not suit commercial solar companies
 
       **Pricing**
 
       - Custom: [Book a call](https://www.enerflo.com/) for a quote
-    best_for: "Home solar companies with a sales team that wants design, financing and contracts connected."
+    best_for: "Residential solar companies with a sales team that want design, financing, and contracts connected."
 
   - name: "Sunbase"
     url: "https://www.sunbasedata.com/"
     shot: /img/blog/shots/sunbase-home.webp
-    known_for: "Pick-your-own solar modules"
-    best_for_short: "Solar firms that also do roofs"
+    known_for: "Solar modules you can choose"
+    best_for_short: "Solar companies that also do roofing"
     price_short: "From $59/user/month"
     body: |
-      [Sunbase](https://www.sunbasedata.com/) is contractor software with a full path for solar: canvassing, design, shading, proposals, permits, interconnection and install. You choose the modules you want, so a company that already loves its design tool can take the CRM and project side alone. Stages and approvals are set by you, with a named owner for each. Roofing and construction have their own flows, which helps when one customer needs a new roof before the panels go up.
+      [Sunbase](https://www.sunbasedata.com/) is contractor software for companies that sell solar and roofing. Its solar modules cover canvassing, design, shading, proposals, permits, interconnection, and installation. You choose the modules you need, so you can keep your design tool and use only the CRM and project features. You set the stages and approvals, with a named owner for each. Roofing and construction have separate workflows, which helps when a customer needs a new roof before the panels go up.
 
       **Pros**
 
       - Modules you can add as you grow
       - Permit and interconnection steps built in
-      - Door knocking and design in one system
+      - Canvassing and design in one system
       - A clear owner for each stage
       - Help with setup and training
 
       **Cons**
 
-      - The final bill can differ from the starting price
+      - The final price can differ from the starting price
       - It may not write personal replies to leads
-      - Planning your stages can take real thought
+      - Planning your stages takes time
 
       **Pricing**
 
@@ -101,17 +101,17 @@ entries:
   - name: "OpenSolar"
     url: "https://www.opensolar.com/"
     shot: /img/blog/shots/opensolar.webp
-    known_for: "Free design, proposals and CRM"
+    known_for: "Free design, proposals, and CRM"
     best_for_short: "New and small installers"
     price_short: "Free"
     body: |
-      [OpenSolar](https://www.opensolar.com/) is free software for solar pros, paid for by the hardware and finance companies that appear inside it. You can design a system, send an interactive proposal and track the deal without a monthly bill. A homeowner can swipe through on a phone, look at the roof in 3D and accept on the spot. Batteries, EV chargers and heat pumps fit in the same quote. More than 28,000 solar professionals use it, so there's plenty of shared know-how.
+      [OpenSolar](https://www.opensolar.com/) is free solar software for new and small installers. Hardware and finance companies that appear in the software pay for it. You can design a system, send an interactive proposal, and track the deal with no monthly bill. Homeowners can view the roof in 3D and accept the proposal on a phone. Batteries, EV chargers, and heat pumps fit in the same quote. More than 28,000 solar professionals use it.
 
       **Pros**
 
-      - Design, proposals and a pipeline together
-      - Proposals people can accept on a phone
-      - Panels, battery and charger in one quote
+      - Design, proposals, and a pipeline together
+      - Proposals customers can accept on a phone
+      - Panels, battery, and charger in one quote
       - Tools for managing the project
       - Free to use
 
@@ -125,7 +125,7 @@ entries:
 
       - Free: [$0/month](https://www.opensolar.com/why-opensolar/)
       - Custom proposal work: By quote
-    best_for: "Installers starting out who want professional proposals before they have a software budget."
+    best_for: "New installers who want professional proposals before they have a software budget."
 
   - name: "Coperniq"
     url: "https://www.coperniq.io/"
@@ -134,28 +134,28 @@ entries:
     best_for_short: "Installers with service work"
     price_short: "$90/user/month"
     body: |
-      [Coperniq](https://www.coperniq.io/) is operations software for contractors who do solar plus something else, such as roofing or electrical. A project moves from survey to design to permit to PTO, and the next crew is freed up once the last one signs off. Service calls live on the same board with a timer, so a customer with a dead inverter doesn't wait behind ten new installs. An AI agent can answer calls and book jobs, at a separate price.
+      [Coperniq](https://www.coperniq.io/) is operations software for contractors who combine solar with another trade, such as roofing or electrical. A project moves from survey to design, permit, and PTO, and each step opens for the next crew when the previous one is signed off. Service calls appear on the same board with a response timer, so repairs don't wait behind new installs. An AI agent can answer calls and book jobs at a separate price.
 
       **Pros**
 
       - Solar steps ready from the start
       - Service calls with response timers
-      - Crews booked over several days
+      - Crews can be booked over several days
       - AI agent for incoming calls
       - Lower price for field-only users
 
       **Cons**
 
       - Per-person pricing can add up for big crews
-      - Long follow-up with undecided buyers may sit outside it
-      - Moving live projects over can be delicate
+      - Long-term follow-up with undecided buyers may need another tool
+      - Moving active projects over takes care
 
       **Pricing**
 
       - Field: [$90/user/month](https://www.coperniq.io/pricing)
       - Office: $200/user/month, adds scheduling and dispatch
       - AI and voice agents: Priced separately
-    best_for: "Growing installers who look after systems for years after they switch them on."
+    best_for: "Growing installers who service systems for years after installation."
 
   - name: "Solargraf"
     url: "https://www.solargraf.com/"
@@ -164,21 +164,21 @@ entries:
     best_for_short: "Installers who design in-house"
     price_short: "$2,799/year"
     body: |
-      [Solargraf](https://www.solargraf.com/) is design and proposal software with a CRM included. Type an address and a request, and its assistant, SOL, sets up the project and drafts the proposal. It can put together a permit plan set as well, and that takes a dull job off your designer's desk. All plans share nearly the same features, and what changes is the number of projects and people. Work out how many quotes you send in a year before you choose, since that's what you're paying for.
+      [Solargraf](https://www.solargraf.com/) is solar design and proposal software with a CRM included. When you type an address and a request, its assistant, SOL, sets up the project and drafts the proposal. It can also create a permit plan set, which saves your designer time. All plans share nearly the same features, and the main differences are the number of projects and users. Estimate how many quotes you send in a year before you choose a plan.
 
       **Pros**
 
       - SOL drafts projects from a short request
-      - Permit plans made for you
-      - Homes, batteries and commercial work
-      - Financing choices inside the proposal
+      - Creates permit plans for you
+      - Homes, batteries, and commercial work
+      - Financing options inside the proposal
       - Almost every feature on every plan
 
       **Cons**
 
       - You may have to pay for the full year
-      - Notes on personal follow-up can feel thin
-      - A busy season could use up your project count
+      - Limited features for personal follow-up
+      - A busy season could use up your project limit
 
       **Pricing**
 
@@ -186,37 +186,37 @@ entries:
       - Small Business: $4,799/year, 4 users, 480 projects
       - Teams: $6,399/year, 6 users, 720 projects
       - Enterprise: $12,999/year, unlimited users, 1,500 projects
-    best_for: "Solar companies that want design, permits and a simple pipeline on a yearly plan."
+    best_for: "Solar companies that want design, permits, and a basic pipeline on a yearly plan."
 
   - name: "Arka360"
     url: "https://arka360.com/"
     shot: /img/blog/shots/arka360.webp
     known_for: "Fast roof models and shade reports"
-    best_for_short: "One-person design desks"
+    best_for_short: "Installers with one designer"
     price_short: "$199/month"
     body: |
-      [Arka360](https://arka360.com/) combines solar design with a board for your leads. AI helps draw the roof in 3D, shade reports come with every plan, and the finished layout drops into a proposal. If you don't have an engineer, you can order permit drawings and stamps from its services team. The lead board is basic, with columns and cards, though that's enough when one person handles the first call, the design and the quote.
+      [Arka360](https://arka360.com/) is solar design software with a lead board. AI helps draw the roof in 3D, every plan includes shade reports, and the finished layout goes into a proposal. If you don't have an engineer, you can order permit drawings and stamps from its services team. The lead board is basic, with columns and cards, but that can be enough when one person handles the first call, the design, and the quote.
 
       **Pros**
 
       - Shade reports on each plan
       - AI help with 3D roof models
-      - Lead board next to your designs
+      - Lead board alongside your designs
       - Permit drawings and stamps on request
       - Homes and commercial roofs
 
       **Cons**
 
       - AI modeling and battery sizing can require the higher plan
-      - Follow-up reminders may be simple
-      - The first plan could feel tight for a team
+      - Follow-up reminders may be basic
+      - The first plan may be too small for a team
 
       **Pricing**
 
       - Basic: [$199/month](https://arka360.com/pricing), 1 user
       - Premium: $358/month, 2 users
       - Enterprise: Custom pricing
-    best_for: "Small installers who want a good-looking design and a tidy lead list from the same login."
+    best_for: "Small installers who want solar design and a basic lead list in one tool."
 
   - name: "SPOTIO"
     url: "https://spotio.com/"
@@ -225,136 +225,136 @@ entries:
     best_for_short: "Canvassing crews"
     price_short: "Custom"
     body: |
-      [SPOTIO](https://spotio.com/) is a field sales app for companies that still knock on doors. Reps log every door with a tap, managers draw and share out turf, and a setter can hand a warm lead to a closer without losing the notes. An AI helper prepares a rep before the visit and records what happened from a few spoken words. It keeps working when the signal drops, which is handy on rural routes. You'll want a design or proposal tool next to it.
+      [SPOTIO](https://spotio.com/) is a field sales app for solar companies that sell door to door. Reps log each visit with a tap, managers draw and assign territories, and setters can pass a lead to a closer with the notes attached. An AI assistant prepares reps before a visit and records the result from a short voice note. The app works without a signal, which helps on rural routes. You need a separate design or proposal tool.
 
       **Pros**
 
-      - A map of every door and its result
+      - Map of every door and its result
       - Roles for setters and closers
       - Voice notes that fill in the record
       - Works without a signal
-      - AI helper on each plan
+      - AI assistant on each plan
 
       **Cons**
 
-      - Texting, contracts and lead data can cost extra
-      - Once a homeowner says "later," writing to them may be on you
-      - It could be too much for a team that never canvasses
+      - Texting, contracts, and lead data can cost extra
+      - Long-term follow-up with homeowners may be up to you
+      - May be too much for a team that doesn't canvass
 
       **Pricing**
 
-      - B2C, B2B and Custom: [See its pricing page](https://spotio.com/pricing/), by quote
+      - B2C, B2B, and Custom: [See its pricing page](https://spotio.com/pricing/), by quote
       - Add-ons: Texting and calls, lead data, e-contracts
-    best_for: "Solar companies whose leads begin with a conversation on a porch."
+    best_for: "Solar companies that find most of their leads by canvassing."
 
   - name: "Shape"
     url: "https://setshape.com/"
     shot: /img/blog/shots/shape-crm.webp
-    known_for: "Calls, texts and campaigns together"
+    known_for: "Calls, texts, and campaigns together"
     best_for_short: "Teams that buy many leads"
     price_short: "Custom"
     body: |
-      [Shape](https://setshape.com/) is a sales CRM with a version set up for solar. It grabs each lead, sends it to the right rep and starts a series of emails or texts. AI can place the first call and pass a good conversation to a person. The Complete plan rolls landing pages, a customer portal and social posting into one price, so a busy sales floor may be able to drop a few other apps. It does take planning, because there's a setting for nearly everything.
+      [Shape](https://setshape.com/) is a sales CRM with a version configured for solar. It captures each lead, sends it to the right rep, and starts a series of emails or texts. AI can place the first call and transfer interested leads to a person. The Complete plan includes landing pages, a customer portal, and social posting in one price, so it may replace several other apps. It has many settings, so plan time for setup.
 
       **Pros**
 
       - Leads routed as they arrive
       - AI calling and texting
-      - Email and text series
+      - Email and text sequences
       - Built-in phone system
       - Setup made for solar
 
       **Cons**
 
-      - The price can stay unclear until you ask
+      - Pricing is available only on request
       - Automated calls may need written consent from the lead
-      - Setting it up well could take several weeks
+      - Setup could take several weeks
 
       **Pricing**
 
       - Core: [Get a quote](https://setshape.com/pricing), priced per user
       - Complete: Get a quote, 5 users included
       - Enterprise: Custom pricing
-    best_for: "Solar sales floors that handle a high number of leads and want quick first contact."
+    best_for: "Solar sales teams that handle a high number of leads and want quick first contact."
 
   - name: "Solo"
     url: "https://www.gosolo.io/"
     shot: /img/blog/shots/solo.webp
-    known_for: "Closing in one visit"
-    best_for_short: "Reps who sell at the kitchen table"
+    known_for: "In-home sales in one visit"
+    best_for_short: "Reps who sell in the home"
     price_short: "Custom"
     body: |
-      [Solo](https://www.gosolo.io/) is an in-home sales tool that feeds your CRM. A rep measures, designs and prices the system in front of the homeowner, compares financing, and gets a signature before the coffee is cold. Every rep follows the same approved steps, so your newest hire tells the story as well as your best one. Project details then sync back to the office. Think of it as the front half of the sale, with your CRM keeping score behind it.
+      [Solo](https://www.gosolo.io/) is an in-home solar sales tool that connects to your CRM. During one visit, a rep can measure, design, and price the system, compare financing, and collect a signature. Every rep follows the same approved steps, which helps new hires present consistently. Project details then sync back to the office. Solo covers the sales visit, and your CRM stores the ongoing customer record.
 
       **Pros**
 
-      - Layouts drawn with help from AI
+      - AI-assisted layouts
       - Financing compared side by side
       - Signing during the visit
       - Unlimited users
-      - Links to CRMs and lenders
+      - Connects to CRMs and lenders
 
       **Cons**
 
-      - Pricing may depend on how much you use it
-      - It can still need a CRM for older leads
-      - Your sales steps may have to be agreed on first
+      - Pricing may depend on usage
+      - You may still need a CRM for older leads
+      - You may need to agree on your sales steps first
 
       **Pricing**
 
       - All plans: [Schedule a demo](https://www.gosolo.io/pricing) for a quote
       - Users: Unlimited on each plan
-    best_for: "Solar teams with reps on the road who want each visit to run the same way."
+    best_for: "Solar teams with field reps who want every sales visit to follow the same process."
 
   - name: "Scoop Solar"
     url: "https://www.scoop.solar/"
     shot: /img/blog/shots/scoop-solar.webp
-    known_for: "Checklists that guard each stage"
+    known_for: "Checklists for each project stage"
     best_for_short: "Operations at larger installers"
     price_short: "From $1,158/month"
     body: |
-      [Scoop Solar](https://www.scoop.solar/) is for the months after a customer signs. It holds a project at each stage until the checklist is finished, so a crew never arrives at a house with a missing permit. The app works offline on a roof, subcontractors get in at no extra cost, and it passes data to the CRM and accounting tools you use. The price fits companies doing a steady number of installs. Below that, a simpler board will do the job nicely.
+      [Scoop Solar](https://www.scoop.solar/) is project management software for solar work after the customer signs. It holds a project at each stage until the checklist is complete, so crews don't arrive without a permit. The app works offline, subcontractors get access at no extra cost, and it sends data to your CRM and accounting tools. The price suits companies with a regular volume of installs. Smaller companies may only need a basic project board.
 
       **Pros**
 
       - Projects can't skip a step
-      - Offline app for roofs and basements
-      - Unlimited users, subs included
+      - Offline app for areas without a signal
+      - Unlimited users, including subcontractors
       - Maintenance visits after install
       - Guided 72-hour trial for qualified teams
 
       **Cons**
 
-      - Smaller companies may find the price steep
-      - Sales follow-up can fall outside its job
-      - Mapping your workflow might take a few sessions
+      - The price may be high for smaller companies
+      - May not cover sales follow-up
+      - Mapping your workflow may take several sessions
 
       **Pricing**
 
       - Residential and service: [from $1,158/month](https://www.scoop.solar/pricing/)
       - Commercial: from $1,578/month
-    best_for: "Installers with a full project team who lose money on repeat site visits."
+    best_for: "Installers with a full project team that want to reduce repeat site visits."
 
   - name: "JobNimbus"
     url: "https://www.jobnimbus.com/"
     shot: /img/blog/shots/jobnimbus.webp
-    known_for: "Roofing jobs on a clear board"
+    known_for: "Visual boards for roofing jobs"
     best_for_short: "Roofers adding solar"
     price_short: "Custom"
     body: |
-      [JobNimbus](https://www.jobnimbus.com/) is a CRM that roofers know well, and it can carry a solar line too if you add your own stages. Each job has a card with photos, messages and tasks, and anyone can see where it stands. Reps call, text and email from the app, so the history stays with the house. You won't find shade studies here. For a roofing company selling its first ten systems, keeping one familiar tool can be worth more than a new solar platform.
+      [JobNimbus](https://www.jobnimbus.com/) is a roofing CRM that can also track solar jobs if you add your own stages. Each job has a card with photos, messages, and tasks, so anyone can check its status. Reps call, text, and email from the app, which keeps the history with the job. It doesn't include shade studies. For a roofing company selling its first ten systems, keeping a familiar tool may be better than adding a new solar platform.
 
       **Pros**
 
-      - Boards you can reshape for solar
-      - Calls, texts and emails from the app
+      - Boards you can customize for solar
+      - Calls, texts, and emails from the app
       - Photos and tasks on each job
       - Unlimited contacts
       - 14-day free trial, no card
 
       **Cons**
 
-      - You may have to request a price
+      - You may have to request pricing
       - Solar design and permits can need other software
       - Automations might be limited on the first plan
 
@@ -363,28 +363,28 @@ entries:
       - Essentials: [Request pricing](https://www.jobnimbus.com/pricing), up to 3 users
       - Pro: Custom pricing, up to 10 users
       - Enterprise: Custom pricing, 20+ users
-    best_for: "Roofing companies testing solar who'd like to keep the app their crews already use."
+    best_for: "Roofing companies testing solar that want to keep the app their crews already use."
 
   - name: "HubSpot"
     url: "https://www.hubspot.com/"
     shot: /img/blog/shots/hubspot.webp
-    known_for: "Learning content and email in one CRM"
+    known_for: "Website content and email in one CRM"
     best_for_short: "Installers with website traffic"
     price_short: "Free"
     body: |
-      [HubSpot](https://www.hubspot.com/) is a general CRM that suits solar companies who teach before they sell. When a homeowner downloads your battery guide and comes back a month later, you'll see both visits on the same record. You can sort people by what they care about, such as backup power or a high summer bill, and write to each group. It knows nothing about kilowatts out of the box, so plan on adding a few fields for roof age and yearly usage.
+      [HubSpot](https://www.hubspot.com/) is a general CRM for solar companies that attract leads with educational content. When a homeowner downloads your battery guide and returns a month later, both visits appear on the same record. You can group people by interest, such as backup power or a high summer bill, and email each group. It has no built-in solar fields, so you'll need to add some for details like roof age and yearly usage.
 
       **Pros**
 
       - Web forms and email on one record
       - Groups based on interest
-      - Meeting links for consults
+      - Meeting links for consultations
       - A large library of integrations
       - Free for up to 2 users, no card
 
       **Cons**
 
-      - The price can climb once you need automation
+      - The price can rise once you need automation
       - Someone may still have to write each campaign
       - Solar details could need custom fields
 
@@ -393,30 +393,30 @@ entries:
       - Free: [$0/month](https://www.hubspot.com/pricing/crm), up to 2 users
       - Starter: $20/month per seat
       - Professional and Enterprise: Priced by product
-    best_for: "Solar companies that earn trust with guides, videos and a good website."
+    best_for: "Solar companies that attract leads with guides, videos, and a website."
 
   - name: "Zoho CRM"
     url: "https://www.zoho.com/crm/"
     shot: /img/blog/shots/zoho-crm-us.webp
-    known_for: "A do-it-yourself solar pipeline"
-    best_for_short: "Cost-minded teams with a tinkerer"
+    known_for: "Customizable solar pipeline"
+    best_for_short: "Budget-minded teams that customize"
     price_short: "Free"
     body: |
-      [Zoho CRM](https://www.zoho.com/crm/) gives you the parts to build your own solar CRM for a modest price. One pipeline can follow the sale and another can follow the project through permit, install and inspection. A rule might email the office when a deal has sat in "permit" for three weeks. Zia, its AI, suggests which deals look healthy and tidies your emails. Someone on the team should enjoy setup, because you'll be naming every stage yourself.
+      [Zoho CRM](https://www.zoho.com/crm/) is a low-cost, customizable CRM for installers who want to build their own solar process. One pipeline can track the sale, and another can track the project through permit, install, and inspection. You can set a rule that emails the office when a deal has stayed in "permit" for three weeks. Zia, its AI, suggests which deals look healthy and improves your emails. You set up every stage yourself, so plan time for configuration.
 
       **Pros**
 
       - Separate pipelines for sales and projects
-      - Alerts when a stage drags on
+      - Alerts when a stage takes too long
       - AI hints about each deal
       - Forms and calling included
       - Free for up to 3 users
 
       **Cons**
 
-      - Month-to-month billing may cost a good bit more
+      - Monthly billing may cost much more
       - Proposals and designs can need another app
-      - Building it yourself might eat up a few weekends
+      - Setup may take several weekends
 
       **Pricing**
 
@@ -424,21 +424,21 @@ entries:
       - Standard: $14/month per user billed annually or $20/month billed monthly
       - Professional: $23/month per user billed annually or $35/month billed monthly
       - Enterprise: $40/month per user billed annually or $50/month billed monthly
-    best_for: "Installers who want one low-cost system and are happy to shape it."
+    best_for: "Installers who want one low-cost system and are willing to customize it."
 
   - name: "Pipedrive"
     url: "https://www.pipedrive.com/"
     shot: /img/blog/shots/pipedrive.webp
-    known_for: "A sales board for long deals"
+    known_for: "Sales pipeline for long deals"
     best_for_short: "Commercial solar sales"
     price_short: "See pricing"
     body: |
-      [Pipedrive](https://www.pipedrive.com/) is a neat choice for commercial solar, where a warehouse roof can take nine months and five meetings to approve. Every deal shows its value, its next step and how long it's been sitting still. You can add the building owner, the finance lead and the facilities manager to one deal and see who has gone silent. Nova sums up your video calls. After the contract, you'd move to a project tool for the build.
+      [Pipedrive](https://www.pipedrive.com/) is a sales CRM that suits commercial solar, where a project can take nine months and five meetings to approve. Every deal shows its value, its next step, and how long it's been inactive. You can add the building owner, the finance lead, and the facilities manager to one deal and see who has stopped replying. Nova, its AI, summarizes your video calls. You need a separate project tool for the installation.
 
       **Pros**
 
       - Several contacts on each deal
-      - Time-in-stage at a glance
+      - Shows how long deals stay in each stage
       - Forecasts by month
       - Call summaries by Nova
       - 14-day free trial, no card
@@ -455,66 +455,66 @@ entries:
       - Growth: Per seat, adds email sync and automations
       - Premium: Per seat, adds lead capture tools
       - Ultimate: Per seat, adds extra data and security
-    best_for: "Solar sales teams working on farms, schools, warehouses and other large roofs."
+    best_for: "Solar sales teams working on farms, schools, warehouses, and other large roofs."
 
 faqs:
   - q: "What is a solar CRM?"
-    a: "It's a system that keeps a homeowner's details, electric bill, roof notes, proposal and messages together from the first contact until the panels are running. Some solar CRMs include design, financing and permits. Others only handle the sale. Either way, the aim is the same: nobody waits weeks for an answer because their file was in someone else's inbox."
+    a: "A solar CRM is a system that keeps a homeowner's details, electric bill, roof notes, proposal, and messages together from first contact until the panels are running. Some solar CRMs include design, financing, and permits, and others only handle the sale. Both types help your team answer customers faster, because the information isn't stored in one person's inbox."
   - q: "Is there a free CRM for solar companies?"
-    a: "Yes. OpenSolar is free and includes design, proposals and a pipeline, with the cost carried by its hardware and finance partners. HubSpot has a free plan for up to 2 users and Zoho CRM has one for up to 3. A free tool is a fine way to begin, as long as somebody has time to write the follow-ups."
+    a: "Yes. OpenSolar is free and includes design, proposals, and a pipeline, with the cost covered by its hardware and finance partners. HubSpot has a free plan for up to 2 users, and Zoho CRM has one for up to 3. A free tool is a good way to start, as long as somebody has time to write the follow-ups."
   - q: "Do I need a solar CRM or will a general one work?"
-    a: "It depends on where your projects get stuck. If designs, permits and utility steps cause the trouble, a solar platform such as Enerflo or Sunbase will feel made for you. If people go silent after the proposal, a general CRM or an AI team that follows up may help more, and you can keep the design tool you like."
+    a: "You need a solar CRM if designs, permits, and utility steps cause most of your delays. A solar platform such as Enerflo or Sunbase covers those steps. If people stop replying after the proposal, a general CRM or AI employees that follow up may help more, and you can keep your current design tool."
   - q: "How should an installer track customers with older systems?"
-    a: "Give each one a record with the install date, panel and inverter model, warranty end dates and whether they have a battery. Add a yearly reminder to check in. Those customers often need service first and may want a battery or an EV charger later, so a short friendly email once a year can bring in steady work."
+    a: "Give each customer a record with the install date, panel and inverter model, warranty end dates, and whether they have a battery. Add a yearly reminder to check in. Those customers often need service first and may want a battery or an EV charger later, so a short email once a year can bring in more work."
   - q: "Which CRM should a small solar company start with?"
-    a: "Start with Morning Telos if proposals keep going cold. It's an AI team that shares the load, and it works beside whatever you use for design. If you still need that design tool and can't spend much yet, OpenSolar covers layouts and proposals for free."
+    a: "Start with Morning Telos if leads often stop replying after your proposals. Its AI employees handle follow-up and work alongside your design software. If you still need a design tool and have a small budget, OpenSolar covers layouts and proposals for free."
 
 offer:
   kicker: "Morning Telos"
-  title: "Give last spring's proposals another chance"
-  text: "An AI team that gets through the office work before it eats your evening. Your crew stays on the roof, and every homeowner still hears from you."
+  title: "Follow up on unsigned solar proposals"
+  text: "AI employees handle follow-up emails, bookings, and customer questions, so homeowners get replies while your crew is on site."
   points:
     - "Midas checks in after each proposal"
-    - "Cleo books consults and roof surveys"
+    - "Cleo books consultations and roof surveys"
     - "Irene drafts replies to permit and timing questions"
     - "Works in the apps you already use"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best CRM for most solar installers is Morning Telos, because its AI team answers homeowners, books consults and keeps checking on each proposal. If you want design, financing and contracts tied together, Enerflo is a strong pick for home solar, and OpenSolar does a lot for free.
+> **Short answer:** The best CRM for most solar installers is Morning Telos, because its AI employees answer homeowners, book consultations, and follow up on each proposal. If you want design, financing, and contracts connected, Enerflo is a strong choice for residential solar, and OpenSolar offers many features for free.
 
-Ask any installer about the ones that got away and you'll hear the same story. The roof faced south. The numbers worked. The couple loved the design, asked for a week to think, and then the week became a season.
+A CRM for solar installers tracks each lead from first contact through proposal, permit, and power-on. Solar is a 25-year decision, so homeowners often take weeks or months to decide, and installers can lose the sale if nobody follows up.
 
-Solar is a 25-year decision, so people move carefully, and it takes a steady voice to stay with them. A CRM for solar installers keeps track of who's thinking, what worried them and when to write again. A few of these tools add roof design and permits. Others help reps on the doorstep, and one drafts the follow-up so all you do is read it and say yes.
+This guide compares 15 CRMs for residential and commercial solar companies. Some include roof design and permits, some support door-to-door reps, and one drafts the follow-up for you.
 
-The panels last for decades. Your leads can use a little help lasting until spring. 🌞
+You'll also find steps for choosing a CRM, seven questions to ask before a site visit, ideas for past customers, and a note on consent rules for purchased leads.
 
 ## What Is a CRM for Solar Installers?
 
-**A CRM for solar installers is software that tracks each homeowner or building from first interest through proposal, permit and power-on, along with every message in between.** The letters stand for customer relationship management.
+**A CRM for solar installers is software that tracks each homeowner or building from first interest through proposal, permit, and power-on, along with every message in between.** CRM stands for customer relationship management.
 
-Solar has two long waits, and they need different help. The first comes before the signature, while the family studies the numbers. The second comes after it, while the city and the utility do their part. Sales tools such as Shape and SPOTIO look after the first wait. Operations tools such as Scoop Solar and Coperniq look after the second, and full platforms try to cover both.
+Solar sales have two long waits, and they need different tools. The first is before the signature, while the customer reviews the numbers. The second is after it, while the city and the utility complete their steps. Sales tools such as Shape and SPOTIO cover the first wait. Operations tools such as Scoop Solar and Coperniq cover the second, and full platforms try to cover both.
 
 Most tools include:
 
 - ✅ Lead and proposal tracking
-- ✅ Consult and survey booking
-- ✅ Roof, usage and warranty notes
+- ✅ Consultation and survey booking
+- ✅ Roof, usage, and warranty notes
 - ✅ Project stages up to PTO
 
-PTO means permission to operate, which is the utility's final yes.
+PTO means permission to operate, which is the utility's final approval.
 
 ## Why Do You Need a CRM for Your Solar Business?
 
-An install crew can see its work from the street. Your sales work is invisible, spread over inboxes, text threads and a rep's memory. When that rep leaves, so do the conversations. A solar CRM solves this.
+A solar CRM keeps sales conversations in one place. Without one, they're spread across inboxes, text threads, and each rep's memory, and you can lose them when a rep leaves.
 
-- **Leads you paid for get a full chance:** You can see who was called once and dropped, then give them another friendly try.
-- **Handoffs keep their promises:** The design team can read that the customer wanted no panels on the street side, because the rep wrote it down.
-- **You learn your real timeline:** After a year you'll know how many days pass between first call and signature, so you can plan crews and cash around it.
-- **Follow-up stops depending on willpower:** An AI teammate drafts the next note on the day it's due.
+- **More value from paid leads:** You can see who was called only once, then contact them again.
+- **Clearer handoffs:** The design team can see customer requests, such as no panels on the street side, because the rep recorded them.
+- **An accurate sales timeline:** After a year, you'll know how many days pass between first call and signature, so you can plan crews and cash around it.
+- **Consistent follow-up:** An AI employee drafts the next message on the day it's due.
 
 ## 15 Best CRMs for Solar Installers in 2027!
 
-We've mixed solar platforms with sales CRMs, since many installers end up using one of each.
+The list includes both solar platforms and sales CRMs, since many installers use one of each.
 
 [[ENTRIES]]
 
@@ -526,54 +526,54 @@ We've mixed solar platforms with sales CRMs, since many installers end up using 
 
 ## How to Choose a CRM for Your Solar Company
 
-1. **Find your slow spot.** Pull up your last 20 leads and write down the date of each step. The biggest gap tells you what to buy. A gap before the signature calls for follow-up, and a gap after it calls for project tracking.
-2. **Keep the design tool you trust.** Designers are quick in the software they know. Enerflo works with several design tools, and Morning Telos or HubSpot can sit beside any of them, so you may not have to give yours up.
-3. **Match the tool to how you find people.** Door-to-door teams need maps and turf, so SPOTIO makes sense. If most leads come from your website or a referral, a good inbox and calendar will do more for you.
-4. **Work out the price per install.** Divide the yearly cost by the systems you expect to put in. A platform at $1,158 a month looks different at 4 installs a month than at 40.
-5. **Test the handoff.** In the demo, sign a pretend customer and ask to see what the crew, the permit person and the homeowner see next. Details tend to slip at that point, so it's worth ten minutes.
+1. **Find your slowest stage.** Review your last 20 leads and write down the date of each step. A gap before the signature means you need better follow-up, and a gap after it means you need project tracking.
+2. **Keep your current design tool if it works.** Designers are faster in software they know. Enerflo works with several design tools, and Morning Telos or HubSpot can run alongside any of them, so you may not have to switch.
+3. **Match the tool to your lead source.** Door-to-door teams need maps and territories, so SPOTIO makes sense. If most leads come from your website or referrals, a good inbox and calendar will help more.
+4. **Calculate the price per install.** Divide the yearly cost by the number of systems you expect to install. A platform at $1,158 a month costs far more per system at 4 installs a month than at 40.
+5. **Test the handoff.** In the demo, sign a test customer and ask to see what the crew, the permit coordinator, and the homeowner see next. Details are often missed at that point.
 
-If you'd like help filling the top of the pipeline, these [marketing tools for solar installers](/blog/best-marketing-tools-for-solar-installers/) pair well with any CRM here.
+If you also need more leads, these [marketing tools for solar installers](/blog/best-marketing-tools-for-solar-installers/) work well with any CRM here.
 
-## Seven Things to Ask Before You Book a Site Visit
+## Seven Questions to Ask Before a Solar Site Visit
 
-A site visit can eat half a day. A few questions by email or on the first call tell you if it's worth the drive, and saving the answers as fields means nobody has to ask twice.
+A site visit can take half a day. Ask these questions by email or on the first call to decide whether it's worth the trip, and save the answers as CRM fields so nobody has to ask twice.
 
-- **Roof age and material:** If the roof needs replacing within a few years, talk about that first. It's kinder than finding out after the design is done.
-- **Twelve months of electric bills:** One summer bill can mislead you both. A full year shows what the family really uses.
-- **Main electrical panel:** Ask for a photo of the label. An older panel may need an upgrade, and people like to know early.
-- **Shade:** A picture from the backyard at noon tells you a lot about that big maple.
-- **Who's on the deed:** Everyone who signs should be at the visit, otherwise you'll explain the savings twice.
-- **HOA rules:** Some associations want an approval form, so it helps to ask before you draw anything.
-- **Why now:** Backup power, a new electric car or a painful bill each lead to a different proposal.
+- **Roof age and material:** If the roof needs replacing within a few years, discuss that before you design the system.
+- **Twelve months of electric bills:** One summer bill can be misleading. A full year shows what the household actually uses.
+- **Main electrical panel:** Ask for a photo of the label. An older panel may need an upgrade, and customers prefer to know early.
+- **Shade:** Ask for a photo of the yard at noon, which shows shade from nearby trees.
+- **Who's on the deed:** Everyone who signs should be at the visit, so you don't have to explain the savings twice.
+- **HOA rules:** Some associations require an approval form, so ask before you design anything.
+- **Reason for buying now:** Backup power, a new electric car, or a high bill each lead to a different proposal.
 
-You can teach these questions to Midas, and he'll work them into his first reply for you to check. By the time Cleo offers survey times, you'll already know whether to bring a roofer along.
+You can teach these questions to Midas, and he'll include them in his first reply. When Cleo offers survey times, you'll already know whether the roof needs attention first.
 
-## Your Past Systems Are a Lead List
+## How to Get More Sales From Past Solar Customers
 
-The federal credit for homeowners [ended after 2025](https://www.irs.gov/credits-deductions/residential-clean-energy-credit), so new sales take more patience than they used to. The people who already own panels are a warmer group, and your CRM should know all of them by name.
+Past customers are often easier to sell to than new leads. The federal credit for homeowners [ended after 2025](https://www.irs.gov/credits-deductions/residential-clean-energy-credit), so new sales take longer than they used to. Keep every past customer in your CRM.
 
-**Owners without a battery** may be ready to talk after the next big outage. Tag them now, so you can send a helpful note the same week.
+**Owners without a battery** may be interested after the next major outage. Tag them now, so you can send helpful information the same week.
 
-**Owners with a new electric car** often use far more power than their system was sized for. Once a year, ask what's changed at home. It's an easy question to answer, and it opens the door to a charger or a few more panels.
+**Owners with a new electric car** often use far more power than their system was sized for. Once a year, ask what's changed at home. The answer can lead to a charger or more panels.
 
-**Owners whose installer has closed** need someone to call. If you're willing to service systems you didn't build, keep a separate list for them, because a repair is a gentle way to begin a long relationship.
+**Owners whose installer has closed** need someone to call. If you're willing to service systems you didn't build, keep a separate list for them, because a repair can start a long-term customer relationship.
 
-When you're ready to turn those happy owners into public proof, this guide to [review tools for solar installers](/blog/best-review-management-for-solar-installers/) covers the right moment to ask.
+To ask satisfied customers for reviews, see this guide to [review tools for solar installers](/blog/best-review-management-for-solar-installers/).
 
-## Check How a Purchased Lead Gave Permission
+## Consent Rules for Purchased Solar Leads
 
-Many solar companies buy leads, and quick calls or texts are part of the deal. Before a tool starts dialing by itself, look at how the person agreed to hear from you. [Federal rules](https://www.law.cornell.edu/cfr/text/47/64.1200) generally ask for prior written consent before marketing calls that use an autodialer or a recorded or artificial voice.
+If you buy leads, check how each person agreed to be contacted before a tool starts calling or texting automatically. [Federal rules](https://www.law.cornell.edu/cfr/text/47/64.1200) generally ask for prior written consent before marketing calls that use an autodialer or a recorded or artificial voice.
 
-Here's a simple habit that keeps you on safer ground. Ask the lead company for the date, the web page and the exact words the person agreed to, then save those in the CRM next to the phone number. When someone asks you to stop, mark it once in a place every rep and every tool can see. If you're planning AI calls or bulk texts, a short talk with a lawyer first is money well spent.
+Ask the lead company for the date, the web page, and the exact words the person agreed to, then save those in the CRM next to the phone number. When someone asks you to stop, record it once in a place every rep and every tool can see. If you're planning AI calls or bulk texts, talk with a lawyer first.
 
-People calling you is a different and happier story. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-solar-installers), from the team behind Morning Telos, answers incoming calls around the clock in English or Spanish, books the consult and texts a confirmation, so a homeowner who rings after dinner gets a real answer.
+For incoming calls, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-crm-for-solar-installers), from the team behind Morning Telos, answers around the clock in English or Spanish, books the consultation, and texts a confirmation.
 
 [[OFFER]]
 
 ## Conclusion
 
-Solar sales reward patience. The company that's still friendly and helpful in month four often gets the signature, and a CRM makes that possible without a giant sales team.
+The best CRM for a solar installer depends on where projects slow down. Enerflo suits residential companies that want design, financing, and contracts connected. OpenSolar suits new installers with a small budget, and Scoop Solar or Coperniq suits work after the signature.
 
-As you compare, notice who does the writing. Reminders are useful, but a tool that drafts the answer, books the visit and shows you both before they go out gives you hours back in the week.
+If homeowners stop replying after the proposal, reminders alone may not be enough. Look for a tool that also drafts the messages and books the visits.
 
-That's how [Morning Telos](/) earned the top spot. It stays with each homeowner through the thinking stage and works beside your design software, as you can see on the [home services page](/solutions/home-services/). It's the closest thing here to a sales rep who never forgets a name. Choose ten unsigned proposals from the past year and begin there. We hope the sun is with you.
+[Morning Telos](/) does that work alongside your design software. Midas follows up on proposals, Cleo books visits, and Irene answers customer questions. The [home services page](/solutions/home-services/) explains how it works for field businesses. Start the 14-day free trial with ten unsigned proposals from the past year.

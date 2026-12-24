@@ -1,25 +1,25 @@
 ---
 title: "45+ Event Invitation Email Templates (Copy & Paste)"
-description: "Event invitation email templates for open houses, workshops, webinars, VIP evenings, business lunches and fundraisers, plus reminders and RSVP follow-ups."
+description: "Event invitation email templates for open houses, workshops, webinars, VIP evenings, business lunches, and fundraisers, plus reminders and RSVP follow-ups."
 category: templates
 date: 2027-03-14
 image: /img/blog/event-invitation-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, cleo]
 manual:
-  title: "Planning the event and writing the emails?"
-  text: "One evening can need a save-the-date, an invitation, two reminders and a thank-you. Give Cyrus the date, the place and the plan, and he'll draft the set while you sort out the chairs."
+  title: "Get your event emails written for you"
+  text: "One event can need a save-the-date, an invitation, two reminders, and a thank-you. Give Cyrus the date, the place, and the plan, and he drafts the full set."
   link_text: "See how Cyrus writes for you"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Every email for your event, drafted at once"
-  text: "Cyrus writes the invitation, the reminders and the thank-you as a set. You read them together, fix what you like and say when they can go."
+  title: "Draft every email for your event at once"
+  text: "Cyrus writes the invitation, the reminders, and the thank-you as one set, so the details and tone match in every email."
   points:
-    - "The whole series in one voice"
-    - "Reminders ready before you need them"
+    - "All event emails in one voice"
+    - "Reminders drafted in advance"
     - "Replies sorted in your inbox"
-    - "14-day trial, no card required"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
 promo: "With Morning Telos, you can ask [Cyrus](/ai-employees/ai-email-marketing/) for \"an invitation to our May open house, plus two reminders,\" and get all three as drafts."
 templates:
@@ -664,41 +664,41 @@ templates:
         [Your name]
 faqs:
   - q: "How do you write an event invitation email?"
-    a: "Put the event and the date in the subject line. In the first few lines, say what it is, when and where it's happening and why this person would enjoy it. Add the cost, parking and what to bring, then end with one way to reply and a date to do it by."
+    a: "To write an event invitation email, put the event and the date in the subject line. In the first few lines, say what it is, when and where it's happening, and why this person would enjoy it. Add the cost, parking, and what to bring, then end with one way to reply and a date to do it by."
   - q: "How far in advance should I send an event invitation?"
-    a: "Two to three weeks works for a local open house or a class. Give business events four to six weeks and anything involving travel two to three months. Online events can be shorter, at about 10 days, since people only have to free up an hour."
+    a: "Send invitations two to three weeks ahead for a local open house or a class. Business events need four to six weeks, and anything involving travel needs two to three months. Online events need less notice, about 10 days, since people only have to reserve an hour."
   - q: "How many reminders should I send before an event?"
-    a: "Two are usually enough for people who've said yes: one about a week before and one the day before. Online events do better with a third, about an hour ahead, because the link is easy to lose. People who haven't answered can get one gentle nudge."
+    a: "Two reminders are usually enough for people who've said yes: one about a week before and one the day before. Online events do better with a third, about an hour ahead, because the link is easy to lose. Send one follow-up to people who haven't answered."
   - q: "What's a good subject line for an event invitation?"
-    a: "Give the reader something to picture, along with the day. \"Make your own wreath with us on December 5\" tells them more than \"You're invited!\" If it's a formal event, plain wording such as \"You're invited: Spring Gala, May 8\" suits the occasion."
+    a: "A good subject line names the event or activity and the date. \"Make your own wreath with us on December 5\" tells the reader more than \"You're invited!\" For a formal event, plain wording such as \"You're invited: Spring Gala, May 8\" works well."
   - q: "How do I get more people to RSVP?"
-    a: "Ask for a yes or a no, give a clear date and explain why you need to know. \"The kitchen needs a number by Tuesday\" works because it's true and easy to help with. Writing to your 20 likeliest guests one at a time also brings more answers than a single email to all."
+    a: "To get more RSVPs, ask for a yes or a no, give a clear date, and explain why you need to know. \"The kitchen needs a number by Tuesday\" works because it gives people a real reason to answer. Individual emails to your 20 most likely guests also bring more answers than a single email to everyone."
 ---
-> **Short answer:** A good event invitation email says what's happening, when, where and why this person would enjoy it, then asks for a yes or no by a certain day. For example: "Hi Omar, we're opening the workshop on Saturday, June 5, from 10 to 2. Come see how the tables are made. There's coffee, and dogs are welcome. Can you make it?"
+> **Short answer:** A good event invitation email says what's happening, when, where, and why this person would enjoy it, then asks for a yes or no by a certain day. For example: "Hi Omar, we're opening the workshop on Saturday, June 5, from 10 to 2. Come see how the tables are made. There's coffee, and dogs are welcome. Can you make it?"
 
-You can picture the room full. The hard part is the week before, when you've had nine replies, you don't know how many chairs to rent and somebody has asked where to park for the fourth time.
+Event invitation emails tell guests what's happening, when, and where, and ask them to reply by a set date. When an invitation leaves out practical details, you get fewer replies, and you spend the last week answering the same questions about parking and times.
 
-A lot of that comes down to the emails. When the invitation answers the practical questions and the reminders arrive at the right moment, people turn up, and they turn up at the right door.
+This page has 46 event invitation email templates for businesses and community groups. They follow an event from the first save-the-date to the thank-you afterward, with versions for open houses, classes, webinars, private evenings, work events, and fundraisers. There are also emails for events that are full, moved, or canceled.
 
-This page has 46 templates that follow an event from the first save-the-date to the thank-you afterward. There are versions for open houses, classes, webinars, private evenings, work events and good causes, along with the awkward ones for when you're full, moving or calling it off.
+You'll also find a schedule that shows when to send each email, plus tips for collecting RSVPs and estimating attendance.
 
 ## What Makes a Good Event Invitation Email?
 
-- **It gives people a picture.** "Eat pizza, fix the playground" is easier to say yes to than "Annual fundraising event."
-- **It puts the facts on their own lines.** Guests come back to this email on the day, standing on a sidewalk, to find the address. Make it easy to spot.
-- **It says what it'll be like.** Will there be a speech? Do they have to talk to strangers? Can they leave early? Nervous guests want to know, and most won't ask.
-- **It asks for an answer either way.** A no is useful, and offering it as a choice tends to bring more replies.
-- **It gives a real deadline.** "By Tuesday, because the caterer needs numbers" is a reason people respect.
+- **It describes the event clearly.** "Eat pizza, fix the playground" tells people more than "Annual fundraising event."
+- **It puts the key facts on separate lines.** Guests often open the email again on the day to find the address, so make it easy to see.
+- **It explains what to expect.** Say if there's a speech, if guests need to network, and if they can leave early. Some guests want to know and won't ask.
+- **It asks for an answer either way.** A no helps you plan, and giving people that option tends to bring more replies.
+- **It gives a real deadline.** "By Tuesday, because the caterer needs numbers" gives people a reason to answer on time.
 
 ## 46 Event Invitation Email Templates
 
-Read your finished version once as if you'd never heard of the event. Anything you'd have to ask is something to add.
+Before you send your version, read it as if you'd never heard of the event. If you'd have a question, add the answer.
 
 ### Save-the-dates
 
 [[TPL save]]
 
-### Open houses, openings and parties
+### Open houses, openings, and parties
 
 [[TPL open]]
 
@@ -708,7 +708,7 @@ Read your finished version once as if you'd never heard of the event. Anything y
 
 ### Webinars and online events
 
-Always include the time zone. Guests will turn up an hour early or late without it.
+Always include the time zone. Without it, some guests will join an hour early or late.
 
 [[TPL online]]
 
@@ -716,7 +716,7 @@ Always include the time zone. Guests will turn up an hour early or late without 
 
 ### Personal and VIP invitations
 
-Send these one at a time from your own address. An invitation like this loses its charm if the reader can tell that 400 others got it.
+Send these one at a time from your own address. A personal invitation is less effective if the reader can tell that 400 others received it.
 
 [[TPL vip]]
 
@@ -740,51 +740,51 @@ Send these one at a time from your own address. An invitation like this loses it
 
 [[MANUAL]]
 
-## Count Backward From the Day
+## When to Send Event Invitation Emails
 
-It's easier to plan from the event date than from today. Pick the column that matches yours.
+Plan your emails backward from the event date. Use the column that matches your type of event.
 
 | Email | Local event | Business event | Online event |
 |---|---|---|---|
 | Save-the-date | Skip it | 2 to 3 months before | Skip it |
 | Invitation | 3 weeks before | 4 to 6 weeks before | 10 to 14 days before |
-| Nudge to people who haven't answered | 10 days before | 2 weeks before | 4 days before |
-| Everything in one place | 1 week before | 1 week before | The day before |
+| Follow-up to people who haven't answered | 10 days before | 2 weeks before | 4 days before |
+| Full event details | 1 week before | 1 week before | The day before |
 | Short reminder | The day before | The day before | 1 hour before |
 | Thank-you and photos | Within 2 days | Within 2 days | Same day, with the recording |
 
-If your list is long, check how many emails your account can send. A Google Workspace account, for instance, stops at [2,000 messages a day](https://support.google.com/a/answer/166852?hl=en), and trial accounts get 500. Bigger guest lists are better off with an email platform.
+If your list is long, check how many emails your account can send. For example, a Google Workspace account is limited to [2,000 messages a day](https://support.google.com/a/answer/166852?hl=en), and trial accounts get 500. For larger guest lists, use an email platform.
 
-## Collecting RSVPs Without Losing Track
+## How to Collect and Track RSVPs
 
-For 15 guests, replies to your inbox are fine. By 50, you'll want a form, because you'll be asking about plus-ones, allergies and which session people chose, and you'll need a total at the end.
+For 15 guests, you can manage replies in your inbox. For 50 or more, use a form, because you'll need to track plus-ones, allergies, and session choices, and get a total at the end.
 
-[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=event-invitation-email-templates), from the team behind Morning Telos, has [79 event forms](https://tryclaritia.com/templates/group/events?utm_source=morningtelos&utm_medium=blog&utm_campaign=event-invitation-email-templates) you can start from, and 12 of them are for RSVPs. There are versions for tickets with a running total, webinars, workshops and even birthday parties. A follow-up email can go out by itself when someone fills one in, so guests get their confirmation while you're on the phone with the caterer.
+[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=event-invitation-email-templates), from the team behind Morning Telos, has [79 event forms](https://tryclaritia.com/templates/group/events?utm_source=morningtelos&utm_medium=blog&utm_campaign=event-invitation-email-templates) you can start from, and 12 of them are for RSVPs. There are versions for tickets with a running total, webinars, workshops, and birthday parties. When someone fills one in, a follow-up email can go out automatically, so guests get their confirmation right away.
 
 ![Claritia homepage, where you can plan an event's emails, posts and registration form](/img/blog/shots/claritia.webp)
 
-Whatever you use, keep the form short. Name, headcount and food needs cover most events, and every extra question gives someone a reason to do it later.
+Keep the form short with any tool you use. Name, headcount, and food needs cover most events, and extra questions make people more likely to put it off.
 
-## How Many People Will Actually Come?
+## How to Estimate Event Attendance
 
-Fewer than said yes, nearly always. Free events usually lose the most people, because it costs nothing to skip them. Paid ones tend to hold up better.
+Expect fewer people than said yes. Free events usually have the most no-shows, because it costs nothing to skip them. Paid events tend to have better attendance.
 
-There's no single number we could give you that would hold for every event. What helps is keeping your own. After each one, write down how many you invited, how many said yes and how many walked in. By your third event, you'll have a fair idea of how many chairs to put out, and you'll sleep better the night before.
+No single percentage applies to every event, so keep your own records. After each event, write down how many people you invited, how many said yes, and how many attended. By your third event, you'll have a reasonable estimate for seating and catering.
 
-Two small things tend to help. Ask people to do something before they arrive, such as sending a question or choosing a dish, because they've then already begun taking part. And make cancelling easy, so you hear about the empty seats in time to fill them.
+Two steps tend to improve attendance. First, ask people to do something before they arrive, such as sending a question or choosing a dish, because it involves them early. Second, make it easy to cancel, so you hear about empty seats in time to fill them.
 
-## Who Does What in Morning Telos
+## How Morning Telos Helps with Event Emails
 
-Cyrus drafts the emails. [Cleo](/ai-employees/ai-scheduling-assistant/) keeps your calendar straight, which matters when 12 guests want a private viewing after the open house. If the event is public, Leo can write the posts that point people to it.
+Cyrus, the AI email marketing employee, drafts your event emails. [Cleo](/ai-employees/ai-scheduling-assistant/) manages your calendar, which helps when 12 guests want a private viewing after the open house. If the event is public, Leo can write the social posts that promote it.
 
-They won't answer your phone, though, so if guests will be calling for directions, make sure somebody's free to pick up.
+Morning Telos doesn't answer phone calls, so make sure someone is available if guests will call for directions.
 
-If you're opening a new location, our [grand opening post templates](/blog/grand-opening-post-templates/) cover the social side. For the people who said yes and never showed, these [no-show follow-up emails](/blog/no-show-follow-up-email-templates/) are a gentle way back.
+If you're opening a new location, use our [grand opening post templates](/blog/grand-opening-post-templates/) for social media. For people who said yes and didn't attend, send one of these [no-show follow-up emails](/blog/no-show-follow-up-email-templates/).
 
 [[OFFER]]
 
-## Start With the First Ten Names
+## Start with Ten Personal Invitations
 
-Before you write to the whole list, choose ten people you'd love to see there and send each of them a personal invitation. A few early yeses take the worry out of the rest, and you can tell everyone else who's coming.
+Before you email the whole list, choose ten people you most want to attend and send each of them a personal invitation. A few early replies help you plan, and you can mention who's coming when you invite everyone else.
 
-When you need the other emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=event-invitation-email-templates) and let Cyrus write the set. Agents who host open houses every weekend can read more on the [real estate page](/solutions/real-estate/). We hope you run out of chairs.
+For the rest of the emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=event-invitation-email-templates) and have Cyrus write the set. If you're an agent who hosts open houses, the [real estate page](/solutions/real-estate/) explains how the AI team can help.

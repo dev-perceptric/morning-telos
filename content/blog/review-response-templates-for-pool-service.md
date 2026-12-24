@@ -1,27 +1,27 @@
 ---
 title: "25+ Review Response Templates for Pool Service Companies"
-description: "Copy-and-paste review replies for pool companies: weekly service, green pools, new pumps, openings and closings, cloudy water, skipped visits and price rises."
+description: "Copy and paste 31 review response templates for pool service companies, covering weekly service, green pools, equipment, openings, and water complaints."
 category: templates
 date: 2027-04-13
 image: /img/blog/review-response-templates-for-pool-service.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, cyrus]
 manual:
-  title: "Reviews waiting while you're on the route?"
-  text: "Twenty pools a day doesn't leave much time for Google. Drop a review into the chat and Irene writes a reply in your tone. If it's about water quality or a safety worry, she hands it to you with the key points so you can answer it yourself."
+  title: "No time to reply to reviews?"
+  text: "Pool routes leave little time for Google reviews. Paste a review into the chat, and Irene writes a reply in your tone. If it's about water quality or safety, she passes it to you with the key points so you can answer it yourself."
   link_text: "See how Irene works"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Kind replies, even in the middle of July"
-  text: "Irene drafts review replies and answers customer emails from what you've taught her about your service. Cyrus writes the opening and closing reminders. You read everything before it goes out."
+  title: "Review replies during your busiest season"
+  text: "Irene drafts review replies and answers customer emails using what you've taught her about your service. Cyrus writes the opening and closing reminders."
   points:
     - "Replies drafted from the review itself"
-    - "Water complaints passed straight to you"
+    - "Water complaints sent straight to you"
     - "Opening and closing emails written"
     - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Reviews tend to arrive in the same hot weeks when you've got the least time. [Irene](/ai-employees/ai-customer-support/), who looks after customers in Morning Telos, can turn a week's worth into drafts so you can read through them over coffee and post the ones you like."
+promo: "Most reviews arrive during the summer, when pool companies have the least time to answer. [Irene](/ai-employees/ai-customer-support/), who handles customer support in Morning Telos, can draft replies to a week's worth of reviews for you to edit and post."
 templates:
   weekly:
     - title: "The pool is always blue"
@@ -126,54 +126,54 @@ templates:
         Thank you for sharing this, [Name]. I took over [Business] in [month and year], and I'm sorry about the service you had before that. If you'd be willing to give the new team a try, I'd be glad to do the first visit with you there. [Owner name], [Phone]
 faqs:
   - q: "How do I reply when a customer says their pool turned green?"
-    a: "Apologize, say you're looking at the visit notes and offer to come in person. Leave out possible causes like a broken timer or a heavy storm until you've checked, even if you suspect one. If it does turn out to be the equipment, you can explain that face to face and show them the reading."
+    a: "Apologize, say you're looking at the visit notes, and offer to come in person. Don't mention possible causes, such as a broken timer or a heavy storm, until you've checked, even if you suspect one. If it turns out to be the equipment, you can explain that in person and show the customer the reading."
   - q: "Should I share test results in a public reply?"
-    a: "It's kinder and safer to send them privately. A number like \"chlorine 0.5\" means little to most readers and can start an argument in the comments. In public, say that you tested the water and sent the results. Then email the customer the readings, what they mean and what you did about them."
+    a: "No, it's safer to send test results privately. A number like \"chlorine 0.5\" means little to most readers and can start an argument in the comments. In public, say that you tested the water and sent the results. Then email the customer the readings, what they mean, and what you did about them."
   - q: "What should I do if a review says someone got sick from the pool?"
-    a: "Call the customer before you write anything, and ask them to keep everyone out until the water is tested. Keep the public reply to two or three sentences with your phone number. Save your service records, and let your insurance company know if someone needed medical care."
+    a: "Call the customer before you write anything, and ask them to keep everyone out until the water is tested. Keep the public reply to two or three sentences with your phone number. Save your service records, and tell your insurance company if someone needed medical care."
   - q: "How quickly should a pool company answer reviews?"
-    a: "Within a day for a complaint and within a week for a compliment is a good target. In peak season that can be tough, so try setting aside 15 minutes on a slower route day. A thoughtful reply on Friday beats a rushed one from the truck on Tuesday."
+    a: "Reply within a day to a complaint and within a week to a compliment. In peak season, set aside 15 minutes on a slower route day. A thoughtful reply later in the week is better than a rushed one."
   - q: "Can AI help me answer pool service reviews?"
-    a: "Yes, with the writing. You paste a review into Morning Telos and Irene drafts a reply you can edit. You post it on Google yourself, because Morning Telos doesn't publish to review sites. Anything about safety or a refund goes to you first. Starter costs $49 a month after a 14-day free trial."
+    a: "Yes, AI can write the drafts. You paste a review into Morning Telos, and Irene drafts a reply you can edit. You post it on Google yourself, because Morning Telos doesn't publish to review sites. Anything about safety or a refund goes to you first. Starter costs $49 a month after a 14-day free trial."
 sources:
   - title: "CDC: Home pool and hot tub water treatment and testing"
     url: "https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html"
   - title: "Google Business Profile Help: manage customer reviews"
     url: "https://support.google.com/business/answer/3474050"
 ---
-> **Short answer:** Thank happy customers with a detail from their pool, and answer water complaints with an apology, a visit and your phone number. For example: "I'm sorry the water isn't clear, [Name]. I'd like to test it before I say why. Could someone come by Thursday? My direct number is [Phone]."
+> **Short answer:** Thank happy customers with a detail from their pool, and answer water complaints with an apology, a visit, and your phone number. For example: "I'm sorry the water isn't clear, [Name]. I'd like to test it before I say why. Could someone come by Thursday? My direct number is [Phone]."
 
-A pool customer hardly ever watches you work. They see the water, and they judge the whole service by its color. When it's blue, the reviews are short and sweet. When it turns green the day before a birthday party, you'll hear about it, sometimes in capital letters.
+Review response templates help pool service companies reply quickly to both thanks and complaints. Customers rarely see the work, so they judge the service by the color of the water. Short compliments are easy to answer, but a complaint about a green pool needs careful wording.
 
-Your reply is a chance to show the next customer how you handle both. This page has 31 of them, written for owners and office managers at pool cleaning and repair companies. There are thank-yous for weekly service and rescued pools, notes for new pumps and spring openings, and careful wording for the harder ones, like a skipped visit or a swimmer with red eyes.
+This page has 31 templates for owners and office managers at pool cleaning and repair companies. They cover weekly service, green pools, new equipment, openings and closings, skipped visits, and complaints about irritated eyes.
 
-You're welcome to copy them word for word. They'll read even better once you've added something only you would know, like the slide or the dog.
+You can copy them word for word, but they work better with a detail from the customer's pool. After the templates, you'll find a guide to checking your service log and steps for reviews that mention health symptoms.
 
-## What Belongs in a Pool Review Reply?
+## What to Include in a Pool Service Review Reply
 
-- **A detail from the backyard.** The new heater, the oak that drops leaves in October or the grandkids' visit. It shows a person read the review.
-- **What happens next.** For a problem, that's a day and a name. "We'll look into it" leaves everyone wondering.
-- **No guesses about the cause.** Cloudy water can come from the filter, the chemistry, the weather or last night's party. If you name one in public and it's wrong, you'll have to walk it back.
-- **No blame, even gentle blame.** "The timer was switched off" may be true, and it still reads as "this is your fault" to a stranger. Save it for the visit.
-- **Your own name on anything serious.** People calm down faster when the owner is the one writing.
+- **A specific detail.** Mention the new heater, the tree that drops leaves in October, or a family visit. It shows a person read the review.
+- **The next step.** For a problem, give a day and a name. "We'll look into it" doesn't tell the customer what will happen.
+- **No guesses about the cause.** Cloudy water can come from the filter, the chemistry, the weather, or heavy use. If you name a cause in public and it's wrong, you'll have to correct it.
+- **No blame.** "The timer was switched off" may be true, but other readers will see it as blaming the customer. Save it for the visit.
+- **The owner's name on serious complaints.** Customers calm down faster when the owner replies.
 
 ## 31 Review Response Templates for Pool Service
 
-Swap in the real names and details, and change a few words each time so your replies don't all look alike.
+Replace the placeholders with real names and details, and change a few words each time so your replies don't all look alike.
 
 ### Weekly Service
 
-Your best customers may not write much, since there's little to say when everything works. A warm answer lets them know you noticed.
+Regular customers often leave short reviews. Thank them and mention something specific about their pool or service.
 
 [[TPL weekly]]
 
-### Green Pools and Party Rescues
+### Green Pools and Urgent Cleanups
 
 [[TPL rescue]]
 
-### Pumps, Heaters and Other Equipment
+### Pumps, Heaters, and Other Equipment
 
-Someone who has just spent a good deal of money on equipment likes to hear it was a sound choice. A small tip on using it is a nice extra.
+Customers who have just paid for equipment want to know it was a good choice. Add a short tip on using it.
 
 [[TPL equipment]]
 
@@ -181,70 +181,70 @@ Someone who has just spent a good deal of money on equipment likes to hear it wa
 
 [[TPL openings]]
 
-### Kind Words About Your Techs
+### Compliments About Your Techs
 
 [[TPL people]]
 
 [[PROMO]]
 
-### Mostly Happy Customers
+### Three-Star and Four-Star Reviews
 
-Three and four stars often come from people who want to stay with you and are telling you how to keep them. It's worth fixing the small thing they mention and saying so.
+Three- and four-star reviews often come from customers who want to stay with you and are telling you what to improve. Fix the problem they mention, and say so in your reply.
 
 [[TPL mixed]]
 
-### Complaints About Water, Visits and Bills
+### Complaints About Water, Visits, and Bills
 
-Before you type a word here, look at the table further down. Two minutes with the service log will save you from promising something you can't stand behind.
+Before you answer a complaint, check the service log using the table later on this page. This keeps you from promising something you can't support.
 
 [[TPL complaints]]
 
-### Reviews That Don't Quite Fit
+### Unusual or Mistaken Reviews
 
 [[TPL odd]]
 
 [[MANUAL]]
 
-## Open the Service Log Before You Reply
+## Check the Service Log Before You Reply
 
-Pool companies have something most trades don't: a dated record of nearly every visit. It's the best tool you have for a tough review, as long as you use it to understand what happened and leave the arguing out of it.
+Your service log is a dated record of nearly every visit, so check it before you answer a complaint. Use it to understand what happened, not to argue with the customer in public.
 
-| The review says | What to look up first | Fine to say in public | Better said by phone |
+| The review says | What to look up first | What to say in public | What to say by phone |
 |---|---|---|---|
 | "It's green again" | Chlorine readings, filter run time, last brushing | "I'm going over our visit notes today" | The timer was off, or the filter needs replacing |
 | "They never came" | Photo or time stamp for that day | "I'm checking the route records" | "We have a photo from 9:14 that morning" |
 | "The water burns" | The last pH and chlorine readings | "Please stay out until we test it" | The numbers, and what you added |
-| "They stained my steps" | What was added, the age of the surface, metals in the fill water | "I'd like to see it in person" | Possible causes and who pays |
+| "They stained my steps" | What was added, the age of the surface, and metals in the fill water | "I'd like to see it in person" | Possible causes and who pays |
 | "They keep raising the price" | The date and wording of your notice | "Let's go over your plan" | Any credit you're willing to give |
 
-If your notes are thin, that's useful to know too. A photo and two readings from each stop take a tech under a minute, and they'll help you the next time a visit is questioned.
+If your notes are incomplete, start adding more detail now. A photo and two readings from each stop take a tech under a minute, and they help the next time a customer questions a visit.
 
-## When a Review Mentions Eyes, Skin or a Strong Smell
+## How to Handle Reviews About Eyes, Skin, or a Strong Smell
 
-This kind deserves a phone call before a written reply. Someone's child may be uncomfortable, and the review might be the only warning you get.
+Call the customer before you write a reply to this kind of review. Someone may be uncomfortable, and the review might be the only warning you get.
 
-Ask the family to stay out of the water, then test it as soon as you can get there. For home pools, the CDC recommends [a pH between 7.0 and 7.8 and at least 1 ppm of chlorine](https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html), or at least 2 ppm when the pool uses a stabilizer (cyanuric acid). Send the readings to the customer in writing along with what you adjusted. If anyone feels unwell, a doctor should be the one to say why, so it's best to leave that question to them.
+Ask the family to stay out of the water, then test it as soon as you can. For home pools, the CDC recommends [a pH between 7.0 and 7.8 and at least 1 ppm of chlorine](https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html), or at least 2 ppm when the pool uses a stabilizer (cyanuric acid). Send the readings to the customer in writing, along with what you adjusted. If anyone feels unwell, leave the question of the cause to a doctor.
 
-Once the water is right, you can go back and [edit or add to your public reply](https://support.google.com/business/answer/3474050): "Thank you for letting us come out the same day, [Name]. The water has been tested and corrected, and you have the readings in your email."
+After the water is corrected, you can [edit or add to your public reply](https://support.google.com/business/answer/3474050): "Thank you for letting us come out the same day, [Name]. The water has been tested and corrected, and you have the readings in your email."
 
-## Answering Water Questions Before They Become Reviews
+## Answer Water Questions Before They Become Reviews
 
-A lot of unhappy pool reviews began as a small question that sat unanswered over a weekend. Can we swim after a storm? Why is it cloudy the day after service? Is it normal for the pump to be off?
+Many negative pool reviews start as a question that nobody answered over a weekend. Common ones include whether it's safe to swim after a storm, why the water is cloudy the day after service, and whether the pump should be off.
 
-If those come in through your website or WhatsApp, a help desk can catch them. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-pool-service), from the team behind Morning Telos, answers chats, emails and WhatsApp messages using help articles you've written, and it checks each answer against them before replying. When it isn't sure, your team gets the conversation. [Plans start at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-pool-service), and that includes 3 seats and 300 AI conversations.
+If those questions come in through your website or WhatsApp, a help desk can answer them. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-pool-service), from the team behind Morning Telos, answers chats, emails, and WhatsApp messages using help articles you've written, and it checks each answer against them before replying. When it isn't sure, your team gets the conversation. [Plans start at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=review-response-templates-for-pool-service), and that includes 3 seats and 300 AI conversations.
 
 ![MagpieReply homepage](/img/blog/shots/magpiereply.webp)
 
-Inside Morning Telos, the job is a bit different. Irene works through your customer emails each morning and drafts replies, and she can send a review request by email once a job is marked done. You'll see her routine in the middle of the list below.
+Morning Telos handles the email side. Irene works through your customer emails each morning and drafts replies, and she can send a review request by email once a job is marked done. Her routine appears in the middle of the list below.
 
 ![The Routines page in Morning Telos, with a review request that goes out after each finished job (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-For more on asking, these [review request templates](/blog/review-request-templates/) work well for openings and repairs. And if your service log lives on paper, our guide to the [best scheduling software for pool service](/blog/best-scheduling-software-for-pool-service/) covers apps that keep the readings and photos from each stop for you.
+To ask for more reviews, use these [review request templates](/blog/review-request-templates/), which work well for openings and repairs. If your service log is on paper, the guide to the [best scheduling software for pool service](/blog/best-scheduling-software-for-pool-service/) covers apps that save the readings and photos from each stop.
 
 [[OFFER]]
 
-## Start With the Unhappy One
+## Reply to Your Unanswered Complaints First
 
-If there's a complaint on your profile without an answer, give that one ten minutes today. Check the log, pick the closest template and add your phone number. Future customers read those first, and a calm reply can do more for you than another five-star review.
+If you have a complaint on your profile without a reply, answer it first. Check the log, choose the closest template, and add your phone number. Future customers often read complaints first, and a calm reply can help more than another five-star review.
 
-Whenever you'd like help keeping up, [Morning Telos is free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-pool-service). You can also see what the team does for other [home service companies](/solutions/home-services/). Here's to a clear, calm summer.
+For help keeping up with replies, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=review-response-templates-for-pool-service). You can also see how its AI employees work for other [home service companies](/solutions/home-services/).

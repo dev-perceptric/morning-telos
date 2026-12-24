@@ -1,27 +1,27 @@
 ---
 title: "40+ Price Increase Email Templates (Copy & Paste)"
-description: "Price increase email templates for clients, members, subscribers and wholesale buyers, plus replies for people who ask for the old rate, cancel or complain."
+description: "Price increase email templates for clients, members, subscribers, and wholesale buyers, plus replies to people who ask for the old rate, cancel, or complain."
 category: templates
 date: 2027-02-19
 image: /img/blog/price-increase-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene]
 manual:
-  title: "Rewriting the same letter for each client?"
-  text: "Your ten-year client and last month's sign-up shouldn't get the same wording. Give Cyrus the new rates and he'll draft a version for each group."
+  title: "Draft a price letter for each customer group"
+  text: "Long-term clients and new sign-ups need different wording. Give Cyrus the new rates, and he drafts a version for each group."
   link_text: "See how Cyrus handles client emails"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "The letter and the replies, both drafted"
-  text: "Cyrus drafts the price letter for each group of customers. When answers come in, Irene drafts a calm reply to each one for you to look over."
+  title: "Drafts for the letter and the replies"
+  text: "Cyrus drafts the price letter for each group of customers. When people respond, Irene drafts a reply to each one."
   points:
     - "A version for each type of customer"
-    - "Nothing sent until you've checked the figures"
-    - "Drafted replies to the hard questions"
-    - "Try it for 14 days, no card"
+    - "Your old and new rates in each draft"
+    - "Drafted replies to difficult questions"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
-promo: "Price letters are easier to send when someone else has written the first draft. In Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) can turn your list of old and new rates into an email for each group."
+promo: "If you have several customer groups to write to, [Cyrus](/ai-employees/ai-email-marketing/) in Morning Telos can turn your list of old and new rates into an email for each one."
 templates:
   plain:
     - title: "The standard notice"
@@ -543,35 +543,35 @@ templates:
         [Your name], owner
 faqs:
   - q: "How do you tell customers you're raising prices?"
-    a: "Give the old price, the new price and the start date in the first few lines. Add one honest reason, say what they can still get at today's rate and invite questions. Write to them directly before the new number shows up on an invoice or your website."
+    a: "Give the old price, the new price, and the start date in the first few lines. Add one honest reason, say what they can still get at today's rate, and invite questions. Write to customers directly before the new price appears on an invoice or your website."
   - q: "How much notice should I give for a price increase?"
-    a: "About 30 days is comfortable for regular customers, and 60 to 90 days suits business clients who set budgets. Read your contract first, because it may name a period. Automatic renewals can have legal notice rules as well, and those vary by state."
+    a: "About 30 days suits regular customers, and 60 to 90 days suits business clients who set budgets. Read your contract first, because it may name a period. Automatic renewals can have legal notice rules as well, and those vary by state."
   - q: "Should I explain why my prices are going up?"
-    a: "One sentence is usually enough. A single clear reason, such as higher wages or a costlier material, sounds believable. A long list of reasons can read like you're nervous about the price, which invites people to argue with it."
+    a: "Yes, but one sentence is usually enough. A single clear reason, such as higher wages or a costlier material, is believable. A long list of reasons can make you seem unsure about the price, which invites people to argue with it."
   - q: "Should I apologize for raising my prices?"
-    a: "You can be kind without saying sorry. Try \"I know this isn't fun to read\" or \"I appreciate your understanding.\" Save real apologies for things that went wrong, such as giving someone less notice than you'd promised."
+    a: "You don't need to apologize, but you can be considerate. Try \"I appreciate your understanding.\" Save apologies for things that went wrong, such as giving someone less notice than you'd promised."
   - q: "What if a customer refuses to pay the new price?"
-    a: "Ask what they could manage, then see if a smaller plan or fewer visits gets you there. If nothing fits, part on good terms and help them move. People who leave happily sometimes come back, and they still tell their friends about you."
+    a: "Ask what they could manage, then see if a smaller plan or fewer visits fits that budget. If nothing works, end the relationship on good terms and help them move. Customers who leave on good terms sometimes come back, and they may still recommend you."
 ---
-> **Short answer:** A price increase email should give the old price, the new price and the date near the top, with one short reason and a way to reach you. For example: "Hi Jo, from May 1 your weekly clean will be $165. It's $150 now. We're raising pay for the crew, and I'd like to keep them. Any questions, I'm on 555-0142."
+> **Short answer:** A price increase email should give the old price, the new price, and the date near the top, with one short reason and a way to reach you. For example: "Hi Jo, from May 1 your weekly clean will be $165. It's $150 now. We're raising pay for the crew so we can keep our experienced staff. If you have any questions, call me on 555-0142."
 
-You've put this off for a while, haven't you? Most owners do. Costs went up, the numbers stopped working, and the email still sat in drafts because you could picture exactly who'd be upset.
+A price increase email tells customers what they'll pay, when the change starts, and why. Many owners delay sending one because they expect complaints, even when higher costs have already cut into their margins.
 
-The good news is that a clear, early notice tends to go better than you fear. Most people know that costs rise, and what tends to bother them is finding out from a bill.
+Clear, early notice usually gets a better response than owners expect. Most people know that costs rise, and they're more likely to object if they find out from a bill.
 
-Below are 42 templates to help you say it. The first ones are plain notices. Then there are versions with a reason, letters for loyal clients, memberships, contracts and products, ways to soften the change, and answers to the replies you're dreading.
+This guide includes 42 templates for service businesses, memberships, and product sellers. They cover plain notices, notices with a reason, letters for long-time clients, contracts, ways to soften the change, and replies to difficult responses. You'll also find advice on notice periods and a way to calculate how many customers you could afford to lose.
 
 ## What Makes a Good Price Increase Email?
 
-- **The number comes early.** Readers scan for it. If they have to dig through three paragraphs about your journey, they'll assume you're hiding something.
-- **It gives a date and says what the date means.** Does it count from the booking, the visit or the bill? A line on this will save you a dozen replies.
-- **It has one reason.** Choose the truest one and leave the others out.
-- **It says what stays the same.** Their Tuesday slot and their usual stylist may matter more to them than the extra few dollars.
-- **It sounds settled.** Phrases such as "we're hoping to" or "unfortunately we may need to" suggest the price is open to debate. If it's decided, say so warmly.
+- **The price comes early.** Readers look for it first. If it's several paragraphs down, they may assume you're hiding something.
+- **It gives a date and says what the date means.** State whether it applies from the booking, the visit, or the bill. One line on this prevents many follow-up questions.
+- **It has one reason.** Choose the most accurate one and leave the others out.
+- **It says what stays the same.** Their regular time slot and usual staff member may matter more to them than a few extra dollars.
+- **It sounds final.** Phrases such as "we're hoping to" or "unfortunately we may need to" suggest the price is open to debate. If it's decided, say so in a friendly way.
 
 ## 42 Price Increase Email Templates
 
-Check every figure twice before you send, and then ask somebody else to look. A wrong number in this email is painful to take back.
+Check every figure twice before you send, and then ask somebody else to check. A wrong price in this email is hard to correct later.
 
 ### Plain notices
 
@@ -583,27 +583,27 @@ Check every figure twice before you send, and then ask somebody else to look. A 
 
 ### Long-time clients
 
-If you can count these people on your fingers, phone them first. The email can follow as a record of what you agreed.
+If you only have a few long-time clients, phone them first. The email can follow as a record of what you agreed.
 
 [[TPL longtime]]
 
-### Memberships, subscriptions and lessons
+### Memberships, subscriptions, and lessons
 
 [[TPL members]]
 
 [[PROMO]]
 
-### Contracts, retainers and quotes
+### Contracts, retainers, and quotes
 
 [[TPL contracts]]
 
-### Products, menus and wholesale
+### Products, menus, and wholesale
 
 [[TPL products]]
 
 ### Ways to soften it
 
-You don't have to offer any of these. They're useful when the jump is large or when you'd like people to commit for longer.
+These offers are optional. They're useful when the increase is large or when you want people to commit for longer.
 
 [[TPL soften]]
 
@@ -615,9 +615,9 @@ You don't have to offer any of these. They're useful when the jump is large or w
 
 [[MANUAL]]
 
-## How Much Notice to Give
+## How Much Notice to Give for a Price Increase
 
-| Who you're writing to | Notice that feels fair | Worth checking first |
+| Who you're writing to | Suggested notice | What to check first |
 |---|---|---|
 | Walk-in and one-off customers | 1 to 2 weeks, with a sign | Gift cards and open quotes |
 | Regular home service clients | 30 days | Visits already booked past the date |
@@ -626,48 +626,48 @@ You don't have to offer any of these. They're useful when the jump is large or w
 | Business clients on contract | 60 to 90 days | The price clause and the notice clause |
 | Wholesale buyers | 60 days | Their own catalog and shelf-tag dates |
 
-If you charge people automatically, take a few minutes to look up the rules where your customers live. In California, for example, a business has to give notice [at least 7 and no more than 30 days before a fee change](https://oag.ca.gov/news/press-releases/attorney-general-bonta-issues-consumer-alert-california%E2%80%99s-automatic-renewal-law) on an automatic renewal takes effect, and the notice must explain how to cancel. So if you'd like to give 60 days, you may need to send a second notice inside that window. A local lawyer can confirm what applies to you.
+If you charge people automatically, look up the rules where your customers live. In California, for example, a business has to give notice [at least 7 and no more than 30 days before a fee change](https://oag.ca.gov/news/press-releases/attorney-general-bonta-issues-consumer-alert-california%E2%80%99s-automatic-renewal-law) on an automatic renewal takes effect, and the notice must explain how to cancel. So if you'd like to give 60 days, you may need to send a second notice inside that window. A local lawyer can confirm what applies to you.
 
-## Dollars or Percent?
+## Should You State the Increase in Dollars or Percent?
 
-Use whichever one lets the reader know what they'll pay without doing math. For most people that's dollars per visit or per month.
+Use whichever one tells the reader what they'll pay without any calculation. For most customers, that's dollars per visit or per month.
 
-Say a dog groomer goes from $60 to $66. "A 10% increase" sounds like a lot, and it leaves the owner working out the rest. "Six dollars more per visit" is easy to picture. If the same dog comes in every two weeks, it's also fair to say that's $156 over the year, since a careful customer will work it out anyway.
+For example, say a dog groomer goes from $60 to $66. "A 10% increase" sounds large, and the customer still has to work out the new price. "Six dollars more per visit" is clearer. If the same dog comes in every two weeks, you can also say that's $156 over the year, since some customers will work it out anyway.
 
-Percentages do make sense for wholesale lists and large contracts, where one number has to cover many items.
+Percentages make sense for wholesale lists and large contracts, where one number has to cover many items.
 
-## How Many Customers Could You Afford to Lose?
+## How to Calculate How Many Customers You Can Lose
 
-This is the question that keeps the email in drafts, so it helps to answer it on paper. Here's an example you can redo with your own figures.
+A price increase can still pay for itself if some customers leave. Use this example to work out the number for your own business.
 
 A cleaning company does 100 visits a month at $150. Each visit costs $90 in wages and supplies, which leaves $60, or $6,000 a month in total. It raises the price to $165, so each visit now leaves $75.
 
-To make the same $6,000, it needs 80 visits. In other words, it could lose 20 of its 100 visits and still earn what it did before, with less driving. Most owners feel a good deal calmer once they've seen their own version of that number.
+To make the same $6,000, it needs 80 visits. In other words, it could lose 20 of its 100 visits and still earn what it did before. Run the same calculation with your own figures before you decide on the increase.
 
-## Have the Answers Ready Before You Send
+## Prepare Answers to Common Questions
 
-You'll likely hear the same five or six questions, so write the answers down first. When does it start? Does my booking count? Can I lock in the old rate? What if I want to cancel? Who do I talk to?
+Customers tend to ask the same five or six questions, so write the answers before you send the email. When does it start? Does my booking count? Can I keep the old rate? What if I want to cancel? Who do I talk to?
 
-If you have a few dozen clients, one person can answer them all. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) can draft those replies from what you've taught her, and you read each one before it goes.
+If you have a few dozen clients, one person can answer them all. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) can draft those replies from the information you've given her.
 
-If you have thousands of customers writing in by chat, email and WhatsApp, look at [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=price-increase-email-templates), from the team behind Morning Telos. You'd add one help article about the new prices, and its AI agent answers from that article and checks each reply against it before sending. Anyone who's upset can go to a person with the full conversation attached. Plans start at [$49 a month](https://magpiereply.com/pricing/?utm_source=morningtelos&utm_medium=blog&utm_campaign=price-increase-email-templates).
+If you have thousands of customers writing in by chat, email, and WhatsApp, look at [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=price-increase-email-templates), from the team behind Morning Telos. You add one help article about the new prices, and its AI agent answers from that article and checks each reply against it before sending. Anyone who's upset can go to a person with the full conversation attached. Plans start at [$49 a month](https://magpiereply.com/pricing/?utm_source=morningtelos&utm_medium=blog&utm_campaign=price-increase-email-templates).
 
 ![MagpieReply homepage, an AI helpdesk with a shared inbox and help center](/img/blog/shots/magpiereply.webp)
 
-## Small Things That Make It Go Wrong
+## Common Mistakes With Price Increase Emails
 
-- **Your website changes first.** Update the site, booking page and invoice template on the day the new price starts, so nobody finds out by accident.
-- **The staff don't know.** Tell everyone who talks to customers a day before the email goes out, and give them the reason in one sentence.
-- **It goes out on Friday at five.** People will have questions, and silence all weekend makes them stew. A Tuesday morning is kinder.
-- **Everybody gets the same letter.** At the very least, split your list into long-time clients and everyone else.
-- **You raise prices twice in a year.** If you suspect you'll need to, one slightly larger increase is usually easier on people than two.
+- **Changing your website first.** Update the site, booking page, and invoice template on the day the new price starts, so nobody finds out by accident.
+- **Not telling staff.** Tell everyone who talks to customers a day before the email goes out, and give them the reason in one sentence.
+- **Sending it late on a Friday.** People will have questions, and nobody may be available to answer them over the weekend. Send it on a weekday morning instead.
+- **Sending everyone the same letter.** At a minimum, split your list into long-time clients and everyone else.
+- **Raising prices twice in a year.** If you think you'll need to, one slightly larger increase is usually easier for customers to accept than two.
 
-If a new price also means a new quote, our [quote email templates](/blog/quote-email-templates/) can carry on from here. For anyone who does leave, wait a few months and then try one of these [win-back emails](/blog/win-back-email-templates/).
+If a new price also means a new quote, use our [quote email templates](/blog/quote-email-templates/). For anyone who leaves, wait a few months and then try one of these [win-back emails](/blog/win-back-email-templates/).
 
 [[OFFER]]
 
-## Pick Your Date
+## Next Step: Set the Date
 
-Open your calendar and choose the day the new price will start. Count back 30 days and write "send price email" there. Once it has a date, it stops hanging over you.
+Choose the day the new price will start and add it to your calendar. Count back 30 days and add a reminder to send the email.
 
-When you're ready for a first draft, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=price-increase-email-templates) and give Cyrus your old and new rates. Accounting firms that review fees every year can see how the team helps on the [accounting page](/solutions/accounting/). You've earned the new number, and most of your customers will understand.
+When you're ready for a first draft, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=price-increase-email-templates) and give Cyrus your old and new rates. Accounting firms that review fees every year can see how the team helps on the [accounting page](/solutions/accounting/).

@@ -1,10 +1,10 @@
 ---
 title: "11 Best Free Keyword Research Tools in 2027"
-description: "The 11 best free keyword research tools in 2027, from Google Keyword Planner to Morning Telos's free trial, with the real daily limits and what each one shows."
+description: "Compare the 11 best free keyword research tools in 2027, including Google Keyword Planner, Ahrefs, and Morning Telos's free trial, with real daily limits."
 category: best-tools
 date: 2027-01-20
 image: /img/blog/best-free-keyword-research-tools.webp
-image_alt: "Statue of Theseus beside screenshots of Arrowsterr Free Keyword Tool, Google Keyword Planner and Google Search Console"
+image_alt: "Statue of Theseus beside screenshots of Arrowsterr Free Keyword Tool, Google Keyword Planner, and Google Search Console"
 team: [theseus, leo]
 list_heading: "11 Best Free Keyword Research Tools in 2027!"
 entry_label: "Tool"
@@ -13,43 +13,43 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-agent-seo.webp
     shot_alt: "Theseus, the SEO specialist in Morning Telos, with work waiting for approval (example data)"
-    known_for: "Theseus, an AI SEO specialist"
-    best_for_short: "Owners who want the research done"
+    known_for: "AI keyword research and content planning"
+    best_for_short: "Owners who want research done for them"
     price_short: "Free for 14 days, then $49/month"
     body: |
-      If you're comparing free-to-try keyword research tools because there's too much on your plate, start with Morning Telos. Its AI employees look up how many people search each one and put the winners in a plan. The free part is a two-week trial, so think of it as a head start. It's a good match for owners who want answers.
+      Morning Telos is an AI team for small businesses that need keyword research turned into a content plan. Theseus, the AI SEO specialist, finds phrases your customers use, checks how many people search for each one, and ranks the best topics in a plan. It isn't a permanently free tool: you can use it at no cost during a 14-day trial. It suits owners who want recommendations more than raw data.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-keyword-research-tools)**
 
       **Pros**
 
       - [Theseus](/ai-employees/ai-seo-specialist/) finds phrases with monthly search numbers
-      - Puts topics in order of value
-      - Picks up your tone from the edits you make
+      - Ranks topics by value
+      - Learns your tone from the edits you make
       - [Leo](/ai-employees/ai-social-media-manager/) can turn the same topics into social posts
-      - Two free weeks, with no card needed
+      - 14-day free trial with no card
 
       **Cons**
 
-      - No free plan once the trial ends
-      - Plans the articles, so someone still writes them
+      - No free plan after the trial ends
+      - Plans the articles, but someone still has to write them
 
       **Pricing**
 
       - Free trial: 14 days, no card
       - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-keyword-research-tools)
       - Pro: $149/month
-    best_for: "Owners who'd rather describe their business once and get back a short list of topics worth writing about."
+    best_for: "Owners who want to describe their business once and get a short list of topics to write about."
 
   - name: "Arrowsterr Free Keyword Tool"
     url: "https://arrowsterr.com/free-tools/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-keyword-research-tools"
     shot: /img/blog/shots/arrowsterr.webp
     shot_alt: "Arrowsterr homepage"
     known_for: "Volume and difficulty with no signup"
-    best_for_short: "Quick checks on a few phrases"
+    best_for_short: "Checking a few phrases quickly"
     price_short: "Free, 5 keywords a day"
     body: |
-      [Arrowsterr](https://arrowsterr.com/free-tools/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-keyword-research-tools), from the team behind Morning Telos, has a free keyword research tool you can open and use right away. Enter a phrase and one screen gives you monthly searches, a difficulty score, what advertisers pay per click and how demand moved over the past year. Variations and questions sit underneath. There's also a free clustering tool that sorts up to 500 keywords into groups by meaning, handy once your list gets long. Five checks a day is enough to settle a short list.
+      [Arrowsterr](https://arrowsterr.com/free-tools/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-keyword-research-tools), from the team behind Morning Telos, has a free keyword research tool that works without an account. Enter a phrase to see monthly searches, a difficulty score, the cost per click, and how demand changed over the past year. Variations and questions are listed below. A free clustering tool also sorts up to 500 keywords into groups by meaning. The limit of five checks a day is enough for a short list.
 
       **Pros**
 
@@ -57,13 +57,13 @@ entries:
       - Difficulty score from 0 to 100
       - Shows a year of demand
       - Free tool for grouping long lists
-      - Full app is free to try for a week
+      - 7-day free trial of the full app
 
       **Cons**
 
       - Bigger projects may need a paid plan
-      - Covers search only, with no email or social help
-      - Daily limit can stop you mid-list
+      - Covers search only, with no email or social tools
+      - The daily limit may stop you partway through a list
 
       **Pricing**
 
@@ -71,88 +71,88 @@ entries:
       - Starter: [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-free-keyword-research-tools) after a 7-day free trial
       - Pro: $89/month
       - Agency: $249/month
-    best_for: "Anyone with a handful of phrases who wants volume and difficulty side by side in under a minute."
+    best_for: "Anyone with a few phrases who wants to see volume and difficulty together quickly."
 
   - name: "Google Keyword Planner"
     url: "https://business.google.com/us/ad-tools/keyword-planner/"
     shot: /img/blog/shots/google-keyword-planner.webp
-    known_for: "Search data from Google itself"
+    known_for: "Search data directly from Google"
     best_for_short: "Volumes by city or region"
     price_short: "Free"
     body: |
-      [Google Keyword Planner](https://business.google.com/us/ad-tools/keyword-planner/) is a widely used keyword research tool that Google made for people buying ads, and anyone can borrow it for SEO. Type in a few words or paste a competitor's web address, and it suggests related searches with volume and bid prices. You can narrow everything to one city, which few free tools allow. If you aren't running ads, volumes show up as wide bands such as 100 to 1,000. That's still plenty to tell a busy phrase from a sleepy one.
+      [Google Keyword Planner](https://business.google.com/us/ad-tools/keyword-planner/) is a free keyword research tool that Google made for advertisers, and it's also useful for SEO. Type in a few words or paste a competitor's web address, and it suggests related searches with volume and bid prices. You can limit results to one city, which few free tools allow. If you aren't running ads, volumes appear as wide ranges such as 100 to 1,000. That's still enough to separate popular phrases from rarely searched ones.
 
       **Pros**
 
-      - Numbers come straight from Google
-      - Set it to a single city or county
-      - Pulls ideas from any web address
-      - Ad prices show which phrases sell
+      - Numbers come directly from Google
+      - Filters by a single city or county
+      - Suggests ideas from any web address
+      - Ad prices show which phrases lead to sales
       - Free without spending on ads
 
       **Cons**
 
       - Exact volumes may require some ad spend
-      - Gives you ideas, with no content plan attached
+      - Gives you ideas without a content plan
       - Account setup asks for billing details
 
       **Pricing**
 
       - Free: [$0 with a Google Ads account](https://business.google.com/us/ad-tools/keyword-planner/)
       - Ads: optional, and you choose the budget
-    best_for: "Local businesses that want to know what people in their own town search for."
+    best_for: "Local businesses that want to know what people in their own area search for."
 
   - name: "Google Search Console"
     url: "https://search.google.com/search-console/about"
     shot: /img/blog/shots/google-search-console.webp
-    known_for: "Searches you already show up for"
+    known_for: "Searches where your site already appears"
     best_for_short: "Sites with some traffic"
     price_short: "Free"
     body: |
-      [Google Search Console](https://search.google.com/search-console/about) is a free Google tool that shows the searches where your own site already appears. Most people open it to check for errors and never notice it's a keyword research tool too. Look at the Performance report and you'll see each phrase, how often you were shown, how many people clicked and your average position. Phrases sitting around position 8 to 20 are your best leads, because Google already thinks you're a fair answer. A better page can be all it takes to move up.
+      [Google Search Console](https://search.google.com/search-console/about) is a free Google tool that shows the searches where your own site already appears. Many people use it only to check for errors, but the Performance report is also useful for keyword research. It lists each phrase, how often your site was shown, how many people clicked, and your average position. Phrases in positions 8 to 20 are your best opportunities, because Google already considers your page relevant. An improved page may be enough to move up.
 
       **Pros**
 
-      - Real searches, straight from Google
-      - Finds phrases you're close to winning
-      - Filters by page, country and device
+      - Real search data from Google
+      - Finds phrases where you're close to page one
+      - Filters by page, country, and device
       - Shows which page ranks for each phrase
-      - Free for as long as you own the site
+      - Free for any site you own
 
       **Cons**
 
       - New sites may see very little at first
-      - No ideas for topics you haven't covered
+      - No ideas for topics you haven't covered yet
       - You need to verify your website first
 
       **Pricing**
 
       - Free: [$0](https://search.google.com/search-console/about) for any verified site
       - No paid version
-    best_for: "Anyone whose website has been live for a few months and gets at least a trickle of visitors."
+    best_for: "Anyone whose website has been live for a few months and gets some visitors."
 
   - name: "Ahrefs Free Keyword Generator"
     url: "https://ahrefs.com/keyword-generator"
     shot: /img/blog/shots/ahrefs.webp
     shot_alt: "Ahrefs homepage"
     known_for: "100+ ideas from one word"
-    best_for_short: "A fast first list"
+    best_for_short: "Building a first list of ideas"
     price_short: "Free"
     body: |
-      [Ahrefs](https://ahrefs.com/keyword-generator) is a big name in paid SEO software, and its keyword generator is a free slice of it. Put in one word, choose a country, and you'll get more than 100 ideas in a few seconds, along with a batch phrased as questions. It isn't tied to Google either. You can switch to Bing, YouTube or Amazon, so a shop selling handmade candles can compare what shoppers type on each. It's a good opening move when your page is blank and you need raw material.
+      [Ahrefs](https://ahrefs.com/keyword-generator) is a well-known paid SEO tool, and its keyword generator is free to use. Enter one word, choose a country, and you get more than 100 ideas, along with a separate list phrased as questions. It also covers Bing, YouTube, and Amazon, so a shop selling handmade candles can compare what shoppers type on each platform. It's a good first step when you don't have any keyword ideas yet.
 
       **Pros**
 
       - More than 100 ideas per search
       - Separate list of question phrases
-      - Works for YouTube, Amazon and Bing
+      - Works for YouTube, Amazon, and Bing
       - Choose results by country
       - Free to use in your browser
 
       **Cons**
 
-      - The deeper lists sit in paid plans
-      - Leaves the sorting and planning to you
+      - Longer lists require a paid plan
+      - You sort and plan the ideas yourself
       - No filter for a single town
 
       **Pricing**
@@ -161,30 +161,30 @@ entries:
       - Starter: [$29/month](https://ahrefs.com/pricing)
       - Lite: $108/month billed annually or $129/month billed monthly
       - Enterprise: Custom pricing, contact sales
-    best_for: "Writers and shop owners who want a long list of starting ideas in one go."
+    best_for: "Writers and shop owners who want a long list of starting ideas from one search."
 
   - name: "KWFinder by Mangools"
     url: "https://mangools.com/kwfinder"
     shot: /img/blog/shots/mangools.webp
     shot_alt: "Mangools homepage"
     known_for: "A free plan with difficulty scores"
-    best_for_short: "Beginners picking easy wins"
+    best_for_short: "Beginners looking for low-competition phrases"
     price_short: "Free, 5 lookups a day"
     body: |
-      [KWFinder](https://mangools.com/kwfinder) is a dedicated keyword research tool designed to be friendly on day one. The free plan stays free, and it covers five lookups every 24 hours, with up to 15 ideas each time. Every idea comes with volume, cost per click and a color-coded difficulty score, so you can spot the gentler ones at a glance. New accounts get a 10-day bonus with longer lists. You can also paste in a rival's website and see up to five keywords it ranks for.
+      [KWFinder](https://mangools.com/kwfinder) is a keyword research tool that's easy for beginners to use. The free plan doesn't expire and covers five lookups every 24 hours, with up to 15 ideas each time. Every idea includes volume, cost per click, and a color-coded difficulty score, so you can quickly see which phrases have less competition. New accounts get longer lists for the first 10 days. You can also enter a competitor's website and see up to five keywords it ranks for.
 
       **Pros**
 
       - Free plan that doesn't expire
       - Difficulty score for every idea
       - City-level locations to choose from
-      - Peek at a competitor's keywords
+      - Shows some of a competitor's keywords
       - Extra results for your first 10 days
 
       **Cons**
 
       - Monthly billing can cost far more than yearly
-      - Finds the phrases and leaves the plan to you
+      - Finds phrases but doesn't plan content
       - Short lists on the free plan
 
       **Pricing**
@@ -193,44 +193,44 @@ entries:
       - Basic: $37.70/month billed annually or $61/month billed monthly
       - Premium: $52.70/month billed annually or $81/month billed monthly
       - Agency: $97.70/month billed annually or $141/month billed monthly
-    best_for: "First-timers who want a clear score telling them which phrases are within reach."
+    best_for: "Beginners who want a clear score showing which phrases they can realistically rank for."
 
   - name: "Google Trends"
     url: "https://trends.google.com/trends/"
     shot: /img/blog/shots/google-trends.webp
-    known_for: "Timing and rising topics"
+    known_for: "Seasonal and rising search trends"
     best_for_short: "Seasonal businesses"
     price_short: "Free"
     body: |
-      [Google Trends](https://trends.google.com/trends/) helps with a question volume can't answer, which is when. It charts interest in a phrase from 0 to 100 over months or years and lets you lay several phrases on top of each other. A tax preparer can see the climb begin, and a florist can check whether "peonies" or "ranunculus" is having its moment. Related searches marked as rising can hand you a topic before rivals notice. Very small phrases may come back empty, so pair it with a volume tool.
+      [Google Trends](https://trends.google.com/trends/) shows when interest in a phrase rises and falls. It charts interest from 0 to 100 over months or years and lets you compare several phrases. A tax preparer can see when demand starts to increase, and a florist can compare "peonies" with "ranunculus." Related searches marked as rising can suggest topics before competitors cover them. Very small phrases may show no data, so use it with a volume tool.
 
       **Pros**
 
-      - Shows when demand starts to climb
+      - Shows when demand starts to increase
       - Compares several phrases at once
-      - Interest by state, metro or city
+      - Interest by state, metro, or city
       - Flags searches that are rising fast
-      - Free, even without an account
+      - Free without an account
 
       **Cons**
 
-      - No cost, though it takes time to read well
-      - Won't tell you how many people search
+      - The charts take time to interpret
+      - Doesn't show how many people search
       - Rare phrases can show no data
 
       **Pricing**
 
       - Free: [$0](https://trends.google.com/trends/) with no account needed
-    best_for: "Businesses with busy and quiet seasons that need to publish ahead of the rush."
+    best_for: "Seasonal businesses that need to publish before their busy period."
 
   - name: "Keyword Surfer"
     url: "https://surfer.ai/keyword-surfer-extension/"
     shot: /img/blog/shots/keyword-surfer.webp
     known_for: "Volumes inside Google results"
-    best_for_short: "Research while you browse"
+    best_for_short: "Research while using Google"
     price_short: "Free"
     body: |
-      [Keyword Surfer](https://surfer.ai/keyword-surfer-extension/) is a Chrome extension that adds keyword research to the Google searches you already do. Once it's installed, an estimated volume appears for whatever you type, and a side panel suggests similar phrases with their own numbers. You can save the good ones to a collection and export the list as a CSV file. It covers 70 countries. Because you're looking at the real results page while you read the number, you can judge the competition in the same moment.
+      [Keyword Surfer](https://surfer.ai/keyword-surfer-extension/) is a Chrome extension that adds keyword data to your Google searches. Once it's installed, an estimated volume appears for each search, and a side panel suggests similar phrases with their own numbers. You can save phrases to a collection and export the list as a CSV file. It covers 70 countries. Because the data appears on the results page, you can check the competition at the same time.
 
       **Pros**
 
@@ -238,27 +238,27 @@ entries:
       - Similar phrases in a side panel
       - Saves ideas to collections
       - Exports a CSV for your spreadsheet
-      - Fully free, with no lookups to count
+      - Free with no lookup limit
 
       **Cons**
 
-      - Its parent product is a paid tool
-      - You do the picking and planning yourself
-      - Works in Chrome and shows estimates
+      - The company's main product is a paid tool
+      - You choose and plan the keywords yourself
+      - Works only in Chrome and shows estimates
 
       **Pricing**
 
       - Free: [$0](https://surfer.ai/keyword-surfer-extension/) from the Chrome Web Store
-    best_for: "People who do their thinking inside Google and want numbers without opening another tab."
+    best_for: "People who research directly in Google and want search volumes on the same page."
 
   - name: "AlsoAsked"
     url: "https://alsoasked.com/"
     shot: /img/blog/shots/alsoasked.webp
-    known_for: "A map of follow-up questions"
-    best_for_short: "Planning one great page"
+    known_for: "Maps of related questions"
+    best_for_short: "Outlining a page"
     price_short: "Free, 3 searches a day"
     body: |
-      [AlsoAsked](https://alsoasked.com/) is a keyword research tool built around the "People also ask" box in Google. Enter a topic and it draws a branching map: the first questions people have, then the ones that follow. Search "emergency dentist" and you may find worries about cost, pain and weekend hours, all in the order they come up. Those make natural subheadings. You can set the search to a specific city, and three searches a day are free before you create an account.
+      [AlsoAsked](https://alsoasked.com/) is a keyword research tool based on the "People also ask" box in Google. Enter a topic and it creates a branching map of the first questions people have and the ones that follow. A search for "emergency dentist" may show questions about cost, pain, and weekend hours, in the order they come up. You can use those as subheadings. You can also set the search to a specific city, and three searches a day are free without an account.
 
       **Pros**
 
@@ -266,7 +266,7 @@ entries:
       - Pulls live results from Google
       - City-level searches
       - Unlimited users on paid plans
-      - Free searches every day
+      - Three free searches every day
 
       **Cons**
 
@@ -280,16 +280,16 @@ entries:
       - Basic: $12/month billed yearly
       - Lite: $23/month billed yearly
       - Pro: $47/month billed yearly
-    best_for: "Anyone about to write a page who wants to answer the questions readers will really have."
+    best_for: "Anyone about to write a page who wants to answer the questions readers actually ask."
 
   - name: "Keyword Tool"
     url: "https://keywordtool.io/"
     shot: /img/blog/shots/keyword-tool.webp
     known_for: "750+ suggestions from autocomplete"
-    best_for_short: "Long, specific phrases"
+    best_for_short: "Finding long, specific phrases"
     price_short: "Free suggestions"
     body: |
-      [Keyword Tool](https://keywordtool.io/) collects the suggestions that pop up as people type, and it does this for 18 platforms, including YouTube, Amazon, TikTok and Reddit. One seed word can return more than 750 Google phrases, and you don't need an account. The free version leaves out the numbers, so treat it as a brainstorm. It shines at finding longer phrases like "dog groomer that comes to your house", which tend to bring people who know what they want.
+      [Keyword Tool](https://keywordtool.io/) collects autocomplete suggestions from 18 platforms, including YouTube, Amazon, TikTok, and Reddit. One seed word can return more than 750 Google phrases, and you don't need an account. The free version doesn't include search volumes, so use it for ideas. It's most useful for longer phrases such as "dog groomer that comes to your house," which tend to attract people who know what they want.
 
       **Pros**
 
@@ -301,9 +301,9 @@ entries:
 
       **Cons**
 
-      - Volumes and prices can cost a fair bit
+      - Volumes and prices require a paid plan
       - No sorting by value or difficulty
-      - Raw lists take patience to clean up
+      - Raw lists take time to clean up
 
       **Pricing**
 
@@ -311,16 +311,16 @@ entries:
       - Starter: $68/month billed annually or $88/month billed monthly
       - Growth: $148/month billed annually or $188/month billed monthly
       - Scale: $308/month billed annually or $388/month billed monthly
-    best_for: "Businesses that sell something specific and want to hear how customers phrase it."
+    best_for: "Businesses that sell something specific and want to see how customers phrase their searches."
 
   - name: "Bing Webmaster Tools"
     url: "https://www.bing.com/webmasters/about"
     shot: /img/blog/shots/bing-webmaster-tools.webp
-    known_for: "Exact volumes at no cost"
-    best_for_short: "A second opinion on demand"
+    known_for: "Exact Bing search volumes at no cost"
+    best_for_short: "Confirming demand with a second source"
     price_short: "Free"
     body: |
-      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is Microsoft's free toolkit for site owners, and its keyword research page is easy to overlook. It gives you actual search counts for Bing, where Google's own planner may hand you a range. The totals are smaller because fewer people search there, yet the pattern is useful. If a phrase gets twice the searches of another on Bing, it's a fair guess Google leans the same way. You'll also see your own Bing clicks and who links to you.
+      [Bing Webmaster Tools](https://www.bing.com/webmasters/about) is Microsoft's free toolkit for site owners, and it includes a keyword research page. It gives you actual search counts for Bing, while Google's own planner may show a range. The totals are smaller because fewer people use Bing, but the relative numbers are useful. If a phrase gets twice the searches of another on Bing, Google is likely to show a similar pattern. You can also see your own Bing clicks and who links to you.
 
       **Pros**
 
@@ -332,49 +332,49 @@ entries:
 
       **Cons**
 
-      - Free, but it can't replace Google data
-      - Reports on search, with no writing or outreach
+      - Can't replace Google data
+      - Covers search only, with no writing or outreach tools
       - Your site needs to be verified
 
       **Pricing**
 
       - Free: [$0](https://www.bing.com/webmasters/about) for verified sites
-    best_for: "Careful planners who want a free second source before they commit to a topic."
+    best_for: "Site owners who want a free second source before they commit to a topic."
 faqs:
   - q: "What is the best free keyword research tool for beginners?"
-    a: "KWFinder's free plan is a gentle place to start, because every idea comes with a difficulty score and the screens are easy to read. You get five lookups a day. Once your website has been live for a few months, add Google Search Console, since it shows the phrases where you're already close to page one."
+    a: "KWFinder's free plan is a good place for beginners to start, because every idea comes with a difficulty score and the screens are easy to read. You get five lookups a day. Once your website has been live for a few months, add Google Search Console, since it shows the phrases where you're already close to page one."
   - q: "Can I see exact search volumes for free?"
-    a: "Yes, in small amounts. Arrowsterr's free tool shows monthly volumes for five keywords a day without an account, and KWFinder shows them on its free plan. Google Keyword Planner is free too, though accounts that don't run ads usually see wide ranges. All of these figures are estimates, so use them to compare phrases with each other."
+    a: "Yes, you can see search volumes for free in small amounts. Arrowsterr's free tool shows monthly volumes for five keywords a day without an account, and KWFinder shows them on its free plan. Google Keyword Planner is free too, though accounts that don't run ads usually see wide ranges. All of these figures are estimates, so use them to compare phrases with each other."
   - q: "Is free keyword research good enough for a small business?"
-    a: "For most small businesses, it is. A local company may only need 20 or 30 good topics for the whole year, and free tools can find those in an afternoon. Paid plans start to earn their price when you publish every week, watch several competitors or look after more than one website."
+    a: "Free keyword research is good enough for most small businesses. A local company may only need 20 or 30 good topics for the whole year, and free tools can find those in an afternoon. Paid plans become worthwhile when you publish every week, track several competitors, or manage more than one website."
   - q: "How many times a year should I do keyword research?"
-    a: "Twice a year works well for most small sites, with a quick look at Search Console each month in between. Do one round before your busy season, so your pages have time to be found. It also helps to look again whenever you add a service, open in a new town or hear customers using a new word."
+    a: "Do keyword research twice a year if you run a small site, with a quick look at Search Console each month in between. Schedule one round before your busy season, so your pages have time to be found. Check again whenever you add a service, open in a new town, or hear customers using a new term."
   - q: "Which tool is best for businesses that need more than a keyword list?"
-    a: "Morning Telos is a strong fit once you want the next step done too. It's an AI team that shares the load, so the keywords lead to a content plan, social posts and lead follow-up. If you only need free numbers, use Google Keyword Planner."
+    a: "Morning Telos is a strong fit for businesses that need more than a keyword list. Theseus turns keywords into a content plan, Leo writes social posts, and Midas follows up with leads. If you only need free search volumes, use Google Keyword Planner."
 offer:
   kicker: "Morning Telos"
-  title: "Tell Theseus what you sell, and get your topics back"
-  text: "Theseus looks up what your customers search for and puts the best topics in a plan. You look it over, swap anything that doesn't fit and start writing."
+  title: "Get a content plan based on real searches"
+  text: "Theseus looks up what your customers search for and ranks the best topics in a plan you can start writing from."
   points:
-    - "Search numbers beside each topic"
-    - "A plan in order of value"
-    - "Learns your business from your website"
+    - "Search volume for each topic"
+    - "Topics ranked by value"
+    - "Learns about your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best free start for most small businesses is Morning Telos, because its 14-day trial has an SEO teammate find your phrases, look up the search numbers and build a plan. If you need a tool that stays free, use Google Keyword Planner for volumes and Google Search Console for the searches where you already appear.
+> **Short answer:** The best free option for most small businesses is Morning Telos, because its 14-day trial has an AI SEO specialist find your phrases, look up the search volumes, and build a plan. If you need a tool that stays free, use Google Keyword Planner for volumes and Google Search Console for the searches where you already appear.
 
-"Free" can mean a lot of things in keyword research. Sometimes it's free forever. Often it's three searches, a blurred table and a button asking for your card, right when the list was getting good.
+Free keyword research tools show what people type into search engines and, in many cases, how often they search for it. What you get for free varies widely. Some tools have no limits, while others allow three searches a day or hide the numbers until you pay.
 
-The good news is that a small business can do solid research without paying, as long as you know what each tool gives away. Free keyword research tools show what people type into Google and, in many cases, how often. We've listed the daily limits here, so you can plan your session around them.
+This guide compares 11 free keyword research tools for small businesses. Each entry lists what the free version includes, its daily limits, and the price of the paid version if there is one.
 
-Pick two or three of these and you'll have a year of topics by the weekend. 🔎
+You'll also find a step-by-step process for getting more from limited lookups, and ways to find keywords in your own emails, invoices, and reviews.
 
 ## What Is a Free Keyword Research Tool?
 
-**A free keyword research tool is software that shows you the words people type into search engines, along with details like how often they search, at no cost to you.** Some belong to the search engines themselves. Others are smaller versions of paid products, offered so you can get a feel for them.
+**A free keyword research tool is software that shows you the words people type into search engines, along with details like how often they search, at no cost to you.** Some belong to the search engines themselves. Others are limited versions of paid products.
 
-There are two kinds of free to look out for. Idea tools give you long lists of phrases and usually leave out the numbers. Data tools give you volume and difficulty, and they tend to limit how many you can check in a day. You'll want one of each, because ideas without numbers are guesses, and numbers without ideas don't get you very far.
+There are two main kinds. Idea tools give you long lists of phrases and usually leave out the numbers. Data tools give you volume and difficulty, and they tend to limit how many phrases you can check in a day. Use one of each, because you need ideas to check and numbers to compare them.
 
 Most tools include:
 
@@ -383,20 +383,20 @@ Most tools include:
 - ✅ Questions people ask
 - ✅ Results by country or city
 
-Put together, they tell you which topics deserve a page.
+Together, these features tell you which topics deserve a page.
 
 ## Why Do You Need a Free Keyword Research Tool for Your Business?
 
-It's easy to write about your work in your own words and never notice that customers use different ones. You might say "HVAC maintenance plan" while they type "furnace tune up near me". A free keyword research tool solves this.
+Businesses often describe their services in terms customers don't use. You might say "HVAC maintenance plan" while they type "furnace tune up near me." A free keyword research tool shows you the difference before you write.
 
 - **Your customers' words:** You see the exact phrases people use, so your headings match them.
-- **Less wasted writing:** Ten minutes of checking can save you a day spent on a page nobody looks for.
-- **Better timing:** You can see when demand rises and publish a couple of months ahead.
-- **A plan you'll follow:** Numbers alone don't write anything. Morning Telos turns them into an ordered list, which makes it easier to begin.
+- **Less wasted writing:** Ten minutes of checking can save you a day spent on a page nobody searches for.
+- **Better timing:** You can see when demand increases and publish a couple of months ahead.
+- **A clear plan:** Someone still has to decide what to write first. Morning Telos turns the numbers into a ranked list of topics.
 
 ## 11 Best Free Keyword Research Tools in 2027!
 
-Each one lists what you get for free, plus the paid price if you ever outgrow it.
+Each entry lists what you get for free, plus the paid price if you need more.
 
 [[ENTRIES]]
 
@@ -406,50 +406,50 @@ Each one lists what you get for free, plus the paid price if you ever outgrow it
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-keyword-research-tools)**
 
-## How to Make a Few Free Lookups Go Further
+## How to Get More from Limited Free Keyword Lookups
 
-The most common slip is spending your five daily lookups on the first five words you think of. Try working from the unlimited tools down to the limited ones, so each check counts.
+Start with the unlimited tools to collect ideas, then use the limited ones to check your best phrases. That way you don't spend your five daily lookups on the first five words you think of.
 
-1. **Collect widely, where it's unlimited.** Run your main service through Keyword Tool and Keyword Surfer. Copy anything a real customer might say. You could end up with 200 phrases, and that's fine at this stage.
-2. **Cut by hand.** Remove towns you don't serve, jobs you don't do and anything aimed at people looking for work. Reading the list out loud helps, because odd phrases stand out. Aim for about 40.
-3. **Group what's left.** "Boiler repair cost" and "how much to fix a boiler" belong on one page. A free clustering tool can do this for you, or a spreadsheet and a cup of tea.
+1. **Collect ideas with unlimited tools.** Run your main service through Keyword Tool and Keyword Surfer. Copy anything a real customer might say. You could end up with 200 phrases, which is fine at this stage.
+2. **Remove irrelevant phrases by hand.** Delete towns you don't serve, jobs you don't do, and anything aimed at people looking for work. Aim for about 40.
+3. **Group what's left.** "Boiler repair cost" and "how much to fix a boiler" belong on one page. You can group phrases with a free clustering tool or in a spreadsheet.
 4. **Check one phrase per group.** Now you may have ten groups and ten lookups to do. Split them across two free data tools or two days, and note the volume beside each.
-5. **Look at the results page yourself.** Search your top three phrases. If you see small businesses like yours on the first page, there's room for you.
+5. **Check the results page yourself.** Search your top three phrases. If small businesses like yours appear on the first page, you may be able to rank there too.
 6. **Save the questions for last.** Use your three AlsoAsked searches on the topics you've chosen, so you know what each page should answer.
 
-This order takes about an hour, and you'll rarely hit a limit.
+This process takes about an hour, and you'll rarely reach a limit.
 
-## Free Keyword Data You Already Own
+## How to Find Keywords in Your Own Business Data
 
-Some of the best phrases never show up in a tool, because they're sitting in your own business. They cost nothing and no competitor can see them.
+Your emails, invoices, reviews, and calls contain phrases that keyword tools may not show. This information is free, and competitors can't see it.
 
-**Your inbox.** Search for messages that start with "Do you" or "How much". Those are search phrases with a greeting attached. If five people have asked whether you work on Saturdays, a page or a line that says so will help the next fifty.
+**Your inbox.** Search for messages that start with "Do you" or "How much." These questions are often close to what people type into Google. If five people have asked whether you work on Saturdays, a page or a line that answers it will help the next fifty.
 
-**Your quotes and invoices.** The jobs you're paid best for deserve pages before the ones that fill the gaps. List your ten most profitable jobs, then look up how people search for each.
+**Your quotes and invoices.** Write pages for your best-paid jobs first. List your ten most profitable jobs, then look up how people search for each.
 
-**Your reviews.** Customers describe the problem they had and the result they got in plain language. Phrases like "came out same day" or "great with nervous dogs" can become a heading.
+**Your reviews.** Customers describe the problem they had and the result they got in plain language. Phrases like "came out same day" or "great with nervous dogs" can become headings.
 
-**Your phone calls.** Ask whoever answers to jot down the first sentence callers say for one week. It's often close to what that person typed a few minutes earlier.
+**Your phone calls.** Ask whoever answers to write down the first sentence callers say for one week. It's often close to what that person searched for before they called.
 
-Bring these into your list at step one. When a phrase from your own customers also shows a healthy volume, you've found a topic to write first.
+Add these phrases to your list at step one. When a phrase from your own customers also has a good search volume, write about that topic first.
 
 ## How to Choose a Free Keyword Research Tool
 
-You don't need all eleven. A simple match to your situation works better.
+You don't need all eleven tools. Choose two or three that match your situation.
 
-1. **Start with your website's age.** If it's new, Search Console will be nearly empty, so begin with Google Keyword Planner and an idea tool. If it's been running for a year, open Search Console first.
-2. **Think about where you sell.** Local companies need city filters, which Keyword Planner, KWFinder and AlsoAsked all offer. Online shops will get more from the Amazon and YouTube options in Ahrefs or Keyword Tool.
-3. **Decide how much detail you need.** A range is fine for choosing between two topics. If you're planning a whole year, real counts from Arrowsterr, KWFinder or Bing are worth the daily limit.
-4. **Be honest about the next step.** Many people finish the research and then stall. If that sounds familiar, a trial that hands you a finished plan may do more for you than another list.
+1. **Consider your website's age.** If it's new, Search Console will show very little, so begin with Google Keyword Planner and an idea tool. If it's been running for a year, open Search Console first.
+2. **Consider where you sell.** Local companies need city filters, which Keyword Planner, KWFinder, and AlsoAsked all offer. Online shops will get more from the Amazon and YouTube options in Ahrefs or Keyword Tool.
+3. **Decide how much detail you need.** A range is enough for choosing between two topics. If you're planning a whole year, use the actual counts from Arrowsterr, KWFinder, or Bing, even with their daily limits.
+4. **Plan the next step.** Many people finish the research and never write the pages. If that's likely, a trial that gives you a finished plan may be more useful than another list.
 
-If you find yourself hitting limits every day, our guide to the [best keyword research tools](/blog/best-keyword-research-tools/) covers the paid options too. For page checks, speed tests and backlinks at no cost, see the [best free SEO tools](/blog/best-free-seo-tools/).
+If you reach the free limits every day, our guide to the [best keyword research tools](/blog/best-keyword-research-tools/) covers paid options too. For page checks, speed tests, and backlinks at no cost, see the [best free SEO tools](/blog/best-free-seo-tools/).
 
 [[OFFER]]
 
 ## Conclusion
 
-Free keyword research tools take the guesswork out of what to write. With one idea tool, one data tool and Google Search Console, you can learn how your customers search without paying anything.
+Free keyword research tools are enough for most small businesses. Use one idea tool, one data tool, and Google Search Console to learn how your customers search without paying anything.
 
-The research is only useful once it becomes a page, a post or an answer. So a good test for any tool is what happens after the list. Does it help you choose, plan and get started, with the final say left to you?
+The next step is turning that research into a content plan. If you don't have time to sort and rank the keywords yourself, choose a tool that does it for you.
 
-That's the part [Morning Telos](/) takes off your hands. It finds the phrases and turns them into a plan in one place, free for the first 14 days. For an owner who wants a plan and not another chart, it's the best pick here. Whichever tool you open first, start with one real question a customer asked you this week.
+[Morning Telos](/) finds the phrases, checks their search volumes, and ranks them in a content plan. It's free for the first 14 days, with no card needed. If you'd rather do the research yourself, start with Google Keyword Planner and a question a customer asked you this week.

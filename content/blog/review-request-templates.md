@@ -1,29 +1,29 @@
 ---
 title: "30+ Review Request Text & Email Templates (Get More Google Reviews)"
-description: "Copy-and-paste review request texts, emails and in-person scripts, plus replies for 5-star and negative Google reviews."
+description: "Review request templates to copy and paste: texts, emails, and in-person scripts for getting more Google reviews, plus replies to 5-star and negative reviews."
 category: templates
 date: 2026-11-16
 image: /img/blog/review-request-templates.webp
 image_alt: "Marble statue of a young Greek man holding up five golden stars"
 team: [cyrus, irene]
 manual:
-  title: "Sending these by hand?"
-  text: "Remembering to ask every customer for a review is easy to forget on a busy day. Your AI team can draft the review request email after every job."
+  title: "Do you ask for reviews by hand?"
+  text: "Asking every customer for a review is easy to forget on a busy day. An AI team can draft the review request email after every job."
   link_text: "See how it works for home services"
   link: "/solutions/home-services/"
 offer:
   kicker: "Your AI team at Morning Telos"
-  title: "Review requests, handled"
-  text: "Cyrus drafts a friendly review request email after each job, with your direct Google review link and one polite reminder."
+  title: "AI email marketing for review requests"
+  text: "Cyrus drafts a review request email after each job, with your direct Google review link and one polite reminder."
   points:
     - "A request after every job"
     - "Your direct Google review link"
     - "One reminder, then it stops"
     - "Sent from your own inbox"
   cta: "Start your free trial"
-  side_title: "Want more Google reviews?"
-  side_text: "Cyrus asks every customer, in your voice."
-promo: "Most businesses forget to ask on busy days. With Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) sends every customer a friendly review request from your own inbox."
+  side_title: "Get more Google reviews"
+  side_text: "Cyrus emails every customer in your voice."
+promo: "Many businesses forget to ask for reviews on busy days. With Morning Telos, [Cyrus](/ai-employees/ai-email-marketing/) sends every customer a review request from your own inbox."
 templates:
   after_job:
     - title: "Simple thank you and ask"
@@ -220,33 +220,33 @@ templates:
         Hi [Name], congratulations again on your new home! It was a pleasure working with you. If you have a minute, a review would help me a lot: [Link]
 faqs:
   - q: "When is the best time to ask for a review?"
-    a: "Within a few hours of the job or visit, while it's fresh. A text works best for the first ask. A next-day email and one reminder a few days later can catch people who missed it."
+    a: "The best time to ask for a review is within a few hours of the job or visit, while the customer remembers it well. A text works best for the first request. A next-day email and one reminder a few days later can reach people who missed it."
   - q: "Can I offer a discount for a Google review?"
-    a: "No. Google's policies don't allow offering discounts, gifts or other rewards in exchange for reviews. Ask nicely and make it easy instead."
+    a: "No. Google's policies don't allow offering discounts, gifts, or other rewards in exchange for reviews. Instead, ask politely and include a direct link to the review form so it takes less effort."
   - q: "Should I only ask happy customers for reviews?"
-    a: "No. Asking only customers you expect to be happy is called review gating, and Google's policies discourage it. Send the same request to every customer."
+    a: "No. Asking only customers you expect to be happy is called review gating, and Google's policies discourage it. Send the same request to every customer, with neutral wording like \"how did we do?\""
   - q: "How do I get my Google review link?"
     a: "Sign in to your Google Business Profile and look for the option to ask for reviews or share a review form. Copy that link and use it wherever a template says [Link]."
   - q: "How many times should I ask for a review?"
     a: "Twice is usually enough: one request and one reminder. More than that can annoy customers."
 ---
 
-> **Short answer:** Ask within a few hours of the visit, keep it short and send a direct link. For example: "Hi [Name], thanks for choosing [Business] today! Would you leave us a quick Google review? [Link]"
+> **Short answer:** Ask within a few hours of the visit, keep it short, and send a direct link. For example: "Hi [Name], thanks for choosing [Business] today! Would you leave us a quick Google review? [Link]"
 
-Reviews are often the first thing a new customer checks before they call. Many happy customers will leave one if you ask at the right time and make it easy.
+A review request is a short message that asks a customer to rate your business, usually on Google. Reviews are often the first thing a new customer checks before they call. Many happy customers will leave one if you ask at the right time and send a direct link.
 
-This guide is for owners and managers of local businesses who want more Google reviews without being pushy.
+This guide has 40 review request templates for owners and managers of local businesses who want more Google reviews without pressuring customers. They include texts, emails, in-person scripts, and replies to both 5-star and negative reviews.
 
-Inside you'll find 40 review request templates. They include texts, emails, in-person scripts and replies for both 5-star and negative reviews.
+You'll also find a schedule for sending requests and the Google policies to know before you ask.
 
-## What makes a good review request?
+## What Makes a Good Review Request?
 
-- **Ask soon:** the best time is within a few hours of the job, while the experience is fresh.
-- **Make it one tap:** use your direct Google review link so customers land right on the form.
-- **Keep it short:** one or two sentences for a text. Customers decide in seconds.
-- **Make it personal:** use their name and, when you can, the name of the person who helped them.
-- **Ask everyone the same way:** neutral words like "how did we do?" work for every customer.
-- **Ask twice at most:** one request and one reminder is plenty.
+- **Ask soon:** The best time is within a few hours of the job, while the customer remembers it well.
+- **Make it one tap:** Use your direct Google review link so customers go straight to the form.
+- **Keep it short:** Use one or two sentences for a text. Customers decide in seconds.
+- **Make it personal:** Use their name and, when you can, the name of the person who helped them.
+- **Ask everyone the same way:** Neutral words like "how did we do?" work for every customer.
+- **Ask twice at most:** Send one request and one reminder.
 
 ## 40 review request templates
 
@@ -266,7 +266,7 @@ Replace anything in square brackets with your details. [Link] is your Google rev
 
 ### After a compliment
 
-When a customer praises you in a text or email, that's a natural moment to ask. Use these in addition to your regular request to every customer.
+A text or email that praises your work is a good time to ask for a review. Use these in addition to your regular request to every customer.
 
 [[TPL compliment]]
 
@@ -278,13 +278,13 @@ When a customer praises you in a text or email, that's a natural moment to ask. 
 
 ### Replying to a 5-star review
 
-Reply to good reviews too. It shows future customers that a real person reads them.
+Reply to good reviews as well as bad ones. It shows future customers that a real person reads them.
 
 [[TPL reply_positive]]
 
 ### Replying to a negative review
 
-Stay calm, apologize and move the conversation to a phone call. Keep private details out of public replies.
+Stay polite, apologize, and offer to continue the conversation by phone. Keep private details out of public replies.
 
 [[TPL reply_negative]]
 
@@ -294,29 +294,31 @@ Stay calm, apologize and move the conversation to a phone call. Keep private det
 
 [[MANUAL]]
 
-## When to send review requests
+## When to Send Review Requests
 
 | When | Channel | What to send |
 |---|---|---|
 | During checkout or at the end of the job | In person | Ask out loud and offer to text the link |
 | 1 to 3 hours after the visit | Text | Short thank you with your review link |
 | Next day | Email | Longer thank you with the link |
-| 3 to 5 days later | Text or email | One gentle reminder, then stop |
+| 3 to 5 days later | Text or email | One polite reminder, then stop |
 | When a customer compliments you | Text or email | Thank them and share the link |
 | Within a day or two of a new review | Google | Reply to every review, good or bad |
 
-## Tips and mistakes to avoid
+## Review Request Tips and Mistakes to Avoid
 
-- **Don't offer rewards for reviews.** Google's policies don't allow discounts, gifts or other incentives in exchange for a review.
-- **Don't ask only happy customers.** Picking and choosing who gets asked is called review gating, and Google's policies discourage it. Send the same request to everyone.
-- **Use a direct link.** It takes customers straight to the review form, with no searching.
-- **Don't ask for 5 stars.** Asking for a set rating feels pushy. Ask for honest feedback instead.
+- **Don't offer rewards for reviews.** Google's policies don't allow discounts, gifts, or other incentives in exchange for a review.
+- **Don't ask only happy customers.** Choosing who gets asked is called review gating, and Google's policies discourage it. Send the same request to everyone.
+- **Use a direct link.** It takes customers straight to the review form, so they don't have to search for it.
+- **Don't ask for 5 stars.** Asking for a set rating can come across as pressure. Ask for honest feedback instead.
 - **Reply to every review.** A short thank you is enough for good ones. For bad ones, apologize and offer a call.
-- **Protect privacy.** Clinics, law firms and other offices should never confirm someone is a client in a public reply.
+- **Protect privacy.** Clinics, law firms, and other offices should never confirm someone is a client in a public reply.
 - **Get permission for texts.** Only text customers who gave you their number for that purpose, and include a way to opt out.
 
 [[OFFER]]
 
-## Get more reviews on autopilot
+## How to Automate Review Requests
 
-Review requests work best when they go out after every single job, even on your busiest days. If you'd like help setting that up, [start a free Morning Telos trial](https://chat.morningtelos.com/#signup). See how we help [clinics](/solutions/clinics/) and other local businesses.
+Review requests work best when they go out after every job. Start with one text template and one reminder, and send the same message to every customer.
+
+If you want the emails sent for you, Morning Telos can handle them. Cyrus, its AI email marketer, drafts a request after each job with your Google review link and follows up once. See how it works for [clinics](/solutions/clinics/) and other local businesses, or [start a free Morning Telos trial](https://chat.morningtelos.com/#signup).

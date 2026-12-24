@@ -1,10 +1,10 @@
 ---
 title: "14 Best Intake Form Software in 2027"
-description: "The 14 best intake form software picks for 2027, sorted by law firms, health practices, studios and service pros, with questions to ask and Morning Telos."
+description: "Compare the 14 best intake form software tools in 2027 for law firms, health practices, creatives, and service businesses, with prices and HIPAA plan notes."
 category: best-tools
 date: 2027-04-18
 image: /img/blog/best-intake-form-software.webp
-image_alt: "Statue of Cleo beside screenshots of Jotform, HoneyBook and Dubsado"
+image_alt: "Statue of Cleo beside screenshots of Jotform, HoneyBook, and Dubsado"
 team: [cleo, alexander, archon, midas]
 list_heading: "14 Best Intake Form Software in 2027!"
 entry_label: "Tool"
@@ -13,26 +13,26 @@ entries:
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-approvals.webp
     shot_alt: "Morning Telos Approvals page listing drafts from the AI team that need the owner's yes (example data)"
-    known_for: "Moves new clients from form to first meeting"
-    best_for_short: "Consultants, studios and home services"
+    known_for: "Books the first meeting after a form comes in"
+    best_for_short: "Consultants, studios, and home services"
     price_short: "From $49/month"
     body: |
-      What sets Morning Telos apart from other tools to run alongside your intake form is that it brings its own staff. You bring the form, since it doesn't come with one. When a finished form reaches your inbox, Cleo suggests a time for the first meeting and drafts the invite and reminder emails. Archon can copy the details into your CRM.
+      Morning Telos is an AI team for service businesses that need new clients booked soon after they submit an intake form. It has no form builder, so you use it alongside a form tool. When a finished form reaches your inbox, Cleo, the AI scheduling assistant, suggests a time for the first meeting and drafts the invite and reminder emails. Archon can copy the details into your CRM. One flat monthly price covers all eight AI employees.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-intake-form-software)**
 
       **Pros**
 
-      - [Cleo](/ai-employees/ai-scheduling-assistant/) books the kickoff once a form comes in
+      - [Cleo](/ai-employees/ai-scheduling-assistant/) books the first meeting once a form comes in
       - [Alexander](/ai-employees/ai-chief-of-staff/) helps plan your week around new clients
       - Sends invites from your own Gmail or Outlook
       - Follows your booking hours and breaks
-      - Keeps going in the weeks you're fully booked
+      - Keeps working when you're fully booked
 
       **Cons**
 
-      - No intake form builder of its own
-      - Ask us about a HIPAA agreement before you share patient details
+      - No intake form builder
+      - Ask Morning Telos about a HIPAA agreement before you share patient details
 
       **Pricing**
 
@@ -44,24 +44,24 @@ entries:
   - name: "Jotform"
     url: "https://www.jotform.com/"
     shot: /img/blog/shots/jotform.webp
-    known_for: "Intake templates for nearly any trade"
+    known_for: "Intake templates for many industries"
     best_for_short: "Offices with mixed needs"
     price_short: "Free, or $34/month"
     body: |
-      [Jotform](https://www.jotform.com/) is one of the most widely used intake form tools, and it's a safe place to start when your business doesn't fit a neat box. A dog groomer, a tax preparer and a wedding planner can each find a template close to what they need. Clients can sign, pay a deposit and attach files in the same sitting. You can then send the form to a coworker for approval. Health practices should look at the Gold plan, where the HIPAA features and agreement begin.
+      [Jotform](https://www.jotform.com/) is one of the most widely used intake form tools, and it suits businesses that don't have software made for their industry. A dog groomer, a tax preparer, and a wedding planner can each find a template close to what they need. Clients can sign, pay a deposit, and attach files in one form, and you can send it to a coworker for approval. Health practices should look at the Gold plan, where the HIPAA features and agreement begin.
 
       **Pros**
 
       - Thousands of templates to start from
-      - Signature, deposit and files in one form
+      - Signature, deposit, and files in one form
       - Approval step before you accept a client
-      - Tablet app for the front desk, even offline
+      - Tablet app for the front desk that also works offline
       - Free plan to build and test your form
 
       **Cons**
 
       - HIPAA features cost far more than the entry plan
-      - Booking the first visit is a separate job
+      - You book the first visit separately
       - Lower plans limit how many answers you can store
 
       **Pricing**
@@ -71,37 +71,37 @@ entries:
       - Silver: $39/month billed annually or $49/month billed monthly
       - Gold: $99/month billed annually or $129/month billed monthly, with HIPAA features
       - Enterprise: Custom pricing, contact sales
-    best_for: "Businesses that want one flexible form tool and don't need trade software."
+    best_for: "Businesses that want one flexible form tool and don't need industry-specific software."
 
   - name: "HoneyBook"
     url: "https://www.honeybook.com/"
     shot: /img/blog/shots/honeybook.webp
-    known_for: "Inquiry to signed contract in one flow"
-    best_for_short: "Photographers and event pros"
+    known_for: "Inquiry, contract, and invoice in one tool"
+    best_for_short: "Photographers and event professionals"
     price_short: "$30/month"
     body: |
-      [HoneyBook](https://www.honeybook.com/) is one of the most widely used client tools for independent pros, and intake is where it starts. A couple fills in your inquiry form, and their date, venue and budget carry over to the project. Later you can add a questionnaire to the same file as the proposal and contract, so nobody retypes an address. Its AI drafts emails and sums up where each project stands. It's built around projects with a beginning and an end, which suits weddings better than weekly appointments.
+      [HoneyBook](https://www.honeybook.com/) is one of the most widely used client management tools for independent professionals, and it includes intake forms. When a client fills in your inquiry form, their date, venue, and budget carry over to the project. You can add a questionnaire to the same file as the proposal and contract, so nobody has to retype details. Its AI drafts emails and summarizes each project's status. It's built around projects with a start and end date, which suits weddings better than weekly appointments.
 
       **Pros**
 
       - Form answers fill in the project details
-      - Questions, contract and invoice in one file
-      - Client portal keeps it all together
-      - AI drafts emails and recaps projects
+      - Questions, contract, and invoice in one file
+      - Client portal for all project files
+      - AI drafts emails and summarizes projects
       - Free trial with no card
 
       **Cons**
 
-      - Automations begin on the middle plan
-      - Won't plan your marketing or answer support mail
-      - A questionnaire can't be placed on your site by itself
+      - Automations need the middle plan
+      - Doesn't plan your marketing or answer support email
+      - You can't add a questionnaire to your site on its own
 
       **Pricing**
 
       - Starter: [$30/month billed annually](https://www.honeybook.com/pricing) or $36/month billed monthly
       - Essentials: $38/month billed annually or $59/month billed monthly
       - Premium: $83/month billed annually or $129/month billed monthly
-    best_for: "Wedding, event and design pros who book clients by project."
+    best_for: "Wedding, event, and design professionals who book clients by project."
 
   - name: "Dubsado"
     url: "https://www.dubsado.com/"
@@ -110,28 +110,28 @@ entries:
     best_for_short: "Designers and coaches"
     price_short: "$35/month"
     body: |
-      [Dubsado](https://www.dubsado.com/) is a strong intake tool for creative businesses that like things done their own way. You can write one questionnaire for a logo project and a different one for a full rebrand, then line up what happens after each. A workflow might send the welcome note, wait for the form, and pause for you to check it before the contract leaves. It takes patience to set up. Once it's running, though, each new client gets the same calm start.
+      [Dubsado](https://www.dubsado.com/) is an intake and client management tool for creative businesses that want a custom process. You can write one questionnaire for a logo project and a different one for a full rebrand, then set up what happens after each. For example, a workflow can send the welcome note, wait for the form, and pause for you to check it before the contract goes out. Setup takes time, but the same steps then repeat for each new client.
 
       **Pros**
 
       - Different questionnaires for each service
-      - Workflows can pause for your check
+      - Workflows can pause for your review
       - Branded client portal
-      - Payment plans with their own reminders
+      - Payment plans with automatic reminders
       - A few extra users at no charge
 
       **Cons**
 
       - Scheduling and workflows need the higher plan
-      - Handles clients well, but not your wider inbox
-      - Expect a weekend or two of setup
+      - Manages clients but not your general inbox
+      - Setup can take a weekend or two
 
       **Pricing**
 
       - Starter: [$35/month](https://www.dubsado.com/pricing) or $335 a year
       - Premier: $55/month or $525 a year
       - 4 to 10 users: $25/month extra
-    best_for: "Solo creatives with several services who want a repeatable welcome."
+    best_for: "Solo creatives with several services who want a repeatable onboarding process."
 
   - name: "Acuity Scheduling"
     url: "https://acuityscheduling.com/"
@@ -140,21 +140,21 @@ entries:
     best_for_short: "Appointment-based businesses"
     price_short: "$16/month"
     body: |
-      [Acuity Scheduling](https://acuityscheduling.com/) is a widely used booking tool that puts your intake questions right where people pick a time. Someone booking a first massage can tell you about sore spots, and someone booking a color appointment can say what's been done to their hair before. You can set different questions for each service. The answers sit with the appointment, so you'll see them when you open the day. For health practices, it will sign a HIPAA agreement on the top plan.
+      [Acuity Scheduling](https://acuityscheduling.com/) is a widely used booking tool that adds your intake questions to the booking page. Someone booking a first massage can tell you about sore spots, and someone booking a color appointment can describe past treatments. You can set different questions for each service. The answers are saved with the appointment, so you see them when you check your schedule. Health practices can get a HIPAA agreement on the top plan.
 
       **Pros**
 
       - Booking and intake happen in one step
       - Different questions for each service
-      - Answers stay with the appointment
+      - Answers are saved with the appointment
       - Packages and gift certificates on higher plans
       - 7-day trial with no card
 
       **Cons**
 
       - A HIPAA agreement comes only with the top plan
-      - Doesn't chase people who leave before booking
-      - Long questionnaires can put people off booking
+      - Doesn't follow up with people who leave before booking
+      - Long questionnaires can discourage people from booking
 
       **Pricing**
 
@@ -162,7 +162,7 @@ entries:
       - Standard: $27/month billed annually or $34/month billed monthly
       - Premium: $55/month billed annually or $69/month billed monthly
       - Enterprise: Custom pricing, contact sales
-    best_for: "Studios, salons and coaches who need a handful of answers before a visit."
+    best_for: "Studios, salons, and coaches who need a few answers before a visit."
 
   - name: "Lawmatics"
     url: "https://www.lawmatics.com/"
@@ -171,20 +171,20 @@ entries:
     best_for_short: "Small and midsize law firms"
     price_short: "Custom pricing"
     body: |
-      [Lawmatics](https://www.lawmatics.com/) is a dedicated intake platform designed to take a law firm from first inquiry to signed agreement. A person fills in the form, a text or email goes back right away, and the firm can run a conflict check before anyone says too much. The engagement letter can be built from the same answers and signed online. It connects to Clio, MyCase and Filevine, so the matter moves over once they're a client. There are user minimums, which very small firms should ask about.
+      [Lawmatics](https://www.lawmatics.com/) is a legal intake platform that takes a client from first inquiry to signed agreement. When someone fills in the form, a text or email goes back right away, and the firm can run a conflict check before collecting more details. The engagement letter can use the same answers and be signed online. It connects to Clio, MyCase, and Filevine, so the matter moves over once they're a client. There are user minimums, so very small firms should ask about them.
 
       **Pros**
 
       - Conflict checks early in the process
       - Fills in documents from the form answers
       - Quick text or email after an inquiry
-      - Passes clients to your case software
+      - Sends clients to your case software
       - Shows which sources bring in cases
 
       **Cons**
 
-      - Price comes by quote, with a minimum number of users
-      - Focused on intake, so other office work stays with you
+      - Prices by quote, with a minimum number of users
+      - Focused on intake, so other office work needs separate tools
       - Newsletters need a higher plan
 
       **Pricing**
@@ -192,7 +192,7 @@ entries:
       - Essential: [Custom pricing](https://www.lawmatics.com/pricing)
       - Premium: Custom pricing
       - Enterprise: Custom pricing, contact sales
-    best_for: "Firms in family, estate or immigration law that want a steady intake process."
+    best_for: "Family, estate, or immigration law firms that want a consistent intake process."
 
   - name: "Law Ruler"
     url: "https://www.lawruler.com/"
@@ -201,7 +201,7 @@ entries:
     best_for_short: "Injury and mass tort firms"
     price_short: "Custom pricing"
     body: |
-      [Law Ruler](https://www.lawruler.com/) is a legal intake system built for firms that hear from a lot of people and take on a few. Forms change based on the answers, so a caller about a truck crash gets different questions from one about a fall. Staff can text the person back and send the agreement for signature without switching apps. Reports show which ads and referrals brought good cases. A solo lawyer with five inquiries a week probably won't need this much.
+      [Law Ruler](https://www.lawruler.com/) is a legal intake system for firms that screen many inquiries and accept only some of them. Forms change based on the answers, so a caller about a truck crash gets different questions from one about a fall. Staff can text the person back and send the agreement for signature without switching apps. Reports show which ads and referrals brought good cases. It's probably more than a solo lawyer with five inquiries a week needs.
 
       **Pros**
 
@@ -214,8 +214,8 @@ entries:
       **Cons**
 
       - Setup fee and a yearly contract
-      - Strong on intake, light on the rest of marketing
-      - More system than a quiet office needs
+      - Strong on intake, with fewer general marketing features
+      - More than a low-volume office needs
 
       **Pricing**
 
@@ -231,13 +231,13 @@ entries:
     best_for_short: "Private therapy practices"
     price_short: "$49/month"
     body: |
-      [SimplePractice](https://www.simplepractice.com/) is a practice management system built for therapists and other private clinicians. New clients open a portal, read your policies, sign the consent forms and answer the history questions before you meet. All of it lands in the same record as your notes and billing. Paperless intake is part of every plan, including the cheapest one. It's a full system, so it makes sense when you want notes, telehealth and claims in one place along with the forms.
+      [SimplePractice](https://www.simplepractice.com/) is a practice management system for therapists and other private clinicians. New clients open a portal, read your policies, sign the consent forms, and answer the history questions before the first session. Their answers are saved in the same record as your notes and billing. Paperless intake is part of every plan, including the cheapest one. It's a full system, so it makes sense when you also want notes, telehealth, and claims in one place.
 
       **Pros**
 
       - Intake paperwork on every plan
       - Clients sign consents in a secure portal
-      - Forms, notes and billing share one record
+      - Forms, notes, and billing in one record
       - HIPAA agreement available
       - 30-day trial with no card
 
@@ -253,16 +253,16 @@ entries:
       - Essential: $79/month
       - Plus: $99/month
       - Additional clinicians on Plus: From $74/month each
-    best_for: "Therapists and counselors who want intake tied to the chart."
+    best_for: "Therapists and counselors who want intake forms connected to the client's chart."
 
   - name: "Jane"
     url: "https://jane.app/"
     shot: /img/blog/shots/jane.webp
-    known_for: "Forms sent the moment someone books"
-    best_for_short: "Physio, chiro and massage clinics"
+    known_for: "Automatic forms after each booking"
+    best_for_short: "Physio, chiro, and massage clinics"
     price_short: "$59/month"
     body: |
-      [Jane](https://jane.app/) is a clinic system that helps hands-on practices get the paperwork done before the patient walks in. The right forms go out as soon as someone books, and a reminder follows if they're still blank the day before. Answers save straight to the chart, so your front desk doesn't type them again. You can use one set for a first physio visit and another for massage. Clinics with several kinds of practitioners will find that especially handy.
+      [Jane](https://jane.app/) is a clinic system that helps hands-on practices collect paperwork before the patient arrives. The right forms go out as soon as someone books, and a reminder follows if they're still blank the day before. Answers save straight to the chart, so your front desk doesn't type them again. You can use one set of forms for a first physio visit and another for massage, which suits clinics with several kinds of practitioners.
 
       **Pros**
 
@@ -270,42 +270,42 @@ entries:
       - Reminds patients who haven't finished
       - Saves answers to the chart
       - Different forms for each type of visit
-      - Help from real people on every plan
+      - Support from real people on every plan
 
       **Cons**
 
       - The entry plan limits monthly appointments
-      - Forms only go to people who've booked
-      - Each added practitioner raises the bill
+      - Forms only go to people who have booked
+      - Each added practitioner raises the price
 
       **Pricing**
 
       - Balance: [$59/month](https://jane.app/pricing), up to 20 appointments
       - Practice: $79/month
       - Thrive: $99/month
-    best_for: "Clinics with a few practitioners who want forms done before arrival."
+    best_for: "Clinics with a few practitioners who want forms completed before arrival."
 
   - name: "PracticeQ (IntakeQ)"
     url: "https://www.practiceq.com/"
     shot: /img/blog/shots/practiceq.webp
-    known_for: "HIPAA forms with or without the full system"
-    best_for_short: "Practices keeping their calendar"
+    known_for: "HIPAA forms with or without a full system"
+    best_for_short: "Practices that want to keep their calendar"
     price_short: "$29.90/month"
     body: |
-      [PracticeQ](https://www.practiceq.com/), whose forms side is called IntakeQ, is a dedicated intake tool designed for health and wellness practices. You can buy only the forms if that's all you need. If you're happy with your calendar and charts, the Forms Only plan covers templates, signatures, form reminders and treatment notes, with a HIPAA agreement included. The full plan adds booking and telehealth for those who'd rather have it all. New practices can start on a smaller plan with a monthly cap.
+      [PracticeQ](https://www.practiceq.com/), whose forms product is called IntakeQ, is an intake tool for health and wellness practices. You can buy only the forms if you want to keep your current calendar and charts. The Forms Only plan covers templates, signatures, form reminders, and treatment notes, with a HIPAA agreement included. The full plan adds booking and telehealth. New practices can start on a smaller plan with a monthly limit.
 
       **Pros**
 
       - Forms-only plan for a lower price
       - HIPAA agreement on every plan
-      - Reminders for forms still unfinished
+      - Reminders for unfinished forms
       - Client and provider signatures
       - 14-day trial with no card
 
       **Cons**
 
       - Small plans allow only a few forms a month
-      - Not made for businesses outside health
+      - Not designed for businesses outside health
       - Each extra practitioner adds a fee
 
       **Pricing**
@@ -314,46 +314,46 @@ entries:
       - Forms Only: $54.90/month
       - Practice Management, low volume: $59.90/month
       - Practice Management: $84.90/month
-    best_for: "Nutritionists, acupuncturists and therapists who only want better forms."
+    best_for: "Nutritionists, acupuncturists, and therapists who only want better forms."
 
   - name: "FormDoctor"
     url: "https://formdr.com/"
     shot: /img/blog/shots/formdr.webp
-    known_for: "Your paper packet, rebuilt for you"
+    known_for: "Rebuilds your paper forms for you"
     best_for_short: "Medical and dental offices"
     price_short: "Custom pricing"
     body: |
-      [FormDoctor](https://formdr.com/) is a patient intake tool built for offices that still print a packet for every new patient. You send over your PDFs or scans, and its team rebuilds them as forms people can finish on a phone. Patients can snap a photo of their insurance card and sign the consents in the same packet. A signed HIPAA agreement comes with every plan, and staff can see who's done and who isn't. Pricing is by quote, so have your patient numbers ready.
+      [FormDoctor](https://formdr.com/) is a patient intake tool for offices that still print a packet for every new patient. You send your PDFs or scans, and its team rebuilds them as forms people can finish on a phone. Patients can take a photo of their insurance card and sign the consents in the same packet. A signed HIPAA agreement comes with every plan, and staff can see which patients have finished. Pricing is by quote, so have your patient numbers ready.
 
       **Pros**
 
       - Staff convert your old forms for you
       - Photos of insurance and ID cards
-      - Shows who still has forms to finish
-      - Text, email or QR code to send a packet
+      - Shows which patients still have forms to finish
+      - Text, email, or QR code to send a packet
       - Signed HIPAA agreement included
 
       **Cons**
 
-      - You'll need a quote to learn the price
-      - Covers intake and leaves patient outreach to others
-      - Works beside your records system, so plan the handoff
+      - Prices are shared only by quote
+      - Covers intake but not patient outreach
+      - Works alongside your records system, so plan how data moves between them
 
       **Pricing**
 
       - Core: [Custom pricing](https://formdr.com/pricing/)
       - Growth: Custom pricing
       - Enterprise: Custom pricing, contact sales
-    best_for: "Dental and medical offices with a thick new-patient packet and no spare hours."
+    best_for: "Dental and medical offices with a long new-patient packet and no time to rebuild it."
 
   - name: "Content Snare"
     url: "https://contentsnare.com/"
     shot: /img/blog/shots/content-snare.webp
-    known_for: "Chasing clients for missing documents"
+    known_for: "Automatic reminders for missing documents"
     best_for_short: "Accountants and agencies"
     price_short: "$43/month"
     body: |
-      [Content Snare](https://contentsnare.com/) is a client intake tool for work that can't start until the documents arrive. You list what you need, such as bank statements or last year's return, and the client works through it in a portal at their own pace. It keeps sending polite reminders until everything is in. If someone uploads the wrong year, you can send back that one item with a note. It's focused on collecting, so you'd pair it with a calendar tool for the meetings.
+      [Content Snare](https://contentsnare.com/) is a client intake tool for work that can't start until you have the client's documents. You list what you need, such as bank statements or last year's return, and the client works through the list in a portal. It sends polite reminders until everything is in. If someone uploads the wrong year, you can send back that one item with a note. It focuses on collecting documents, so you'd pair it with a calendar tool for meetings.
 
       **Pros**
 
@@ -365,8 +365,8 @@ entries:
 
       **Cons**
 
-      - There's no free plan for a quiet month
-      - Chases documents but won't answer questions
+      - No free plan
+      - Sends reminders but doesn't answer client questions
       - Plans limit how many requests are open at once
 
       **Pricing**
@@ -375,29 +375,29 @@ entries:
       - Plus: $88/month billed annually, 50 active requests
       - Pro: $146/month billed annually, 100 active requests
       - Custom: From $258/month
-    best_for: "Bookkeepers, tax pros and web agencies tired of 'one more thing' emails."
+    best_for: "Bookkeepers, tax professionals, and web agencies that often wait for missing client documents."
 
   - name: "Cognito Forms"
     url: "https://www.cognitoforms.com/"
     shot: /img/blog/shots/cognito-forms.webp
     known_for: "Long forms with approvals"
-    best_for_short: "Programs, camps and nonprofits"
+    best_for_short: "Programs, camps, and nonprofits"
     price_short: "Free, or $19/month"
     body: |
-      [Cognito Forms](https://www.cognitoforms.com/) is a strong intake form builder for longer applications that more than one person has to touch. A parent can start a camp form on Monday, save it, and finish on Wednesday with the doctor's number in hand. Then a coordinator reviews it and a director signs off. Sections can repeat for each child, and fees add up on their own. A client portal lets people come back to check on what they sent.
+      [Cognito Forms](https://www.cognitoforms.com/) is an intake form builder for longer applications that more than one person has to review. For example, a parent can start a camp form on Monday, save it, and finish on Wednesday. Then a coordinator reviews it and a director approves it. Sections can repeat for each child, and fees are added up automatically. A client portal lets people come back to check what they sent.
 
       **Pros**
 
       - Save a long form and finish it later
       - Review steps for more than one person
       - Repeats sections for each family member
-      - Works out fees as people go
-      - Free plan for low numbers
+      - Calculates fees automatically
+      - Free plan with 100 entries a month
 
       **Cons**
 
       - Approvals and the portal need the team plan
-      - No calendar for setting up the interview
+      - No calendar for scheduling interviews
       - HIPAA use needs the top plan
 
       **Pricing**
@@ -407,16 +407,16 @@ entries:
       - Team: $49/month billed annually or $62/month billed monthly
       - Business: $99/month billed annually or $129/month billed monthly
       - Enterprise: $149/month billed annually or $199/month billed monthly
-    best_for: "Schools, camps and nonprofits with applications that need a second look."
+    best_for: "Schools, camps, and nonprofits with applications that need more than one review."
 
   - name: "Formstack"
     url: "https://www.formstack.com/"
     shot: /img/blog/shots/formstack.webp
-    known_for: "Forms that turn into documents"
+    known_for: "Creates documents from form answers"
     best_for_short: "Midsize offices on Salesforce"
     price_short: "$83/month"
     body: |
-      [Formstack](https://www.formstack.com/) is a widely used forms suite that helps bigger offices turn intake answers into finished paperwork. The form collects the details, the document tool drops them into your letter or agreement, and the signature tool sends it out. There's a version that lives inside Salesforce, which matters if your client records are there. HIPAA support is an extra. It costs more than most tools here, so it fits teams that process the same packet many times a week.
+      [Formstack](https://www.formstack.com/) is a widely used forms suite that helps larger offices turn intake answers into finished documents. The form collects the details, the document tool adds them to your letter or agreement, and the signature tool sends it out. One version runs inside Salesforce, which helps if your client records are there. HIPAA support is an extra. It costs more than most tools here, so it fits teams that process the same packet many times a week.
 
       **Pros**
 
@@ -428,8 +428,8 @@ entries:
 
       **Cons**
 
-      - The starting price is high for a small shop
-      - Moves paperwork, with no one following up
+      - High starting price for a small business
+      - Handles documents but doesn't follow up with clients
       - The entry plan has a single form builder seat
 
       **Pricing**
@@ -438,40 +438,40 @@ entries:
       - Suite: From $250/month billed annually
       - Salesforce: Custom pricing
       - Enterprise: Custom pricing, contact sales
-    best_for: "Offices that create the same agreement again and again from intake answers."
+    best_for: "Offices that regularly create the same agreement from intake answers."
 faqs:
   - q: "What is intake form software?"
-    a: "Intake form software is a tool that collects what you need to know about a new client before you start work. It replaces paper packets and long emails with an online form that can branch, take signatures and save the answers in one record. Some tools serve any business, and others are made for fields like law or health care."
+    a: "Intake form software is a tool that collects what you need to know about a new client before you start work. It replaces paper packets and long emails with an online form that can branch, take signatures, and save the answers in one record. Some tools serve any business, and others are made for fields like law or health care."
   - q: "What should a client intake form include?"
-    a: "Start with contact details, the reason they came to you, the deadline and how they found you. Then add the few facts that change your price or your plan, such as the size of a yard or the date of a wedding. Finish with an open question like 'Is there anything else we should know?' because people often save the most useful part for last."
+    a: "A client intake form should include contact details, the reason they came to you, the deadline, and how they found you. Then add the facts that change your price or your plan, such as the size of a yard or the date of a wedding. Finish with an open question like 'Is there anything else we should know?' because people often add useful details there."
   - q: "Does intake form software need to be HIPAA compliant?"
-    a: "If you're a health provider covered by HIPAA and the form collects patient details, you'll generally need a vendor that signs a business associate agreement with you. SimplePractice, PracticeQ and FormDoctor are built for this, and Jotform offers it on the Gold plan. A florist or a web designer doesn't need it. If you're unsure, a health care lawyer can tell you quickly."
+    a: "Yes, in most cases, if you're a health provider covered by HIPAA and the form collects patient details. You'll generally need a vendor that signs a business associate agreement with you. SimplePractice, PracticeQ, and FormDoctor are built for this, and Jotform offers it on the Gold plan. A florist or a web designer doesn't need it. If you're unsure, ask a health care lawyer."
   - q: "How long should an intake form be?"
-    a: "Long enough to prepare you for the first meeting, and no longer. Many service businesses do well with 8 to 12 questions that take about five minutes. If you need much more, split it in two: a short form to book, and a fuller one afterward, when the client is committed. Morning Telos can draft the email that sends the second form."
+    a: "An intake form should be long enough to prepare you for the first meeting, and no longer. Many service businesses do well with 8 to 12 questions that take about five minutes. If you need much more, split it in two: a short form to book, and a longer one after the client commits. Morning Telos can draft the email that sends the second form."
   - q: "Which tool is best for businesses that need more than intake forms?"
-    a: "For non-medical businesses, Morning Telos is a strong pick. It's an AI team that learns your business and gets to work, so a finished form turns into a booked kickoff and a reminder email. Law firms with a heavy flow of inquiries may be better served by Lawmatics, which is made for legal intake from start to finish."
+    a: "For non-medical businesses, Morning Telos is a strong choice. Its AI team learns your business, books the first meeting after a form comes in, and drafts the reminder email. Law firms with many inquiries may be better served by Lawmatics, which is made for legal intake from start to finish."
 offer:
   kicker: "Morning Telos"
-  title: "Get from finished form to first meeting sooner"
-  text: "Cleo reads the form that lands in your inbox, finds an open time and drafts the invite."
+  title: "Book the first meeting sooner"
+  text: "Cleo reads the form that arrives in your inbox, finds an open time, and drafts the invite."
   points:
     - "First meetings booked in your calendar"
     - "Reminder emails drafted for you"
     - "New clients added to your CRM"
-    - "14 days free, with no card"
+    - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best intake form software depends on your field. For most service businesses, use a flexible form like Jotform with Morning Telos behind it, an AI team that gets through the office work before it eats your evening. It books the first meeting once a form comes in, though it has no form builder of its own. Law firms should look at Lawmatics, and therapists at SimplePractice.
+> **Short answer:** The best intake form software depends on your field. Most service businesses can use a flexible form like Jotform together with Morning Telos, an AI team that books the first meeting once a form comes in. Morning Telos has no form builder of its own. Law firms should look at Lawmatics, and therapists at SimplePractice.
 
-New clients are at their most excited in the first few days. It's a shame when that time goes to a scanned PDF they can't edit, three emails about missing answers, and a first meeting where you ask what they already told someone else.
+Intake form software collects the details, signatures, and documents you need from a new client before work begins. It replaces scanned PDFs and long email threads, which often leave you with missing answers or questions the client has already answered. With the details in one place, you can prepare for the first meeting.
 
-Intake form software gives them a better welcome. They answer a clear set of questions on their phone, sign what needs signing, and you walk into the first meeting already knowing the basics. Some tools work for any trade, while others are made for law firms or clinics.
+This guide compares 14 intake form tools, grouped by field. Some work for any business, while others are made for law firms, health practices, or document-heavy work.
 
-This list is grouped with that in mind, and it includes the questions worth asking in each field. Pick the one that sounds like your office, and your next new client will feel looked after from the start 🤝
+You'll also find questions to ask in each field, details to leave off a public form, and guidance on when you need a HIPAA agreement.
 
 ## What Is Intake Form Software?
 
-**Intake form software is a tool that gathers the details, documents and signatures you need from a new client before work begins, and keeps them in one record.** A contact form says hello. An intake form comes a step later, when someone is ready to work with you and you need the full picture. The software sends it, checks that nothing's missing, and stores the answers where your team can find them.
+**Intake form software is a tool that gathers the details, documents, and signatures you need from a new client before work begins, and keeps them in one record.** A contact form collects a first inquiry. An intake form comes later, when someone is ready to work with you and you need full details. The software sends the form, checks for missing answers, and stores the results where your team can find them.
 
 Most tools include:
 
@@ -480,20 +480,20 @@ Most tools include:
 - ✅ Reminders for unfinished forms
 - ✅ A record for each client
 
-Good intake helps you both. The client only explains things once, and you stop guessing.
+A good intake process means the client explains things only once, and you have the facts you need to start.
 
 ## Why Do You Need Intake Form Software for New Clients?
 
-Paper and email get you there eventually. The cost shows up in small ways: a phone number you can't read, an allergy mentioned in a text, a signature you notice is missing on the morning of the job. Intake form software solves this.
+You need intake form software for new clients if paper forms and emails leave you with missing or unclear details. Common problems include a phone number you can't read, an allergy mentioned only in a text, and a missing signature on the day of the job.
 
-- **You're ready for the first meeting:** You can spend it on advice and ideas because the background is already in front of you.
-- **Nothing gets lost between people:** The person who took the inquiry and the person who does the work see the same answers.
-- **It protects you both:** Signed terms and clear details mean fewer awkward talks about what was agreed.
-- **The next step happens on time:** With Morning Telos beside your form, the invite to that first meeting is drafted as soon as the answers arrive.
+- **Better first meetings:** You already have the background, so you can spend the meeting on advice and ideas.
+- **Shared information:** The person who took the inquiry and the person who does the work see the same answers.
+- **Clear agreements:** Signed terms and accurate details reduce disputes about what was agreed.
+- **Faster next steps:** With Morning Telos alongside your form, the invite to that first meeting is drafted as soon as the answers arrive.
 
 ## 14 Best Intake Form Software in 2027!
 
-General tools come first, followed by picks for law firms, health practices and document-heavy work.
+The list starts with general tools, followed by tools for law firms, health practices, and document-heavy work.
 
 [[ENTRIES]]
 
@@ -503,46 +503,46 @@ General tools come first, followed by picks for law firms, health practices and 
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-intake-form-software)**
 
-## What to Ask on an Intake Form, by Field
+## What to Ask on an Intake Form, by Industry
 
-The best questions are the ones that change what you do next. Here are some that owners in each field tend to be glad they asked.
+Ask questions whose answers change what you do next. These suggestions cover common fields.
 
 - **Law firms:** Ask for the names of everyone involved before you ask what happened. Then ask about dates, since many claims have deadlines.
-- **Therapy and wellness:** Ask what made them reach out now. It often tells you more than the history section, and it's an easier question to answer.
-- **Home services and remodeling:** Ask who else will be part of the decision, and when they'd love it to be finished. Both save you a second visit.
-- **Weddings and events:** Ask for the date and the venue first, because if you're booked that day, the rest can wait. A favorite photo or two helps more than the word "rustic."
-- **Bookkeeping and tax:** Ask what software they use and who did the books last year. That one answer usually sets the size of the job.
-- **Coaching and consulting:** Ask what they've already tried. You'll skip advice they've heard, and they'll feel listened to.
+- **Therapy and wellness:** Ask what made them reach out now. The answer is often more useful than the history section, and the question is easier to answer.
+- **Home services and remodeling:** Ask who else will be part of the decision, and when they'd like the work finished. Both can save you a second visit.
+- **Weddings and events:** Ask for the date and the venue first, so you can check your availability before anything else. A favorite photo or two describes a style better than a word like "rustic."
+- **Bookkeeping and tax:** Ask what software they use and who did the books last year. The answers usually tell you how large the job is.
+- **Coaching and consulting:** Ask what they've already tried, so you don't repeat advice they've heard.
 
-You'll find ready-made versions of these in our [intake form templates](/blog/intake-form-templates/), and the [client onboarding form templates](/blog/client-onboarding-form-templates/) cover the step after someone signs.
+For ready-made versions of these questions, use the [intake form templates](/blog/intake-form-templates/). The [client onboarding form templates](/blog/client-onboarding-form-templates/) cover the step after someone signs.
 
-## What to Leave Off a Public Form
+## What to Leave Off a Public Intake Form
 
-It's tempting to ask for everything at once. Some details deserve more care, though, and leaving them out of an open web form keeps you and your clients safer.
+Some details need more protection than an open web form provides. Leave these out to keep you and your clients safer.
 
-- **Social Security and bank account numbers:** Collect these later, through a secure portal made for the purpose, once the person is truly a client.
-- **Card details in a text box:** Use a payment field from a processor such as Stripe or Square, so the number never sits in your inbox.
+- **Social Security and bank account numbers:** Collect these later, through a secure portal made for the purpose, once the person is a client.
+- **Card details in a text box:** Use a payment field from a processor such as Stripe or Square, so the number never reaches your inbox.
 - **Health history, if you aren't set up for it:** Practices covered by HIPAA generally need a signed business associate agreement, or BAA, with any company that stores patient details for them. It's a contract that says how the vendor will protect the data. Ask for it before the first form goes out, and check which plan includes it.
-- **The whole story of a legal case:** Before a conflict check, a short summary is plenty. A person who writes three pages may have told you something you weren't supposed to know yet.
+- **Full details of a legal case:** Before a conflict check, ask only for a short summary. A longer account may include something you shouldn't know yet.
 
 The same care applies to AI tools, including Morning Telos. If you run a health practice, keep patient details out of it until you've asked about a HIPAA agreement, and use it for public marketing and general questions in the meantime.
 
 ## How to Choose Intake Form Software
 
-1. Start with your field. If there's a tool built for law, therapy or clinics, look at it first, because it'll already know the forms and rules you live with.
-2. Count your new clients each month. Ten a month and two hundred a month lead to very different plans, especially when submissions are capped.
-3. Decide where the answers should end up. If your records live in a chart, a case system or a CRM, choose a tool that passes them along so nobody has to retype.
-4. Test it with a real client you know well. They'll tell you which question confused them, and you'll fix it before it confuses ten strangers.
-5. Plan the next hour. Write down who reads the form and how the first meeting gets booked, or let an [AI scheduling assistant](/ai-employees/ai-scheduling-assistant/) handle that part with your approval.
+1. Start with your field. If there's a tool built for law, therapy, or clinics, look at it first, because it already includes the forms and rules you work with.
+2. Count your new clients each month. Ten a month and two hundred a month need very different plans, especially when submissions are capped.
+3. Decide where the answers should go. If you keep records in a chart, a case system, or a CRM, choose a tool that sends them there so nobody has to retype them.
+4. Test it with a client you know well. They can tell you which questions are confusing, so you can fix them before you use the form with new clients.
+5. Plan what happens after the form. Write down who reads it and how the first meeting gets booked, or let an [AI scheduling assistant](/ai-employees/ai-scheduling-assistant/) handle that part.
 
-Not everyone will fill in a form, and that's okay. Older clients and people in a hurry often prefer to phone. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-intake-form-software), from the team behind Morning Telos, is an AI phone agent that answers at any hour and books them in, in English or Spanish. If you run a health practice, ask about a HIPAA agreement there too before patients share details with it.
+Some clients prefer to phone instead of filling in a form. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-intake-form-software), from the team behind Morning Telos, is an AI phone agent that answers at any hour and books them in, in English or Spanish. If you run a health practice, ask about a HIPAA agreement there too before patients share details with it.
 
 [[OFFER]]
 
 ## Conclusion
 
-Intake form software gives new clients a calm start and gives you the facts before the first meeting. Choose one that fits your field, and keep it short.
+The best intake form software is the one that fits your field. Jotform suits most general businesses, Lawmatics suits law firms, SimplePractice suits therapists, and Content Snare suits work that depends on documents. Keep the form short, whichever tool you choose.
 
-The bar is a little higher than a finished form, though. The welcome should carry on with a quick invite and a reminder, and you should get the final word on both.
+After the client submits the form, someone still has to read it, offer a time, and send a reminder. Delays at this point can slow down a new project.
 
-That's the part [Morning Telos](/) takes off your hands. It books the kickoff and keeps new clients moving in one place, next to the form you like best. Hand Cleo your next three bookings and see how it goes. Try turning your five most-asked questions into a form today, and you'll be halfway there.
+[Morning Telos](/) handles that part for non-medical businesses. Cleo books the first meeting and drafts the invite and reminder, and she works with the form tool you choose. To start, turn your five most-asked questions into a form, then use the 14-day free trial to let Cleo handle your next three bookings.

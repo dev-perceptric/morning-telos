@@ -1,27 +1,27 @@
 ---
 title: "40+ Chatbot Script Templates (Copy & Paste)"
-description: "Copy-and-paste chatbot scripts with button labels and follow-up lines: greetings, menus, lead questions, booking, FAQs, handoffs and full industry flows."
+description: "46 copy-and-paste chatbot script templates with button labels and follow-up lines for greetings, menus, lead questions, booking, FAQs, and industry flows."
 category: templates
 date: 2027-01-15
 image: /img/blog/chatbot-script-templates.webp
 image_alt: "Statue of Irene beside sample templates from this post"
 team: [irene, archon]
 manual:
-  title: "Still answering the same questions by email?"
-  text: "A chatbot catches people on your site, but plenty of them will email anyway. Irene reads those emails, drafts answers from what you've taught her and saves each one."
+  title: "Answer Repeat Questions by Email"
+  text: "A chatbot answers people on your site, but many customers will still email you. Irene reads those emails, drafts answers from what you've taught her, and saves each one."
   link_text: "Meet Irene"
   link: "/ai-employees/ai-customer-support/"
 offer:
   kicker: "Morning Telos"
-  title: "Your chat leads, answered by email the same day"
-  text: "When your bot collects a name and a question after hours, the reply still has to come from someone. Irene drafts it from your own policies and Midas follows up with the buyers."
+  title: "Same-Day Email Replies for Chat Leads"
+  text: "When your bot collects a name and a question after hours, someone still has to reply. Irene drafts the reply from your own policies, and Midas follows up with potential buyers."
   points:
     - "Replies drafted from your own answers"
     - "Refunds and complaints passed to you"
-    - "Works in Gmail, Outlook, Zendesk and Help Scout"
+    - "Works in Gmail, Outlook, Zendesk, and Help Scout"
     - "14 days free, no card"
   cta: "Start your free trial"
-promo: "Morning Telos doesn't put a chat bubble on your site."
+promo: "Morning Telos doesn't add a chat widget to your site."
 templates:
   greetings:
     - title: "Homepage hello"
@@ -362,65 +362,65 @@ templates:
         Buttons: Yes | No | I'm the agent
 faqs:
   - q: "How do you write a chatbot script?"
-    a: "Start with the five questions customers ask you most, and write the answer you'd give out loud. Then add two to four buttons after each answer so people know what they can do next. Finish by writing the line your bot says when it's stuck, because every bot gets stuck sometimes."
+    a: "To write a chatbot script, start with the five questions customers ask most, and write a short, conversational answer to each. Then add two to four buttons after each answer so people know what they can do next. Finish with the line your bot sends when it doesn't understand, because every bot needs one."
   - q: "What should a chatbot say first?"
-    a: "It should say hello and tell people it's automated, then offer a few things it can do. For example: \"Hi, I'm the [Business] bot. I can check prices, book a time or find you a person.\" That way visitors know what to expect from the first line."
+    a: "A chatbot should say hello, tell people it's automated, and offer a few things it can do. For example: \"Hi, I'm the [Business] bot. I can check prices, book a time, or find you a person.\" Visitors then know what to expect from the first line."
   - q: "How long should each chatbot message be?"
-    a: "Two short sentences is a good rule, since many people read chat on a phone. If an answer needs more room, split it into two messages or link to a page. Long blocks of text usually get skipped."
+    a: "Keep each chatbot message to about two short sentences, since many people read chat on a phone. If an answer needs more space, split it into two messages or link to a page. People usually skip long blocks of text."
   - q: "Do I have to tell people they're talking to a bot?"
-    a: "It's the kind thing to do, and some places have rules about it. California, for example, [bars using a bot to mislead people](https://california.public.law/codes/business_and_professions_code_section_17941) about what they're talking to in order to sell something. A short line in the greeting covers it, and it also makes visitors more patient with odd answers."
+    a: "You should, and some places have rules about it. California, for example, [bars using a bot to mislead people](https://california.public.law/codes/business_and_professions_code_section_17941) about what they're talking to in order to sell something. A short line in the greeting covers it, and it also makes visitors more patient with incorrect answers."
   - q: "Can Morning Telos run my website chatbot?"
-    a: "No, it doesn't have a chat window. Morning Telos is an AI team that works in your email, calendar, CRM and help desk. Many owners pair a chat tool with it, so the bot takes the first question and Irene drafts the email reply that follows."
+    a: "No, Morning Telos doesn't have a chat window. It's an AI team that works in your email, calendar, CRM, and help desk. Many owners use it alongside a chat tool, so the bot takes the first question and Irene drafts the email reply that follows."
 ---
-> **Short answer:** A good chatbot script says it's a bot in the first line and asks one question at a time. It also gives people a way to reach a person at every step. For example: "Hi, I'm the [Business] bot. I can check prices, book a time or find you a person. What brings you here?" with a button for each choice.
+> **Short answer:** A good chatbot script says it's a bot in the first line and asks one question at a time. It also gives people a way to reach a person at every step. For example: "Hi, I'm the [Business] bot. I can check prices, book a time, or find you a person. What brings you here?" with a button for each choice.
 
-If you've opened a chatbot builder and stared at an empty box, this page should save you an afternoon. You'll find 46 scripts you can paste in, and each one comes with the button labels and the follow-up lines, so you can build the whole path and see where it leads.
+A chatbot script is the set of messages, buttons, and replies your bot uses to answer visitors. This page includes 46 scripts you can copy and paste. Each one comes with button labels and follow-up lines, so you can build the whole conversation and see where each choice leads.
 
-They're written for small businesses: shops, salons, trades, gyms, law offices and anyone else who gets the same questions all week. Change the words until they sound like you. Your bot is often the first "person" a customer meets at your business, so it's worth a few extra minutes.
+The scripts are written for small businesses such as shops, salons, trades, gyms, and law offices that answer the same questions every week. Edit the wording to match your brand, because the bot is often a customer's first contact with your business. You'll also find advice on what a bot should handle, how to choose a bot type, and how to test it before launch.
 
 ## What Makes a Good Chatbot Script?
 
-- **It's honest about being a bot.** People forgive a clumsy answer from a bot. They're less forgiving when they find out later.
-- **It asks one thing at a time.** Two questions in one message usually get one answer, and then your bot has to guess which one.
-- **Buttons do the heavy lifting.** Tapping is easier than typing on a phone, and it keeps people on paths you've already written.
-- **There's always a way out.** Put "Talk to a person" in the first menu and again whenever the bot gets confused, so nobody feels trapped.
-- **It ends with a promise you can keep.** "Someone will reply by 9 a.m." is far more useful than "We'll be in touch."
+- **It says it's a bot.** People are more patient with a poor answer when they know it came from a bot. They're less forgiving if they find out later.
+- **It asks one question at a time.** Two questions in one message usually get one answer, and then your bot has to guess which one.
+- **It relies on buttons.** Tapping is easier than typing on a phone, and it keeps people on paths you've already written.
+- **It always offers a person.** Put "Talk to a person" in the first menu and again whenever the bot doesn't understand, so visitors can always get help.
+- **It ends with a specific next step.** "Someone will reply by 9 a.m." is more useful than "We'll be in touch."
 
 ## How to Read These Scripts
 
-Every template uses the same simple layout, so you can match it to whatever tool you use:
+Every template uses the same layout, so you can match it to the tool you use:
 
 - **Bot:** the message your bot sends.
 - **Buttons:** the quick replies under the message, split by a line like this: |
 - **If ...:** what the bot says after someone taps that button.
 
-Most chat builders call these pieces a message, quick replies and a branch. If your tool uses AI and has no branches, paste the script into its instructions as an example of how you'd like it to answer.
+Most chat builders call these parts a message, quick replies, and a branch. If your tool uses AI and has no branches, paste the script into its instructions as an example of how you want it to answer.
 
 ## 46 Chatbot Script Templates
 
-Swap out anything in [brackets], then read each script aloud once. It's the quickest way to catch a line that sounds stiff.
+Replace anything in [brackets], then read each script aloud once. Reading aloud helps you find lines that sound unnatural.
 
 ### Greetings for different pages
 
-One greeting for the whole site is fine to start with. Once it's working, try matching the hello to the page, because someone on your pricing page has a different question from someone who just landed.
+You can start with one greeting for the whole site. Once it works, match the greeting to the page, because someone on your pricing page has a different question from someone on your homepage.
 
 [[TPL greetings]]
 
 ### Menus that sort people early
 
-The first fork matters most. A good one gets each visitor to the right path in a single tap.
+The first menu matters most. A good one gets each visitor to the right path in one tap.
 
 [[TPL menus]]
 
 ### Lead questions
 
-Ask for contact details after you've been useful. People are happier to share an email once the bot has told them something worth knowing.
+Ask for contact details after the bot has given a helpful answer. People are more willing to share an email address at that point.
 
 [[TPL leads]]
 
-### Booking, moving and canceling
+### Booking, moving, and canceling
 
-These save the most phone calls for service businesses. Link to your live calendar if you can, so the bot never offers a slot that's gone.
+These scripts can save service businesses the most phone calls. Link to your live calendar if you can, so the bot never offers a time that's already booked.
 
 [[TPL booking]]
 
@@ -428,25 +428,25 @@ These save the most phone calls for service businesses. Link to your live calend
 
 ### Everyday answers
 
-Fill these in with real numbers. "It depends" sends people straight to a competitor who gives a range.
+Fill these in with real numbers. If your bot only says "it depends," visitors may go to a competitor that gives a price range.
 
 [[TPL answers]]
 
 ### Order questions
 
-If you run a store, start with this group. For longer replies by email, our [customer service email templates](/blog/customer-service-email-templates/) pick up where the chat leaves off.
+If you run an online store, start with this group. For longer replies by email, use our [customer service email templates](/blog/customer-service-email-templates/).
 
 [[TPL orders]]
 
 ### When the bot gets stuck
 
-It's easy to forget this group, and it's often the one visitors remember.
+Many businesses forget these messages, but visitors often remember how a bot handles a question it can't answer.
 
 [[TPL stuck]]
 
 ### Handing over to a person
 
-A handoff works when the customer doesn't have to repeat anything. The last template here is for your team, so whoever picks up the chat can read it in ten seconds.
+A good handoff means the customer doesn't have to repeat anything. The last template here is for your team, so whoever takes over the chat can read the summary in ten seconds.
 
 [[TPL handoff]]
 
@@ -456,55 +456,55 @@ A handoff works when the customer doesn't have to repeat anything. The last temp
 
 ### Full flows for five kinds of business
 
-Each of these runs from hello to a booked time or a saved lead. Even if your trade isn't here, the shape should carry over.
+Each flow runs from the greeting to a booked time or a saved lead. If your industry isn't listed, you can adapt the structure.
 
 [[TPL industry]]
 
-## What Your Bot Should Handle, and What It Should Pass On
+## What a Chatbot Should Handle and What to Pass to Your Team
 
-It's tempting to let the bot try everything. In practice, a bot that knows its limits earns more trust than one that guesses.
+A chatbot works best when it only answers questions it can get right. Visitors trust a bot that passes them to a person more than one that guesses.
 
 | A customer asks about | Let the bot answer? | Why |
 |---|---|---|
 | Hours, parking, delivery times | Yes | The answer is the same for everyone |
-| Price ranges | Yes, with a range | Exact quotes often need a person to look at the details |
+| Price ranges | Yes, with a range | Exact quotes often need a person to review the details |
 | Booking or moving a time | Yes, with a live calendar link | It saves a phone call on both sides |
 | Order status | Yes, with a tracking link | A person should step in when tracking stops moving |
-| Refunds and complaints | Pass it on | Money and feelings both need judgment |
-| Health, legal or safety questions | Pass it on right away | A wrong answer here can hurt someone |
+| Refunds and complaints | Pass it on | These need a person's judgment |
+| Health, legal, or safety questions | Pass it on right away | A wrong answer could harm someone |
 
-## Rule-Based Bot or AI Bot?
+## Rule-Based Chatbot vs AI Chatbot
 
-A rule-based bot follows the exact script you write. It's predictable, and it works well when you have ten or fewer common questions. The catch is that you have to write every branch, and it can feel stiff when someone types something you didn't plan for.
+A rule-based bot follows the exact script you write. It's predictable, and it works well when you have ten or fewer common questions. However, you have to write every branch, and it can respond poorly when someone types something you didn't plan for.
 
-An AI bot reads your help pages and writes its own answers. You'll still want a greeting and a handoff line from the templates above, but you can skip most of the branches. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatbot-script-templates), from the team behind Morning Telos, works this way. It learns from your help center and website, answers on website chat, email and WhatsApp, checks each answer against your sources before it goes out and passes the hard ones to your team with the full chat. Plans [start at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatbot-script-templates) with 300 AI conversations included.
+An AI bot reads your help pages and writes its own answers. You'll still need a greeting and a handoff line from the templates above, but you can skip most of the branches. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatbot-script-templates), from the team behind Morning Telos, works this way. It learns from your help center and website, and it answers on website chat, email, and WhatsApp. It checks each answer against your sources before sending it and passes difficult questions to your team with the full chat. Plans [start at $49 a month](https://magpiereply.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatbot-script-templates) with 300 AI conversations included.
 
 ![MagpieReply homepage, an AI helpdesk that answers website chat, email and WhatsApp](/img/blog/shots/magpiereply.webp)
 
-If you only need a simple menu and a contact form, a rule-based bot is plenty. You can always move up later and bring your scripts with you.
+If you only need a simple menu and a contact form, a rule-based bot is enough. You can switch to an AI bot later and reuse your scripts.
 
-## Type These 8 Messages Before You Go Live
+## How to Test Your Chatbot Before Launch
 
-Open your site on your phone and send these in the chat, one at a time. It takes about ten minutes, and it nearly always turns up something you'd want to fix.
+Open your site on your phone and send these 8 messages in the chat, one at a time. The test takes about ten minutes and usually shows at least one thing to fix.
 
-1. "hi" with nothing else, because lots of people start this way
+1. "hi" with nothing else, because many people start this way
 2. A question with a typo, like "wat time do u close"
 3. "I want to talk to someone"
 4. Two questions in one message
 5. "This is ridiculous, I've been waiting a week"
 6. A question about something you don't sell
 7. Your business name spelled wrong
-8. Nothing at all for five minutes
+8. No message for five minutes
 
-If the bot gives a poor answer, note what you typed and add a line for it. Then do it again next month with the real questions from your chat history, since customers will ask things you'd never think of.
+If the bot gives a poor answer, note what you typed and add a line for it. Repeat the test next month with real questions from your chat history, since customers will ask things you didn't plan for.
 
-## Common Slips to Watch For
+## Common Chatbot Script Mistakes
 
-- **A long hello.** If the greeting fills the phone screen, the buttons slide out of view. Keep it to two lines so people can see what to tap.
-- **Asking for an email first.** It feels like a toll booth. Try giving one helpful answer before you ask.
+- **A long greeting.** If the greeting fills the phone screen, the buttons move out of view. Keep it to two lines so people can see what to tap.
+- **Asking for an email first.** This can put visitors off. Give one helpful answer before you ask.
 - **Dead ends.** Every message should lead to a button or a person, so check the last line of each path.
-- **Old details.** Holiday hours and prices drift out of date. A monthly look at your answers keeps the bot from promising last year's price.
-- **Popping up on every page at once.** Give people a few seconds to read before the chat opens, especially on checkout pages where they're trying to pay.
+- **Old details.** Holiday hours and prices change. Review your answers every month so the bot doesn't quote last year's price.
+- **Opening on every page at once.** Give people a few seconds to read before the chat opens, especially on checkout pages where they're trying to pay.
 
 [[MANUAL]]
 
@@ -512,8 +512,8 @@ If the bot gives a poor answer, note what you typed and add a line for it. Then 
 
 [[OFFER]]
 
-## Start With One Path
+## Start with One Chatbot Script
 
-You don't need all 46 to get going. Pick your most common question and build that one path, then watch how people use it for a week. After that, you'll know what to write next, because your visitors will have told you.
+You don't need all 46 scripts to launch. Choose your most common question, build that one path, and watch how people use it for a week. The results will show you which script to add next.
 
-When the chat ends and the email side begins, Irene can draft those replies for you. [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=chatbot-script-templates), and you don't need a card. Running a store? Here's how the team fits [online shops](/solutions/ecommerce/). Have fun writing your bot's first hello.
+Many chats lead to an email, and Irene can draft those replies for you. [Morning Telos is free to try for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=chatbot-script-templates), and you don't need a card. If you run a store, see how the AI team helps [online shops](/solutions/ecommerce/).

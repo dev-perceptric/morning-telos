@@ -1,27 +1,27 @@
 ---
 title: "40+ New Service Announcement Templates (Copy & Paste)"
-description: "New service announcement templates for customer emails, waitlists, social posts, Google, texts, phone scripts and signs, with a two-week plan to share them."
+description: "Copy and paste 42 new service announcement templates for customer emails, waitlists, social posts, Google, texts, and signs, plus a two-week launch plan."
 category: templates
 date: 2027-03-02
 image: /img/blog/new-service-announcement-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, leo]
 manual:
-  title: "One launch, eight places to post it?"
-  text: "The email is only the beginning, since the same news needs a social post, a reminder and an answer for people who write in. Tell your AI team about the service once and they'll draft the pieces."
+  title: "Announce your new service everywhere at once"
+  text: "A launch needs an email, social posts, a reminder, and replies to people who write in. Describe the service once, and your AI team drafts each piece."
   link_text: "See how Cyrus writes a launch email"
   link: "/ai-employees/ai-email-marketing/"
 offer:
   kicker: "Morning Telos"
-  title: "Your launch, drafted from one message"
-  text: "Describe the new service in chat. Cyrus writes the emails, Leo writes the posts, and both wait for you before anything's shared."
+  title: "Get your launch emails and posts written"
+  text: "Describe the new service in chat. Cyrus writes the emails, and Leo writes the social posts."
   points:
     - "Launch email and follow-ups"
     - "A post for each social network"
     - "Quote requests answered by Midas"
     - "Free for 14 days, no card"
   cta: "Start your free trial"
-promo: "In Morning Telos you can tell the team \"We're adding gutter cleaning in April\" and get two sets of drafts back. [Cyrus](/ai-employees/ai-email-marketing/) handles the emails and [Leo](/ai-employees/ai-social-media-manager/) handles the posts."
+promo: "Tell the Morning Telos team \"We're adding gutter cleaning in April,\" and you get two sets of drafts. [Cyrus](/ai-employees/ai-email-marketing/) writes the emails, and [Leo](/ai-employees/ai-social-media-manager/) writes the social posts."
 templates:
   email:
     - title: "The main announcement"
@@ -428,35 +428,35 @@ templates:
         [Your name], [Business]
 faqs:
   - q: "How do you announce a new service to customers?"
-    a: "Tell existing customers first by email, since they already trust you. Say what it is, who it helps, what it costs and when they can book. Then post it on social media and your Google profile, and make sure anyone who answers the phone knows about it."
+    a: "Announce a new service to existing customers first by email, since they already trust you. Say what it is, who it helps, what it costs, and when they can book. Then post it on social media and your Google profile, and make sure anyone who answers the phone knows about it."
   - q: "What should a new service announcement include?"
-    a: "Include the name of the service in plain words, the problem it solves, the price or starting price, how long it takes, the first available date and one way to book. If a new person is providing it, a line about their experience helps too."
+    a: "A new service announcement should include the name of the service in plain words, the problem it solves, the price or starting price, how long it takes, the first available date, and one way to book. If a new person is providing it, add a line about their experience."
   - q: "Should I put the price in the announcement?"
-    a: "In most cases, yes. \"From $120\" answers the question everyone has and saves you a lot of back and forth. If the price depends on the job, give a typical range and say what moves it up or down."
+    a: "In most cases, yes. A price such as \"From $120\" answers the question most customers have and saves you time replying to emails. If the price depends on the job, give a typical range and say what moves it up or down."
   - q: "How far ahead should I announce a new service?"
-    a: "One to two weeks is enough for something people can book right away. For a service with limited places or a seasonal start, open a waitlist about a month ahead. Announcing much earlier than that means people may forget before they can buy."
+    a: "Announce a new service one to two weeks ahead if people can book right away. For a service with limited places or a seasonal start, open a waitlist about a month ahead. If you announce it much earlier than that, people may forget before they can buy."
   - q: "What if nobody books after the announcement?"
-    a: "Give it a second and third mention first, because many people miss the first one. Then ask five customers what they thought it was. If their answers don't match what you offer, change the name or the first sentence before you change the price."
+    a: "Mention the service a second and third time first, because many people miss the first announcement. Then ask five customers what they thought the service was. If their answers don't match what you offer, change the name or the first sentence before you change the price."
 ---
-> **Short answer:** A good new service announcement says what the service is, who it helps, the price and how to book, in words a customer would use. For example: "Hi Lena, we now clean dryer vents. If your clothes take two cycles to dry, that's often why. It's $120, takes an hour, and we can do it at your next visit on May 4."
+> **Short answer:** A good new service announcement says what the service is, who it helps, the price, and how to book, in words a customer would use. For example: "Hi Lena, we now clean dryer vents. If your clothes take two cycles to dry, that's often why. It's $120, takes an hour, and we can do it at your next visit on May 4."
 
-You've done the training and worked out the price. Now people have to find out that it exists, which can be harder than it sounds. Plenty of owners announce something once, hear nothing and decide nobody wanted it.
+A new service announcement tells customers what you've added, who it helps, what it costs, and how to book. One email is rarely enough, because many customers miss it or don't understand from the name what the service does for them.
 
-Usually, people did want it. They missed the email, or they didn't understand from the name what it would do for them.
+This guide has 42 templates for small businesses to copy, paste, and edit. They cover customer emails, waitlist notes, posts for each social network, texts, phone scripts, signs, and follow-up messages for the weeks after launch.
 
-So these 42 templates go well past the first email. You'll get waitlist notes, posts for each network, lines for your phone and front counter, and messages for the weeks after launch, when the slower deciders come around.
+You'll also find a list of details to decide before you announce, a two-week launch plan, and steps to take if the first email doesn't bring in bookings.
 
 ## What Makes a Good New Service Announcement?
 
-- **It uses the customer's words.** You may call it "thermal envelope improvement." Your customer calls it "that cold bedroom." Use theirs in the first line and keep yours for the invoice.
-- **It names who it's for.** "For anyone whose basement smells musty" lets the right people lean in and everyone else move on.
-- **It has a price or a starting price.** Without one, people assume it's more than they can afford.
-- **It says how to get it.** Give a date and a link, or a word they can reply with.
-- **It reassures people about what they already use.** Regulars can worry that something new means less attention for them, so one sentence saying their service isn't changing goes a long way.
+- **It uses the customer's words.** You may call it "thermal envelope improvement," but your customer calls it "that cold bedroom." Use their words in the first line.
+- **It names who it's for.** A line such as "For anyone whose basement smells musty" helps the right people recognize themselves.
+- **It has a price or a starting price.** Without one, people may assume they can't afford it.
+- **It says how to book.** Give a date and a link, or a word they can reply with.
+- **It reassures existing customers.** Regular customers may worry that a new service means less attention for them, so add one sentence saying their service isn't changing.
 
 ## 42 New Service Announcement Templates
 
-They're grouped by where the words will appear. Try to keep the name and the price identical everywhere, so nobody has to wonder which version is right.
+The templates are grouped by where you'll use them. Keep the service name and the price the same everywhere to avoid confusion.
 
 ### Full emails to your customers
 
@@ -466,13 +466,13 @@ They're grouped by where the words will appear. Try to keep the name and the pri
 
 [[TPL quick]]
 
-### Coming soon, waitlists and test runs
+### Coming soon, waitlists, and test runs
 
 [[TPL soon]]
 
-### Personal notes to the likeliest buyers
+### Personal notes to the most likely buyers
 
-A dozen of these can bring in more than one email to everybody, because each one mentions something the person has told you.
+A dozen personal notes can bring in more bookings than one email to everybody, because each one mentions something the person has told you.
 
 [[TPL chosen]]
 
@@ -482,11 +482,11 @@ A dozen of these can bring in more than one email to everybody, because each one
 
 [[TPL social]]
 
-### Google, texts and local news
+### Google, texts, and local news
 
 [[TPL local]]
 
-### Phones, counters, receipts and staff
+### Phones, counters, receipts, and staff
 
 [[TPL counter]]
 
@@ -498,17 +498,17 @@ A dozen of these can bring in more than one email to everybody, because each one
 
 [[MANUAL]]
 
-## Five Things to Settle First
+## What to Decide Before You Announce a New Service
 
-An announcement brings questions within the hour, so it's worth having these answers written down before you send anything.
+Customers often reply with questions soon after an announcement. Write down these answers before you send anything.
 
-1. **The name.** Say it to someone outside your trade and ask what they think it includes. If they guess wrong, try a plainer one.
-2. **The edges.** Decide what isn't included, which areas you'll cover and which jobs you'll turn down, because those questions come up on day one.
-3. **How many you can do in a week.** If the answer is four, say that places are limited, and mean it.
-4. **Who does it when that person is away.** A new service often depends on one trained employee. Know what you'll tell people if they're sick.
-5. **What happens if it goes wrong.** Check that your insurance and any license cover the new work, and decide how you'll put things right.
+1. **The name.** Ask someone outside your trade what they think the service includes. If they guess wrong, try a plainer name.
+2. **The limits.** Decide what isn't included, which areas you'll cover, and which jobs you'll turn down.
+3. **Your weekly capacity.** If you can only do four a week, say that places are limited.
+4. **Backup staff.** A new service often depends on one trained employee. Decide what you'll tell customers if that person is sick or away.
+5. **What happens if something goes wrong.** Check that your insurance and any license cover the new work, and decide how you'll fix problems.
 
-## A Two-Week Launch Plan
+## New Service Launch Plan: Two Weeks
 
 | When | What goes out | Who sees it |
 |---|---|---|
@@ -516,36 +516,36 @@ An announcement brings questions within the hour, so it's worth having these ans
 | 1 week before | Personal notes | People who've asked for it |
 | 2 days before | Waitlist opens for booking | The waitlist |
 | Launch day | Main email, and posts on every network | Everyone |
-| Same day | Google post, banner, sign and voicemail | People who are searching or walking by |
+| Same day | Google post, banner, sign, and voicemail | People who are searching or walking by |
 | 3 days later | "Meet the person behind it" or a first customer photo | Social followers |
 | 1 week later | "The question everyone asked" | People who didn't book |
 | 2 weeks later | First results, or the end of the intro price | People who still haven't booked |
 
-Notice that your customers hear the news four or five times, and each time they learn something new. That's what makes repeating yourself feel helpful.
+With this plan, your customers hear about the service four or five times, and each message gives them new information.
 
-## Getting the Same News Onto Every Network
+## How to Post Your Announcement on Every Social Network
 
-Rewriting one announcement for Facebook, Instagram, LinkedIn and the rest is where launch day tends to vanish. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=new-service-announcement-templates), from the team behind Morning Telos, lets you write a post once, see how it fits each network and schedule it to as many as 14 of them. You can also group the teaser, the launch and the follow-ups as one campaign, which makes it easy to see later which post people responded to. There's a 14-day trial without a card, and plans start at [$15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=new-service-announcement-templates).
+A scheduling tool saves you from rewriting one announcement for Facebook, Instagram, LinkedIn, and other networks. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=new-service-announcement-templates), from the team behind Morning Telos, lets you write a post once, see how it fits each network, and schedule it to as many as 14 of them. You can also group the teaser, the launch, and the follow-ups as one campaign, so you can see which post people responded to. There's a 14-day trial without a card, and plans start at [$15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=new-service-announcement-templates).
 
 ![Capybaroar homepage, showing a calendar for posting to several social networks](/img/blog/shots/capybaroar.webp)
 
-If social media is only one part of the job, Morning Telos may suit you better. Leo drafts the posts, Cyrus drafts the emails, and when somebody writes back asking for a quote, [Midas](/ai-employees/ai-sales-rep/) drafts the answer and follows it up.
+If you need help with more than social media, consider Morning Telos. Leo drafts the posts, Cyrus drafts the emails, and when someone asks for a quote, [Midas](/ai-employees/ai-sales-rep/) drafts the answer and follows up.
 
-## If the First Email Falls Flat
+## What to Do If Nobody Books
 
-It happens, and it rarely means the idea was bad. Before you change anything big, it helps to look at where people stopped.
+A slow start doesn't always mean the service is wrong. Check where people stopped before you make big changes.
 
-- **They didn't open it.** The subject line may have been about you. Try leading with the problem, as in "For anyone with a cold bedroom."
-- **They opened it and didn't click.** They may not have seen themselves in it. Add a photo, or a sentence about who it's for.
-- **They clicked and didn't book.** Something on the booking page put them off. Ask a friend to go through it on a phone while you watch.
-- **They asked questions and then vanished.** They're interested and unsure. These [lead follow-up emails](/blog/lead-follow-up-email-templates/) can help you pick up the thread.
+- **They didn't open the email.** The subject line may have been about your business. Lead with the customer's problem, as in "For anyone with a cold bedroom."
+- **They opened it and didn't click.** They may not have known it was for them. Add a photo, or a sentence about who it's for.
+- **They clicked and didn't book.** Something on the booking page may have stopped them. Ask a friend to go through it on a phone while you watch.
+- **They asked questions and didn't reply again.** They're probably interested but unsure. Use these [lead follow-up emails](/blog/lead-follow-up-email-templates/) to continue the conversation.
 
-For the posts themselves, there are more ideas in our [Google Business Profile post templates](/blog/google-business-profile-post-templates/) and [Facebook post templates](/blog/facebook-post-templates/).
+For more post ideas, see our [Google Business Profile post templates](/blog/google-business-profile-post-templates/) and [Facebook post templates](/blog/facebook-post-templates/).
 
 [[OFFER]]
 
-## Tell One Person Today
+## Start With One Personal Note
 
-Think back over the past year. Who asked you for this and got a "sorry, we don't do that"? Send them the first of the personal notes before you write anything else. They may well be your first booking.
+Think of customers who asked for this service in the past year when you didn't offer it. Send them the first personal note before you write anything else, because they may be your first bookings.
 
-For the rest of the launch, [Morning Telos gives you 14 free days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=new-service-announcement-templates) to see what Cyrus and Leo come up with. If you run a trade business, the [home services page](/solutions/home-services/) shows how the team fits around your jobs. Congratulations on the new service. We hope it's fully booked by summer.
+For the rest of the launch, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=new-service-announcement-templates), and Cyrus and Leo can draft the emails and posts. If you run a trade business, the [home services page](/solutions/home-services/) shows how the AI team works for you.

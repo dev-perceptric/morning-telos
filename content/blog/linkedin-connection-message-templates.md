@@ -1,27 +1,27 @@
 ---
 title: "50+ LinkedIn Connection Message Templates (Copy & Paste)"
-description: "Short LinkedIn connection message templates that fit the 200-character limit, plus what to say after someone accepts and how to reply to requests you get."
+description: "LinkedIn connection message templates that fit the 200-character limit, plus follow-up messages for new connections and replies to the requests you receive."
 category: templates
 date: 2027-03-15
 image: /img/blog/linkedin-connection-message-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, leo]
 manual:
-  title: "Struggling to fit it in 200 characters?"
-  text: "Short is harder than long. Tell Midas who you'd like to meet and why, ask for a version that fits, and paste the one you like into LinkedIn yourself."
+  title: "Get a connection note under 200 characters"
+  text: "Tell Midas who you want to connect with and why, and ask for a note that fits the limit. Then paste it into LinkedIn yourself."
   link_text: "See what else Midas does"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "Help with what comes after the connect"
-  text: "You make the connection on LinkedIn. When the chat moves to email, Midas drafts the replies, books the call and keeps your contact list current."
+  title: "Get help with the emails that follow"
+  text: "You make the connection on LinkedIn. When the conversation moves to email, Midas drafts the replies, books the call, and keeps your contact list current."
   points:
     - "Email replies drafted in your voice"
     - "Calls booked around your calendar"
     - "Next steps listed for each contact"
     - "14-day trial with no card"
   cta: "Start your free trial"
-promo: "Once a new connection says, \"Email me the details,\" [Midas](/ai-employees/ai-sales-rep/) in Morning Telos can draft that email from your notes and find a time to talk. You read it before it goes."
+promo: "When a new connection says, \"Email me the details,\" [Midas](/ai-employees/ai-sales-rep/) in Morning Telos can draft that email from your notes and find a time to talk."
 templates:
   met:
     - title: "You met at an event"
@@ -234,26 +234,26 @@ templates:
         Before we set up a call, could you send me a price range and one example of work for a business our size? My email is [Email].
 faqs:
   - q: "How long can a LinkedIn connection message be?"
-    a: "LinkedIn's help page puts the limit at 200 characters per note, including spaces and punctuation. The counter under the text box shows what you have left. Names and companies take up room, so leave yourself about 20 characters to spare when you write."
+    a: "A LinkedIn connection message can be up to 200 characters, including spaces and punctuation, according to LinkedIn's help page. The counter under the text box shows how many you have left. Names and company names use up characters, so leave about 20 to spare when you write."
   - q: "How many personalized connection requests can I send for free?"
-    a: "LinkedIn currently lets free members add a note to up to three requests a month, while Premium members can add one to every request. Both kinds of account still have a limit on the total number of invitations. The app will tell you when you've reached yours."
+    a: "Free LinkedIn members can currently add a note to up to three requests a month, while Premium members can add one to every request. Both account types still have a limit on the total number of invitations. LinkedIn tells you when you've reached yours."
   - q: "Is it better to send a request with or without a message?"
-    a: "Add a note when the person won't recognize you, or when you have a specific reason to connect. If you've met recently, a blank request is usually fine. When you're out of notes for the month, send it blank and write a message once they accept."
+    a: "Add a message when the person won't recognize you, or when you have a specific reason to connect. If you've met recently, a request without a note is usually fine. When you've used your notes for the month, send the request without one and write a message once they accept."
   - q: "What should I avoid in a connection request?"
-    a: "Try to leave out sales offers, links and calendar invites. The person hasn't agreed to talk to you yet, and there's too little space to explain. It also helps to skip \"I'd like to add you to my network,\" because it doesn't tell them why."
+    a: "Avoid sales offers, links, and calendar invites in a connection request. The person hasn't agreed to talk to you yet, and there's too little space to explain. Leave out \"I'd like to add you to my network\" too, because it doesn't tell them why you want to connect."
   - q: "How soon should I message someone after they accept?"
-    a: "Within a day or two works well, while they still remember accepting. Start with a thank-you or a question about them. If you'd like to suggest a call, it's usually better to trade a couple of messages first, so the invitation doesn't come out of nowhere."
+    a: "Send a message within a day or two, while they still remember accepting your request. Start with a thank-you or a question about them. If you want to suggest a call, it's usually better to exchange a couple of messages first, so the invitation isn't a surprise."
 ---
 
 > **Short answer:** A good LinkedIn connection message says where you found the person and why you'd like to connect, in under 200 characters. For example: "Hi [Name], your post on [topic] was helpful, especially the part about [detail]. I tried it this week and it worked. I'd like to see more of what you share."
 
-You found someone you'd like to know, you clicked Connect, and now there's a small empty box waiting for the perfect sentence. It doesn't need to be perfect. The person on the other side only wants to know who you are and why you picked them.
+A LinkedIn connection message is a short note you send with a connection request. It tells the person who you are and why you want to connect. A note can't be longer than 200 characters, so it helps to know what to include and what to leave out.
 
-Below you'll find 57 LinkedIn connection message templates. The first 43 are notes to send with a request, and each one is under 200 characters as written, so it fits LinkedIn's limit. The other 14 are for the conversation after that: a first message once they accept, a gentle nudge and replies to the requests that land in your own inbox.
+This page has 57 LinkedIn connection message templates to copy and paste. The first 43 are notes to send with a request, and each one is under 200 characters as written. The other 14 are for later messages: a first message after someone accepts, a follow-up when they don't reply, and responses to requests you receive.
 
 ## LinkedIn's Limits on Connection Notes
 
-It helps to know these before you write, because they affect who should get one of your notes.
+LinkedIn limits both the length of a note and the number you can send, so check these limits before you decide who gets one.
 
 | What | The limit |
 |---|---|
@@ -263,20 +263,20 @@ It helps to know these before you write, because they affect who should get one 
 | Total invitations | Limited for everyone, and too many ignored ones can [stop you from sending more](https://www.linkedin.com/help/linkedin/answer/a551012), usually for up to a week |
 | Asking again after you withdraw | A wait of up to 3 weeks |
 
-So on a free account, you have three chances a month to introduce yourself this way. You might save them for people who've never heard of you, such as a buyer or a speaker you admire. A former coworker will recognize your name without one.
+A free account gives you three notes a month. Save them for people who don't know you, such as a buyer or a speaker you admire. A former coworker will recognize your name without one.
 
-One more practical detail: if you tap Connect in the "People You May Know" list on your phone, there's no place for a note. Open the person's profile first, and the option will be there.
+If you tap Connect in the "People You May Know" list on your phone, you can't add a note. Open the person's profile first, and the option will be there.
 
 ## What Makes a Good LinkedIn Connection Message?
 
-- **It mentions something true about them.** A post, a project or a street you both work on is enough. If the note could go to a hundred people, it'll read that way.
-- **It gives a reason, and the reason can be small.** "I'd enjoy swapping stories with someone who gets it" is plenty.
-- **It leaves out the offer.** Even when you hope to sell something one day, the note only has to earn a yes to connecting.
-- **It sounds like you.** Contractions and the odd exclamation mark are fine here. LinkedIn is still a place where people talk.
+- **It mentions something specific about them.** A post, a project, or a street you both work on is enough. If the note could go to a hundred people, it will read like a mass message.
+- **It gives a reason to connect.** The reason can be small. "I'd enjoy swapping stories with someone who gets it" is enough.
+- **It leaves out the offer.** Even if you hope to sell something later, the note only needs to get the request accepted.
+- **It sounds natural.** Contractions and an occasional exclamation mark are fine on LinkedIn.
 
 ## 57 LinkedIn Connection Message Templates
 
-When you swap in real names and details, check the counter under the box. If you go over, cut the last sentence first, since the opening does most of the work.
+After you add real names and details, check the counter under the text box. If you're over the limit, cut the last sentence first, because the opening matters most.
 
 ### People You've Met
 
@@ -284,17 +284,17 @@ When you swap in real names and details, check the counter under the box. If you
 
 ### People You Have Something in Common With
 
-These tend to be the easiest to write, because the reason to connect is already sitting on their profile.
+These notes are often the easiest to write, because the reason to connect is already on the person's profile.
 
 [[TPL common]]
 
 ### Possible Customers
 
-It's tempting to pitch here. A lighter touch usually goes further, and you can always talk business once you've had a real exchange.
+Don't pitch in the connection request. A short, relevant note usually works better, and you can discuss business after you've exchanged a few messages.
 
 [[TPL buyers]]
 
-### Partners, Suppliers and Press
+### Partners, Suppliers, and Press
 
 [[TPL partners]]
 
@@ -314,11 +314,11 @@ It's tempting to pitch here. A lighter touch usually goes further, and you can a
 
 ### After They Accept
 
-The 200-character limit is gone now, though short messages still read best on a phone. If a call is where this is heading, our [meeting request email templates](/blog/meeting-request-email-templates/) can help with the next step.
+The 200-character limit no longer applies after someone accepts, but short messages are still easier to read on a phone. If you want to suggest a call, these [meeting request email templates](/blog/meeting-request-email-templates/) can help with the next step.
 
 [[TPL after]]
 
-### When It Goes Silent
+### When They Don't Reply
 
 [[TPL nudge]]
 
@@ -326,57 +326,57 @@ The 200-character limit is gone now, though short messages still read best on a 
 
 [[TPL replies]]
 
-## What They'll See When They Check Your Profile
+## Update Your LinkedIn Profile Before You Send Requests
 
-Many people tap your photo before they accept. If your last post is from two years ago, a lovely note has less to stand on. You don't need to become a daily poster. One useful post a week gives a stranger enough to decide that you're real and worth knowing.
+Many people check your profile before they accept. If your last post is from two years ago, they have less information to go on. You don't need to post every day. One useful post a week is enough to show a stranger that your profile is active and relevant.
 
-Our [LinkedIn post templates](/blog/linkedin-post-templates/) can get you started. To line up a month of them in one sitting, take a look at [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=linkedin-connection-message-templates), from the team behind Morning Telos. It schedules posts to LinkedIn profiles and company Pages, plus the other networks you use, and it can draft a week of posts for you to look over.
+These [LinkedIn post templates](/blog/linkedin-post-templates/) can help you get started. To schedule a month of posts at once, consider [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=linkedin-connection-message-templates), from the team behind Morning Telos. It schedules posts to LinkedIn profiles, company Pages, and the other networks you use, and it can draft a week of posts for you to review.
 
 ![Capybaroar homepage showing its social media calendar](/img/blog/shots/capybaroar.webp)
 
-## A Word About Tools That Connect for You
+## Should You Use LinkedIn Automation Tools?
 
-You'll come across browser extensions and apps that promise to send hundreds of requests while you sleep. LinkedIn [doesn't allow unapproved tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that automate activity on its site, and using one can get your account restricted. For a small business owner, losing access to years of contacts is a steep price for a faster week.
+Avoid browser extensions and apps that promise to send hundreds of connection requests automatically. LinkedIn [doesn't allow unapproved tools](https://www.linkedin.com/help/linkedin/answer/a1341387) that automate activity on its site, and using one can get your account restricted. For a small business owner, that could mean losing access to years of contacts.
 
-Sending them by hand is slower, and that's fine. Five thoughtful requests a week is about 250 in a year, and you'll remember who those people are.
+Sending requests by hand is slower but safer. Five personal requests a week adds up to about 250 in a year.
 
-## Where Morning Telos Fits In
+## How Morning Telos Helps With LinkedIn Follow-Up
 
-To be clear about what it does: the Morning Telos team doesn't send LinkedIn requests or messages for you. You can ask Midas to draft a note in chat, and then you paste it in and press Send yourself.
+Morning Telos doesn't send LinkedIn requests or messages for you. You can ask Midas, its AI sales rep, to draft a note in chat, and then you paste it into LinkedIn and send it yourself.
 
-His real help starts one step later. When a new contact gives you their email, he drafts the write-up they asked for, suggests a time to talk and keeps a list of who you're waiting on.
+Midas helps more after the connection is made. When a new contact gives you their email address, he drafts the information they asked for, suggests a time to talk, and keeps a list of the people you're waiting to hear from.
 
 ![Morning Telos Contacts page with the history and next step for each person (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-Anything he writes waits for you in Approvals, so your new contact only ever gets something you've read.
+You can review his email drafts in Approvals.
 
 ![An email draft from Midas in the Morning Telos approvals list (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
 [[MANUAL]]
 
-## From Request to Real Conversation
+## When to Send Each LinkedIn Message
 
 | When | What to do |
 |---|---|
-| Before you ask | Read their last two posts and leave one kind, useful comment |
+| Before you ask | Read their last two posts and leave one useful comment |
 | Day 1 | Send the request, with a note if they don't know you |
-| 1 or 2 days after they accept | Say thanks or ask an easy question |
-| Once they reply | Keep it going for a few messages |
-| After 2 or 3 exchanges | Suggest a call, coffee or email if there's a reason to |
-| 2 weeks with no reply | One nudge with something new in it |
+| 1 or 2 days after they accept | Say thanks or ask a simple question |
+| Once they reply | Continue the conversation for a few messages |
+| After 2 or 3 exchanges | Suggest a call, a meeting, or email if there's a reason to |
+| 2 weeks with no reply | Send one follow-up with something new in it |
 | A month with no answer to a request | Withdraw it, and try again another time |
 
-## A Few Things to Go Easy On
+## LinkedIn Connection Mistakes to Avoid
 
-- **Pitching the minute they accept.** People grumble about this one a lot, and it can undo a good first note. Give it a few days.
-- **Compliments with no detail.** "Love your content!" is kind but forgettable. Name the post.
-- **Copying the same note to everyone at one company.** People do compare. If you're writing to three colleagues, give each their own reason.
-- **Taking silence personally.** Plenty of people open LinkedIn once a month. Your note may be sitting there unread, waiting for a slow Friday.
+- **Pitching as soon as they accept.** This is a common complaint, and it can undo a good first note. Wait a few days.
+- **Giving compliments with no detail.** "Love your content!" is easy to forget. Name the post you liked.
+- **Sending the same note to everyone at one company.** Colleagues may compare messages. If you're writing to three people, give each one a different reason.
+- **Assuming silence means no.** Many people open LinkedIn once a month, so your note may still be unread.
 
 [[OFFER]]
 
-## Plan Your Notes for the Month
+## Plan Your LinkedIn Notes for the Month
 
-With so few free notes, a short list helps. On the first of each month, jot down three people you'd love to know and one true detail about each. Then write to them when you have a calm ten minutes, rather than in a rush between jobs. Everyone else can get a plain request and a friendly message once they accept.
+With only three free notes a month, a short list helps you use them well. On the first of each month, write down three people you want to meet and one specific detail about each. Set aside ten minutes to write the notes. Send everyone else a request without a note, then a message once they accept.
 
-As your network grows and more of those chats turn into emails, you can [try Morning Telos for 14 days, free and without a card](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=linkedin-connection-message-templates). Recruiters, who know this little box better than anyone, can read about the team on our [recruiting page](/solutions/recruiting/). We hope you meet some good people.
+If your LinkedIn conversations often move to email, you can [try Morning Telos for 14 days, free and without a card](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=linkedin-connection-message-templates). Recruiters can read more about the AI team on the [recruiting page](/solutions/recruiting/).

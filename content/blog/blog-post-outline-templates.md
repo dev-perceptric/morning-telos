@@ -1,27 +1,27 @@
 ---
 title: "50+ Blog Post Outline Templates (Copy & Paste)"
-description: "Copy-and-paste blog post outline templates for small businesses: how-tos, lists, cost guides, comparisons, local posts, case studies and more by industry."
+description: "Blog post outline templates to copy and paste: how-to guides, list posts, cost guides, comparisons, local posts, and case studies, plus outlines by industry."
 category: templates
 date: 2027-02-12
 image: /img/blog/blog-post-outline-templates.webp
 image_alt: "Statue of Theseus beside sample templates from this post"
 team: [theseus, leo]
 manual:
-  title: "Planning every post yourself?"
-  text: "Picking topics, checking what people search for and outlining each post can take longer than writing it. Your AI team can research the keywords and plan the posts."
+  title: "Need help planning blog posts?"
+  text: "Picking topics, checking what people search for, and outlining each post can take longer than writing it. AI employees can research the keywords and plan the posts for you."
   link_text: "See how Theseus works"
   link: "/ai-employees/ai-seo-specialist/"
 offer:
   kicker: "Morning Telos"
-  title: "Blog posts, planned for you"
+  title: "Get a blog content plan"
   text: "Theseus finds what your customers search for and builds a content plan. Leo and Cyrus share each post once it's live."
   points:
     - "Topics based on real searches"
     - "Works in the apps you already use"
-    - "Posts shared on social and by email"
-    - "One price for the whole team"
+    - "Posts shared on social media and by email"
+    - "One flat price for the whole team"
   cta: "Start your free trial"
-promo: "Not sure what to write about next? At Morning Telos, [Theseus](/ai-employees/ai-seo-specialist/) builds a content plan from what people in your area search for."
+promo: "Morning Telos can plan your blog topics. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, builds a content plan from what people in your area search for."
 templates:
   howto:
     - title: "Step-by-step how-to"
@@ -530,9 +530,9 @@ templates:
         Close: A link to the [Product] collection and your returns page.
 faqs:
   - q: "What should a blog post outline include?"
-    a: "A working title, a one or two line intro plan, the H2 headings in order and a closing line with the next step for the reader. Add notes under each heading if you want to remember a fact, photo or example."
+    a: "A blog post outline should include a working title, a one or two line intro plan, the H2 headings in order, and a closing line with the next step for the reader. Add notes under each heading if you want to remember a fact, photo, or example."
   - q: "Why should I outline a blog post before writing?"
-    a: "An outline shows you the shape of the post before you spend an hour writing. It keeps you on topic, helps you spot gaps and makes the post easier to skim."
+    a: "An outline shows you the structure of the post before you spend an hour writing. It keeps you on topic, helps you find gaps, and makes the post easier to skim."
   - q: "How many headings should a blog post have?"
     a: "Most small business posts need four to eight H2 headings. Use more for long guides and fewer for a short answer to one question."
   - q: "How do I pick blog post topics people search for?"
@@ -541,36 +541,36 @@ faqs:
     a: "Yes. AI can turn a topic and a keyword into a first outline in seconds. Check that the headings match what your customers ask, and add your own examples before you write."
 ---
 
-> **Short answer:** A good blog post outline has a clear title, a one-line plan for the intro, four to eight H2 headings in the order a reader needs them and a closing next step. For example: "Title: How Much Does [Service] Cost? H2s: Average Cost, What Affects the Price, How to Save. Close: Offer a free quote."
+> **Short answer:** A good blog post outline has a clear title, a one-line plan for the intro, four to eight H2 headings in the order a reader needs them, and a closing next step. For example: "Title: How Much Does [Service] Cost? H2s: Average Cost, What Affects the Price, How to Save. Close: Offer a free quote."
 
-Most blog posts stall before the first paragraph. You know the topic, but you don't know where to start, so the post sits in a notes app for months.
+A blog post outline lists the title, headings, and next step of a post before you write it. It solves a common problem: you know the topic, but you don't know where to start, so the post never gets written.
 
-This guide is for small business owners who want to post on their blog without starting from a blank page each time. Pick an outline, fill in the brackets and you'll know exactly what to write under each heading.
+This guide is for small business owners who want to publish blog posts without starting from a blank page each time. Pick an outline and fill in the brackets, and you'll know what to write under each heading.
 
-Inside you'll find 53 blog post outline templates in 9 groups. They cover how-to guides, list posts, cost guides, comparisons, question posts, local posts, customer stories, seasonal posts and outlines by industry.
+It includes 53 blog post outline templates in 9 groups. They cover how-to guides, list posts, cost guides, comparisons, question posts, local posts, customer stories, seasonal posts, and outlines by industry.
 
 ## What Makes a Good Blog Post Outline?
 
-- **Start from a real search:** build the post around a question people type into Google, like "how much does [Service] cost."
-- **Answer early:** put the quick answer in the intro. Readers who want more will keep going.
-- **Order headings like a conversation:** each H2 should answer the next question a reader would ask.
-- **Write headings people can skim:** a reader should get the gist from the H2s alone.
-- **Plan the next step:** decide before you write what you want the reader to do at the end, like book, call or read another post.
-- **Keep one topic per post:** if an outline has two big questions, split it into two posts.
+- **Start from a real search:** Build the post around a question people type into Google, such as "how much does [Service] cost."
+- **Answer early:** Put the quick answer in the intro. Readers who want more detail will keep reading.
+- **Put headings in a logical order:** Each H2 should answer the next question a reader would ask.
+- **Write headings people can skim:** A reader should understand the main points from the H2s alone.
+- **Plan the next step:** Decide before you write what you want the reader to do at the end, such as book, call, or read another post.
+- **Keep one topic per post:** If an outline has two big questions, split it into two posts.
 
 ## 53 Blog Post Outline Templates
 
-Swap anything in square brackets for your own topic. "H2" marks a main heading in your post.
+Replace anything in square brackets with your own details. "H2" marks a main heading in your post.
 
 ### How-To Guides
 
-How-to posts answer the "how do I" searches that bring in new readers.
+How-to posts answer the "how do I" searches that can bring in new readers.
 
 [[TPL howto]]
 
 ### List Posts
 
-Lists are easy to skim and easy to write in short bursts. Odd or even numbers both work; pick what's true.
+List posts are easy to skim, and you can write them one item at a time. Use the number of items you actually have, odd or even.
 
 [[TPL lists]]
 
@@ -582,7 +582,7 @@ Price questions are some of the most searched topics for any service. Give real 
 
 ### Comparisons
 
-Readers comparing two options are close to a decision. Be fair to both sides.
+Readers comparing two options are close to a decision. Describe both sides fairly.
 
 [[TPL compare]]
 
@@ -590,7 +590,7 @@ Readers comparing two options are close to a decision. Be fair to both sides.
 
 ### Question Posts
 
-One question, one post. Use the exact words customers use on the phone.
+Answer one question per post. Use the exact words customers use on the phone.
 
 [[TPL questions]]
 
@@ -614,50 +614,50 @@ Publish these four to six weeks before the season so they have time to show up i
 
 ### By Industry
 
-Ready-made outlines for a few common trades, clinics and shops.
+These outlines suit a few common trades, clinics, and shops.
 
 [[TPL industry]]
 
-## Who Plans Blog Posts in Morning Telos
+## How Morning Telos Plans Blog Posts
 
-In Morning Telos, the content plan belongs to [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist. He does keyword research, turns it into a list of post ideas and tracks your rankings. He also checks regularly how your business shows up in AI answers from ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews, which helps you see which questions are worth a post.
+In Morning Telos, [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO specialist, builds your content plan. He does keyword research, turns it into a list of post ideas, and tracks your rankings. He also regularly checks how your business appears in AI answers from ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews, which helps you see which questions are worth a post.
 
-You or your writer then write each post from the outline. Once a post is live, [Leo](/ai-employees/ai-social-media-manager/) can share it on social and [Cyrus](/ai-employees/ai-email-marketing/) can send it to your list.
+You or your writer then write each post from the outline. After a post is live, [Leo](/ai-employees/ai-social-media-manager/) can share it on social media and [Cyrus](/ai-employees/ai-email-marketing/) can send it to your email list.
 
-No writer on the team? You can take the topic to [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=blog-post-outline-templates), from the team behind Morning Telos, which writes the article in your brand's voice and can publish it for you. Read it over first and add an example from a real job, because that's the part only you know.
+If you don't have a writer, you can take the topic to [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=blog-post-outline-templates), from the team behind Morning Telos. It writes the article in your brand's voice and can publish it for you. Read the article first and add an example from a real job, because only you have those details.
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
 [[MANUAL]]
 
-## Which Outline to Use When
+## Which Blog Post Outline Should You Use?
 
-Match the outline to what the reader is trying to do. A person comparing prices needs a different post than a person fixing a leak tonight.
+Match the outline to the reader's goal. A person comparing prices needs a different post than a person fixing a leak.
 
 | Reader's goal | Outline group | Good next step at the end |
 |---|---|---|
-| Learn how to do something | How-To Guides | Book a pro if it goes wrong |
+| Learn how to do something | How-To Guides | Book a pro if they need help |
 | Get ideas or quick tips | List Posts | Save the post or read a related one |
 | Find out what it costs | Cost and Pricing Guides | Ask for a quote |
 | Pick between two options | Comparisons | Book a consult |
 | Get one answer fast | Question Posts | Call or email with follow-up questions |
 | Find someone nearby | Local Posts | Book in their town |
-| See proof you do good work | Customer Stories | Start a similar project |
+| See proof of your work | Customer Stories | Start a similar project |
 | Get ready for a season | Seasonal and Checklist Posts | Book early |
 
-When the post is written, it needs a short summary for Google too. These [meta description templates](/blog/meta-description-templates/) include versions for blog posts. To find topics people search for, you'll want a keyword tool. If Moz isn't the right fit, this list of [Moz alternatives](/blog/moz-alternatives/) compares other options, and [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/) looks at the two best-known keyword research tools side by side.
+Each finished post also needs a short summary for Google. These [meta description templates](/blog/meta-description-templates/) include versions for blog posts. To find topics people search for, you need a keyword tool. This list of [Moz alternatives](/blog/moz-alternatives/) compares several options, and [Semrush vs Ahrefs](/blog/semrush-vs-ahrefs/) compares the two best-known keyword research tools.
 
-## Mistakes to Avoid
+## Blog Post Outline Mistakes to Avoid
 
-- **Writing about yourself.** Posts about your new truck rarely get found. Posts that answer customer questions do.
+- **Writing about yourself.** Posts about your new truck rarely get found in search. Posts that answer customer questions do.
 - **Burying the answer.** If the title asks a question, answer it in the first two sentences.
-- **Headings that don't say anything.** "Introduction" and "Final Thoughts" tell a skimmer nothing. Use headings that carry the point.
-- **Covering everything in one post.** A post that tries to answer ten questions answers none well.
-- **No next step.** End every post with one clear thing to do, like book, call or read more.
-- **Writing it once and forgetting it.** Update cost guides and seasonal posts every year so dates and prices stay right.
+- **Vague headings.** "Introduction" and "Final Thoughts" tell the reader nothing. Use headings that state the main point.
+- **Covering everything in one post.** A post that tries to answer ten questions won't answer any of them well.
+- **No next step.** End every post with one clear action, such as book, call, or read more.
+- **Never updating posts.** Review cost guides and seasonal posts every year so dates and prices stay correct.
 
 [[OFFER]]
 
-## Keep Your Blog Moving
+## Start Planning Your Blog
 
-A blog that answers customer questions keeps bringing in readers long after you hit publish. If planning posts keeps getting pushed to next month, let an AI team plan them for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=blog-post-outline-templates) and see the content plan Theseus builds for your business. Trade businesses can see how it works for [home services](/solutions/home-services/).
+A blog that answers customer questions can bring in readers long after you publish. Start with one outline from this guide and one question customers often ask you. If you don't have time to plan topics, Theseus can build the content plan for you. You can [start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=blog-post-outline-templates) to see the plan for your business. Trade businesses can see how it works for [home services](/solutions/home-services/).
