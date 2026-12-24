@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#faf9f5">
-<title>Morning Telos App Demo</title>
-<meta name="description" content="A clickable demo of the Morning Telos AI team app.">
+<title>Morning Telos demo</title>
+<meta name="description" content="A clickable demo of the Morning Telos app, with sample data.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20'%3E%3Cg fill='%23D97757'%3E%3Crect x='8' y='0' width='12' height='4'/%3E%3Crect x='4' y='4' width='20' height='4'/%3E%3Crect x='0' y='8' width='28' height='4'/%3E%3Crect x='0' y='16' width='28' height='4'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,7 +63,6 @@ kbd{font:500 11px var(--mono);color:var(--ink-4);border:1px solid var(--line);bo
 .rc{display:flex;align-items:center;gap:8px;height:32px;padding:0 10px;border-radius:9px;font-size:13px;color:var(--ink-3)}
 .rc:hover{background:var(--sunk-2);color:var(--ink)}
 .rc span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dot{width:6px;height:6px;border-radius:50%;background:var(--clay);flex:none;margin-left:auto}
 .sb-foot{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:8px}
 .me-btn{display:flex;align-items:center;gap:9px;flex:1;padding:6px 8px;border-radius:9px;min-width:0}
 .me-btn:hover{background:var(--sunk-2)}
@@ -109,7 +108,6 @@ main{flex:1;padding:28px 40px 96px}
 .av{width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none;background:var(--sunk)}
 .av.sm{width:24px;height:24px}
 .av.md{width:40px;height:40px}
-.chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{height:32px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--surface);font-size:13px;color:var(--ink-2);display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:border-color .15s,color .15s}
 .chip:hover{border-color:var(--clay);color:var(--clay-2)}
 .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -143,16 +141,8 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .row .go{font-size:12.5px;font-weight:600;color:var(--clay-2);white-space:nowrap}
 .row p{font-size:13.5px;color:var(--ink-2);line-height:1.45;flex:1;min-width:0}
 .row p b{color:var(--ink);font-weight:600}
-.row.gone{opacity:0;transform:translateX(16px);transition:opacity .25s,transform .25s}
 
 /* kpis */
-.kpis{display:grid;grid-template-columns:repeat(4,1fr)}
-.kpi{padding:14px 18px;border-left:1px solid var(--line)}
-.kpi:first-child{border-left:0}
-.kpi small{display:block;font-size:12px;color:var(--ink-4)}
-.kpi b{display:block;font:500 26px/1.15 var(--serif);letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0;margin-top:2px}
-.kpi em{font-style:normal;font-size:12px;font-weight:600;color:var(--green)}
-.kpi em.flat{color:var(--ink-4);font-weight:500}
 
 /* ---------- home ---------- */
 .hero{padding:40px 0 18px;text-align:center}
@@ -167,16 +157,11 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .tool-b .at{color:var(--clay);font-weight:700;font-size:15px}
 .send{margin-left:auto;width:34px;height:34px;border-radius:9px;background:var(--ink);color:#fff;display:grid;place-items:center;transition:background .15s}
 .send:hover{background:var(--clay-2)}
-.hint{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;font-size:12.5px;color:var(--ink-4);padding:8px 4px 0}
-.hint b{color:var(--ink-3);font-weight:500}
 .sugg{display:flex;gap:6px;overflow-x:auto;padding:14px 0 2px;scrollbar-width:none;justify-content:center;flex-wrap:wrap}
 .sugg::-webkit-scrollbar{display:none}
-.brief p.txt{font-size:14px;color:var(--ink-2);line-height:1.55}
-.brief p.txt b{color:var(--ink);font-weight:600}
 .brief .top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .brief .top b{font-size:13.5px}
 .brief .top small{font-size:12px;color:var(--ink-4)}
-.brief .kpis{border-top:1px solid var(--line);margin:14px -20px -18px}
 
 /* mention popup */
 .mpop{position:absolute;left:8px;bottom:calc(100% + 6px);width:290px;max-width:calc(100% - 16px);max-height:320px;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh-lg);padding:6px;z-index:40;display:none}
@@ -185,8 +170,7 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .mpop h5{font:500 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4);padding:8px 8px 4px}
 .mpop button{display:flex;align-items:center;gap:10px;width:100%;padding:6px 8px;border-radius:8px;font-size:13.5px}
 .mpop button.on,.mpop button:hover{background:var(--sunk)}
-.mpop img,.mpop .hu{width:28px;height:28px;border-radius:50%;object-fit:cover;flex:none}
-.mpop .hu{display:grid;place-items:center;font-size:11px;font-weight:600;background:var(--sunk-2)}
+.mpop img{width:28px;height:28px;border-radius:50%;object-fit:cover;flex:none}
 .mpop small{display:block;color:var(--ink-4);font-size:12px;line-height:1.2}
 
 /* ---------- review (drawer + approvals pane) ---------- */
@@ -241,22 +225,10 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 @keyframes spin{to{transform:rotate(360deg)}}
 .handoff{display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--ink-4);padding-left:42px}
 .handoff img{width:18px;height:18px;border-radius:50%;object-fit:cover}
-.res{margin-top:10px}
-.formprev{display:grid;gap:6px;margin-top:10px}
-.formprev div{background:var(--sunk);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13px;color:var(--ink-3)}
 .dock{position:sticky;bottom:16px;padding-top:6px;background:linear-gradient(to bottom,rgba(255,255,255,0),var(--bg) 30%)}
 
 /* ---------- team ---------- */
 .team{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.ac{overflow:hidden;display:flex;flex-direction:column;transition:transform .25s var(--ease),box-shadow .25s}
-.ac:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(46,41,38,.08)}
-.ac .img{aspect-ratio:3/4;background:var(--sunk);overflow:hidden}
-.ac .img img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
-.ac:hover .img img{transform:scale(1.03)}
-.ac .bd{padding:12px 14px 14px}
-.ac .r1{display:flex;justify-content:space-between;align-items:center;gap:6px}
-.ac b{display:block;font-size:15px;margin-top:2px}
-.ac p{font-size:12.5px;color:var(--ink-3);margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .hire{display:grid;place-items:center;text-align:center;border:1.5px dashed var(--line-2);border-radius:var(--r);padding:20px;color:var(--ink-3);min-height:240px}
 .hire:hover{border-color:var(--clay);color:var(--clay-2)}
 .hire b{display:block;font:500 20px var(--serif);letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0;color:var(--ink);margin-top:6px}
@@ -270,8 +242,6 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .ag-h h1{font:500 30px/1.1 var(--serif);letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0;letter-spacing:-.015em;margin-top:2px}
 .ag-h p{color:var(--ink-3);margin-top:4px;max-width:62ch}
 .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.toolc{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border:1px solid var(--line);border-radius:6px;font-size:12px;color:var(--ink-2);background:var(--surface)}
-.toolc i{width:7px;height:7px;border-radius:2px}
 .ag-side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
 .onoff{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-3)}
 .tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin:22px 0 18px;overflow-x:auto;scrollbar-width:none}
@@ -285,7 +255,6 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .done li{list-style:none;display:flex;gap:10px;align-items:flex-start;padding:11px 16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2)}
 .done li:first-child{border-top:0}
 .done li small{margin-left:auto;color:var(--ink-4);font-size:12px;white-space:nowrap}
-.ck{width:18px;height:18px;border-radius:50%;background:var(--green-bg);flex:none;margin-top:1px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 6.2 5 8l4-4.2' fill='none' stroke='%232f7d4f' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-size:11px;background-position:center;background-repeat:no-repeat}
 .radio{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-top:1px solid var(--line);width:100%}
 .radio:first-child{border-top:0}
 .radio:hover{background:var(--sunk)}
@@ -297,29 +266,16 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .rules li{list-style:none;display:flex;gap:10px;padding:11px 16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2)}
 .rules li:first-child{border-top:0}
 .rules li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--clay);margin-top:7px;flex:none}
-.prose{font-size:14px;color:var(--ink-2);line-height:1.6}
-.prose ul{margin:8px 0 0 18px;display:grid;gap:4px}
-.prose h4{font-size:13px;font-weight:600;color:var(--ink);margin:16px 0 6px}
-.taglist{display:flex;flex-wrap:wrap;gap:6px}
 
 /* ---------- contacts / knowledge ---------- */
-.ini{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:12px;flex:none;background:var(--sunk-2);color:var(--ink-2)}
 .tl-h{display:flex;gap:12px;align-items:center;margin-bottom:16px}
-.tl-h .ini{width:44px;height:44px;font-size:14px}
 .tl-h b{font:500 22px/1.2 var(--serif);letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0;display:block}
 .tl-h small{color:var(--ink-4);font-size:13px}
-.tl{list-style:none;position:relative;padding-left:20px}
-.tl:before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1.5px;background:var(--line)}
-.tl li{position:relative;padding-bottom:16px;font-size:13.5px;color:var(--ink-2)}
-.tl li:before{content:"";position:absolute;left:-19px;top:5px;width:9px;height:9px;border-radius:50%;background:var(--surface);border:2px solid var(--clay)}
-.tl li small{display:block;color:var(--ink-4);font-size:12px;margin-top:1px}
 .src{font:500 10px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-4);margin-left:6px}
 .field{display:flex;align-items:center;gap:8px;height:38px;padding:0 6px 0 12px;border:1px solid var(--line-2);border-radius:10px;background:var(--surface)}
 .field:focus-within{border-color:var(--clay);box-shadow:0 0 0 3px rgba(217,119,87,.12)}
 .field input{flex:1;border:0;outline:0;background:transparent;font-size:14px;min-width:0}
 .field .ico{color:var(--ink-4)}
-.ki{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;flex:none;font:500 9.5px var(--mono);color:#fff;background:var(--ink)}
-.ki.l{background:var(--clay)}.ki.s{background:#5b8def}.ki.a{background:var(--green)}
 .by{display:flex;align-items:center}
 .by img{width:22px;height:22px;border-radius:50%;object-fit:cover;border:2px solid var(--surface);margin-left:-6px}
 .kbody{font-size:14px;color:var(--ink-2);white-space:pre-line;background:var(--sunk);border:1px solid var(--line);border-radius:10px;padding:14px 16px;line-height:1.55;margin-top:12px}
@@ -332,29 +288,12 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .day h4.today{color:var(--clay-2)}
 .ev{font-size:11.5px;line-height:1.3;border-radius:6px;padding:4px 7px;margin-bottom:4px;background:var(--sunk);color:var(--ink-2);border-left:2.5px solid var(--ink-4)}
 .ev.s{border-color:#c084a7}.ev.e{border-color:#d9a441}.ev.o{border-color:#5b8def}.ev.r{border-color:var(--clay)}
-.chart{display:flex;align-items:flex-end;gap:10px;height:170px;padding-top:8px}
-.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:100%}
-.bar i{display:block;width:100%;max-width:40px;border-radius:6px 6px 2px 2px;background:#ebc9b7;height:0;transition:height .9s var(--ease)}
-.bar.now i{background:var(--clay)}
-.bar b{font-size:12px;font-weight:600}
-.bar small{font-size:11px;color:var(--ink-4)}
-.why-l li{list-style:none;display:flex;gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-2)}
-.why-l li:first-child{border-top:0}
-.why-l .ar{width:20px;height:20px;border-radius:6px;background:var(--green-bg);color:var(--green);font-size:12px;font-weight:700;display:grid;place-items:center;flex:none}
-.why-l .ar.f{background:var(--sunk);color:var(--ink-4)}
 .apps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .app{display:flex;gap:12px;align-items:center;padding:14px}
-.lg{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:14px;flex:none}
 .app .tx{flex:1;min-width:0}
 .app b{display:block;font-size:13.5px}
 .app small{display:block;font-size:12px;color:var(--ink-4);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .conn{font-size:12px;font-weight:600;color:var(--green);white-space:nowrap}
-.inbox-r{display:flex;align-items:center;gap:12px;padding:14px 16px;border-top:1px solid var(--line)}
-.inbox-r:first-child{border-top:0}
-.inbox-r .tx{flex:1;min-width:0}
-.inbox-r b{display:block;font-size:13.5px}
-.inbox-r small{font-size:12.5px;color:var(--ink-4)}
-.inbox-r code{font:500 12.5px var(--mono);color:var(--ink-2);background:var(--sunk);padding:3px 7px;border-radius:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;display:inline-block}
 
 /* palette */
 .pal-wrap{position:fixed;inset:0;z-index:80;display:none;background:rgba(46,41,38,.28);padding:12vh 16px 16px}
@@ -402,7 +341,6 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .dd-menu button[aria-selected="true"]{color:var(--ink);font-weight:600}
 .dd-menu .n{margin-left:auto;padding-left:16px;color:var(--ink-4);font-size:12px;font-weight:500}
 .dd-menu .tick{width:14px;color:var(--clay-2);flex:none}
-.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 /* suggestion list */
 .sugg-l{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:12px 0 0}
 .sg-i{display:flex;align-items:center;gap:10px;width:100%;padding:9px 12px;border-radius:10px;font-size:13.5px;color:var(--ink-2);text-align:left}
@@ -421,7 +359,6 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .uc:hover{border-color:var(--line-2);box-shadow:0 10px 28px rgba(46,41,38,.07)}
 .uc .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
 .uc .top img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:var(--sunk)}
-.ics{display:flex;gap:5px}
 .ic{width:24px;height:24px;border-radius:6px;display:grid;place-items:center;color:#fff;font-size:10.5px;font-weight:700;border:1px solid rgba(0,0,0,.04)}
 .uc .r1{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .uc h3{font-size:15.5px;font-weight:600;margin-top:2px}
@@ -434,11 +371,6 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .uc .ft a:hover{color:var(--clay-2)}
 .uc .try{opacity:0;transition:opacity .2s}
 .uc:hover .try,.uc:focus-within .try{opacity:1}
-.uc.soon{background:transparent;box-shadow:none;border-style:dashed}
-.uc.soon .lock{font-size:11.5px;font-weight:600;color:var(--ink-4);display:inline-flex;align-items:center;gap:5px}
-.uc.custom{background:var(--ink);color:#fff;border-color:var(--ink)}
-.uc.custom p,.uc.custom li{color:#c9c7bd}
-.uc.custom li:before{filter:invert(1)}
 /* model picker */
 .mp{position:absolute;left:8px;top:calc(100% + 6px);width:300px;max-width:calc(100% - 16px);background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh-lg);padding:6px;z-index:45;display:none}
 .mp.on{display:block;animation:in .15s var(--ease)}
@@ -456,16 +388,6 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .setup-h{display:flex;align-items:center;gap:8px}
 .setup-h:before{content:"";width:7px;height:7px;border-radius:50%;background:#e8a33d}
 /* meetings */
-.bl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:10px}
-.bl{background:var(--sunk);border-radius:10px;padding:14px 16px}
-.bl .len{font:500 26px/1 var(--serif);letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0}
-.bl .len small{font:400 13px var(--sans);color:var(--ink-4);margin-left:3px}
-.bl .nm{font-size:13.5px;font-weight:600;margin-top:10px;padding-left:8px;border-left:3px solid var(--clay)}
-.bl .av-t{font-size:12.5px;color:var(--ink-4);margin-top:4px;line-height:1.4}
-.bl .bot{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font-size:12.5px;color:var(--ink-3)}
-.bl-add{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:12px;border-top:1px solid var(--line);font-size:13px;font-weight:500;color:var(--ink-3)}
-.bl-add:hover{color:var(--clay-2)}
-.mt-when{font:500 11.5px var(--mono);color:var(--ink-3);min-width:78px}
 .recap h4{font-size:13px;font-weight:600;margin:16px 0 6px}
 .recap ul{margin-left:18px;display:grid;gap:4px;font-size:14px;color:var(--ink-2)}
 .recap p{font-size:14px;color:var(--ink-2);line-height:1.55}
@@ -492,9 +414,6 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
   .toast{bottom:calc(var(--tab-h) + env(safe-area-inset-bottom) + 56px)}
   .hero{padding:16px 0 14px}
   .sugg{justify-content:flex-start;flex-wrap:nowrap;margin:0 -16px;padding:12px 16px 2px}
-  .kpis{grid-template-columns:repeat(2,1fr)}
-  .kpi:nth-child(3){border-left:0}
-  .kpi:nth-child(n+3){border-top:1px solid var(--line)}
   .team{grid-template-columns:repeat(2,1fr);gap:10px}
   .two,.split{grid-template-columns:1fr}
   .pane{display:none}
@@ -513,370 +432,292 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
   .rv-act .note{display:none}
   .thread{min-height:calc(100vh - 220px)}
   .dock{bottom:calc(var(--tab-h) + env(safe-area-inset-bottom) + 8px)}
-  .hint .hide-m{display:none}
-  .uc-grid,.bl-grid{grid-template-columns:1fr}
+  .uc-grid{grid-template-columns:1fr}
   .dd .dd-menu{left:0;right:auto}
   .ph .dd,.ph .dd-btn{width:100%}
   .uc .try{opacity:1}
-  .chips.scroll{flex-wrap:nowrap;overflow-x:auto;margin-left:-16px;margin-right:-16px;padding:0 16px;scrollbar-width:none}
-  .chips.scroll::-webkit-scrollbar{display:none}
 }
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+/* ---------- pieces that mirror the live app ---------- */
+.lgo{width:22px;height:22px;display:inline-grid;place-items:center;flex:none;border-radius:6px;font-size:11px;font-weight:700;color:#fff}
+.lgo svg{width:19px;height:19px}
+.logos{display:flex;gap:6px;align-items:center}
+.sug-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.sug-c{padding:14px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;transition:border-color .2s}
+.sug-c:hover{border-color:var(--line-2)}
+.sug-c .st{display:flex;align-items:center;gap:8px;margin-bottom:4px;font-size:12.5px;color:var(--ink-3)}
+.sug-c b{font-size:14px;font-weight:600}
+.sug-c small{font-size:12.5px;color:var(--ink-3);line-height:1.4}
+.sug-c .logos{margin-top:auto;padding-top:8px}
+.seg{display:inline-flex;gap:2px;padding:3px;background:var(--sunk);border-radius:10px;margin-bottom:14px}
+.seg button{padding:6px 14px;border-radius:8px;font-size:13px;font-weight:500;color:var(--ink-3)}
+.seg button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--sh)}
+.row .main .wrap,.row .main small.wrap{white-space:normal}
+.row.top{align-items:flex-start}
+.link-u{text-decoration:underline;text-underline-offset:3px}
+.foot-note{font-size:13px;color:var(--ink-3);margin-top:12px}
+.ph-av{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none;background:var(--sunk)}
+/* keeps the end of an answer above the reply box */
+.msg{scroll-margin:72px 0 230px}
+/* work cards in chat */
+.wc{border:1px solid var(--line);border-radius:14px;margin-top:10px;overflow:hidden;background:var(--surface);box-shadow:var(--sh)}
+.wc-h{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 16px 0;font-size:12.5px;color:var(--ink-3)}
+.wc-h b{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.wc-b{padding:10px 16px 14px;font-size:14px}
+.wc-b .row{padding-left:0;padding-right:0}
+.wc-b .row:hover{background:none}
+.wc-t{white-space:pre-line;line-height:1.55;outline:0;border-radius:8px;margin:0 -8px;padding:6px 8px}
+.wc-t:hover,.wc-t:focus{background:var(--sunk)}
+.wc-t:focus{box-shadow:inset 0 0 0 2px rgba(217,119,87,.4)}
+.wc .btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.wc .ok{color:var(--green);font-weight:500;font-size:13.5px}
+.subj{background:var(--sunk);border-radius:10px;padding:9px 12px;margin-bottom:6px}
+.subj b{display:block}.subj small{font-size:12.5px;color:var(--ink-3)}
+.times{display:flex;gap:8px;flex-wrap:wrap}
+.po-img{background:#1f5f8b;color:#fff;padding:34px 16px 14px;font-size:18px;font-weight:500;line-height:1.25;border-radius:10px;margin-top:10px}
+.po-h{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:13.5px}
+.po-h small{display:block;color:var(--ink-3)}
+.vis-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.vis-top b{font-size:32px;font-weight:500;line-height:1.1;letter-spacing:-.02em}
+.vis-top small{color:var(--ink-3);font-size:13px}
+.vbars{list-style:none;display:grid;gap:8px;margin-top:14px;font-size:13.5px}
+.vbars li{display:grid;grid-template-columns:110px 1fr 42px;gap:10px;align-items:center;color:var(--ink-3)}
+.vbars i{display:block;height:8px;border-radius:9px;background:var(--ink-4)}
+.vbars span+span{background:var(--sunk-2);border-radius:9px}
+.vbars b{text-align:right;font-weight:600}
+.vbars .you{color:var(--ink);font-weight:600}.vbars .you i{background:var(--clay-2)}
+.meter{height:8px;border-radius:9px;background:var(--sunk-2);overflow:hidden;margin:10px 0 4px}
+.meter i{display:block;height:100%;background:var(--clay);border-radius:9px}
+.flow{list-style:none;display:grid;gap:14px}
+.flow li{position:relative;display:flex;gap:12px;align-items:center;background:var(--sunk);border-radius:10px;padding:9px 12px;font-size:13.5px}
+.flow li+li:before{content:"";position:absolute;left:22px;top:-14px;height:14px;border-left:2px solid var(--clay)}
+.flow small{display:block;color:var(--ink-3);font-size:12px}
+.chain{display:inline-flex;align-items:center;gap:6px;color:var(--ink-3)}
+.day button.ev{display:block;width:100%}
+.ev.wait{border-color:var(--clay);background:var(--clay-bg);color:var(--clay-2)}
+.ev.ok{border-color:var(--green);background:var(--green-bg);color:var(--green)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{padding:14px 16px;display:flex;align-items:center;gap:12px}
+.tile .main{flex:1;min-width:0}.tile b{font-size:14px;display:block}.tile small{display:block;font-size:12.5px;color:var(--ink-3);line-height:1.4}
+.tile .conn{white-space:nowrap}
+.fld{display:grid;gap:5px;margin-bottom:14px;font-size:13px;font-weight:500}
+.fld input,.fld textarea,.fld select{width:100%;border:1px solid var(--line-2);border-radius:10px;padding:9px 12px;font:400 14px/1.45 var(--sans);background:var(--surface);outline:0}
+.fld :focus{border-color:var(--clay);box-shadow:0 0 0 3px rgba(217,119,87,.12)}
+.done-txt{font-size:13px;color:var(--ink-3)}
+@media (max-width:1180px){.tiles{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){.sug-grid,.tiles{grid-template-columns:1fr}.btn{min-height:40px}.vbars li{grid-template-columns:96px 1fr 40px}.lead-l{display:none}.row .rt-act{flex-direction:column}}
 </style>
 </head>
 <body>
 <div class="shell">
-  <!-- Sidebar -->
   <aside class="sb" aria-label="Main navigation">
-    <button class="ws" data-toast="Switch between your businesses here">
-      <span class="logo"><svg viewBox="0 0 28 20" aria-hidden="true"><g fill="#D97757"><rect x="8" y="0" width="12" height="4"/><rect x="4" y="4" width="20" height="4"/><rect x="0" y="8" width="28" height="4"/><rect x="0" y="16" width="28" height="4"/></g></svg></span>
-      <span style="min-width:0"><b>Brightside Heating & Air</b><small>Morning Telos</small></span>
-      <svg class="ico sm" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg>
-    </button>
+    <div class="ws"><span class="logo"><svg viewBox="0 0 28 20" aria-hidden="true"><g fill="#D97757"><rect x="8" y="0" width="12" height="4"/><rect x="4" y="4" width="20" height="4"/><rect x="0" y="8" width="28" height="4"/><rect x="0" y="16" width="28" height="4"/></g></svg></span><span style="min-width:0"><b>Brightside Heating &amp; Cooling</b><small>Morning Telos</small></span></div>
     <div class="sb-actions">
-      <button class="search-btn" data-pal><svg class="ico sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search or jump to<kbd>⌘K</kbd></button>
-      <button class="new-btn" data-new aria-label="New request"><svg class="ico sm" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button class="search-btn" data-pal><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search<kbd>⌘K</kbd></button>
+      <button class="new-btn" data-new aria-label="New chat"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
     </div>
-    <nav class="grp" id="nav">
-      <a class="nl" href="#home" data-v="home"><svg class="ico" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg>Home</a>
-      <a class="nl" href="#approvals" data-v="approvals"><svg class="ico" viewBox="0 0 24 24"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5h13L22 12v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6Z"/></svg>Approvals<span class="count" data-count></span></a>
-      <a class="nl" href="#team" data-v="team"><svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5.5 5"/></svg>Team</a>
-      <a class="nl" href="#contacts" data-v="contacts"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="11" r="2.5"/><path d="M5.5 17a3.5 3.5 0 0 1 7 0M15 9h3M15 13h3"/></svg>Contacts</a>
-      <div class="grp"><h6>Work</h6>
-        <a class="nl" href="#meetings" data-v="meetings"><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg>Meetings</a>
-        <a class="nl" href="#routines" data-v="routines"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Routines</a>
-        <a class="nl" href="#reports" data-v="reports"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Reports</a>
-      </div>
+    <nav class="grp" id="nav" aria-label="Main">
+      <a class="nl" href="#home" data-v="home"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>Home</a>
+      <a class="nl" href="#usecases" data-v="usecases"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9V15h7v-1.1A6 6 0 0 0 12 3z"/></svg>Use cases</a>
+      <a class="nl" href="#approvals" data-v="approvals"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M4 13h5l1 2.5h4l1-2.5h5"/></svg>Approvals<span class="count" data-count></span></a>
+      <a class="nl" href="#team" data-v="team"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 15c1.9.8 3 2.6 3 5"/></svg>Team</a>
+      <a class="nl" href="#routines" data-v="routines"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>Routines</a>
+      <a class="nl" href="#automations" data-v="automations"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-3.5L4 9M4 4v5h5M4 13a8 8 0 0 0 14.500 3.500L20 15M20 20v-5h-5"/></svg>Automations</a>
+      <a class="nl" href="#integrations" data-v="integrations"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a2 2 0 0 1 4 0v2h4v4h-1a2 2 0 0 0 0 4h1v5H6v-5H5a2 2 0 0 1 0-4h1V6h4z"/></svg>Integrations</a>
+      <a class="nl" href="#meetings" data-v="meetings"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></svg>Meetings</a>
       <div class="grp"><h6>Setup</h6>
-        <a class="nl" href="#knowledge" data-v="knowledge"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2Z"/><path d="M4 19V5M8 7h6"/></svg>Knowledge</a>
-        <a class="nl" href="#apps" data-v="apps"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg>Apps</a>
+        <a class="nl" href="#knowledge" data-v="knowledge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.500h11a2 2 0 0 1 2 2V20H7a2 2 0 0 1-2-2z"/><path d="M5 17.500a2 2 0 0 1 2-1.500h11M9 8.500h5"/></svg>Knowledge</a>
+        <a class="nl" href="#memory" data-v="memory"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg>Memory</a>
       </div>
     </nav>
     <div class="grp"><h6>Recent</h6><div id="recent"></div></div>
-    <div class="sb-demo"><b>Demo</b>A sample business with sample data. Want this for yours?<a href="https://chat.morningtelos.com/#signup">Start your free trial →</a></div>
-    <div class="sb-foot">
-      <button class="me-btn" data-toast="Profile and settings"><span class="avatar-me">A</span><span><b>Alex Rivera</b><small>Owner</small></span></button>
-      <button class="icon-btn" data-toast="Invite link copied" aria-label="Invite team"><svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M19 8v6M16 11h6"/></svg></button>
-    </div>
+    <div class="sb-demo"><b>Demo</b>A sample business with sample data. Try it with your own business free for 14 days.<a href="https://chat.morningtelos.com/#signup">Start your free trial →</a></div>
+    <div class="sb-foot"><div class="me-btn"><span class="avatar-me">A</span><span><b>Alex Rivera</b><small>Owner</small></span></div></div>
   </aside>
 
   <div class="mainw">
     <header class="mtop">
       <span class="logo"><svg viewBox="0 0 28 20" aria-hidden="true"><g fill="#D97757"><rect x="8" y="0" width="12" height="4"/><rect x="4" y="4" width="20" height="4"/><rect x="0" y="8" width="28" height="4"/><rect x="0" y="16" width="28" height="4"/></g></svg></span>
-      <b>Brightside Heating & Air</b>
-      <button class="icon-btn" data-pal aria-label="Search"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-      <a class="demo-tag" href="https://chat.morningtelos.com/#signup">Demo</a>
-      <span class="avatar-me">A</span>
+      <b>Brightside Heating &amp; Cooling</b>
+      <button class="icon-btn" data-pal aria-label="Search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <a class="demo-tag" href="https://chat.morningtelos.com/#signup">Start free trial</a>
     </header>
 
     <main id="main">
-      <!-- HOME -->
       <section class="view narrow" id="v-home" aria-labelledby="homeT">
-        <div class="hero">
-          <p id="greet">Good morning, Alex</p>
-          <h1 id="homeT">What should your team do today?</h1>
-        </div>
+        <div class="hero"><p id="greet">Good morning, Alex</p><h1 id="homeT">What can your team do for you?</h1></div>
         <form class="composer down" id="homeForm">
           <label class="sr" for="homeInput">Ask your team</label>
-          <textarea id="homeInput" rows="2" placeholder="Ask your team anything. Type @ to tag someone"></textarea>
+          <textarea id="homeInput" rows="2" placeholder="Ask anything. Type @ to tag a teammate"></textarea>
           <div class="ctools">
-            <button type="button" class="tool-b" aria-label="Attach a file" data-toast="Attach files, photos or voice memos"><svg class="ico" viewBox="0 0 24 24"><path d="m21 11-8.5 8.5a5 5 0 0 1-7-7L14 4a3.3 3.3 0 0 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 0 1-2.4-2.4L15.5 7"/></svg></button>
             <button type="button" class="tool-b" data-at><span class="at">@</span>Tag</button>
-            <button type="button" class="tool-b" id="mpBtn" aria-haspopup="listbox" aria-expanded="false"><span id="mpLbl">Auto</span><svg class="ico sm" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></button>
-            <button type="button" class="tool-b" aria-label="Voice" data-toast="Hold to talk to your team"><svg class="ico" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
-            <button class="send" aria-label="Send"><svg class="ico" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+            <button type="button" class="tool-b" id="mpBtn" aria-haspopup="listbox" aria-expanded="false"><span id="mpLbl">Auto</span><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <button class="send" aria-label="Send"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
           </div>
           <div class="mp" id="mp" role="listbox" aria-label="Choose your AI model"></div>
         </form>
-        <div class="hint"><span>Alexander routes it to the right teammate</span><span class="hide-m">Or text your team at <b>(512) 555-0142</b></span></div>
         <div class="sugg-l" id="sugg"></div>
-
         <div class="sec" id="setupSec">
-          <div class="sh"><h2 class="setup-h">Finish setup <span class="num" id="setupN">2</span></h2><button class="icon-btn" id="setupX" aria-label="Hide setup"><svg class="ico sm" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-          <div class="card list setup">
-            <div class="row" data-setup><span class="si">💬</span><span class="main"><b>Add your phone number</b><small>Text your team and get approvals by text</small></span><button class="btn sm" data-setup-btn="Phone added. Text (512) 555-0142 anytime.">Add</button></div>
-            <div class="row" data-setup><span class="si">#</span><span class="main"><b>Connect Slack</b><small>Briefings and approvals in #brightside-team</small></span><button class="btn sm" data-setup-btn="Slack connected">Connect</button></div>
-          </div>
+          <div class="sh"><h2 class="setup-h">Finish setup <span class="num" id="setupN"></span></h2><a href="#integrations">See all integrations</a></div>
+          <div class="card list setup" id="setupList"></div>
         </div>
-
-        <div class="sec">
-          <div class="sh"><h2>Needs you <span class="num" data-count-txt></span></h2><a href="#approvals">View all</a></div>
-          <div class="card list" id="homeNeeds"></div>
-        </div>
-
-        <div class="sec">
-          <div class="sh"><h2>Today</h2><a href="#reports">Reports</a></div>
-          <div class="card pad brief">
-            <div class="top"><img class="av" src="/img/agents/chief-f.webp" alt=""><div><b>Alexander's briefing</b><br><small>7:00 AM · sent to Slack and email</small></div></div>
-            <p class="txt">Strong week. <b>14 new leads</b>, up 27%, and every one got a reply in under a minute. <b>Dana Lee's $4,800 install</b> is the biggest open quote, and her follow-up is waiting on you.</p>
-            <div class="kpis">
-              <div class="kpi"><small>New leads</small><b>14</b><em>▲ 27%</em></div>
-              <div class="kpi"><small>Jobs booked</small><b>9</b><em>▲ 3</em></div>
-              <div class="kpi"><small>Avg reply</small><b>38s</b><em>was 3h</em></div>
-              <div class="kpi"><small>Open quotes</small><b>$21.4k</b><em class="flat">6 deals</em></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="sec">
-          <div class="sh"><h2>Activity</h2><span class="live">Live</span></div>
-          <div class="card list" id="feed" aria-live="polite"></div>
-        </div>
+        <div class="sec"><div class="sh"><h2>Needs you <span class="num" data-count-txt></span></h2><a href="#approvals">View all</a></div><div class="card list" id="homeNeeds"></div></div>
+        <div class="sec"><div class="sh"><h2>Suggested for you</h2><a href="#usecases">See all</a></div><div class="sug-grid" id="homeCases"></div></div>
       </section>
 
-      <!-- CHAT -->
       <section class="view narrow" id="v-chat">
         <div class="thread">
-          <div class="th-h"><a class="icon-btn" href="#home" aria-label="Back to Home"><svg class="ico" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></a><h1 id="threadTitle">New request</h1></div>
-          <div class="msgs" id="chat"></div>
-          <div class="dock">
-            <form class="composer" id="chatForm">
-              <label class="sr" for="chatInput">Reply</label>
-              <textarea id="chatInput" rows="1" placeholder="Reply, or type @ to pull in a teammate"></textarea>
-              <div class="ctools"><button type="button" class="tool-b" data-at><span class="at">@</span>Tag</button><button class="send" aria-label="Send"><svg class="ico" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div>
-            </form>
-          </div>
+          <div class="th-h"><a class="icon-btn" href="#home" aria-label="Back to Home"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a><h1 id="threadTitle">New chat</h1></div>
+          <div class="msgs" id="chat" aria-live="polite"></div>
+          <div class="dock"><form class="composer" id="chatForm"><label class="sr" for="chatInput">Reply</label><textarea id="chatInput" rows="1" placeholder="Reply, or type @ to tag a teammate"></textarea><div class="ctools"><button type="button" class="tool-b" data-at><span class="at">@</span>Tag</button><button class="send" aria-label="Send"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div></form></div>
         </div>
       </section>
 
-      <!-- APPROVALS -->
+      <section class="view" id="v-usecases"><div class="ph"><div><h1>Use cases</h1><p>Pick a result. The right teammate runs it with your own apps.</p></div></div><div id="ucWrap"></div></section>
+
       <section class="view" id="v-approvals">
-        <div class="ph"><div><h1>Approvals</h1><p>Drafts your team wants you to check. Your edits teach them your voice.</p></div><div class="dd" id="apDD"></div></div>
-        <div class="split">
-          <div class="card list" id="apList"></div>
-          <div class="card pad pane" id="apPane"></div>
-        </div>
+        <div class="ph"><div><h1>Approvals</h1><p>Changes your team prepared. You can edit any of them before you approve.</p></div><div class="dd" id="apDD"></div></div>
+        <div class="seg" role="tablist" aria-label="Approvals" id="apSeg"><button role="tab" data-seg="open" aria-selected="true">Needs you</button><button role="tab" data-seg="done" aria-selected="false">Handled</button></div>
+        <div class="split"><div class="card list" id="apList"></div><div class="card pad pane" id="apPane"></div></div>
       </section>
 
-      <!-- TEAM -->
-      <section class="view" id="v-team">
-        <div class="ph"><div><h1>Team</h1><p>AI employees for the jobs that eat your week. Each one works inside the apps you already use.</p></div><div class="field" style="width:240px"><svg class="ico sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="ucQ" placeholder="Search roles" aria-label="Search roles"></div></div>
-        <div id="ucWrap"></div>
-      </section>
+      <section class="view" id="v-team"><div class="ph"><div><h1>Team</h1><p>Your AI employees. Tag any of them with @.</p></div></div><div class="uc-grid" id="teamGrid"></div></section>
 
-      <!-- AGENT -->
       <section class="view" id="v-agent">
-        <a class="back" href="#team"><svg class="ico sm" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>Team</a>
+        <a class="back" href="#team"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>Team</a>
         <div class="ag-h">
-          <img id="agImg" src="" alt="">
+          <img id="agImg" src="/img/agents/chief.webp" alt="">
           <div class="tx"><span class="eyebrow" id="agGod"></span><h1 id="agName"></h1><p id="agJob"></p><div class="tools" id="agTools"></div></div>
-          <div class="ag-side">
-            <div class="onoff"><span id="agOnLbl">Working</span><button class="switch" id="agTog" role="switch" aria-checked="true" aria-label="Agent on or off"></button></div>
-            <button class="btn sm" data-tab="chat">Message</button>
-          </div>
+          <div class="ag-side"><div class="onoff"><span id="agOnLbl">Working</span><button class="switch" id="agTog" role="switch" aria-checked="true" aria-label="Teammate on or off"></button></div><button class="btn sm" data-tab="chat">Message</button></div>
         </div>
-        <div class="tabs" role="tablist" id="agTabs">
-          <button role="tab" data-tab="ov" aria-selected="true">Overview</button>
-          <button role="tab" data-tab="chat" aria-selected="false">Chat</button>
-          <button role="tab" data-tab="set" aria-selected="false">Settings</button>
-          <button role="tab" data-tab="about" aria-selected="false">About</button>
-        </div>
-        <div class="tp on" id="t-ov">
-          <div class="card kpis" id="agKpis"></div>
-          <div class="two sec" style="margin-top:16px">
-            <div><div class="sh"><h2>Needs you</h2></div><div class="card list" id="agNeeds"></div></div>
-            <div><div class="sh"><h2>Done this week</h2></div><ul class="card done" id="agDone"></ul></div>
-          </div>
-        </div>
-        <div class="tp" id="t-chat">
-          <div class="thread" style="min-height:auto">
-            <div class="msgs" id="agChat"></div>
-            <div class="dock"><form class="composer" id="agForm"><label class="sr" for="agInput">Message</label><textarea id="agInput" rows="1" placeholder="Ask this agent, or @ another one for help"></textarea><div class="ctools"><button type="button" class="tool-b" data-at><span class="at">@</span>Tag</button><button class="send" aria-label="Send"><svg class="ico" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div></form></div>
-          </div>
-        </div>
-        <div class="tp" id="t-set">
-          <div class="two">
-            <div><div class="sh"><h2>Trust level</h2></div><div class="card list" role="radiogroup" id="trust"></div></div>
-            <div><div class="sh"><h2>Rules</h2><button class="link" data-toast="Type a rule in plain English, like 'Never text after 7pm'">+ Add rule</button></div><ul class="card rules" id="agRules"></ul></div>
-          </div>
-        </div>
-        <div class="tp" id="t-about"><div class="card pad prose" id="agAbout"></div></div>
+        <div class="tabs" role="tablist" id="agTabs"><button role="tab" data-tab="ov" aria-selected="true" id="agWork">Overview</button><button role="tab" data-tab="chat" aria-selected="false">Chat</button><button role="tab" data-tab="set" aria-selected="false">Settings</button></div>
+        <div class="tp on" id="t-ov"></div>
+        <div class="tp" id="t-chat"><div class="thread" style="min-height:auto"><div class="msgs" id="agChat" aria-live="polite"></div><div class="dock"><form class="composer" id="agForm"><label class="sr" for="agInput">Message</label><textarea id="agInput" rows="1" placeholder="Message this teammate, or @ another one"></textarea><div class="ctools"><button type="button" class="tool-b" data-at><span class="at">@</span>Tag</button><button class="send" aria-label="Send"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div></form></div></div></div>
+        <div class="tp" id="t-set"><div class="two"><div><div class="sh"><h2>Trust level</h2></div><div class="card list" role="radiogroup" aria-label="Trust level" id="trust"></div></div><div><div class="sh"><h2>Rules and notes</h2></div><ul class="card rules" id="agRules"></ul><div class="sh" style="margin-top:20px"><h2>Apps</h2><a href="#integrations">Integrations</a></div><div class="card list" id="agApps"></div></div></div></div>
       </section>
 
-      <!-- CONTACTS -->
-      <section class="view" id="v-contacts">
-        <div class="ph"><div><h1>Contacts</h1><p>One record per person across Claritia, Omniscient and MagpieReply.</p></div></div>
-        <div class="split">
-          <div><div class="field" style="margin-bottom:10px"><svg class="ico sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="ctSearch" placeholder="Search people" aria-label="Search people"></div><div class="card list" id="ctList"></div></div>
-          <div class="card pad pane" id="ctPane"></div>
-        </div>
+      <section class="view" id="v-routines"><div class="ph"><div><h1>Routines</h1><p>Work that runs on a schedule, whether you open the app or not. Times are in Central Time.</p></div><button class="btn primary" data-newrt><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New routine</button></div><div class="card list" id="rtList"></div></section>
+
+      <section class="view" id="v-automations"><div class="ph"><div><h1>Automations</h1><p>Archon links your apps so work happens on its own. Ask him in chat for what you want done, and he builds and tests it.</p></div><button class="btn primary" data-try="web" data-say="Connect my apps so work happens on its own. For example: ">Ask Archon</button></div><div class="card list" id="auList"></div></section>
+
+      <section class="view" id="v-integrations">
+        <div class="ph"><div><h1>Integrations</h1><p>Connect the tools your business already uses, so your team can work in them.</p></div><button class="btn" data-chip="@Alexander Which apps should I connect first?">Ask Alexander</button></div>
+        <div class="field" style="margin-bottom:20px"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="igQ" placeholder="Search apps" aria-label="Search apps"></div>
+        <div id="igWrap"></div>
+        <div class="sec" id="reachSec"><div class="sh"><h2>Reach your team</h2></div><div class="card list" id="reach"></div></div>
       </section>
 
-      <!-- ROUTINES -->
-      <section class="view" id="v-routines">
-        <div class="ph"><div><h1>Routines</h1><p>Work that runs on a schedule, whether you open the app or not.</p></div><button class="btn" data-toast="Describe it, like 'Every Friday, text customers who haven't booked in a year'"><svg class="ico sm" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>New routine</button></div>
-        <div class="sh"><h2>This week</h2></div>
-        <div class="card week" id="week"></div>
-        <div class="sec"><div class="sh"><h2>Running</h2></div><div class="card list" id="rtList"></div></div>
-        <div class="sec"><div class="sh"><h2>Suggested for Brightside</h2></div><div class="card list" id="rtSugg"></div></div>
+      <section class="view" id="v-meetings"><div class="ph"><div><h1>Meetings</h1><p>Notes from your calls: a short summary, the to-dos and who does them, and a follow-up email.</p></div></div><div class="card list" id="mtList"></div><p class="foot-note">Notes come from your Google Meet and Zoom transcripts, or you can add your own. Bookings are on <a class="link-u" href="#agent/forms">Cleo's calendar</a>.</p></section>
+
+      <section class="view" id="v-knowledge"><div class="ph"><div><h1>Knowledge</h1><p>What your team knows: services, prices, voice and rules. Every teammate reads it before they act.</p></div><button class="btn primary" data-newdoc><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add a doc</button></div>
+        <div class="split"><div><div class="field" style="margin-bottom:10px"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="kQ" placeholder="Search your docs" aria-label="Search your docs"></div><div class="card list" id="kList"></div></div><div class="card pad pane" id="kPane"></div></div>
       </section>
 
-      <!-- MEETINGS -->
-      <section class="view" id="v-meetings">
-        <div class="ph"><div><h1>Meetings</h1><p>Booking links, upcoming visits and recaps. Cleo books them in Claritia and Omniscient takes the notes.</p></div><button class="btn" data-toast="Settings: calendars, buffers and reminders"><svg class="ico sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>Settings</button></div>
-        <div class="sh"><h2>Booking links</h2><span class="num" style="font-size:12px;color:var(--ink-4)">via Claritia</span></div>
-        <div class="card"><div class="bl-grid" id="blGrid"></div><button class="bl-add" data-try="forms" data-say="Make a new booking link for "><svg class="ico sm" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Create custom</button></div>
-        <div class="sh" style="margin-top:16px"><h2 style="font-weight:500;color:var(--ink-3)">or just ask Cleo</h2></div>
-        <div class="card sugg-l" id="mtChips"></div>
-        <div class="two sec">
-          <div><div class="sh"><h2>Upcoming</h2></div><div class="card list" id="mtUp"></div></div>
-          <div><div class="sh"><h2>Past meetings</h2><span class="num" style="font-size:12px;color:var(--ink-4)">notes by Omniscient</span></div><div class="card list" id="mtPast"></div></div>
-        </div>
-      </section>
-
-      <!-- REPORTS -->
-      <section class="view" id="v-reports">
-        <div class="ph"><div><h1>Reports</h1><p>Written by Alexander every Monday, with why the numbers moved.</p></div><div class="dd" id="rDD"></div></div>
-        <div class="card kpis">
-          <div class="kpi"><small>Revenue booked</small><b>$38.2k</b><em>▲ 22%</em></div>
-          <div class="kpi"><small>Quotes won</small><b>41%</b><em>▲ from 28%</em></div>
-          <div class="kpi"><small>Resolved by AI</small><b>72%</b><em class="flat">CSAT 4.8</em></div>
-          <div class="kpi"><small>AI cost</small><b>$31</b><em class="flat">of $80 budget</em></div>
-        </div>
-        <div class="two sec" style="margin-top:16px">
-          <div class="card pad"><div class="sh" style="margin-bottom:0"><h2>New leads</h2></div><div class="chart" id="chart"></div></div>
-          <div class="card pad"><div class="sh"><h2>Why it moved</h2></div><ul class="why-l">
-            <li><span class="ar">↑</span>The cold snap pushed furnace searches up. "Furnace repair Austin" moved to #4.</li>
-            <li><span class="ar">↑</span>Missed calls now get a text in 30 seconds. 5 leads this week came from texts.</li>
-            <li><span class="ar">↑</span>The $89 tune-up email reached 1,240 customers. 31 clicked, 7 booked.</li>
-            <li><span class="ar f">→</span>Instagram reach is flat. Leo is testing short videos next week.</li>
-          </ul></div>
-        </div>
-      </section>
-
-      <!-- KNOWLEDGE -->
-      <section class="view" id="v-knowledge">
-        <div class="ph"><div><h1>Knowledge</h1><p>What your team knows. Every agent reads it before acting, and it grows when you edit drafts.</p></div></div>
-        <form class="field" id="teach" style="margin-bottom:12px"><svg class="ico sm" viewBox="0 0 24 24"><path d="M12 3v3M18.4 5.6l-2.1 2.1M21 12h-3M5.6 5.6l2.1 2.1M3 12h3"/><path d="M9 18h6M10 21h4M12 9a4 4 0 0 0-2 7.5V18h4v-1.5A4 4 0 0 0 12 9Z"/></svg><input id="teachIn" placeholder="Teach your team something new" aria-label="Teach your team"><button class="btn primary sm">Add</button></form>
-        <div class="toolbar"><div class="dd left" id="kDD"></div><span class="meta" id="kCount" style="font-size:12.5px;color:var(--ink-4)"></span></div>
-        <div class="split">
-          <div class="card list" id="kList"></div>
-          <div class="card pad pane" id="kPane"></div>
-        </div>
-      </section>
-
-      <!-- APPS -->
-      <section class="view" id="v-apps">
-        <div class="ph"><div><h1>Apps</h1><p>Your team's hands. Connect once and every agent can use them.</p></div></div>
-        <div class="sh"><h2>Reach your team</h2></div>
-        <div class="card list">
-          <div class="inbox-r"><span class="lg" style="background:var(--ink)">@</span><div class="tx"><b>Email</b><small>Forward anything, your team handles it</small><br><code>team@brightside.morningtelos.com</code></div><button class="btn sm" data-toast="Address copied">Copy</button></div>
-          <div class="inbox-r"><span class="lg" style="background:#611f69">S</span><div class="tx"><b>Slack</b><small>#brightside-team · briefings and approvals</small></div><span class="conn">Connected</span></div>
-          <div class="inbox-r"><span class="lg" style="background:#f22f46">T</span><div class="tx"><b>Text</b><small>(512) 555-0142 · text your team from anywhere</small></div><span class="conn">Active</span></div>
-        </div>
-        <div class="sec"><div class="sh"><h2>Morning Telos suite</h2></div><div class="apps" id="suite"></div></div>
-        <div class="sec"><div class="sh"><h2>Your other apps</h2><span class="num" style="font-size:12px;color:var(--ink-4)">via Composio</span></div><div class="apps" id="others"></div></div>
-      </section>
+      <section class="view narrow" id="v-memory"><div class="ph"><div><h1>Memory</h1><p>Facts your team learned about Brightside in chats. Every teammate reads them. Delete any that are wrong or out of date.</p></div></div><div class="card list" id="memList"></div></section>
     </main>
   </div>
 </div>
 
-<!-- Mobile tab bar -->
 <nav class="tabbar" aria-label="Main">
-  <a href="#home" data-v="home"><svg class="ico" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg>Home</a>
-  <a href="#approvals" data-v="approvals"><svg class="ico" viewBox="0 0 24 24"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5h13L22 12v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6Z"/></svg>Approvals<span class="count" data-count></span></a>
-  <a href="#team" data-v="team"><svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5.5 5"/></svg>Team</a>
-  <a href="#knowledge" data-v="knowledge"><svg class="ico" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2Z"/><path d="M4 19V5M8 7h6"/></svg>Knowledge</a>
-  <button data-more data-v="more"><svg class="ico" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg>More</button>
+  <a href="#home" data-v="home"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>Home</a>
+  <a href="#approvals" data-v="approvals"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M4 13h5l1 2.5h4l1-2.5h5"/></svg>Approvals<span class="count" data-count></span></a>
+  <a href="#team" data-v="team"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 15c1.9.8 3 2.6 3 5"/></svg>Team</a>
+  <a href="#knowledge" data-v="knowledge"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.500h11a2 2 0 0 1 2 2V20H7a2 2 0 0 1-2-2z"/><path d="M5 17.500a2 2 0 0 1 2-1.500h11M9 8.500h5"/></svg>Knowledge</a>
+  <button data-more data-v="more"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg>More</button>
 </nav>
 
-<!-- Drawer / sheet -->
-<div class="dw-wrap" id="dw">
-  <div class="dw-scrim" data-close></div>
-  <aside class="dw" role="dialog" aria-modal="true" aria-labelledby="dwT">
-    <span class="grab"></span>
-    <div class="dw-h"><b id="dwT">Review</b><button class="icon-btn" data-close aria-label="Close"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-    <div class="dw-b" id="dwB"></div>
-  </aside>
-</div>
-
-<!-- Command palette -->
-<div class="pal-wrap" id="pal" role="dialog" aria-modal="true" aria-label="Search">
-  <div class="pal"><div class="field"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="palIn" placeholder="Search pages, teammates and actions" aria-label="Search"><kbd>esc</kbd></div><div class="pal-l" id="palL"></div></div>
-</div>
-
+<div class="dw-wrap" id="dw"><div class="dw-scrim" data-close></div><aside class="dw" role="dialog" aria-modal="true" aria-labelledby="dwT"><span class="grab"></span><div class="dw-h"><b id="dwT">Review</b><button class="icon-btn" data-close aria-label="Close"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="dw-b" id="dwB"></div></aside></div>
+<div class="pal-wrap" id="pal" role="dialog" aria-modal="true" aria-label="Search"><div class="pal"><div class="field"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="palIn" placeholder="Search pages and teammates" aria-label="Search"><kbd>esc</kbd></div><div class="pal-l" id="palL"></div></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const A = {
-  chief:{tags:"sales,support,forms,email,social,seo,web".split(","),god:"Alexander",name:"Chief of Staff",img:"chief",job:"Runs your day. Briefs you each morning, answers your questions and hands work to the team.",tools:["Omniscient","Claritia","MagpieReply","Capybaroar","Arrowsterr","Gmail","Slack"],out:["7am briefing with your numbers","Hands tasks to the right agent","Weekly report written for you"],st:"Working",trust:1,
-    kpis:[["Briefings sent","7"],["Tasks handed off","23"],["Alerts raised","2"],["Questions answered","11"]],
-    done:["Sent 7 morning briefings to Slack","Asked Theseus for a 'furnace smells like burning' article after 3 support chats","Flagged Google Ads spend up 40% with no new leads","Wrote Monday's weekly report"],
-    rules:["Brief Alex at 7am, Slack and email","Escalate anything over $5,000 right away","Never change another agent's rules without Alex"],
-    jobd:"<p>Alexander watches every tool and every agent, so you don't have to.</p><ul><li>Morning briefing with leads, bookings, quotes and reviews</li><li>Routes your requests to the right agent</li><li>Spots problems early, like a drop in leads or a bad review</li><li>Writes the weekly report and explains why numbers moved</li></ul>"},
-  sales:{tags:"forms,support,chief".split(","),god:"Midas",name:"Sales Rep",img:"sales",job:"Replies to every lead in under a minute, books the visit and follows up every quote until it's a yes or no.",tools:["Omniscient","Claritia","Gmail","Twilio"],out:["Replies to leads in seconds","Every quote followed up","CRM always up to date"],st:"Working",trust:1,
-    kpis:[["Leads answered","14"],["Avg reply","38s"],["Visits booked","9"],["Quotes followed up","17"]],
-    done:["Replied to 14 new leads, average 38 seconds","Booked 9 site visits in Claritia","Sent 17 quote follow-ups, 3 said yes ($9,350)","Wrote meeting briefs before 6 calls"],
-    rules:["Reply to new leads within 1 minute, 7am–7pm","Max 4 follow-ups per quote","Price, discount and contract questions go to Alex","Stop all follow-ups when a person replies"],
-    jobd:"<p>Midas works every lead from first contact to signed contract.</p><ul><li>Instant reply by text and email to new leads</li><li>Asks qualifying questions and books the visit</li><li>Brief before each call, recap and tasks after</li><li>Follows up quotes on day 1, 3, 7 and 14</li><li>Drafts proposals and contracts in Omniscient for you to approve</li></ul>"},
-  support:{tags:"sales,forms,seo".split(","),god:"Irene",name:"Customer Support",img:"support",job:"Answers customers on chat, text, email and social, day or night, and hands the hard ones to your crew.",tools:["MagpieReply","Claritia","Omniscient"],out:["Answers on every channel 24/7","Reschedules visits on its own","Escalates the hard ones"],st:"Working",trust:2,
-    kpis:[["Conversations","58"],["Resolved by AI","72%"],["CSAT","4.8"],["Escalated","6"]],
-    done:["Answered 58 conversations across chat, text and Instagram","Rescheduled 4 visits in Claritia","Escalated 6 tickets (2 refunds, 1 gas smell)","Turned 3 repeat questions into help articles"],
-    rules:["Gas smell or no heat with kids or elderly: call on-call tech now","Refunds always go to a person","Answer only from Knowledge and the price sheet"],
-    jobd:"<p>Irene runs your inbox in MagpieReply across every channel.</p><ul><li>Live answers from your docs and policies</li><li>Looks up bookings and reschedules visits</li><li>Escalates refunds, angry customers and emergencies</li><li>Asks happy customers for a Google review</li></ul>"},
-  forms:{tags:"sales,support".split(","),god:"Cleo",name:"Forms + Scheduling",img:"forms",job:"Builds your forms and booking pages, routes every lead and keeps your calendar full with reminders.",tools:["Claritia","Google Calendar"],out:["Forms built from one sentence","Reminders by text and email","No-shows followed up"],st:"Working",trust:2,
-    kpis:[["Form submissions","22"],["Bookings","9"],["No-show rate","4%"],["Forms live","5"]],
-    done:["Built 'Furnace tune-up' form and booking page","Sent 26 reminders by text and email","Followed up 1 no-show, rebooked for Friday","Sent 22 submissions to Midas"],
-    rules:["Reminder 1 day before and 2 hours before","Offer 3 time slots, never more","Copy every submission to Morning Telos and Omniscient"],
-    jobd:"<p>Cleo runs your lead capture in Claritia.</p><ul><li>Builds forms and booking pages from a plain request</li><li>Routes each lead to the right person</li><li>Sends reminders and handles reschedules</li><li>Follows up with no-shows and people who didn't book</li></ul>"},
-  email:{tags:"seo,social,sales".split(","),god:"Cyrus",name:"Email Marketing",img:"email",job:"Plans and writes your campaigns, welcome emails and win-backs, and sends them through Claritia.",tools:["Claritia","Arrowsterr","Omniscient"],out:["Monthly newsletter written for you","Win-back emails to old customers","Results explained"],st:"Waiting",trust:0,
-    kpis:[["Emails sent","1,240"],["Open rate","46%"],["Clicks","31"],["Bookings","7"]],
-    done:["Sent '$89 furnace tune-up' to 1,240 past customers","Welcomed 9 new subscribers","Built 'No visit in 12 months' segment (312 people)","Drafted the December newsletter"],
-    rules:["Max 1 marketing email per person per week","Skip anyone in an open deal or open ticket","Every campaign needs Alex's approval"],
-    jobd:"<p>Cyrus runs your campaigns in Claritia.</p><ul><li>Plans the email calendar</li><li>Writes newsletters, promos and win-backs</li><li>Builds segments from your customer list</li><li>Reports opens, clicks and bookings</li></ul>"},
-  social:{tags:"seo,sales,email".split(","),god:"Leo",name:"Social Media",img:"social",job:"Keeps Facebook, Instagram and Google posts full and on brand, and answers comments.",tools:["Capybaroar","Arrowsterr"],out:["A full calendar every week","Posts in your voice","Comments answered"],st:"Waiting",trust:0,
-    kpis:[["Posts published","9"],["Reach","6,420"],["Comments answered","14"],["DMs to Midas","2"]],
-    done:["Published 9 posts on Facebook, Instagram and Google","Answered 14 comments","Sent 2 DMs asking for quotes to Midas","Drafted next week's 5 posts"],
-    rules:["Post Mon, Wed, Fri at 9am","Never post customer homes without permission","Batch approval every Monday"],
-    jobd:"<p>Leo runs your channels in Capybaroar.</p><ul><li>Plans and writes a week of posts</li><li>Makes images in your style</li><li>Answers simple comments, drafts the rest</li><li>Sends buyers in your DMs to Midas</li></ul>"},
-  seo:{tags:"email,social,web".split(","),god:"Theseus",name:"SEO Specialist",img:"seo",job:"Gets you found on Google and in ChatGPT answers with articles and pages people search for.",tools:["Arrowsterr","WordPress"],out:["Weekly rankings brief","New articles every month","Shows up in AI answers"],st:"Working",trust:1,
-    kpis:[["Keywords top 10","18"],["New articles","3"],["AI mentions","+4"],["Site visits","1,930"]],
-    done:["Published 'How much does a new AC cost in Austin?'","Moved 'furnace repair Austin' from #9 to #4","Refreshed 2 old service pages","Planned 4 December articles"],
-    rules:["Publish Tuesdays","Only use prices from the price sheet","Article plan needs Alex's approval each month"],
-    jobd:"<p>Theseus runs your search presence with Arrowsterr.</p><ul><li>Finds what customers search for</li><li>Writes and publishes articles and pages</li><li>Tracks Google rankings and AI mentions</li><li>Hands new articles to Cyrus and Leo</li></ul>"},
-  web:{tags:"seo,forms".split(","),god:"Archon",name:"Website Builder",img:"web",job:"Builds and updates your website, with forms, booking and SEO built in.",tools:["WordPress","Arrowsterr","Claritia"],out:["New pages from a text","Forms on every page","Fast, mobile-friendly"],st:"Idle",trust:0,
-    kpis:[["Pages live","14"],["Pages this month","2"],["Speed score","96"],["Form views","880"]],
-    done:["Built the Round Rock service page","Added the tune-up booking form to 6 pages","Drafted the Austin AC install page"],
-    rules:["Every page has a booking form","Use real job photos when we have them","Preview link before anything goes live"],
-    jobd:"<p>Archon works on your WordPress site.</p><ul><li>Builds new pages from a text message</li><li>Writes the copy and adds images</li><li>Adds Claritia forms and booking</li><li>Hands new pages to Theseus for tracking</li></ul>"}
+/* The demo mirrors the live app: teammates and jobs come from web/src/lib/team.ts, use cases from web/src/lib/useCases.ts. */
+const LOGO={"gmail":["#EA4335","M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"],"googlecalendar":["#4285F4","M18.316 5.684H24v12.632h-5.684V5.684zM5.684 24h12.632v-5.684H5.684V24zM18.316 5.684V0H1.895A1.894 1.894 0 0 0 0 1.895v16.421h5.684V5.684h12.632zm-7.207 6.25v-.065c.272-.144.5-.349.687-.617s.279-.595.279-.982c0-.379-.099-.72-.3-1.025a2.05 2.05 0 0 0-.832-.714 2.703 2.703 0 0 0-1.197-.257c-.6 0-1.094.156-1.481.467-.386.311-.65.671-.793 1.078l1.085.452c.086-.249.224-.461.413-.633.189-.172.445-.257.767-.257.33 0 .602.088.816.264a.86.86 0 0 1 .322.703c0 .33-.12.589-.36.778-.24.19-.535.284-.886.284h-.567v1.085h.633c.407 0 .748.109 1.02.327.272.218.407.499.407.843 0 .336-.129.614-.387.832s-.565.327-.924.327c-.351 0-.651-.103-.897-.311-.248-.208-.422-.502-.521-.881l-1.096.452c.178.616.505 1.082.977 1.401.472.319.984.478 1.538.477a2.84 2.84 0 0 0 1.293-.291c.382-.193.684-.458.902-.794.218-.336.327-.72.327-1.149 0-.429-.115-.797-.344-1.105a2.067 2.067 0 0 0-.881-.689zm2.093-1.931l.602.913L15 10.045v5.744h1.187V8.446h-.827l-2.158 1.557zM22.105 0h-3.289v5.184H24V1.895A1.894 1.894 0 0 0 22.105 0zm-3.289 23.5l4.684-4.684h-4.684V23.5zM0 22.105C0 23.152.848 24 1.895 24h3.289v-5.184H0v3.289z"],"calendly":["#006BFF","M19.655 14.262c.281 0 .557.023.828.064 0 .005-.005.01-.005.014-.105.267-.234.534-.381.786l-1.219 2.106c-1.112 1.936-3.177 3.127-5.411 3.127h-2.432c-2.23 0-4.294-1.191-5.412-3.127l-1.218-2.106a6.251 6.251 0 0 1 0-6.252l1.218-2.106C6.736 4.832 8.8 3.641 11.035 3.641h2.432c2.23 0 4.294 1.191 5.411 3.127l1.219 2.106c.147.252.271.519.381.786 0 .004.005.009.005.014-.267.041-.543.064-.828.064-1.816 0-2.501-.607-3.291-1.306-.764-.676-1.711-1.517-3.44-1.517h-1.029c-1.251 0-2.387.455-3.2 1.278-.796.805-1.233 1.904-1.233 3.099v1.411c0 1.196.437 2.295 1.233 3.099.813.823 1.949 1.278 3.2 1.278h1.034c1.729 0 2.676-.841 3.439-1.517.791-.703 1.471-1.306 3.287-1.301Zm.005-3.237c.399 0 .794-.036 1.179-.11-.002-.004-.002-.01-.002-.014-.073-.414-.193-.823-.349-1.218.731-.12 1.407-.396 1.986-.819 0-.004-.005-.013-.005-.018-.331-1.085-.832-2.101-1.489-3.03-.649-.915-1.435-1.719-2.331-2.395-1.867-1.398-4.088-2.138-6.428-2.138-1.448 0-2.855.28-4.175.841-1.273.543-2.423 1.315-3.407 2.299S2.878 6.552 2.341 7.83c-.557 1.324-.842 2.726-.842 4.175 0 1.448.281 2.855.842 4.174.542 1.274 1.314 2.423 2.298 3.407s2.129 1.761 3.407 2.299c1.324.556 2.727.841 4.175.841 2.34 0 4.561-.74 6.428-2.137a10.815 10.815 0 0 0 2.331-2.396c.652-.929 1.158-1.949 1.489-3.03 0-.004.005-.014.005-.018-.579-.423-1.255-.699-1.986-.819.161-.395.276-.804.349-1.218.005-.009.005-.014.005-.023.869.166 1.692.506 2.404 1.035.685.505.552 1.075.446 1.416C22.184 20.437 17.619 24 12.221 24c-6.625 0-12-5.375-12-12s5.37-12 12-12c5.398 0 9.963 3.563 11.471 8.464.106.341.239.915-.446 1.421-.717.529-1.535.873-2.404 1.034.128.716.128 1.45 0 2.166-.387-.074-.782-.11-1.182-.11-4.184 0-3.968 2.823-6.736 2.823h-1.029c-1.899 0-3.15-1.357-3.15-3.095v-1.411c0-1.738 1.251-3.094 3.15-3.094h1.034c2.768 0 2.552 2.823 6.731 2.827Z"],"googlemeet":["#00897B","M5.53 2.13 0 7.75h5.53zm.398 0v5.62h7.608v3.65l5.47-4.45c-.014-1.22.031-2.25-.025-3.46-.148-1.09-1.287-1.47-2.236-1.36zM23.1 4.32c-.802.295-1.358.995-2.047 1.49-2.506 2.05-4.982 4.12-7.468 6.19 3.025 2.59 6.04 5.18 9.065 7.76 1.218.671 1.428-.814 1.328-1.64v-13a.828.828 0 0 0-.877-.825zM.038 8.15v7.7h5.53v-7.7zm13.577 8.1H6.008v5.62c3.864-.006 7.737.011 11.58-.009 1.02-.07 1.618-1.12 1.468-2.07v-2.51l-5.47-4.68v3.65zm-13.577 0c.02 1.44-.041 2.88.033 4.31.162.948 1.158 1.43 2.047 1.31h3.464v-5.62z"],"zoom":["#0B5CFF","M5.033 14.649H.743a.74.74 0 0 1-.686-.458.74.74 0 0 1 .16-.808L3.19 10.41H1.06A1.06 1.06 0 0 1 0 9.35h3.957c.301 0 .57.18.686.458a.74.74 0 0 1-.161.808L1.51 13.59h2.464c.585 0 1.06.475 1.06 1.06zM24 11.338c0-1.14-.927-2.066-2.066-2.066-.61 0-1.158.265-1.537.686a2.061 2.061 0 0 0-1.536-.686c-1.14 0-2.066.926-2.066 2.066v3.311a1.06 1.06 0 0 0 1.06-1.06v-2.251a1.004 1.004 0 0 1 2.013 0v2.251c0 .586.474 1.06 1.06 1.06v-3.311a1.004 1.004 0 0 1 2.012 0v2.251c0 .586.475 1.06 1.06 1.06zM16.265 12a2.728 2.728 0 1 1-5.457 0 2.728 2.728 0 0 1 5.457 0zm-1.06 0a1.669 1.669 0 1 0-3.338 0 1.669 1.669 0 0 0 3.338 0zm-4.82 0a2.728 2.728 0 1 1-5.458 0 2.728 2.728 0 0 1 5.457 0zm-1.06 0a1.669 1.669 0 1 0-3.338 0 1.669 1.669 0 0 0 3.338 0z"],"hubspot":["#FF7A59","M18.164 7.93V5.084a2.198 2.198 0 001.267-1.978v-.067A2.2 2.2 0 0017.238.845h-.067a2.2 2.2 0 00-2.193 2.193v.067a2.196 2.196 0 001.252 1.973l.013.006v2.852a6.22 6.22 0 00-2.969 1.31l.012-.01-7.828-6.095A2.497 2.497 0 104.3 4.656l-.012.006 7.697 5.991a6.176 6.176 0 00-1.038 3.446c0 1.343.425 2.588 1.147 3.607l-.013-.02-2.342 2.343a1.968 1.968 0 00-.58-.095h-.002a2.033 2.033 0 102.033 2.033 1.978 1.978 0 00-.1-.595l.005.014 2.317-2.317a6.247 6.247 0 104.782-11.134l-.036-.005zm-.964 9.378a3.206 3.206 0 113.215-3.207v.002a3.206 3.206 0 01-3.207 3.207z"],"salesforce":["#00A1E0","M10.006 5.415a4.195 4.195 0 013.045-1.306c1.56 0 2.954.9 3.69 2.205.63-.3 1.35-.45 2.1-.45 2.85 0 5.159 2.34 5.159 5.22s-2.31 5.22-5.176 5.22c-.345 0-.69-.044-1.02-.104a3.75 3.75 0 01-3.3 1.95c-.6 0-1.155-.15-1.65-.375A4.314 4.314 0 018.88 20.4a4.302 4.302 0 01-4.05-2.82c-.27.062-.54.076-.825.076-2.204 0-4.005-1.8-4.005-4.05 0-1.5.811-2.805 2.01-3.51-.255-.57-.39-1.2-.39-1.846 0-2.58 2.1-4.65 4.65-4.65 1.53 0 2.85.705 3.72 1.8"],"slack":["#4A154B","M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"],"zendesk":["#03363D","M12.914 2.904V16.29L24 2.905H12.914zM0 2.906C0 5.966 2.483 8.45 5.543 8.45s5.542-2.484 5.543-5.544H0zm11.086 4.807L0 21.096h11.086V7.713zm7.37 7.84c-3.063 0-5.542 2.48-5.542 5.543H24c0-3.06-2.48-5.543-5.543-5.543z"],"helpscout":["#1292EE","m3.497 14.044 7.022-7.021a4.946 4.946 0 0 0 1.474-3.526A4.99 4.99 0 0 0 10.563 0L3.54 7.024a4.945 4.945 0 0 0-1.473 3.525c0 1.373.55 2.6 1.43 3.496zm17.007-4.103-7.023 7.022a4.946 4.946 0 0 0-1.473 3.525c0 1.36.55 2.601 1.43 3.497l7.022-7.022a4.943 4.943 0 0 0 1.474-3.526c0-1.373-.55-2.6-1.43-3.496zm-.044-2.904a4.944 4.944 0 0 0 1.474-3.525c0-1.36-.55-2.6-1.43-3.497L3.54 16.965A4.986 4.986 0 0 0 3.497 24Z"],"notion":["#000000","M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.139c-.093-.514.28-.887.747-.933zM1.936 1.035l13.31-.98c1.634-.14 2.055-.047 3.082.7l4.249 2.986c.7.513.934.653.934 1.213v16.378c0 1.026-.373 1.634-1.68 1.726l-15.458.934c-.98.047-1.448-.093-1.962-.747l-3.129-4.06c-.56-.747-.793-1.306-.793-1.96V2.667c0-.839.374-1.54 1.447-1.632z"],"googledrive":["#4285F4","M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z"],"googlesheets":["#34A853","M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"],"asana":["#F06A6A","M18.78 12.653c-2.882 0-5.22 2.336-5.22 5.22s2.338 5.22 5.22 5.22 5.22-2.34 5.22-5.22-2.336-5.22-5.22-5.22zm-13.56 0c-2.88 0-5.22 2.337-5.22 5.22s2.338 5.22 5.22 5.22 5.22-2.338 5.22-5.22-2.336-5.22-5.22-5.22zm12-6.525c0 2.883-2.337 5.22-5.22 5.22-2.882 0-5.22-2.337-5.22-5.22 0-2.88 2.338-5.22 5.22-5.22 2.883 0 5.22 2.34 5.22 5.22z"],"trello":["#0052CC","M21.147 0H2.853A2.86 2.86 0 000 2.853v18.294A2.86 2.86 0 002.853 24h18.294A2.86 2.86 0 0024 21.147V2.853A2.86 2.86 0 0021.147 0zM10.34 17.287a.953.953 0 01-.953.953h-4a.954.954 0 01-.954-.953V5.38a.953.953 0 01.954-.953h4a.954.954 0 01.953.953zm9.233-5.467a.944.944 0 01-.953.947h-4a.947.947 0 01-.953-.947V5.38a.953.953 0 01.953-.953h4a.954.954 0 01.953.953z"],"linear":["#5E6AD2","M2.886 4.18A11.982 11.982 0 0 1 11.99 0C18.624 0 24 5.376 24 12.009c0 3.64-1.62 6.903-4.18 9.105L2.887 4.18ZM1.817 5.626l16.556 16.556c-.524.33-1.075.62-1.65.866L.951 7.277c.247-.575.537-1.126.866-1.65ZM.322 9.163l14.515 14.515c-.71.172-1.443.282-2.195.322L0 11.358a12 12 0 0 1 .322-2.195Zm-.17 4.862 9.823 9.824a12.02 12.02 0 0 1-9.824-9.824Z"],"quickbooks":["#2CA01C","M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm.642 4.1335c.9554 0 1.7296.776 1.7296 1.7332v9.0667h1.6c1.614 0 2.9275-1.3156 2.9275-2.933 0-1.6173-1.3136-2.9333-2.9276-2.9333h-.6654V7.3334h.6654c2.5722 0 4.6577 2.0897 4.6577 4.667 0 2.5774-2.0855 4.6666-4.6577 4.6666H12.642zM7.9837 7.333h3.3291v12.533c-.9555 0-1.73-.7759-1.73-1.7332V9.0662H7.9837c-1.6146 0-2.9277 1.316-2.9277 2.9334 0 1.6175 1.3131 2.9333 2.9277 2.9333h.6654v1.7332h-.6654c-2.5725 0-4.6577-2.0892-4.6577-4.6665 0-2.5771 2.0852-4.6666 4.6577-4.6666Z"],"meta":["#0467DF","M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"],"googleads":["#4285F4","M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"],"facebook":["#0866FF","M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"],"instagram":["#FF0069","M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"],"linkedin":["#0A66C2","M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"],"googlechrome":["#4285F4","M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-5.344 9.257c.206.01.413.016.621.016 6.627 0 12-5.373 12-12 0-1.54-.29-3.011-.818-4.364zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728Z"],"claude":["#D97757","m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"]};
+const APPS={gmail:["Gmail","Read and answer your email.",["sales","support","email","forms"]],googlecalendar:["Google Calendar","See when you're free and add meetings.",["forms","sales"]],hubspot:["HubSpot","Look up contacts and deals, and keep them up to date.",["sales"]],quickbooks:["QuickBooks","Read invoices, and make quotes and invoices.",["sales"]],googlemeet:["Google Meet","Turn call transcripts into notes and to-dos.",["forms"]],slack:["Slack","Read your channels and post updates.",["support"]],googledrive:["Google Drive","Find and read your files, and add documents.",["support"]],googlesheets:["Google Sheets","Read your sheets, and add rows.",["sales"]],notion:["Notion","Read your notes and docs, and add pages.",["support"]],outlook:["Outlook","Read and answer your email.",["sales","support","email","forms"]],calendly:["Calendly","See your bookings and share your links.",["forms","sales"]],zoom:["Zoom","Turn recorded calls into notes and to-dos.",["forms"]],pipedrive:["Pipedrive","Look up contacts and deals, and keep them up to date.",["sales"]],salesforce:["Salesforce","Look up leads and opportunities.",["sales"]],zendesk:["Zendesk","Read your tickets and answer them.",["support"]],helpscout:["Help Scout","Read your conversations and answer them.",["support"]],asana:["Asana","See your projects and tasks, and add new ones.",["forms"]],trello:["Trello","See your boards and cards, and add new ones.",["forms"]],linear:["Linear","See your issues, and add new ones.",["forms"]],meta:["Meta Ads","Read how your ads are doing, and pause or change them.",["social"]],googleads:["Google Ads","Read how your ads are doing, and pause or change them.",["social"]]};
+const CONNECTED=new Set(["gmail","googlecalendar","hubspot","quickbooks","googlemeet","googlesheets"]);
+const POPULAR=["slack","googledrive","notion","calendly","zoom"];
+const logo=(k,cls="")=>LOGO[k]?`<span class="lgo ${cls}" title="${(APPS[k]||[k])[0]}"><svg viewBox="0 0 24 24" fill="${LOGO[k][0]}" aria-hidden="true"><path d="${LOGO[k][1]}"/></svg></span>`:`<span class="lgo ${cls}" style="background:${k==="outlook"?"#0f6cbd":"#1a1a1a"}" title="${(APPS[k]||[k])[0]}">${(APPS[k]||[k])[0][0]}</span>`;
+const logos=l=>`<span class="logos">${l.map(k=>logo(k)).join("")}</span>`;
+
+const A={
+chief:{god:"Alexander",name:"Chief of Staff",img:"chief",job:"Runs your day. Answers questions about the business using every connected app, and hands work to the right teammate.",apps:["gmail","googlecalendar","hubspot","quickbooks"],out:["Answers with real numbers","Hands tasks to the right teammate","Plans your week with you"],work:"Goals",rules:["Start the morning brief with today's visits","Tell me right away about any refund request"]},
+sales:{god:"Midas",name:"Sales Rep",img:"sales",job:"Finds new leads, replies to people who reach out, books the call and follows up every quote from your email, calendar and CRM.",apps:["gmail","googlecalendar","hubspot","quickbooks"],out:["New leads found for you","Fast replies and every quote followed up","Your CRM kept up to date"],work:"Leads",rules:["Use prices from the price sheet only","Offer two times, never more"]},
+support:{god:"Irene",name:"Customer Support",img:"support",job:"Answers customers from your knowledge in Gmail, Outlook, Zendesk or Help Scout, and hands refunds, legal questions and upset customers to you.",apps:["gmail","slack","googledrive"],out:["Replies written from your knowledge","Hard cases handed to you","Repeat questions turned into an FAQ"],work:"Inbox",rules:["Answer from the maintenance plan and the price sheet","Offer to book a visit when it helps"]},
+forms:{god:"Cleo",name:"Forms + Scheduling",img:"forms",job:"Finds open times in your calendar, books meetings and sends invites and reminders. Drafts the follow-up email after each call and follows up on form replies.",apps:["googlecalendar","gmail","googlemeet"],out:["Open times found for you","Invites and reminders sent","Your week and your tasks in one view"],work:"Calendar",rules:["Book visits between 8 AM and 5 PM","Leave 30 minutes between visits"]},
+email:{god:"Cyrus",name:"Email Marketing",img:"email",job:"Writes email campaigns and follow-ups in your voice and sends them from your Gmail or Outlook.",apps:["gmail"],out:["Campaigns written in your voice","Welcome and win-back emails","Sent from your own inbox"],work:"Campaigns",rules:["Keep emails under 100 words","One offer in each email"]},
+social:{god:"Leo",name:"Social Media",img:"social",job:"Plans, writes and schedules your social posts, and reports what works.",apps:["facebook","instagram"],out:["A full calendar every week","Posts in your voice","Results explained"],work:"Posts",rules:["Post Monday, Wednesday and Friday","Never show a customer's home without permission"]},
+seo:{god:"Theseus",name:"SEO Specialist",img:"seo",job:"Gets you found on Google and in AI answers: keywords, content plan, rankings and AI visibility.",apps:[],out:["AI visibility tracked","Content plan built for you","Knows what to write next"],work:"Visibility",rules:["Focus on Austin, Round Rock and Cedar Park"]},
+web:{god:"Archon",name:"Connector",img:"web",job:"Connects your apps so work happens on its own. Tell him what you want, like a new form lead added to your CRM with an email to you. He builds it and tests it.",apps:["gmail","hubspot","googlesheets"],out:["Your apps linked so work runs on its own","Each automation tested before it goes live","Failed runs explained in plain words"],work:"Automations",rules:["Email me if an automation fails"]}
 };
 const ORDER=["chief","sales","support","forms","email","social","seo","web"];
-const IMG=k=>"/img/agents/"+A[k].img+"-f.webp", FULL=k=>"/img/agents/"+A[k].img+".webp";
-const TOOLC={Omniscient:"#5b8def",Claritia:"#d97757",MagpieReply:"#3f8f5e",Capybaroar:"#c084a7",Arrowsterr:"#d9a441",Gmail:"#ea4335",Slack:"#611f69",Twilio:"#f22f46",WordPress:"#21759b","Google Calendar":"#4285f4"};
+ORDER.forEach(k=>{A[k].on=true;A[k].auto=false});
+const IMG=k=>"/img/agents/"+A[k].img+"-f.webp",FULL=k=>"/img/agents/"+A[k].img+".webp";
+const PPL={"Dana Reyes":6,"Marcus Hill":2,"Mark Chen":3,"Grace Okafor":4,"Raj Patel":5,"Jen Ortiz":1};
+const pic=n=>`<img class="ph-av" src="/img/av${PPL[n]}.webp" alt="" width="34" height="34">`;
 
-let APPR=[
-  {id:1,a:"sales",title:"Follow up Dana Lee's $4,800 AC install",short:"Mentions financing terms",meta:"Quote follow-up · day 3 of 4",tag:["Price","amber"],draft:"Hi Dana, it's the Brightside crew. Just checking in on your AC install quote. You asked about financing, so good news: we offer 12 months at 0% through Synchrony. Want me to hold Thursday or Friday for the install?",why:"Needs you because it mentions financing terms.",ok:"Sent to Dana by text and email",t:"8:02 AM"},
-  {id:2,a:"social",title:"Next week's 5 posts",short:"Weekly batch for Facebook, Instagram, Google",meta:"Capybaroar · Mon to Fri, 9am",tag:["Batch","clay"],posts:true,why:"Weekly batch. Approve once and all 5 get scheduled.",ok:"5 posts scheduled in Capybaroar",t:"8:00 AM"},
-  {id:3,a:"email",title:"December newsletter to 1,240 customers",short:"New campaign · sends Tue 9am",meta:"Claritia campaign · sends Tue 9am",tag:["Campaign","clay"],draft:"Subject: Your furnace's favorite month\n\nHi {first name}, cold nights are here. Book a $89 tune-up before Dec 31 and we'll check your carbon monoxide levels for free. Takes 45 minutes. Pick a time →",why:"Every new campaign needs your OK.",ok:"Campaign scheduled in Claritia for Tue 9am",t:"Yesterday"},
-  {id:4,a:"seo",title:"December article plan",short:"4 articles for this month",meta:"Arrowsterr content plan",tag:["Plan","green"],draft:"1. Furnace smells like burning: when to worry (3 support chats asked this)\n2. Heat pump vs furnace in Austin\n3. How long does an AC last in Texas?\n4. Carbon monoxide detector placement guide",why:"The monthly plan needs your OK.",ok:"Plan approved. Theseus starts writing Tuesday",t:"Yesterday"}
+/* What waits for a yes. `go` is what changes in the rest of the demo once it's approved. */
+const APPR=[
+{id:1,a:"sales",title:"Email Grace Okafor about her quote",app:"gmail",meta:"To Grace Okafor",draft:"Hi Grace, I'm following up on the duct cleaning quote I sent on Friday. It's $349 for the whole house and takes about three hours. Would Tuesday or Thursday next week suit you?",ok:"Email sent to Grace Okafor",go:()=>lead("Grace Okafor","Waiting for a reply","Contacted today")},
+{id:2,a:"support",title:"Reply to Marcus Hill",app:"gmail",meta:"Is my spring tune-up covered?",draft:"Hi Marcus, yes, it's covered. Your plan includes two tune-ups a year, one in spring and one in fall, so there's nothing to pay for the visit. Would you like us to find a time?",ok:"Email sent to Marcus Hill",go:()=>{INBOX.find(x=>x.n==="Marcus Hill").s="Sent"}},
+{id:3,a:"forms",title:"Invite Raj Patel to an install walkthrough",app:"googlecalendar",meta:"Wed 10:00 AM, 45 minutes",draft:"Install walkthrough with Brightside\n\nWednesday at 10:00 AM, Central Time. We'll measure the space for your new heat pump and answer your questions.",ok:"Invite sent to Raj Patel",go:()=>{CAL.find(x=>x.t.includes("Raj")).c="ok"}},
+{id:4,a:"social",title:"Schedule a Facebook post for Monday",app:"facebook",meta:"Mon 9:00 AM",post:0,draft:"First cold night of the year on the way. Turn your heat on today for ten minutes, so you find any problem before you need it.",ok:"Post scheduled for Monday at 9:00 AM",go:()=>{POSTS[0].s="ok"}}
 ];
-const FEED=[
-  ["social","<b>Leo</b> tagged <span class=\"mention\">@Midas</span>: 2 Instagram DMs asking for quotes","now"],
-  ["sales","<b>Midas</b> replied to Marcus Hill in 22s and booked Thu 10am","1m"],
-  ["support","<b>Irene</b> moved Priya Shah's tune-up to Friday","2m"],
-  ["forms","<b>Cleo</b> sent 6 visit reminders by text","14m"],
-  ["seo","<b>Theseus</b>: 'furnace repair Austin' is now #4 on Google","1h"]
-];
-const LIVE=[
-  ["seo","<b>Theseus</b> tagged <span class=\"mention\">@Cyrus</span>: the AC cost article is live, add it to the newsletter"],
-  ["support","<b>Irene</b> tagged <span class=\"mention\">@Midas</span>: a chat visitor wants a heat pump quote"],
-  ["sales","<b>Midas</b> moved Jen Ortiz to Won ($6,200)"],
-  ["forms","<b>Cleo</b> got a new tune-up booking from the website"],
-  ["chief","<b>Alexander</b> asked Leo to post the new 5-star review"],
-  ["email","<b>Cyrus</b>: 7 bookings from the $89 tune-up email so far"]
-];
-const CHIPS=["@Theseus @Cyrus turn the AC cost article into a newsletter","@Midas follow up with Dana","How many leads this week?"];
-const RECENT=[["Follow up Dana's $4,800 quote","#approvals",1],["Next week's posts","#approvals",2],["December article plan","#agent/seo"],["Cedar Park service page","#agent/web"]];
+const DONE=[{a:"sales",title:"Email Dana Reyes two open times",when:"Yesterday",ok:"Email sent to Dana Reyes"},{a:"email",title:"Send the welcome email to 9 new customers",when:"Yesterday",ok:"Sent from your Gmail"},{a:"web",title:"Turn on \"Won deal to QuickBooks\"",when:"Mon",ok:"Automation is on"}];
 
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const LEADS=[
+{n:"Dana Reyes",w:"AC not cooling",v:"$4,800",x:"Visit booked, Tue 10:00 AM",l:"Contacted yesterday",why:"Homeowner in Round Rock. Her unit runs all day and the house stays warm.",src:"Website form"},
+{n:"Grace Okafor",w:"Duct cleaning",v:"$349",x:"Follow up on the quote",l:"Contacted Friday",wait:1,why:"Asked for a quote on Friday and hasn't replied yet.",src:"Email"},
+{n:"Raj Patel",w:"Heat pump install",v:"$6,200",x:"Install walkthrough, Wed",l:"Contacted Monday",why:"Said yes to the quote. Wants the work done this month.",src:"Referral from Mark Chen"},
+{n:"Jen Ortiz",w:"Maintenance plan",v:"$240",x:"Send plan details",l:"No contact yet",why:"Had a repair last week and asked how to prevent the next one.",src:"Email"}
+];
+function lead(n,x,l){const d=LEADS.find(y=>y.n===n);if(d){d.x=x;d.l=l;d.wait=0}}
+const INBOX=[
+{n:"Marcus Hill",q:"Is my spring tune-up covered by the plan?",s:"Waiting",ap:2},
+{n:"Jen Ortiz",q:"Asking for a refund on last week's repair",s:"You"},
+{n:"Mark Chen",q:"Can you send a copy of my invoice?",s:"Sent"},
+{n:"Raj Patel",q:"Do you service heat pumps in Cedar Park?",s:"Sent"}
+];
+const CAL=[{d:0,t:"9:00 Mark Chen, tune-up",c:"ok"},{d:1,t:"8:00 Marcus Hill, tune-up",c:"ok"},{d:1,t:"10:00 Dana Reyes, AC visit",c:"ok"},{d:2,t:"10:00 Raj Patel, walkthrough",c:"wait",ap:3},{d:3,t:"1:00 Supplier call",c:""},{d:4,t:"11:00 Grace Okafor, hold",c:""}];
+const POSTS=[{d:0,n:"facebook",w:"Mon 9:00 AM",h:"Test your heat before the first cold night",s:"wait",ap:4,x:APPR[3].draft},{d:2,n:"instagram",w:"Wed 12:00 PM",h:"When did you last change your filter?",s:"ok",x:"Your filter should be changed every one to three months. If it looks gray, it's ready to go."},{d:4,n:"facebook",w:"Fri 4:00 PM",h:"$89 furnace tune-up this month",s:"ok",x:"Our $89 furnace tune-up runs through the end of the month. Send us a message to pick a day."}];
+const CAMP=[{t:"Is your furnace ready for winter?",s:"Draft",m:"312 customers with no visit in 12 months"},{t:"Your fall maintenance checklist",s:"Sent",m:"Went to 540 customers"},{t:"Welcome to Brightside",s:"Sent",m:"Went to 9 new customers"}];
+const TOPICS=[["AC repair cost in Cedar Park","Customers ask this before they call","Planned"],["Emergency AC repair in Round Rock","You have no page for this town","Planned"],["Heat pump or furnace?","A competitor is named here","Writing"],["How often to service a furnace","You rank on page two","Published"]];
+const FLOWS=[{t:"New web lead to HubSpot",c:["form","hubspot","gmail"],st:["Someone fills in the website form","Add them to HubSpot as a new lead","Email you their details"],l:"Last run worked, 20m ago",on:true},{t:"Won deal to QuickBooks",c:["hubspot","quickbooks"],st:["A HubSpot deal is won","Make a draft invoice in QuickBooks"],l:"Last run worked, yesterday",on:true},{t:"New customer to the mailing list sheet",c:["quickbooks","googlesheets"],st:["An invoice is paid in QuickBooks","Add the customer to your Google Sheet"],l:"Tested, not turned on yet",on:false}];
+const RT=[["chief","Morning brief","Every day at 7:00 AM","List today's visits, new leads and anything that needs a decision.",1,"last ran today"],["sales","Follow up on open quotes","Weekdays at 10:00 AM","Find quotes with no reply after three days and write a follow-up for each.",1,"last ran today"],["social","Plan next week's posts","Mon at 8:00 AM","Write three posts for next week in our voice.",1,"last ran Mon"],["seo","Check our AI visibility","Mon at 9:00 AM","Compare us with local competitors and say what to write next.",1,"last ran Mon"],["email","Ask for reviews","Fri at 3:00 PM","Write a short review request to customers we visited this week.",0,"paused"]];
+const MT=[
+{n:"Install consult with Raj Patel",w:"Yesterday",m:"35 min, Google Meet",on:"Raj Patel, Alex Rivera",sum:"Raj wants a heat pump installed this month. He agreed to the $6,200 quote and asked about noise at night. You agreed to a walkthrough before ordering the unit.",todo:[["Cleo","Set up the walkthrough"],["Alex","Send the noise rating for the unit"],["Raj","Share photos of the utility room"]],mail:"Hi Raj, thanks for your time today. We agreed to do a walkthrough before we order the unit, and I'll send you its noise rating. When you get a chance, please send a few photos of the utility room."},
+{n:"Maintenance plan call with Mark Chen",w:"Mon",m:"18 min, Google Meet",on:"Mark Chen, Alex Rivera",sum:"Mark is happy with the plan and wants to add his second home in Round Rock.",todo:[["Midas","Send a price for the second home"],["Alex","Check the unit's age"]],mail:"Hi Mark, good to talk today. I'll send you a price to add the Round Rock home to your plan this week."}
+];
+const KD=[
+{t:"About Brightside",m:"Made from your website",by:"",b:"Heating and cooling for homes in Austin, Round Rock and Cedar Park. Family owned since 2009.\nOpen Monday to Saturday, 7 AM to 7 PM."},
+{t:"Services and prices",m:"PDF, updated last week",by:"",b:"Diagnostic visit: $89\nFurnace tune-up: $89 this month, then $129\nDuct cleaning: from $349\nInstalls: quote after a free visit"},
+{t:"Maintenance plan",m:"Added by Alex",by:"support",b:"$240 a year for each home.\nTwo tune-ups a year, one in spring and one in fall.\n10% off repairs."},
+{t:"Brand voice",m:"Added by Alex",by:"",b:"Friendly, plain and local. Short sentences. Use first names.\nExplain the reason before the price."},
+{t:"Quote follow-ups",m:"Added by Alex",by:"sales",b:"Follow up after three days, then after a week.\nOffer two times for a visit.\nNever offer a discount without asking me."}
+];
+const MEM=[["For everyone","Alex prefers short emails, under 100 words.","2d"],["For Midas","Ask homeowners how old the unit is before you offer a time.","3d"],["For Cleo","No visits after 3 PM on Fridays.","5d"],["For Leo","Use photos of our own crew when we have them.","Dec 9"]];
+const CASES=[
+["Marketing",[["social","Social media manager","Keeps your channels full, on brand and on schedule.",["instagram","facebook","linkedin"],"Plan next week's posts for Facebook and Instagram"],["email","Welcome and win-back emails","Welcomes new customers and brings past ones back.",["gmail","outlook"],"Email the customers we haven't seen in a year. Offer them the $89 furnace tune-up"],["seo","Competitor watch","Tracks what your competitors rank for and where AI names them.",[],"How often do AI tools recommend us, compared with our competitors?"]]],
+["Sales and leads",[["sales","Speed-to-lead","Answers every new lead fast, with a link to book a call.",["gmail","hubspot","calendly"],"Show me the leads that need a reply"],["sales","Quote follow-up","Follows up on every quote until you get a yes or a no.",["gmail","pipedrive"],"Which quotes need a follow-up?"],["chief","Pitch research","Looks into a business before you pitch it.",[],"What do I need to know before I talk to Raj Patel?"]]],
+["Customer service",[["support","Inbox answers","Answers customer emails from what your team knows.",["gmail","outlook"],"Answer the customer emails that came in today"],["support","FAQ builder","Turns the questions customers ask into a clear FAQ.",["gmail"],"Turn our repeat questions into an FAQ"],["email","Review requests","Asks happy customers for a review after each job.",["gmail"],"Write a review request email for customers we visited this week"]]],
+["Scheduling and operations",[["forms","Booking assistant","Finds open times, books meetings and sends invites.",["googlecalendar","calendly"],"Find a time next week for the install walkthrough with Raj"],["chief","Morning brief","What happened overnight and what needs you today.",["gmail","googlecalendar","slack"],"What do I need to know this morning?"],["web","Automation builder","Links your apps so a job runs on its own.",["hubspot","gmail","googlesheets"],"When someone fills in our website form, add them to HubSpot and email me"]]],
+["Website and search",[["seo","AI visibility tracker","How often ChatGPT and Google AI name your business.",[],"How often do AI tools recommend us?"],["seo","Content plan","A plan of posts and pages to write, in the right order.",[],"What should we write next?"],["web","Automation fixer","Finds why an automation failed and fixes it.",[],"Are any of my automations failing?"]]]
+];
+const HOME_CASES=[[1,0],[2,0],[0,0]];
+const CHIPS=["@Alexander What do I need to know this morning?","@Cleo Find a time next week for the install walkthrough with Raj","@Theseus @Cyrus Pick a topic customers ask about and turn it into an email"];
+const RECENT=[["Morning brief","What do I need to know this morning?"],["Quotes to follow up","@Midas Which quotes need a follow-up?"],["Next week's posts","@Leo Plan next week's posts"]];
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const isMobile=()=>matchMedia("(max-width:900px)").matches;
-function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
-function toast(t,undo){const el=$("#toast");el.innerHTML=`<span>${t}</span>`+(undo?`<button type="button" onclick="this.parentNode.classList.remove('on')">Undo</button>`:"");el.classList.add("on");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("on"),3400)}
-document.addEventListener("click",e=>{const t=e.target.closest("[data-toast]");if(t){e.preventDefault();toast(t.dataset.toast)}});
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove("on"),3200)}
+const on=(sel,fn)=>document.addEventListener("click",e=>{const b=e.target.closest(sel);if(b)fn(b,e)});
+const emptyHTML=(t,s)=>`<div class="empty"><b>${t}</b>${s}</div>`;
+const tag=(t,c="")=>`<span class="tag ${c}">${t}</span>`;
+const sw=(isOn,attr,label)=>`<button class="switch" role="switch" aria-checked="${!!isOn}" ${attr} aria-label="${esc(label)}"></button>`;
 
 /* ---------- dropdown ---------- */
-const CHEV='<svg class="ico sm" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg>';
-const TICK='<svg class="ico sm tick" viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg>';
+const CHEV='<svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>',TICK='<svg class="ico sm tick" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg>';
 function DD(el,o){
   let hi=0;
   el.innerHTML=`<button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="${o.label}"><span class="dd-l"></span>${CHEV}</button><div class="dd-menu" role="listbox" aria-label="${o.label}"></div>`;
@@ -897,330 +738,293 @@ function DD(el,o){
 
 /* ---------- drawer ---------- */
 let lastFocus=null;
-function openDrawer(title,html){lastFocus=document.activeElement;$("#dwT").textContent=title;$("#dwB").innerHTML=html;$("#dw").classList.add("on");setTimeout(()=>$("#dw .dw-h .icon-btn").focus(),50)}
-function closeDrawer(){$("#dw").classList.remove("on");if(lastFocus)lastFocus.focus()}
-document.addEventListener("click",e=>{if(e.target.closest("[data-close]"))closeDrawer()});
+function openDrawer(title,html){if(!$("#dw").classList.contains("on"))lastFocus=document.activeElement;$("#dwT").textContent=title;$("#dwB").innerHTML=html;$("#dw").classList.add("on");setTimeout(()=>$("#dw .dw-h .icon-btn").focus(),50)}
+function closeDrawer(){$("#dw").classList.remove("on");if(lastFocus&&lastFocus.isConnected)lastFocus.focus()}
+on("[data-close]",closeDrawer);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("#pal").classList.contains("on"))closePal();else if($("#dw").classList.contains("on"))closeDrawer()}});
 
 /* ---------- approvals ---------- */
-function postsHTML(){return `<div class="posts"><div class="post"><i></i><p>Cold night tonight? Your furnace has been resting all year. Book a $89 tune-up.<small>Mon · Facebook + Instagram</small></p></div><div class="post"><i class="b"></i><p>Meet Luis, 11 years fixing Austin AC units. Ask him anything.<small>Wed · Instagram</small></p></div><div class="post"><i class="c"></i><p>"Fast, honest, fair price." Thanks, Karen!<small>Fri · Google + Facebook</small></p></div></div><p style="font-size:12.5px;color:var(--ink-4);margin-top:8px">+ 2 more posts</p>`}
+let apSel=null,apF="all",apTab="open";
+const postCard=p=>`<div class="po-h">${logo(p.n)}<span><b>Brightside Heating &amp; Cooling</b><small>${p.w}</small></span></div><div class="wc-t">${esc(p.x)}</div><div class="po-img">${p.h}</div>`;
 function reviewHTML(p){const a=A[p.a];return `<div class="review" data-id="${p.id}">
-  <div class="rv-top"><img class="av md" src="${IMG(p.a)}" alt=""><div style="min-width:0"><span class="eyebrow">${a.god} · ${a.name}</span><h3>${esc(p.title)}</h3><div class="rv-meta"><span>${p.meta}</span><span class="tag ${p.tag[1]}">${p.tag[0]}</span></div></div></div>
-  <div class="why"><svg class="ico sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>${p.why}</div>
-  ${p.posts?postsHTML():`<div class="draft">${esc(p.draft)}</div>`}
-  <div class="rv-act"><button class="btn primary" data-ap="ok">Approve</button><button class="btn" data-ap="edit">Edit</button><button class="btn ghost" data-ap="skip">Skip</button><span class="note">Edits teach ${a.god} your voice</span></div></div>`}
-function apRow(p,cta=true){const a=A[p.a];return `<button class="row" data-open="${p.id}"><img class="av" src="${IMG(p.a)}" alt=""><span class="main"><b>${esc(p.title)}</b><small>${a.god} · ${p.short}</small></span>${cta?`<span class="go">Review</span>`:`<span class="meta">${p.t}</span>`}</button>`}
-const emptyHTML=(t,s)=>`<div class="empty"><b>${t}</b>${s}</div>`;
-let apSel=null,apF="all";
+<div class="rv-top"><img class="av md" src="${IMG(p.a)}" alt=""><div style="min-width:0"><span class="eyebrow">${a.god} · ${a.name}</span><h3>${esc(p.title)}</h3><div class="rv-meta">${logo(p.app)}<span>${esc(p.meta)}</span></div></div></div>
+<div class="draft" style="margin-top:16px">${esc(p.draft)}</div>${p.post!=null?`<div class="po-img">${POSTS[p.post].h}</div>`:""}
+<div class="rv-act"><button class="btn primary" data-ap="ok">Approve</button><button class="btn" data-ap="edit">Edit</button><button class="btn ghost" data-ap="deny">Deny</button></div></div>`}
+const apRow=(p,cta)=>`<button class="row ${!cta&&p.id===apSel?"sel":""}" data-open="${p.id}"><img class="av" src="${IMG(p.a)}" alt=""><span class="main"><b>${esc(p.title)}</b><small>${A[p.a].god} · ${esc(p.meta)}</small></span>${cta?'<span class="go">Review</span>':""}</button>`;
 function renderAppr(){
   $$("[data-count]").forEach(c=>{c.textContent=APPR.length;c.style.display=APPR.length?"":"none"});
-  $$("[data-count-txt]").forEach(c=>c.textContent=APPR.length?APPR.length:"");
-  $("#homeNeeds").innerHTML=APPR.length?APPR.slice(0,3).map(p=>apRow(p)).join(""):emptyHTML("All caught up","Your team will ping you when something needs you.");
-  const ks=[...new Set(APPR.map(p=>p.a))];
-  if(apF!=="all"&&!ks.includes(apF))apF="all";
+  $$("[data-count-txt]").forEach(c=>c.textContent=APPR.length||"");
+  $("#homeNeeds").innerHTML=APPR.length?APPR.slice(0,3).map(p=>apRow(p,true)).join(""):emptyHTML("All caught up","When your team prepares a change, it shows up here.");
+  $$("#apSeg button").forEach(b=>b.setAttribute("aria-selected",b.dataset.seg===apTab));
+  $("#apDD").style.display=apTab==="open"?"":"none";
+  if(apTab==="done"){
+    $("#apList").innerHTML=DONE.map(d=>`<div class="row"><img class="av" src="${IMG(d.a)}" alt=""><span class="main"><b>${esc(d.title)}</b><small>${esc(d.ok)}</small></span><span class="meta">${d.when}</span></div>`).join("");
+    $("#apPane").innerHTML=emptyHTML("Handled changes","Everything you approved or denied is listed here.");return;
+  }
+  if(apF!=="all"&&!APPR.some(p=>p.a===apF))apF="all";
   apDD.set(apF);
   const list=APPR.filter(p=>apF==="all"||p.a===apF);
   if(!list.some(p=>p.id===apSel))apSel=list[0]?list[0].id:null;
-  $("#apList").innerHTML=list.length?list.map(p=>apRow(p,false).replace('class="row"',`class="row ${p.id===apSel?"sel":""}"`)).join(""):emptyHTML("All caught up","Nothing waiting here.");
-  const p=APPR.find(x=>x.id===apSel);$("#apPane").innerHTML=p?reviewHTML(p):emptyHTML("Nothing to review","New drafts will show up here.");
-  if(window._agent){const l=APPR.filter(p=>p.a===window._agent);$("#agNeeds").innerHTML=l.length?l.map(p=>apRow(p)).join(""):emptyHTML("Nothing waiting","This agent is all caught up.")}
-  renderRecent();
+  $("#apList").innerHTML=list.length?list.map(p=>apRow(p)).join(""):emptyHTML("All caught up","When your team prepares a change, it shows up here.");
+  const p=APPR.find(x=>x.id===apSel);$("#apPane").innerHTML=p?reviewHTML(p):emptyHTML("Nothing to review","New changes will show up here.");
 }
-const apDD=DD($("#apDD"),{label:"Filter by agent",value:"all",items:()=>[{v:"all",t:"All agents",n:APPR.length},...[...new Set(APPR.map(p=>p.a))].map(k=>({v:k,t:A[k].god,img:IMG(k),n:APPR.filter(p=>p.a===k).length}))],onChange:v=>{apF=v;renderAppr()}});
-document.addEventListener("click",e=>{
-  const r=e.target.closest("[data-open]");if(!r)return;const id=+r.dataset.open,p=APPR.find(x=>x.id===id);if(!p)return;
-  if(r.closest("#apList")&&!isMobile()){apSel=id;renderAppr();return}
-  openDrawer("Review",reviewHTML(p));
-});
-document.addEventListener("click",e=>{
-  const b=e.target.closest("[data-ap]");if(!b)return;
-  const box=b.closest(".review"),id=+box.dataset.id,p=APPR.find(x=>x.id===id);if(!p)return;
-  const act=b.dataset.ap;
-  if(act==="edit"){const d=box.querySelector(".draft");if(!d){toast("Opening the post editor");return}d.classList.add("editing");d.innerHTML=`<textarea aria-label="Edit draft">${esc(p.draft)}</textarea>`;d.querySelector("textarea").focus();b.textContent="Cancel";b.dataset.ap="cancel";const ok=box.querySelector('[data-ap="ok"]');ok.textContent="Save & approve";ok.dataset.ap="save";return}
-  if(act==="cancel"){const d=box.querySelector(".draft");d.classList.remove("editing");d.textContent=p.draft;b.textContent="Edit";b.dataset.ap="edit";const ok=box.querySelector('[data-ap="save"]');ok.textContent="Approve";ok.dataset.ap="ok";return}
-  if(act==="save"){p.draft=box.querySelector("textarea").value}
-  $$(`[data-open="${id}"]`).forEach(r=>r.classList.add("gone"));
+const apDD=DD($("#apDD"),{label:"Filter by teammate",value:"all",items:()=>[{v:"all",t:"Everyone",n:APPR.length},...[...new Set(APPR.map(p=>p.a))].map(k=>({v:k,t:A[k].god,img:IMG(k),n:APPR.filter(p=>p.a===k).length}))],onChange:v=>{apF=v;renderAppr()}});
+on("[data-seg]",b=>{apTab=b.dataset.seg;renderAppr()});
+on("[data-open]",r=>{const p=APPR.find(x=>x.id===+r.dataset.open);if(!p)return;if(r.closest("#apList")&&!isMobile()){apSel=p.id;renderAppr();return}openDrawer("Review",reviewHTML(p))});
+function settle(p,ok){
+  const i=APPR.indexOf(p);if(i<0)return;APPR.splice(i,1);
+  if(ok)p.go();else undoWait(p);
+  DONE.unshift({a:p.a,title:p.title,when:"Now",ok:ok?p.ok:"Denied. Nothing was sent."});refresh();
+}
+function undoWait(p){LEADS.forEach(l=>{if(p.a==="sales")l.wait=0});INBOX.forEach(x=>{if(x.ap===p.id)x.s="Denied"});[CAL,POSTS].forEach(l=>{const i=l.findIndex(x=>x.ap===p.id);if(i>=0)l.splice(i,1)})}
+on("[data-ap]",b=>{
+  const box=b.closest(".review"),p=APPR.find(x=>x.id===+box.dataset.id);if(!p)return;const act=b.dataset.ap,d=box.querySelector(".draft");
+  if(act==="edit"){d.classList.add("editing");d.innerHTML=`<textarea aria-label="Edit the text">${esc(p.draft)}</textarea>`;d.firstChild.focus();b.textContent="Cancel changes";b.dataset.ap="cancel";box.querySelector('[data-ap="ok"]').textContent="Approve with changes";return}
+  if(act==="cancel"){d.classList.remove("editing");d.textContent=p.draft;b.textContent="Edit";b.dataset.ap="edit";box.querySelector('[data-ap="ok"]').textContent="Approve";return}
+  const ta=d.querySelector("textarea");if(ta&&act==="ok"){p.draft=ta.value;if(p.post!=null)POSTS[p.post].x=ta.value}
   if(box.closest("#dw"))closeDrawer();
-  setTimeout(()=>{const i=APPR.findIndex(x=>x.id===id);APPR.splice(i,1);apSel=(APPR.filter(p=>apF==="all"||p.a===apF)[Math.min(i,APPR.length-1)]||{}).id||null;renderAppr()},220);
-  if(act==="skip")toast(`Skipped. ${A[p.a].god} won't send it.`,true);
-  else toast((act==="save"?"Saved to Knowledge and approved. ":"✓ ")+p.ok,true);
+  settle(p,act==="ok");toast(act==="ok"?p.ok:"Denied. Nothing was sent.");
 });
 
 /* ---------- home ---------- */
-function feedRow(f){return `<div class="row"><img class="av sm" src="${IMG(f[0])}" alt=""><p>${f[1]}</p><span class="meta">${f[2]}</span></div>`}
+const hlPlain=t=>esc(t).replace(/@(\w+)/g,'<span style="color:var(--clay-2);font-weight:600">@$1</span>');
+const SETUP=[["slack","Connect Slack to work with your team","Message your team from Slack and post updates to your channels.","Connect Slack","Slack is connected"],["text","Text your team anytime","Ask your team anything from your phone, and get a text when something needs you.","Set up texting","Texting is set up"]];
+const setupDone=new Set();
 function renderHome(){
   const h=new Date().getHours();$("#greet").textContent=(h<12?"Good morning":h<18?"Good afternoon":"Good evening")+", Alex";
-  $("#feed").innerHTML=FEED.map(feedRow).join("");
-  $("#sugg").innerHTML=CHIPS.map(c=>`<button class="sg-i" data-chip="${esc(c)}"><svg class="ico sm" viewBox="0 0 24 24"><path d="M12 3v3M18.4 5.6l-2.1 2.1M21 12h-3M5.6 5.6l2.1 2.1M3 12h3"/><path d="M9 18h6M10 21h4M12 9a4 4 0 0 0-2 7.5V18h4v-1.5A4 4 0 0 0 12 9Z"/></svg><span>${hlPlain(c)}</span><svg class="ico sm go-ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`).join("");
+  $("#sugg").innerHTML=CHIPS.map(c=>`<button class="sg-i" data-chip="${esc(c)}"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4a2 2 0 0 1-2-2z"/></svg><span>${hlPlain(c)}</span><svg class="ico sm go-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>`).join("");
+  const left=SETUP.filter(s=>!setupDone.has(s[0]));
+  $("#setupSec").style.display=left.length?"":"none";$("#setupN").textContent=left.length||"";
+  $("#setupList").innerHTML=left.map(s=>`<div class="row">${s[0]==="text"?'<span class="si"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4a2 2 0 0 1-2-2z"/></svg></span>':`<span class="si">${logo(s[0])}</span>`}<span class="main"><b class="wrap">${s[1]}</b><small class="wrap">${s[2]}</small></span><button class="btn sm" data-setup="${s[0]}">${s[3]}</button></div>`).join("");
+  $("#homeCases").innerHTML=HOME_CASES.map(([g,i])=>{const c=CASES[g][1][i];return `<button class="card sug-c" data-chip="@${A[c[0]].god} ${esc(c[4])}"><span class="st"><img class="av sm" src="${IMG(c[0])}" alt="">${A[c[0]].god}</span><b>${c[1]}</b><small>${c[2]}</small>${c[3].length?logos(c[3]):""}</button>`}).join("");
+  $("#recent").innerHTML=RECENT.slice(0,5).map((r,i)=>`<button class="rc" style="width:100%" data-recent="${i}"><span>${esc(r[0])}</span></button>`).join("");
 }
-function renderRecent(){$("#recent").innerHTML=RECENT.map(r=>`<a class="rc" href="${r[1]}"><span>${esc(r[0])}</span>${r[2]&&APPR.some(p=>p.id===r[2])?'<i class="dot" aria-label="Needs you"></i>':""}</a>`).join("")}
-let liveI=0;
-setInterval(()=>{if(!$("#v-home").classList.contains("on")||document.hidden)return;const f=LIVE[liveI++%LIVE.length];const feed=$("#feed");$$("#feed .meta").forEach(m=>{if(m.textContent==="now")m.textContent="1m"});feed.insertAdjacentHTML("afterbegin",feedRow([f[0],f[1],"now"]));while(feed.children.length>5)feed.lastChild.remove()},7000);
+on("[data-setup]",b=>{const k=b.dataset.setup;setupDone.add(k);if(k==="slack")CONNECTED.add("slack");toast(SETUP.find(s=>s[0]===k)[4]);refresh()});
+on("[data-recent]",b=>startThread(RECENT[+b.dataset.recent][1],false));
 
 /* ---------- mentions ---------- */
 const HANDLE={};ORDER.forEach(k=>HANDLE[A[k].god.toLowerCase()]=k);
-const HUMANS={luis:["Luis","Lead tech","LU"],maria:["Maria","Office manager","MA"]};
 const pop=document.createElement("div");pop.className="mpop";pop.setAttribute("role","listbox");let popTA=null,popSel=0,popItems=[];
-function hl(t){return esc(t).replace(/@(\w+)/g,(m,n)=>{n=n.toLowerCase();return HANDLE[n]||HUMANS[n]?`<span class="mention">@${HANDLE[n]?A[HANDLE[n]].god:HUMANS[n][0]}</span>`:m})}
-function hlPlain(t){return esc(t).replace(/@(\w+)/g,'<span style="color:var(--clay-2);font-weight:600">@$1</span>')}
-function parseTags(t){const ag=[],hu=[];(t.match(/@(\w+)/g)||[]).forEach(m=>{const n=m.slice(1).toLowerCase();if(HANDLE[n]&&!ag.includes(HANDLE[n]))ag.push(HANDLE[n]);else if(HUMANS[n]&&!hu.includes(n))hu.push(n)});return{ag,hu}}
-function mq(ta){const v=ta.value.slice(0,ta.selectionStart);const m=v.match(/(^|\s)@(\w*)$/);return m?m[2].toLowerCase():null}
+const hl=t=>esc(t).replace(/@(\w+)/g,(m,n)=>HANDLE[n.toLowerCase()]?`<span class="mention">@${A[HANDLE[n.toLowerCase()]].god}</span>`:m);
+const parseTags=t=>[...new Set((t.match(/@(\w+)/g)||[]).map(m=>HANDLE[m.slice(1).toLowerCase()]).filter(Boolean))];
+function mq(ta){const m=ta.value.slice(0,ta.selectionStart).match(/(^|\s)@(\w*)$/);return m?m[2].toLowerCase():null}
 function openPop(ta,q){
   popTA=ta;ta.closest(".composer").appendChild(pop);
-  const ag=q?[...ORDER.filter(k=>A[k].god.toLowerCase().startsWith(q)),...ORDER.filter(k=>!A[k].god.toLowerCase().startsWith(q)&&A[k].name.toLowerCase().split(/[^a-z]+/).some(w=>w.startsWith(q)))]:ORDER;
-  const hu=Object.keys(HUMANS).filter(h=>!q||h.startsWith(q));
-  popItems=[...ag.map(k=>({h:A[k].god,html:`<img src="${IMG(k)}" alt=""><span><b>${A[k].god}</b><small>${A[k].name}</small></span>`})),...hu.map(h=>({h:HUMANS[h][0],html:`<span class="hu">${HUMANS[h][2]}</span><span><b>${HUMANS[h][0]}</b><small>${HUMANS[h][1]} · on Slack</small></span>`}))];
+  const named=ORDER.filter(k=>A[k].god.toLowerCase().startsWith(q));
+  popItems=q?[...named,...ORDER.filter(k=>!named.includes(k)&&A[k].name.toLowerCase().split(/[^a-z]+/).some(w=>w.startsWith(q)))]:ORDER;
   if(!popItems.length){closePop();return}
   popSel=Math.min(popSel,popItems.length-1);
-  const btn=(it,i)=>`<button type="button" role="option" aria-selected="${i===popSel}" data-mi="${i}" class="${i===popSel?"on":""}">${it.html}</button>`;
-  pop.innerHTML=(ag.length?"<h5>AI team</h5>":"")+popItems.slice(0,ag.length).map((it,i)=>btn(it,i)).join("")+(hu.length?"<h5>Your crew</h5>":"")+popItems.slice(ag.length).map((it,i)=>btn(it,i+ag.length)).join("");
+  pop.innerHTML="<h5>Your team</h5>"+popItems.map((k,i)=>`<button type="button" role="option" aria-selected="${i===popSel}" data-mi="${i}" class="${i===popSel?"on":""}"><img src="${IMG(k)}" alt=""><span><b>${A[k].god}</b><small>${A[k].name}</small></span></button>`).join("");
   pop.classList.add("on");
 }
 function closePop(){pop.classList.remove("on");popTA=null;popSel=0}
-function pickMention(i){const ta=popTA,it=popItems[i];if(!ta||!it)return;const pos=ta.selectionStart,before=ta.value.slice(0,pos).replace(/@(\w*)$/,"@"+it.h+" ");ta.value=before+ta.value.slice(pos);ta.focus();ta.selectionStart=ta.selectionEnd=before.length;closePop()}
+function pickMention(i){const ta=popTA,k=popItems[i];if(!ta||!k)return;const pos=ta.selectionStart,before=ta.value.slice(0,pos).replace(/@(\w*)$/,"@"+A[k].god+" ");ta.value=before+ta.value.slice(pos);ta.focus();ta.selectionStart=ta.selectionEnd=before.length;closePop()}
 pop.addEventListener("mousedown",e=>{const b=e.target.closest("[data-mi]");if(b){e.preventDefault();pickMention(+b.dataset.mi)}});
 $$(".composer textarea").forEach(ta=>{
   ta.addEventListener("input",()=>{ta.style.height="auto";ta.style.height=Math.min(ta.scrollHeight,200)+"px";const q=mq(ta);q===null?closePop():openPop(ta,q)});
   ta.addEventListener("keydown",e=>{if(!pop.classList.contains("on")||popTA!==ta)return;
-    if(e.key==="ArrowDown"){e.preventDefault();popSel=(popSel+1)%popItems.length;openPop(ta,mq(ta))}
-    else if(e.key==="ArrowUp"){e.preventDefault();popSel=(popSel-1+popItems.length)%popItems.length;openPop(ta,mq(ta))}
+    if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();popSel=(popSel+(e.key==="ArrowDown"?1:-1)+popItems.length)%popItems.length;openPop(ta,mq(ta)||"")}
     else if(e.key==="Enter"||e.key==="Tab"){e.preventDefault();e.stopImmediatePropagation();pickMention(popSel)}
     else if(e.key==="Escape"){e.stopPropagation();closePop()}},true);
   ta.addEventListener("blur",()=>setTimeout(()=>{if(popTA===ta)closePop()},150));
 });
-document.addEventListener("click",e=>{const b=e.target.closest("[data-at]");if(!b)return;const ta=b.closest(".composer").querySelector("textarea");const v=ta.value;ta.value=v+(v&&!v.endsWith(" ")?" ":"")+"@";ta.focus();ta.selectionStart=ta.selectionEnd=ta.value.length;openPop(ta,"")});
+on("[data-at]",b=>{const ta=b.closest(".composer").querySelector("textarea"),v=ta.value;ta.value=v+(v&&!v.endsWith(" ")?" ":"")+"@";ta.focus();ta.selectionStart=ta.selectionEnd=ta.value.length;openPop(ta,"")});
 
 /* ---------- chat ---------- */
+/* Sends a message with nobody tagged to the right teammate, the way Alexander does. */
 function route(t){t=t.toLowerCase();
-  if(/post|social|instagram|facebook|tiktok/.test(t))return"social";
-  if(/form|booking|book|link|meeting|schedul|sign.?up/.test(t))return"forms";
-  if(/newsletter|email|campaign/.test(t))return"email";
-  if(/article|seo|rank|blog|google search/.test(t))return"seo";
-  if(/website|page|site/.test(t))return"web";
-  if(/quote|follow|deal|proposal/.test(t))return"sales";
-  if(/support|ticket|refund|complain/.test(t))return"support";
-  return"chief";}
-function answer(k,t){
-  if(k==="seo"&&/newsletter|email/i.test(t))return{steps:["Opening the article in Arrowsterr","Pulling the key points"],html:`The <b>"How much does a new AC cost in Austin?"</b> article is live and ranks #7. I pulled the 3 key points and the booking link so Cyrus can build the email.`,btn:["Open article","Article opened in a new tab"]};
-  if(k==="forms"&&/text me/i.test(t))return{steps:["Checking your Claritia booking links"],html:`Done. When someone books any of your links, you'll get a text at <b>(512) 555-0142</b> with their name, time and what they need.`,btn:["Send a test text","Test text sent"]};
-  if(k==="forms"&&/only take/i.test(t))return{steps:["Checking your calendar","Updating 3 booking links in Claritia"],html:`Your booking links now stop taking visits after <b>Sunday</b>. 6 open slots are left this week. I'll turn them back on Monday unless you say otherwise.`,btn:["Keep it","Saved in Claritia"]};
-  if(k==="forms"&&/link|meeting/i.test(t))return{steps:["Reading your services","Creating the link in Claritia","Matching your crew's calendars"],html:`New booking link: <b>"Maintenance plan check"</b>, 20 minutes, Mon–Sat 8am–5pm, with a reminder by text the day before.`,btn:["Copy link","Link copied"]};
-  if(k==="sales"&&/dana/i.test(t))return{steps:["Opening Dana's deal in Omniscient","Reading the text thread"],html:`Dana asked about financing yesterday. I drafted a day-3 follow-up with the 0% Synchrony offer. It mentions financing, so <b>it's waiting for your OK</b>.`,btn:["Review the draft","Opened in Approvals"]};
+  if(/refund|complain|customer email|question|faq|support/.test(t))return"support";
+  if(/automat|connect my|form,|fills in|zapier/.test(t))return"web";
+  if(/post|social|instagram|facebook/.test(t))return"social";
+  if(/book|meeting|schedul|calendar|find a time|remind/.test(t))return"forms";
+  if(/newsletter|campaign|email the|email our|win.?back|review/.test(t))return"email";
+  if(/seo|rank|google|chatgpt|ai tools|keyword|article|write next/.test(t))return"seo";
+  if(/quote|lead|follow|deal|invoice/.test(t))return"sales";
+  return"chief"}
+const card=(ic,title,note,body,btns="")=>`<div class="wc"><div class="wc-h"><b>${ic}${title}</b><span>${note}</span></div><div class="wc-b">${body}${btns?`<div class="btns">${btns}</div>`:""}</div></div>`;
+const act=(label,done,fx="",cls="primary")=>`<button class="btn ${cls} sm" data-act="${esc(done)}" data-fx="${fx}">${label}</button>`;
+const ed=t=>`<div class="wc-t" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Text you can edit" spellcheck="false">${esc(t)}</div>`;
+/* What a button in a chat card changes elsewhere in the demo. */
+const FX={
+  dana:()=>lead("Jen Ortiz","Waiting for a reply","Contacted today"),
+  campaign:()=>{CAMP[0].s="Sending";CAMP[0].m="48 of 312 sent, from your Gmail"},
+  topics:()=>TOPICS.forEach(t=>{if(t[2]==="Planned")t[2]="Writing"}),
+  flow:()=>{if(!FLOWS.some(f=>f.t==="Website form to your inbox"))FLOWS.unshift({t:"Website form to your inbox",c:["form","hubspot","gmail"],st:["Someone fills in the website form","Add them to HubSpot as a new lead","Email you their details"],l:"Turned on now",on:true})},
+  faq:()=>KD.unshift({t:"Customer FAQ",m:"Written by Irene",by:"support",b:"Is the spring tune-up part of the plan? Yes, one in spring and one in fall.\nDo you service heat pumps? Yes, in Austin, Round Rock and Cedar Park.\nHow do I get a copy of an invoice? Reply to any of our emails."})
+};
+const visibility=()=>`<div class="vis-top"><div><b>34%</b><br><small>of AI answers name you</small></div>${tag("Up 6 points","green")}</div><ul class="vbars">${[["You",34],["Competitor A",41],["Competitor B",22]].map(([n,v],i)=>`<li class="${i?"":"you"}"><span>${n}</span><span><i style="width:${v/41*100}%"></i></span><b>${v}%</b></li>`).join("")}</ul>`;
+const flowHTML=st=>`<ol class="flow">${st.map((s,i)=>`<li><span><small>${i?"Then":"When"}</small>${s}</span></li>`).join("")}</ol>`;
+function answer(k,t){t=t.toLowerCase();
+  if(k==="chief"&&/connect|apps/.test(t))return{steps:["Checked which apps are connected"],html:`Your email, calendar, HubSpot and QuickBooks are already connected. These two would help next.`+card("","Connect your apps","2 apps",`<div class="row">${logo("slack")}<span class="main"><b>Slack</b><small class="wrap">So Irene can hand things to your crew</small></span><button class="btn sm" data-connect="slack">${CONNECTED.has("slack")?"Connected":"Connect"}</button></div><div class="row">${logo("googledrive")}<span class="main"><b>Google Drive</b><small class="wrap">So the team can read your price sheets</small></span><button class="btn sm" data-connect="googledrive">${CONNECTED.has("googledrive")?"Connected":"Connect"}</button></div>`)};
+  if(k==="chief"&&/raj/.test(t))return{steps:["Read the notes from your last call","Checked HubSpot and your calendar"],html:`Raj said yes to the <b>$6,200</b> heat pump quote. He asked how loud the unit is at night, so have the noise rating ready. The walkthrough comes before you order the unit.`};
+  if(k==="support"&&/faq|repeat/.test(t))return{steps:["Read the last 30 days of customer emails","Checked your knowledge for each answer"],html:`Three questions keep coming back, so I wrote an answer for each.`+card("","Customer FAQ","3 questions",`<div class="wc-t">Is the spring tune-up part of the plan?\nDo you service heat pumps?\nHow do I get a copy of an invoice?</div>`,act("Save to Knowledge","Saved to Knowledge","faq"))};
+  if(k==="web"&&/fail|broken|wrong/.test(t))return{steps:["Read the last runs of each automation"],html:`Nothing is failing. Both live automations worked on their last run, and <b>New customer to the mailing list sheet</b> is tested but still off.<div style="margin-top:12px"><a class="btn sm" href="#automations">See automations</a></div>`};
+  if(k==="email"&&/review/.test(t))return{steps:["Checked this week's visits","Wrote the email in your voice"],html:`Here's a short review request for the 6 customers you visited this week.`+card(logo("gmail"),"Review request","6 people",`<div class="subj"><b>How did we do?</b><small>It takes about a minute</small></div>`+ed("Hi Mark, thanks for having us this week. If the visit went well, would you leave us a short Google review? It helps other homeowners in Austin find us."),act("Approve and send","Approved. The 6 emails go out from your inbox."))};
+  if(k==="email"&&/topic|article/.test(t))return{steps:["Read the topic from Theseus","Wrote the email in your voice"],html:`I turned it into a short email for your customers.`+card(logo("gmail"),"Campaign","540 people",`<div class="subj"><b>What does an AC repair cost?</b><small>A quick guide before you call</small></div>`+ed("Hi Mark, we get asked this a lot, so here's a plain answer. A diagnostic visit is $89, and we tell you the full price before we start any work. Reply with a question and we'll help."),act("Approve and send","Campaign approved. It goes out from your inbox a few at a time."))};
+  if(k==="seo"&&/topic|write next|article/.test(t))return{steps:["Checked what people search for near you","Compared the pages you already have"],html:`People in Cedar Park often look up <b>AC repair cost</b> before they call, and you have no page that answers it. I'd write that one first.`+card("","Content plan","4 topics",TOPICS.map((x,i)=>`<div class="row"><span class="main"><b class="wrap">${x[0]}</b><small class="wrap">${x[1]}</small></span>${tag(x[2],x[2]==="Published"?"green":"")}</div>`).join(""),act("Approve the plan","Plan approved","topics"))};
+  const pending=id=>APPR.some(p=>p.id===id);
   const R={
-    social:{steps:["Reading your brand voice","Checking the Capybaroar calendar","Making images in your style"],html:`Here are 3 posts for the $89 tune-up, set for Mon, Wed and Fri at 9am.<div class="posts res"><div class="post"><i></i><p>Cold night tonight? Book a $89 furnace tune-up before Dec 31.<small>Mon · FB + IG</small></p></div><div class="post"><i class="b"></i><p>45 minutes, free carbon monoxide check, done.<small>Wed · IG</small></p></div><div class="post"><i class="c"></i><p>Last call: $89 tune-ups end Dec 31.<small>Fri · Google</small></p></div></div>`,btn:["Schedule all 3","Scheduled in Capybaroar: Mon, Wed, Fri at 9am"]},
-    forms:{steps:["Reading your services and prices","Building the form in Claritia","Adding a booking step"],html:`I built <b>"Duct cleaning quote"</b> in Claritia with a booking step at the end. New submissions go straight to Midas.<div class="formprev"><div>Name · Phone · Email</div><div>Home size: under 1,500 / 1,500–2,500 / 2,500+ sq ft</div><div>Last cleaned: never / 1–3 years / 3+ years</div><div>Pick a visit time →</div></div>`,btn:["Publish on the website","Form published on 6 pages"]},
-    email:{steps:["Pulling new articles from Arrowsterr","Checking segments in Claritia","Writing in your voice"],html:`Drafted the December newsletter for <b>1,240 customers</b>. Subject: <b>"Your furnace's favorite month"</b>. It leads with the $89 tune-up and links the AC cost article. I skipped 6 people in open deals.`,btn:["Send for approval","Added to Approvals"]},
-    seo:{steps:["Checking Arrowsterr keywords","Looking at what ranks now","Reading 3 support chats on this"],html:`"Furnace smells like burning" gets about <b>720 searches a month</b> in Austin and the top results are weak. I'll write a 1,400-word article with a booking form, then hand it to Leo and Cyrus.`,btn:["Start writing","Theseus is writing. Draft by Tuesday"]},
-    web:{steps:["Pulling keywords for Cedar Park","Writing the page","Adding the booking form"],html:`Your <b>Cedar Park HVAC</b> page is ready to preview, with local copy, 3 service sections, your reviews and the Claritia booking form.`,btn:["Open preview","Preview link sent to your phone"]},
-    sales:{steps:["Checking open deals in Omniscient","Reading the email threads","Checking the follow-up schedule"],html:`You have <b>6 open quotes worth $21.4k</b>. 4 are on schedule. Dana Lee asked about financing, so her follow-up is waiting on you.`,btn:["Send the on-schedule ones","3 follow-ups sent"]},
-    support:{steps:["Searching MagpieReply","Checking your policies"],html:`This week: <b>58 conversations</b>, 72% solved by AI, CSAT 4.8. Most asked: duct cleaning prices and tune-up timing. 6 went to your crew, including 2 refunds.`,btn:["Turn top questions into help articles","3 help articles drafted"]},
-    chief:{steps:["Checking Omniscient, Claritia and MagpieReply","Adding up this week"],html:`This week so far: <b>14 new leads</b> (up 27%), <b>9 visits booked</b>, average reply <b>38 seconds</b>. Biggest open quote: Dana Lee at $4,800. Google reviews: 6 new, average 4.9.`,btn:["Send to Slack","Posted in #brightside-team"]}
-  };return R[k];}
-function addMsg(box,html){box.insertAdjacentHTML("beforeend",html);box.lastElementChild.scrollIntoView({behavior:"smooth",block:"end"})}
-function reply(box,k,text,done){
-  const a=A[k],r=answer(k,text),id="m"+Date.now()+Math.random().toString(36).slice(2,6);
-  addMsg(box,`<div class="msg" id="${id}"><img class="av" src="${IMG(k)}" alt=""><div class="body"><div class="who">${a.god} <span>· ${a.name}</span></div><div class="ct"><div class="steps">${r.steps.map(s=>`<div>${s}</div>`).join("")}</div></div></div></div>`);
-  const steps=$$("#"+id+" .steps div");
-  steps.forEach((s,i)=>setTimeout(()=>s.classList.add("ok"),550+i*600));
-  setTimeout(()=>{$("#"+id+" .ct").innerHTML=r.html+`<div class="rv-act" style="margin-top:12px"><button class="btn primary sm" data-done="${esc(r.btn[1])}">${r.btn[0]}</button><button class="btn sm" data-toast="Tell ${a.god} what to change">Change</button></div>`;$("#"+id).scrollIntoView({behavior:"smooth",block:"end"});done&&done()},650+steps.length*600);
+  chief:()=>({steps:["Read your email, calendar and HubSpot"],html:`Good morning. Here's where things stand.`+card("","Your morning","Today",[[LEADS.length,"Open leads",LEADS[3].l==="No contact yet"?"Jen Ortiz still needs a reply":"All answered","#agent/sales","See leads"],["2","Visits today","First one at 8:00 AM","#agent/forms","See calendar"],[APPR.length,"Changes to review","Emails, an invite and a post","#approvals","Review"],["1","Refund request","From Jen Ortiz, for you to decide","#agent/support","See inbox"]].map(x=>`<div class="row"><b style="font-size:20px;width:26px;text-align:center;font-weight:500">${x[0]}</b><span class="main"><b>${x[1]}</b><small class="wrap">${x[2]}</small></span><a class="btn sm" href="${x[3]}">${x[4]}</a></div>`).join(""))}),
+  sales:()=>({steps:["Checked your leads and open quotes","Read the email threads"],html:`Jen Ortiz asked about a maintenance plan and nobody has replied yet, so I wrote to her.${pending(1)?" Grace's follow-up is in Approvals.":""}`+card(logo("gmail"),"Email to Jen Ortiz","Maintenance plan",ed("Hi Jen, thanks for asking about the maintenance plan. It's $240 a year and covers two tune-ups, plus 10% off repairs. Would you like me to set it up for you?"),act("Approve email","Email sent to Jen Ortiz","dana")+`<a class="btn sm" href="#agent/sales">See all leads</a>`)}),
+  support:()=>({steps:["Read today's customer emails","Checked your knowledge for each answer"],html:`Jen Ortiz asked for a <b>refund</b> on last week's repair. That one is yours to decide, so I haven't replied to her. ${pending(2)?"Marcus asked if his tune-up is covered, and his answer is ready in Approvals.":"Everything else in the inbox is handled."}`+`<div class="btns" style="display:flex;gap:8px;margin-top:12px">${pending(2)?'<a class="btn primary sm" href="#approvals">Review the reply</a>':""}<a class="btn sm" href="#agent/support">See the inbox</a></div>`}),
+  forms:()=>({steps:["Checked your calendar for next week","Left out times that clash with other jobs"],html:`These times are open for a 45-minute visit.`+card(logo("googlecalendar"),"Open times","Central Time",`<div class="times">${["Mon 9:00 AM","Tue 1:30 PM","Wed 2:00 PM","Thu 3:00 PM"].map(x=>`<button class="chip" data-act="${x} booked. Invite sent." data-fx="slot" data-slot="${x}">${x}</button>`).join("")}</div><p class="done-txt" style="margin-top:10px">Tap a time to book it.</p>`)}),
+  email:()=>({steps:["Found 312 customers with no visit in 12 months","Wrote the email in your voice"],html:`Here's the campaign. You can edit the text before it goes out.`+card(logo("gmail"),"Campaign","312 people",`<div class="subj"><b>Is your furnace ready for winter?</b><small>Book an $89 tune-up this month</small></div>`+ed("Hi Mark, it's been about a year since our last visit, so your furnace is due for a checkup. This month a full tune-up is $89. Reply with a day that suits you and we'll set it up."),act("Approve and send","Campaign approved. It goes out from your inbox a few at a time.","campaign")+`<button class="btn sm" data-toast="A test email was sent to you">Send me a test</button>`)}),
+  social:()=>({steps:["Picked topics that fit the season","Wrote three posts in your voice"],html:`Here are next week's three posts. Approve each one or skip it.<div class="po-run" data-n="0" data-ok="0">${postRun(0)}</div>`}),
+  seo:()=>({steps:["Checked ChatGPT, Gemini and Google's AI answers","Compared you with local competitors"],html:`You're named more often than last month, and one competitor is still ahead.`+card("","AI visibility","Last 30 days",visibility(),`<button class="btn primary sm" data-say="@Theseus What should we write next?">What should we write next?</button>`)}),
+  web:()=>({steps:["Checked your website form and HubSpot","Built the automation","Ran a test with a sample form"],html:`It's built and the test passed. Turn it on when you're ready.`+card("","Website form to your inbox","Test passed",flowHTML(["Someone fills in the website form","Add them to HubSpot as a new lead","Email you their details"]),act("Turn it on","Automation is on","flow"))})
+  };return R[k]()}
+const RUN=POSTS.map(p=>({...p}));
+const postRun=i=>card("",`Post ${i+1} of 3`,RUN[i].n==="facebook"?"Facebook":"Instagram",postCard(RUN[i]),`<button class="btn primary sm" data-post="ok">Approve</button><button class="btn sm" data-post="skip">Skip</button>`);
+on("[data-post]",b=>{const r=b.closest(".po-run");let n=+r.dataset.n+1,ok=+r.dataset.ok+(b.dataset.post==="ok"?1:0);r.dataset.n=n;r.dataset.ok=ok;const p=n===1&&APPR.find(x=>x.id===4);if(p)settle(p,b.dataset.post==="ok");
+  r.innerHTML=n<3?postRun(n):card("","Next week's posts","",`<p class="ok">✓ ${ok} of 3 posts approved and scheduled</p>`,`<a class="btn sm" href="#agent/social">See the calendar</a>`)});
+on("[data-act]",b=>{const w=b.closest(".wc-b"),fx=b.dataset.fx;
+  if(fx==="slot"){const[d,h]=b.dataset.slot.split(" ");CAL.push({d:["Mon","Tue","Wed","Thu","Fri"].indexOf(d),t:`${h} Install walkthrough`,c:"ok"});$$(".times button").forEach(x=>{if(w.contains(x)){x.disabled=true;x.classList.toggle("on",x===b)}});w.querySelector(".done-txt").outerHTML=`<p class="ok" style="margin-top:10px">✓ ${b.dataset.act}</p>`}
+  else{if(FX[fx])FX[fx]();w.querySelectorAll("[contenteditable]").forEach(x=>x.removeAttribute("contenteditable"));b.closest(".btns").innerHTML=`<span class="ok">✓ ${esc(b.dataset.act)}</span>`}
+  refresh()});
+const wait=ms=>new Promise(r=>setTimeout(r,calm?0:ms));
+function addMsg(box,html){box.insertAdjacentHTML("beforeend",html);const el=box.lastElementChild;el.scrollIntoView({behavior:calm?"auto":"smooth",block:"nearest"});return el}
+async function reply(box,k,text){
+  const a=A[k],r=answer(k,text);
+  const el=addMsg(box,`<div class="msg"><img class="av" src="${IMG(k)}" alt=""><div class="body"><div class="who">${a.god} <span>· ${a.name}</span></div><div class="steps">${r.steps.map(s=>`<div>${s}</div>`).join("")}</div></div></div>`);
+  for(const s of el.querySelectorAll(".steps div")){await wait(650);s.classList.add("ok")}
+  await wait(350);if(!el.isConnected)return;
+  el.querySelector(".body").insertAdjacentHTML("beforeend",`<div style="margin-top:10px">${r.html}</div>`);
+  el.scrollIntoView({behavior:calm?"auto":"smooth",block:el.offsetHeight>innerHeight-220?"start":"nearest"});
 }
-function runChat(box,text,forced){
+async function runChat(box,text,forced){
   addMsg(box,`<div class="msg me"><div class="bubble">${hl(text)}</div></div>`);
-  const t=parseTags(text);
-  t.hu.forEach(h=>addMsg(box,`<div class="handoff" style="padding-left:0;justify-content:flex-end"><span class="mention">@${HUMANS[h][0]}</span> got this on Slack</div>`));
-  let ks=forced?[forced,...t.ag.filter(k=>k!==forced)]:t.ag.length?t.ag:(t.hu.length?[]:[route(text)]);
-  if(!forced&&!t.ag.length&&ks[0]&&ks[0]!=="chief")addMsg(box,`<div class="handoff"><img src="${IMG("chief")}" alt="">Alexander sent this to ${A[ks[0]].god}</div>`);
-  const next=i=>{if(i>=ks.length)return;if(i>0)addMsg(box,`<div class="handoff"><img src="${IMG(ks[i-1])}" alt="">${A[ks[i-1]].god} tagged <span class="mention">@${A[ks[i]].god}</span></div>`);setTimeout(()=>reply(box,ks[i],text,()=>setTimeout(()=>next(i+1),450)),i?300:0)};
-  next(0);
+  const tags=parseTags(text),ks=tags.length?tags:[forced||route(text)];
+  if(!tags.length&&!forced&&ks[0]!=="chief"){await wait(300);addMsg(box,`<div class="handoff"><img src="${IMG("chief")}" alt="">Alexander handed this to ${A[ks[0]].god}</div>`)}
+  for(let i=0;i<ks.length;i++){if(!box.lastElementChild)return;if(i){await wait(400);addMsg(box,`<div class="handoff"><img src="${IMG(ks[i-1])}" alt="">${A[ks[i-1]].god} handed this to ${A[ks[i]].god}</div>`)}await reply(box,ks[i],text)}
 }
-document.addEventListener("click",e=>{const b=e.target.closest("[data-done]");if(b){b.textContent="Done";b.disabled=true;toast("✓ "+b.dataset.done,true)}});
-function startThread(text){RECENT.unshift([text.length>40?text.slice(0,38)+"…":text,"#chat"]);RECENT.length=Math.min(RECENT.length,5);location.hash="chat";$("#threadTitle").textContent=text;$("#chat").innerHTML="";setTimeout(()=>runChat($("#chat"),text),120);renderRecent()}
+function startThread(text,save=true){
+  if(save){RECENT.unshift([text.replace(/@\w+\s*/g,"").slice(0,38)||text,text]);RECENT.length=Math.min(RECENT.length,5);renderHome()}
+  $("#threadTitle").textContent=text.replace(/@\w+\s*/g,"")||text;const box=$("#chat");box.innerHTML="";location.hash="chat";setTimeout(()=>{window.scrollTo(0,0);runChat(box,text)},60)}
 function bindComposer(form,ta,fn){form.onsubmit=e=>{e.preventDefault();const t=ta.value.trim();if(!t){ta.focus();return}ta.value="";ta.style.height="auto";fn(t)};ta.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();form.requestSubmit()}})}
-bindComposer($("#homeForm"),$("#homeInput"),startThread);
+bindComposer($("#homeForm"),$("#homeInput"),t=>startThread(t));
 bindComposer($("#chatForm"),$("#chatInput"),t=>runChat($("#chat"),t));
 bindComposer($("#agForm"),$("#agInput"),t=>runChat($("#agChat"),t,window._agent));
-document.addEventListener("click",e=>{const c=e.target.closest("[data-chip]");if(c)startThread(c.dataset.chip)});
-document.addEventListener("click",e=>{if(e.target.closest("[data-new]")){location.hash="home";setTimeout(()=>$("#homeInput").focus(),80)}});
+on("[data-chip]",b=>startThread(b.dataset.chip));
+on("[data-say]:not([data-try])",b=>runChat(b.closest(".msgs"),b.dataset.say));
+on("[data-new]",()=>{location.hash="home";setTimeout(()=>$("#homeInput").focus(),80)});
+on("[data-try]",b=>{const k=b.dataset.try,say=b.dataset.say||"";if(k==="web"&&say.endsWith("example: "))return startThread("@Archon When someone fills in our website form, add them to HubSpot and email me");location.hash="home";setTimeout(()=>{const ta=$("#homeInput");ta.value="@"+A[k].god+" "+say;ta.focus();ta.selectionStart=ta.selectionEnd=ta.value.length},80)});
+on("[data-toast]",(b,e)=>{e.preventDefault();toast(b.dataset.toast)});
+on("[data-connect]",b=>{const k=b.dataset.connect;if(CONNECTED.has(k))return;CONNECTED.add(k);if(k==="slack")setupDone.add("slack");b.textContent="Connected";b.disabled=true;toast(APPS[k][0]+" is connected");refresh()});
 
-/* ---------- team + agent ---------- */
-const stCls=s=>s==="Idle"?"idle":s==="Waiting"?"wait":"";
-const stTxt=s=>s==="Waiting"?"Needs you":s==="Idle"?"Paused":"Working";
-const ICON={Omniscient:["O","#5b8def"],Claritia:["C","#d97757"],MagpieReply:["M","#3f8f5e"],Capybaroar:["C","#c084a7"],Arrowsterr:["A","#d9a441"],Gmail:["G","#ea4335"],Slack:["S","#611f69"],Twilio:["T","#f22f46"],WordPress:["W","#21759b"],"Google Calendar":["31","#4285f4"],"Meta Ads":["M","#0866ff"],"Google Ads":["Ad","#e3a008"],QuickBooks:["Q","#2ca01c"],Stripe:["S","#635bff"],DocuSign:["D","#d4a500"]};
-const ics=t=>`<span class="ics">${t.slice(0,4).map(x=>`<span class="ic" title="${x}" style="background:${(ICON[x]||["?","#999"])[1]}">${(ICON[x]||["?"])[0]}</span>`).join("")}</span>`;
-const CATS=[["Marketing",["social","seo","email","web"]],["Sales and scheduling",["sales","forms"]],["Customer service",["support"]],["Operations",["chief"]]];
-const SOON=[["Receptionist","Answers every call and books jobs on the call.",["Every call answered","Appointments booked on the call","Quotes followed up"],["MagpieReply","Twilio","Claritia"]],["Media buyer","Runs your Meta and Google ads every day.",["Cuts wasted spend daily","Shifts budget to what books jobs","Catches tired ads early"],["Meta Ads","Google Ads"]],["Bookkeeper","Keeps your books current and your cash coming in.",["Every invoice logged","Unpaid invoices chased","Month-end close on time"],["QuickBooks","Stripe"]],["Operations manager","Handles vendors, contracts and renewals.",["Vendors compared for you","Signatures chased to done","Renewals caught in time"],["Omniscient","DocuSign"]]];
-function renderTeam(){
-  const q=($("#ucQ")&&$("#ucQ").value||"").toLowerCase();
-  const match=(...t)=>!q||t.join(" ").toLowerCase().includes(q);
-  const card=k=>{const a=A[k];return `<article class="card uc"><div class="top"><img src="${IMG(k)}" alt="${a.god}">${ics(a.tools)}</div><div class="r1"><span class="eyebrow">${a.god}</span><span class="status ${stCls(a.st)}">${stTxt(a.st)}</span></div><h3>${a.name}</h3><p>${a.job}</p><ul>${a.out.map(o=>`<li>${o}</li>`).join("")}</ul><div class="ft"><a href="#agent/${k}">See how it works →</a><button class="btn primary sm try" data-try="${k}">Try in chat</button></div></article>`};
-  let html=CATS.map(([c,ks])=>{const l=ks.filter(k=>match(A[k].name,A[k].god,A[k].job,c));return l.length?`<section class="uc-sec"><h2>${c}</h2><div class="uc-grid">${l.map(card).join("")}</div></section>`:""}).join("");
-  const soon=SOON.filter(s=>match(s[0],s[1]));
-  if(soon.length)html+=`<section class="uc-sec"><h2>Coming soon</h2><div class="uc-grid">${soon.map(s=>`<article class="card uc soon"><div class="top"><span class="lock"><svg class="ico sm" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Coming soon</span>${ics(s[3])}</div><h3>${s[0]}</h3><p>${s[1]}</p><ul>${s[2].map(o=>`<li>${o}</li>`).join("")}</ul><div class="ft"><span></span><button class="btn sm" data-toast="You're on the list for ${s[0]}">Join waitlist</button></div></article>`).join("")}</div></section>`;
-  html+=`<section class="uc-sec"><h2>Custom work</h2><div class="uc-grid"><article class="card uc custom"><h3>Anything else</h3><p>Describe the job in your own words. If it happens in your tools, Morning Telos can build an employee for it.</p><ul><li>Your process, your rules</li><li>Works in the tools you use</li><li>Built for you in about a week</li></ul><div class="ft"><a href="https://chat.morningtelos.com/#signup" style="color:#fff">Start your free trial →</a></div></article></div></section>`;
-  $("#ucWrap").innerHTML=html||emptyHTML("No roles found","Try another word.");
-}
-$("#ucQ").addEventListener("input",renderTeam);
-document.addEventListener("click",e=>{const b=e.target.closest("[data-try]");if(!b)return;const k=b.dataset.try;location.hash="home";setTimeout(()=>{const ta=$("#homeInput");ta.value="@"+A[k].god+" "+(b.dataset.say||"");ta.focus();ta.selectionStart=ta.selectionEnd=ta.value.length},80)});
+/* ---------- use cases and team ---------- */
+function renderCases(){$("#ucWrap").innerHTML=CASES.map(([g,l])=>`<section class="uc-sec"><h2>${g}</h2><div class="uc-grid">${l.map(c=>`<article class="card uc"><div class="top"><img src="${IMG(c[0])}" alt="${A[c[0]].god}">${logos(c[3])}</div><span class="eyebrow">${A[c[0]].god}</span><h3>${c[1]}</h3><p style="margin-bottom:14px">${c[2]}</p><div class="ft"><a href="#agent/${c[0]}">See how it works →</a><button class="btn primary sm try" data-chip="@${A[c[0]].god} ${esc(c[4])}">Try in chat</button></div></article>`).join("")}</div></section>`).join("")}
+const status=k=>A[k].on?`<span class="status">Working</span>`:`<span class="status idle">Paused</span>`;
+function renderTeam(){$("#teamGrid").innerHTML=ORDER.map(k=>{const a=A[k];return `<article class="card uc"><div class="top"><img src="${IMG(k)}" alt="${a.god}">${logos(a.apps)}</div><div class="r1"><span class="eyebrow">${a.god}</span>${status(k)}</div><h3>${a.name}</h3><p>${a.job}</p><ul>${a.out.map(o=>`<li>${o}</li>`).join("")}</ul><div class="ft"><a href="#agent/${k}">See how it works →</a><button class="btn primary sm try" data-try="${k}">Try in chat</button></div></article>`}).join("")}
 
-const TRUST=[["Approve everything","Every draft comes to you first"],["Important only","Price, contracts and new campaigns need you"],["Autopilot","A daily summary, and you can undo anything"]];
-function setTab(t){$$("#agTabs [role=tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===t));$$("#v-agent .tp").forEach(p=>p.classList.toggle("on",p.id==="t-"+t));if(t==="chat")setTimeout(()=>$("#agInput").focus(),60)}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(b&&b.closest("#v-agent"))setTab(b.dataset.tab)});
-function openAgent(k){
-  const a=A[k];window._agent=k;
-  $("#agImg").src=FULL(k);$("#agImg").alt="Marble statue of "+a.god;$("#agGod").textContent=a.god;$("#agName").textContent=a.name;$("#agJob").textContent=a.job;
-  $("#agTools").innerHTML=a.tools.map(t=>`<span class="toolc"><i style="background:${TOOLC[t]||"#999"}"></i>${t}</span>`).join("");
-  const on=a.st!=="Idle";$("#agTog").setAttribute("aria-checked",on);$("#agOnLbl").textContent=on?"Working":"Paused";
-  $("#agKpis").innerHTML=a.kpis.map(x=>`<div class="kpi"><small>${x[0]}</small><b>${x[1]}</b><em class="flat">This week</em></div>`).join("");
-  $("#agDone").innerHTML=a.done.map((d,i)=>`<li><span class="ck"></span><span>${d}</span><small>${["Today","Yesterday","Tue","Mon"][i]||"Mon"}</small></li>`).join("");
-  $("#trust").innerHTML=TRUST.map((t,i)=>`<button class="radio" role="radio" aria-checked="${a.trust===i}" data-trust="${i}"><span class="rd"></span><span><b>${t[0]}</b><small>${t[1]}</small></span></button>`).join("");
-  $("#agRules").innerHTML=a.rules.map(r=>`<li>${r}</li>`).join("");
-  $("#agAbout").innerHTML=a.jobd+`<h4>Tags for help</h4><div class="taglist">${a.tags.map(t=>`<span class="mention">@${A[t].god}</span>`).join("")}<span class="mention">@Luis</span></div><h4>Never does</h4><p>Spend money, sign contracts or change prices without you.</p>`;
-  $("#agChat").innerHTML=`<div class="msg"><img class="av" src="${IMG(k)}" alt=""><div class="body"><div class="who">${a.god} <span>· ${a.name}</span></div>Hi Alex, I'm ${a.god}. ${a.out.join(". ")}. Need someone else too? Just @ them.</div></div>`;
-  setTab("ov");renderAppr();
-}
-$("#trust").addEventListener("click",e=>{const b=e.target.closest("[data-trust]");if(!b)return;const a=A[window._agent];a.trust=+b.dataset.trust;$$("#trust .radio").forEach(r=>r.setAttribute("aria-checked",r===b));toast(`${a.god} is now on "${TRUST[a.trust][0]}"`)});
-$("#agTog").onclick=()=>{const a=A[window._agent],on=$("#agTog").getAttribute("aria-checked")!=="true";$("#agTog").setAttribute("aria-checked",on);a.st=on?"Working":"Idle";$("#agOnLbl").textContent=on?"Working":"Paused";renderTeam();toast(on?`${a.god} is back to work`:`${a.god} is paused`)};
+/* ---------- one teammate ---------- */
+const TRUST=[["Ask me first","Changes wait for your OK in Approvals. Reading and research run right away."],["Autopilot","Changes run right away. Use it once you trust this teammate."]];
+const week=l=>`<div class="card week" style="grid-template-columns:repeat(5,minmax(112px,1fr));overflow-x:auto">${["MON","TUE","WED","THU","FRI"].map((d,i)=>`<div class="day" style="min-height:190px"><h4>${d}</h4>${l.map((e,n)=>[e,n]).filter(([e])=>e.d===i).map(([e])=>`<${e.ap&&APPR.some(p=>p.id===e.ap)?`button data-open="${e.ap}"`:"div"} class="ev ${e.c||e.s||""}">${e.t||`${e.w.replace(/^\w+ /,"")} ${e.h}`}</${e.ap&&APPR.some(p=>p.id===e.ap)?"button":"div"}>`).join("")}</div>`).join("")}</div>`;
+const legend=(a,b)=>`<p class="foot-note">Green is ${a}. Orange is ${b}.</p>`;
+const WORK={
+  chief:()=>`<div class="card pad"><div class="sh" style="margin:0"><h2>20 new leads by the end of the month</h2>${tag("14 of 20")}</div><div class="meter"><i style="width:70%"></i></div><h4 style="font-size:13px;margin:16px 0 4px">Steps</h4>${[["seo","Plan a page for AC repair cost in Cedar Park","Done"],["social","Post three times a week","Going"],["email","Email customers with no visit in a year","Going"],["sales","Follow up on every open quote","Going"]].map(s=>`<div class="row" style="padding-left:0;padding-right:0"><img class="av sm" src="${IMG(s[0])}" alt=""><span class="main"><b class="wrap">${s[1]}</b><small>${A[s[0]].god}</small></span>${tag(s[2],s[2]==="Done"?"green":"")}</div>`).join("")}</div>`,
+  sales:()=>`<div class="card list">${LEADS.map((l,i)=>`<button class="row" data-lead="${i}">${pic(l.n)}<span class="main"><b class="wrap">${l.n}</b><small class="wrap">${l.w} · ${l.x}</small></span>${l.wait?tag("Follow-up waiting","clay"):`<span class="meta lead-l">${l.l}</span>`}<b style="font-weight:600;font-size:13.5px;min-width:54px;text-align:right">${l.v}</b></button>`).join("")}</div>`,
+  support:()=>`<div class="card list">${INBOX.map(x=>`<${x.s==="Waiting"?`button data-open="${x.ap}"`:"div"} class="row">${pic(x.n)}<span class="main"><b>${x.n}</b><small class="wrap">${x.q}</small></span>${x.s==="Waiting"?tag("Waiting for your OK","clay"):x.s==="You"?tag("Needs you","amber"):x.s==="Denied"?tag("Turned down"):tag("Sent","green")}</${x.s==="Waiting"?"button":"div"}>`).join("")}</div><p class="foot-note">Refunds, legal questions and upset customers always come to you.</p>`,
+  forms:()=>week(CAL)+legend("booked","an invite waiting for your OK"),
+  email:()=>`<div class="card list">${CAMP.map(c=>`<div class="row">${logo("gmail")}<span class="main"><b class="wrap">${c.t}</b><small class="wrap">${c.m}</small></span>${c.s==="Draft"?`<button class="btn sm" data-chip="@Cyrus Show me the furnace campaign">Open draft</button>`:tag(c.s==="Sending"?"Going out":"Sent",c.s==="Sent"?"green":"clay")}</div>`).join("")}</div>`,
+  social:()=>week(POSTS.map(p=>({...p,c:p.s})))+legend("scheduled","waiting for your OK"),
+  seo:()=>`<div class="two"><div class="card pad"><div class="sh"><h2>AI visibility</h2><span class="meta" style="font-size:12.5px;color:var(--ink-3)">Last 30 days</span></div>${visibility()}</div><div class="card list"><div class="row"><b style="font-size:14px">What to write next</b></div>${TOPICS.map(t=>`<div class="row"><span class="main"><b class="wrap">${t[0]}</b><small class="wrap">${t[1]}</small></span>${tag(t[2],t[2]==="Published"?"green":"")}</div>`).join("")}</div></div>`,
+  web:()=>`<div class="card list">${flowRows()}</div>`
+};
+on("[data-lead]",b=>{const l=LEADS[+b.dataset.lead];openDrawer(l.n,`<div class="recap"><div class="tl-h">${pic(l.n)}<div><b>${l.n}</b><small>${l.w}</small></div></div><h4>Why they fit</h4><p>${l.why}</p><h4>Next step</h4><p>${l.x}</p><h4>Deal value</h4><p>${l.v}</p><h4>Where they came from</h4><p>${l.src}</p>${l.wait?`<div class="rv-act"><button class="btn primary sm" data-open="1">Review the follow-up</button></div>`:""}</div>`)});
+function setTab(t){$$("#agTabs [role=tab]").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===t));$$("#v-agent .tp").forEach(p=>p.classList.toggle("on",p.id==="t-"+t));if(t==="chat"&&!isMobile())setTimeout(()=>$("#agInput").focus(),60)}
+on("#v-agent [data-tab]",b=>setTab(b.dataset.tab));
+function paintAgent(){const k=window._agent;if(!k)return;const a=A[k];
+  $("#t-ov").innerHTML=WORK[k]();$("#agTog").setAttribute("aria-checked",a.on);$("#agOnLbl").textContent=a.on?"Working":"Paused";
+  $("#trust").innerHTML=k==="chief"?emptyHTML("Reads only","Alexander looks things up and never changes anything."):TRUST.map((t,i)=>`<button class="radio" role="radio" aria-checked="${a.auto===!!i}" data-trust="${i}"><span class="rd"></span><span><b>${t[0]}</b><small>${t[1]}</small></span></button>`).join("");
+  $("#agApps").innerHTML=a.apps.length?a.apps.map(x=>`<div class="row">${logo(x)}<span class="main"><b>${(APPS[x]||[x[0].toUpperCase()+x.slice(1)])[0]}</b></span>${!APPS[x]||CONNECTED.has(x)?'<span class="conn">Connected</span>':`<button class="btn sm" data-connect="${x}">Connect</button>`}</div>`).join(""):`<div class="row"><span class="main"><b>SEO tools</b><small>Set up for you</small></span><span class="conn">Working</span></div>`}
+function openAgent(k){const a=A[k];window._agent=k;
+  $("#agImg").src=FULL(k);$("#agImg").alt="Statue of "+a.god;$("#agGod").textContent=a.god;$("#agName").textContent=a.name;$("#agJob").textContent=a.job;$("#agWork").textContent=a.work;
+  $("#agTools").innerHTML=logos(a.apps);$("#agRules").innerHTML=a.rules.map(r=>`<li>${r}</li>`).join("");
+  $("#agChat").innerHTML=`<div class="msg"><img class="av" src="${IMG(k)}" alt=""><div class="body"><div class="who">${a.god} <span>· ${a.name}</span></div>Hi Alex. What would you like me to work on?</div></div>`;
+  setTab("ov");paintAgent()}
+on("[data-trust]",b=>{const a=A[window._agent];a.auto=b.dataset.trust==="1";paintAgent();toast(`${a.god} is set to "${TRUST[+a.auto][0]}"`)});
+$("#agTog").onclick=()=>{const a=A[window._agent];a.on=!a.on;refresh();toast(a.on?`${a.god} is back to work`:`${a.god} is paused`)};
 
-/* ---------- contacts ---------- */
-const CT=[
-  {n:"Dana Lee",i:"DL",c:"#ebc9b7",s:"AC install quote · $4,800",tag:["Quote sent","amber"],tl:[["Midas drafted the day-3 follow-up (needs you)","Today 8:02am","Omniscient"],["Dana asked about financing by text","Yesterday 6:41pm","Claritia SMS"],["Quote sent: 3-ton Trane install, $4,800","Mon 2:15pm","Omniscient"],["Site visit done by Luis","Mon 11:00am","Calendar"],["Midas booked the visit, replied in 31 seconds","Fri 4:12pm","Claritia"],["Filled out the 'AC not cooling' form","Fri 4:11pm","Claritia"]]},
-  {n:"Marcus Hill",i:"MH",c:"#d9e4dc",s:"Furnace tune-up",tag:["Booked","green"],tl:[["Visit booked for Thu 10am","Just now","Claritia"],["Midas replied in 22 seconds","Just now","Claritia SMS"],["Missed call, text back sent","2 min ago","Twilio"]]},
-  {n:"Priya Shah",i:"PS",c:"#e9dcc6",s:"Customer since 2023",tag:["Support","clay"],tl:[["Irene moved her tune-up to Friday","2 min ago","MagpieReply"],["Asked to reschedule on Instagram DM","4 min ago","MagpieReply"],["Booked from the $89 tune-up email","Nov 10","Claritia"]]},
-  {n:"Jen Ortiz",i:"JO",c:"#dfe3f3",s:"Heat pump install · $6,200",tag:["Won","green"],tl:[["Deal moved to Won","Today","Omniscient"],["Contract signed","Today","Omniscient e-sign"],["Replied 'let's do it' to follow-up #2","Yesterday","Gmail"]]},
-  {n:"Karen Wu",i:"KW",c:"#f3dfe3",s:"Left a 5-star review",tag:["Happy","green"],tl:[["Review featured in Friday's post","Today","Capybaroar"],["Left 5 stars on Google","Tue","Google"],["Irene sent a review link after her repair","Tue","MagpieReply"]]}
-];
-let ctSel=0,ctQ="";
-function ctDetail(c){return `<div class="tl-h"><span class="ini" style="background:${c.c}">${c.i}</span><div><b>${c.n}</b><small>${c.s}</small></div></div><ol class="tl">${c.tl.map(t=>`<li>${t[0]}<small>${t[1]}<span class="src">${t[2]}</span></small></li>`).join("")}</ol>`}
-function renderContacts(){const l=CT.map((c,i)=>[c,i]).filter(([c])=>c.n.toLowerCase().includes(ctQ));$("#ctList").innerHTML=l.length?l.map(([c,i])=>`<button class="row ${i===ctSel?"sel":""}" data-ct="${i}"><span class="ini" style="background:${c.c}">${c.i}</span><span class="main"><b>${c.n}</b><small>${c.s}</small></span><span class="tag ${c.tag[1]}">${c.tag[0]}</span></button>`).join(""):emptyHTML("No matches","Try another name.");$("#ctPane").innerHTML=ctDetail(CT[ctSel])}
-$("#ctList").addEventListener("click",e=>{const r=e.target.closest("[data-ct]");if(!r)return;ctSel=+r.dataset.ct;if(isMobile())openDrawer("Contact",ctDetail(CT[ctSel]));renderContacts()});
-$("#ctSearch").addEventListener("input",e=>{ctQ=e.target.value.toLowerCase();renderContacts()});
+/* ---------- routines and automations ---------- */
+function renderRoutines(){$("#rtList").innerHTML=RT.map((r,i)=>`<div class="row top"><img class="av" src="${IMG(r[0])}" alt=""><span class="main"><b class="wrap">${esc(r[1])}</b><small class="wrap">${A[r[0]].god} · ${r[2]} · ${r[4]?r[5]:"paused"}</small><span style="font-size:13px;color:var(--ink-2)">${esc(r[3])}</span></span><span class="rt-act" style="display:flex;gap:10px;align-items:center"><button class="btn sm ghost" data-run="${i}">Run now</button>${sw(r[4],`data-rt="${i}"`,r[1]+" on or off")}</span></div>`).join("")}
+on("[data-run]",b=>{const r=RT[+b.dataset.run];startThread(`@${A[r[0]].god} ${r[3]}`)});
+on("[data-rt]",b=>{const r=RT[+b.dataset.rt];r[4]=!r[4];if(r[5]==="paused")r[5]="hasn't run yet";renderRoutines();toast(r[1]+(r[4]?" is on":" is paused"))});
+on("[data-newrt]",()=>openDrawer("New routine",`<form id="rtForm"><label class="fld">Who does it<select name="a">${ORDER.map(k=>`<option value="${k}">${A[k].god}, ${A[k].name}</option>`).join("")}</select></label><label class="fld">Name<input name="t" required maxlength="120" placeholder="Plan next week's posts"></label><label class="fld">What to do<textarea name="w" rows="4" required placeholder="Look at last week's results and draft 5 posts for next week."></textarea></label><label class="fld">Days<select name="d"><option>Every day</option><option>Weekdays</option><option>Mon</option><option>Fri</option></select></label><label class="fld">Time<select name="h"><option>7:00 AM</option><option>8:00 AM</option><option>12:00 PM</option><option>3:00 PM</option></select></label><button class="btn primary">Add routine</button></form>`));
+document.addEventListener("submit",e=>{const f=e.target;if(f.id!=="rtForm"&&f.id!=="kForm")return;e.preventDefault();const v=Object.fromEntries(new FormData(f));
+  if(f.id==="rtForm"){RT.unshift([v.a,v.t,`${v.d} at ${v.h}`,v.w,1,"hasn't run yet"]);renderRoutines();toast("Routine added")}
+  else{KD.unshift({t:v.t,m:"Added by Alex",by:v.a,b:v.b});ksel=0;renderKnowledge();toast(`Added "${v.t}" to Knowledge`)}closeDrawer()});
+const FORM='<span class="lgo" style="color:var(--ink-3)"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.500" width="14" height="17" rx="2"/><path d="M9 8.500h6M9 12h6M9 15.500h3"/></svg></span>';
+const flowRows=()=>FLOWS.map((f,i)=>`<div class="row"><button class="main" data-flow="${i}"><b class="wrap">${f.t}</b><small class="wrap">${f.l}</small></button><span class="chain">${f.c.map(c=>c==="form"?FORM:logo(c)).join('<svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>')}</span>${sw(f.on,`data-fl="${i}"`,f.t+" on or off")}</div>`).join("");
+on("[data-fl]",b=>{const f=FLOWS[+b.dataset.fl];f.on=!f.on;refresh();toast(f.t+(f.on?" is on":" is off"))});
+on("[data-flow]",b=>{const f=FLOWS[+b.dataset.flow];openDrawer(f.t,flowHTML(f.st)+`<p class="foot-note">${f.l}.</p>`)});
 
-/* ---------- routines ---------- */
-const DAYS=["MON","TUE","WED","THU","FRI","SAT","SUN"];
-const EV=[[["s","Post: tune-up offer"],["r","7am briefing"]],[["e","Newsletter sends"],["o","Article goes live"],["r","7am briefing"]],[["s","Post: meet Luis"],["r","7am briefing"]],[["r","Quote follow-ups"],["r","7am briefing"]],[["s","Post: Karen's review"],["e","Win-back emails"],["r","7am briefing"]],[["r","Review requests"]],[["r","Weekly report"]]];
-const RT=[["chief","Morning briefing","Every day at 7am · Slack + email",1],["sales","Follow up every quote","Daily at 10am · day 1, 3, 7, 14",1],["support","Ask for Google reviews","After each completed job",1],["social","Plan next week's posts","Mondays 8am · needs your OK",1],["seo","Publish an article","Tuesdays · Arrowsterr → WordPress",1],["email","Win back old customers","Fridays · no visit in 12 months",1]];
-const RS=[["chief","Freezing night alert","Below 35°F, push furnace offers on social and email"],["sales","Missed call text back","Text every missed caller within 30 seconds"],["support","Maintenance plan renewals","Remind members 30 days before renewal"]];
-function renderRoutines(){
-  const today=(new Date().getDay()+6)%7;
-  $("#week").innerHTML=DAYS.map((d,i)=>`<div class="day"><h4 class="${i===today?"today":""}">${d}</h4>${EV[i].map(e=>`<div class="ev ${e[0]}">${e[1]}</div>`).join("")}</div>`).join("");
-  $("#rtList").innerHTML=RT.map((r,i)=>`<div class="row"><img class="av" src="${IMG(r[0])}" alt=""><span class="main"><b>${r[1]}</b><small>${A[r[0]].god} · ${r[2]}</small></span><button class="switch" role="switch" aria-checked="${!!r[3]}" data-rt="${i}" aria-label="${r[1]}"></button></div>`).join("");
-  $("#rtSugg").innerHTML=RS.map(r=>`<div class="row"><img class="av" src="${IMG(r[0])}" alt=""><span class="main"><b>${r[1]}</b><small>${r[2]}</small></span><button class="btn sm" data-toast="Routine added: ${r[1]}">Add</button></div>`).join("");
-}
-$("#rtList").addEventListener("click",e=>{const b=e.target.closest("[data-rt]");if(!b)return;const on=b.getAttribute("aria-checked")!=="true";b.setAttribute("aria-checked",on);toast(RT[+b.dataset.rt][1]+(on?" turned on":" paused"))});
-
-/* ---------- reports ---------- */
-function renderChart(){const d=RANGES[range][1],mx=Math.max(...d.map(x=>x[1]));$("#chart").innerHTML=d.map((x,i)=>`<div class="bar ${i===d.length-1?"now":""}"><b>${x[1]}</b><i data-h="${x[1]/mx*100}"></i><small>${x[0]}</small></div>`).join("");requestAnimationFrame(()=>setTimeout(()=>$$("#chart i").forEach(i=>i.style.height=(i.dataset.h*.74)+"%"),40))}
-
-const RANGES={"7d":["Last 7 days",[["Mon",2],["Tue",3],["Wed",1],["Thu",4],["Fri",2],["Sat",1],["Sun",1]]],"30d":["Last 30 days",[["Wk 1",8],["Wk 2",11],["Wk 3",11],["Wk 4",14]]],"6w":["Last 6 weeks",[["Oct 6",6],["Oct 13",7],["Oct 20",9],["Oct 27",8],["Nov 3",11],["Nov 10",11],["Nov 17",14]]],"ytd":["This year",[["Jul",21],["Aug",24],["Sep",26],["Oct",30],["Nov",36]]]};
-let range="6w";
-DD($("#rDD"),{label:"Date range",value:"6w",items:()=>Object.entries(RANGES).map(([v,r])=>({v,t:r[0]})),onChange:v=>{range=v;renderChart()}});
-
-/* ---------- apps ---------- */
-const SUITE=[["Claritia","#d97757","C","Forms, booking, email, SMS"],["Omniscient","#5b8def","O","CRM, deals, call notes, contracts"],["MagpieReply","#3f8f5e","M","Support inbox for every channel"],["Capybaroar","#c084a7","C","Social posts and comments"],["Arrowsterr","#d9a441","A","SEO, rankings, AI visibility"]];
-const OTHERS=[["Gmail","#ea4335","G","Send and read email",1],["Google Calendar","#4285f4","31","Your crew's schedule",1],["WordPress","#21759b","W","Your website",1],["QuickBooks","#2ca01c","Q","Invoices and payments",0],["Google Ads","#e3a008","Ad","Ad spend and leads",0],["ServiceTitan","#0d4c92","ST","Jobs and dispatch",0]];
-function renderApps(){
-  const card=(s,c)=>`<div class="card app"><span class="lg" style="background:${s[1]};font-size:${s[2].length>1?12:14}px">${s[2]}</span><span class="tx"><b>${s[0]}</b><small>${s[3]}</small></span>${c?'<span class="conn">Connected</span>':`<button class="btn sm" data-toast="${s[0]} connected in one click">Connect</button>`}</div>`;
-  $("#suite").innerHTML=SUITE.map(s=>card(s,1)).join("");$("#others").innerHTML=OTHERS.map(s=>card(s,s[4])).join("");
-}
-
-/* ---------- knowledge ---------- */
-const KD=[
-  {t:"Brand voice",s:"Company",i:"DOC",c:"",by:"all",m:"From 18 emails, 12 posts and 23 of your edits",b:"Friendly, plain and local. Short sentences. Use first names.\nSign off as \"the Brightside crew.\"\nSay \"crew\" instead of \"team.\" Never pushy, never salesy."},
-  {t:"Services and prices 2026",s:"Company",i:"PDF",c:"",by:"all",m:"Price sheet 2026.pdf · updated Nov 2",b:"AC repair diagnostic: $89\nFurnace tune-up: $89 through Dec 31, then $129\nDuct cleaning: from $349\nInstalls: quote after a free site visit"},
-  {t:"Area, hours and emergencies",s:"Company",i:"DOC",c:"",by:"all",m:"Set during onboarding",b:"Austin, Round Rock, Cedar Park.\nMon–Sat 7am–7pm. Emergency line 24/7: (512) 555-0199.\nGas smell or no heat with kids or elderly: call the on-call tech right away."},
-  {t:"Quote follow-up playbook",s:"Agent",i:"DOC",c:"",by:["sales"],m:"Used by Midas",b:"Day 1: any questions?\nDay 3: answer the most likely worry (price, timing, financing).\nDay 7: still interested?\nDay 14: friendly close-out.\nFinancing: 12 months at 0% through Synchrony."},
-  {t:"Support escalation rules",s:"Agent",i:"DOC",c:"",by:["support"],m:"Used by Irene",b:"Refunds, damage claims and angry customers go to Maria.\nEmergencies go to the on-call tech by phone.\nEverything else: answer from Knowledge, then offer to book."},
-  {t:"Posting style guide",s:"Agent",i:"DOC",c:"",by:["social"],m:"Used by Leo",b:"Real job photos beat stock.\nOne idea per post, under 40 words.\nNever show a customer's home or address without permission."},
-  {t:"Customers ask about financing a lot",s:"Learned",i:"AI",c:"l",by:["sales","support"],m:"Learned from 9 chats · Irene",b:"9 of 58 conversations asked about payment plans.\nAdded the Synchrony 0% offer to replies and quote follow-ups."},
-  {t:"Alex shortens long emails",s:"Learned",i:"AI",c:"l",by:["email","sales"],m:"Learned from 6 edits · 2 days ago",b:"You cut most drafts by about a third.\nNew drafts aim for 60–90 words."},
-  {t:"brightsidehvac.com",s:"Sources",i:"URL",c:"s",by:"all",m:"Website · synced daily",b:"14 pages, including services, areas, reviews and FAQs."},
-  {t:"Claritia forms and bookings",s:"Sources",i:"API",c:"a",by:["forms","sales"],m:"Live sync",b:"5 forms, 3 meeting types, 1,240 contacts."},
-  {t:"Omniscient deals and call notes",s:"Sources",i:"API",c:"a",by:["sales","chief"],m:"Live sync",b:"6 open deals, 41 call notes and meeting briefs."},
-  {t:"MagpieReply conversations",s:"Sources",i:"API",c:"a",by:["support","seo"],m:"Live sync",b:"Every chat, text, email and DM, so repeat questions become help articles."}
-];
-let kf="All",ksel=0;
-function byHTML(by){return by==="all"?`<span class="meta">Everyone</span>`:`<span class="by">${by.map(k=>`<img src="${IMG(k)}" alt="${A[k].god}" title="${A[k].god}">`).join("")}</span>`}
-function kDetail(d){return `<span class="tag ${d.s==="Learned"?"clay":d.s==="Sources"?"green":""}">${d.s==="Agent"?"Per agent":d.s}</span><h3 style="font:500 22px/1.2 var(--serif);letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0;margin:8px 0 2px">${esc(d.t)}</h3><div style="font-size:12.5px;color:var(--ink-4)">${d.m}</div><div class="kbody">${esc(d.b)}</div><div style="margin-top:12px;font-size:13px;color:var(--ink-3)">Used by: ${d.by==="all"?"every agent":d.by.map(k=>`<span class="mention">@${A[k].god}</span>`).join(" ")}</div><div class="rv-act"><button class="btn sm" data-toast="Editing ${esc(d.t)}">Edit</button><button class="btn ghost sm" data-toast="Your team will stop using this">Archive</button></div>`}
-function renderKnowledge(){
-  kDD.set(kf);
-  const list=KD.map((d,i)=>[d,i]).filter(([d])=>kf==="All"||d.s===kf);
-  if(!list.some(([,i])=>i===ksel))ksel=list[0][1];
-  $("#kList").innerHTML=list.map(([d,i])=>`<button class="row ${i===ksel?"sel":""}" data-kd="${i}"><span class="ki ${d.c}">${d.i}</span><span class="main"><b>${esc(d.t)}</b><small>${d.m}</small></span>${byHTML(d.by)}</button>`).join("");
-  $("#kPane").innerHTML=kDetail(KD[ksel]);
-  $("#kCount").textContent=list.length+(list.length===1?" item":" items");
-}
-const kDD=DD($("#kDD"),{label:"Filter by type",value:"All",items:()=>[["All","All knowledge"],["Company","Company"],["Agent","Per agent"],["Learned","Learned"],["Sources","Sources"]].map(([v,t])=>({v,t,n:v==="All"?KD.length:KD.filter(d=>d.s===v).length})),onChange:v=>{kf=v;renderKnowledge()}});
-$("#kList").addEventListener("click",e=>{const r=e.target.closest("[data-kd]");if(!r)return;ksel=+r.dataset.kd;renderKnowledge();if(isMobile())openDrawer("Knowledge",kDetail(KD[ksel]))});
-$("#teach").onsubmit=e=>{e.preventDefault();const v=$("#teachIn").value.trim();if(!v)return;KD.unshift({t:v,s:"Company",i:"NEW",c:"l",by:"all",m:"Added by Alex · just now",b:v});ksel=0;kf="All";$("#teachIn").value="";renderKnowledge();toast("Added. Every agent will use it from now on.")};
-
-/* ---------- model picker ---------- */
-const MODELS=[["auto","Auto","Picks the best model for each step","Varies"],["opus","Opus 5.5","Smartest, for plans and proposals","Slower"],["sonnet","Sonnet 5.5","Great writing, quick","Fast"],["haiku","Haiku 5.5","Sorting and short replies","Fastest"]];
-let model="auto";
-function renderMP(){$("#mp").innerHTML=`<h5>Choose your AI model</h5>`+MODELS.map((m,i)=>`${i===1?"<h6>Claude</h6>":""}<button type="button" role="option" aria-selected="${model===m[0]}" data-model="${m[0]}"><span class="mi">${i?"✳":"✦"}</span><span><b>${m[1]}</b><br><small>${m[2]}</small></span><span class="rt">${m[3]}${model===m[0]?" ✓":""}</span></button>`).join("")}
-$("#mpBtn").addEventListener("click",e=>{e.stopPropagation();renderMP();const on=!$("#mp").classList.contains("on");$("#mp").classList.toggle("on",on);$("#mpBtn").setAttribute("aria-expanded",on)});
-document.addEventListener("click",e=>{const b=e.target.closest("[data-model]");if(b){model=b.dataset.model;$("#mpLbl").textContent=MODELS.find(m=>m[0]===model)[1];$("#mp").classList.remove("on");$("#mpBtn").setAttribute("aria-expanded",false);toast(model==="auto"?"Auto picks the right model for each step":`Your team will use ${$("#mpLbl").textContent}`);return}if(!e.target.closest("#mp"))$("#mp").classList.remove("on")});
-
-/* ---------- setup ---------- */
-document.addEventListener("click",e=>{const b=e.target.closest("[data-setup-btn]");if(!b)return;const r=b.closest("[data-setup]");r.classList.add("ok");b.replaceWith(Object.assign(document.createElement("span"),{className:"conn",textContent:"Done"}));toast("✓ "+b.dataset.setupBtn);const left=$$("#setupSec [data-setup]:not(.ok)").length;$("#setupN").textContent=left||"";if(!left)setTimeout(()=>$("#setupSec").remove(),900)});
-$("#setupX").addEventListener("click",()=>$("#setupSec").remove());
+/* ---------- integrations ---------- */
+function renderApps(){const q=$("#igQ").value.toLowerCase().trim();
+  const tile=k=>`<div class="card tile">${logo(k)}<span class="main"><b>${APPS[k][0]}</b><small>${APPS[k][1]}</small></span>${CONNECTED.has(k)?'<span class="conn">Connected</span>':`<button class="btn sm" data-connect="${k}">Connect</button>`}</div>`;
+  const all=Object.keys(APPS).filter(k=>!q||(APPS[k][0]+APPS[k][1]).toLowerCase().includes(q)),con=all.filter(k=>CONNECTED.has(k)),popu=q?[]:POPULAR.filter(k=>!CONNECTED.has(k)),rest=all.filter(k=>!con.includes(k)&&!popu.includes(k));
+  $("#igWrap").innerHTML=[["Connected",con],["Popular",popu],[q?"Results":"All",rest]].filter(s=>s[1].length).map(([t,l])=>`<section class="uc-sec"><h2>${t}</h2><div class="tiles">${l.map(tile).join("")}</div></section>`).join("")||emptyHTML("No apps match","Try another word, or ask Alexander.");
+  $("#reach").innerHTML=[['<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4a2 2 0 0 1-2-2z"/></svg>',"Text your team","Ask for work from your phone, and get a text when something needs you.",setupDone.has("text")?'<span class="conn">Set up</span>':'<button class="btn sm" data-setup="text">Set up texting</button>'],['<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>',"Team email","Forward any email to your team's own address."],[logo("googlechrome"),"Chrome extension","Send any web page to your team."],[logo("claude"),"Claude and ChatGPT","Reach your team from the AI app you already use."]].map(r=>`<div class="row"><span class="si" style="width:30px;display:grid;place-items:center">${r[0]}</span><span class="main"><b>${r[1]}</b><small class="wrap">${r[2]}</small></span>${r[3]||""}</div>`).join("")}
+$("#igQ").addEventListener("input",renderApps);
 
 /* ---------- meetings ---------- */
-const BL=[[15,"Quick call","#d9a441","Mon–Sat · 7am–7pm",12,1],[30,"Free estimate visit","#3f8f5e","Mon–Sat · 8am–5pm",9,1],[60,"Install consult","#5b8def","Tue and Thu · 9am–3pm",3,0]];
-const MT_CHIPS=["Make a 20-min link for maintenance plans","Only take bookings this week","Text me when someone books"];
-const UP=[["Thu 10:00","Dana Lee","Install walkthrough · with Luis",1],["Thu 10:00","Marcus Hill","Furnace tune-up · with Sam",0],["Thu 2:30","Owens Dental","Rooftop unit quote · with Luis",1],["Fri 9:00","Priya Shah","Tune-up (moved by Irene) · with Sam",0]];
-const PAST=[["Mon","Dana Lee","Site visit · 42 min"],["Fri","Jen Ortiz","Heat pump consult · 35 min"],["Thu","Riverside Apartments","Maintenance plan call · 28 min"]];
-function renderMeetings(){
-  $("#blGrid").innerHTML=BL.map((b,i)=>`<div class="bl"><div class="len">${b[0]}<small>min</small></div><div class="nm" style="border-color:${b[2]}">${b[1]}</div><div class="av-t">${b[3]}</div><div class="bot"><span>${b[4]} booked this month</span><button class="switch" role="switch" aria-checked="${!!b[5]}" data-bl="${i}" aria-label="${b[1]} link on or off"></button></div></div>`).join("");
-  $("#mtChips").innerHTML=MT_CHIPS.map(c=>`<button class="sg-i" data-chip="@Cleo ${esc(c)}"><svg class="ico sm" viewBox="0 0 24 24"><path d="M12 3v3M18.4 5.6l-2.1 2.1M21 12h-3M5.6 5.6l2.1 2.1M3 12h3"/><path d="M9 18h6M10 21h4M12 9a4 4 0 0 0-2 7.5V18h4v-1.5A4 4 0 0 0 12 9Z"/></svg><span>${esc(c)}</span><svg class="ico sm go-ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>`).join("");
-  $("#mtUp").innerHTML=UP.map((m,i)=>`<button class="row" data-brief="${i}"><span class="mt-when">${m[0]}</span><span class="main"><b>${m[1]}</b><small>${m[2]}</small></span>${m[3]?'<span class="tag green">Brief ready</span>':'<span class="meta">Brief at 9am</span>'}</button>`).join("");
-  $("#mtPast").innerHTML=PAST.map((m,i)=>`<button class="row" data-recap="${i}"><span class="mt-when">${m[0]}</span><span class="main"><b>${m[1]}</b><small>${m[2]}</small></span><span class="go">Recap</span></button>`).join("");
-}
-$("#blGrid").addEventListener("click",e=>{const b=e.target.closest("[data-bl]");if(!b)return;const on=b.getAttribute("aria-checked")!=="true";b.setAttribute("aria-checked",on);toast(BL[+b.dataset.bl][1]+(on?" link is live":" link is off"))});
-document.addEventListener("click",e=>{
-  const b=e.target.closest("[data-brief]");if(b){const m=UP[+b.dataset.brief];openDrawer("Meeting brief",`<div class="recap"><span class="eyebrow">Omniscient · brief for Luis</span><h3 style="font:500 22px/1.2 var(--serif);letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0;margin:4px 0 2px">${m[1]}</h3><div style="font-size:12.5px;color:var(--ink-4)">${m[0]} · ${m[2]}</div><h4>Who they are</h4><p>${m[1]==="Dana Lee"?"Homeowner in Round Rock. 2,100 sq ft, 14-year-old AC. Found you through the 'AC not cooling' Google search.":"Repeat customer since 2023. Last visit was a spring AC check."}</p><h4>What they care about</h4><ul><li>${m[1]==="Dana Lee"?"Monthly cost. Asked about financing by text.":"Getting it done before the cold snap"}</li><li>Install timing (wants it before Dec 15)</li></ul><h4>Bring up</h4><ul><li>12 months at 0% through Synchrony</li><li>The 10-year parts warranty</li></ul></div>`);return}
-  const r=e.target.closest("[data-recap]");if(r){const m=PAST[+r.dataset.recap];openDrawer("Meeting recap",`<div class="recap"><span class="eyebrow">Recorded by Omniscient</span><h3 style="font:500 22px/1.2 var(--serif);letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0;margin:4px 0 2px">${m[1]}</h3><div style="font-size:12.5px;color:var(--ink-4)">${m[0]} · ${m[2]}</div><h4>Summary</h4><p>Walked the property and checked the current system. The customer wants a quote this week and asked about payment options.</p><h4>Action items</h4><ul><li>Midas: send the quote by tomorrow</li><li>Midas: include financing options</li><li>Luis: add photos of the unit to the deal</li></ul><h4>Follow-up</h4><p>Midas sent the recap email 4 minutes after the call ended.</p><div class="rv-act"><button class="btn sm" data-toast="Transcript opened">Transcript</button><button class="btn ghost sm" data-try="sales" data-say="about the ${esc(m[1])} meeting, ">Ask Midas</button></div></div>`)}
-});
+function renderMeetings(){$("#mtList").innerHTML=MT.map((m,i)=>`<button class="row" data-mt="${i}"><span class="main"><b class="wrap">${m.n}</b><small class="wrap">${m.w} · ${m.m}</small></span>${m.sent?tag("Follow-up sent","green"):tag("Follow-up ready","clay")}</button>`).join("")}
+const mtHTML=(m,i)=>`<div class="recap"><p style="color:var(--ink-3);font-size:13px">${m.w} · ${m.m}</p><h4>Summary</h4><p>${m.sum}</p><h4>To-dos</h4><ul>${m.todo.map(t=>`<li><b>${t[0]}:</b> ${t[1]}</li>`).join("")}</ul><h4>On the call</h4><p>${m.on}</p><h4>Follow-up email</h4><div class="draft">${esc(m.mail)}</div><div class="rv-act">${m.sent?'<span class="conn">Sent from your Gmail</span>':`<button class="btn primary sm" data-mtok="${i}">Approve and send</button>`}</div></div>`;
+on("[data-mt]",b=>{const i=+b.dataset.mt;openDrawer(MT[i].n,mtHTML(MT[i],i))});
+on("[data-mtok]",b=>{const m=MT[+b.dataset.mtok];m.sent=true;renderMeetings();$("#dwB").innerHTML=mtHTML(m,+b.dataset.mtok);toast("Follow-up sent")});
 
-/* ---------- command palette ---------- */
-const PAGES=[["home","Home","⌂"],["approvals","Approvals","✓"],["team","Team","☺"],["contacts","Contacts","☰"],["meetings","Meetings","▶"],["routines","Routines","◷"],["reports","Reports","▤"],["knowledge","Knowledge","✎"],["apps","Apps","⊞"]];
+/* ---------- knowledge and memory ---------- */
+let ksel=0;
+const kDetail=d=>`<span class="tag">${d.by?"For "+A[d.by].god:"For everyone"}</span><h3 style="font-size:20px;font-weight:500;letter-spacing:-.02em;margin:8px 0 2px">${esc(d.t)}</h3><div style="font-size:12.5px;color:var(--ink-3)">${d.m}</div><div class="kbody">${esc(d.b)}</div>`;
+function renderKnowledge(){const q=$("#kQ").value.toLowerCase().trim(),l=KD.map((d,i)=>[d,i]).filter(([d])=>!q||(d.t+d.b).toLowerCase().includes(q));if(l.length&&!l.some(([,i])=>i===ksel))ksel=l[0][1];
+  $("#kList").innerHTML=l.length?l.map(([d,i])=>`<button class="row ${i===ksel?"sel":""}" data-kd="${i}"><span class="main"><b>${esc(d.t)}</b><small>${d.by?"For "+A[d.by].god:"For everyone"} · ${d.m}</small></span></button>`).join(""):emptyHTML("No matches","No docs match that.");
+  $("#kPane").innerHTML=kDetail(KD[ksel])}
+$("#kQ").addEventListener("input",renderKnowledge);
+on("[data-kd]",r=>{ksel=+r.dataset.kd;renderKnowledge();if(isMobile())openDrawer("Knowledge",kDetail(KD[ksel]))});
+on("[data-newdoc]",()=>openDrawer("Add a doc",`<form id="kForm"><label class="fld">Title<input name="t" required maxlength="200" placeholder="Services and prices"></label><label class="fld">Who uses it<select name="a"><option value="">Everyone</option>${ORDER.map(k=>`<option value="${k}">${A[k].god}</option>`).join("")}</select></label><label class="fld">What it says<textarea name="b" rows="9" required placeholder="Write it like you'd brief a new hire."></textarea></label><button class="btn primary">Add doc</button></form>`));
+function renderMemory(){$("#memList").innerHTML=MEM.length?MEM.map((m,i)=>`<div class="row"><span class="main"><b class="wrap">${m[1]}</b><small>${m[0]} · saved ${m[2]}</small></span><button class="icon-btn" data-mem="${i}" aria-label="Delete this fact"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></svg></button></div>`).join(""):emptyHTML("Nothing saved yet","When you tell your team something they should keep, they save it here.")}
+on("[data-mem]",b=>{MEM.splice(+b.dataset.mem,1);renderMemory();toast("Deleted. Your team won't use it anymore.")});
+
+/* ---------- model picker ---------- */
+const MODELS=[["auto","Auto","Sonnet 5.5 for everything","Fast"],["opus","Opus 5.5","Smartest, for plans and research","Slower"],["sonnet","Sonnet 5.5","Great writing, quicker","Fast"],["haiku","Haiku 5.5","Short tasks and quick answers","Fastest"]];
+let model="auto";
+function toggleMP(show){$("#mp").classList.toggle("on",show);$("#mpBtn").setAttribute("aria-expanded",show)}
+$("#mpBtn").addEventListener("click",e=>{e.stopPropagation();$("#mp").innerHTML="<h5>Choose your AI model</h5>"+MODELS.map(m=>`<button type="button" role="option" aria-selected="${model===m[0]}" data-model="${m[0]}"><span><b>${m[1]}</b><br><small>${m[2]}</small></span><span class="rt">${m[3]}${model===m[0]?" ✓":""}</span></button>`).join("");toggleMP(!$("#mp").classList.contains("on"))});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-model]");if(b){model=b.dataset.model;$("#mpLbl").textContent=MODELS.find(m=>m[0]===model)[1];toggleMP(false)}else if(!e.target.closest("#mp"))toggleMP(false)});
+
+/* ---------- search ---------- */
+const PAGES=[["home","Home"],["usecases","Use cases"],["approvals","Approvals"],["team","Team"],["routines","Routines"],["automations","Automations"],["integrations","Integrations"],["meetings","Meetings"],["knowledge","Knowledge"],["memory","Memory"]];
 let palSel=0,palItems=[];
-function renderPal(){
-  const q=$("#palIn").value.toLowerCase().trim();
-  const acts=[{l:"New request",go:()=>{location.hash="home";setTimeout(()=>$("#homeInput").focus(),80)},i:'<span class="pi">+</span>',k:"Action"},{l:"Teach your team something",go:()=>{location.hash="knowledge";setTimeout(()=>$("#teachIn").focus(),80)},i:'<span class="pi">✎</span>',k:"Action"}];
-  const pages=PAGES.map(p=>({l:p[1],go:()=>location.hash=p[0],i:`<span class="pi">${p[2]}</span>`,k:"Page"}));
-  const ags=ORDER.map(k=>({l:`${A[k].god} · ${A[k].name}`,go:()=>location.hash="agent/"+k,i:`<img src="${IMG(k)}" alt="">`,k:"Teammate"}));
-  const all=[...acts,...pages,...ags].filter(x=>!q||x.l.toLowerCase().includes(q));
-  palItems=all;palSel=Math.min(palSel,Math.max(all.length-1,0));
-  let html="",last="";all.forEach((x,i)=>{if(x.k!==last){html+=`<h5>${x.k==="Teammate"?"Teammates":x.k==="Page"?"Pages":"Actions"}</h5>`;last=x.k}html+=`<button data-pi="${i}" class="${i===palSel?"on":""}">${x.i}${esc(x.l)}</button>`});
-  $("#palL").innerHTML=html||emptyHTML("No results","Try another word.");
-}
-function openPal(){$("#pal").classList.add("on");$("#palIn").value="";palSel=0;renderPal();setTimeout(()=>$("#palIn").focus(),20)}
+function renderPal(){const q=$("#palIn").value.toLowerCase().trim();
+  palItems=[...PAGES.map(p=>({l:p[1],to:p[0],k:"Pages",i:'<span class="pi"><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></span>'})),...ORDER.map(k=>({l:`${A[k].god} · ${A[k].name}`,to:"agent/"+k,k:"Teammates",i:`<img src="${IMG(k)}" alt="">`}))].filter(x=>!q||x.l.toLowerCase().includes(q));
+  palSel=Math.min(palSel,Math.max(palItems.length-1,0));let last="";
+  $("#palL").innerHTML=palItems.map((x,i)=>`${x.k!==last?`<h5>${last=x.k}</h5>`:""}<button data-pi="${i}" class="${i===palSel?"on":""}">${x.i}${x.l}</button>`).join("")||emptyHTML("No results","Try another word.")}
+function openPal(){$("#pal").classList.add("on");$("#palIn").value="";palSel=0;renderPal();$("#palIn").focus()}
 function closePal(){$("#pal").classList.remove("on")}
-function runPal(i){const x=palItems[i];if(!x)return;closePal();x.go()}
-document.addEventListener("click",e=>{if(e.target.closest("[data-pal]"))openPal();else if(e.target.id==="pal")closePal();const b=e.target.closest("[data-pi]");if(b)runPal(+b.dataset.pi)});
+function runPal(i){if(!palItems[i])return;closePal();location.hash=palItems[i].to}
+on("[data-pal]",openPal);on("[data-pi]",b=>runPal(+b.dataset.pi));$("#pal").addEventListener("click",e=>{if(e.target.id==="pal")closePal()});
 document.addEventListener("keydown",e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"){e.preventDefault();$("#pal").classList.contains("on")?closePal():openPal()}});
 $("#palIn").addEventListener("input",()=>{palSel=0;renderPal()});
-$("#palIn").addEventListener("keydown",e=>{if(e.key==="ArrowDown"){e.preventDefault();palSel=(palSel+1)%palItems.length;renderPal()}else if(e.key==="ArrowUp"){e.preventDefault();palSel=(palSel-1+palItems.length)%palItems.length;renderPal()}else if(e.key==="Enter"){e.preventDefault();runPal(palSel)}});
+$("#palIn").addEventListener("keydown",e=>{const n=palItems.length;if(!n)return;if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();palSel=(palSel+(e.key==="ArrowDown"?1:-1)+n)%n;renderPal()}else if(e.key==="Enter"){e.preventDefault();runPal(palSel)}});
 
-/* ---------- mobile more ---------- */
-document.addEventListener("click",e=>{if(!e.target.closest("[data-more]"))return;openDrawer("More",`<div class="card list">${[["contacts","Contacts"],["meetings","Meetings"],["routines","Routines"],["reports","Reports"],["apps","Apps"]].map(p=>`<a class="row" href="#${p[0]}" data-close><span class="main"><b>${p[1]}</b></span><svg class="ico sm" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></a>`).join("")}</div><div class="card list" style="margin-top:12px"><button class="row" data-toast="Invite link copied"><span class="main"><b>Invite your crew</b></span></button><button class="row" data-toast="Referral link copied"><span class="main"><b>Rewards</b><small>Give $200, get 30%</small></span></button></div>`)});
-
-/* ---------- router ---------- */
+/* ---------- pages ---------- */
+const MORE=["usecases","routines","automations","integrations","meetings","memory"];
+on("[data-more]",()=>openDrawer("More",`<div class="card list">${MORE.map(p=>`<a class="row" href="#${p}" data-close><span class="main"><b>${PAGES.find(x=>x[0]===p)[1]}</b></span><svg class="ico sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>`).join("")}</div><a class="btn primary" style="margin-top:16px;width:100%;justify-content:center" href="https://chat.morningtelos.com/#signup">Start your free trial</a>`));
+function refresh(){renderHome();renderAppr();renderTeam();renderKnowledge();renderApps();$("#auList").innerHTML=flowRows();paintAgent()}
 function show(){
-  let [v,arg]=(location.hash.slice(1)||"home").split("/");
+  let[v,arg]=(location.hash.slice(1)||"home").split("/");
+  if(v==="apps")v="integrations";
   if(!document.getElementById("v-"+v))v="home";
   $$(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));
-  const navV=v==="agent"?"team":v==="chat"?"home":v;
-  $$("[data-v]").forEach(a=>{const on=a.dataset.v===navV||(a.dataset.v==="more"&&["contacts","meetings","routines","reports","apps"].includes(navV));a.classList.toggle("on",on);if(a.tagName==="A")a.toggleAttribute("aria-current",on)});
-  if(v!=="agent")window._agent=null;
-  if(v==="agent")openAgent(A[arg]?arg:"chief");
-  if(v==="reports")renderChart();
+  const nav=v==="agent"?"team":v==="chat"?"home":v;
+  $$("[data-v]").forEach(a=>{const cur=a.dataset.v===nav||(a.dataset.v==="more"&&MORE.includes(nav));a.classList.toggle("on",cur);if(a.tagName==="A"){if(cur)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")}});
+  window._agent=null;if(v==="agent")openAgent(A[arg]?arg:"chief");
   if($("#dw").classList.contains("on"))closeDrawer();
-  if(v!=="chat")window.scrollTo({top:0});
-  document.title=(v==="home"?"Home":v==="agent"?A[window._agent].god:v[0].toUpperCase()+v.slice(1))+" · Morning Telos";
+  window.scrollTo(0,0);
+  document.title=(v==="agent"?A[window._agent].god:v==="chat"?"Chat":PAGES.find(p=>p[0]===v)[1])+" · Morning Telos demo";
 }
 window.addEventListener("hashchange",show);
-renderHome();renderTeam();renderMeetings();renderAppr();renderContacts();renderRoutines();renderApps();renderKnowledge();show();
+if(location.hash==="#chat")location.hash="home";
+renderCases();renderRoutines();renderMeetings();renderMemory();refresh();show();
 </script>
 </body>
 </html>
