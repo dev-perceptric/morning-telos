@@ -153,6 +153,72 @@ def signature(a):
 '''
 
 
+
+def phone_section(a):
+    """A phone with an example chat, beside a short pitch. Only for agents with a "phone" entry; the rest get nothing.
+    Each invite is approved on its own, the same as in the app."""
+    ph = a.get("phone")
+    if not ph:
+        return ""
+    k, n = a["key"], a["name"]
+    msgs, dl = "", 0.3
+    for m in ph["you"]:
+        msgs += f'<div class="msg you" style="--dl:{dl:.1f}s"><span class="b">{m}</span></div>'
+        dl += 0.9
+    msgs += f'<div class="msg" style="--dl:{dl:.1f}s"><img class="fav" src="/img/team/{k}-face.webp" alt=""><span class="b">{ph["reply"]}</span></div>'
+    dl += 0.8
+    for i, (title, when) in enumerate(ph["invites"]):
+        msgs += (f'<div class="msg inv" style="--dl:{dl + i * .3:.1f}s;--ok:{dl + 1.6 + i * .9:.1f}s"><div class="invcard"><b>{title}</b><small>{when}</small>'
+                 '<span class="invbtn"><i aria-hidden="true">Approve and send</i><i>Invite sent &#10003;</i></span></div></div>')
+    text = ''.join(f'<p class="rv" style="--d:{.1 + i * .08:.2f}s">{t}</p>' for i, t in enumerate(ph["text"]))
+    return f'''  <section class="ph" id="phone">
+    <div class="wrap ph-grid">
+      <div class="ph-copy">
+        <h2 class="big rv">{ph["head"]}</h2>
+        {text}
+        <a class="btn btn-dark btn-lg rv" style="--d:.3s" href="https://chat.morningtelos.com/#signup">Start free trial <span class="arr">&rarr;</span></a>
+      </div>
+      <div class="ph-side">
+        <div class="phone draw">
+          <div class="ph-top"><img src="/img/team/{k}-face.webp" alt="" width="36" height="36"><div><b>{n}</b><small>AI {a["role_long"]}</small></div></div>
+          <div class="ph-chat">{msgs}</div>
+        </div>
+        <p class="ph-note">Example chat. Names and times are made up.</p>
+      </div>
+    </div>
+  </section>
+
+'''
+
+
+PHONE_CSS = '''
+  .ph { padding: 110px 0; background: linear-gradient(to bottom, var(--ivory), var(--clay-bg) 45%, var(--ivory)); }
+  .ph-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+  .ph-copy p { font-size: 19px; color: var(--ink-3); max-width: 46ch; margin-top: 20px; }
+  .ph-copy .btn { margin-top: 32px; }
+  .ph-side { justify-self: center; width: 100%; max-width: 360px; }
+  .phone { border: 9px solid var(--ink); border-radius: 46px; background: var(--white); overflow: hidden; box-shadow: 0 50px 90px -50px rgba(46,41,38,.6); }
+  .ph-top { display: flex; align-items: center; gap: 10px; padding: 18px 20px 14px; border-bottom: 1px solid var(--line); }
+  .ph-top img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+  .ph-top b { display: block; font-size: 15px; font-weight: 600; line-height: 1.25; } .ph-top small { font-size: 12.5px; color: var(--ink-3); }
+  .ph-chat { display: grid; gap: 10px; align-content: start; padding: 18px 14px 26px; min-height: 500px; }
+  .phone.in .msg { opacity: 1; transform: none; }
+  .phone .msg .fav { width: 26px; height: 26px; }
+  .phone .msg .b { max-width: 250px; padding: 10px 13px; font-size: 14px; }
+  .phone .msg.inv { padding-left: 36px; }
+  .invcard { width: 100%; border: 1px solid var(--line); border-radius: 14px; padding: 12px 13px; background: var(--white); box-shadow: 0 14px 30px -22px rgba(46,41,38,.4); }
+  .invcard b { display: block; font-size: 14px; font-weight: 600; }
+  .phone .invcard small { font-size: 13px; font-weight: 400; color: var(--ink-3); margin: 2px 0 10px; }
+  .invbtn { display: grid; border-radius: 8px; font-size: 13px; font-weight: 600; text-align: center; background: var(--orange-ink); color: #fff; transition: background .4s var(--ok), color .4s var(--ok); }
+  .invbtn i { grid-area: 1 / 1; padding: 7px 12px; font-style: normal; transition: opacity .3s var(--ok); }
+  .invbtn i + i { opacity: 0; }
+  .phone.in .invbtn { background: var(--clay-bg); color: var(--orange-ink); }
+  .phone.in .invbtn i { opacity: 0; } .phone.in .invbtn i + i { opacity: 1; }
+  .ph-note { margin-top: 16px; text-align: center; font-size: 13px; color: var(--ink-3); }
+  @media (max-width: 900px) { .ph { padding: 72px 0; } .ph-grid { grid-template-columns: 1fr; gap: 44px; } .ph-chat { min-height: 0; } }
+'''
+
+
 CSS = '''
   .hero.svc .statue { mix-blend-mode: normal; -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); }
   .hero .crumb b { color: var(--clay); font-weight: 500; }
@@ -407,6 +473,14 @@ AGENTS = [
             ("you", "Yes, offer all three."),
             ("card", "Invite to Sam Patel", "Hi Sam, would one of these work for a 30 minute call? Tue 10 AM, Wed 2 PM or Fri 3 PM (ET). Just reply with the one you like.", ["Approve and send", "Edit"]),
         ],
+        phone=dict(
+            head='Two calls to book? <span class="clay">Just tell Cleo.</span>',
+            text=["Booking a call usually means opening your calendar, picking a time and writing the invite. It's a small job, so it's easy to leave until tonight.",
+                  "Tell Cleo who you need to see. She checks your calendar, finds times that fit and writes the invites, and they go out once you say yes."],
+            you=["Book Maria for a 30 minute walkthrough on Thursday at 2.", "I need a call with Dev this week too. Can you find me a free morning?"],
+            reply="You're free at both of these times. Here are the invites, ready for your OK.",
+            invites=[("Walkthrough with Maria", "Thu, 2:00 to 2:30 PM ET"), ("Call with Dev", "Wed, 9:30 to 10:00 AM ET")],
+        ),
         outc_head='What Cleo <span class="clay">is built for.</span>',
         outcomes=[(0, "double bookings", "she checks before every offer"), (0, "invites", "sent without your OK"), (1, "look", "at your whole week, every Monday"), (24, "/7", "answering booking requests")],
         outc_note="What Cleo is built to do. She works from your real calendar.",
@@ -672,7 +746,8 @@ def make(a):
         crumb='<b>AI employees</b>',
         second_cta=(f"See {n} work", "demo"), proof="14 days free. You approve everything before it goes out.",
         img=f"team/{k}.webp", img_h=IMG_H[k], name_full=f"{n}, AI {a['role_long']}",
-        audience="Small business owners", signature=signature(dict(a, name=n, title_word=t)), css=CSS + CHIPS.get(k, ""),
+        audience="Small business owners", signature=signature(dict(a, name=n, title_word=t)), css=CSS + (PHONE_CSS if a.get("phone") else "") + CHIPS.get(k, ""),
+        after_stall=phone_section(dict(a, name=n)),
         before_faq=team_strip(k),
     )
     p["name"] = f"{n} {t}"

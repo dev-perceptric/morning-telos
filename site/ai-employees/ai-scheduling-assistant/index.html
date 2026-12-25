@@ -48,6 +48,31 @@
   @media (max-width: 1000px) { .agsig .head { grid-template-columns: 1fr; gap: 18px; } .agsig-grid { grid-template-columns: 1fr; } }
   @media (max-width: 640px) { .chat-body { padding: 16px; min-height: 0; } .agsig { padding-bottom: 80px; } }
 
+  .ph { padding: 110px 0; background: linear-gradient(to bottom, var(--ivory), var(--clay-bg) 45%, var(--ivory)); }
+  .ph-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+  .ph-copy p { font-size: 19px; color: var(--ink-3); max-width: 46ch; margin-top: 20px; }
+  .ph-copy .btn { margin-top: 32px; }
+  .ph-side { justify-self: center; width: 100%; max-width: 360px; }
+  .phone { border: 9px solid var(--ink); border-radius: 46px; background: var(--white); overflow: hidden; box-shadow: 0 50px 90px -50px rgba(46,41,38,.6); }
+  .ph-top { display: flex; align-items: center; gap: 10px; padding: 18px 20px 14px; border-bottom: 1px solid var(--line); }
+  .ph-top img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+  .ph-top b { display: block; font-size: 15px; font-weight: 600; line-height: 1.25; } .ph-top small { font-size: 12.5px; color: var(--ink-3); }
+  .ph-chat { display: grid; gap: 10px; align-content: start; padding: 18px 14px 26px; min-height: 500px; }
+  .phone.in .msg { opacity: 1; transform: none; }
+  .phone .msg .fav { width: 26px; height: 26px; }
+  .phone .msg .b { max-width: 250px; padding: 10px 13px; font-size: 14px; }
+  .phone .msg.inv { padding-left: 36px; }
+  .invcard { width: 100%; border: 1px solid var(--line); border-radius: 14px; padding: 12px 13px; background: var(--white); box-shadow: 0 14px 30px -22px rgba(46,41,38,.4); }
+  .invcard b { display: block; font-size: 14px; font-weight: 600; }
+  .phone .invcard small { font-size: 13px; font-weight: 400; color: var(--ink-3); margin: 2px 0 10px; }
+  .invbtn { display: grid; border-radius: 8px; font-size: 13px; font-weight: 600; text-align: center; background: var(--orange-ink); color: #fff; transition: background .4s var(--ok), color .4s var(--ok); }
+  .invbtn i { grid-area: 1 / 1; padding: 7px 12px; font-style: normal; transition: opacity .3s var(--ok); }
+  .invbtn i + i { opacity: 0; }
+  .phone.in .invbtn { background: var(--clay-bg); color: var(--orange-ink); }
+  .phone.in .invbtn i { opacity: 0; } .phone.in .invbtn i + i { opacity: 1; }
+  .ph-note { margin-top: 16px; text-align: center; font-size: 13px; color: var(--ink-3); }
+  @media (max-width: 900px) { .ph { padding: 72px 0; } .ph-grid { grid-template-columns: 1fr; gap: 44px; } .ph-chat { min-height: 0; } }
+
   .chip.f4 { left: -2%; right: auto; top: 86%; }
 </style>
 
@@ -146,6 +171,23 @@
             </div></div>
         </li>
       </ol>
+    </div>
+  </section>
+
+  <section class="ph" id="phone">
+    <div class="wrap ph-grid">
+      <div class="ph-copy">
+        <h2 class="big rv">Two calls to book? <span class="clay">Just tell Cleo.</span></h2>
+        <p class="rv" style="--d:0.10s">Booking a call usually means opening your calendar, picking a time and writing the invite. It's a small job, so it's easy to leave until tonight.</p><p class="rv" style="--d:0.18s">Tell Cleo who you need to see. She checks your calendar, finds times that fit and writes the invites, and they go out once you say yes.</p>
+        <a class="btn btn-dark btn-lg rv" style="--d:.3s" href="https://chat.morningtelos.com/#signup">Start free trial <span class="arr">&rarr;</span></a>
+      </div>
+      <div class="ph-side">
+        <div class="phone draw">
+          <div class="ph-top"><img src="/img/team/cleo-face.webp" alt="" width="36" height="36"><div><b>Cleo</b><small>AI Scheduling Assistant</small></div></div>
+          <div class="ph-chat"><div class="msg you" style="--dl:0.3s"><span class="b">Book Maria for a 30 minute walkthrough on Thursday at 2.</span></div><div class="msg you" style="--dl:1.2s"><span class="b">I need a call with Dev this week too. Can you find me a free morning?</span></div><div class="msg" style="--dl:2.1s"><img class="fav" src="/img/team/cleo-face.webp" alt=""><span class="b">You're free at both of these times. Here are the invites, ready for your OK.</span></div><div class="msg inv" style="--dl:2.9s;--ok:4.5s"><div class="invcard"><b>Walkthrough with Maria</b><small>Thu, 2:00 to 2:30 PM ET</small><span class="invbtn"><i aria-hidden="true">Approve and send</i><i>Invite sent &#10003;</i></span></div></div><div class="msg inv" style="--dl:3.2s;--ok:5.4s"><div class="invcard"><b>Call with Dev</b><small>Wed, 9:30 to 10:00 AM ET</small><span class="invbtn"><i aria-hidden="true">Approve and send</i><i>Invite sent &#10003;</i></span></div></div></div>
+        </div>
+        <p class="ph-note">Example chat. Names and times are made up.</p>
+      </div>
     </div>
   </section>
 
