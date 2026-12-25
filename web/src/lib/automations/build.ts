@@ -3,8 +3,10 @@
 // login is this workspace's own and for that app, and every required field is filled), and buildFlow writes it to the
 // flow's draft with Activepieces' flow operations (UPDATE_TRIGGER, ADD_ACTION). A draft never runs on its own: only
 // turnOn (flows.ts) puts it live, after the owner's OK.
+// A step in an app connected on the Integrations page is checked and written by apps.ts.
 // Pure: the session and the network come in as deps. Not "server-only".
 
+import { kitFor, resolveKitStep, withPass, type AppLink } from "./apps.ts";
 import { ApError, arr, obj, str, type ApNet } from "./client.ts";
 import { appDetails, BLOCKED_ACTIONS, flowOp, getFlow, getRun, pieceName, RUNNING, shortName, stepsOf, type ConnectionInfo } from "./flows.ts";
 import type { Session } from "./tenant.ts";
@@ -71,8 +73,12 @@ export function missingFields(props: J, input: J): string[] {
 }
 
 type Resolved = { title: string; trigger: J; actions: J[] };
+/** Whose automation it is, and the apps connected on the Integrations page. */
+export type Owner = { ws: string; link: AppLink };
 
-async function resolveStep(s: StepSpec, kind: "trigger" | "action", where: string, base: string, net: ApNet | undefined, logins: ConnectionInfo[]): Promise<Checked<J>> {
+async function resolveStep(s: StepSpec, kind: "trigger" | "action", where: string, base: string, net: ApNet | undefined, logins: ConnectionInfo[], owner?: Owner): Promise<Checked<J>> {
+  const kit = kitFor(s.app, owner?.link, logins);
+  if (owner && kit) return resolveKitStep(s, kit, kind, where, { ...owner, base, net });
   const piece = await appDetails(base, s.app, net);
   if (!piece) return { ok: false, error: `${where}: ${shortName(s.app)} isn't an app we have. Check list_apps.` };
   const list = obj(kind === "trigger" ? piece.triggers : piece.actions);
@@ -93,8 +99,8 @@ async function resolveStep(s: StepSpec, kind: "trigger" | "action", where: strin
 }
 
 /** Checks the plan against the apps and this workspace's own logins. */
-export async function resolveSpec(spec: FlowSpec, base: string, logins: ConnectionInfo[], net?: ApNet): Promise<Checked<Resolved>> {
-  const all = await Promise.all([resolveStep(spec.trigger, "trigger", "trigger", base, net, logins), ...spec.steps.map((s, i) => resolveStep(s, "action", stepName(i), base, net, logins))]);
+export async function resolveSpec(spec: FlowSpec, base: string, logins: ConnectionInfo[], net?: ApNet, owner?: Owner): Promise<Checked<Resolved>> {
+  const all = await Promise.all([resolveStep(spec.trigger, "trigger", "trigger", base, net, logins, owner), ...spec.steps.map((s, i) => resolveStep(s, "action", stepName(i), base, net, logins, owner))]);
   const bad = all.find((r) => !r.ok);
   if (bad && !bad.ok) return bad;
   const [trigger, ...actions] = all.map((r) => (r as { value: J }).value);
@@ -102,7 +108,7 @@ export async function resolveSpec(spec: FlowSpec, base: string, logins: Connecti
 }
 
 /** Writes the plan to a new flow, or over an existing flow's draft. Returns the flow. */
-export async function buildFlow(s: Session, r: Resolved, flowId: string | null): Promise<J> {
+export async function buildFlow(s: Session, r: Resolved, flowId: string | null, link?: AppLink): Promise<J> {
   const start = flowId ? await getFlow(s, flowId) : obj(await s.call({ method: "POST", path: "/v1/flows", json: { displayName: r.title, projectId: s.projectId } }));
   if (str(start.projectId) !== s.projectId) throw new ApError(0, "OTHER_PROJECT", "That automation isn't in this workspace.");
   const id = str(start.id);
@@ -112,7 +118,7 @@ export async function buildFlow(s: Session, r: Resolved, flowId: string | null):
   const afterTrigger = await flowOp(s, id, "UPDATE_TRIGGER", r.trigger);
   return r.actions.reduce<Promise<J>>(async (prev, action, i) => {
     await prev;
-    return flowOp(s, id, "ADD_ACTION", { parentStep: i === 0 ? TRIGGER_NAME : stepName(i - 1), action });
+    return flowOp(s, id, "ADD_ACTION", { parentStep: i === 0 ? TRIGGER_NAME : stepName(i - 1), action: withPass(action, s.workspaceId, id, link) });
   }, Promise.resolve(afterTrigger));
 }
 
@@ -125,11 +131,17 @@ const clip = (v: unknown) => {
   return t.length > MAX_OUTPUT ? `${t.slice(0, MAX_OUTPUT)}...` : t;
 };
 
+/** A web call's output without its headers, which can hold a secret and mean nothing to the owner. */
+function withoutHeaders(output: unknown): unknown {
+  const { headers, ...rest } = obj(output);
+  return headers === undefined ? output : rest;
+}
+
 /** What one step did in a run: its status, and its output or error, cut short. */
 export function stepOutcome(run: J, step: string): StepResult {
   const st = obj(obj(run.steps)[step]);
   const failed = str(st.status) === "FAILED";
-  return { step, status: str(st.status) || str(run.status), output: clip(failed ? (st.errorMessage ?? st.output) : st.output) };
+  return { step, status: str(st.status) || str(run.status), output: clip(failed ? (st.errorMessage ?? withoutHeaders(st.output)) : withoutHeaders(st.output)) };
 }
 
 export type Waiting = { sleep: (ms: number) => Promise<void>; pollMs: number; maxMs: number };

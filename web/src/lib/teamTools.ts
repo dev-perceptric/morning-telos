@@ -36,7 +36,7 @@ import { composeTools, type ToolSource } from "./toolRegistry.ts";
 import { MEETING_COLUMNS, type Meeting } from "./meetingNotes.ts";
 import { meetingToolSource, type MeetingToolDeps } from "./meetingTools.ts";
 import { automationToolSource, isAutomationApproval, runAutomationApproval, type AutomationToolDeps } from "./automations/tools.ts";
-import { automationsBase, sessionOf } from "./automations/server.ts";
+import { appLink, automationsBase, sessionOf } from "./automations/server.ts";
 
 // One MCP client for the process, so sessions and tool lists are shared between requests (kept per brand key).
 let shared: McpClient | null = null;
@@ -143,6 +143,7 @@ export function automationDeps(db: SupabaseClient, log?: (message: string) => vo
     saveApproval: store.save,
     activity: store.activity,
     wait: { sleep: (ms) => new Promise((r) => setTimeout(r, ms)), pollMs: TEST_POLL_MS, maxMs: TEST_STEP_MAX_MS },
+    apps: appLink(db, log),
     log,
   };
 }

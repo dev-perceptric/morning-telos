@@ -84,6 +84,9 @@ services:
       ACTIVEPIECES_ADMIN_EMAIL: ${ACTIVEPIECES_ADMIN_EMAIL:-}
       ACTIVEPIECES_ADMIN_PASSWORD: ${ACTIVEPIECES_ADMIN_PASSWORD:-}
       ACTIVEPIECES_OAUTH_APPS: ${ACTIVEPIECES_OAUTH_APPS:-}
+      # Where Activepieces calls the app back, on the private network, to run a step in an app connected on the
+      # Integrations page. Without it the app uses APP_URL.
+      AUTOMATIONS_STEP_URL: http://web-new:3000
       # The browser copies of these are set at build time from repo variables. These are for server code.
       NEXT_PUBLIC_SENTRY_DSN: ${NEXT_PUBLIC_SENTRY_DSN:-}
       NEXT_PUBLIC_POSTHOG_KEY: ${NEXT_PUBLIC_POSTHOG_KEY:-}

@@ -111,10 +111,24 @@ export async function appDetails(base: string, app: unknown, net?: ApNet, now = 
 }
 const NOT_FOUND = 404;
 
+const engineCache = new Map<string, { at: number; piece: J }>();
+/**
+ * The http or webhook piece's name and version, for the steps we write ourselves (apps.ts). Archon can't pick http:
+ * pieceName refuses it.
+ */
+export async function enginePiece(base: string, app: "http" | "webhook", net?: ApNet, now = Date.now()): Promise<{ pieceName: string; pieceVersion: string }> {
+  const name = `${PIECE_PREFIX}${app}`;
+  const kept = engineCache.get(name);
+  const piece = kept && now - kept.at < PIECES_TTL_MS ? kept.piece : obj(await apCall(base, { method: "GET", path: `/v1/pieces/${name}` }, net));
+  engineCache.set(name, { at: now, piece });
+  return { pieceName: name, pieceVersion: str(piece.version) };
+}
+
 /** For tests: forget the kept apps. */
 export const resetAppCacheForTests = () => {
   pieces = null;
   pieceCache.clear();
+  engineCache.clear();
 };
 
 // ─────────────── ids ───────────────
@@ -167,12 +181,43 @@ export async function removeConnection(s: Session, id: unknown): Promise<void> {
 export type StepInfo = { name: string; app: string; action: string; label: string };
 export type FlowInfo = { id: string; name: string; on: boolean; published: boolean; unpublishedChanges: boolean; trigger: StepInfo | null; steps: StepInfo[]; updated: string };
 
+/** The header Composio's events reach an automation with. Its value is startValue(). */
+export const EVENT_HEADER = "x-telos-event";
+type Start = { app: string; action: string; config: J };
+/**
+ * What starts an automation from a connected app, kept in the secret that its webhook trigger checks. Activepieces
+ * drops any field it doesn't know, so this is the one place in the trigger that can hold it.
+ */
+export const startValue = (secret: string, start: Start) => `${secret}.${encodeURIComponent(JSON.stringify(start))}`;
+/** The trigger or action in a connected app behind a step that apps.ts wrote, or null for any other step. */
+export function connectedStep(settings: J): Start | null {
+  const input = obj(settings.input);
+  const auth = obj(input.authFields);
+  try {
+    if (str(settings.pieceName) === `${PIECE_PREFIX}http`) {
+      const q = new URL(str(input.url)).searchParams;
+      return { app: q.get("app") ?? "", action: q.get("action") ?? "", config: {} };
+    }
+    if (str(auth.headerName) !== EVENT_HEADER) return null;
+    const value = str(auth.headerValue);
+    const start = obj(JSON.parse(decodeURIComponent(value.slice(value.indexOf(".") + 1))));
+    return { app: str(start.app), action: str(start.action), config: obj(start.config) };
+  } catch {
+    return null;
+  }
+}
+/** The step's app and action, the connected app's own when it has one. */
+function faceOf(settings: J, action: string): { app: string; action: string } {
+  const at = connectedStep(settings);
+  return at ? { app: at.app, action: at.action } : { app: shortName(str(settings.pieceName)), action };
+}
+
 /** The trigger and its steps, in order. */
 export function stepsOf(trigger: J): StepInfo[] {
   const chain = (at: J, depth: number): J[] => (str(at.name) && depth < MAX_STEPS_READ ? [at, ...chain(obj(at.nextAction), depth + 1)] : []);
   return chain(obj(trigger.nextAction), 0).map((at) => {
     const st = obj(at.settings);
-    return { name: str(at.name), app: shortName(str(st.pieceName)), action: str(st.actionName) || str(at.type), label: str(at.displayName) };
+    return { name: str(at.name), ...faceOf(st, str(st.actionName) || str(at.type)), label: str(at.displayName) };
   });
 }
 const MAX_STEPS_READ = 50;
@@ -188,7 +233,7 @@ export function flowInfo(f: J): FlowInfo {
     on: str(f.status) === "ENABLED",
     published,
     unpublishedChanges: published && str(v.state) === "DRAFT",
-    trigger: str(ts.pieceName) ? { name: str(t.name), app: shortName(str(ts.pieceName)), action: str(ts.triggerName), label: str(t.displayName) } : null,
+    trigger: str(ts.pieceName) ? { name: str(t.name), ...faceOf(ts, str(ts.triggerName)), label: str(t.displayName) } : null,
     steps: stepsOf(t),
     updated: str(f.updated),
   };
@@ -218,6 +263,13 @@ export async function deleteFlow(s: Session, id: unknown): Promise<void> {
 }
 
 /** Turns a flow on: publishes its newest version when it has unpublished changes, else switches it on. */
+/** The flow with the version that runs. getFlow gives the draft, which can hold a change that was never turned on. */
+export async function getLiveFlow(s: Session, id: unknown): Promise<J> {
+  const f = await getFlow(s, id);
+  const live = str(f.publishedVersionId);
+  if (!live || str(obj(f.version).id) === live) return f;
+  return obj(await s.call({ method: "GET", path: `/v1/flows/${str(f.id)}`, query: { versionId: live } }));
+}
 export async function turnOn(s: Session, id: unknown): Promise<J> {
   const f = await getFlow(s, id);
   const v = obj(f.version);

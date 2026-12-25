@@ -64,6 +64,7 @@ const FIXED: Record<string, string> = {
   AP_POSTGRES_USERNAME: "activepieces",
   AP_REDIS_HOST: "activepieces-redis",
   AP_REDIS_PORT: '"6379"',
+  AUTOMATIONS_STEP_URL: "http://web-new:3000",
   POSTGRES_DB: "activepieces",
   POSTGRES_USER: "activepieces",
 };
@@ -73,7 +74,7 @@ const RENAMED: Record<string, string> = { POSTGRES_PASSWORD: "AP_POSTGRES_PASSWO
 test("web-compose.yml passes every key in .env.example from the server environment", () => {
   const web = service("web-new");
   for (const key of exampleKeys) {
-    if (BACKUP_SERVICE_ONLY.has(key) || DEPLOY_ONLY.has(key) || AUTOMATIONS_ONLY.has(key)) continue;
+    if (BACKUP_SERVICE_ONLY.has(key) || DEPLOY_ONLY.has(key) || AUTOMATIONS_ONLY.has(key) || key in FIXED) continue;
     assert.ok(web.includes(`${key}: \${${key}:-}`), `the web-new service is missing ${key}: \${${key}:-}`);
   }
 });

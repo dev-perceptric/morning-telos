@@ -1,8 +1,9 @@
 import * as Sentry from "@sentry/nextjs";
+import { kitFor, switchOff, switchOn } from "@/lib/automations/apps";
 import { ApError } from "@/lib/automations/client";
 import { loginForm, loginValue, startOAuth } from "@/lib/automations/connect";
-import { allApps, appDetails, listConnections, removeConnection, saveConnection, searchApps, turnOff, turnOn, flowInfo } from "@/lib/automations/flows";
-import { automationsBase, oauthApps, sessionOf } from "@/lib/automations/server";
+import { allApps, appDetails, listConnections, removeConnection, saveConnection, searchApps, flowInfo } from "@/lib/automations/flows";
+import { appLink, automationsBase, oauthApps, sessionOf } from "@/lib/automations/server";
 import { AUTOMATION_MESSAGES } from "@/lib/automations/tenant";
 import { flowsWithRuns } from "@/lib/automations/tools";
 import { envKeyring } from "@/lib/sealing";
@@ -13,7 +14,8 @@ import { NEEDS, type Action } from "@/lib/workspace";
 // Activepieces only as this workspace's own user, in its own project (src/lib/automations/tenant.ts).
 //   overview     members: the automations with their last run, and the app logins
 //   apps         members: apps that match { q }
-//   form         owners and admins: what logging in to { app } asks for
+//   form         owners and admins: what logging in to { app } asks for. kind "integrations" for an app that connects
+//                once for the whole team, on the Integrations page
 //   connect      owners and admins: { app, answers } saves the login in the workspace's project
 //   oauth        owners and admins: { app } answers with the app's own sign-in page (back at /api/automations/oauth)
 //   disconnect   owners and admins: { id } removes a login
@@ -43,6 +45,8 @@ export async function POST(request: Request) {
   const db = adminClient();
   if (!db) return reply({ error: "Add SUPABASE_SECRET_KEY to the server's settings." }, 500);
 
+  const link = appLink(db, log);
+
   try {
     if (action === "overview") {
       const s = await sessionOf(db, ws, false);
@@ -57,7 +61,10 @@ export async function POST(request: Request) {
     }
     const piece = action === "form" || action === "connect" || action === "oauth" ? await appDetails(base, body.app) : null;
     if ((action === "form" || action === "connect" || action === "oauth") && !piece) return reply({ error: "That app can't be connected." }, 404);
-    if (action === "form") return reply({ form: loginForm(piece!, oauthApps()) });
+    if (action === "form") {
+      const form = loginForm(piece!, oauthApps());
+      return reply({ form: kitFor(form.app, link, []) ? { ...form, kind: "integrations", help: "", fields: [] } : form });
+    }
     if (action === "connect") {
       const form = loginForm(piece!, oauthApps());
       const value = loginValue(form, (body.answers ?? {}) as Record<string, unknown>);
@@ -80,7 +87,7 @@ export async function POST(request: Request) {
       await removeConnection(s, body.id);
       return reply({ ok: true });
     }
-    const f = flowInfo(action === "turn_on" ? await turnOn(s, body.flowId) : await turnOff(s, body.flowId));
+    const f = flowInfo(action === "turn_on" ? await switchOn(s, body.flowId, link) : await switchOff(s, body.flowId, link));
     return reply({ flow: { id: f.id, on: f.on } });
   } catch (e) {
     if (e instanceof ApError && e.status > 0 && e.status < 500) return reply({ error: `Activepieces said: ${e.message}` }, 400);
