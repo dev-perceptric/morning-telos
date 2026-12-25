@@ -14,9 +14,11 @@ import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } fr
 import type { ActivityRow } from "../productTools.ts";
 import { AGENTS, type AgentKey } from "../team.ts";
 import type { ToolSource } from "../toolRegistry.ts";
+import { appName } from "../composio/catalog.ts";
+import { forget, INTEGRATIONS_PATH, kitDetails, kitFor, searchKits, switchOff, switchOn, type AppLink } from "./apps.ts";
 import { ApError, arr, obj, str, type ApNet } from "./client.ts";
-import { buildFlow, checkSpec, MAX_STEPS, resolveSpec, stepOutcome, testFlow, TRIGGER_NAME, type Waiting } from "./build.ts";
-import { allApps, appDetails, authOf, BLOCKED_ACTIONS, deleteFlow, flowInfo, getFlow, getRun, isApId, listConnections, listFlows, listRuns, searchApps, shortName, stepsOf, turnOff, turnOn, type FlowInfo } from "./flows.ts";
+import { buildFlow, checkSpec, MAX_STEPS, resolveSpec, stepOutcome, testFlow, TRIGGER_NAME, type Owner, type Waiting } from "./build.ts";
+import { allApps, appDetails, authOf, BLOCKED_ACTIONS, deleteFlow, flowInfo, getFlow, getRun, isApId, listConnections, listFlows, listRuns, searchApps, shortName, stepsOf, type FlowInfo } from "./flows.ts";
 import { AUTOMATION_MESSAGES, type Session } from "./tenant.ts";
 
 /** Approvals saved here carry this as their product. */
@@ -39,6 +41,8 @@ export type AutomationToolDeps = {
   saveApproval: (a: NewApproval) => Promise<{ id: number }>;
   activity: (row: ActivityRow) => Promise<void>;
   wait: Waiting;
+  /** The apps connected on the Integrations page, when this server has them. */
+  apps?: AppLink;
   net?: ApNet;
   log?: (message: string) => void;
 };
@@ -109,13 +113,13 @@ export const AUTOMATION_TOOLS: Readonly<Record<string, Spec>> = {
   list_apps: {
     write: false,
     label: "Automations: finding apps",
-    description: "Find apps to connect (about 500). With query: apps that match, and which ones this business has logged in to. With app: that app's triggers and actions, each with its fields, and this business's logins for it.",
-    properties: { query: { type: "string", description: "Words to look for, like crm or form." }, app: { type: "string", description: "One app's name from the list, like hubspot." } },
+    description: "Find apps to connect (about 500). With query: apps that match, and which ones this business has logged in to. With app: that app's triggers and actions, each with its fields, and this business's logins for it. An app the business connected on the Integrations page needs no other login: leave connection out of its steps.",
+    properties: { query: { type: "string", description: "Words to look for, like crm or form." }, app: { type: "string", description: "One app's name from the list, like hubspot." }, part: { type: "string", description: "With app: one trigger's or action's name, to see its fields, when the app's answer left them out." } },
   },
   connect_app: {
     write: false,
     label: "Automations: asking to connect an app",
-    description: "Asks the owner to log in to an app for automations. Returns the link to the Automations tab to share. You never take passwords or keys in chat.",
+    description: "Asks the owner to connect an app. Returns the link to share. You never take passwords or keys in chat.",
     properties: { app: { type: "string", description: "The app's name from list_apps." } },
     required: ["app"],
   },
@@ -153,6 +157,17 @@ const WRITE_TITLES: Record<string, (name: string) => { title: string; why: strin
   build_flow: (n) => ({ title: `Change the live automation "${n}"`, why: "The new steps go live as soon as you approve." }),
 };
 
+/** What runs, from the automation itself, so the owner approves the real apps and actions and never only a label. */
+const runsLine = (f: FlowInfo) => `It runs: ${[f.trigger, ...f.steps].flatMap((x) => (x ? [doesWhat(x.app, x.action)] : [])).join(", then ")}.`;
+/** "Gmail: create email draft" for gmail and GMAIL_CREATE_EMAIL_DRAFT, "hubspot: create contact" for hubspot's own. */
+function doesWhat(app: string, action: string): string {
+  const own = `${app}_`.toUpperCase();
+  return `${appName(app)}: ${(action.startsWith(own) ? action.slice(own.length) : action).split("_").join(" ").toLowerCase()}`;
+}
+const SHOWS_STEPS = new Set(["test_flow", "turn_on_flow"]);
+
+const ownerOf = (ws: string, deps: AutomationToolDeps): Owner | undefined => (deps.apps ? { ws, link: deps.apps } : undefined);
+
 const autopilot = (trust: Trust) => trust >= AUTOPILOT;
 
 /** Runs a change that is allowed now (approved, or on autopilot). Returns the line the owner reads. */
@@ -165,22 +180,23 @@ async function change(tool: string, input: Input, s: Session, deps: AutomationTo
     return `${out.every((r) => r.status === "SUCCEEDED") ? "The test worked." : "The test stopped at a step that didn't work."}\n${lines.join("\n")}`;
   }
   if (tool === "turn_on_flow") {
-    const f = flowInfo(await turnOn(s, id));
+    const f = flowInfo(await switchOn(s, id, deps.apps));
     return f.on ? `"${f.name}" is on.` : `"${f.name}" didn't turn on. Check it on the Automations tab.`;
   }
-  if (tool === "turn_off_flow") return `"${flowInfo(await turnOff(s, id)).name}" is off.`;
+  if (tool === "turn_off_flow") return `"${flowInfo(await switchOff(s, id, deps.apps)).name}" is off.`;
   if (tool === "delete_flow") {
     const name = flowInfo(await getFlow(s, id)).name;
     await deleteFlow(s, id);
+    await forget(s, str(id), deps.apps);
     return `"${name}" was deleted.`;
   }
   // build_flow on an automation that is on: rebuild its draft, then put it live.
   const checked = checkSpec(input);
   if (!checked.ok) throw new ApError(0, "BAD_INPUT", checked.error);
-  const resolved = await resolveSpec(checked.value, deps.base, await listConnections(s), deps.net);
+  const resolved = await resolveSpec(checked.value, deps.base, await listConnections(s), deps.net, ownerOf(s.workspaceId, deps));
   if (!resolved.ok) throw new ApError(0, "BAD_INPUT", resolved.error);
-  await buildFlow(s, resolved.value, str(id));
-  const f = flowInfo(await turnOn(s, id));
+  await buildFlow(s, resolved.value, str(id), deps.apps);
+  const f = flowInfo(await switchOn(s, id, deps.apps));
   return `"${f.name}" was changed and is ${f.on ? "on" : "off"}.`;
 }
 
@@ -188,7 +204,7 @@ async function change(tool: string, input: Input, s: Session, deps: AutomationTo
 async function ask(tool: string, input: Input, ctx: ToolContext, s: Session, deps: AutomationToolDeps): Promise<ToolResult> {
   const f = flowInfo(await getFlow(s, input.flow_id));
   const face = WRITE_TITLES[tool](f.name);
-  const ap = await deps.saveApproval({ workspace_id: ctx.workspace.id, thread_id: ctx.threadId, agent: ctx.agent, product: AUTOMATION_PRODUCT, tool, input, title: face.title, why: face.why });
+  const ap = await deps.saveApproval({ workspace_id: ctx.workspace.id, thread_id: ctx.threadId, agent: ctx.agent, product: AUTOMATION_PRODUCT, tool, input, title: face.title, why: SHOWS_STEPS.has(tool) ? `${face.why} ${runsLine(f)}` : face.why });
   await deps.activity({ workspace_id: ctx.workspace.id, agent: ctx.agent, thread_id: ctx.threadId, approval_id: ap.id, text: `prepared "${face.title}" for your approval` }).catch((e: unknown) => deps.log?.(`Activity wasn't saved: ${errText(e)}`));
   return { content: APPROVAL_MESSAGES.saved(ap.id), approval: { id: ap.id, title: face.title } };
 }
@@ -199,15 +215,26 @@ async function runTool(name: string, input: Input, ctx: ToolContext, deps: Autom
     const s = await deps.session(ws, false);
     const logins = s ? await listConnections(s) : [];
     if (typeof input.app === "string" && input.app.trim()) {
+      const kit = kitFor(input.app, deps.apps, logins);
+      if (deps.apps && kit) {
+        const got = await kitDetails(ws, kit, { part: str(input.part), query: str(input.query) }, deps.apps);
+        return got.ok ? data(name, got.value) : fail(got.error);
+      }
       const piece = await appDetails(deps.base, input.app, deps.net);
       if (!piece) return fail("That app isn't one we have, or it can't be used. Search with query.");
       const app = shortName(str(piece.name));
       return data(name, { app, name: piece.displayName, login: authOf(piece).map((a) => str(a.type)), connected_logins: logins.filter((c) => c.app === app).map((c) => ({ connection: c.externalId, name: c.name, status: c.status })), triggers: partsOf(piece.triggers), actions: partsOf(piece.actions) });
     }
-    const found = searchApps(await allApps(deps.base, deps.net), str(input.query), APPS_LISTED);
-    return data(name, { apps: found.map((a) => ({ app: a.app, name: a.name, about: a.description.slice(0, MAX_DESCRIPTION), login: a.auth, connected: logins.some((c) => c.app === a.app) })), connected_logins: logins.map((c) => ({ app: c.app, connection: c.externalId, name: c.name, status: c.status })) });
+    const link = deps.apps;
+    const kits = link ? await searchKits(ws, str(input.query), link, logins) : [];
+    // An app on the Integrations page is listed once, as that one.
+    const found = searchApps(await allApps(deps.base, deps.net), str(input.query), APPS_LISTED).filter((a) => !kitFor(a.app, link, logins));
+    return data(name, { ...(link ? { integrations: kits } : {}), apps: found.map((a) => ({ app: a.app, name: a.name, about: a.description.slice(0, MAX_DESCRIPTION), login: a.auth, connected: logins.some((c) => c.app === a.app) })), connected_logins: logins.map((c) => ({ app: c.app, connection: c.externalId, name: c.name, status: c.status })) });
   }
   if (name === "connect_app") {
+    const s = await deps.session(ws, false);
+    if (kitFor(str(input.app), deps.apps, s ? await listConnections(s) : []))
+      return data(name, { app: input.app, link: INTEGRATIONS_PATH, note: `Ask the owner to connect it on the Integrations page: ${INTEGRATIONS_PATH}. It connects once for the whole team. Never ask for a password or key in chat. Then check list_apps with this app.` });
     const piece = await appDetails(deps.base, input.app, deps.net);
     if (!piece) return fail("That app isn't one we have, or it can't be used. Check list_apps.");
     return data(name, { app: shortName(str(piece.name)), link: connectPath(str(piece.name)), note: `Ask the owner to log in to ${str(piece.displayName)} here: ${connectPath(str(piece.name))} (the Automations tab). Never ask for a password or key in chat. Then check list_apps with this app for its login.` });
@@ -234,12 +261,12 @@ async function runTool(name: string, input: Input, ctx: ToolContext, deps: Autom
     const s = await deps.session(ws, true);
     if (!s) return fail(AUTOMATION_MESSAGES.failed);
     const existing = input.flow_id === undefined || input.flow_id === "" ? null : await getFlow(s, input.flow_id);
-    const resolved = await resolveSpec(checked.value, deps.base, await listConnections(s), deps.net);
+    const resolved = await resolveSpec(checked.value, deps.base, await listConnections(s), deps.net, ownerOf(ws, deps));
     if (!resolved.ok) return fail(resolved.error);
     // Changing an automation that is on changes what runs: that waits for the owner.
     if (existing && flowInfo(existing).on && !autopilot(ctx.trust)) return ask(name, { ...input, flow_id: str(existing.id) }, ctx, s, deps);
     if (existing && flowInfo(existing).on) return { content: await change(name, { ...input, flow_id: str(existing.id) }, s, deps) };
-    const f = flowInfo(await buildFlow(s, resolved.value, existing ? str(existing.id) : null));
+    const f = flowInfo(await buildFlow(s, resolved.value, existing ? str(existing.id) : null, deps.apps));
     return data(name, { flow_id: f.id, title: f.name, on: f.on, trigger: f.trigger, steps: f.steps, note: "Saved as a draft. It is off. Test it with test_flow, then turn it on with turn_on_flow. Both wait for the owner's OK." });
   }
   // test_flow, turn_on_flow, turn_off_flow, delete_flow

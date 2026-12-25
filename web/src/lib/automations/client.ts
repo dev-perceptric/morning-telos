@@ -5,7 +5,7 @@
 // Pure: the network comes in as deps, so tests use a fake fetch. Not "server-only".
 
 export type ApNet = { fetch?: typeof fetch; timeoutMs?: number };
-export type ApRequest = { method: "GET" | "POST" | "DELETE"; path: string; token?: string; query?: Record<string, string | number | undefined>; json?: unknown };
+export type ApRequest = { method: "GET" | "POST" | "DELETE"; path: string; token?: string; query?: Record<string, string | number | undefined>; headers?: Record<string, string>; json?: unknown };
 
 /** How long one call may take before it counts as not answered. */
 const DEFAULT_TIMEOUT_MS = 30_000;
@@ -56,7 +56,7 @@ export async function apCall(base: string, req: ApRequest, net: ApNet = {}): Pro
   Object.entries(req.query ?? {})
     .filter(([, v]) => v !== undefined)
     .forEach(([k, v]) => url.searchParams.set(k, String(v)));
-  const headers: Record<string, string> = { accept: "application/json", ...(req.token ? { authorization: `Bearer ${req.token}` } : {}), ...(req.json === undefined ? {} : { "content-type": "application/json" }) };
+  const headers: Record<string, string> = { ...req.headers, accept: "application/json", ...(req.token ? { authorization: `Bearer ${req.token}` } : {}), ...(req.json === undefined ? {} : { "content-type": "application/json" }) };
   let res: Response;
   try {
     res = await (net.fetch ?? fetch)(url, { method: req.method, headers, body: req.json === undefined ? undefined : JSON.stringify(req.json), signal: AbortSignal.timeout(net.timeoutMs ?? DEFAULT_TIMEOUT_MS), redirect: "error" });

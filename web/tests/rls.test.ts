@@ -4313,6 +4313,36 @@ test("automation_accounts: server only; no member, other workspace or visitor re
   assert.deepEqual((await db.query("select ap_user_id, ap_project_id from automation_accounts where workspace_id = $1", [ws])).rows, [{ ap_user_id: "user_aaaaaaaa", ap_project_id: "proj_aaaaaaaa" }]);
 });
 
+test("automation_triggers and automation_events: server only, one row per automation, and they go with their workspace", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor, viewer } = await team("ap-start");
+  const other = await team("ap-start2");
+  const save = (flow: string, toolkit = "gmail") => asService((q) => q("insert into automation_triggers (flow_id, workspace_id, toolkit, trigger_id) values ($1, $2, $3, 'ti_1')", [flow, ws, toolkit]));
+  const seen = () => asService((q) => q("insert into automation_events (flow_id, event_id) values ('flw_aaaaaaaa', 'msg_1')"));
+  await save("flw_aaaaaaaa");
+  await seen();
+  for (const u of [owner, admin, editor, viewer, other.owner, null]) {
+    for (const sql of [
+      "select * from automation_triggers",
+      "select * from automation_events",
+      "insert into automation_events (flow_id, event_id) values ('flw_aaaaaaaa', 'msg_2')",
+      "update automation_triggers set trigger_id = 'ti_2'",
+      "delete from automation_triggers",
+      "delete from automation_events",
+    ]) {
+      await as(u, async (q) => {
+        await assert.rejects(q(sql), /permission denied/, sql);
+      });
+    }
+  }
+  await assert.rejects(save("flw_aaaaaaaa"), /automation_triggers_pkey/);
+  await assert.rejects(save("../flow/x"), /automation_triggers_flow_id_check/);
+  await assert.rejects(save("flw_bbbbbbbb", "Bad Kit"), /automation_triggers_toolkit_check/);
+  await assert.rejects(seen(), /automation_events_pkey/);
+  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  assert.equal((await db.query("select (select count(*) from automation_triggers where workspace_id = $1)::int + (select count(*) from automation_events where flow_id = 'flw_aaaaaaaa')::int n", [ws])).rows[0].n, 0);
+});
+
 test("automation_accounts: a sealed login only, safe ids, one workspace per project, and it goes with its workspace", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, owner } = await team("ap-shape");

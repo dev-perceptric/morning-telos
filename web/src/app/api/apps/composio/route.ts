@@ -1,4 +1,5 @@
 import * as Sentry from "@sentry/nextjs";
+import { restartAutomations } from "@/lib/automations/server";
 import { APP_MESSAGES, appName } from "@/lib/composio/catalog";
 import { composioOn, composioUser } from "@/lib/composio/composio";
 import { accountLabel, activeAccount, dropAccount, readState } from "@/lib/composio/connect";
@@ -56,6 +57,7 @@ export async function GET(request: Request) {
     made = account.id;
     const label = await accountLabel(state.toolkit, account.id, user);
     const saved = await saveConnection(db, { ws, toolkit: state.toolkit, userId: state.user, account: account.id, label });
+    await restartAutomations(db, ws, state.toolkit, log);
     if (saved.old) await dropAccount(saved.old);
     return go({ app: "connected", toolkit: state.toolkit });
   } catch (e) {

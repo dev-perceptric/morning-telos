@@ -6,6 +6,7 @@
 // through POST /api/automations, which reaches Activepieces only as this workspace.
 
 import type { SupabaseClient } from "@supabase/supabase-js";
+import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { ago } from "@/lib/home";
 import type { AgentKey } from "@/lib/team";
@@ -20,7 +21,7 @@ type Flow = { id: string; name: string; on: boolean; unpublishedChanges: boolean
 type Login = { id: string; externalId: string; app: string; name: string; status: string };
 type App = { app: string; name: string; description: string; logo: string; oauthReady: boolean; auth: string[] };
 type Field = { key: string; label: string; secret: boolean; required: boolean; help: string; choices: string[] };
-type Form = { app: string; name: string; logo: string; kind: "fields" | "oauth" | "none" | "unsupported"; help: string; fields: Field[] };
+type Form = { app: string; name: string; logo: string; kind: "fields" | "oauth" | "none" | "unsupported" | "integrations"; help: string; fields: Field[] };
 type Note = { ok: boolean; text: string };
 
 const RUN_WORDS: Record<string, string> = { SUCCEEDED: "worked", FAILED: "failed", RUNNING: "running", QUEUED: "waiting to run", TIMEOUT: "took too long", PAUSED: "paused" };
@@ -149,7 +150,13 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
             </button>
           ) : null}
         </div>
-        <p className="hint-s">Archon uses these logins in your automations only. They are kept with your automations, apart from every other business.</p>
+        <p className="hint-s">
+          Archon can already use the apps on your{" "}
+          <Link className="link" href="/integrations">
+            Integrations page
+          </Link>
+          . The logins here are extra ones, used in your automations only.
+        </p>
         {data && !data.logins.length ? <p className="hint-s mt-4">No apps are logged in yet.</p> : null}
         {data && data.logins.length ? (
           <ul className="mt-4 flex flex-col gap-3">
@@ -253,6 +260,14 @@ function ConnectApp({ sb, ws, start, onDone }: { sb: SupabaseClient; ws: Workspa
         </button>
         <b className="text-[15px]">{form.name}</b>
         {form.kind === "unsupported" ? <p className="hint-s">This app&apos;s login isn&apos;t ready here yet. Morning Telos needs to set it up first.</p> : null}
+        {form.kind === "integrations" ? (
+          <>
+            <p className="hint-s">Connect {form.name} once on the Integrations page, and your whole team can use it. Archon can too.</p>
+            <Link className="btn self-start" href="/integrations">
+              Open Integrations
+            </Link>
+          </>
+        ) : null}
         {form.kind === "none" ? <p className="hint-s">This app needs no login. Connect it so Archon can use it.</p> : null}
         {form.kind === "oauth" ? <p className="hint-s">You sign in on {form.name}&apos;s own page. Your password never comes here.</p> : null}
         {form.help && form.kind === "fields" ? <p className="hint-s whitespace-pre-line">{form.help}</p> : null}
@@ -280,7 +295,7 @@ function ConnectApp({ sb, ws, start, onDone }: { sb: SupabaseClient; ws: Workspa
             ))
           : null}
         {error ? <ErrorText>{error}</ErrorText> : null}
-        {form.kind !== "unsupported" ? (
+        {form.kind !== "unsupported" && form.kind !== "integrations" ? (
           <button type="submit" className="btn self-start" disabled={busy}>
             {busy ? "Connecting" : SUBMIT[form.kind](form.name)}
           </button>
@@ -311,4 +326,4 @@ function ConnectApp({ sb, ws, start, onDone }: { sb: SupabaseClient; ws: Workspa
   );
 }
 const SEARCH_WAIT_MS = 250;
-const SUBMIT: Record<Form["kind"], (name: string) => string> = { oauth: (n) => `Sign in with ${n}`, fields: () => "Connect", none: () => "Connect", unsupported: () => "Connect" };
+const SUBMIT: Record<Exclude<Form["kind"], "integrations">, (name: string) => string> = { oauth: (n) => `Sign in with ${n}`, fields: () => "Connect", none: () => "Connect", unsupported: () => "Connect" };
