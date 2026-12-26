@@ -43,31 +43,31 @@ offer:
 
 ![[X] homepage](/img/blog/shots/[x-slug].webp)
 
-## What [X] Is Best At
+## What Is [X] Best For?
 
 [2 to 3 short paragraphs.]
 
-## [X] Key Features
+## What Are the Key Features of [X]?
 
-### [Feature 1]
+### [What Is / How Does + Feature 1 + Work in [X]?]
 
 [Facts only.]
 
-### [Feature 2]
+### [Feature 2, as a question]
 
-### [Feature 3]
+### [Feature 3, as a question]
 
-### [Feature 4]
+### [Feature 4, as a question]
 
-## [X] Pricing
+## How Much Does [X] Cost?
 
 [Plans as a short list, each price linked to the vendor's page. Add the plans chart.]
 
-## Who [X] Is For
+## Who Is [X] For?
 
 [Bullets by reader type.]
 
-## When Businesses Look Beyond [X]
+## What Are the Best [X] Alternatives?
 
 [What they want next, framed kindly.]
 

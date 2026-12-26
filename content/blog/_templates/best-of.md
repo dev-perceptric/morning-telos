@@ -142,14 +142,14 @@ Most tools include:
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=[slug])**
 
-## How to Choose [a Category]
+## How Do You Choose [a Category]?
 
 1. [Step.]
 2. [Step.]
 3. [Step.]
 4. [Step.]
 
-## [One more helpful section: free plans and trials, or how to test it in a trial]
+## [One more question people search: "Are There Free [Category]?" or "How Do You Test [a Category]?"]
 
 [Bullets or steps. No tables.]
 

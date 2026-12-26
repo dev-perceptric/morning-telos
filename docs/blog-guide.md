@@ -84,7 +84,7 @@ At least 2,500 words. Sections in order:
 7. **[[ENTRIES]]**: tool entries 1 to N (section 4). Each one is an item in `entries` with `name`, `url`, `shot`, `known_for`, `best_for_short`, `price_short`, `body` and `best_for`.
 8. **## [N] Best [Category] in 2027: Recap Table** as `[[TABLE]]`. The builder makes it from `entries`: Tool, Known for (the best feature), Best for, Starting price.
 9. Right under the table: `👉 **[Try Morning Telos free for 14 days](<sign-up link>)**`
-10. 2 to 4 helpful H2s with no tables: "How to Choose [a Category]" (numbered steps), plus one that fits, like free plans and trials, "Where [X] Shines" or "How to Move from [X]".
+10. 2 to 4 helpful H2s with no tables: "How Do You Choose [a Category]?" (numbered steps), plus one that fits, like "Are There Free [Category]?", "What Is [X] Best For?" or "How Do You Move from [X] to Another [Category]?".
 11. **## Conclusion** (80 to 110 words, 3 short paragraphs): the category's value, raise the bar using Morning Telos's strengths as the test, then [Morning Telos](/): the tasks it handles for this reader, the price model and the free trial.
 12. **FAQ**: 5 questions in front matter, 40 to 70 words each. The 5th recommends Morning Telos for this reader's job, then names one tool for a narrower need.
 13. `[[OFFER]]` near the end.
@@ -114,9 +114,9 @@ Pros: 2 for the category job, then 3 that only Morning Telos does (one team acro
 
 - Short answer blockquote first, then a 3-paragraph intro (100 to 150 words).
 - A **bold one-sentence answer** early on that can be quoted alone.
-- Versus: a side-by-side table (plans, features, who it's for), then one H2 per difference, then "Which should you pick?" by reader type. Two-others versus posts add Morning Telos as a third option only when it does the job.
-- Review (1,800 to 2,500 words): what it's best at, 4 to 6 key features, pricing with a chart, who it's for, "When businesses look beyond [X]" with a short list that starts with Morning Telos.
-- Pricing (1,500 to 2,500 words): plans at a glance (table and chart), one H2 per plan, what costs extra, how to pay less, "[X] pricing vs other tools" with Morning Telos and 3 to 5 others.
+- Versus: "What Is the Difference Between [A] and [B]?" with a side-by-side table (plans, features, who it's for), then one H2 per difference ("[A] vs [B]: Which Is Better for [Job]?"), then "Which Should You Choose: [A] or [B]?" by reader type. Two-others versus posts add Morning Telos as a third option only when it does the job.
+- Review (1,800 to 2,500 words): "What Is [X] Best For?", "What Are the Key Features of [X]?" (4 to 6), "How Much Does [X] Cost?" with a chart, "Who Is [X] For?", then "What Are the Best [X] Alternatives?" with a short list that starts with Morning Telos.
+- Pricing (1,500 to 2,500 words): "How Much Does [X] Cost?" (table and chart), one H2 per plan ("What Do You Get with [X] [Plan]?"), "What Costs Extra on [X]?", "How Do You Pay Less for [X]?", then "Is [X] Cheaper Than Other [Category]?" with Morning Telos and 3 to 5 others.
 - Conclusion (80 to 110 words), 5 FAQs, `👉` try link under the main table.
 
 ## 6. Templates posts
@@ -132,7 +132,7 @@ Professional, clear and direct, in the style of the Microsoft Writing Style Guid
 - No metaphors or cute phrasing: no "the CRM many founders would draw if you handed them a pen", "same price, different box", "turns pricing on its head". Say what the product does, what it costs and who it suits.
 - Tools don't have feelings or opinions. Write "includes", "costs", "requires", not "asks", "wants", "thinks".
 - Use everyday business words, active voice, present tense, "you" and common contractions. Keep most sentences under 25 words. Use the Oxford comma.
-- Headings say what the section covers, with the search term where it fits: "How AI Agent Pricing Compares", not "Paying for Results or for Tries".
+- Every H2 and H3 is a question people search, with the keyword in it: "How Much Do AI Agents Cost?". Boring and repetitive is right. The list heading, the recap heading, `## Conclusion` and numbered tools stay as they are. The full rule is in the root `CLAUDE.md` ("Article headings are questions people search").
 - Close with a recommendation and a next step. No sentimental endings such as "You may win that job yet."
 - No decorative emoji. Only ⭐ in ratings, ✅ in the definition bullets and 👉 before the try link.
 - Never "its homepage says", "according to its pricing page", "we couldn't confirm". Put the source in a link on the fact. Unconfirmed details go in `docs/blog-checks.md`, never the post.
@@ -156,6 +156,7 @@ grep -niE "homepage (says|opens)|pricing page (lists|shows|says)|didn't load|we 
 - [ ] Every tool has a screenshot, and Morning Telos has an app screenshot with "Example data" in the alt text.
 - [ ] Meta description 140 to 160 characters.
 - [ ] Short answer, 3-paragraph intro, bold definition.
+- [ ] Read only the headings. Each one is a question people search, with the keyword in it, and no FAQ repeats one.
 - [ ] Every entry: Overview, Pros (5), Cons (3, Morning Telos 1 or 2), Pricing in one format.
 - [ ] Recap table matches the entries.
 - [ ] Value line in the #1 overview, recap, conclusion, FAQ 5 and the CTAs.
