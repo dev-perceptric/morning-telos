@@ -124,6 +124,21 @@ Interest never comes from made-up facts, quotes, clients or results. It also doe
 
 Before you finish, read the first two sentences of every section. If a reader could guess them without opening the article, add an example, a number or the honest catch.
 
+### List posts and reviews
+
+These come from studying Zapier's list of IT automation software. A brand's own list-post rules win where they differ.
+
+- **Have a point of view.** Say who would love this tool, who would get annoyed with it, and what surprised you. A page of features leaves the reader to work that out alone.
+- **Only claim what really happened.** Write "we tested" when someone on the team used it. Otherwise say how you looked: help docs, demo videos, plan pages, user reviews. Zapier's writer admits which way it was, and it makes the rest easier to trust.
+- **Open every entry differently.** Start with a first impression, a moment the reader knows, an everyday comparison or the one thing that sets it apart. Then read all the first sentences in a row. If they all say "X is a tool that...", rewrite them.
+- **Show one job from start to finish.** Follow one request, order or prompt through the tool, so people can picture using it.
+- **Give every drawback a consequence.** "Slack alerts start on Pro" becomes "Slack alerts start on Pro, so on Starter someone has to remember to log in."
+- **Compare the entries with each other by name.** "It costs more than Otterly.ai, and you get unlimited seats for it" helps more than two separate descriptions.
+- **Say early where our own product stops.** Name the job it doesn't do before you list the ones it does.
+- **Explain each thing you judged by the headache it prevents.** "Ease of use" means little until you say what happens when a team gives up on a new tool.
+- **Keep the parts the same and the prose different.** Every entry gets a picture, short pros and cons, a few short paragraphs and the price. The order never changes, so people can skim, and the writing does.
+- **Go easy on jokes.** One light comparison every few entries is plenty, and it should explain something.
+
 ## How to code (Karpathy rules)
 
 These four rules come from Andrej Karpathy's notes on where AI coding agents go wrong. They apply to every code change in this repo. When another rule in this file is more specific, follow that one.
