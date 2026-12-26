@@ -1,0 +1,21 @@
+{
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/userinfo.email",
+    "https://www.googleapis.com/auth/gmail.addons.execute",
+    "https://www.googleapis.com/auth/gmail.addons.current.message.readonly",
+    "https://www.googleapis.com/auth/gmail.addons.current.action.compose"
+  ],
+  "addOns": {
+    "common": {
+      "name": "Morning Telos",
+      "logoUrl": "https://chat.morningtelos.com/img/gmail-logo.png",
+      "layoutProperties": { "primaryColor": "#2f2a28", "secondaryColor": "#b4532f" },
+      "homepageTrigger": { "runFunction": "https://chat.morningtelos.com/api/gmail-panel" },
+      "openLinkUrlPrefixes": ["https://chat.morningtelos.com/", "https://mail.google.com/"]
+    },
+    "gmail": {
+      "contextualTriggers": [{ "unconditional": {}, "onTriggerFunction": "https://chat.morningtelos.com/api/gmail-panel" }]
+    },
+    "httpOptions": { "authorizationHeader": "SYSTEM_ID_TOKEN" }
+  }
+}
