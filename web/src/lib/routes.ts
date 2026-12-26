@@ -16,6 +16,8 @@ export type Route =
   | { page: "integrations" }
   | { page: "memory" }
   | { page: "meetings" }
+  | { page: "inbox" }
+  | { page: "spaces"; id: string | null }
   | { page: "approvals"; id: number | null }
   | { page: "settings"; tab: SettingsTab }
   | { page: "invite"; token: string }
@@ -108,6 +110,10 @@ export function parseRoute(path: string): Route {
   if (p === "/automations") return { page: "automations" };
   if (p === "/memory") return { page: "memory" };
   if (p === "/meetings") return { page: "meetings" };
+  if (p === "/inbox") return { page: "inbox" };
+  if (p === "/spaces") return { page: "spaces", id: null };
+  const space = /^\/spaces\/([^/]+)$/.exec(p);
+  if (space && UUID.test(space[1])) return { page: "spaces", id: space[1].toLowerCase() };
   if (p === "/approvals") return { page: "approvals", id: null };
   const ap = /^\/approvals\/(\d{1,15})$/.exec(p);
   if (ap && Number(ap[1]) > 0) return { page: "approvals", id: Number(ap[1]) };
@@ -132,6 +138,8 @@ export function routePath(r: Route): string {
   if (r.page === "integrations") return "/integrations";
   if (r.page === "memory") return "/memory";
   if (r.page === "meetings") return "/meetings";
+  if (r.page === "inbox") return "/inbox";
+  if (r.page === "spaces") return r.id ? `/spaces/${r.id}` : "/spaces";
   if (r.page === "approvals") return r.id ? `/approvals/${r.id}` : "/approvals";
   if (r.page === "staff") return r.id ? `/staff/${r.id}` : "/staff";
   return "/";

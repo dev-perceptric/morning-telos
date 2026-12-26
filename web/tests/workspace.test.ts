@@ -42,6 +42,8 @@ test("which roles can do which workspace action", () => {
     viewApps: ["owner", "admin", "editor", "viewer"],
     connectApps: ["owner", "admin"],
     editMeetings: ["owner", "admin", "editor"],
+    connectInbox: ["owner", "admin", "editor"],
+    editSpaces: ["owner", "admin", "editor"],
   };
   assert.deepEqual(Object.keys(expected).sort(), Object.keys(NEEDS).sort());
   for (const [action, allowed] of Object.entries(expected) as [Action, Role[]][]) {

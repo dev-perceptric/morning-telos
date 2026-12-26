@@ -49,6 +49,12 @@ export function composioUser(workspaceId: string): string {
   return `mt_${workspaceId.toLowerCase()}`;
 }
 
+/** One person's own Composio user in a workspace, for their private inbox. The team's tools never use it. */
+export function mailboxUser(workspaceId: string, userId: string): string {
+  if (!UUID.test(userId)) throw new Error("Not a user id.");
+  return `${composioUser(workspaceId)}_${userId.toLowerCase()}`;
+}
+
 /** The headers every call to Composio carries. */
 export function composioHeaders(e: Env = process.env): Record<string, string> {
   return { "x-api-key": composioKey(e), "content-type": "application/json", accept: "application/json" };

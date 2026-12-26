@@ -16,7 +16,8 @@ import { authConfigEnv, composioCall, proxyGet, type ComposioTool, type Net } fr
 export const STATE_TTL_MS = 30 * 60_000;
 const STATE_AAD = "composio-connect";
 
-export type ConnectState = { ws: string; user: string; toolkit: string; exp: number };
+/** `own` marks a person's own inbox (src/lib/mailServer.ts), not the workspace's app. */
+export type ConnectState = { ws: string; user: string; toolkit: string; exp: number; own?: boolean };
 
 /** The sealed note the way back reads: which workspace, person and app, and until when. */
 export function signState(ring: Keyring, s: Omit<ConnectState, "exp">, now = Date.now()): string {
@@ -29,7 +30,7 @@ export function readState(ring: Keyring, sealed: string, now = Date.now()): Conn
     const s = JSON.parse(openWith(ring, sealed, STATE_AAD)) as Partial<ConnectState>;
     if (typeof s.ws !== "string" || typeof s.user !== "string" || typeof s.toolkit !== "string" || typeof s.exp !== "number") return null;
     if (s.exp < now || !TOOLKITS[s.toolkit]) return null;
-    return { ws: s.ws, user: s.user, toolkit: s.toolkit, exp: s.exp };
+    return { ws: s.ws, user: s.user, toolkit: s.toolkit, exp: s.exp, ...(s.own === true ? { own: true } : {}) };
   } catch {
     return null;
   }
