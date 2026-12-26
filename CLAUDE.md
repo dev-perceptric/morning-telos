@@ -97,6 +97,33 @@ These can stay as they are: numbered names in a list ("1. Semrush"), step names 
 
 In this repo, keep the list heading ("## 12 Best X in 2027!"), the recap heading and `## Conclusion` too, because `scripts/check_blog.py` looks for them.
 
+## Make articles interesting to read
+
+Headings stay plain questions (see the rule above). The interest goes in the text under them. These habits come from studying a law firm SEO guide by Clio, a legal software company, that explains a dry topic well. We borrow its methods and never its sentences.
+
+- **Open with the reader's goal and what's at stake.** Say what they want and what happens without it, then list what they'll be able to do by the end ("By the end of this guide, you'll know how to...").
+- **Answer first, then add the interesting part.** Start each section with a straight answer, then give the catch, the reason or the exception.
+- **Follow one example the whole way.** Pick one realistic reader, such as a three-lawyer family firm in Tucson, and bring them back in most sections. Say it's made up the first time.
+- **Get inside someone's head.** Write out the questions their customer is silently asking, in that person's own words: "Can I afford this? Will they call me back?"
+- **Compare new ideas to everyday things.** One short comparison per hard idea is plenty: "A backlink works a bit like a referral from another lawyer."
+- **Ask the reader's next question for them.** A line like "So how do you pick the first page?" carries people from one section to the next. Use it a few times per article.
+- **Put numbers in the reader's world.** "$30,000 a year" becomes real as "six extra clients at $5,000 each". Name the source of every outside number.
+- **Show the thing.** Give a real title tag, a message to copy or a before and after. If a paragraph has only advice in it, add an example.
+- **Drop tips where they're needed.** A short "Tip:" with one useful detail beats a list of tips at the end.
+- **Say the honest part.** Tell people what's slow, what may not work and when they don't need this at all. It's often the line they remember.
+- **Offer the fork in the road.** Say who can do it alone, who should get help, and which warning signs to look for when hiring.
+- **Keep paragraphs to one to three sentences,** and let an aside in brackets sound like a person now and then.
+
+Interest never comes from made-up facts, quotes, clients or results. It also doesn't need hype, worn phrases ("a marathon, not a sprint"), jokes about people or a long story before the answer.
+
+| Flat | Interesting |
+|---|---|
+| Reviews are important for local rankings. | Two firms sit side by side on the map. One has 4 reviews and the other has 60. Which one would you call first? |
+| SEO takes several months. | Plan for several months. That's hard when the bill arrives every month, so agree now on what you'll check at day 30, 60 and 90. |
+| Practice area pages should be detailed. | Someone facing a custody hearing wants to know what happens next. Tell them, in order, and your page has already helped. |
+
+Before you finish, read the first two sentences of every section. If a reader could guess them without opening the article, add an example, a number or the honest catch.
+
 ## How to code (Karpathy rules)
 
 These four rules come from Andrej Karpathy's notes on where AI coding agents go wrong. They apply to every code change in this repo. When another rule in this file is more specific, follow that one.
