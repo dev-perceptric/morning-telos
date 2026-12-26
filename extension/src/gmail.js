@@ -95,6 +95,8 @@ export function insertReply(text, doc = document) {
     });
   }
   box.dispatchEvent(new InputEvent("input", { bubbles: true }));
+  // A short glow shows where the words went. It leaves nothing behind on the page.
+  box.animate?.([{ boxShadow: "0 0 0 2px #d97757, 0 0 0 7px rgba(217,119,87,.25)" }, { boxShadow: "0 0 0 2px rgba(217,119,87,0), 0 0 0 7px rgba(217,119,87,0)" }], { duration: 1400, easing: "ease-out" });
   return { ok: true };
 }
 
