@@ -21,6 +21,7 @@ import { appUrl } from "@/lib/emailKit";
 import { teamEmailDomain } from "@/lib/teamEmail";
 import { teamEmailJobHandlers } from "@/lib/teamEmailServer";
 import { smsJobHandlers } from "@/lib/smsServer";
+import { slackJobHandlers } from "@/lib/slackServer";
 import { telegramJobHandlers } from "@/lib/telegramServer";
 
 // One worker tick: claim the jobs that are due (supabase/006_jobs.sql) and run them a few at a time.
@@ -70,6 +71,8 @@ function handlers(db: SupabaseClient): Record<string, Handler> {
     ...smsJobHandlers(db, { client: teamClient, log: (m) => warn(m, "sms") }, appUrl()),
     // A message from a member's linked Telegram chat: the team answers there. Every 5 minutes: alerts on Telegram (src/lib/telegramInbound.ts).
     ...telegramJobHandlers(db, { client: teamClient, log: (m) => warn(m, "telegram") }, appUrl()),
+    // A Slack message whose turn didn't start or finish right after it came (src/lib/slackInbound.ts).
+    ...slackJobHandlers(db, { client: teamClient, log: (m) => warn(m, "slack") }, appUrl()),
     // Every 30 minutes: new call transcripts in Google Meet and Zoom become meeting notes (src/lib/meetingSync.ts).
     ...meetingJobHandlers(db, { log: (m) => warn(m, "meeting_sync") }),
     // Every 5 minutes: each person's own inbox is sorted and gets reply drafts (src/lib/mailSync.ts).

@@ -11,7 +11,8 @@
 #              Optional app keys, sent to the server on stdin and saved there (deploy/deploy-web.sh GIVEN_NAMES):
 #              MOLTSETS_API_KEY (Midas's lead search), TELNYX_API_KEY, TELNYX_FROM, TELNYX_MESSAGING_PROFILE_ID and
 #              TELNYX_PUBLIC_KEY (texting the team), TELEGRAM_BOT_TOKEN, TELEGRAM_BOT_USERNAME and
-#              TELEGRAM_WEBHOOK_SECRET (messaging the team on Telegram), DEEPGRAM_API_KEY,
+#              TELEGRAM_WEBHOOK_SECRET (messaging the team on Telegram), SLACK_CLIENT_ID, SLACK_CLIENT_SECRET and
+#              SLACK_SIGNING_SECRET (messaging the team in Slack), DEEPGRAM_API_KEY,
 #              COMPOSIO_AUTH_CONFIG_GOOGLEMEET, STRIPE_SECRET_KEY (payments, a live key from the Morning Telos Stripe
 #              account). Unset means the server keeps what it has.
 # Browser keys come from repo variables (Settings, Secrets and variables, Actions, Variables). Unset means off.
@@ -127,6 +128,9 @@ jobs:
           DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
           COMPOSIO_AUTH_CONFIG_GOOGLEMEET: ${{ secrets.COMPOSIO_AUTH_CONFIG_GOOGLEMEET }}
           STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+          SLACK_CLIENT_ID: ${{ secrets.SLACK_CLIENT_ID }}
+          SLACK_CLIENT_SECRET: ${{ secrets.SLACK_CLIENT_SECRET }}
+          SLACK_SIGNING_SECRET: ${{ secrets.SLACK_SIGNING_SECRET }}
         run: |
           install -m 700 -d ~/.ssh
           printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
@@ -137,7 +141,7 @@ jobs:
           # Keys go on stdin so they never show in a command line or a log: one line of NAME=value words, empty ones
           # left out. It starts with MOLTSETS_API_KEY= because an older deploy-web.sh on the server hands that line on.
           keys="MOLTSETS_API_KEY=$(printf '%s' "$MOLTSETS_API_KEY" | tr -d '[:space:]')"
-          for name in TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY TELEGRAM_BOT_TOKEN TELEGRAM_BOT_USERNAME TELEGRAM_WEBHOOK_SECRET DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET STRIPE_SECRET_KEY; do
+          for name in TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY TELEGRAM_BOT_TOKEN TELEGRAM_BOT_USERNAME TELEGRAM_WEBHOOK_SECRET DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET STRIPE_SECRET_KEY SLACK_CLIENT_ID SLACK_CLIENT_SECRET SLACK_SIGNING_SECRET; do
             value=$(printenv "$name" | tr -d '[:space:]' || true)
             if [ -n "$value" ]; then keys="$keys $name=$value"; fi
           done

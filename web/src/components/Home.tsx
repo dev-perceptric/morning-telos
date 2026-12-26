@@ -241,7 +241,7 @@ export function Home({
             height={28}
             className="lg-img"
           />
-          <span className="main">Connect Slack to work with your team</span>
+          <span className="main">Connect Slack so your team can post updates there</span>
           <button
             type="button"
             className="btn primary sm"

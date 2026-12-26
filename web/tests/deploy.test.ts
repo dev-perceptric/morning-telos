@@ -295,7 +295,7 @@ const givenNames = () => {
   const line = sh.split("\n").find((l) => l.startsWith('GIVEN_NAMES="')) ?? "";
   return line.slice('GIVEN_NAMES="'.length, -'"'.length).split(" ");
 };
-const GITHUB_KEYS = ["MOLTSETS_API_KEY", "TELNYX_API_KEY", "TELNYX_FROM", "TELNYX_MESSAGING_PROFILE_ID", "TELNYX_PUBLIC_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_BOT_USERNAME", "TELEGRAM_WEBHOOK_SECRET", "DEEPGRAM_API_KEY", "COMPOSIO_AUTH_CONFIG_GOOGLEMEET", "STRIPE_SECRET_KEY"];
+const GITHUB_KEYS = ["MOLTSETS_API_KEY", "TELNYX_API_KEY", "TELNYX_FROM", "TELNYX_MESSAGING_PROFILE_ID", "TELNYX_PUBLIC_KEY", "TELEGRAM_BOT_TOKEN", "TELEGRAM_BOT_USERNAME", "TELEGRAM_WEBHOOK_SECRET", "DEEPGRAM_API_KEY", "COMPOSIO_AUTH_CONFIG_GOOGLEMEET", "STRIPE_SECRET_KEY", "SLACK_CLIENT_ID", "SLACK_CLIENT_SECRET", "SLACK_SIGNING_SECRET"];
 
 test("the deploy takes only an allow-list of keys from GitHub, and the workflow sends each of them from a secret", () => {
   assert.deepEqual(givenNames(), GITHUB_KEYS);

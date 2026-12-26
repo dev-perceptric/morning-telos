@@ -1,0 +1,246 @@
+// Messaging the team in Slack, step by step (src/lib/slack.ts says what it is):
+//   handleSlackEvent  POST /api/slack/events. Slack calls it for each direct message to our bot and each mention.
+//                     Checks Slack's signature, finds the workspace by the Slack team and the member by their linked
+//                     account, and queues one slack_in job. Slack wants an answer within 3 seconds, so anything slow
+//                     comes back as `later`, for the route to run after it answered.
+//   processSlack      the slack_in job. Posts "On it...", runs the team's turn, then changes that message to the answer.
+// A Slack account nobody linked gets a short note pointing to Settings, and never reaches a workspace.
+// Pure: the database, Slack and the turn come in as deps. The server's are in src/lib/slackServer.ts.
+import type { ChatEvent } from "./agentLoop.ts";
+import type { Role } from "./alerts.ts";
+import { channelTurn } from "./channelTurn.ts";
+import type { JobResult } from "./jobs.ts";
+import { BOT, linkCodeIn, SLACK_IN_PER_HOUR, SLACK_THREAD_TITLE, slackAnswer, slackWords, type SlackPlace } from "./slack.ts";
+import { fromSlack, isGone, SLACK_MAX_CHARS, type SlackBot, type SlackConfig, type Spot } from "./slackApi.ts";
+import { AGENTS } from "./team.ts";
+import { linkCodeHash, splitMessage } from "./telegramApi.ts";
+
+const HOUR = 3_600_000;
+const why = (e: unknown) => String((e as Error)?.message ?? e).slice(0, 300);
+
+/** A connected Slack: the workspace it belongs to and our bot in it. forget: removes this install, never a newer one. */
+export type SlackTeam = { workspace_id: string; bot_user: string; bot: SlackBot; forget: () => Promise<void> };
+export type SlackPerson = { user_id: string; thread_id: string | null; thread_at: string | null };
+export type SlackJob = { event_id: string; team_id: string; user_id: string; slack_user: string; channel: string; thread_ts: string | null; dm: boolean; body: string };
+
+export type EventDeps = {
+  /** SLACK_*. Null means Slack is off and the route answers 503. */
+  config: SlackConfig | null;
+  now: () => number;
+  /** The Slack a team id belongs to, or null when no workspace connected it. */
+  team: (teamId: string) => Promise<SlackTeam | null>;
+  person: (teamId: string, slackUser: string) => Promise<SlackPerson | null>;
+  /** The member's role in the workspace, or null when they aren't in it. */
+  role: (workspaceId: string, userId: string) => Promise<Role | null>;
+  /** slack_seen(): true the first time this event comes. */
+  seen: (eventId: string) => Promise<boolean>;
+  /** slack_link() with the code's hash. "seen" when Slack sent the event again. */
+  link: (eventId: string, codeHash: string, teamId: string, slackUser: string) => Promise<string>;
+  /** queue_slack(): the job's id, or null when this event is queued already. */
+  queue: (workspaceId: string, ts: string, job: SlackJob) => Promise<number | null>;
+  /** Runs a queued job now, unless the worker has it. */
+  run: (jobId: number) => Promise<void>;
+  /** Forgets a Slack that removed our app at this time. An install made after it stays. */
+  uninstalled: (teamId: string, at: string) => Promise<void>;
+};
+
+/** What the route answers, and what it does after it answered. */
+export type EventResult = { status: number; body: string; later?: () => Promise<void> };
+const ANSWERED: EventResult = { status: 200, body: "" };
+
+/** The parts of Slack's event this uses. https://docs.slack.dev/apis/events-api */
+type Envelope = {
+  type?: unknown;
+  challenge?: unknown;
+  team_id?: unknown;
+  event_id?: unknown;
+  event_time?: unknown;
+  is_ext_shared_channel?: unknown;
+  event?: { type?: unknown; subtype?: unknown; bot_id?: unknown; user?: unknown; text?: unknown; channel?: unknown; channel_type?: unknown; ts?: unknown; thread_ts?: unknown; files?: unknown };
+};
+const str = (v: unknown) => (typeof v === "string" ? v : "");
+
+/** POST /api/slack/events, with the raw body and Slack's two signature headers. */
+export async function handleSlackEvent(req: { body: string; signature: string | null; timestamp: string | null }, d: EventDeps): Promise<EventResult> {
+  if (!d.config) return { status: 503, body: "Slack is not set up yet." };
+  if (!fromSlack(d.config.signingSecret, req, d.now())) return { status: 401, body: "Bad or missing signature." };
+  let env: Envelope;
+  try {
+    env = (JSON.parse(req.body) ?? {}) as Envelope;
+  } catch {
+    return ANSWERED;
+  }
+  // Slack checks the address once, when it's saved in the app's settings.
+  if (env.type === "url_verification") return { status: 200, body: str(env.challenge) };
+  const e = env.event;
+  const teamId = str(env.team_id);
+  const eventId = str(env.event_id);
+  if (env.type !== "event_callback" || !e || !teamId || !eventId) return ANSWERED;
+  if (e.type === "app_uninstalled") {
+    if (typeof env.event_time === "number") await d.uninstalled(teamId, new Date(env.event_time * 1000).toISOString());
+    return ANSWERED;
+  }
+  const dm = e.type === "message" && e.channel_type === "im";
+  if (!dm && e.type !== "app_mention") return ANSWERED;
+  // Bots, us included, never get an answer, or two bots could talk forever. Edits, deletes and joins have a subtype.
+  const files = e.subtype === "file_share" || (Array.isArray(e.files) && e.files.length > 0);
+  if (e.bot_id || (e.subtype && !files)) return ANSWERED;
+  const slackUser = str(e.user);
+  const channel = str(e.channel);
+  const ts = str(e.ts);
+  if (!slackUser || !channel || !ts) return ANSWERED;
+  const team = await d.team(teamId);
+  if (!team || slackUser === team.bot_user) return ANSWERED;
+
+  const inThread = str(e.thread_ts) || null;
+  /** A short note, once, even when Slack sends the event twice. In a channel only this person sees it. */
+  const note = async (text: string): Promise<EventResult> => {
+    if (!(await d.seen(eventId))) return ANSWERED;
+    const at: Spot = { channel, thread: inThread };
+    return { ...ANSWERED, later: async () => void (dm ? await team.bot.post(at, text) : await team.bot.whisper(at, slackUser, text)) };
+  };
+
+  if (!dm && env.is_ext_shared_channel === true) return note(BOT.outsiders);
+  const words = slackWords(str(e.text), team.bot_user);
+  const code = dm ? linkCodeIn(words) : null;
+  if (code) {
+    const linked = await d.link(eventId, linkCodeHash(code), teamId, slackUser);
+    if (linked === "seen") return ANSWERED;
+    const text = linked === "ok" ? BOT.linked : linked === "not_allowed" ? BOT.notMember : BOT.badCode;
+    return { ...ANSWERED, later: async () => void (await team.bot.post({ channel, thread: inThread }, text)) };
+  }
+  const person = await d.person(teamId, slackUser);
+  if (!person) return note(BOT.connectFirst);
+  const role = await d.role(team.workspace_id, person.user_id);
+  if (!role || role === "viewer") return note(BOT.notMember);
+  if (files) return note(BOT.textOnly);
+  if (!words) return note(BOT.hello);
+  const job = await d.queue(team.workspace_id, ts, {
+    event_id: eventId,
+    team_id: teamId,
+    user_id: person.user_id,
+    slack_user: slackUser,
+    channel,
+    // In a channel the answer goes in a thread under the message, so it doesn't fill the channel.
+    thread_ts: inThread ?? (dm ? null : ts),
+    dm,
+    body: words,
+  });
+  return job === null ? ANSWERED : { ...ANSWERED, later: () => d.run(job) };
+}
+
+// ─────────────── the job ───────────────
+
+export type JobDeps = {
+  appUrl: string;
+  now: () => number;
+  team: EventDeps["team"];
+  person: EventDeps["person"];
+  /** The member's role and sign-in email in the workspace, or null when they aren't in it. */
+  member: (workspaceId: string, userId: string) => Promise<{ role: Role; email: string | null } | null>;
+  /** How many messages this member sent since a time, this one included. */
+  inboundSince: (userId: string, since: string) => Promise<number>;
+  /** The "On it..." message of an event, once it's posted, and whether the answer replaced it. */
+  replyOf: (eventId: string) => Promise<{ ts: string; answered: boolean } | null>;
+  setReply: (eventId: string, ts: string) => Promise<void>;
+  setAnswered: (eventId: string) => Promise<void>;
+  /** slack_waits(): true while an earlier message of the same conversation is still being answered. */
+  waits: (jobId: number) => Promise<boolean>;
+  sleep: (ms: number) => Promise<void>;
+  /** The app's chat for a channel's Slack thread, or null. */
+  channelThread: (teamId: string, channel: string, rootTs: string) => Promise<string | null>;
+  setChannelThread: (teamId: string, workspaceId: string, channel: string, rootTs: string, threadId: string) => Promise<void>;
+  /** Saves the chat this member's direct messages go to now. */
+  setDmThread: (teamId: string, slackUser: string, threadId: string, at: string) => Promise<void>;
+  startThread: (workspaceId: string, t: { id: string; title: string; createdBy: string }) => Promise<void>;
+  saveMessage: (workspaceId: string, threadId: string, content: string, meta: Record<string, unknown>) => Promise<void>;
+  /** Runs the team's turn. Every change waits for approval, and in a channel there are only Knowledge and words. */
+  runTurn: (place: SlackPlace, workspaceId: string, threadId: string, text: string, emit: (e: ChatEvent) => void) => Promise<void>;
+  newId: () => string;
+  log: (message: string) => void;
+};
+
+const WAIT_STEP_MS = 1500;
+const MAX_WAIT_MS = 600_000;
+
+/** The slack_in job. Once "On it..." is posted it never runs the turn twice. */
+export async function processSlack(job: { id: number; workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
+  const ws = job.workspace_id;
+  const p = job.payload as Partial<SlackJob>;
+  if (!ws || !p.event_id || !p.team_id || !p.user_id || !p.slack_user || !p.channel || !p.body || (!p.dm && !p.thread_ts)) return { status: "failed", error: "A slack_in job needs a workspace, a member and a message." };
+  const { event_id: eventId, team_id: teamId, user_id: userId, slack_user: slackUser, channel, body } = p;
+  const root = p.thread_ts ?? null;
+  const place: SlackPlace = p.dm ? "dm" : "channel";
+
+  // Since this came in, the Slack may have moved to another workspace, or the person may have unlinked or left.
+  const team = await d.team(teamId);
+  if (!team || team.workspace_id !== ws) return { status: "done" };
+  const [person, who] = await Promise.all([d.person(teamId, slackUser), d.member(ws, userId)]);
+  if (person?.user_id !== userId || !who || who.role === "viewer") return { status: "done" };
+
+  const at: Spot = { channel, thread: root };
+  const started = await d.replyOf(eventId);
+  if (started) {
+    if (!started.answered) await team.bot.update(channel, started.ts, BOT.failed);
+    return { status: "done" };
+  }
+  let reply: string;
+  try {
+    if ((await d.inboundSince(userId, new Date(d.now() - HOUR).toISOString())) > SLACK_IN_PER_HOUR) {
+      await team.bot.post(at, BOT.tooMany);
+      return { status: "done" };
+    }
+    reply = await team.bot.post(at, BOT.working);
+  } catch (e) {
+    if (!isGone(e)) throw e;
+    await team.forget();
+    return { status: "done" };
+  }
+  await d.setReply(eventId, reply);
+
+  let answered = false;
+  try {
+    // One message at a time in each conversation, so a second one sees the first one's answer.
+    for (let left = MAX_WAIT_MS; await d.waits(job.id); left -= WAIT_STEP_MS) {
+      if (left <= 0) throw new Error("the message before it took too long");
+      await d.sleep(WAIT_STEP_MS);
+    }
+    const now = d.now();
+    // Read again: the message before may have started the chat.
+    const me = await d.person(teamId, slackUser);
+    if (me?.user_id !== userId) throw new Error("the person unlinked while it waited");
+    const known = root && place === "channel" ? await d.channelThread(teamId, channel, root) : null;
+    const turn = await channelTurn(
+      {
+        workspaceId: ws,
+        userId,
+        body,
+        meta: { user: who.email ?? userId, slack: place },
+        // A channel's thread stays one chat however long it goes on. Direct messages start a new chat after a long gap.
+        thread: place === "channel" ? { id: known, at: new Date(now).toISOString() } : { id: me.thread_id, at: me.thread_at },
+        fallbackTitle: SLACK_THREAD_TITLE,
+        now,
+      },
+      {
+        ...d,
+        runTurn: (w, threadId, text, emit) => d.runTurn(place, w, threadId, text, emit),
+        setThread: async (threadId, when) => {
+          if (place === "dm") await d.setDmThread(teamId, slackUser, threadId, when);
+          else if (!known) await d.setChannelThread(teamId, ws, channel, root!, threadId);
+        },
+      },
+    );
+    if (!turn.answer) throw new Error("the turn gave no answer");
+    const text = slackAnswer({ name: AGENTS[turn.answer.agent].god, text: turn.answer.text, approvals: turn.approvals, approvalsUrl: `${d.appUrl}/approvals` });
+    const [first, ...rest] = splitMessage(text, SLACK_MAX_CHARS);
+    await team.bot.update(channel, reply, first);
+    answered = true;
+    await d.setAnswered(eventId);
+    for (const part of rest) await team.bot.post(at, part);
+    return { status: "done" };
+  } catch (e) {
+    // The words are saved, so running the job again would run the turn twice. It fails here for staff to see.
+    if (!answered) await team.bot.update(channel, reply, BOT.failed).catch((x) => d.log(`Slack note failed: ${why(x)}`));
+    return { status: "failed", error: `Slack event ${eventId} ${answered ? "got only part of its answer" : "got no answer"}: ${why(e)}` };
+  }
+}

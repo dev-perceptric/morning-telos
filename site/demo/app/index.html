@@ -788,7 +788,7 @@ on("[data-ap]",b=>{
 
 /* ---------- home ---------- */
 const hlPlain=t=>esc(t).replace(/@(\w+)/g,'<span style="color:var(--clay-2);font-weight:600">@$1</span>');
-const SETUP=[["slack","Connect Slack to work with your team","Message your team from Slack and post updates to your channels.","Connect Slack","Slack is connected"],["text","Text your team anytime","Ask your team anything from your phone, and get a text when something needs you.","Set up texting","Texting is set up"]];
+const SETUP=[["slack","Connect Slack to your team","Your team reads your channels and posts updates with your OK.","Connect Slack","Slack is connected"],["text","Text your team anytime","Ask your team anything from your phone, and get a text when something needs you.","Set up texting","Texting is set up"]];
 const setupDone=new Set();
 function renderHome(){
   const h=new Date().getHours();$("#greet").textContent=(h<12?"Good morning":h<18?"Good afternoon":"Good evening")+", Alex";
