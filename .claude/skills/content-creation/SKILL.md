@@ -13,7 +13,7 @@ Guidelines and frameworks for creating effective marketing content across channe
 ### Blog Post Structure
 1. **Headline** — clear, benefit-driven, includes primary keyword (aim for 60 characters or less for SEO)
 2. **Introduction** (100-150 words) — hook the reader with a question, statistic, bold claim, or relatable scenario. State what the post will cover. Include primary keyword.
-3. **Body sections** (3-5 sections) — each with an H2 written as a question people search, with the keyword in it (see "Article headings are questions people search" in the root `CLAUDE.md`). Use H3 for subsections, written the same way. One core idea per section with supporting evidence, examples, or data.
+3. **Body sections** (3-5 sections) — each with a descriptive subheading (H2). Use H3 for subsections. One core idea per section with supporting evidence, examples, or data.
 4. **Conclusion** (75-100 words) — summarize key takeaways, reinforce the main message, include a call to action.
 5. **Meta description** — under 160 characters, includes primary keyword, compels the click.
 
@@ -94,7 +94,7 @@ Guidelines and frameworks for creating effective marketing content across channe
 
 ### Keyword Strategy
 - Identify one primary keyword and 2-3 secondary keywords per piece
-- Use the primary keyword in: headline, first paragraph, most article subheadings, meta description, URL slug
+- Use the primary keyword in: headline, first paragraph, one subheading, meta description, URL slug
 - Use secondary keywords naturally in body copy and subheadings
 - Do not keyword-stuff — write for humans first
 
@@ -103,7 +103,7 @@ Guidelines and frameworks for creating effective marketing content across channe
 - Meta description: under 160 characters, includes primary keyword, compels click
 - URL slug: short, descriptive, includes primary keyword
 - H1: one per page, matches or closely reflects the title tag
-- H2/H3: What is, Why, How, How much and similar questions people search, each with the primary keyword or a close form of it. Boring and repetitive is right
+- H2/H3: descriptive, include secondary keywords where natural. Article subheadings are plain labels, with a few natural questions near the top (see "Article headings are plain labels, with a few natural questions" in the root `CLAUDE.md`).
 - Image alt text: descriptive, includes keyword where relevant
 - Internal links: 2-3 links to related content on your site
 - External links: 1-2 links to authoritative sources

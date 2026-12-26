@@ -65,11 +65,11 @@ faqs:
 
 [One line.]
 
-### [Group 1, as people search it: "[Thing] Template for [Job]"]
+### [Group 1 heading]
 
 [[TPL group1]]
 
-### [Group 2, as people search it]
+### [Group 2 heading]
 
 [[TPL group2]]
 
@@ -81,11 +81,11 @@ faqs:
 
 [[MANUAL]]
 
-## When Should You Send [Thing]?
+## When to Send [Thing]
 
 [A short timing table or best practices.]
 
-## What Mistakes Should You Avoid in [Thing]?
+## Common [Thing] Mistakes
 
 - [Short bullet.]
 - [Short bullet.]

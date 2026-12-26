@@ -23,7 +23,7 @@ Workflow: `decide who the reader is and what they must do` → `front-load the k
 6. **You, not we/them.** Address the reader directly where appropriate ("you must renew your license").
 7. **Short paragraphs.** One topic per paragraph; 3–5 sentences max.
 8. **No jargon, no abbreviations without explanation.** If a term is unavoidable, define it the first time in plain words.
-9. **Headers that work.** Headings answer questions or state outcomes ("How to apply", "What happens next"). In articles, every heading is a question people search, with the keyword in it (see the root `CLAUDE.md`).
+9. **Headers that work.** Headings answer questions or state outcomes ("How to apply", "What happens next").
 
 ## Verify
 
