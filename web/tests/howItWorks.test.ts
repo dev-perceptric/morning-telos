@@ -5,12 +5,11 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 
 const read = (f: string) => readFileSync(new URL(`../src/components/${f}`, import.meta.url), "utf8");
-const FILES = ["ConnectedApps.tsx", "Extension.tsx", "TeamEmail.tsx", "Settings.tsx"];
+const FILES = ["ConnectedApps.tsx", "Extension.tsx", "TeamEmail.tsx", "TextTeam.tsx"];
 const steps = (src: string) => [...src.matchAll(/\{\s*title: "([^"]+)",\s*text: [`"]([^`"]+)[`"]/g)].map((m) => ({ title: m[1], text: m[2] }));
 
 test("each Connections section shows how it works", () => {
   for (const f of FILES) assert.match(read(f), /<(HowItWorks|TextFlow|Flow)\b/, f);
-  assert.match(read("Settings.tsx"), /<TextFlow \/>/);
 });
 
 test("every strip has three or four steps with short, plain copy", () => {
@@ -18,7 +17,7 @@ test("every strip has three or four steps with short, plain copy", () => {
   let total = 0;
   for (const f of FILES) {
     const s = steps(read(f));
-    if (f !== "Settings.tsx") assert.ok(s.length >= 3 && s.length <= 4, `${f} has ${s.length} steps`);
+    assert.ok(s.length >= 3 && s.length <= 4, `${f} has ${s.length} steps`);
     for (const { title, text } of s) {
       total++;
       assert.ok(title.length <= 32, `title too long: ${title}`);

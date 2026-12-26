@@ -53,6 +53,7 @@ export function eventDeps(db: SupabaseClient, config: SlackConfig | null, run: (
     team: (teamId) => teamOf(db, teamId, call),
     person: (teamId, slackUser) => personOf(db, teamId, slackUser),
     role: async (ws, userId) => (await memberOf(db, ws, userId))?.role ?? null,
+    follows: async (t) => Boolean(must(await db.rpc("slack_follows", { p_team: t.teamId, p_ws: t.workspaceId, p_channel: t.channel, p_root: t.root, p_slack_user: t.slackUser }), "Slack thread wasn't read")),
     seen: async (eventId) => Boolean(must(await db.rpc("slack_seen", { p_event: eventId }), "Event wasn't saved")),
     link: async (eventId, hash, teamId, slackUser) => String(must(await db.rpc("slack_link", { p_event: eventId, p_hash: hash, p_team: teamId, p_slack_user: slackUser }), "Slack account wasn't linked")),
     queue: async (ws, ts, j) =>
@@ -170,9 +171,9 @@ export function slackJobHandlers(db: SupabaseClient, deps: SlackServerDeps, appU
         sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
         channelThread: async (teamId, channel, root) =>
           (must(await db.from("slack_threads").select("thread_id").eq("team_id", teamId).eq("workspace_id", ws).eq("channel", channel).eq("root_ts", root).maybeSingle(), "Slack thread wasn't read") as { thread_id: string } | null)?.thread_id ?? null,
-        setChannelThread: async (teamId, w, channel, root, threadId) => {
-          const row = { team_id: teamId, workspace_id: w, channel, root_ts: root, thread_id: threadId };
-          must(await db.from("slack_threads").upsert(row, { onConflict: "team_id,channel,root_ts", ignoreDuplicates: true }), "Slack thread wasn't saved");
+        setChannelThread: async (t) => {
+          const row = { team_id: t.teamId, workspace_id: t.workspaceId, channel: t.channel, root_ts: t.root, thread_id: t.threadId, with_user: t.slackUser };
+          must(await db.from("slack_threads").upsert(row, { onConflict: "team_id,channel,root_ts" }), "Slack thread wasn't saved");
         },
         setDmThread: async (teamId, slackUser, threadId, at) => {
           must(await db.from("slack_people").update({ thread_id: threadId, thread_at: at }).eq("team_id", teamId).eq("workspace_id", ws).eq("slack_user", slackUser), "Chat wasn't saved");

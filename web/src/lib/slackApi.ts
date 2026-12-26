@@ -19,8 +19,11 @@ export function slackConfig(env: Env): SlackConfig | null {
   return { clientId, clientSecret, signingSecret };
 }
 
-/** What the app may do: see mentions, read direct messages sent to it, and post. Keep it the same as the app's settings in Slack. */
-export const SLACK_SCOPES = ["app_mentions:read", "chat:write", "im:history"] as const;
+/**
+ * What the app may do: see mentions, read direct messages sent to it and channels it was added to (for replies in its
+ * own threads), and post. Keep it the same as the app's settings in Slack.
+ */
+export const SLACK_SCOPES = ["app_mentions:read", "channels:history", "chat:write", "groups:history", "im:history"] as const;
 
 // ─────────────── is it really Slack ───────────────
 

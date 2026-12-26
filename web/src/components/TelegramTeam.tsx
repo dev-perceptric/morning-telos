@@ -8,9 +8,10 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { TELEGRAM_MESSAGES as M, type AlertsVia } from "@/lib/telegram";
 import { SMS_MESSAGES } from "@/lib/sms";
+import { ChannelHead, ChannelSoon } from "./Channel";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
-import { Empty, ErrorText, label, Notice, Switch } from "./ui";
+import { ErrorText, label, Notice, Switch } from "./ui";
 
 type Alerts = { approvals: boolean; notes: boolean; morning: boolean };
 type Status = {
@@ -91,20 +92,12 @@ export function TelegramSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace
   }
 
   if (!s) return error ? <ErrorText>{error}</ErrorText> : null;
-  if (!s.ready && !s.linked)
-    return (
-      <section className="card">
-        <Empty title="Not set up yet">{M.notSetUp}</Empty>
-      </section>
-    );
+  if (!s.ready && !s.linked) return <ChannelSoon name="Telegram" />;
 
   if (!s.linked)
     return (
       <section className="card pad">
-        <div className="sh">
-          <h2>{M.title}</h2>
-        </div>
-        <p className="hint-s mb-3">{M.intro}</p>
+        <ChannelHead name="Telegram" sub={M.intro} />
         <div className="flex flex-wrap items-center gap-2">
           <button type="button" className="btn sm" disabled={busy} onClick={() => act({ action: "connect", timeZone: browserZone() }, (out) => setUrl(out.url ?? ""))}>
             {M.connect}
@@ -129,10 +122,7 @@ export function TelegramSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace
   const alertsOn = s.via !== "sms" || !s.hasPhone;
   return (
     <section className="card pad">
-      <div className="sh">
-        <h2>{M.title}</h2>
-      </div>
-      <p className="hint-s mb-3">{M.intro}</p>
+      <ChannelHead name="Telegram" on sub={M.intro} />
       <p className="text-[14px]">
         {s.username ? `${M.linkedAs} @${s.username}.` : `${M.linkedChat}.`}{" "}
         {s.bot ? (

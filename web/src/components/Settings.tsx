@@ -12,7 +12,6 @@ import { ConnectedApps } from "./ConnectedApps";
 import { ExtensionSettings } from "./Extension";
 import { IntegrationsPage } from "./Integrations";
 import { settingsGroups, settingsItem, settingsPath, type SettingsTab } from "@/lib/routes";
-import { ArtChat, ArtCode, HowItWorks } from "./HowItWorks";
 import { BillingPage } from "./Billing";
 import { Icon, type IconName } from "./icons";
 import { ASSIGNABLE, can, cleanSettings, deleteConfirmMatches, inviteLink, memberActions, roleLabel, ROLES, type MemberRow, type Role } from "@/lib/workspace";
@@ -117,10 +116,9 @@ export function SettingsPage({
           <TeamEmailSettings key={`team-email-${ws.id}`} sb={sb} ws={ws} userId={userId} />
         ) : open === "text" ? (
           <div className="flex flex-col gap-4">
-            <TextFlow />
+            <SlackSettings key={`slack-${ws.id}`} sb={sb} ws={ws} />
             <TextTeamSettings key={`text-${ws.id}`} sb={sb} ws={ws} />
             <TelegramSettings key={`telegram-${ws.id}`} sb={sb} ws={ws} />
-            <SlackSettings key={`slack-${ws.id}`} sb={sb} ws={ws} />
           </div>
         ) : open === "skills" ? (
           <SkillsSettings key={`skills-${ws.id}`} sb={sb} ws={ws} />
@@ -133,35 +131,6 @@ export function SettingsPage({
         )}
       </div>
     </div>
-  );
-}
-
-/** How texting the team works: add a number, text like a coworker, get a heads-up. */
-function TextFlow() {
-  return (
-    <HowItWorks
-      steps={[
-        { title: "Add your number", text: "We text you a 6-digit code, so we know the phone is yours.", art: <ArtCode /> },
-        {
-          title: "Text your team anytime",
-          text: "Ask from your phone, the way you'd text a coworker. Telegram works too.",
-          art: (
-            <ArtChat
-              phone
-              lines={[
-                { me: true, text: "Any new leads today?" },
-                { agent: "sales", text: "3 new ones. Replies wait for your OK." },
-              ]}
-            />
-          ),
-        },
-        {
-          title: "Get a heads-up",
-          text: "We text you when something needs your OK. Never from 9 pm to 8 am.",
-          art: <ArtChat phone lines={[{ text: "Morning Telos: 2 changes wait for your OK." }]} />,
-        },
-      ]}
-    />
   );
 }
 

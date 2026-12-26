@@ -188,10 +188,11 @@ export function ArtHandoff({ from, to, label }: { from: AgentKey; to: AgentKey; 
   );
 }
 
-/** A short exchange of messages, on a phone or in an inbox. */
-export function ArtChat({ lines, phone }: { lines: { me?: boolean; agent?: AgentKey; text: string }[]; phone?: boolean }) {
+/** A short exchange of messages, on a phone, in an inbox or in a channel. */
+export function ArtChat({ lines, phone, channel }: { lines: { me?: boolean; agent?: AgentKey; text: string }[]; phone?: boolean; channel?: string }) {
   return (
     <div className={phone ? "hw-phone" : "hw-stack"}>
+      {channel ? <small className="hw-hint"># {channel}</small> : null}
       {lines.map((l, i) => (
         <div key={i} className={`hw-msg${l.me ? " me" : ""}`}>
           {l.agent ? <Face agent={l.agent} size={16} /> : null}
