@@ -17,8 +17,8 @@ Existing posts you may link: `/blog/ai-receptionist-cost/`, `/blog/how-to-automa
 - NEVER invent statistics, studies, prices or quotes. Only use the stats in "Allowed stats" below, with their exact source link. If no stat fits, use none.
 - Promote Morning Telos occasionally and naturally: one [[PROMO]] mid-article, one [[MANUAL]] box after the main templates, one [[OFFER]] near the end, and a final short paragraph linking to the free trial and one industry page. Don't mention Morning Telos more than ~5 times total.
 - Templates: realistic, warm, short (texts under ~300 characters; emails can be longer). Use placeholders in square brackets: [Name], [Business], [Day], [Date], [Time], [Address], [Link], [Phone], [Service], [Staff name]. Include opt-out language like "Reply STOP to opt out" in a few marketing-type texts (reviews, follow-ups), not in every reminder.
-- Every other `##` and `###` heading is a question people search, with the keyword in it: What Is, Why, How, When, How Many. The full rule is in the root `CLAUDE.md` ("Article headings are questions people search").
-- Each template group needs a short `###` heading in the words people search ("Follow-Up Email Template After a Quote") in the body plus `[[TPL key]]`, and a matching list under `templates.key` in front matter.
+- Other `##` and `###` headings are plain labels, with a few natural questions near the top. The full rule is "Article headings are plain labels, with a few natural questions" in the root `CLAUDE.md`.
+- Each template group needs a short `###` heading in the body plus `[[TPL key]]`, and a matching list under `templates.key` in front matter.
 
 ## Allowed stats (use only these)
 - CallRail, 2025 survey of 1,000 US consumers: 78% have abandoned a business after an unanswered call; 82% say they'll call a competitor if a business doesn't answer; 21% immediately call another business. URL: https://www.callrail.com/blog/missed-calls-cost-businesses-more-than-ever
@@ -100,13 +100,13 @@ Short intro line.
 
 [[MANUAL]]           (right after the last template group)
 
-## When should you send <type>?        (a Markdown timing table, or "Best practices")
+## When to send <type>        (a Markdown timing table, or "Best practices")
 
-## What mistakes should you avoid in <type>?   (short bullets)
+## Common <type> mistakes   (short bullets)
 
 [[OFFER]]
 
-(optional) A short closing paragraph with no heading, linking the free trial and one /solutions/ page
+## (optional) Short closing section linking the free trial and one /solutions/ page
 
 (FAQ is rendered automatically from front matter; don't write an FAQ heading.)
 ```

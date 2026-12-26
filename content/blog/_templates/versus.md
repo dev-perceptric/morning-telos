@@ -43,7 +43,7 @@ offer:
 
 **[A] is a [category] that [does X], while [B] is a [category] that [does Y].**
 
-## What Is the Difference Between [A] and [B]?
+## [A] vs [B] Comparison
 
 | | [A] | [B] |
 |---|---|---|
@@ -58,19 +58,19 @@ offer:
 
 ![[B] homepage](/img/blog/shots/[b-slug].webp)
 
-## [A] vs [B]: Which Has Better [Features]?
+## [A] vs [B] [Features]
 
 [Facts on each tool, then who wins for which reader.]
 
-## [A] vs [B]: Which Is Easier to Use?
+## [A] vs [B] [Ease of Use]
 
 [Facts.]
 
-## How Much Do [A] and [B] Cost?
+## [A] vs [B] Pricing
 
 [Plans side by side. Link every price to the vendor's page.]
 
-## [A] vs [B]: Which Has Better [Integrations]?
+## [A] vs [B] [Integrations]
 
 [Facts.]
 

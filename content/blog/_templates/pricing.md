@@ -39,7 +39,7 @@ offer:
 
 [What else the reader will find in this guide, in one or two sentences.]
 
-## How Much Does [X] Cost?
+## [X] Pricing Plans
 
 | Plan | Price billed annually | Price billed monthly | Best for |
 |---|---|---|---|
@@ -50,21 +50,21 @@ offer:
 
 ![[X] plans page](/img/blog/shots/[x-slug]-pricing.webp)
 
-## Does [X] Have a Free Plan?
+## [X] Free Plan
 
-## What Do You Get with [X] [Plan 2]?
+## [X] [Plan 2]
 
-## What Do You Get with [X] [Plan 3]?
+## [X] [Plan 3]
 
-## What Costs Extra on [X]?
+## [X] Extra Costs
 
 [Add-ons, AI credits, seats.]
 
-## How Do You Pay Less for [X]?
+## How to Pay Less for [X]
 
 [Yearly billing, discounts, trials.]
 
-## Is [X] Cheaper Than Other [Category]?
+## [X] Pricing vs Other Tools
 
 [A chart with Morning Telos (Starter $49/month, Pro $149/month, 14-day free trial) and 3 to 5 others.]
 
