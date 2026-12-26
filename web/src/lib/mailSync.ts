@@ -201,6 +201,12 @@ async function voiceOf(box: Box, d: MailDeps): Promise<string | null> {
   }
 }
 
+/** The words of a reply to the thread's newest message. Empty when Claude didn't write one. */
+export async function composeReply(mails: Mail[], voice: string | null, d: Pick<MailDeps, "about" | "ask" | "now">): Promise<string> {
+  const a = await d.ask({ model: MODELS.sonnet, system: draftSystem({ ...(await d.about()), voice }), user: draftPrompt(mails, day(d.now())), schema: DRAFT_SCHEMA, maxTokens: DRAFT_TOKENS });
+  return a.stopReason === "refusal" ? "" : readDraft(a.text);
+}
+
 /**
  * Writes a reply to the thread's newest message and leaves it in the thread as a draft. A thread that already has a
  * draft is left alone. Used by the sync, and by the page's "Write a draft".
@@ -214,9 +220,7 @@ export async function writeDraft(box: Box, thread: string, d: MailDeps): Promise
   };
   if (mails.some((m) => m.draft)) return done("yours", null);
   if (!last || !canReply(last)) return done("none", null);
-  const [voice, about] = [await voiceOf(box, d), await d.about()];
-  const a = await d.ask({ model: MODELS.sonnet, system: draftSystem({ ...about, voice }), user: draftPrompt(mails, day(d.now())), schema: DRAFT_SCHEMA, maxTokens: DRAFT_TOKENS });
-  const body = a.stopReason === "refusal" ? "" : readDraft(a.text);
+  const body = await composeReply(mails, await voiceOf(box, d), d);
   if (!body) return done("failed", null);
   // No subject: Gmail starts a new thread when a reply's draft has one.
   if (box.toolkit === "gmail") await d.run("GMAIL_CREATE_EMAIL_DRAFT", { user_id: "me", thread_id: thread, recipient_email: last.fromEmail, body, is_html: false });
