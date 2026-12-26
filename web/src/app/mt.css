@@ -1502,3 +1502,22 @@ p.trust-err{margin-top:8px}
 .ext-dot.on{background:var(--green-bg);color:var(--green)}
 .hw-phone .hw-bub{font-size:10px;padding:5px 8px}
 .flex-col>.flow-card{margin-bottom:0}
+
+/* ---------- Teach your team your business (KnowledgeStart.tsx) ---------- */
+.kstart-p{place-items:start center;padding-block:clamp(28px,7vh,72px)}
+.kstart{max-width:520px}
+.kstart .logo{margin-bottom:16px}
+.kstart .ta{min-height:64px;field-sizing:content;max-height:220px;resize:none}
+.kstart .fld{margin-bottom:18px}
+.ks-site{margin:0 0 20px;padding:12px 14px;border-radius:14px;background:var(--sunk)}
+.ks-row{display:flex;gap:8px}
+.ks-row .btn{height:auto}
+.ks-row .inp{flex:1;min-width:0}
+.ks-found{height:38px;margin:0 0 7px;font-size:13px;line-height:19px;color:var(--ink-3);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow-wrap:anywhere}
+p.ks-found{animation:fade .25s ease}
+div.ks-found{display:grid;gap:6px;align-content:center}
+.ks-found i{display:block;height:11px;border-radius:6px;background:linear-gradient(100deg,var(--sunk) 35%,var(--sunk-2) 50%,var(--sunk) 65%) 0 0/200% 100%;animation:skel 1.4s linear infinite}
+.ks-found i:last-child{width:60%}
+.ks-files{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 20px}
+.ks-files .steps{flex-basis:100%}
+@media(prefers-reduced-motion:reduce){.ks-found i,p.ks-found{animation:none}}

@@ -483,7 +483,7 @@ test("the chat's connect card and Home's Finish setup open our own chooser of ne
   assert.match(home, /onSocial=\{\(\) => setChooser\(true\)\}/, "Finish setup's social row opens the chooser");
   assert.match(home, /<NetworkChooserSheet[^>]*open=\{chooser\}/);
   assert.doesNotMatch(home, /connect-link|useConnect\b/);
-  assert.deepEqual(finishSetup({ canConnect: true, socialAccounts: 0, connected: [], connectable: [], wordpress: false })[0].connect, { kind: "social" });
+  assert.deepEqual(finishSetup({ canConnect: true, taught: true, socialAccounts: 0, connected: [], connectable: [], wordpress: false })[0].connect, { kind: "social" });
   const social = src("Social.tsx");
   assert.match(social, /function NetworkChooserSheet[\s\S]{0,400}from=\{\{ to: "home" \}\}/, "Home's sheet says it started from Home");
   assert.match(social, /openIn\(mode, from\)/, "the chooser opens a tab or goes there by the pure rule");

@@ -8,7 +8,7 @@
 import { cleanTone } from "./brand.ts";
 import { learnBrand, type BrandDeps } from "./brandScan.ts";
 import type { JobResult } from "./jobs.ts";
-import { aboutTitle, capText, MAX_BODY, NOTES_TITLE } from "./knowledge.ts";
+import { ABOUT_FIELDS, aboutTitle, capText, MAX_BODY, NOTES_TITLE, type About } from "./knowledge.ts";
 import type { Page } from "./siteFetch.ts";
 import { htmlToText, MAX_LINKS, pickLinks } from "./siteText.ts";
 
@@ -60,18 +60,6 @@ export async function readSite(home: string, fetchPage: (url: string) => Promise
 }
 
 // ─────────────── asking Claude ───────────────
-
-/** The parts of the About doc, in order. Each is blank when the website doesn't say. */
-export const ABOUT_FIELDS = [
-  { key: "sell", label: "What we sell", hint: "the products and services the business sells, in its own words" },
-  { key: "customers", label: "Who our customers are", hint: "the people or businesses it says it serves" },
-  { key: "area", label: "Where we work", hint: "the towns, regions or countries it serves, or its address. Online only if it says so" },
-  { key: "voice", label: "How we sound", hint: "the tone of the website's own writing, in one or two sentences (for example: warm and casual, or formal and exact)" },
-  { key: "prices", label: "Prices", hint: "only prices the website lists, each with what it is for" },
-  { key: "contact", label: "How to reach us", hint: "phone, email, address and opening hours the website lists" },
-] as const;
-export type AboutKey = (typeof ABOUT_FIELDS)[number]["key"];
-export type About = Record<AboutKey, string>;
 
 /** The brand's tone in a few words, for the team's prompts (src/lib/brand.ts). Not a part of the About doc. */
 export const TONE_HINT = "3 to 6 plain words for the tone of the website's own writing, like: warm and simple, or formal and exact";

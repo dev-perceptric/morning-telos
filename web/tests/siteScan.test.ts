@@ -2,7 +2,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import type { Page } from "../src/lib/siteFetch.ts";
-import { ABOUT_FIELDS, ABOUT_SYSTEM, aboutBody, aboutRequest, parseAbout, scanWebsite, SCAN_MODEL, siteUrl, usageOf, type AiUsage, type AskClaude, type ScanDeps } from "../src/lib/siteScan.ts";
+import { ABOUT_SYSTEM, aboutBody, aboutRequest, parseAbout, scanWebsite, SCAN_MODEL, siteUrl, usageOf, type AiUsage, type AskClaude, type ScanDeps } from "../src/lib/siteScan.ts";
+import { ABOUT_FIELDS } from "../src/lib/knowledge.ts";
 
 const WS = "11111111-2222-4333-8444-555555555555";
 const html = (title: string, body: string, links = "") => `<html><head><title>${title}</title></head><body>${links}<main>${body}</main></body></html>`;

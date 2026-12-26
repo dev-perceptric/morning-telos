@@ -96,14 +96,18 @@ async function signUp(p: Page) {
 
   // The workspace menu shows the plan once the app has loaded the workspace the database made at sign-up.
   const inApp = p.getByText(TRIAL_LABEL).first();
+  // A new owner first sees "Teach your team your business".
+  const skip = p.getByRole("button", { name: "Skip for now" });
   const emailWall = p.getByText("We sent a link to").first();
   // Only the form's own errors. Next.js adds a hidden route announcer with role="alert" to every page.
   const problem = p.locator("form").getByRole("alert").first();
-  await inApp.or(emailWall).or(problem).first().waitFor({ timeout: SIGNUP_WAIT_MS });
+  await inApp.or(skip).or(emailWall).or(problem).first().waitFor({ timeout: SIGNUP_WAIT_MS });
   if (await problem.isVisible()) throw new Error(`The sign-up form said: ${await problem.innerText()}`);
   if (await emailWall.isVisible()) {
     throw new Error("Staging asks new accounts to confirm their email, and the test can't read that inbox. Turn off email confirmation on staging (GOTRUE_MAILER_AUTOCONFIRM=true).");
   }
+  if (await skip.isVisible()) await skip.click();
+  await inApp.waitFor();
   signedUp = true;
 }
 

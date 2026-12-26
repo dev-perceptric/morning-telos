@@ -264,6 +264,7 @@ export function AuthScreen({
                         Website <span className="font-normal text-ink-4">(optional)</span>
                       </label>
                       <input id="website" inputMode="url" autoCapitalize="none" spellCheck={false} placeholder="yourbusiness.com" value={website} onChange={(e) => setWebsite(e.target.value)} className={input} />
+                      <p className="hint-s mt-1">Your team reads it to learn your business.</p>
                     </div>
                   </>
                 )}
