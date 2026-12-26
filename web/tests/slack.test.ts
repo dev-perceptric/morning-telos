@@ -72,7 +72,7 @@ function fakeBot(sent: Sent[], fail: Partial<Record<Sent["how"], Error>> = {}): 
 }
 
 function events(o: Partial<EventDeps> = {}) {
-  const log = { sent: [] as Sent[], queued: [] as { ws: string; job: SlackJob }[], ran: [] as number[], links: [] as string[][], removed: [] as string[], asked: [] as string[] };
+  const log = { sent: [] as Sent[], queued: [] as { ws: string; job: SlackJob }[], ran: [] as number[], links: [] as string[][], removed: [] as string[], looked: [] as string[], judged: [] as string[], asides: [] as string[] };
   const seen = new Set<string>();
   const first = (id: string) => !seen.has(id) && Boolean(seen.add(id));
   const teams: Record<string, string> = { [TEAM]: WS, [OTHER_TEAM]: OTHER_WS };
@@ -83,8 +83,10 @@ function events(o: Partial<EventDeps> = {}) {
     // Ana linked her account in our Slack only.
     person: async (t, u) => (t === TEAM && u === "U0ANA" ? { user_id: ANA, thread_id: null, thread_at: null } : null),
     role: async (ws, u) => (ws === WS && u === ANA ? "editor" : null),
-    // The team is talking to Ana in the thread 10.1.
-    follows: async (t) => (log.asked.push(`${t.teamId} ${t.workspaceId} ${t.channel} ${t.root} ${t.slackUser}`), t.workspaceId === WS && t.root === "10.1" && t.slackUser === "U0ANA"),
+    // The team is in the thread 10.1, in our Slack only.
+    channelThread: async (t) => (log.looked.push(t.root), t.workspaceId === WS && t.root === "10.1" ? "chat-1" : null),
+    forTeam: async (t, line) => (log.judged.push(`${t.chat} ${line.by}: ${line.text}`), !/thanks/.test(line.text)),
+    aside: (_, line) => void log.asides.push(`${line.by}: ${line.text}`),
     seen: async (id) => first(id),
     link: async (id, ...a) => (first(id) ? (log.links.push(a), "ok") : "seen"),
     queue: async (ws, _ts, job) => (first(job.event_id) ? (log.queued.push({ ws, job }), 7) : null),
@@ -136,30 +138,44 @@ test("bots, edits, plain channel messages and unknown Slacks get no answer", asy
   assert.deepEqual([log.queued, log.sent], [[], []]);
 });
 
-test("a reply in the team's own thread needs no mention, and everything else in a channel is dropped", async () => {
-  const { log, send } = events();
+test("a reply in the team's own thread is answered when it's meant for the team, whoever wrote it", async () => {
+  const { log, send } = events({ person: async (_t, u) => (u === "U0EVE" ? null : { user_id: u === "U0ANA" ? ANA : "bo", thread_id: null, thread_at: null }), role: async (_w, u) => (u === "bo" ? "admin" : "editor") });
   const REPLY = { type: "message", channel_type: "channel", channel: "C1", user: "U0ANA", ts: "12.1", thread_ts: "10.1", text: "what do we do" };
   let n = 0;
   const say = (e: Record<string, unknown>, env: Record<string, unknown> = {}) => send({ ...REPLY, ...e }, { event_id: `EvR${++n}`, ...env });
   await say({});
-  assert.deepEqual(log.queued.map((q) => [q.job.body, q.job.thread_ts, q.job.dm]), [["what do we do", "10.1", false]]);
+  assert.deepEqual(log.queued, [{ ws: WS, job: { event_id: "EvR1", team_id: TEAM, user_id: ANA, slack_user: "U0ANA", channel: "C1", thread_ts: "10.1", dm: false, body: "what do we do" } }]);
+  assert.deepEqual([log.judged, log.ran], [["chat-1 U0ANA: what do we do"], [7]]);
+  await say({ user: "U0BO", text: "and on Sundays?" });
   await say({ channel_type: "group", channel: "G1" });
   await say({ subtype: "thread_broadcast" });
-  assert.equal(log.queued.length, 3, "private channels, and a reply also sent to the channel");
-  log.asked.length = 0;
+  assert.deepEqual(log.queued.map((q) => q.job.slack_user), ["U0ANA", "U0BO", "U0ANA", "U0ANA"], "a coworker, a private channel, and a reply also sent to the channel");
+  await say({ text: "thanks!" });
+  assert.deepEqual([log.queued.length, log.asides], [4, ["U0ANA: thanks!"]], "not for the team: remembered for the next check, and not queued");
+  await say({ subtype: "file_share", files: [{ id: "F1" }] });
+  assert.deepEqual(log.sent, [{ how: "whisper", to: "C1:U0ANA", text: BOT.textOnly }]);
+});
+
+test("a channel's other messages never reach the check, and get no note", async () => {
+  const { log, send } = events();
+  const REPLY = { type: "message", channel_type: "channel", channel: "C1", user: "U0ANA", ts: "12.1", thread_ts: "10.1", text: "what do we do" };
+  let n = 0;
+  const say = (e: Record<string, unknown>, env: Record<string, unknown> = {}) => send({ ...REPLY, ...e }, { event_id: `EvR${++n}`, ...env });
   await say({ thread_ts: undefined });
   await say({ bot_id: "B1" });
   await say({ subtype: "message_changed" });
   await say({ text: `<@${BOT_USER}> hi` });
   await say({}, { is_ext_shared_channel: true });
   await say({ channel_type: "mpim" });
-  assert.deepEqual(log.asked, [], "dropped before the thread is looked up; a mention comes as its own event");
-  await say({ user: "U0EVE" });
+  assert.deepEqual(log.looked, [], "dropped before the thread is looked up; a mention comes as its own event");
   await say({ thread_ts: "9.1" });
+  await say({}, { team_id: OTHER_TEAM });
+  assert.deepEqual(log.asides, [], "nothing is remembered from other threads");
+  await say({ user: "U0EVE" });
   await say({ text: "<@U0BO> what do you think?" });
   await say({ text: "<!here> look" });
-  await say({}, { team_id: OTHER_TEAM });
-  assert.deepEqual([log.queued.length, log.sent], [3, []], "other people, other threads and words for somebody else get nothing, not even a note");
+  assert.deepEqual(log.asides, ["U0EVE: what do we do", "U0ANA: @someone what do you think?", "U0ANA: @here look"]);
+  assert.deepEqual([log.judged, log.queued, log.sent], [[], [], []]);
 });
 
 test("one customer's linked person means nothing in another customer's Slack", async () => {
@@ -229,7 +245,7 @@ function jobs(o: { team?: SlackTeam | null; person?: SlackPerson | null; role?: 
     waits: async () => waits-- > 0,
     sleep: async () => void log.slept++,
     channelThread: async () => o.known ?? null,
-    setChannelThread: async (t) => void log.threads.push([t.teamId, t.workspaceId, t.channel, t.root, t.threadId, t.slackUser].join(" ")),
+    setChannelThread: async (t, chat) => void log.threads.push([t.teamId, t.workspaceId, t.channel, t.root, chat].join(" ")),
     setDmThread: async (...a) => void log.threads.push(a.slice(0, 3).join(" ")),
     startThread: async (_, t) => void log.chats.push(t.title),
     saveMessage: async (_ws, _t, _c, meta) => void log.saved.push(meta),
@@ -252,7 +268,7 @@ test("the job says On it, runs the turn, and changes that message to the answer"
   assert.equal(log.sent[0].text, BOT.working);
   assert.match(log.sent[1].text, /\n\*12\* leads$/);
   assert.deepEqual(log.turns, [["dm", WS, "new-chat", "How many leads?"]]);
-  assert.deepEqual([log.saved, log.threads], [[{ user: "ana@bakery.test", slack: "dm" }], [`${TEAM} U0ANA new-chat`]]);
+  assert.deepEqual([log.saved, log.threads], [[{ user: "ana@bakery.test", slack: "dm", by: "U0ANA" }], [`${TEAM} U0ANA new-chat`]]);
 });
 
 test("a channel's thread is its own chat, and goes on in it", async () => {
@@ -260,11 +276,11 @@ test("a channel's thread is its own chat, and goes on in it", async () => {
   const fresh = jobs();
   await fresh.run(c);
   assert.equal(fresh.log.turns[0][0], "channel");
-  assert.deepEqual(fresh.log.threads, [`${TEAM} ${WS} C1 10.1 new-chat U0ANA`]);
+  assert.deepEqual(fresh.log.threads, [`${TEAM} ${WS} C1 10.1 new-chat`]);
   assert.equal(fresh.log.sent[0].to, "C1/10.1");
   const again = jobs({ known: "old-chat" });
   await again.run(c);
-  assert.deepEqual([again.log.turns[0][2], again.log.chats, again.log.threads], ["old-chat", [], [`${TEAM} ${WS} C1 10.1 old-chat U0ANA`]], "and the team now talks to whoever asked last");
+  assert.deepEqual([again.log.turns[0][2], again.log.chats, again.log.threads], ["old-chat", [], []]);
 });
 
 test("a job that runs again after the turn started says it failed, and never runs the team twice", async () => {

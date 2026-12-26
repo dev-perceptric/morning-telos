@@ -11,11 +11,13 @@ import { runJob, type Alert, type Handler, type Job } from "./jobs.ts";
 import { knowledgeSection } from "./knowledge.ts";
 import { knowledgeForPrompt, searchKnowledge } from "./knowledgeServer.ts";
 import { knowledgeToolSource } from "./knowledgeTools.ts";
-import { claudeRouter } from "./router.ts";
+import { aiBlock, costOf, spendWindowStart, tokensOf } from "./meter.ts";
+import { claudeRouter, ROUTER_MODEL } from "./router.ts";
 import { open, seal } from "./sealing.ts";
 import { slackPlace } from "./slack.ts";
 import { slackBot, tradeCode, type CallDeps, type SlackConfig } from "./slackApi.ts";
-import { processSlack, type EventDeps, type JobDeps, type SlackPerson, type SlackTeam } from "./slackInbound.ts";
+import { processSlack, type EventDeps, type JobDeps, type SlackPerson, type SlackTeam, type Thread } from "./slackInbound.ts";
+import { isForTeam, LISTEN_LINES, LISTEN_TIMEOUT_MS, sideTalk, type Line } from "./slackListen.ts";
 import type { InstallDeps, LinkDeps } from "./slackRoutes.ts";
 import type { Gate } from "./smsRoutes.ts";
 import { capTrust } from "./teamEmail.ts";
@@ -45,15 +47,50 @@ const personOf = async (db: SupabaseClient, teamId: string, slackUser: string) =
 const memberOf = async (db: SupabaseClient, ws: string, userId: string) =>
   must(await db.from("workspace_members").select("role, email").eq("workspace_id", ws).eq("user_id", userId).maybeSingle(), "Member wasn't read") as { role: Role; email: string | null } | null;
 
+const channelThread = async (db: SupabaseClient, t: Thread) =>
+  (must(await db.from("slack_threads").select("thread_id").eq("team_id", t.teamId).eq("workspace_id", t.workspaceId).eq("channel", t.channel).eq("root_ts", t.root).maybeSingle(), "Slack thread wasn't read") as { thread_id: string } | null)?.thread_id ?? null;
+
+/** What people said to each other in the team's threads (src/lib/slackListen.ts). */
+const asides = sideTalk();
+const threadKey = (t: Thread) => `${t.teamId}:${t.channel}:${t.root}`;
+
+/** Whether a reply in a thread is for the team. Never when the workspace can't run the team now: no plan, no AI credits. */
+async function forTeam(db: SupabaseClient, t: Thread & { chat: string }, line: Line, client: LoopClient | null, log: Log): Promise<boolean> {
+  const ws = client && (await loadWorkspace(db, t.workspaceId));
+  if (!ws) return false;
+  const store = teamStore(db, t.workspaceId);
+  const [spent, topup] = await Promise.all([store.spendSince(spendWindowStart(ws)), store.topupUsd?.() ?? 0]);
+  if (aiBlock(ws, spent, Date.now(), topup)) return false;
+  // Only what was said in the channel. The same chat can go on in the app.
+  const rows = must(
+    await db.from("messages").select("role, content, meta, created_at").eq("thread_id", t.chat).eq("workspace_id", t.workspaceId).order("id", { ascending: false }).limit(LISTEN_LINES * 2),
+    "Slack chat wasn't read",
+  ) as { role: string; content: string; meta: Record<string, unknown> | null; created_at: string }[];
+  const said = rows
+    .filter((m) => m.role !== "note" && slackPlace(m.meta) === "channel")
+    .map((m): Line => ({ at: Date.parse(m.created_at), by: m.role === "agent" ? "team" : typeof m.meta?.by === "string" ? m.meta.by : null, text: m.content }));
+  return isForTeam({ chat: said, side: asides.read(threadKey(t), Date.now()) }, line, {
+    ask: claudeRouter(client as Parameters<typeof claudeRouter>[0], LISTEN_TIMEOUT_MS),
+    log,
+    onReply: async (m) => {
+      const n = tokensOf(m.usage);
+      const model = m.model || ROUTER_MODEL;
+      await store.recordUsage({ workspace_id: ws.id, thread_id: t.chat, agent: null, model, input_tokens: n.input, output_tokens: n.output, cache_read_tokens: n.cacheRead, cache_write_tokens: n.cacheWrite, cost_usd: costOf(model, n) });
+    },
+  });
+}
+
 /** What POST /api/slack/events needs. */
-export function eventDeps(db: SupabaseClient, config: SlackConfig | null, run: (jobId: number) => Promise<void>, call: CallDeps = {}): EventDeps {
+export function eventDeps(db: SupabaseClient, config: SlackConfig | null, run: (jobId: number) => Promise<void>, { client, log, call = {} }: SlackServerDeps): EventDeps {
   return {
     config,
     now: () => Date.now(),
     team: (teamId) => teamOf(db, teamId, call),
     person: (teamId, slackUser) => personOf(db, teamId, slackUser),
     role: async (ws, userId) => (await memberOf(db, ws, userId))?.role ?? null,
-    follows: async (t) => Boolean(must(await db.rpc("slack_follows", { p_team: t.teamId, p_ws: t.workspaceId, p_channel: t.channel, p_root: t.root, p_slack_user: t.slackUser }), "Slack thread wasn't read")),
+    channelThread: (t) => channelThread(db, t),
+    forTeam: (t, line) => forTeam(db, t, line, client(), log),
+    aside: (t, line) => asides.add(threadKey(t), line, Date.now()),
     seen: async (eventId) => Boolean(must(await db.rpc("slack_seen", { p_event: eventId }), "Event wasn't saved")),
     link: async (eventId, hash, teamId, slackUser) => String(must(await db.rpc("slack_link", { p_event: eventId, p_hash: hash, p_team: teamId, p_slack_user: slackUser }), "Slack account wasn't linked")),
     queue: async (ws, ts, j) =>
@@ -169,11 +206,10 @@ export function slackJobHandlers(db: SupabaseClient, deps: SlackServerDeps, appU
         },
         waits: async (jobId) => Boolean(must(await db.rpc("slack_waits", { p_job: jobId }), "Earlier messages weren't read")),
         sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
-        channelThread: async (teamId, channel, root) =>
-          (must(await db.from("slack_threads").select("thread_id").eq("team_id", teamId).eq("workspace_id", ws).eq("channel", channel).eq("root_ts", root).maybeSingle(), "Slack thread wasn't read") as { thread_id: string } | null)?.thread_id ?? null,
-        setChannelThread: async (t) => {
-          const row = { team_id: t.teamId, workspace_id: t.workspaceId, channel: t.channel, root_ts: t.root, thread_id: t.threadId, with_user: t.slackUser };
-          must(await db.from("slack_threads").upsert(row, { onConflict: "team_id,channel,root_ts" }), "Slack thread wasn't saved");
+        channelThread: (t) => channelThread(db, t),
+        setChannelThread: async (t, chat) => {
+          const row = { team_id: t.teamId, workspace_id: t.workspaceId, channel: t.channel, root_ts: t.root, thread_id: chat };
+          must(await db.from("slack_threads").upsert(row, { onConflict: "team_id,channel,root_ts", ignoreDuplicates: true }), "Slack thread wasn't saved");
         },
         setDmThread: async (teamId, slackUser, threadId, at) => {
           must(await db.from("slack_people").update({ thread_id: threadId, thread_at: at }).eq("team_id", teamId).eq("workspace_id", ws).eq("slack_user", slackUser), "Chat wasn't saved");

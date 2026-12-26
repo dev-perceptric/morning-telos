@@ -17,7 +17,7 @@ process.env.STAFF_EMAILS = "ana@telos.test";
 const HEX = "0123456789abcdef0123456789abcdef";
 Object.assign(process.env, { SLACK_CLIENT_ID: "111.222", SLACK_CLIENT_SECRET: HEX, SLACK_SIGNING_SECRET: HEX });
 
-const { installDeps, linkDeps, runSlackJob } = await import("../../src/lib/slackServer.ts");
+const { eventDeps, installDeps, linkDeps, runSlackJob } = await import("../../src/lib/slackServer.ts");
 const { open, seal } = await import("../../src/lib/sealing.ts");
 const route = await import("../../src/app/api/slack/link/route.ts");
 
@@ -105,6 +105,28 @@ test("a channel's turn sees Knowledge and what was said in the channel, and noth
   assert.equal(slack[0].body.thread_ts, "10.1");
   assert.match(slack[1].body.text, /We open at 8\.$/);
   assert.deepEqual(db.tables.messages.slice(-2).map((m) => (m.meta as { slack?: string }).slack), ["channel", "channel"], "the next mention can read this answer");
+});
+
+test("checking who a reply is for reads only what was said in the channel, is paid for, and stops when the plan is over", async () => {
+  const reads: string[] = [];
+  const fast = { beta: { messages: { create: async (p: { messages: { content: string }[] }) => (reads.push(p.messages[0].content), { model: "claude-haiku-5-5", content: [{ type: "text", text: '{"reason":"Asks more","for_team":true}' }], stop_reason: "end_turn", usage: { input_tokens: 400, output_tokens: 20 } }) } } } as unknown as LoopClient;
+  db.tables.messages.forEach((m, i) => (m.created_at = new Date(Date.now() - 60_000 + i).toISOString()));
+  const d = eventDeps(client(), null, async () => {}, { client: () => fast, log: (m) => void alerts.push(m) });
+  const at = { teamId: TEAM, workspaceId: WS, channel: "C1", root: "10.1" };
+  assert.equal(await d.channelThread(at), CHAT);
+  assert.equal(await d.channelThread({ ...at, workspaceId: "99999999-2222-4333-8444-555555555555" }), null, "another customer's");
+  d.aside(at, { at: Date.now(), by: "U0BO", text: "SIDE-TALK" });
+  d.aside({ ...at, root: "9.1" }, { at: Date.now(), by: "U0BO", text: "OTHER-THREAD" });
+  const writes = db.writes.length;
+  assert.equal(await d.forTeam({ ...at, chat: CHAT }, { at: Date.now(), by: "U0BO", text: "and on Sundays?" }), true);
+  for (const word of ["CHANNEL-QUESTION", "CHANNEL-ANSWER", "SIDE-TALK", "and on Sundays?"]) assert.ok(reads[0].includes(word), word);
+  assert.doesNotMatch(reads[0], /PRIVATE|OTHER-THREAD|U0BO/);
+  assert.deepEqual(db.writes.slice(writes).map((w) => w.table), ["ai_usage"], "nothing people said is saved");
+  assert.deepEqual([db.tables.ai_usage.length, db.tables.ai_usage[0].workspace_id, alerts], [1, WS, []]);
+  assert.ok((db.tables.ai_usage[0].cost_usd as number) > 0 && (db.tables.ai_usage[0].cost_usd as number) < 0.001);
+  db.tables.workspaces[0].trial_ends_at = new Date(Date.now() - 1000).toISOString();
+  assert.equal(await d.forTeam({ ...at, chat: CHAT }, { at: Date.now(), by: "U0BO", text: "hello?" }), false);
+  assert.equal(reads.length, 1);
 });
 
 test("a direct message's turn has the team's tools and memory", async () => {
