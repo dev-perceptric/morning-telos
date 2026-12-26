@@ -196,9 +196,9 @@ const textOf = (m: Anthropic.Beta.BetaMessage) =>
     .map((b) => b.text)
     .join("");
 
-/** The router call through the team's Claude client: no retries, cut off at ROUTER_TIMEOUT_MS. */
-export function claudeRouter(client: { beta: { messages: { create: (p: RouterParams, o?: { signal?: AbortSignal; timeout?: number; maxRetries?: number }) => Promise<Anthropic.Beta.BetaMessage> } } }): RouterAsk {
-  return (params, signal) => client.beta.messages.create(params, { signal, timeout: ROUTER_TIMEOUT_MS, maxRetries: 0 });
+/** The router call through the team's Claude client: no retries, cut off at the timeout. */
+export function claudeRouter(client: { beta: { messages: { create: (p: RouterParams, o?: { signal?: AbortSignal; timeout?: number; maxRetries?: number }) => Promise<Anthropic.Beta.BetaMessage> } } }, timeout = ROUTER_TIMEOUT_MS): RouterAsk {
+  return (params, signal) => client.beta.messages.create(params, { signal, timeout, maxRetries: 0 });
 }
 
 export type RouteInput = {

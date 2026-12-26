@@ -29,7 +29,7 @@ export async function POST(request: Request) {
     const run = (jobId: number) => runSlackJob(db, jobId, { client: teamClient, log, alert: (m) => log(m) }, appUrl());
     const out = await handleSlackEvent(
       { body: await request.text(), signature: request.headers.get("x-slack-signature"), timestamp: request.headers.get("x-slack-request-timestamp") },
-      eventDeps(db, config, run),
+      eventDeps(db, config, run, { client: teamClient, log }),
     );
     const { later } = out;
     if (later) after(() => later().catch((e) => log(`Slack event failed after the answer: ${e instanceof Error ? e.message : String(e)}`)));
