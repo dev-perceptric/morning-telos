@@ -47,10 +47,10 @@ Gather the following from the user. If not provided, ask before proceeding:
 ### Blog Post
 - Engaging headline (provide 2-3 options)
 - Introduction with a hook (question, statistic, bold statement, or story)
-- 3-5 organized sections with descriptive subheadings
+- 3-5 organized sections, each with a subheading written as a question people search (see "Article headings are questions people search" in the root `CLAUDE.md`)
 - Supporting points, examples, or data references in each section
 - Conclusion with a clear call to action
-- SEO considerations: suggest a primary keyword, include it in the headline and first paragraph, use related keywords in subheadings
+- SEO considerations: suggest a primary keyword, include it in the headline and first paragraph, write every subheading as a searched question that has the keyword or a close form of it
 
 ### Social Media Post
 - Platform-appropriate format and length

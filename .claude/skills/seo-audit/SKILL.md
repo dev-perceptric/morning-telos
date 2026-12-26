@@ -66,7 +66,7 @@ For each key page (homepage, top landing pages, recent blog posts), evaluate:
 - **Title tags** — present, unique, within 50-60 characters, includes target keyword
 - **Meta descriptions** — present, compelling, within 150-160 characters, includes a call to action
 - **H1 tags** — exactly one per page, includes primary keyword
-- **H2/H3 structure** — logical hierarchy, uses secondary keywords where natural
+- **H2/H3 structure** — logical hierarchy. In articles, every H2 and H3 is a question people search, with the keyword in it (see "Article headings are questions people search" in the root `CLAUDE.md`)
 - **Keyword usage** — primary keyword appears in the first 100 words, used naturally throughout, not over-stuffed
 - **Internal linking** — pages link to related content, orphan pages identified, anchor text is descriptive
 - **Image alt text** — all images have descriptive alt attributes, keywords included where relevant
