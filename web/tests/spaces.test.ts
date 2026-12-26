@@ -48,7 +48,7 @@ test("the timeline mixes notes, emails and meetings, newest first; to-dos have t
   assert.deepEqual(newTodos(meeting, [item({ kind: "todo", title: "send prices" })]), []);
 });
 
-test("find_spaces: one match is read in full, several are listed, and only client-facing teammates get it", async () => {
+test("find_spaces: one match is read in full, several are listed, and only client-facing teammates get it, once there is a Space", async () => {
   const opened: [string, string][] = [];
   const deps = {
     list: async () => [space(), space({ id: "s2", name: "Acme North", domain: null, emails: ["bo@gmail.com"] })],
@@ -62,7 +62,8 @@ test("find_spaces: one match is read in full, several are listed, and only clien
   assert.match(await ask("acme"), /Spaces: Acme, Acme North/);
   assert.match(await ask("zebra"), /No Space matches "zebra"/);
   const source = spaceToolSource(deps);
-  for (const agent of ["chief", "email", "seo"] as const) assert.equal((await source({ agent } as never)).tools.length, SPACE_READERS.includes(agent) ? 1 : 0, agent);
+  for (const agent of ["chief", "email", "seo"] as const) assert.equal((await source({ ...ctx, agent } as never)).tools.length, SPACE_READERS.includes(agent) ? 1 : 0, agent);
+  assert.equal((await spaceToolSource({ ...deps, list: async () => [] })({ ...ctx, agent: "chief" } as never)).tools.length, 0);
 });
 
 test("each Space has its own address", () => {

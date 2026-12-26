@@ -166,12 +166,12 @@ test("run_routine: Cyrus, Cleo, Midas and Irene take routines, with their own sk
       requests[0].tools?.map((x) => x.name),
       // Midas also keeps the leads list (src/lib/leadTools.ts).
       agent === "sales"
-        ? ["find_leads", "find_meetings", "find_spaces", "list_integrations", "log_progress", "remember", "save_lead", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"]
+        ? ["find_leads", "find_meetings", "list_integrations", "log_progress", "remember", "save_lead", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"]
         : agent === "email"
           ? // Cyrus also writes campaign drafts (src/lib/campaignTools.ts).
             ["list_integrations", "log_progress", "mailing_lists", "remember", "save_campaign", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"]
-          : // Cleo also reads meeting notes for follow-ups (src/lib/meetingTools.ts). Both read client Spaces (src/lib/spaceTools.ts).
-            [...(agent === "forms" ? ["find_meetings"] : []), "find_spaces", "list_integrations", "log_progress", "remember", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"],
+          : // Cleo also reads meeting notes for follow-ups (src/lib/meetingTools.ts).
+            [...(agent === "forms" ? ["find_meetings"] : []), "list_integrations", "log_progress", "remember", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"],
       agent,
     );
     assert.equal(routine().last_note, null, agent);

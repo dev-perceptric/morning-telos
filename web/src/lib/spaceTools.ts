@@ -69,5 +69,6 @@ export function spaceTools(deps: SpaceToolDeps): ToolDef[] {
 
 export function spaceToolSource(deps: SpaceToolDeps): ToolSource {
   const tools = spaceTools(deps);
-  return async (ctx) => ({ tools: SPACE_READERS.includes(ctx.agent) ? tools : [], missing: [] });
+  // Only once the workspace has a Space, so nobody hears about a page they don't have.
+  return async (ctx) => ({ tools: SPACE_READERS.includes(ctx.agent) && (await deps.list(ctx.workspace.id)).length ? tools : [], missing: [] });
 }

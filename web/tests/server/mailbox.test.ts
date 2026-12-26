@@ -18,6 +18,7 @@ register("./tsResolve.mjs", import.meta.url);
 process.env.SEALING_KEYS = `t1:${randomBytes(32).toString("base64")}`;
 process.env.COMPOSIO_API_KEY = KEY;
 process.env.COMPOSIO_BASE_URL = BASE;
+process.env.STAFF_EMAILS = "ed@telos.test, view@telos.test, admin@telos.test";
 delete process.env.ANTHROPIC_API_KEY;
 
 let composio = fakeComposio();
@@ -66,6 +67,7 @@ beforeEach(() => {
   db.tables.knowledge_docs = [];
   db.rpcs.ai_spend = () => 0;
   auth.db = db;
+  auth.emails = new Map([[ED, "ed@telos.test"], [VIEW, "view@telos.test"], [ADMIN, "admin@telos.test"]]);
   auth.roles = new Map([[`${ED}:${WS}`, "editor"], [`${VIEW}:${WS}`, "viewer"], [`${ADMIN}:${WS}`, "admin"]]);
 });
 
@@ -97,6 +99,12 @@ test("connect: an editor signs in as their own Composio user; a viewer can't", a
   assert.deepEqual([no.status, (await no.json()).error], [403, MAIL_MESSAGES.adminsOnly]);
   assert.equal((await post("connect", ED, { toolkit: "slack" })).status, 400);
   assert.equal((await post("send", ED, {})).status, 404);
+});
+
+test("only staff for now: a customer gets a 404 and never reaches Composio", async () => {
+  auth.emails.set(ED, "customer@bakery.test");
+  for (const [action, body] of [["connect", { toolkit: "gmail" }], ["draft", { threadId: "th1" }]] as const) assert.equal((await post(action, ED, body)).status, 404, action);
+  assert.equal(composio.calls.length, 0);
 });
 
 test("the way back saves the person's own inbox and leaves the workspace's app alone; the workspace's note does the opposite", async () => {

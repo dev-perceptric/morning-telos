@@ -5,13 +5,15 @@ import { connectLink, signState } from "@/lib/composio/connect";
 import { isMailApp, MAIL_MESSAGES } from "@/lib/mail";
 import { draftNow } from "@/lib/mailServer";
 import { envKeyring } from "@/lib/sealing";
-import { adminClient, appOrigin, roleGate } from "@/lib/serverAuth";
+import { adminClient, appOrigin, roleGate, signedInUser } from "@/lib/serverAuth";
+import { isStaff } from "@/lib/staff";
 import { NEEDS } from "@/lib/workspace";
 
 // The Inbox page's own routes, for the signed-in person's own inbox only (editors and up, since it uses AI credits).
 // POST { workspaceId, ... }:
 //   connect  { toolkit }   Gmail's or Outlook's sign-in page. It comes back to GET /api/apps/composio.
 //   draft    { threadId }  writes a reply draft now and leaves it in the thread. Nothing is sent.
+// Only Morning Telos staff (STAFF_EMAILS) for now, while we try it on real inboxes.
 // Turning sorting and drafts on or off, and disconnecting, go straight to the database under its policies
 // (supabase/058_mailboxes.sql).
 export const dynamic = "force-dynamic";
@@ -27,6 +29,7 @@ const reply = (body: Record<string, unknown>, status = 200) => Response.json(bod
 export async function POST(request: Request, ctx: { params: Promise<{ action: string }> }) {
   const { action } = await ctx.params;
   if (action !== "connect" && action !== "draft") return reply({ error: "Unknown action." }, 404);
+  if (!isStaff(await signedInUser(request), process.env.STAFF_EMAILS)) return reply({ error: "Unknown action." }, 404);
   const body = (await request.json().catch(() => ({}))) as Record<string, unknown>;
   const { gate } = roleGate(request, body.workspaceId);
   const who = await gate(NEEDS.connectInbox);

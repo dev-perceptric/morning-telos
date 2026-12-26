@@ -305,6 +305,8 @@ const TAB_NAV = ["home", "approvals", "team", "knowledge"].map(navItem);
 const MORE_NAV = ["inbox", "spaces", "useCases", "routines", "automations", "integrations", "meetings", "memory", "settings"].map(navItem);
 // Only for Morning Telos staff (STAFF_EMAILS on the server). Everyone else never sees it.
 const STAFF_NAV: NavItem = { page: "staff", label: "Staff", path: "/staff", icon: "shield" };
+// Pages only staff see while we try them on real inboxes. POST /api/mailbox checks the same list on the server.
+const STAFF_FIRST = new Set(["/inbox", "/spaces"]);
 
 /** Which nav item a page lights up: a chat is Home's, a teammate is Team's. */
 const navPage = (page: string) => (page === "thread" ? "home" : page === "agent" ? "team" : page === "socialReturn" || page === "billing" ? "settings" : page);
@@ -347,7 +349,8 @@ function Frame2({
   const chrome = useChrome(sb, ws.id, path, session.user.id, view);
   const staff = useIsStaff(sb);
   const setupNav = staff ? [...SETUP_NAV, STAFF_NAV] : SETUP_NAV;
-  const moreNav = staff ? [...MORE_NAV, STAFF_NAV] : MORE_NAV;
+  const mainNav = staff ? MAIN_NAV : MAIN_NAV.filter((n) => !STAFF_FIRST.has(n.path));
+  const moreNav = staff ? [...MORE_NAV, STAFF_NAV] : MORE_NAV.filter((n) => !STAFF_FIRST.has(n.path));
   const name = String(session.user.user_metadata?.name ?? "").trim();
   const email = session.user.email ?? "";
   const [palette, setPalette] = useState(false);
@@ -449,7 +452,7 @@ function Frame2({
           </button>
         </div>
         <nav className="grp" aria-label="Main">
-          {MAIN_NAV.map(navLink)}
+          {mainNav.map(navLink)}
           <div className="grp">
             <h6>Setup</h6>
             {setupNav.map(navLink)}
@@ -536,9 +539,9 @@ function Frame2({
               <MemoryPage sb={sb} ws={ws} />
             ) : route.page === "meetings" ? (
               <MeetingNotesPage sb={sb} ws={ws} />
-            ) : route.page === "inbox" ? (
+            ) : route.page === "inbox" && staff ? (
               <MailInboxPage sb={sb} ws={ws} userId={session.user.id} />
-            ) : route.page === "spaces" ? (
+            ) : route.page === "spaces" && staff ? (
               <SpacesPage sb={sb} ws={ws} id={route.id} onAsk={ask} />
             ) : route.page === "billing" ? (
               <SettingsPage sb={sb} ws={ws} userId={session.user.id} tab="billing" onChanged={onChanged} onGone={onGone} email={email} name={name} onLogout={logout} />
@@ -764,7 +767,7 @@ function Palette({ ws, staff, threads, onClose, onNew }: { ws: Workspace; staff:
   const [sel, setSel] = useState(0);
   const items: PaletteItem[] = [
     ...(can(ws.role, "chat") ? [{ label: "New chat", group: "Actions" as const, path: "/" }] : []),
-    ...PAGES,
+    ...(staff ? PAGES : PAGES.filter((p) => !STAFF_FIRST.has(p.path))),
     ...(staff ? [{ label: "Staff", group: "Pages" as const, path: "/staff", keywords: "admin workspaces customers" }] : []),
     ...ORDER.map((k) => ({ label: `${AGENTS[k].god} · ${AGENTS[k].name}`, group: "Teammates" as const, path: `/team/${k}` })),
     ...threads.map((t) => ({ label: t.title || "Chat", group: "Chats" as const, path: `/chat/${t.id}` })),
