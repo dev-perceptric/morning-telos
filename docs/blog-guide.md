@@ -128,8 +128,9 @@ Follow `content/blog/_TEMPLATE_SPEC.md`: short answer, "What makes a good [type]
 Professional, clear and direct, in the style of the Microsoft Writing Style Guide. The reader is a business owner comparing tools at work. `attio-alternatives.md` (lists) and `zendesk-vs-freshdesk.md` (comparisons) are the reference posts.
 
 - Lead with the key point. The first sentence of each section, entry and FAQ answers the question, and the first sentence of the intro names the main keyword.
-- No scenes, jokes or stories: no "A homeowner loves your proposal in January", "pour a coffee", "on a ladder", "Sunday night", "if that stings, you're in good company".
-- No metaphors or cute phrasing: no "the CRM many founders would draw if you handed them a pen", "same price, different box", "turns pricing on its head". Say what the product does, what it costs and who it suits.
+- Make it interesting with the reader's own situation: one example business carried through the post (say it's made up), the questions their customers are silently asking, prices turned into the reader's own numbers, and the honest catch. The full list is in the root `CLAUDE.md` ("Make articles interesting to read").
+- No long scenes or jokes that delay the answer: no "A homeowner loves your proposal in January", "pour a coffee", "on a ladder", "Sunday night", "if that stings, you're in good company".
+- One plain everyday comparison is welcome when it explains a new idea. Skip cute phrasing: no "the CRM many founders would draw if you handed them a pen", "same price, different box", "turns pricing on its head". Say what the product does, what it costs and who it suits.
 - Tools don't have feelings or opinions. Write "includes", "costs", "requires", not "asks", "wants", "thinks".
 - Use everyday business words, active voice, present tense, "you" and common contractions. Keep most sentences under 25 words. Use the Oxford comma.
 - Every H2 and H3 is a question people search, with the keyword in it: "How Much Do AI Agents Cost?". Boring and repetitive is right. The list heading, the recap heading, `## Conclusion` and numbered tools stay as they are. The full rule is in the root `CLAUDE.md` ("Article headings are questions people search").
