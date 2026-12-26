@@ -1503,6 +1503,33 @@ p.trust-err{margin-top:8px}
 .hw-phone .hw-bub{font-size:10px;padding:5px 8px}
 .flex-col>.flow-card{margin-bottom:0}
 
+/* ---------- Ways to reach the team (Channel.tsx, SlackTeam.tsx) ---------- */
+.chan-h{display:flex;align-items:center;gap:12px}
+.chan-ic{width:40px;height:40px;border-radius:12px;background:var(--sunk);color:var(--ink-3);display:grid;place-items:center;flex:none}
+.chan-tx{flex:1;min-width:0}
+.chan-tx h2{display:flex;align-items:center;gap:7px;font-size:15px;font-weight:600;line-height:1.35}
+.chan-tx p{font-size:13px;line-height:1.45;color:var(--ink-3);overflow-wrap:anywhere}
+.chan-tx p b{font-weight:600;color:var(--ink)}
+.chan-act{display:flex;align-items:center;gap:6px;flex:none}
+.chan-more{position:relative}
+.chan-more .intg-menu{right:0;top:calc(100% + 6px);width:max-content;animation:in .15s var(--ease)}
+.chan-h+*{margin-top:16px}
+.chan-box{padding:14px;border-radius:12px;background:var(--sunk);display:grid;gap:12px;font-size:13px;color:var(--ink-2);animation:in .2s var(--ease)}
+.chan-code{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.chan-code code{flex:1 1 240px;min-width:0;padding:8px 12px;border-radius:10px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);font:12.5px/1.4 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.chan-wait{display:flex;align-items:center;gap:9px;font-size:12.5px;color:var(--ink-3)}
+.chan-wait span{width:8px;height:8px;border-radius:50%;background:var(--clay);animation:listen 1.6s infinite}
+.chan-ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.chan-ways:not(:first-child){margin-top:16px}
+.chan-ways .flow-art{margin-bottom:12px}
+.chan-ways b{font-size:13.5px;font-weight:600}
+.chan-ways p{margin-top:2px;font-size:12.5px;line-height:1.5;color:var(--ink-3)}
+/* One that isn't set up yet goes under the ones that work. */
+.chan-soon{order:1;display:flex;align-items:center;gap:12px;padding:10px 14px 10px 12px;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line)}
+.chan-soon .chan-ic{width:32px;height:32px;border-radius:10px;color:var(--ink-4)}
+.chan-soon h2{flex:1;font-size:13.5px;font-weight:500;color:var(--ink-3)}
+@media (max-width:640px){.chan-h{flex-wrap:wrap}.chan-act{width:100%}.chan-act>.btn{flex:1}.chan-ways{grid-template-columns:1fr}}
+
 /* ---------- Teach your team your business (KnowledgeStart.tsx) ---------- */
 .kstart-p{place-items:start center;padding-block:clamp(28px,7vh,72px)}
 .kstart{max-width:520px}

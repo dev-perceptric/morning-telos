@@ -7,9 +7,11 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { cleanPhone, showPhone, SMS_MESSAGES as M } from "@/lib/sms";
+import { ChannelHead, ChannelSoon } from "./Channel";
+import { ArtChat, ArtCode, HowItWorks } from "./HowItWorks";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
-import { Empty, ErrorText, input, label, Notice, Switch } from "./ui";
+import { ErrorText, input, label, Notice, Switch } from "./ui";
 
 type Alerts = { approvals: boolean; notes: boolean; morning: boolean };
 type Status = {
@@ -70,12 +72,7 @@ export function TextTeamSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace
   }
 
   if (!s) return error ? <ErrorText>{error}</ErrorText> : null;
-  if (!s.ready && !s.phone)
-    return (
-      <section className="card">
-        <Empty title="Not set up yet">{M.notSetUp}</Empty>
-      </section>
-    );
+  if (!s.ready && !s.phone) return <ChannelSoon name="Text messages" />;
 
   const sendCode = (e: React.FormEvent) => {
     e.preventDefault();
@@ -98,47 +95,44 @@ export function TextTeamSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace
 
   if (!s.phone)
     return (
-      <section className="card pad">
-        <div className="sh">
-          <h2>{M.title}</h2>
-        </div>
-        <p className="hint-s mb-3">{M.intro}</p>
-        <form onSubmit={sendCode} className="fld">
-          <label className={label} htmlFor="sms-phone">
-            {M.phone}
-          </label>
-          <div className="flex flex-wrap items-center gap-2">
-            <input id="sms-phone" className={input} type="tel" autoComplete="tel" placeholder="(415) 555-0123" value={phone} onChange={(e) => setPhone(e.target.value)} maxLength={24} />
-            <button type="submit" className="btn sm" disabled={busy || !phone.trim()}>
-              {sent ? M.resend : M.sendCode}
-            </button>
-          </div>
-          <small>{M.rates}</small>
-        </form>
-        {sent ? (
-          <form onSubmit={verify} className="fld mt-3">
-            <label className={label} htmlFor="sms-code">
-              {M.code}
+      <>
+        <TextFlow />
+        <section className="card pad">
+          <ChannelHead name="Text messages" sub={M.intro} />
+          <form onSubmit={sendCode} className="fld">
+            <label className={label} htmlFor="sms-phone">
+              {M.phone}
             </label>
             <div className="flex flex-wrap items-center gap-2">
-              <input id="sms-code" className={input} inputMode="numeric" autoComplete="one-time-code" value={code} onChange={(e) => setCode(e.target.value)} maxLength={CODE_LENGTH + 1} />
-              <button type="submit" className="btn primary sm" disabled={busy || !code.trim()}>
-                {M.verify}
+              <input id="sms-phone" className={input} type="tel" autoComplete="tel" placeholder="(415) 555-0123" value={phone} onChange={(e) => setPhone(e.target.value)} maxLength={24} />
+              <button type="submit" className="btn sm" disabled={busy || !phone.trim()}>
+                {sent ? M.resend : M.sendCode}
               </button>
             </div>
+            <small>{M.rates}</small>
           </form>
-        ) : null}
-        {notice ? <Notice>{notice}</Notice> : null}
-        {error ? <ErrorText>{error}</ErrorText> : null}
-      </section>
+          {sent ? (
+            <form onSubmit={verify} className="fld mt-3">
+              <label className={label} htmlFor="sms-code">
+                {M.code}
+              </label>
+              <div className="flex flex-wrap items-center gap-2">
+                <input id="sms-code" className={input} inputMode="numeric" autoComplete="one-time-code" value={code} onChange={(e) => setCode(e.target.value)} maxLength={CODE_LENGTH + 1} />
+                <button type="submit" className="btn primary sm" disabled={busy || !code.trim()}>
+                  {M.verify}
+                </button>
+              </div>
+            </form>
+          ) : null}
+          {notice ? <Notice>{notice}</Notice> : null}
+          {error ? <ErrorText>{error}</ErrorText> : null}
+        </section>
+      </>
     );
 
   return (
     <section className="card pad">
-      <div className="sh">
-        <h2>{M.title}</h2>
-      </div>
-      <p className="hint-s mb-3">{M.intro}</p>
+      <ChannelHead name="Text messages" on sub={M.intro} />
       {s.number ? (
         <p className="text-[14px]">
           {M.textUs}{" "}
@@ -199,5 +193,35 @@ export function TextTeamSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace
       {notice ? <Notice>{notice}</Notice> : null}
       {error ? <ErrorText>{error}</ErrorText> : null}
     </section>
+  );
+}
+
+/** How texting the team works: add a number, text like a coworker, get a heads-up. */
+function TextFlow() {
+  return (
+    <HowItWorks
+      label="How texting works"
+      steps={[
+        { title: "Add your number", text: "We text you a 6-digit code, so we know the phone is yours.", art: <ArtCode /> },
+        {
+          title: "Text your team anytime",
+          text: "Ask from your phone, the way you'd text a coworker. Telegram works too.",
+          art: (
+            <ArtChat
+              phone
+              lines={[
+                { me: true, text: "Any new leads today?" },
+                { agent: "sales", text: "3 new ones. Replies wait for your OK." },
+              ]}
+            />
+          ),
+        },
+        {
+          title: "Get a heads-up",
+          text: "We text you when something needs your OK. Never from 9 pm to 8 am.",
+          art: <ArtChat phone lines={[{ text: "Morning Telos: 2 changes wait for your OK." }]} />,
+        },
+      ]}
+    />
   );
 }

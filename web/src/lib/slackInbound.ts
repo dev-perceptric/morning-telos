@@ -1,5 +1,7 @@
 // Messaging the team in Slack, step by step (src/lib/slack.ts says what it is):
-//   handleSlackEvent  POST /api/slack/events. Slack calls it for each direct message to our bot and each mention.
+//   handleSlackEvent  POST /api/slack/events. Slack calls it for each direct message to our bot, each mention, and each
+//                     message in a channel our bot is in. Of those last ones only a reply in a thread the team is
+//                     already in counts, from the person it's talking to. The rest are dropped, and never saved.
 //                     Checks Slack's signature, finds the workspace by the Slack team and the member by their linked
 //                     account, and queues one slack_in job. Slack wants an answer within 3 seconds, so anything slow
 //                     comes back as `later`, for the route to run after it answered.
@@ -32,6 +34,8 @@ export type EventDeps = {
   person: (teamId: string, slackUser: string) => Promise<SlackPerson | null>;
   /** The member's role in the workspace, or null when they aren't in it. */
   role: (workspaceId: string, userId: string) => Promise<Role | null>;
+  /** slack_follows(): true when the team is in this thread and talking to this person. */
+  follows: (t: { teamId: string; workspaceId: string; channel: string; root: string; slackUser: string }) => Promise<boolean>;
   /** slack_seen(): true the first time this event comes. */
   seen: (eventId: string) => Promise<boolean>;
   /** slack_link() with the code's hash. "seen" when Slack sent the event again. */
@@ -81,10 +85,12 @@ export async function handleSlackEvent(req: { body: string; signature: string | 
     return ANSWERED;
   }
   const dm = e.type === "message" && e.channel_type === "im";
-  if (!dm && e.type !== "app_mention") return ANSWERED;
+  const inThread = str(e.thread_ts) || null;
+  const reply = e.type === "message" && (e.channel_type === "channel" || e.channel_type === "group") && inThread !== null;
+  if (!dm && !reply && e.type !== "app_mention") return ANSWERED;
   // Bots, us included, never get an answer, or two bots could talk forever. Edits, deletes and joins have a subtype.
   const files = e.subtype === "file_share" || (Array.isArray(e.files) && e.files.length > 0);
-  if (e.bot_id || (e.subtype && !files)) return ANSWERED;
+  if (e.bot_id || (e.subtype && !files && !(reply && e.subtype === "thread_broadcast"))) return ANSWERED;
   const slackUser = str(e.user);
   const channel = str(e.channel);
   const ts = str(e.ts);
@@ -92,7 +98,13 @@ export async function handleSlackEvent(req: { body: string; signature: string | 
   const team = await d.team(teamId);
   if (!team || slackUser === team.bot_user) return ANSWERED;
 
-  const inThread = str(e.thread_ts) || null;
+  if (reply) {
+    // A mention comes as an app_mention too. One that's for somebody else is theirs, not ours.
+    if (str(e.text).includes(`<@${team.bot_user}`) || env.is_ext_shared_channel === true) return ANSWERED;
+    const ours = await d.follows({ teamId, workspaceId: team.workspace_id, channel, root: inThread, slackUser });
+    if (!ours || /<[@!]/.test(str(e.text))) return ANSWERED;
+  }
+
   /** A short note, once, even when Slack sends the event twice. In a channel only this person sees it. */
   const note = async (text: string): Promise<EventResult> => {
     if (!(await d.seen(eventId))) return ANSWERED;
@@ -149,7 +161,8 @@ export type JobDeps = {
   sleep: (ms: number) => Promise<void>;
   /** The app's chat for a channel's Slack thread, or null. */
   channelThread: (teamId: string, channel: string, rootTs: string) => Promise<string | null>;
-  setChannelThread: (teamId: string, workspaceId: string, channel: string, rootTs: string, threadId: string) => Promise<void>;
+  /** Saves it, and that the team is talking to this person there now. */
+  setChannelThread: (t: { teamId: string; workspaceId: string; channel: string; root: string; threadId: string; slackUser: string }) => Promise<void>;
   /** Saves the chat this member's direct messages go to now. */
   setDmThread: (teamId: string, slackUser: string, threadId: string, at: string) => Promise<void>;
   startThread: (workspaceId: string, t: { id: string; title: string; createdBy: string }) => Promise<void>;
@@ -226,7 +239,7 @@ export async function processSlack(job: { id: number; workspace_id: string | nul
         runTurn: (w, threadId, text, emit) => d.runTurn(place, w, threadId, text, emit),
         setThread: async (threadId, when) => {
           if (place === "dm") await d.setDmThread(teamId, slackUser, threadId, when);
-          else if (!known) await d.setChannelThread(teamId, ws, channel, root!, threadId);
+          else await d.setChannelThread({ teamId, workspaceId: ws, channel, root: root!, threadId, slackUser });
         },
       },
     );

@@ -4568,6 +4568,24 @@ test("060 slack: a link code links one person in their own workspace's Slack onl
   await db.query("delete from slack_teams");
 });
 
+test("061 slack: the team follows one person in a thread until someone else writes there", async (t) => {
+  if (!db) return t.skip("no test database");
+  const a = await team("sl-follow-a");
+  const b = await team("sl-follow-b");
+  await slackCode("install", a.owner.id, a.ws, hashOf("a"));
+  await slackInstall(hashOf("a"), SL.t1);
+  const chat = (await db.query("insert into threads (workspace_id, title, created_by) values ($1, 'Ours', $2) returning id", [a.ws, a.owner.id])).rows[0].id;
+  await db.query("insert into slack_threads (team_id, workspace_id, channel, root_ts, thread_id, with_user) values ($1, $2, 'C1AAA', '1.1', $3, 'U0ANA')", [SL.t1, a.ws, chat]);
+  const follows = (user: string, ws = a.ws, root = "1.1") => asService(async (q) => (await q("select slack_follows($1, $2, 'C1AAA', $3, $4) f", [SL.t1, ws, root, user])).rows[0].f as boolean);
+  assert.deepEqual([await follows("U0ANA"), await follows("U0ANA", a.ws, "2.1"), await follows("U0ANA", b.ws)], [true, false, false], "this thread and this customer only");
+  assert.equal(await follows("U0BO", b.ws), false);
+  assert.equal(await follows("U0ANA"), true, "another customer can't end it");
+  assert.equal(await follows("U0BO"), false);
+  assert.equal(await follows("U0ANA"), false, "people are talking now, so it takes a mention again");
+  await db.query("delete from slack_teams");
+  await db.query(readFileSync(new URL("061_slack_threads.sql", SQL_DIR), "utf8"));
+});
+
 test("060 slack: members and visitors can't read, write or call any of it; each event is queued once", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, owner } = await team("sl-server");
@@ -4584,6 +4602,7 @@ test("060 slack: members and visitors can't read, write or call any of it; each 
     "select slack_link('x', 'x', 'x', 'x')",
     "select slack_waits(1)",
     "select slack_seen('Ev111')",
+    "select slack_follows('T0AAA', $1, 'C1AAA', '1.1', 'U0ANA')",
     "select queue_slack('Ev111', 'T0AAA', $1, $1, 'U0A', 'D1', '1.1', null, true, 'hi')",
   ]) {
     for (const who of [owner, null]) {
