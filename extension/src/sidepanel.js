@@ -1,5 +1,5 @@
 // The side panel: chat with the team, approvals and settings. It reads the open tab only when the person clicks
-// (Use this page, a quick action, Draft a reply, Save this page, or a right-click item), never in the background,
+// (Use this page, a quick action, Draft a reply, Show Space, Save this page, or a right-click item), never in the background,
 // and never a page on the block list or with a password box (src/guard.js, src/page.js). It never clicks, submits
 // or sends anything on a page: "Put in reply box" only types the draft into Gmail's box for the person to send.
 // Every element is built with textContent, so nothing a page or a reply says can run as HTML.
@@ -7,10 +7,11 @@
 import { call } from "./api.js";
 import { chatBody, inlineParts, plainReply, readLines } from "./chat.js";
 import { CONNECT_PATH, LIMITS, PRIVACY_URL, SHOT_MAX } from "./config.js";
-import { hasReplyBox, insertReply, pickReplyAgent, readEmail } from "./gmail.js";
+import { hasReplyBox, insertReply, pickReplyAgent, readEmail, readPeople } from "./gmail.js";
 import { BLOCK_LINES, blockReason } from "./guard.js";
 import { peekPage, readPage } from "./page.js";
 import { domainOf, draftMessage, QUICK, quickMessage, REWRITE } from "./quick.js";
+import { emailUrl, spaceFacts } from "./space.js";
 import { AGENTS, byKey, insertMention, mentionMatches, mentionQuery } from "./team.js";
 
 const NEED_CLICK = "Chrome needs a click first. Press the Morning Telos button in the toolbar while on this page, then try again.";
@@ -31,7 +32,8 @@ const S = {
   shot: null,
   approvals: [],
   line: { text: "", tone: "" },
-  gmail: { tabId: null, box: false },
+  gmail: { tabId: null, box: false, open: false },
+  space: null,
   mention: { open: false, list: [], at: 0 },
   draft: "",
 };
@@ -202,6 +204,7 @@ function chatView() {
     "div",
     { class: "chips" },
     S.gmail.box ? h("button", { type: "button", class: "chip main", disabled: S.busy, onclick: draftReply }, "Draft a reply") : null,
+    S.gmail.open && S.me?.staff && !S.space ? h("button", { type: "button", class: "chip", disabled: S.busy, onclick: showSpace }, "Show Space") : null,
     h("button", { type: "button", class: "chip", disabled: S.busy, onclick: () => usePage() }, "Use this page"),
     ...QUICK.map((q) => h("button", { type: "button", class: "chip", disabled: S.busy, onclick: () => quickAction(q.id) }, q.label)),
     h("button", { type: "button", class: "chip", disabled: S.busy, onclick: savePage }, "Save this page to Knowledge"),
@@ -273,6 +276,7 @@ function chatView() {
   return h(
     "div",
     { class: "view" },
+    spaceView(),
     h("div", { class: "scroll chat" }, list),
     h("div", { class: "dock" }, quick, S.line.text ? h("p", { class: `line ${S.line.tone}`, role: "status", text: S.line.text }) : null, h("div", { class: "mt" }, attach, composer)),
   );
@@ -585,14 +589,71 @@ async function putInReplyBox(it) {
   }
 }
 
-/** While the panel is open and Gmail is the tab in front, look every 2 seconds for an open reply box. Reads nothing else. */
+/** The client's Space for the open email. Reads who it's with and the subject, on this click. */
+async function showSpace() {
+  const tab = await activeTab();
+  if (!tab?.id || !tab.url?.startsWith(GMAIL)) return say("Open the email in Gmail first.", "bad");
+  let mail;
+  try {
+    if ((await run(tab.id, peekPage))?.password) return say(BLOCK_LINES.password, "bad");
+    mail = await run(tab.id, readPeople, [LIMITS]);
+  } catch {
+    return say(NEED_CLICK, "bad");
+  }
+  if (!mail) return say("Open the email in Gmail first.", "bad");
+  if (!mail.people.length) return say("We couldn't see who this email is with.", "bad");
+  say("Looking for the client's Space");
+  await loadSpace(mail, emailUrl(tab.url), "open");
+}
+
+/** Opens the Space, or does one of its buttons, and draws what comes back. */
+async function loadSpace(mail, url, what, todo) {
+  const r = await api("/api/extension/space", { method: "POST", body: { workspaceId: S.ws.id, do: what, todo, ...mail } });
+  if (!r.ok) return say(r.error, "bad");
+  S.space = { mail, url, view: r.data };
+  say(what === "share" ? `Added to ${r.data.space?.name}. Your team sees the subject and summary, never the email.` : what === "todo" ? "Marked as done." : "", what === "open" ? "" : "ok");
+}
+
+function spaceView() {
+  if (!S.space) return null;
+  const { mail, url, view: v } = S.space;
+  const act = (what, todo) => (e) => ((e.target.disabled = true), loadSpace(mail, url, what, todo));
+  const name = v.person.name || v.person.email;
+  const link = (path, text) => h("a", { class: "btn sm", href: appUrl(path), target: "_blank", rel: "noopener" }, text);
+  return h(
+    "section",
+    { class: "space", "aria-label": "Client's Space" },
+    h(
+      "div",
+      { class: "row" },
+      h("div", { class: "grow" }, h("b", { text: v.space?.name ?? name }), h("small", { text: [v.space ? name : v.person.email, v.label].filter(Boolean).join(", ") })),
+      h("button", { type: "button", class: "x", "aria-label": "Close", title: "Close", onclick: () => ((S.space = null), render()) }, icon(ICONS.x)),
+    ),
+    v.summary ? h("p", { text: v.summary }) : null,
+    v.space
+      ? [
+          v.space.about ? h("p", { class: "about", text: v.space.about }) : null,
+          ...v.todos.map((t) => h("label", { class: "todo" }, h("input", { type: "checkbox", disabled: !v.canEdit, onchange: act("todo", t.id) }), h("span", {}, t.title, t.who ? h("small", { text: t.who }) : null))),
+          ...spaceFacts(v).map((f) => h("p", {}, h("small", { text: f.label }), f.text)),
+          h("div", { class: "row" }, v.canEdit ? h("button", { type: "button", class: "btn sm primary", disabled: v.shared, onclick: act("share") }, v.shared ? "On the Space" : "Add to Space") : null, link(`/spaces/${v.space.id}`, "Open Space")),
+        ]
+      : [h("p", { text: `${name} doesn't have a Space yet.` }), v.canEdit ? h("div", { class: "row" }, link("/spaces", "Make a Space")) : null],
+  );
+}
+
+/**
+ * While the panel is open and Gmail is the tab in front, look every 2 seconds for an open reply box. Reads nothing
+ * else. When Gmail's address moves to another email, the last client's Space closes.
+ */
 async function watchGmail() {
   if (document.visibilityState !== "visible" || !S.signedIn) return;
   const tab = await activeTab().catch(() => null);
-  let box = false;
-  if (tab?.id && tab.url?.startsWith(GMAIL)) box = Boolean(await run(tab.id, hasReplyBox).catch(() => false));
-  if (box !== S.gmail.box) {
-    S.gmail = { tabId: box ? tab.id : null, box };
+  const open = Boolean(tab?.id && tab.url?.startsWith(GMAIL));
+  const box = open && Boolean(await run(tab.id, hasReplyBox).catch(() => false));
+  const moved = open && S.space && emailUrl(tab.url) !== S.space.url;
+  if (moved) S.space = null;
+  if (moved || box !== S.gmail.box || open !== S.gmail.open) {
+    S.gmail = { tabId: box ? tab.id : null, box, open };
     if (S.tab === "chat") render();
   }
 }
@@ -703,6 +764,7 @@ function settingsView() {
 
 async function pickWorkspace(id) {
   S.ws = S.me.workspaces.find((w) => w.id === id) ?? S.ws;
+  S.space = null;
   await chrome.storage.local.set({ workspaceId: S.ws.id });
   await loadThread();
   await ask({ type: "badge" });
@@ -711,7 +773,7 @@ async function pickWorkspace(id) {
 
 async function signOut() {
   await ask({ type: "signout" });
-  Object.assign(S, { signedIn: false, me: null, ws: null, items: [], threadId: null, approvals: [], attached: null, shot: null, line: { text: "Signed out.", tone: "" } });
+  Object.assign(S, { signedIn: false, me: null, ws: null, items: [], threadId: null, approvals: [], attached: null, shot: null, space: null, line: { text: "Signed out.", tone: "" } });
   render();
 }
 

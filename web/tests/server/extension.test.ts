@@ -6,7 +6,8 @@
 
 import assert from "node:assert/strict";
 import { register } from "node:module";
-import { beforeEach, test } from "node:test";
+import { beforeEach, test, type TestContext } from "node:test";
+import type { ExtensionSpace } from "../../src/lib/extensionSpace.ts";
 import { fakeDb } from "./fakeDb.ts";
 import { claude } from "./stubs/claude.ts";
 import { auth } from "./stubs/serverAuth.ts";
@@ -16,6 +17,9 @@ register("./tsResolve.mjs", import.meta.url);
 // Fake settings, only for this test process.
 const ID = "abcdefghijklmnopabcdefghijklmnop";
 const OURS = `chrome-extension://${ID}`;
+const SPACE = "bbbbbbbb-2222-4333-8444-000000000001";
+const TODO = "cccccccc-2222-4333-8444-000000000001";
+const THEIR_TODO = "cccccccc-2222-4333-8444-000000000002";
 const THEIRS = "chrome-extension://ponmlkjihgfedcbaponmlkjihgfedcba";
 process.env.EXTENSION_IDS = ID;
 process.env.SUPABASE_PUBLISHABLE_KEY = "sb_publishable_test_key";
@@ -46,7 +50,7 @@ let generated: string[];
 let requests: { system: { text: string }[]; messages: { role: string; content: unknown }[] }[];
 
 beforeEach(() => {
-  db = fakeDb({}, { autoId: ["messages", "ai_usage", "knowledge_docs"] });
+  db = fakeDb({}, { autoId: ["messages", "ai_usage", "knowledge_docs", "space_items"] });
   db.tables.workspaces = [
     { id: WS, name: "Ana's Bakery", website: "anasbakery.com", plan: "trial", status: "trialing", trial_ends_at: soon, period_start: new Date().toISOString() },
     { id: OTHER, name: "Other Co", website: null, plan: "trial", status: "trialing", trial_ends_at: soon, period_start: new Date().toISOString() },
@@ -110,6 +114,75 @@ const get = (action: string, user: string | null, query = "", origin: string | n
   ext.GET(new Request(`https://app.test/api/extension/${action}${query}`, { headers: headers(user, origin) }), { params: Promise.resolve({ action }) });
 const connect = (user: string | null, origin: string | null = "https://app.test") =>
   ext.POST(new Request("https://app.test/api/extension/connect", { method: "POST", headers: headers(user, origin), body: "{}" }), { params: Promise.resolve({ action: "connect" }) });
+
+const space = async (user: string | null, more: Record<string, unknown> = {}, origin: string | null = OURS) => {
+  const mail = { people: [{ name: "Ana", email: "ana@anasbakery.com" }, { name: "Bo Diaz", email: "Bo@acme.com" }], subject: "Cake", thread: "t1" };
+  const res = await ext.POST(new Request("https://app.test/api/extension/space", { method: "POST", headers: headers(user, origin), body: JSON.stringify({ workspaceId: WS, ...mail, ...more }) }), { params: Promise.resolve({ action: "space" }) });
+  return { status: res.status, cors: res.headers.get("access-control-allow-origin"), body: (await res.json()) as ExtensionSpace & { error?: string } };
+};
+function withSpaces(t: TestContext) {
+  process.env.STAFF_EMAILS = "ana@anasbakery.com,vic@anasbakery.com,olly@other.test";
+  t.after(() => delete process.env.STAFF_EMAILS);
+  auth.emails.set("viewer1", "vic@anasbakery.com");
+  auth.emails.set("owner2", "olly@other.test");
+  Object.assign(db.tables, {
+    spaces: [{ id: SPACE, workspace_id: WS, name: "Acme", about: "Pastries on Mondays.", domain: "acme.com", emails: [], updated_at: "2026-12-01" }, { id: "s2", workspace_id: OTHER, name: "Not ours", about: "", domain: "acme.com", emails: [], updated_at: "2026-12-02" }],
+    space_items: [
+      { id: TODO, workspace_id: WS, space_id: SPACE, kind: "todo", title: "Send prices", body: "", who: "Ana", done: false, at: "2026-12-20" },
+      { id: THEIR_TODO, workspace_id: OTHER, space_id: "s2", kind: "todo", title: "Theirs", body: "", who: null, done: false, at: "2026-12-20" },
+    ],
+    mailboxes: [{ id: "b1", workspace_id: WS, user_id: "editor1", address: "ana@anasbakery.com" }],
+    mail_threads: [{ mailbox_id: "b1", external_id: "t1", label: "reply", summary: "Asks for a price.", last_at: "2026-12-25T10:00:00Z" }],
+  });
+  db.rpcs.space_meetings = () => [{ workspace_id: WS, title: "Call", summary: "They want 40 a week.", started_at: "2026-12-24T10:00:00Z", created_at: "2026-12-24" }];
+  db.rpcs.space_leads = () => [{ workspace_id: WS, name: "Bo Diaz", next_step: "Send the quote" }];
+}
+
+test("space: the client's Space for an open email, for staff, from this workspace only", async (t) => {
+  assert.equal((await space("editor1")).status, 404, "not staff");
+  assert.equal(((await (await get("me", "editor1")).json()) as { staff?: boolean }).staff, undefined);
+  withSpaces(t);
+  assert.equal(((await (await get("me", "editor1")).json()) as { staff?: boolean }).staff, true);
+  const { status, cors, body } = await space("editor1");
+  assert.deepEqual([status, cors], [200, OURS]);
+  assert.deepEqual(body, {
+    person: { name: "Bo Diaz", email: "bo@acme.com" },
+    label: "To reply",
+    summary: "Asks for a price.",
+    space: { id: SPACE, name: "Acme", about: "Pastries on Mondays." },
+    todos: [{ id: TODO, title: "Send prices", who: "Ana" }],
+    meeting: { at: "2026-12-24T10:00:00Z", text: "They want 40 a week." },
+    lead: { name: "Bo Diaz", next: "Send the quote" },
+    shared: false,
+    canEdit: true,
+  });
+  const none = (await space("editor1", { people: [{ name: "", email: "new@else.com" }], thread: "" })).body;
+  assert.deepEqual([none.space, none.person.email, none.summary], [null, "new@else.com", ""]);
+  assert.equal((await space("editor1", { people: ["x", null] })).status, 400);
+  assert.equal((await space("owner2")).status, 403, "another workspace's owner");
+  assert.equal((await space("editor1", {}, THEIRS)).status, 403, "another extension");
+  assert.equal((await space(null)).status, 404);
+});
+
+test("space: adds the subject and summary once, and ticks this Space's to-dos only", async (t) => {
+  withSpaces(t);
+  assert.equal((await space("editor1", { do: "share" })).body.shared, true);
+  await space("editor1", { do: "share" });
+  assert.deepEqual(db.tables.space_items.filter((i) => i.kind === "email").map((i) => [i.workspace_id, i.space_id, i.title, i.body, i.who, i.at]), [[WS, SPACE, "Cake", "Asks for a price.", "Bo Diaz", "2026-12-25T10:00:00Z"]]);
+  await space("editor1", { do: "todo", todo: THEIR_TODO });
+  assert.equal(db.tables.space_items.find((i) => i.id === THEIR_TODO)!.done, false);
+  assert.deepEqual((await space("editor1", { do: "todo", todo: TODO })).body.todos, []);
+  assert.equal((await space("editor1", { do: "todo", todo: "nope" })).status, 404);
+});
+
+test("space: a viewer sees it but can't change it", async (t) => {
+  withSpaces(t);
+  const { body } = await space("viewer1");
+  assert.deepEqual([body.space?.name, body.canEdit, body.summary], ["Acme", false, ""], "and never another person's email summary");
+  const before = JSON.stringify(db.tables.space_items);
+  for (const what of ["share", "todo"]) assert.equal((await space("viewer1", { do: what, todo: TODO })).status, 403);
+  assert.equal(JSON.stringify(db.tables.space_items), before);
+});
 
 // ─────────────── connect ───────────────
 

@@ -1,8 +1,11 @@
 import * as Sentry from "@sentry/nextjs";
 import { rateLimiter } from "@/lib/chat";
 import { otherExtension, preflight, refuseOtherExtension, withCors } from "@/lib/cors";
+import { extensionSpace, readMail, type SpaceDo } from "@/lib/extensionSpace";
 import { newSession, refreshSettings } from "@/lib/extensionSession";
 import { adminClient, appOrigin, roleGate, signedInUser } from "@/lib/serverAuth";
+import { isStaff } from "@/lib/staff";
+import { spaceDeps } from "@/lib/teamTools";
 import { NEEDS } from "@/lib/workspace";
 
 // The Chrome extension's API (extension/), shaped like Omniscient's /api/extension/[action]. Nothing here sends,
@@ -14,6 +17,8 @@ import { NEEDS } from "@/lib/workspace";
 //     me         who is signed in and their workspaces with their role.
 //     approvals  the workspace's approvals waiting for a person, newest first, for the badge and the Approvals tab.
 //     thread     one chat's messages, to show it again in the side panel.
+//     space      the Space of whoever an open Gmail email is with: opens it, adds the email's subject and summary, or
+//                ticks a to-do. Only Morning Telos staff for now, like the Inbox and Spaces pages.
 // Reads go through the caller's own Supabase client, so row level security decides what they see, as in the app.
 // Only the extension's origin gets CORS (src/lib/cors.ts).
 export const dynamic = "force-dynamic";
@@ -40,6 +45,7 @@ export async function GET(request: Request, ctx: { params: Promise<{ action: str
 
 export async function POST(request: Request, ctx: { params: Promise<{ action: string }> }) {
   const { action } = await ctx.params;
+  if (action === "space") return refuseOtherExtension(request) ?? withCors(request, await space(request));
   if (action !== "connect") return json({ error: "Not found." }, 404);
   // The app calls this from its own page. No extension, ours included, may make itself a session.
   if (otherExtension(request.headers.get("origin"), [])) return json({ error: "Not allowed." }, 403);
@@ -55,6 +61,25 @@ export async function POST(request: Request, ctx: { params: Promise<{ action: st
   } catch (e) {
     log(`Extension connect failed for ${user.id}: ${e instanceof Error ? e.message : String(e)}`);
     return json({ error: "We couldn't connect this browser. Try again." }, 500);
+  }
+}
+
+async function space(request: Request): Promise<Response> {
+  if (!isStaff(await signedInUser(request), process.env.STAFF_EMAILS)) return json({ error: "Not found." }, 404);
+  const body = ((await request.json().catch(() => null)) ?? {}) as Record<string, unknown>;
+  const what: SpaceDo = body.do === "share" || body.do === "todo" ? body.do : "open";
+  const { gate, client } = roleGate(request, body.workspaceId);
+  const who = await gate(what === "open" ? NEEDS.readChats : NEEDS.editSpaces);
+  if (!who.ok) return json({ error: who.error }, who.status);
+  const todo = String(body.todo ?? "");
+  if (what === "todo" && !UUID.test(todo)) return json({ error: "That to-do was not found." }, 404);
+  try {
+    const canEdit = what !== "open" || (await gate(NEEDS.editSpaces)).ok;
+    const view = await extensionSpace(client(), spaceDeps(client()), { ws: String(body.workspaceId), userId: who.userId, canEdit, do: what, todo, mail: readMail(body), now: new Date() });
+    return view ? json(view) : json({ error: "We couldn't see who this email is with." }, 400);
+  } catch (e) {
+    log(`Extension space failed for ${who.userId}: ${e instanceof Error ? e.message : String(e)}`);
+    return json({ error: "That didn't work. Try again." }, 500);
   }
 }
 
@@ -75,7 +100,7 @@ async function read(request: Request, action: string): Promise<Response> {
       const w = named[i].data as { id: string; name: string } | null;
       return w ? [{ id: w.id, name: w.name, role: m.role }] : [];
     });
-    return json({ email: user.email ?? "", workspaces, app: appOrigin(request) });
+    return json({ email: user.email ?? "", workspaces, app: appOrigin(request), ...(isStaff(user, process.env.STAFF_EMAILS) ? { staff: true } : {}) });
   }
 
   if (action === "approvals") {
