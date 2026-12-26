@@ -42,7 +42,7 @@ test("homeIdeas: SEO and social ideas wait for their product", () => {
 });
 
 const ALL_APPS = ["gmail", "outlook", "googlecalendar", "calendly", "slack"];
-const fresh: SetupState = { canConnect: true, socialAccounts: 0, connected: [], connectable: ALL_APPS };
+const fresh: SetupState = { canConnect: true, taught: true, socialAccounts: 0, connected: [], connectable: ALL_APPS };
 
 test("finishSetup: every row for a new workspace, in order, each with its logos and connect flow", () => {
   const rows = finishSetup(fresh);
@@ -63,6 +63,13 @@ test("finishSetup: finished rows go, and the section empties when all is done", 
   assert.deepEqual(finishSetup({ ...fresh, connected: ["outlook", "calendly"] }).map((r) => r.key), ["social"]);
   // Website building is gone, so a site builder isn't asked for.
   assert.deepEqual(finishSetup({ ...fresh, socialAccounts: 1, connected: ["gmail", "googlecalendar"] }), []);
+});
+
+test("finishSetup: teaching the team comes first, until Knowledge has a doc", () => {
+  const rows = finishSetup({ ...fresh, taught: false });
+  assert.deepEqual(rows.map((r) => r.key), ["knowledge", "social", "email", "calendar"]);
+  assert.deepEqual(rows[0].connect, { kind: "page", path: "/knowledge/start" });
+  assert.deepEqual(finishSetup({ ...fresh, taught: false, canConnect: false }), []);
 });
 
 test("finishSetup: owners and admins only, and only apps this server can connect", () => {

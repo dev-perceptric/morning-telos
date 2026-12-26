@@ -49,6 +49,7 @@ function useHomeState(sb: SupabaseClient, ws: Workspace, admin: boolean) {
   const [apps, setApps] = useState<AppsList | null>(null);
   const [social, setSocial] = useState<number | null>(null);
   const [about, setAbout] = useState("");
+  const [taught, setTaught] = useState<boolean | null>(null);
   const [n, setN] = useState(0);
   useEffect(() => {
     let live = true;
@@ -72,6 +73,18 @@ function useHomeState(sb: SupabaseClient, ws: Workspace, admin: boolean) {
       live = false;
     };
   }, [sb, ws.id, admin, n]);
+  useEffect(() => {
+    let live = true;
+    // When we can't tell, don't ask for it.
+    sb.from("knowledge_docs")
+      .select("id", { count: "exact", head: true })
+      .eq("workspace_id", ws.id)
+      .neq("source", "website")
+      .then(({ count, error }) => live && setTaught(Boolean(error) || count !== 0));
+    return () => {
+      live = false;
+    };
+  }, [sb, ws.id]);
   // The About doc made from the website says what the business sells, which picks the suggestions.
   useEffect(() => {
     let live = true;
@@ -99,7 +112,7 @@ function useHomeState(sb: SupabaseClient, ws: Workspace, admin: boolean) {
     document.addEventListener("visibilitychange", again);
     return () => document.removeEventListener("visibilitychange", again);
   }, []);
-  return { apps, social, industry: industryOf(`${ws.name}\n${about}`) };
+  return { apps, social, taught, industry: industryOf(`${ws.name}\n${about}`) };
 }
 
 export function Home({
@@ -128,7 +141,7 @@ export function Home({
   const admin = can(ws.role, "connectApps");
   const skills = useSkillRows(sb, ws.id);
   const pill = trialPill(effectivePlan(ws));
-  const { apps, social, industry } = useHomeState(sb, ws, admin);
+  const { apps, social, taught, industry } = useHomeState(sb, ws, admin);
   // Finish setup's social row opens our own chooser of networks.
   const [chooser, setChooser] = useState(false);
   const [busy, setBusy] = useState("");
@@ -163,9 +176,10 @@ export function Home({
   const doors: ReachDoors = { textNumber: text.number };
   const reach = reachChannels(doors);
   const rows =
-    apps && social !== null
+    apps && social !== null && taught !== null
       ? finishSetup({
           canConnect: admin,
+          taught,
           socialAccounts: social,
           connected,
           connectable: apps.on ? apps.connectable : [],
@@ -398,7 +412,11 @@ function SetupLine({
   const c = row.connect;
   return (
     <div className="row wrap-row">
-      {c.kind === "social" ? (
+      {row.key === "knowledge" ? (
+        <span className="lg-img">
+          <Icon name="book" />
+        </span>
+      ) : c.kind === "social" ? (
         <span className="lg-img">
           <NetworkMark network={row.logos[0]} size={26} />
         </span>
@@ -432,7 +450,7 @@ function SetupLine({
             href={to(c.path)}
             onClick={(e) => go(e, c.path)}
           >
-            Connect
+            {row.key === "knowledge" ? "Start" : "Connect"}
           </a>
         ) : c.apps.length === 1 ? (
           <button

@@ -28,6 +28,7 @@ import { ThreadPage, type StartChat } from "./Chat";
 import { Home } from "./Home";
 import { Icon, Mark, type IconName } from "./icons";
 import { KnowledgePage } from "./Knowledge";
+import { KnowledgeDoor } from "./KnowledgeStart";
 import { MailInboxPage } from "./MailInbox";
 import { MeetingNotesPage } from "./MeetingNotes";
 import { MemoryPage } from "./Memory";
@@ -241,7 +242,11 @@ function Shell({ sb, session }: { sb: SupabaseClient; session: Session }) {
     load();
   };
 
-  return <Frame2 key={ws.id} sb={sb} session={session} list={list} ws={ws} notice={notice} onNotice={setNotice} onPick={pick} onChanged={load} onGone={gone} />;
+  return (
+    <KnowledgeDoor key={ws.id} sb={sb} ws={ws} onChanged={load}>
+      <Frame2 sb={sb} session={session} list={list} ws={ws} notice={notice} onNotice={setNotice} onPick={pick} onChanged={load} onGone={gone} />
+    </KnowledgeDoor>
+  );
 }
 
 type Chrome = { pending: number; threads: ThreadRow[]; pinned: ThreadRow[] };
@@ -309,7 +314,7 @@ const STAFF_NAV: NavItem = { page: "staff", label: "Staff", path: "/staff", icon
 const STAFF_FIRST = new Set(["/inbox", "/spaces"]);
 
 /** Which nav item a page lights up: a chat is Home's, a teammate is Team's. */
-const navPage = (page: string) => (page === "thread" ? "home" : page === "agent" ? "team" : page === "socialReturn" || page === "billing" ? "settings" : page);
+const navPage = (page: string) => (page === "thread" ? "home" : page === "agent" ? "team" : page === "knowledgeStart" ? "knowledge" : page === "socialReturn" || page === "billing" ? "settings" : page);
 
 function go(e: React.MouseEvent, path: string) {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
@@ -527,7 +532,7 @@ function Frame2({
               <TeamPage sb={sb} ws={ws} onAsk={ask} />
             ) : route.page === "agent" ? (
               <AgentPage key={route.key} sb={sb} ws={ws} agent={route.key} onAsk={ask} />
-            ) : route.page === "knowledge" ? (
+            ) : route.page === "knowledge" || route.page === "knowledgeStart" ? (
               <KnowledgePage sb={sb} ws={ws} />
             ) : route.page === "routines" ? (
               <RoutinesPage sb={sb} ws={ws} onRun={runRoutine} />
@@ -883,6 +888,7 @@ function SetUpBusiness({ sb, name, notice, onDone }: { sb: SupabaseClient; name:
             Website <span className="font-normal text-ink-4">(optional)</span>
           </label>
           <input id="site" inputMode="url" autoCapitalize="none" spellCheck={false} placeholder="yourbusiness.com" value={website} onChange={(e) => setWebsite(e.target.value)} className={input} />
+          <p className="hint-s mt-1">Your team reads it to learn your business.</p>
         </div>
         {error ? <ErrorText>{error}</ErrorText> : null}
         <button type="submit" className={btnPrimary} disabled={busy}>

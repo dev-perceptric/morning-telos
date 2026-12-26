@@ -170,6 +170,7 @@ test("page routes", () => {
     { page: "settings", tab: "members" },
     { page: "settings", tab: "social" },
     { page: "knowledge" },
+    { page: "knowledgeStart" },
     { page: "routines" },
     { page: "memory" },
     { page: "meetings" },

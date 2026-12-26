@@ -11,6 +11,8 @@ export type Route =
   | { page: "agent"; key: AgentKey }
   | { page: "billing" }
   | { page: "knowledge" }
+  // The first step after sign-up, and again from Home until Knowledge has a doc (src/components/KnowledgeStart.tsx).
+  | { page: "knowledgeStart" }
   | { page: "routines" }
   | { page: "automations" }
   | { page: "integrations" }
@@ -106,6 +108,7 @@ export function parseRoute(path: string): Route {
   const chat = /^\/chat\/([^/]+)$/.exec(p);
   if (chat && UUID.test(chat[1])) return { page: "thread", id: chat[1].toLowerCase() };
   if (p === "/knowledge") return { page: "knowledge" };
+  if (p === "/knowledge/start") return { page: "knowledgeStart" };
   if (p === "/routines") return { page: "routines" };
   if (p === "/automations") return { page: "automations" };
   if (p === "/memory") return { page: "memory" };
@@ -133,6 +136,7 @@ export function routePath(r: Route): string {
   if (r.page === "agent") return `/team/${r.key}`;
   if (r.page === "billing") return "/billing";
   if (r.page === "knowledge") return "/knowledge";
+  if (r.page === "knowledgeStart") return "/knowledge/start";
   if (r.page === "routines") return "/routines";
   if (r.page === "automations") return "/automations";
   if (r.page === "integrations") return "/integrations";

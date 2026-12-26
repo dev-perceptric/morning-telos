@@ -95,10 +95,10 @@ export const MAIL_APPS = ["gmail", "outlook"] as const;
 export const CALENDAR_APPS = ["googlecalendar", "calendly"] as const;
 
 export type SetupRow = {
-  key: "social" | "email" | "calendar";
+  key: "knowledge" | "social" | "email" | "calendar";
   title: string;
   text: string;
-  /** App logos on the row, first one biggest. */
+  /** App logos on the row, first one biggest. None on the Knowledge row, which has our own icon. */
   logos: string[];
   /**
    * What Connect does: open the social accounts' connect page, open one app's sign-in (one button per app), or go
@@ -111,6 +111,8 @@ export type SetupRow = {
 export type SetupState = {
   /** Owners and admins only: nobody else sees Finish setup. */
   canConnect: boolean;
+  /** Someone added a doc to Knowledge. The one we make from the website doesn't count. */
+  taught: boolean;
   /** Social accounts the workspace has, working or not. */
   socialAccounts: number;
   /** Apps with a connection, working or waiting for a new sign-in. */
@@ -125,6 +127,8 @@ export function finishSetup(s: SetupState): SetupRow[] {
   const has = (apps: readonly string[]) => apps.some((a) => s.connected.includes(a));
   const ready = (apps: readonly string[]) => apps.filter((a) => s.connectable.includes(a));
   const out: SetupRow[] = [];
+  if (!s.taught)
+    out.push({ key: "knowledge", title: "Teach your team your business", text: "Your prices, hours and house rules, so nobody has to guess.", logos: [], connect: { kind: "page", path: "/knowledge/start" } });
   if (!s.socialAccounts)
     out.push({ key: "social", title: "Connect your social accounts", text: "Instagram, Facebook, LinkedIn and more, so Leo can post for you.", logos: ["instagram", "facebook", "linkedin"], connect: { kind: "social" } });
   if (!has(MAIL_APPS) && ready(MAIL_APPS).length)
