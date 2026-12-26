@@ -4491,3 +4491,127 @@ test("059 space_meetings and space_leads: matched by address or domain, inside t
     assert.equal((await q("select name from space_leads($1)", [id])).rows.length, 0);
   });
 });
+
+// ─────────────── 060: messaging the team in Slack ───────────────
+
+const SL = { t1: "T0AAA", t2: "T0BBB", bot: "U0BOT", app: "A0APP", sealed: "v2.t1.a.b.c" };
+const slackCode = (kind: string, u: string, w: string, h: string, minutes = LINK_TTL) =>
+  asService(async (q) => (await q("select slack_code_start($1, $2, $3, $4, $5) r", [kind, u, w, h, minutes])).rows[0].r as string);
+const slackInstall = (h: string, slackTeam: string, slackUser = "U0ANA") =>
+  asService(async (q) => (await q("select slack_install($1, $2, 'Bakery', $3, $4, $5, $6) r", [h, slackTeam, SL.bot, SL.app, SL.sealed, slackUser])).rows[0].r as string);
+let slackEvent = 0;
+const slackLink = (h: string, slackTeam: string, slackUser: string, event = `EvLink${++slackEvent}`) =>
+  asService(async (q) => (await q("select slack_link($1, $2, $3, $4) r", [event, h, slackTeam, slackUser])).rows[0].r as string);
+
+test("060 slack: an admin installs once with a fresh code, and another customer can't take that Slack", async (t) => {
+  if (!db) return t.skip("no test database");
+  const a = await team("sl-inst");
+  const b = await team("sl-inst-other");
+  assert.equal(await slackCode("install", a.editor.id, a.ws, hashOf("a")), "not_allowed", "editors can't install");
+  assert.equal(await slackCode("install", b.owner.id, a.ws, hashOf("a")), "not_allowed", "not their workspace");
+  assert.equal(await slackCode("link", a.editor.id, a.ws, hashOf("a")), "not_allowed", "no Slack to link to yet");
+  assert.equal(await slackCode("install", a.admin.id, a.ws, hashOf("a")), "ok");
+  assert.equal(await slackLink(hashOf("a"), SL.t1, "U0EVE"), "missing", "an install code can't link a person");
+  assert.equal(await slackInstall(hashOf("a"), SL.t1), "ok");
+  assert.equal(await slackInstall(hashOf("a"), SL.t1), "missing", "single use");
+  assert.deepEqual((await db.query("select workspace_id, team_id, installed_by from slack_teams where workspace_id = $1", [a.ws])).rows, [{ workspace_id: a.ws, team_id: SL.t1, installed_by: a.admin.id }]);
+  assert.deepEqual((await db.query("select user_id, workspace_id from slack_people where team_id = $1", [SL.t1])).rows, [{ user_id: a.admin.id, workspace_id: a.ws }], "the installer is linked");
+
+  assert.equal(await slackCode("install", b.owner.id, b.ws, hashOf("b")), "ok");
+  assert.equal(await slackInstall(hashOf("b"), SL.t1), "taken");
+  assert.equal((await db.query("select workspace_id from slack_teams where team_id = $1", [SL.t1])).rows[0].workspace_id, a.ws, "still theirs");
+
+  assert.equal(await slackCode("install", b.owner.id, b.ws, hashOf("c")), "ok");
+  await db.query("update slack_codes set expires_at = now() - interval '1 second' where user_id = $1", [b.owner.id]);
+  assert.equal(await slackInstall(hashOf("c"), SL.t2), "expired");
+  assert.equal(await slackCode("install", a.admin.id, a.ws, hashOf("d")), "ok");
+  await db.query("update workspace_members set role = 'editor' where workspace_id = $1 and user_id = $2", [a.ws, a.admin.id]);
+  assert.equal(await slackInstall(hashOf("d"), SL.t1), "not_allowed", "no longer an admin");
+  await assert.rejects(db.query("update slack_teams set token_sealed = 'xoxb-1' where workspace_id = $1", [a.ws]), /check constraint/, "never the token itself");
+  await db.query("delete from slack_teams");
+});
+
+test("060 slack: a link code links one person in their own workspace's Slack only", async (t) => {
+  if (!db) return t.skip("no test database");
+  const a = await team("sl-link");
+  const b = await team("sl-link-other");
+  await slackCode("install", a.owner.id, a.ws, hashOf("a"));
+  await slackInstall(hashOf("a"), SL.t1);
+  await slackCode("install", b.owner.id, b.ws, hashOf("b"));
+  await slackInstall(hashOf("b"), SL.t2);
+
+  assert.equal(await slackCode("link", a.viewer.id, a.ws, hashOf("c")), "not_allowed", "viewers can't message the team");
+  assert.equal(await slackCode("link", a.editor.id, a.ws, hashOf("c")), "ok");
+  assert.equal(await slackLink(hashOf("c"), SL.t2, "U0ED"), "not_allowed", "a code for one customer sent in another's Slack");
+  assert.equal((await db.query("select 1 from slack_people where user_id = $1", [a.editor.id])).rowCount, 0);
+  assert.equal(await slackCode("link", a.editor.id, a.ws, hashOf("d")), "ok");
+  assert.equal(await slackLink(hashOf("d"), SL.t1, "U0ED", "EvTwice"), "ok");
+  assert.equal(await slackLink(hashOf("d"), SL.t1, "U0ED", "EvTwice"), "seen", "Slack sent it twice");
+  assert.equal(await slackLink(hashOf("d"), SL.t1, "U0EVE"), "missing", "single use");
+  // The same Slack account linked by another member moves to them.
+  assert.equal(await slackCode("link", a.admin.id, a.ws, hashOf("e")), "ok");
+  assert.equal(await slackLink(hashOf("e"), SL.t1, "U0ED"), "ok");
+  assert.deepEqual((await db.query("select user_id from slack_people where team_id = $1 and slack_user = 'U0ED'", [SL.t1])).rows, [{ user_id: a.admin.id }]);
+
+  // The database itself refuses a row that mixes two customers.
+  await assert.rejects(db.query("insert into slack_people (team_id, workspace_id, slack_user, user_id) values ($1, $2, 'U0MIX', $3)", [SL.t1, b.ws, b.editor.id]), /foreign key/);
+  const chat = (await db.query("insert into threads (workspace_id, title, created_by) values ($1, 'Theirs', $2) returning id", [b.ws, b.owner.id])).rows[0].id;
+  await assert.rejects(db.query("insert into slack_threads (team_id, workspace_id, channel, root_ts, thread_id) values ($1, $2, 'C1AAA', '1.1', $3)", [SL.t1, a.ws, chat]), /foreign key/);
+  await assert.rejects(db.query("update slack_people set thread_id = $1 where team_id = $2", [chat, SL.t1]), /foreign key/);
+  // A deleted chat leaves the person linked, and disconnecting takes the people and threads along.
+  const own = (await db.query("insert into threads (workspace_id, title, created_by) values ($1, 'Ours', $2) returning id", [a.ws, a.owner.id])).rows[0].id;
+  await db.query("update slack_people set thread_id = $1 where team_id = $2 and user_id = $3", [own, SL.t1, a.owner.id]);
+  await db.query("delete from threads where id = $1", [own]);
+  assert.deepEqual((await db.query("select thread_id, workspace_id from slack_people where user_id = $1", [a.owner.id])).rows, [{ thread_id: null, workspace_id: a.ws }]);
+  await db.query("delete from slack_teams where workspace_id = $1", [a.ws]);
+  assert.deepEqual((await db.query("select distinct team_id from slack_people")).rows, [{ team_id: SL.t2 }], "the other customer's stay");
+  await db.query("delete from slack_teams");
+});
+
+test("060 slack: members and visitors can't read, write or call any of it; each event is queued once", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("sl-server");
+  for (const sql of [
+    "select * from slack_teams",
+    "select * from slack_people",
+    "select * from slack_threads",
+    "select * from slack_codes",
+    "select * from slack_events",
+    "delete from slack_teams",
+    "insert into slack_events (event_id) values ('Ev111')",
+    "select slack_code_start('install', $1, $1, 'x', 15)",
+    "select slack_install('x', 'x', 'x', 'x', 'x', 'x', 'x')",
+    "select slack_link('x', 'x', 'x', 'x')",
+    "select slack_waits(1)",
+    "select slack_seen('Ev111')",
+    "select queue_slack('Ev111', 'T0AAA', $1, $1, 'U0A', 'D1', '1.1', null, true, 'hi')",
+  ]) {
+    for (const who of [owner, null]) {
+      await as(who, async (q) => {
+        await assert.rejects(q(sql, sql.includes("$1") ? [owner.id] : []), /permission denied/, sql);
+      });
+    }
+  }
+  const queue = (event: string, ts: string, channel = "D1AAA", thread: string | null = null, person = "U0ANA") =>
+    asService(async (q) => (await q("select queue_slack($1, $2, $3, $4, $5, $6, $7, $8, $9, 'How many leads?') id", [event, SL.t1, ws, owner.id, person, channel, ts, thread, thread === null])).rows[0].id as string | null);
+  const first = await queue("Ev222", "1.1");
+  assert.ok(first);
+  assert.equal(await queue("Ev222", "1.1"), null, "Slack sent it twice");
+  assert.equal(await queue("Ev223", "1.1"), null, "the same message as a new event, after an edit");
+  const jobs = (await db.query("select payload, max_attempts from jobs where kind = 'slack_in' and workspace_id = $1", [ws])).rows;
+  assert.deepEqual(jobs, [{ payload: { event_id: "Ev222", team_id: SL.t1, user_id: owner.id, slack_user: "U0ANA", channel: "D1AAA", thread_ts: null, dm: true, body: "How many leads?" }, max_attempts: 3 }]);
+  // One at a time in each conversation: the same person's direct messages, or one channel thread.
+  const waits = (id: string | null) => asService(async (q) => (await q("select slack_waits($1) w", [id])).rows[0].w as boolean);
+  const second = await queue("Ev224", "2.1");
+  const someoneElse = await queue("Ev225", "3.1", "D2BBB", null, "U0BO");
+  const inChannel = await queue("Ev226", "4.1", "C1AAA", "4.1");
+  const sameThread = await queue("Ev227", "5.1", "C1AAA", "4.1", "U0BO");
+  const otherThread = await queue("Ev228", "6.1", "C1AAA", "6.1");
+  assert.deepEqual([await waits(first), await waits(second), await waits(someoneElse), await waits(inChannel), await waits(sameThread), await waits(otherThread)], [false, true, false, false, true, false]);
+  await db.query("update jobs set attempts = max_attempts, locked_until = now() + interval '1 minute' where id = $1", [first]);
+  assert.equal(await waits(second), true, "still running its last try");
+  await db.query("update jobs set locked_until = null where id = $1", [first]);
+  assert.equal(await waits(second), false, "it gave up");
+  // Safe to run again.
+  await db.query(readFileSync(new URL("060_slack.sql", SQL_DIR), "utf8"));
+});

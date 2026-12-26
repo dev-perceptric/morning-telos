@@ -19,6 +19,7 @@ import { ASSIGNABLE, can, cleanSettings, deleteConfirmMatches, inviteLink, membe
 import { initial } from "@/lib/home";
 import { callApi, message, navigate } from "./nav";
 import { SkillsSettings } from "./Skills";
+import { SlackSettings } from "./SlackTeam";
 import { SocialSettings } from "./Social";
 import { TeamEmailSettings } from "./TeamEmail";
 import { TelegramSettings } from "./TelegramTeam";
@@ -119,6 +120,7 @@ export function SettingsPage({
             <TextFlow />
             <TextTeamSettings key={`text-${ws.id}`} sb={sb} ws={ws} />
             <TelegramSettings key={`telegram-${ws.id}`} sb={sb} ws={ws} />
+            <SlackSettings key={`slack-${ws.id}`} sb={sb} ws={ws} />
           </div>
         ) : open === "skills" ? (
           <SkillsSettings key={`skills-${ws.id}`} sb={sb} ws={ws} />
