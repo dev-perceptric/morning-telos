@@ -42,3 +42,14 @@ export function chatBody({ workspaceId, text, threadId, page, screenshot }) {
   if (page && screenshot) body.screenshot = screenshot;
   return body;
 }
+
+// A blank a draft left to fill in. Accepts "[price]" and "[your phone number]"; rejects "[]" and "a [ b".
+// https://regex101.com/?flavor=javascript&regex=%28%5C%5B%5B%5E%5B%5C%5D%5Cn%5D%2B%5C%5D%29&testString=A%20cake%20is%20%5Bprice%5D.
+const BLANK = /(\[[^[\]\n]+\])/;
+
+/** A draft in pieces, with each [blank] on its own so the panel can mark it. */
+export const splitBlanks = (text) =>
+  String(text)
+    .split(BLANK)
+    .map((t, i) => ({ text: t, blank: i % 2 === 1 }))
+    .filter((p) => p.text);

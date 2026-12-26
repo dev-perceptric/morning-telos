@@ -5,12 +5,12 @@
 // Every element is built with textContent, so nothing a page or a reply says can run as HTML.
 
 import { call } from "./api.js";
-import { chatBody, inlineParts, plainReply, readLines } from "./chat.js";
+import { chatBody, inlineParts, plainReply, readLines, splitBlanks } from "./chat.js";
 import { CONNECT_PATH, LIMITS, PRIVACY_URL, SHOT_MAX } from "./config.js";
 import { hasReplyBox, insertReply, pickReplyAgent, readEmail, readPeople } from "./gmail.js";
 import { BLOCK_LINES, blockReason } from "./guard.js";
 import { peekPage, readPage } from "./page.js";
-import { domainOf, draftMessage, QUICK, quickMessage, REWRITE } from "./quick.js";
+import { domainOf, draftMessage, quickMessage, REWRITE, shownText } from "./quick.js";
 import { emailUrl, spaceFacts } from "./space.js";
 import { AGENTS, byKey, insertMention, mentionMatches, mentionQuery } from "./team.js";
 
@@ -35,6 +35,7 @@ const S = {
   gmail: { tabId: null, box: false, open: false },
   space: null,
   mention: { open: false, list: [], at: 0 },
+  menu: false,
   draft: "",
 };
 
@@ -103,11 +104,24 @@ function icon(paths) {
   }
   return s;
 }
+// The app's icons (web/src/components/icons.tsx), as paths.
 const ICONS = {
   open: ["M14 4h6v6", "M20 4l-9 9", "M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"],
-  plus: ["M12 5v14", "M5 12h14"],
-  send: ["M5 12h14", "M13 6l6 6-6 6"],
-  x: ["M6 6l12 12", "M18 6 6 18"],
+  plus: ["M12 5v14M5 12h14"],
+  edit: ["M12 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-6", "M18.4 3.6a1.8 1.8 0 0 1 2.5 2.5L13 14l-3.5 1 1-3.5Z"],
+  gear: ["M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0", "M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"],
+  send: ["M12 19V5M5 12l7-7 7 7"],
+  x: ["M6 6l12 12M18 6 6 18"],
+  down: ["m7 10 5 5 5-5"],
+  tick: ["M5 12.5 10 17.5 19 7"],
+  copy: ["M11 9h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Z", "M5 15V6a2 2 0 0 1 2-2h9"],
+  mail: ["M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z", "m3.5 6.5 8.5 6.5 8.5-6.5"],
+  client: ["M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M2.5 21h19M8 8.5h3M8 12.5h3M8 16.5h3"],
+  lines: ["M5 7h14M5 12h14M5 17h8"],
+  lead: ["M12.5 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0", "M2.5 20a6.5 6.5 0 0 1 13 0M19 8v6M16 11h6"],
+  search: ["M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0", "m20 20-3.5-3.5"],
+  clip: ["m20 11.5-7.8 7.8a5 5 0 0 1-7.1-7.1l8.5-8.5a3.3 3.3 0 0 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 0 1-2.4-2.4l7.8-7.8"],
+  book: ["M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2Z", "M4 19V5M8 7h6"],
 };
 
 function logo() {
@@ -141,18 +155,31 @@ function richText(text) {
 const face = (key) => h("img", { class: "av", alt: "", src: `${S.auth?.app ?? ""}/img/agents/${key}-f.webp`, onerror: (e) => e.target.classList.add("gone") });
 const appUrl = (path = "") => `${S.auth?.app ?? "https://chat.morningtelos.com"}${path}`;
 
+let drawn = "";
+
 function render() {
   const root = document.getElementById("app");
-  const keep = document.activeElement?.id === "box" ? { start: document.activeElement.selectionStart, end: document.activeElement.selectionEnd } : null;
+  const had = document.activeElement?.id;
+  const keep = had === "box" ? { start: document.activeElement.selectionStart, end: document.activeElement.selectionEnd } : null;
+  const at = document.querySelector(".scroll.chat")?.scrollTop ?? 0;
   root.replaceChildren(S.signedIn ? signedInView() : welcomeView());
   const box = document.getElementById("box");
   if (box && keep) {
     box.focus();
     box.setSelectionRange(keep.start, keep.end);
-  }
+  } else if (had) document.getElementById(had)?.focus();
   const scroller = document.querySelector(".scroll.chat");
-  if (scroller) scroller.scrollTop = scroller.scrollHeight;
+  if (!scroller) return;
+  // Something new: show it, a long reply from its first line. Otherwise stay where the person was reading.
+  const now = `${S.threadId}:${S.items.length}:${S.status}`;
+  scroller.scrollTop = now === drawn ? at : scroller.scrollHeight;
+  const last = scroller.querySelector(".msgs")?.lastElementChild;
+  if (now !== drawn && last && S.items.at(-1)?.kind === "agent" && !S.status) scroller.scrollTop += Math.min(0, last.getBoundingClientRect().top - scroller.getBoundingClientRect().top - 12);
+  drawn = now;
 }
+
+/** "in" the first time a thing is drawn, so a redraw never plays its entrance again. */
+const once = (o) => (o.seen ? "" : ((o.seen = true), " in"));
 
 function welcomeView() {
   return h(
@@ -167,48 +194,58 @@ function welcomeView() {
 }
 
 function signedInView() {
-  const wsName = S.ws?.name ?? "Morning Telos";
-  const threadLink = S.threadId ? appUrl(`/chat/${S.threadId}`) : appUrl("/");
+  const tab = (id, label, extra) =>
+    h("button", { type: "button", id: `tab-${id}`, role: "tab", "aria-selected": S.tab === id ? "true" : "false", onclick: () => switchTab(id) }, label, extra ?? null);
   const top = h(
     "div",
     { class: "top" },
-    logo(),
-    h("div", { class: "grow" }, h("b", { text: wsName }), h("small", { text: S.me?.email ?? "" })),
-    h("a", { class: "icon-btn", href: threadLink, target: "_blank", rel: "noopener", title: "Open in Morning Telos", "aria-label": "Open in Morning Telos" }, icon(ICONS.open)),
+    h("div", { class: "tabs", role: "tablist" }, tab("chat", "Chat"), tab("approvals", "Approvals", S.approvals.length ? h("span", { class: "count", text: String(S.approvals.length) }) : null)),
+    S.tab === "chat" && S.items.length ? h("button", { type: "button", class: "icon-btn", title: "New chat", "aria-label": "New chat", disabled: S.busy, onclick: newChat }, icon(ICONS.edit)) : null,
+    h("a", { class: "icon-btn", href: S.threadId ? appUrl(`/chat/${S.threadId}`) : appUrl("/"), target: "_blank", rel: "noopener", title: "Open in Morning Telos", "aria-label": "Open in Morning Telos" }, icon(ICONS.open)),
+    h("button", { type: "button", id: "gear", class: "icon-btn", title: "Settings", "aria-label": "Settings", "aria-pressed": S.tab === "settings" ? "true" : "false", onclick: () => switchTab(S.tab === "settings" ? "chat" : "settings") }, icon(ICONS.gear)),
   );
-  const tab = (id, label, extra) =>
-    h("button", { type: "button", role: "tab", "aria-selected": S.tab === id ? "true" : "false", onclick: () => switchTab(id) }, label, extra ?? null);
-  const tabs = h(
-    "div",
-    { class: "tabs", role: "tablist" },
-    tab("chat", "Chat"),
-    tab("approvals", "Approvals", S.approvals.length ? h("span", { class: "count", text: String(S.approvals.length) }) : null),
-    tab("settings", "Settings"),
-  );
-  const view = S.tab === "approvals" ? approvalsView() : S.tab === "settings" ? settingsView() : chatView();
-  return h("div", { class: "view" }, top, tabs, view);
+  return h("div", { class: "view" }, top, S.tab === "approvals" ? approvalsView() : S.tab === "settings" ? settingsView() : chatView());
 }
 
 // ─────────────── chat ───────────────
 
+/** What the panel can do with the open page, most useful first. The start screen, the buttons and the + menu share it. */
+function actions() {
+  const mail = S.gmail.open;
+  const list = [
+    S.gmail.box && { icon: "mail", label: "Draft a reply", short: "Draft a reply", hint: "Written from the open email, for you to send", run: draftReply, main: !S.items.some((it) => it.draftTab) },
+    mail && S.me?.staff && !S.space && { icon: "client", label: "Show Space", short: "Show Space", hint: "Notes, to-dos and your last meeting", run: showSpace, main: !S.gmail.box },
+    { icon: "lines", label: mail ? "Summarize this email" : "Summarize this page", short: "Summarize", hint: "The main points in a few lines", run: () => quickAction("summary") },
+    { icon: "lead", label: "Save as a lead", short: "Save as a lead", hint: "Midas adds them to your CRM after your OK", run: () => quickAction("lead") },
+    !mail && { icon: "search", label: "Check this site", short: "Check this site", hint: "Its Google traffic and best keywords", run: () => quickAction("check") },
+    { icon: "clip", label: mail ? "Attach this email" : "Attach this page", short: "Attach", hint: "Then ask your own question about it", run: usePage },
+    { icon: "book", label: "Save to Knowledge", short: "Save", hint: "Your team reads it from now on", run: savePage },
+  ];
+  return list.filter(Boolean);
+}
+
+const START = 3;
+const actionRow = (a) =>
+  h("button", { type: "button", class: `act${a.main ? " main" : ""}`, disabled: S.busy, onclick: a.run }, h("span", { class: "tile" }, icon(ICONS[a.icon])), h("span", { class: "grow" }, h("b", { text: a.label }), h("small", { text: a.hint })));
+
+function startView() {
+  return h(
+    "div",
+    { class: "empty" },
+    h("div", { class: "faces" }, AGENTS.slice(0, 5).map((a) => face(a.key))),
+    h("h2", { text: "What can your team do for you?" }),
+    h("p", { text: "Pick one to start, or type @ to ask someone by name." }),
+    h("div", { class: "acts" }, actions().slice(0, START).map(actionRow)),
+  );
+}
+
 function chatView() {
   const list = h("div", { class: "msgs" });
-  if (!S.items.length)
-    list.append(
-      h("div", { class: "empty" }, h("h2", { text: "Ask your team" }), h("p", { text: "Type @ to tag a teammate, or use the page you're on." })),
-    );
   for (const it of S.items) list.append(itemView(it));
-  if (S.status) list.append(h("div", { class: "status", text: S.status }));
-
-  const quick = h(
-    "div",
-    { class: "chips" },
-    S.gmail.box ? h("button", { type: "button", class: "chip main", disabled: S.busy, onclick: draftReply }, "Draft a reply") : null,
-    S.gmail.open && S.me?.staff && !S.space ? h("button", { type: "button", class: "chip", disabled: S.busy, onclick: showSpace }, "Show Space") : null,
-    h("button", { type: "button", class: "chip", disabled: S.busy, onclick: () => usePage() }, "Use this page"),
-    ...QUICK.map((q) => h("button", { type: "button", class: "chip", disabled: S.busy, onclick: () => quickAction(q.id) }, q.label)),
-    h("button", { type: "button", class: "chip", disabled: S.busy, onclick: savePage }, "Save this page to Knowledge"),
-  );
+  if (S.status) list.append(h("div", { class: "status", role: "status", text: S.status }));
+  // The start screen lists the same actions in full, so the buttons show once it's gone.
+  const start = !S.items.length && !S.status && !S.space;
+  const quick = start ? null : h("div", { class: "chips" }, actions().slice(0, START).map((a) => h("button", { type: "button", class: `chip${a.main ? " main" : ""}`, title: a.label, disabled: S.busy, onclick: a.run }, a.short)));
 
   const attach = S.attached
     ? h(
@@ -217,8 +254,8 @@ function chatView() {
         h(
           "div",
           { class: "grow" },
-          h("b", { text: S.attached.kind === "selection" ? "Selected text" : S.attached.kind === "email" ? "Email" : "Page" }),
-          h("small", { text: S.attached.title || S.attached.url }),
+          h("b", { class: "cut", text: S.attached.title || S.attached.url }),
+          h("small", { text: S.attached.kind === "selection" ? "Selected text attached" : S.attached.kind === "email" ? "Email attached" : "Page attached" }),
           S.attached.cut ? h("small", { text: "Long page: only the first part is attached." }) : null,
           S.attached.kind !== "selection"
             ? h(
@@ -229,14 +266,14 @@ function chatView() {
               )
             : null,
         ),
-        h("button", { type: "button", class: "x", "aria-label": "Remove", title: "Remove", onclick: () => ((S.attached = null), (S.shot = null), (S.shotWanted = false), render()) }, icon(ICONS.x)),
+        h("button", { type: "button", class: "icon-btn", "aria-label": "Remove", title: "Remove", onclick: () => ((S.attached = null), (S.shot = null), (S.shotWanted = false), render()) }, icon(ICONS.x)),
       )
     : null;
 
   const box = h("textarea", {
     id: "box",
-    rows: "2",
-    placeholder: "Message your team. Type @ to tag someone.",
+    rows: "1",
+    placeholder: "Message your team",
     "aria-label": "Message",
     disabled: S.busy,
     oninput: (e) => {
@@ -260,52 +297,61 @@ function chatView() {
         ),
       )
     : null;
+  const menu = S.menu ? h("div", { class: "mpop", id: "menu" }, actions().map((a) => h("button", { type: "button", onclick: () => ((S.menu = false), a.run()) }, icon(ICONS[a.icon]), h("span", {}, a.label, h("small", { text: a.hint }))))) : null;
   const composer = h(
     "div",
     { class: "composer" },
     pop,
+    menu,
     box,
     h(
       "div",
       { class: "ctools" },
-      h("small", { text: S.threadId ? "" : "New chat" }),
-      S.threadId ? h("button", { type: "button", class: "btn sm", onclick: newChat }, icon(ICONS.plus), "New chat") : null,
+      h("button", { type: "button", id: "more", class: "icon-btn", title: "More", "aria-label": "More", "aria-expanded": S.menu ? "true" : "false", disabled: S.busy, onclick: () => ((S.menu = !S.menu), render()) }, icon(ICONS.plus)),
+      h("small", { class: "cut", text: S.ws?.name ?? "" }),
       h("button", { type: "button", class: "send", "aria-label": "Send", title: "Send", disabled: S.busy, onclick: () => sendTyped() }, icon(ICONS.send)),
     ),
   );
-  return h(
-    "div",
-    { class: "view" },
-    spaceView(),
-    h("div", { class: "scroll chat" }, list),
-    h("div", { class: "dock" }, quick, S.line.text ? h("p", { class: `line ${S.line.tone}`, role: "status", text: S.line.text }) : null, h("div", { class: "mt" }, attach, composer)),
-  );
+  const chat = S.items.length || S.status ? h("div", { class: "scroll chat" }, list) : start ? h("div", { class: "scroll" }, startView()) : h("div", { class: "grow" });
+  return h("div", { class: "view" }, spaceView(), chat, h("div", { class: "dock" }, S.line.text ? h("p", { class: `line ${S.line.tone}`, role: "status", text: S.line.text }) : null, quick, attach, composer));
 }
 
 function itemView(it) {
+  const come = once(it);
   if (it.kind === "user")
-    return h(
-      "div",
-      { class: "msg me" },
-      h("div", { class: "bubble" }, richText(it.text), it.page ? h("small", { text: `From a page: ${it.page.title || it.page.url}` }) : null),
-    );
-  if (it.kind === "note") return h("div", { class: "note", text: it.text });
+    return h("div", { class: `msg me${come}` }, h("div", { class: "bubble" }, richText(shownText(it.text)), it.page ? h("small", {}, icon(ICONS.clip), h("span", { class: "cut", text: it.page.title || it.page.url })) : null));
+  if (it.kind === "note") return h("div", { class: `note${come}`, text: it.text });
   if (it.kind === "approval")
-    return h(
-      "div",
-      { class: "ap" },
-      h("div", { class: "grow" }, h("b", { text: "Waiting for your OK: " }), it.title),
-      h("button", { type: "button", class: "btn sm", onclick: () => switchTab("approvals") }, "Review"),
-    );
+    return h("div", { class: `card row${come}` }, h("div", { class: "grow" }, h("div", { class: "meta", text: "Waiting for your OK" }), h("b", { text: it.title })), h("button", { type: "button", class: "btn", onclick: () => switchTab("approvals") }, "Review"));
   const a = byKey(it.agent);
-  const wrap = h(
-    "div",
-    {},
-    h("div", { class: `msg${it.error ? " err" : ""}` }, face(a.key), h("div", { class: "body" }, h("div", { class: "who" }, a.god, h("span", { text: ` ${a.name}` })), richText(it.text))),
+  if (it.draftTab && !it.error) return draftView(it, a, come);
+  return h("div", { class: `msg${it.error ? " err" : ""}${come}` }, face(a.key), h("div", { class: "body" }, h("div", { class: "who" }, a.god, h("span", { text: ` ${a.name}` })), richText(it.text)));
+}
+
+/** A reply for Gmail, with any [blank] the person still has to fill in marked. */
+function draftView(it, a, come) {
+  const parts = splitBlanks(plainReply(it.text));
+  const blanks = parts.filter((p) => p.blank);
+  return h(
+    "article",
+    { class: `reply${come}` },
+    h("div", { class: "hd" }, face(a.key), `${a.god}'s draft`),
+    h("div", { class: "tx" }, parts.map((p) => (p.blank ? h("mark", { class: "blank", text: p.text }) : p.text))),
+    blanks.length ? h("p", { class: "warn", text: `Fill in ${blanks[0].text}${blanks.length > 1 ? ` and ${blanks.length - 1} more` : ""} before you send.` }) : null,
+    h(
+      "div",
+      { class: "ft" },
+      h("button", { type: "button", class: `btn${it.put ? "" : " primary"}`, onclick: () => putInReplyBox(it) }, it.put ? "Put in again" : "Put in reply box"),
+      h("button", { type: "button", class: "btn ghost", onclick: () => copyDraft(it) }, icon(ICONS.copy), "Copy"),
+    ),
   );
-  if (it.draftTab && !it.error)
-    wrap.append(h("div", { class: "put" }, h("button", { type: "button", class: "btn sm primary", onclick: () => putInReplyBox(it) }, "Put in reply box")));
-  return wrap;
+}
+
+async function copyDraft(it) {
+  await navigator.clipboard.writeText(plainReply(it.text)).then(
+    () => say("Copied.", "ok"),
+    () => say("Couldn't copy that. Select the text and copy it instead.", "bad"),
+  );
 }
 
 function onKey(e) {
@@ -400,6 +446,8 @@ async function send(text, { page = null, draftTab = null } = {}) {
   if (S.busy || !S.ws) return;
   S.busy = true;
   S.line = { text: "", tone: "" };
+  // The chat needs the room. One click opens the Space again.
+  if (S.space) S.space.open = false;
   S.items.push({ kind: "user", text, page: page ? { url: page.url, title: page.title } : null });
   const screenshot = page && S.shotWanted ? S.shot : null;
   S.attached = null;
@@ -583,6 +631,7 @@ async function draftReply() {
 async function putInReplyBox(it) {
   try {
     const out = await run(it.draftTab, insertReply, [plainReply(it.text)]);
+    if (out?.ok) it.put = true;
     say(out?.ok ? "Added to the reply box. Read it, then send it yourself." : (out?.error ?? "Open a reply box in Gmail first."), out?.ok ? "ok" : "bad");
   } catch {
     say("Open the Gmail tab with the reply box, then try again.", "bad");
@@ -610,35 +659,49 @@ async function showSpace() {
 async function loadSpace(mail, url, what, todo) {
   const r = await api("/api/extension/space", { method: "POST", body: { workspaceId: S.ws.id, do: what, todo, ...mail } });
   if (!r.ok) return say(r.error, "bad");
-  S.space = { mail, url, view: r.data };
+  S.space = { mail, url, view: r.data, open: true, seen: what !== "open" };
   say(what === "share" ? `Added to ${r.data.space?.name}. Your team sees the subject and summary, never the email.` : what === "todo" ? "Marked as done." : "", what === "open" ? "" : "ok");
 }
 
 function spaceView() {
   if (!S.space) return null;
-  const { mail, url, view: v } = S.space;
+  const { mail, url, view: v, open } = S.space;
   const act = (what, todo) => (e) => ((e.target.disabled = true), loadSpace(mail, url, what, todo));
   const name = v.person.name || v.person.email;
-  const link = (path, text) => h("a", { class: "btn sm", href: appUrl(path), target: "_blank", rel: "noopener" }, text);
-  return h(
-    "section",
-    { class: "space", "aria-label": "Client's Space" },
+  const title = v.space?.name ?? name;
+  const link = (path, text, more = "ghost") => h("a", { class: `btn ${more}`, href: appUrl(path), target: "_blank", rel: "noopener" }, text);
+  const facts = spaceFacts(v);
+  const head = h(
+    "div",
+    { class: "space-h" },
     h(
-      "div",
-      { class: "row" },
-      h("div", { class: "grow" }, h("b", { text: v.space?.name ?? name }), h("small", { text: [v.space ? name : v.person.email, v.label].filter(Boolean).join(", ") })),
-      h("button", { type: "button", class: "x", "aria-label": "Close", title: "Close", onclick: () => ((S.space = null), render()) }, icon(ICONS.x)),
+      "button",
+      { type: "button", id: "space", class: "space-t", "aria-expanded": open ? "true" : "false", onclick: () => ((S.space.open = !open), render()) },
+      h("span", { class: "mono", "aria-hidden": "true", text: [...title][0]?.toUpperCase() ?? "" }),
+      h("span", { class: "grow" }, h("b", { class: "cut", title, text: title }), h("small", { class: "cut", text: [v.space ? name : v.person.email, v.label].filter(Boolean).join(" · ") })),
+      icon(ICONS.down),
     ),
-    v.summary ? h("p", { text: v.summary }) : null,
-    v.space
-      ? [
-          v.space.about ? h("p", { class: "about", text: v.space.about }) : null,
-          ...v.todos.map((t) => h("label", { class: "todo" }, h("input", { type: "checkbox", disabled: !v.canEdit, onchange: act("todo", t.id) }), h("span", {}, t.title, t.who ? h("small", { text: t.who }) : null))),
-          ...spaceFacts(v).map((f) => h("p", {}, h("small", { text: f.label }), f.text)),
-          h("div", { class: "row" }, v.canEdit ? h("button", { type: "button", class: "btn sm primary", disabled: v.shared, onclick: act("share") }, v.shared ? "On the Space" : "Add to Space") : null, link(`/spaces/${v.space.id}`, "Open Space")),
-        ]
-      : [h("p", { text: `${name} doesn't have a Space yet.` }), v.canEdit ? h("div", { class: "row" }, link("/spaces", "Make a Space")) : null],
+    h("button", { type: "button", class: "icon-btn", "aria-label": "Close", title: "Close", onclick: () => ((S.space = null), render()) }, icon(ICONS.x)),
   );
+  const body = h(
+    "div",
+    { class: "space-b" },
+    v.space ? (v.summary ? h("p", { text: v.summary }) : null) : h("p", { text: "No Space yet. Make one to keep this client's notes, to-dos and meetings together for your team." }),
+    v.todos.length ? h("div", { class: "todos" }, v.todos.map((t) => h("label", { class: "todo" }, h("input", { type: "checkbox", disabled: !v.canEdit, onchange: act("todo", t.id) }), h("span", {}, t.title, t.who ? h("small", { text: t.who }) : null)))) : null,
+    facts.length ? h("dl", { class: "facts" }, facts.flatMap((f) => [h("dt", { text: f.label }), h("dd", { text: f.text })])) : null,
+  );
+  const foot = v.space
+    ? h(
+        "div",
+        { class: "space-f" },
+        v.shared ? h("span", { class: "done" }, icon(ICONS.tick), "On the Space") : v.canEdit ? h("button", { type: "button", class: "btn primary", title: "Adds the subject and summary, never the email", onclick: act("share") }, "Add to Space") : null,
+        link(`/spaces/${v.space.id}`, "Open Space"),
+      )
+    : v.canEdit
+      ? h("div", { class: "space-f" }, link("/spaces", "Make a Space", "primary"))
+      : null;
+  const fill = !S.items.length && !S.status;
+  return h("section", { class: `space${open ? " open" : ""}${fill ? " fill" : ""}${once(S.space)}`, "aria-label": "Client's Space" }, head, open ? body : null, open ? foot : null);
 }
 
 /**
@@ -713,14 +776,14 @@ function approvalsView() {
       h(
         "div",
         { class: "card" },
-        h("div", { class: "row" }, face(a.key), h("div", { class: "grow" }, h("b", { text: ap.title }), h("div", { class: "meta", text: `From ${a.god}` }))),
+        h("div", { class: "msg" }, face(a.key), h("div", { class: "grow" }, h("b", { text: ap.title }), h("div", { class: "meta", text: `From ${a.god}` }))),
         ap.why ? h("p", { class: "why", text: ap.why }) : null,
         h(
           "div",
           { class: "row mt" },
-          h("button", { type: "button", class: "btn sm primary", onclick: (e) => ((e.target.disabled = true), decide(ap, "approve")) }, "Approve"),
-          h("button", { type: "button", class: "btn sm", onclick: (e) => ((e.target.disabled = true), decide(ap, "deny")) }, "Deny"),
-          h("a", { class: "btn sm", href: appUrl(`/approvals/${ap.id}`), target: "_blank", rel: "noopener" }, "Open in Morning Telos"),
+          h("button", { type: "button", class: "btn primary", onclick: (e) => ((e.target.disabled = true), decide(ap, "approve")) }, "Approve"),
+          h("button", { type: "button", class: "btn", onclick: (e) => ((e.target.disabled = true), decide(ap, "deny")) }, "Deny"),
+          h("a", { class: "btn ghost", href: appUrl(`/approvals/${ap.id}`), target: "_blank", rel: "noopener" }, "Details"),
         ),
       ),
     );
@@ -731,34 +794,32 @@ function approvalsView() {
 // ─────────────── settings ───────────────
 
 function settingsView() {
+  const line = (left, right) => h("div", { class: "ln" }, h("span", { class: "grow" }, left), right ?? null);
   const wsPick =
     (S.me?.workspaces ?? []).length > 1
       ? h(
           "select",
-          { class: "sel", "aria-label": "Workspace", onchange: (e) => pickWorkspace(e.target.value) },
+          { class: "sel", id: "ws", "aria-label": "Workspace", onchange: (e) => pickWorkspace(e.target.value) },
           S.me.workspaces.map((w) => h("option", { value: w.id, selected: w.id === S.ws?.id, text: w.name })),
         )
-      : h("p", { text: S.ws?.name ?? "" });
+      : line(S.ws?.name ?? "");
+  const group = (title, ...kids) => h("section", {}, h("h3", { text: title }), kids);
   return h(
     "div",
     { class: "scroll" },
-    h("div", { class: "card" }, h("p", { class: "sh", text: "Account" }), h("p", { text: S.me?.email ?? "" }), h("p", { class: "hint", text: `Your role: ${S.ws?.role ?? ""}` })),
-    h("div", { class: "card" }, h("p", { class: "sh", text: "Workspace" }), wsPick),
     h(
       "div",
-      { class: "card" },
-      h("p", { class: "sh", text: "Shortcut" }),
-      h("p", { text: "Alt+Shift+J opens Morning Telos." }),
-      h("button", { type: "button", class: "btn sm mt", onclick: () => chrome.tabs.create({ url: "chrome://extensions/shortcuts" }) }, "Change shortcut"),
+      { class: "set" },
+      group("Account", line(S.me?.email ?? "", h("span", { text: S.ws?.role ? S.ws.role[0].toUpperCase() + S.ws.role.slice(1) : "" }))),
+      group("Workspace", wsPick),
+      group("Shortcut", h("div", { class: "ln" }, h("span", { class: "grow" }, h("kbd", { text: "Alt+Shift+J" })), h("button", { type: "button", class: "btn", onclick: () => chrome.tabs.create({ url: "chrome://extensions/shortcuts" }) }, "Change"))),
+      group(
+        "Privacy",
+        h("p", { class: "hint", text: "The extension reads a page only when you click, never in the background. It never reads pages with a password box, bank pages or Chrome's own pages. It never clicks, submits or sends anything." }),
+        h("a", { class: "btn", href: PRIVACY_URL, target: "_blank", rel: "noopener" }, "Read the privacy note"),
+      ),
+      h("div", { class: "row" }, h("button", { type: "button", class: "btn", onclick: signOut }, "Sign out"), h("span", { class: "hint", text: `Version ${chrome.runtime.getManifest().version}` })),
     ),
-    h(
-      "div",
-      { class: "card" },
-      h("p", { class: "sh", text: "Privacy" }),
-      h("p", { class: "hint", text: "The extension reads a page only when you click, never in the background. It never reads pages with a password box, bank pages or Chrome's own pages. It never clicks, submits or sends anything." }),
-      h("a", { class: "btn sm mt", href: PRIVACY_URL, target: "_blank", rel: "noopener" }, "Read the privacy note"),
-    ),
-    h("div", { class: "row mt" }, h("button", { type: "button", class: "btn", onclick: signOut }, "Sign out"), h("span", { class: "hint", text: `Version ${chrome.runtime.getManifest().version}` })),
   );
 }
 
@@ -779,6 +840,7 @@ async function signOut() {
 
 function switchTab(id) {
   S.tab = id;
+  S.menu = false;
   S.line = { text: "", tone: "" };
   render();
   if (id === "approvals") void loadApprovals();
@@ -820,6 +882,10 @@ chrome.storage.onChanged.addListener((changes, area) => {
   if (area === "local" && changes.auth && Boolean(changes.auth.newValue) !== Boolean(changes.auth.oldValue)) booting = boot();
   if (area === "session" && changes.pending?.newValue) void handlePending();
 });
+// The + menu closes on a click anywhere else, or Escape.
+const closeMenu = (e) => S.menu && (e.key ? e.key === "Escape" : !e.target.closest("#menu, #more")) && ((S.menu = false), render());
+document.addEventListener("click", closeMenu);
+document.addEventListener("keydown", closeMenu);
 setInterval(() => void watchGmail(), 2000);
 render();
 booting = boot();

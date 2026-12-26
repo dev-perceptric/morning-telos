@@ -55,6 +55,7 @@ test("build writes dist/ and a store zip that unpacks to the same files", () => 
   const out = build({ root });
   assert.ok(existsSync(join(out.dist, "manifest.json")));
   assert.ok(out.zip.endsWith("morning-telos-1.0.0.zip"));
+  assert.ok(out.files.includes("src/fonts/inter-latin.woff2") && out.files.includes("src/fonts/LICENSE.txt"), "the font ships with its license");
   assert.ok(out.files.includes("src/sidepanel.html") && out.files.includes("icons/128.png") && out.files.includes("manifest.json"));
   // Read the zip back: every file is there, whole.
   const zip = readFileSync(out.zip);
@@ -74,7 +75,7 @@ test("build writes dist/ and a store zip that unpacks to the same files", () => 
 test("the background never reads a page; nothing loads remote code", () => {
   const bg = readFileSync(join(ROOT, "src/background.js"), "utf8");
   assert.doesNotMatch(bg, /executeScript|captureVisibleTab|tabs\.query/, "the background never reads a tab");
-  for (const f of readdirSync(join(ROOT, "src"))) {
+  for (const f of readdirSync(join(ROOT, "src")).filter((f) => f !== "fonts")) {
     const s = readFileSync(join(ROOT, "src", f), "utf8");
     assert.doesNotMatch(s, /\beval\(|new Function\(|<script[^>]+src="https?:/, f);
   }
