@@ -72,6 +72,9 @@ export async function markReconnect(db: SupabaseClient, ws: string, toolkit: str
  * and here. Best effort: Composio being down never stops the close. Returns how many were removed at Composio.
  */
 export async function closeApps(db: SupabaseClient, ws: string, o: Net & { log?: (m: string) => void } = {}): Promise<number> {
+  // The members' own inboxes too. Deleting one queues its sign-out at Composio (supabase/058_mailboxes.sql).
+  const own = await db.from("mailboxes").delete().eq("workspace_id", ws);
+  if (own.error) o.log?.(`Inboxes for workspace ${ws} weren't removed at close: ${own.error.message}`);
   let rows: ConnRow[];
   try {
     rows = await connectionsOf(db, ws);

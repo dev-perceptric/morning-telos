@@ -4359,3 +4359,135 @@ test("automation_accounts: a sealed login only, safe ids, one workspace per proj
   await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
   assert.equal((await db.query("select count(*)::int n from automation_accounts where workspace_id = $1", [ws])).rows[0].n, 0);
 });
+
+// ─────────────── 058: each person's own inbox ───────────────
+
+test("058 mailboxes and mail_threads: only the person sees their own, not even the workspace's owner", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor, viewer } = await team("mbx");
+  const box = (await db.query("insert into mailboxes (workspace_id, user_id, toolkit, composio_account, address) values ($1, $2, 'gmail', 'ca_mine', 'ed@x.test') returning id", [ws, editor.id])).rows[0].id as string;
+  await db.query("insert into mail_threads (mailbox_id, workspace_id, user_id, external_id, message_id, subject, label, last_at) values ($1, $2, $3, 't1', 'm1', 'Private', 'reply', now())", [box, ws, editor.id]);
+  await as(editor, async (q) => {
+    assert.equal((await q("select id, address from mailboxes")).rows.length, 1);
+    assert.deepEqual((await q("select subject from mail_threads")).rows, [{ subject: "Private" }]);
+    assert.equal((await q("update mailboxes set drafts = false where id = $1", [box])).rowCount, 1);
+  });
+  for (const u of [owner, admin, viewer]) {
+    await as(u, async (q) => {
+      assert.equal((await q("select id from mailboxes")).rows.length, 0, u.email);
+      assert.equal((await q("select id from mail_threads")).rows.length, 0, u.email);
+      assert.equal((await q("update mailboxes set drafts = false where id = $1", [box])).rowCount, 0);
+      assert.equal((await q("delete from mailboxes where id = $1", [box])).rowCount, 0);
+    });
+  }
+  // The sign-in stays on the server, and nothing but the two switches changes from the browser.
+  for (const sql of [
+    "select composio_account from mailboxes",
+    "update mailboxes set composio_account = 'ca_other'",
+    "update mailboxes set user_id = gen_random_uuid()",
+    `insert into mailboxes (workspace_id, user_id, toolkit, composio_account) values ('${ws}', '${editor.id}', 'gmail', 'ca_x')`,
+    "update mail_threads set subject = 'x'",
+    "delete from mail_threads",
+    "select queue_mailbox_syncs()",
+  ]) {
+    await as(editor, async (q) => {
+      await assert.rejects(q(sql), /permission denied/, sql);
+    });
+  }
+  await as(null, async (q) => {
+    await assert.rejects(q("select id from mailboxes"), /permission denied/);
+  });
+  // A thread can't be filed under someone else than its mailbox's person.
+  await assert.rejects(db.query("insert into mail_threads (mailbox_id, workspace_id, user_id, external_id, message_id, label, last_at) values ($1, $2, $3, 't2', 'm2', 'reply', now())", [box, ws, owner.id]), /foreign key/);
+});
+
+test("058 leaving the workspace, disconnecting or deleting the workspace signs the inbox out at Composio", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, admin, editor } = await team("mbx-drop");
+  for (const [u, account] of [[owner, "ca_owner"], [admin, "ca_admin"], [editor, "ca_editor"]] as const) await db.query("insert into mailboxes (workspace_id, user_id, toolkit, composio_account) values ($1, $2, 'gmail', $3)", [ws, u.id, account]);
+  const drops = async () => (await db!.query("select payload ->> 'account' a, workspace_id from jobs where kind = 'mailbox_drop' and payload ->> 'account' in ('ca_owner', 'ca_admin', 'ca_editor') order by id")).rows;
+  await asCommit(editor, (q) => q("delete from mailboxes"));
+  await db.query("delete from workspace_members where workspace_id = $1 and user_id = $2", [ws, admin.id]);
+  await db.query("delete from workspaces where id = $1", [ws]);
+  assert.deepEqual(await drops(), [{ a: "ca_editor", workspace_id: null }, { a: "ca_admin", workspace_id: null }, { a: "ca_owner", workspace_id: null }]);
+});
+
+test("058 queue_mailbox_syncs: each due inbox once, a few at a time, and none on an ended plan", async (t) => {
+  if (!db) return t.skip("no test database");
+  await db.query("delete from mailboxes");
+  await db.query("delete from jobs where kind = 'mailbox_sync'");
+  const { ws, owner, admin, editor, viewer } = await team("mbx-q");
+  const ended = await team("mbx-ended");
+  await db.query("update workspaces set status = 'canceled', plan = 'pro', trial_ends_at = '2026-01-01' where id = $1", [ended.ws]);
+  const add = (w: string, u: User, more = "") => db!.query(`insert into mailboxes (workspace_id, user_id, toolkit, composio_account, next_sync_at${more ? ", status" : ""}) values ($1, $2, 'gmail', 'ca_test', '2026-12-26T09:00:00Z'${more ? `, '${more}'` : ""})`, [w, u.id]);
+  await add(ws, owner);
+  await add(ws, admin);
+  await add(ws, editor);
+  await add(ws, viewer, "reconnect");
+  await add(ended.ws, ended.owner);
+  await db.query("update workspaces set trial_ends_at = '2027-06-01' where id = $1", [ws]);
+  const queue = (max: number, at: string) => asService(async (q) => Number((await q("select queue_mailbox_syncs($1, $2) n", [max, at])).rows[0].n));
+  assert.equal(await queue(2, "2026-12-26T10:00:00Z"), 2);
+  assert.equal(await queue(5, "2026-12-26T10:00:00Z"), 1, "the third, and never the same one twice");
+  assert.equal(await queue(5, "2026-12-26T10:04:00Z"), 0);
+  assert.equal(await queue(5, "2026-12-26T10:05:00Z"), 3, "again after five minutes");
+  assert.equal((await db.query("select count(distinct payload ->> 'mailbox')::int n from jobs where kind = 'mailbox_sync' and workspace_id = $1", [ws])).rows[0].n, 3);
+});
+
+// ─────────────── 059: Spaces ───────────────
+
+test("059 spaces: members read, editors change, and nothing crosses workspaces", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, editor, viewer } = await team("spc");
+  const other = await team("spc-other");
+  const id = await asCommit(editor, async (q) => (await q("insert into spaces (workspace_id, name, domain, emails) values ($1, 'Acme', 'acme.com', '{bo@gmail.com}') returning id", [ws])).rows[0].id as string);
+  await asCommit(editor, (q) => q("insert into space_items (workspace_id, space_id, kind, body) values ($1, $2, 'note', 'Likes lemon.')", [ws, id]));
+  assert.equal((await db.query("select created_by from space_items where space_id = $1", [id])).rows[0].created_by, editor.id);
+  await as(viewer, async (q) => {
+    assert.deepEqual((await q("select name from spaces")).rows, [{ name: "Acme" }]);
+    assert.equal((await q("select id from space_items")).rows.length, 1);
+    assert.equal((await q("update spaces set name = 'x'")).rowCount, 0);
+    assert.equal((await q("delete from space_items")).rowCount, 0);
+  });
+  for (const sql of ["insert into spaces (workspace_id, name) values ($1, 'X')", `insert into space_items (workspace_id, space_id, kind, body) values ($1, '${id}', 'note', 'x')`]) {
+    for (const u of [viewer, other.owner]) {
+      await as(u, async (q) => {
+        await assert.rejects(q(sql, [ws]), /row-level security/, sql);
+      });
+    }
+  }
+  await as(other.owner, async (q) => {
+    assert.equal((await q("select id from spaces")).rows.length, 0);
+    assert.equal((await q("select id from space_items")).rows.length, 0);
+    // Their own workspace's id with this Space's id doesn't work either.
+    await assert.rejects(q("insert into space_items (workspace_id, space_id, kind, body) values ($1, $2, 'note', 'x')", [other.ws, id]), /foreign key/);
+  });
+  // Nobody signs a note as someone else or moves a Space to another workspace.
+  for (const sql of [`insert into space_items (workspace_id, space_id, kind, body, created_by) values ('${ws}', '${id}', 'note', 'x', '${viewer.id}')`, `update spaces set workspace_id = '${other.ws}'`]) {
+    await as(editor, async (q) => {
+      await assert.rejects(q(sql), /permission denied/, sql);
+    });
+  }
+});
+
+test("059 space_meetings and space_leads: matched by address or domain, inside the workspace, for people who may see them", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, viewer } = await team("spm");
+  const other = await team("spm-other");
+  const id = (await db.query("insert into spaces (workspace_id, name, domain, emails) values ($1, 'Acme', 'acme.com', '{bo@gmail.com}') returning id", [ws])).rows[0].id as string;
+  const meet = (w: string, title: string, email: string | null) => db!.query("insert into meetings (workspace_id, title, source, attendees) values ($1, $2, 'upload', $3)", [w, title, JSON.stringify([{ name: "A", email }])]);
+  await meet(ws, "By domain", "Al@Acme.com");
+  await meet(ws, "By address", "bo@gmail.com");
+  await meet(ws, "Stranger", "zoe@gmail.com");
+  await meet(ws, "No email", null);
+  await meet(other.ws, "Theirs", "al@acme.com");
+  await db.query("insert into leads (workspace_id, name, email) values ($1, 'Al', 'al@acme.com'), ($1, 'Zoe', 'zoe@gmail.com'), ($1, 'Nobody', null)", [ws]);
+  await as(viewer, async (q) => {
+    assert.deepEqual((await q("select title from space_meetings($1) order by title", [id])).rows.map((r) => r.title), ["By address", "By domain"]);
+    assert.deepEqual((await q("select name from space_leads($1)", [id])).rows, [{ name: "Al" }]);
+  });
+  await as(other.owner, async (q) => {
+    assert.equal((await q("select title from space_meetings($1)", [id])).rows.length, 0);
+    assert.equal((await q("select name from space_leads($1)", [id])).rows.length, 0);
+  });
+});

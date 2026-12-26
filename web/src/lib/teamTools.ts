@@ -35,6 +35,8 @@ import { open } from "./sealing.ts";
 import { composeTools, type ToolSource } from "./toolRegistry.ts";
 import { MEETING_COLUMNS, type Meeting } from "./meetingNotes.ts";
 import { meetingToolSource, type MeetingToolDeps } from "./meetingTools.ts";
+import { ITEM_COLUMNS, SPACE_COLUMNS, type Space, type SpaceItem } from "./spaces.ts";
+import { spaceToolSource, type SpaceToolDeps } from "./spaceTools.ts";
 import { automationToolSource, isAutomationApproval, runAutomationApproval, type AutomationToolDeps } from "./automations/tools.ts";
 import { appLink, automationsBase, sessionOf } from "./automations/server.ts";
 
@@ -224,6 +226,27 @@ export function meetingDeps(db: SupabaseClient): MeetingToolDeps {
   };
 }
 
+/** Clients' Spaces (059_spaces.sql), as the server. The Space is checked to be the workspace's before it's read. */
+export function spaceDeps(db: SupabaseClient): SpaceToolDeps {
+  const rows = async <T>(q: PromiseLike<{ data: unknown; error: { message: string } | null }>) => {
+    const { data, error } = await q;
+    if (error) throw new Error(error.message);
+    return (data ?? []) as T[];
+  };
+  return {
+    list: (ws) => rows<Space>(db.from("spaces").select(SPACE_COLUMNS).eq("workspace_id", ws).order("updated_at", { ascending: false }).limit(500)),
+    async open(ws, id) {
+      const [items, meetings, leads] = await Promise.all([
+        rows<SpaceItem>(db.from("space_items").select(ITEM_COLUMNS).eq("workspace_id", ws).eq("space_id", id).order("at", { ascending: false }).limit(200)),
+        rows<Meeting>(db.rpc("space_meetings", { p_space: id })),
+        rows<Lead>(db.rpc("space_leads", { p_space: id })),
+      ]);
+      const own = <T extends { workspace_id?: string }>(xs: T[]) => xs.filter((x) => x.workspace_id === ws);
+      return { items, meetings: own(meetings), leads: own(leads as (Lead & { workspace_id?: string })[]) };
+    },
+  };
+}
+
 export function leadDeps(db: SupabaseClient): LeadToolDeps {
   const num = (l: Lead) => ({ ...l, value: l.value === null ? null : Number(l.value) });
   const one = async (q: PromiseLike<{ data: unknown; error: { message: string } | null }>) => {
@@ -309,6 +332,8 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     leadToolSource(leadDeps(db)),
     // Meeting notes for Alexander, Cleo and Midas (find_meetings).
     meetingToolSource(meetingDeps(db)),
+    // Clients' shared pages for Alexander, Midas, Irene and Cleo (find_spaces).
+    spaceToolSource(spaceDeps(db)),
     // Midas finds new leads on MoltSets (find_people, find_companies), capped per plan a day.
     prospectToolSource(prospectDeps(db, log)),
     // Cyrus's campaign drafts and lists (save_campaign, mailing_lists).
