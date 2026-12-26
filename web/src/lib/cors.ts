@@ -6,9 +6,12 @@
 /** A Chrome extension id: 32 letters from a to p. */
 const ID = /^[a-p]{32}$/;
 
-/** The extension origins allowed, from EXTENSION_IDS (comma separated ids, like the store's and an unpacked one). */
+/** Our own test build's id (extension/scripts/build.mjs, --test), always let in. It still needs a person's sign-in. */
+export const TEST_ID = "ancdcmibfihkcpicplofmhenopgpjnjf";
+
+/** The extension origins allowed: the test build, and EXTENSION_IDS (comma separated ids, like the store's). */
 export function extensionOrigins(raw: string | undefined = process.env.EXTENSION_IDS): string[] {
-  return String(raw ?? "")
+  return `${TEST_ID},${raw ?? ""}`
     .split(",")
     .map((s) => s.trim().toLowerCase())
     .filter((s) => ID.test(s))

@@ -1,5 +1,5 @@
 // Gmail (mail.google.com). The side panel looks for an open compose or reply box (hasReplyBox), reads the open email
-// when the person clicks "Draft a reply" (readEmail), and puts the teammate's draft into the box when they click
+// when the person clicks "Draft a reply" (readEmail), reads who it's with for "Show Space" (readPeople), and puts the teammate's draft into the box when they click
 // "Put in reply box" (insertReply). These run in the Gmail tab through chrome.scripting.executeScript, so each one
 // keeps its helpers inside itself. Nothing here ever clicks Send or anything else: the person sends it themselves.
 
@@ -47,6 +47,25 @@ export function readEmail(limits, doc = document, loc = location) {
   let text = parts.join("\n\n---\n\n");
   if (text.length > limits.text) text = text.slice(text.length - limits.text);
   return { url: String(loc.href), title: (subject || "Email in Gmail").slice(0, limits.title), text, selection: "" };
+}
+
+/**
+ * Who the open email is with and its subject, never its words. People come newest message first, without the person's
+ * own address, which Gmail puts in the tab's title ("Cake - ana@bakery.com - Gmail"). Null when no email is open.
+ */
+export function readPeople(limits, doc = document) {
+  const clean = (raw) => String(raw ?? "").replace(/\s+/g, " ").trim();
+  const scope = doc.querySelector('div[role="main"]') || doc;
+  const head = scope.querySelector("h2.hP");
+  if (!head) return null;
+  const own = clean(String(doc.title).split(" - ").at(-2)).toLowerCase();
+  const people = new Map();
+  for (const m of [...scope.querySelectorAll("div.adn")].reverse())
+    for (const el of [...m.querySelectorAll(".gD"), ...m.querySelectorAll(".g2")]) {
+      const email = clean(el.getAttribute("email")).toLowerCase();
+      if (email && email !== own && !people.has(email)) people.set(email, { email, name: clean(el.getAttribute("name")) });
+    }
+  return { subject: clean(head.innerText ?? head.textContent).slice(0, limits.title), thread: clean(head.getAttribute("data-legacy-thread-id")), people: [...people.values()].slice(0, 20) };
 }
 
 /**

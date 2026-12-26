@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { LIMITS } from "../src/config.js";
-import { hasReplyBox, insertReply, pickReplyAgent, readEmail } from "../src/gmail.js";
+import { hasReplyBox, insertReply, pickReplyAgent, readEmail, readPeople } from "../src/gmail.js";
 import { FakeEl, fakeDoc } from "./fakeDom.mjs";
 
 const BOX = ['div[aria-label="Message Body"][contenteditable="true"]'];
@@ -72,6 +72,16 @@ test("readEmail keeps the newest part of a long thread, and says when there is n
   assert.equal(empty.title, "Email in Gmail");
 });
 
+test("readPeople: who the email is with, newest first, without the person or a word of the email", () => {
+  const who = (cls, name, email) => new FakeEl({ matches: [cls], attrs: { name, email } });
+  const msg = (from, ...to) => new FakeEl({ matches: ["div.adn"], kids: [from, ...to, new FakeEl({ matches: [".a3s"], text: "secret words" })] });
+  const head = new FakeEl({ matches: ["h2.hP"], text: "Cake - for 40", attrs: { "data-legacy-thread-id": "18c2" } });
+  const main = new FakeEl({ matches: ['div[role="main"]'], kids: [head, msg(who(".gD", "Kim", "kim@acme.com"), who(".g2", "me", "Ana@bakery.com")), msg(who(".gD", "Ana", "ana@bakery.com"), who(".g2", "Bo Diaz", "BO@acme.com"))] });
+  const out = readPeople(LIMITS, fakeDoc({ title: "Cake - for 40 - ana@bakery.com - Gmail", body: new FakeEl({ kids: [main] }) }));
+  assert.deepEqual(out, { subject: "Cake - for 40", thread: "18c2", people: [{ email: "bo@acme.com", name: "Bo Diaz" }, { email: "kim@acme.com", name: "Kim" }] });
+  assert.equal(readPeople(LIMITS, fakeDoc({ title: "Inbox - ana@bakery.com - Gmail" })), null);
+});
+
 test("pickReplyAgent: the tagged teammate, else Midas for sales mail and Irene for the rest", () => {
   assert.equal(pickReplyAgent({ title: "Quote for 3 cakes", text: "" }), "Midas");
   assert.equal(pickReplyAgent({ title: "Hello", text: "What's your pricing?" }), "Midas");
@@ -81,5 +91,5 @@ test("pickReplyAgent: the tagged teammate, else Midas for sales mail and Irene f
 });
 
 test("the Gmail functions run in the tab on their own", () => {
-  for (const fn of [hasReplyBox, readEmail, insertReply]) assert.equal(typeof new Function(`return (${fn.toString()})`)(), "function");
+  for (const fn of [hasReplyBox, readEmail, readPeople, insertReply]) assert.equal(typeof new Function(`return (${fn.toString()})`)(), "function");
 });

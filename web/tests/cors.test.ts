@@ -1,17 +1,18 @@
 // CORS for the Chrome extension (src/lib/cors.ts): only the extension's own origin, never "*", never credentials.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { corsHeaders, extensionOrigins, otherExtension, preflight, refuseOtherExtension, withCors } from "../src/lib/cors.ts";
+import { corsHeaders, extensionOrigins, otherExtension, preflight, refuseOtherExtension, TEST_ID, withCors } from "../src/lib/cors.ts";
 
 const ID = "abcdefghijklmnopabcdefghijklmnop";
 const OURS = `chrome-extension://${ID}`;
 const THEIRS = "chrome-extension://ponmlkjihgfedcbaponmlkjihgfedcba";
 const allowed = [OURS];
 
-test("extensionOrigins reads real extension ids only", () => {
-  assert.deepEqual(extensionOrigins(` ${ID.toUpperCase()} , bad id, ${"q".repeat(32)}, `), [OURS]);
-  assert.deepEqual(extensionOrigins(""), []);
-  assert.deepEqual(extensionOrigins(undefined), []);
+const TEST = `chrome-extension://${TEST_ID}`;
+test("extensionOrigins reads real extension ids only, plus our test build", () => {
+  assert.deepEqual(extensionOrigins(` ${ID.toUpperCase()} , bad id, ${"q".repeat(32)}, `), [TEST, OURS]);
+  assert.deepEqual(extensionOrigins(""), [TEST]);
+  assert.deepEqual(extensionOrigins(undefined), [TEST]);
 });
 
 test("corsHeaders: the exact extension origin, no wildcard and no credentials", () => {

@@ -16,7 +16,7 @@
     "alarms": "Checks once a minute, only while you are signed in, how many approvals are waiting, for the number on the toolbar icon.",
     "host_chat.morningtelos.com": "Talks to your Morning Telos workspace: chat, approvals and Knowledge. Also where you connect this browser from your signed-in account.",
     "host_db.morningtelos.com": "Morning Telos sign-in. Keeps this browser signed in and signs it out when you click Sign out.",
-    "host_mail.google.com": "Sees whether a Gmail reply box is open, reads the open email when you click Draft a reply, and puts the reply into the box when you click Put in reply box. It never sends email."
+    "host_mail.google.com": "Sees whether a Gmail reply box is open, reads the open email when you click Draft a reply, reads who the email is with and its subject when you click Show Space, and puts the reply into the box when you click Put in reply box. It never sends email."
   },
   "remote_code": "No. All code is in the package.",
   "data_use": {

@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { inflateRawSync } from "node:zlib";
 import test from "node:test";
-import { ALLOWED, build, checkManifest, devManifest } from "../scripts/build.mjs";
+import { ALLOWED, build, checkManifest, devManifest, TEST_KEY } from "../scripts/build.mjs";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 const manifest = JSON.parse(readFileSync(join(ROOT, "manifest.json"), "utf8"));
@@ -34,6 +34,18 @@ test("the store build has no localhost; the dev build adds it", () => {
   const dev = devManifest(manifest);
   assert.ok(dev.host_permissions.includes("http://localhost:3000/*"));
   assert.ok(dev.content_scripts[0].matches.includes("http://localhost:3000/*"));
+});
+
+test("only the test build has a key: the store refuses one", () => {
+  assert.equal(manifest.key, undefined);
+  const root = mkdtempSync(join(tmpdir(), "mt-ext-"));
+  for (const d of ["src", "icons"]) cpSync(join(ROOT, d), join(root, d), { recursive: true });
+  cpSync(join(ROOT, "manifest.json"), join(root, "manifest.json"));
+  const out = build({ root, test: true });
+  assert.ok(out.zip.endsWith("morning-telos-1.0.0-test.zip"));
+  const { key, name, ...rest } = JSON.parse(readFileSync(join(out.dist, "manifest.json"), "utf8"));
+  assert.deepEqual([key, name], [TEST_KEY, "Morning Telos (test)"]);
+  assert.deepEqual({ ...rest, name: manifest.name }, manifest, "nothing else changes");
 });
 
 test("build writes dist/ and a store zip that unpacks to the same files", () => {
