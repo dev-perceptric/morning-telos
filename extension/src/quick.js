@@ -10,12 +10,6 @@ export function domainOf(url) {
   }
 }
 
-export const QUICK = [
-  { id: "check", label: "Check this site", agent: "Theseus" },
-  { id: "lead", label: "Save as a lead", agent: "Midas" },
-  { id: "summary", label: "Summarize this page", agent: "Alexander" },
-];
-
 /** The message a quick action sends for this page. */
 export function quickMessage(id, page) {
   const domain = domainOf(page?.url);
@@ -33,3 +27,14 @@ export const draftMessage = (agent) =>
 
 /** What "Rewrite this" sends with the selected text. */
 export const REWRITE = "Rewrite the selected text so it reads clearly and sounds like us. Keep the meaning. Give me only the new text.";
+
+// How each instruction above starts. The chat shows only that first sentence, and anything the person added.
+const STARTS = ["Draft a reply to this email", "Save this as a lead", "Check this site: ", "Rewrite the selected text"];
+
+/** A message as the person should see it: a button's long instructions become its first sentence. */
+export function shownText(text) {
+  const [first] = String(text).split(". ");
+  if (first === text || !STARTS.some((s) => first.replace(/^@\w+ /, "").startsWith(s))) return String(text);
+  const added = text.split("\n\n").slice(1).join("\n\n");
+  return `${first.replace(" so it reads clearly and sounds like us", "")}.${added ? `\n\n${added}` : ""}`;
+}

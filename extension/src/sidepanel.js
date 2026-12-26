@@ -5,28 +5,33 @@
 // Every element is built with textContent, so nothing a page or a reply says can run as HTML.
 
 import { call } from "./api.js";
-import { chatBody, inlineParts, plainReply, readLines } from "./chat.js";
+import { chatBody, inlineParts, plainReply, readLines, splitBlanks } from "./chat.js";
 import { CONNECT_PATH, LIMITS, PRIVACY_URL, SHOT_MAX } from "./config.js";
+import { h, patchKids } from "./draw.js";
 import { hasReplyBox, insertReply, pickReplyAgent, readEmail, readPeople } from "./gmail.js";
 import { BLOCK_LINES, blockReason } from "./guard.js";
 import { peekPage, readPage } from "./page.js";
-import { domainOf, draftMessage, QUICK, quickMessage, REWRITE } from "./quick.js";
+import { domainOf, draftMessage, quickMessage, REWRITE, shownText } from "./quick.js";
 import { emailUrl, spaceFacts } from "./space.js";
-import { AGENTS, byKey, insertMention, mentionMatches, mentionQuery } from "./team.js";
+import { AGENTS, byKey, insertMention, mentionMatches, mentionQuery, parseMentions } from "./team.js";
 
 const NEED_CLICK = "Chrome needs a click first. Press the Morning Telos button in the toolbar while on this page, then try again.";
 const GMAIL = "https://mail.google.com/";
 
 const S = {
-  signedIn: false,
+  // null until we know
+  signedIn: null,
   auth: null,
   me: null,
   ws: null,
   tab: "chat",
   threadId: null,
   items: [],
-  status: "",
+  // What the team is doing right now: { agent, text }, newest last.
+  steps: [],
   busy: false,
+  // Buttons at work, by name: "busy" shows a spinner in the button, "done" a tick.
+  work: new Map(),
   attached: null,
   shotWanted: false,
   shot: null,
@@ -35,6 +40,7 @@ const S = {
   gmail: { tabId: null, box: false, open: false },
   space: null,
   mention: { open: false, list: [], at: 0 },
+  menu: false,
   draft: "",
 };
 
@@ -70,25 +76,34 @@ async function signedOut() {
   return { ok: false, error: "Sign in to Morning Telos again." };
 }
 
+let quiet = 0;
+
+/** A short message above the composer. Good news leaves by itself; a problem stays until the person has seen it. */
 const say = (text, tone = "") => {
   S.line = { text, tone };
+  clearTimeout(quiet);
+  if (tone === "ok") quiet = setTimeout(() => say(""), 2500 + text.length * 35);
   render();
 };
 
-// ─────────────── drawing ───────────────
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-function h(tag, props = {}, ...kids) {
-  const el = document.createElement(tag);
-  for (const [k, v] of Object.entries(props)) {
-    if (v === undefined || v === null || v === false) continue;
-    if (k === "class") el.className = v;
-    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
-    else if (k === "text") el.textContent = v;
-    else el.setAttribute(k, v === true ? "" : String(v));
-  }
-  for (const kid of kids.flat()) if (kid !== null && kid !== undefined && kid !== false) el.append(typeof kid === "string" ? document.createTextNode(kid) : kid);
-  return el;
+/** Runs a button's job while the button shows it: a spinner, then a tick. The job returns false when it didn't work. */
+async function work(name, job) {
+  if (S.work.has(name)) return;
+  S.work.set(name, "busy");
+  render();
+  const ok = await job().catch(() => false);
+  if (ok === false) S.work.delete(name);
+  else S.work.set(name, "done");
+  render();
+  if (ok === false) return;
+  await wait(1600);
+  S.work.delete(name);
+  render();
 }
+
+// ─────────────── drawing ───────────────
 
 const SVG = "http://www.w3.org/2000/svg";
 function icon(paths) {
@@ -103,11 +118,25 @@ function icon(paths) {
   }
   return s;
 }
+// The app's icons (web/src/components/icons.tsx), as paths.
 const ICONS = {
   open: ["M14 4h6v6", "M20 4l-9 9", "M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"],
-  plus: ["M12 5v14", "M5 12h14"],
-  send: ["M5 12h14", "M13 6l6 6-6 6"],
-  x: ["M6 6l12 12", "M18 6 6 18"],
+  plus: ["M12 5v14M5 12h14"],
+  edit: ["M12 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-6", "M18.4 3.6a1.8 1.8 0 0 1 2.5 2.5L13 14l-3.5 1 1-3.5Z"],
+  gear: ["M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0", "M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"],
+  send: ["M12 19V5M5 12l7-7 7 7"],
+  x: ["M6 6l12 12M18 6 6 18"],
+  down: ["m7 10 5 5 5-5"],
+  alert: ["M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0", "M12 8v5M12 16h.01"],
+  tick: ["M5 12.5 10 17.5 19 7"],
+  copy: ["M11 9h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Z", "M5 15V6a2 2 0 0 1 2-2h9"],
+  mail: ["M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z", "m3.5 6.5 8.5 6.5 8.5-6.5"],
+  client: ["M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M2.5 21h19M8 8.5h3M8 12.5h3M8 16.5h3"],
+  lines: ["M5 7h14M5 12h14M5 17h8"],
+  lead: ["M12.5 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0", "M2.5 20a6.5 6.5 0 0 1 13 0M19 8v6M16 11h6"],
+  search: ["M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0", "m20 20-3.5-3.5"],
+  clip: ["m20 11.5-7.8 7.8a5 5 0 0 1-7.1-7.1l8.5-8.5a3.3 3.3 0 0 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 0 1-2.4-2.4l7.8-7.8"],
+  book: ["M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2Z", "M4 19V5M8 7h6"],
 };
 
 function logo() {
@@ -138,87 +167,127 @@ function richText(text) {
   return out.flat();
 }
 
-const face = (key) => h("img", { class: "av", alt: "", src: `${S.auth?.app ?? ""}/img/agents/${key}-f.webp`, onerror: (e) => e.target.classList.add("gone") });
+const noFace = new Set();
+const face = (key) => h("img", { class: noFace.has(key) ? "av gone" : "av", alt: "", src: `${S.auth?.app ?? ""}/img/agents/${key}-f.webp`, onerror: () => (noFace.add(key), render()) });
 const appUrl = (path = "") => `${S.auth?.app ?? "https://chat.morningtelos.com"}${path}`;
 
+/** A button that shows its own progress. The three faces share one spot, so its width never changes. */
+function btn(name, label, job, { cls = "", pic = null, done = "Done", title = null } = {}) {
+  const state = S.work.get(name);
+  const ok = state === "done";
+  return h(
+    "button",
+    { type: "button", class: `btn ${cls}`, title, "data-state": state, "aria-busy": state === "busy" ? "true" : null, onclick: () => work(name, job) },
+    h("span", { class: "lab", "aria-hidden": ok ? "true" : null }, pic ? icon(pic) : null, label),
+    h("span", { class: "spin", "aria-hidden": "true" }),
+    h("span", { class: "lab ok", "aria-hidden": ok ? null : "true" }, icon(ICONS.tick), done),
+  );
+}
+
+/** The short messages. The region is always there, so a screen reader hears each one. */
+function toasts() {
+  const { text, tone } = S.line;
+  const pic = tone === "busy" ? h("span", { class: "spin" }) : tone ? icon(tone === "ok" ? ICONS.tick : ICONS.alert) : null;
+  const close = tone === "bad" ? h("button", { type: "button", class: "x", "aria-label": "Dismiss", onclick: () => say("") }, icon(ICONS.x)) : null;
+  return h("div", { class: "toasts", role: "status" }, text ? h("div", { class: `line ${tone}`, key: S.line, enter: true, exit: "fade" }, pic, h("span", { class: "grow", text }), close) : null);
+}
+
+let drawn = "";
+
 function render() {
-  const root = document.getElementById("app");
-  const keep = document.activeElement?.id === "box" ? { start: document.activeElement.selectionStart, end: document.activeElement.selectionEnd } : null;
-  root.replaceChildren(S.signedIn ? signedInView() : welcomeView());
-  const box = document.getElementById("box");
-  if (box && keep) {
-    box.focus();
-    box.setSelectionRange(keep.start, keep.end);
-  }
+  const before = document.querySelector(".scroll.chat");
+  patchKids(document.getElementById("app"), [S.signedIn ? signedInView() : S.signedIn === null ? h("div", { class: "boot" }, logo()) : welcomeView()]);
+  // The gray pill behind the open tab slides to it.
+  const on = document.querySelector('.tabs [aria-selected="true"]');
+  const pill = document.querySelector(".tabs .pill");
+  if (pill) pill.style.cssText = on ? `width:${on.offsetWidth}px;transform:translateX(${on.offsetLeft}px)` : `${pill.style.cssText};opacity:0`;
   const scroller = document.querySelector(".scroll.chat");
-  if (scroller) scroller.scrollTop = scroller.scrollHeight;
+  if (!scroller) return void (drawn = "");
+  // Something new: show it, a long reply from its first line. Otherwise stay where the person was reading.
+  const now = `${S.threadId}:${S.items.length}:${S.steps.length}`;
+  if (now === drawn) return;
+  drawn = now;
+  const last = scroller.querySelector(".msgs")?.lastElementChild;
+  const start = last && S.items.at(-1)?.kind === "agent" && !S.steps.length ? scroller.scrollTop + last.getBoundingClientRect().top - scroller.getBoundingClientRect().top - 12 : Infinity;
+  scroller.scrollTo({ top: Math.min(start, scroller.scrollHeight), behavior: before === scroller && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "instant" });
 }
 
 function welcomeView() {
   return h(
     "div",
-    { class: "welcome" },
+    { class: "welcome", enter: true },
     logo(),
     h("h1", { text: "Your AI team, next to every page" }),
     h("p", { text: "Sign in on chat.morningtelos.com. If you are already signed in there, it takes one click. The extension never asks for your password." }),
     h("button", { class: "btn primary full", type: "button", onclick: () => chrome.tabs.create({ url: appUrl(CONNECT_PATH) }) }, "Sign in"),
-    S.line.text ? h("p", { class: `line ${S.line.tone}`, text: S.line.text }) : null,
+    S.line.text ? h("p", { class: `says ${S.line.tone}`, role: "status", text: S.line.text }) : null,
   );
 }
 
 function signedInView() {
-  const wsName = S.ws?.name ?? "Morning Telos";
-  const threadLink = S.threadId ? appUrl(`/chat/${S.threadId}`) : appUrl("/");
+  const tab = (id, label, extra) =>
+    h("button", { type: "button", id: `tab-${id}`, role: "tab", "aria-selected": S.tab === id ? "true" : "false", onclick: () => switchTab(id) }, label, extra ?? null);
   const top = h(
     "div",
     { class: "top" },
-    logo(),
-    h("div", { class: "grow" }, h("b", { text: wsName }), h("small", { text: S.me?.email ?? "" })),
-    h("a", { class: "icon-btn", href: threadLink, target: "_blank", rel: "noopener", title: "Open in Morning Telos", "aria-label": "Open in Morning Telos" }, icon(ICONS.open)),
+    h("div", { class: "tabs", role: "tablist" }, h("i", { class: "pill", "aria-hidden": "true" }), tab("chat", "Chat"), tab("approvals", "Approvals", S.approvals.length ? h("span", { class: "count", key: `count${S.approvals.length}`, enter: true, text: String(S.approvals.length) }) : null)),
+    S.tab === "chat" && S.items.length ? h("button", { type: "button", class: "icon-btn", title: "New chat", "aria-label": "New chat", disabled: S.busy, onclick: newChat }, icon(ICONS.edit)) : null,
+    h("a", { class: "icon-btn", href: S.threadId ? appUrl(`/chat/${S.threadId}`) : appUrl("/"), target: "_blank", rel: "noopener", title: "Open in Morning Telos", "aria-label": "Open in Morning Telos" }, icon(ICONS.open)),
+    h("button", { type: "button", id: "gear", class: "icon-btn", title: "Settings", "aria-label": "Settings", "aria-pressed": S.tab === "settings" ? "true" : "false", onclick: () => switchTab(S.tab === "settings" ? "chat" : "settings") }, icon(ICONS.gear)),
   );
-  const tab = (id, label, extra) =>
-    h("button", { type: "button", role: "tab", "aria-selected": S.tab === id ? "true" : "false", onclick: () => switchTab(id) }, label, extra ?? null);
-  const tabs = h(
-    "div",
-    { class: "tabs", role: "tablist" },
-    tab("chat", "Chat"),
-    tab("approvals", "Approvals", S.approvals.length ? h("span", { class: "count", text: String(S.approvals.length) }) : null),
-    tab("settings", "Settings"),
-  );
-  const view = S.tab === "approvals" ? approvalsView() : S.tab === "settings" ? settingsView() : chatView();
-  return h("div", { class: "view" }, top, tabs, view);
+  return h("div", { class: "view", enter: true }, top, S.tab === "approvals" ? approvalsView() : S.tab === "settings" ? settingsView() : chatView(), S.tab === "chat" ? null : toasts());
 }
 
 // ─────────────── chat ───────────────
 
+/** What the panel can do with the open page, most useful first. The start screen, the buttons and the + menu share it. */
+function actions() {
+  const mail = S.gmail.open;
+  const list = [
+    S.gmail.box && { icon: "mail", label: "Draft a reply", short: "Draft a reply", hint: "Written from the open email, for you to send", run: draftReply, main: !S.items.some((it) => it.draftTab) },
+    mail && S.me?.staff && !S.space && { icon: "client", label: "Show Space", short: "Show Space", hint: "Notes, to-dos and your last meeting", run: showSpace, main: !S.gmail.box },
+    { icon: "lines", label: mail ? "Summarize this email" : "Summarize this page", short: "Summarize", hint: "The main points in a few lines", run: () => quickAction("summary") },
+    { icon: "lead", label: "Save as a lead", short: "Save as a lead", hint: "Midas adds them to your CRM after your OK", run: () => quickAction("lead") },
+    !mail && { icon: "search", label: "Check this site", short: "Check this site", hint: "Its Google traffic and best keywords", run: () => quickAction("check") },
+    { icon: "clip", label: mail ? "Attach this email" : "Attach this page", short: "Attach", hint: "Then ask your own question about it", run: usePage },
+    { icon: "book", label: "Save to Knowledge", short: "Save", hint: "Your team reads it from now on", run: savePage },
+  ];
+  return list.filter(Boolean);
+}
+
+const START = 3;
+const actionRow = (a) =>
+  h("button", { type: "button", class: `act${a.main ? " main" : ""}`, key: a.short, enter: true, disabled: S.busy, onclick: a.run }, h("span", { class: "tile" }, icon(ICONS[a.icon])), h("span", { class: "grow" }, h("b", { text: a.label }), h("small", { text: a.hint })));
+
+function startView() {
+  return h(
+    "div",
+    { class: "empty", key: "start", enter: true },
+    h("div", { class: "faces" }, AGENTS.slice(0, 5).map((a) => face(a.key))),
+    h("h2", { text: "What can your team do for you?" }),
+    h("p", { text: "Pick one to start, or type @ to ask someone by name." }),
+    h("div", { class: "acts" }, actions().slice(0, START).map(actionRow)),
+  );
+}
+
 function chatView() {
   const list = h("div", { class: "msgs" });
-  if (!S.items.length)
-    list.append(
-      h("div", { class: "empty" }, h("h2", { text: "Ask your team" }), h("p", { text: "Type @ to tag a teammate, or use the page you're on." })),
-    );
   for (const it of S.items) list.append(itemView(it));
-  if (S.status) list.append(h("div", { class: "status", text: S.status }));
-
-  const quick = h(
-    "div",
-    { class: "chips" },
-    S.gmail.box ? h("button", { type: "button", class: "chip main", disabled: S.busy, onclick: draftReply }, "Draft a reply") : null,
-    S.gmail.open && S.me?.staff && !S.space ? h("button", { type: "button", class: "chip", disabled: S.busy, onclick: showSpace }, "Show Space") : null,
-    h("button", { type: "button", class: "chip", disabled: S.busy, onclick: () => usePage() }, "Use this page"),
-    ...QUICK.map((q) => h("button", { type: "button", class: "chip", disabled: S.busy, onclick: () => quickAction(q.id) }, q.label)),
-    h("button", { type: "button", class: "chip", disabled: S.busy, onclick: savePage }, "Save this page to Knowledge"),
-  );
+  if (S.steps.length) list.append(stepsView());
+  // The start screen lists the same actions in full, so the buttons show once it's gone.
+  const start = !S.items.length && !S.steps.length && !S.space;
+  const quick = start ? null : h("div", { class: "chips" }, actions().slice(0, START).map((a) => h("button", { type: "button", class: `chip${a.main ? " main" : ""}`, key: a.short, enter: true, title: a.label, disabled: S.busy, onclick: a.run }, a.short)));
 
   const attach = S.attached
     ? h(
         "div",
-        { class: "attach" },
+        { class: "attach", key: S.attached, enter: true, exit: "fold" },
+        S.shot ? h("img", { class: "shot", enter: true, alt: "The screenshot", src: S.shot }) : null,
         h(
           "div",
           { class: "grow" },
-          h("b", { text: S.attached.kind === "selection" ? "Selected text" : S.attached.kind === "email" ? "Email" : "Page" }),
-          h("small", { text: S.attached.title || S.attached.url }),
+          h("b", { class: "cut", text: S.attached.title || S.attached.url }),
+          h("small", { text: S.attached.kind === "selection" ? "Selected text attached" : S.attached.kind === "email" ? "Email attached" : "Page attached" }),
           S.attached.cut ? h("small", { text: "Long page: only the first part is attached." }) : null,
           S.attached.kind !== "selection"
             ? h(
@@ -229,19 +298,19 @@ function chatView() {
               )
             : null,
         ),
-        h("button", { type: "button", class: "x", "aria-label": "Remove", title: "Remove", onclick: () => ((S.attached = null), (S.shot = null), (S.shotWanted = false), render()) }, icon(ICONS.x)),
+        h("button", { type: "button", class: "icon-btn", "aria-label": "Remove", title: "Remove", onclick: () => ((S.attached = null), (S.shot = null), (S.shotWanted = false), render()) }, icon(ICONS.x)),
       )
     : null;
 
   const box = h("textarea", {
     id: "box",
-    rows: "2",
-    placeholder: "Message your team. Type @ to tag someone.",
+    rows: "1",
+    placeholder: "Message your team",
     "aria-label": "Message",
-    disabled: S.busy,
     oninput: (e) => {
       S.draft = e.target.value;
       updateMentions(e.target);
+      render();
     },
     onkeydown: onKey,
   });
@@ -249,7 +318,7 @@ function chatView() {
   const pop = S.mention.open
     ? h(
         "div",
-        { class: "mpop", role: "listbox" },
+        { class: "mpop", role: "listbox", key: "tag" },
         S.mention.list.map((k, i) =>
           h(
             "button",
@@ -260,52 +329,80 @@ function chatView() {
         ),
       )
     : null;
+  const menu = S.menu ? h("div", { class: "mpop", id: "menu", key: "menu", enter: true, exit: "fade" }, actions().map((a) => h("button", { type: "button", onclick: () => ((S.menu = false), a.run()) }, icon(ICONS[a.icon]), h("span", {}, a.label, h("small", { text: a.hint }))))) : null;
   const composer = h(
     "div",
     { class: "composer" },
     pop,
+    menu,
     box,
     h(
       "div",
       { class: "ctools" },
-      h("small", { text: S.threadId ? "" : "New chat" }),
-      S.threadId ? h("button", { type: "button", class: "btn sm", onclick: newChat }, icon(ICONS.plus), "New chat") : null,
-      h("button", { type: "button", class: "send", "aria-label": "Send", title: "Send", disabled: S.busy, onclick: () => sendTyped() }, icon(ICONS.send)),
+      h("button", { type: "button", id: "more", class: "icon-btn", title: "More", "aria-label": "More", "aria-expanded": S.menu ? "true" : "false", disabled: S.busy, onclick: () => ((S.menu = !S.menu), render()) }, icon(ICONS.plus)),
+      h("small", { class: "cut", text: S.ws?.name ?? "" }),
+      h("button", { type: "button", class: "send", "aria-label": S.busy ? "Working" : "Send", title: S.busy ? "Working" : "Send", "data-state": S.busy ? "busy" : null, disabled: S.busy || !S.draft.trim(), onclick: () => sendTyped() }, icon(ICONS.send), h("span", { class: "spin", "aria-hidden": "true" })),
     ),
   );
+  const chat = start ? h("div", { class: "scroll", key: "start" }, startView()) : S.items.length || S.steps.length ? h("div", { class: "scroll chat", key: "chat", enter: true }, list) : h("div", { class: "grow", key: "room" });
+  return h("div", { class: "view", key: "chat-tab" }, spaceView(), chat, h("div", { class: "dock" }, toasts(), quick, attach, composer));
+}
+
+/** The team at work: what's done with a tick, and what's happening now. */
+function stepsView() {
+  const now = S.steps.at(-1);
   return h(
     "div",
-    { class: "view" },
-    spaceView(),
-    h("div", { class: "scroll chat" }, list),
-    h("div", { class: "dock" }, quick, S.line.text ? h("p", { class: `line ${S.line.tone}`, role: "status", text: S.line.text }) : null, h("div", { class: "mt" }, attach, composer)),
+    { class: "steps", key: "steps", enter: true, role: "status" },
+    h("span", { class: "orb" }, face(now.agent)),
+    h("ol", {}, S.steps.slice(-4).map((st) => h("li", { key: st, enter: true, "aria-current": st === now ? "step" : null }, icon(ICONS.tick), h("span", { text: st.text })))),
   );
 }
 
+/** Each message keeps its own element, so only a new one moves in. */
 function itemView(it) {
+  const el = drawItem(it);
+  return Object.assign(el, { key: it, enter: true });
+}
+
+function drawItem(it) {
   if (it.kind === "user")
-    return h(
-      "div",
-      { class: "msg me" },
-      h("div", { class: "bubble" }, richText(it.text), it.page ? h("small", { text: `From a page: ${it.page.title || it.page.url}` }) : null),
-    );
+    return h("div", { class: "msg me" }, h("div", { class: "bubble" }, richText(shownText(it.text)), it.page ? h("small", {}, icon(ICONS.clip), h("span", { class: "cut", text: it.page.title || it.page.url })) : null));
   if (it.kind === "note") return h("div", { class: "note", text: it.text });
   if (it.kind === "approval")
-    return h(
-      "div",
-      { class: "ap" },
-      h("div", { class: "grow" }, h("b", { text: "Waiting for your OK: " }), it.title),
-      h("button", { type: "button", class: "btn sm", onclick: () => switchTab("approvals") }, "Review"),
-    );
+    return h("div", { class: "card row" }, h("div", { class: "grow" }, h("div", { class: "meta", text: "Waiting for your OK" }), h("b", { text: it.title })), h("button", { type: "button", class: "btn", onclick: () => switchTab("approvals") }, "Review"));
   const a = byKey(it.agent);
-  const wrap = h(
-    "div",
-    {},
-    h("div", { class: `msg${it.error ? " err" : ""}` }, face(a.key), h("div", { class: "body" }, h("div", { class: "who" }, a.god, h("span", { text: ` ${a.name}` })), richText(it.text))),
+  if (it.draftTab && !it.error) return draftView(it, a);
+  return h("div", { class: `msg${it.error ? " err" : ""}` }, face(a.key), h("div", { class: "body" }, h("div", { class: "who" }, a.god, h("span", { text: ` ${a.name}` })), richText(it.text)));
+}
+
+/** A reply for Gmail, with any [blank] the person still has to fill in marked. */
+function draftView(it, a) {
+  const parts = splitBlanks(plainReply(it.text));
+  const blanks = parts.filter((p) => p.blank);
+  const n = S.items.indexOf(it);
+  return h(
+    "article",
+    { class: "reply" },
+    h("div", { class: "hd" }, face(a.key), `${a.god}'s draft`),
+    h("div", { class: "tx" }, parts.map((p) => (p.blank ? h("mark", { class: "blank", text: p.text }) : p.text))),
+    h("p", { class: blanks.length ? "warn" : "warn calm", text: blanks.length ? `Fill in ${blanks[0].text}${blanks.length > 1 ? ` and ${blanks.length - 1} more` : ""} before you send.` : "Read it over before you send." }),
+    h(
+      "div",
+      { class: "ft" },
+      btn(`put:${n}`, "Put in reply box", () => putInReplyBox(it), { cls: it.put && !S.work.has(`put:${n}`) ? "" : "primary", done: "Added" }),
+      btn(`copy:${n}`, "Copy", () => copyDraft(it), { cls: "ghost", pic: ICONS.copy, done: "Copied" }),
+    ),
   );
-  if (it.draftTab && !it.error)
-    wrap.append(h("div", { class: "put" }, h("button", { type: "button", class: "btn sm primary", onclick: () => putInReplyBox(it) }, "Put in reply box")));
-  return wrap;
+}
+
+async function copyDraft(it) {
+  try {
+    await navigator.clipboard.writeText(plainReply(it.text));
+  } catch {
+    say("Couldn't copy that. Select the text and copy it instead.", "bad");
+    return false;
+  }
 }
 
 function onKey(e) {
@@ -355,6 +452,7 @@ function pickMention(key) {
 function newChat() {
   S.threadId = null;
   S.items = [];
+  S.work.clear();
   S.line = { text: "", tone: "" };
   void saveThread();
   render();
@@ -390,7 +488,7 @@ async function loadThread() {
 
 async function sendTyped() {
   const text = S.draft.trim();
-  if (!text) return;
+  if (!text || S.busy) return;
   S.draft = "";
   await send(text, { page: S.attached });
 }
@@ -400,12 +498,17 @@ async function send(text, { page = null, draftTab = null } = {}) {
   if (S.busy || !S.ws) return;
   S.busy = true;
   S.line = { text: "", tone: "" };
+  // The chat needs the room. One click opens the Space again.
+  if (S.space) S.space.open = false;
   S.items.push({ kind: "user", text, page: page ? { url: page.url, title: page.title } : null });
   const screenshot = page && S.shotWanted ? S.shot : null;
   S.attached = null;
   S.shot = null;
   S.shotWanted = false;
-  S.status = "Sending";
+  const step = (agent, t) => {
+    if (S.steps.at(-1)?.text !== t) S.steps.push({ agent, text: t });
+  };
+  S.steps = [{ agent: parseMentions(text)[0] ?? S.items.findLast((it) => it.agent)?.agent ?? "chief", text: "Sending", first: true }];
   render();
   let waiting = [];
   try {
@@ -428,15 +531,18 @@ async function send(text, { page = null, draftTab = null } = {}) {
       if (e.type === "thread") {
         S.threadId = e.id;
         void saveThread();
-      } else if (e.type === "status") S.status = `${byKey(e.agent).god} is ${String(e.text).toLowerCase()}`;
-      else if (e.type === "tool") S.status = `${byKey(e.agent).god}: ${e.text}`;
+        return;
+      }
+      if (S.steps[0]?.first && ["status", "tool"].includes(e.type)) S.steps = [];
+      if (e.type === "status") step(e.agent, `${byKey(e.agent).god} is ${String(e.text).toLowerCase()}`);
+      else if (e.type === "tool") step(e.agent, String(e.text));
       else if (e.type === "handoff") S.items.push({ kind: "note", text: `${byKey(e.from).god} handed this to ${byKey(e.to).god}` });
       else if (e.type === "approval") waiting.push({ kind: "approval", id: e.id, title: e.title });
       else if (e.type === "message") {
         S.items.push({ kind: "agent", agent: e.agent, text: e.text, error: Boolean(e.error || e.blocked), draftTab });
         S.items.push(...waiting);
         waiting = [];
-        S.status = "";
+        S.steps = [];
       }
       render();
     };
@@ -454,7 +560,7 @@ async function send(text, { page = null, draftTab = null } = {}) {
   } finally {
     S.items.push(...waiting);
     S.busy = false;
-    S.status = "";
+    S.steps = [];
     render();
     void ask({ type: "badge" }).then(loadApprovals);
   }
@@ -562,7 +668,7 @@ async function savePage() {
 
 async function saveToKnowledge({ title, body, sourceUrl }) {
   if (!S.ws) return;
-  say("Saving to Knowledge");
+  say("Saving to Knowledge", "busy");
   const r = await api("/api/knowledge", { method: "POST", body: { workspaceId: S.ws.id, title, body, sourceUrl } });
   say(r.ok ? "Saved to Knowledge. Your team reads it from now on." : r.error, r.ok ? "ok" : "bad");
 }
@@ -581,12 +687,19 @@ async function draftReply() {
 }
 
 async function putInReplyBox(it) {
+  let out;
   try {
-    const out = await run(it.draftTab, insertReply, [plainReply(it.text)]);
-    say(out?.ok ? "Added to the reply box. Read it, then send it yourself." : (out?.error ?? "Open a reply box in Gmail first."), out?.ok ? "ok" : "bad");
+    out = await run(it.draftTab, insertReply, [plainReply(it.text)]);
   } catch {
-    say("Open the Gmail tab with the reply box, then try again.", "bad");
+    out = { error: "Open the Gmail tab with the reply box, then try again." };
   }
+  // The tick on the button and the glow in Gmail say it worked. Only a problem needs words.
+  if (!out?.ok) {
+    say(out?.error ?? "Open a reply box in Gmail first.", "bad");
+    return false;
+  }
+  it.put = true;
+  if (S.line.text) say("");
 }
 
 /** The client's Space for the open email. Reads who it's with and the subject, on this click. */
@@ -602,43 +715,93 @@ async function showSpace() {
   }
   if (!mail) return say("Open the email in Gmail first.", "bad");
   if (!mail.people.length) return say("We couldn't see who this email is with.", "bad");
-  say("Looking for the client's Space");
-  await loadSpace(mail, emailUrl(tab.url), "open");
+  // The card opens at once with the name we know, and fills in when the answer comes.
+  S.line = { text: "", tone: "" };
+  S.space = { mail, url: emailUrl(tab.url), view: null, open: true, ticked: new Set(), done: new Set() };
+  render();
+  await loadSpace("open");
 }
 
-/** Opens the Space, or does one of its buttons, and draws what comes back. */
-async function loadSpace(mail, url, what, todo) {
-  const r = await api("/api/extension/space", { method: "POST", body: { workspaceId: S.ws.id, do: what, todo, ...mail } });
-  if (!r.ok) return say(r.error, "bad");
-  S.space = { mail, url, view: r.data };
-  say(what === "share" ? `Added to ${r.data.space?.name}. Your team sees the subject and summary, never the email.` : what === "todo" ? "Marked as done." : "", what === "open" ? "" : "ok");
+/** Opens the Space, or does one of its buttons, and draws what comes back. False when it didn't work. */
+async function loadSpace(what, todo) {
+  const sp = S.space;
+  // A ticked to-do stays for a moment, so the person sees it's done before it goes.
+  const [r] = await Promise.all([api("/api/extension/space", { method: "POST", body: { workspaceId: S.ws.id, do: what, todo, ...sp.mail } }), what === "todo" ? wait(500) : null]);
+  sp.ticked.delete(todo);
+  if (!r.ok) {
+    if (!sp.view && S.space === sp) S.space = null;
+    say(r.error, "bad");
+    return false;
+  }
+  if (what === "todo") sp.done.add(todo);
+  sp.view = r.data;
+  if (what === "share") say(`Added to ${r.data.space?.name}. Your team sees the subject and summary, never the email.`, "ok");
+  else render();
 }
 
 function spaceView() {
   if (!S.space) return null;
-  const { mail, url, view: v } = S.space;
-  const act = (what, todo) => (e) => ((e.target.disabled = true), loadSpace(mail, url, what, todo));
-  const name = v.person.name || v.person.email;
-  const link = (path, text) => h("a", { class: "btn sm", href: appUrl(path), target: "_blank", rel: "noopener" }, text);
+  const { mail, view: v, open, ticked, done } = S.space;
+  const who = v?.person ?? mail.people[0];
+  const name = who.name || who.email;
+  const title = v?.space?.name ?? name;
+  const todos = v?.todos.filter((t) => !done.has(t.id)) ?? [];
+  const count = todos.length ? `${todos.length} to-do${todos.length > 1 ? "s" : ""}` : "";
+  const toggle = () => ((S.space.open = !open), render());
+  const head = h(
+    "div",
+    { class: "space-h" },
+    h(
+      "button",
+      { type: "button", id: "space", class: "space-t", "aria-expanded": open ? "true" : "false", onclick: toggle },
+      h("span", { class: "mono", "aria-hidden": "true", text: [...title][0]?.toUpperCase() ?? "" }),
+      h("span", { class: "grow" }, h("b", { class: "cut", title, text: title }), h("small", { class: "cut", text: v ? [v.space ? name : who.email, v.label, count].filter(Boolean).join(" · ") : "Looking for their Space" })),
+      icon(ICONS.down),
+    ),
+    h("button", { type: "button", class: "icon-btn", "aria-label": "Close", title: "Close", onclick: () => ((S.space = null), render()) }, icon(ICONS.x)),
+  );
+  const fill = !S.items.length && !S.steps.length;
   return h(
     "section",
-    { class: "space", "aria-label": "Client's Space" },
-    h(
-      "div",
-      { class: "row" },
-      h("div", { class: "grow" }, h("b", { text: v.space?.name ?? name }), h("small", { text: [v.space ? name : v.person.email, v.label].filter(Boolean).join(", ") })),
-      h("button", { type: "button", class: "x", "aria-label": "Close", title: "Close", onclick: () => ((S.space = null), render()) }, icon(ICONS.x)),
-    ),
-    v.summary ? h("p", { text: v.summary }) : null,
-    v.space
-      ? [
-          v.space.about ? h("p", { class: "about", text: v.space.about }) : null,
-          ...v.todos.map((t) => h("label", { class: "todo" }, h("input", { type: "checkbox", disabled: !v.canEdit, onchange: act("todo", t.id) }), h("span", {}, t.title, t.who ? h("small", { text: t.who }) : null))),
-          ...spaceFacts(v).map((f) => h("p", {}, h("small", { text: f.label }), f.text)),
-          h("div", { class: "row" }, v.canEdit ? h("button", { type: "button", class: "btn sm primary", disabled: v.shared, onclick: act("share") }, v.shared ? "On the Space" : "Add to Space") : null, link(`/spaces/${v.space.id}`, "Open Space")),
-        ]
-      : [h("p", { text: `${name} doesn't have a Space yet.` }), v.canEdit ? h("div", { class: "row" }, link("/spaces", "Make a Space")) : null],
+    { class: `space${open ? " open" : ""}${fill ? " fill" : ""}`, key: S.space.url, enter: true, exit: "fold", "aria-label": "Client's Space", "aria-busy": v ? null : "true" },
+    head,
+    h("div", { class: "fold", inert: !open }, v ? spaceBody(v, todos, ticked, done.size > 0) : h("div", { class: "fold-in", key: "sk" }, h("div", { class: "space-b" }, h("i", { class: "sk" }), h("i", { class: "sk short" }), h("i", { class: "sk block" }), h("i", { class: "sk" }), h("i", { class: "sk short" })))),
   );
+}
+
+function spaceBody(v, todos, ticked, didSome) {
+  const link = (path, text, more = "ghost") => h("a", { class: `btn ${more}`, href: appUrl(path), target: "_blank", rel: "noopener" }, text);
+  const facts = spaceFacts(v);
+  const tick = (t) => () => (ticked.add(t.id), render(), loadSpace("todo", t.id));
+  const row = (t) =>
+    h(
+      "label",
+      { class: "todo", key: `todo${t.id}`, exit: "fold" },
+      h("input", { type: "checkbox", checked: ticked.has(t.id), disabled: !v.canEdit || ticked.has(t.id), onchange: tick(t) }),
+      h("span", {}, h("span", { class: "strike", text: t.title }), t.who ? h("small", { text: t.who }) : null),
+    );
+  const body = h(
+    "div",
+    { class: "space-b" },
+    v.space ? (v.summary ? h("p", { text: v.summary }) : null) : h("p", { text: "No Space yet. Make one to keep this client's notes, to-dos and meetings together for your team." }),
+    todos.length ? h("div", { class: "todos" }, todos.map(row)) : didSome ? h("div", { class: "done", key: "all", enter: true }, icon(ICONS.tick), "All to-dos done") : null,
+    facts.length ? h("dl", { class: "facts" }, facts.flatMap((f) => [h("dt", { text: f.label }), h("dd", { text: f.text })])) : null,
+  );
+  const foot = v.space
+    ? h(
+        "div",
+        { class: "space-f" },
+        v.shared
+          ? h("span", { class: "done", key: "shared", enter: true }, icon(ICONS.tick), "On the Space")
+          : v.canEdit
+            ? btn("share", "Add to Space", () => loadSpace("share"), { cls: "primary", done: "Added", title: "Adds the subject and summary, never the email" })
+            : null,
+        link(`/spaces/${v.space.id}`, "Open Space"),
+      )
+    : v.canEdit
+      ? h("div", { class: "space-f" }, link("/spaces", "Make a Space", "primary"))
+      : null;
+  return h("div", { class: "fold-in", key: "space", enter: true }, body, foot);
 }
 
 /**
@@ -698,67 +861,70 @@ async function loadApprovals() {
 
 async function decide(ap, action) {
   const r = await api(`/api/approvals/${ap.id}`, { method: "POST", body: { workspaceId: S.ws.id, action } });
-  if (!r.ok) return say(r.error, "bad");
+  if (!r.ok) {
+    say(r.error, "bad");
+    return false;
+  }
   say(action === "deny" ? "Denied. Nothing was changed." : r.data.status === "failed" ? "Approved, but it didn't work. Open it in Morning Telos to see why." : "Approved and done.", r.data.status === "failed" ? "bad" : "ok");
-  await ask({ type: "badge" });
-  await loadApprovals();
+  void ask({ type: "badge" });
+  // Let the tick show on the button, then the card folds away.
+  void wait(700).then(loadApprovals);
+  return r.data.status !== "failed";
 }
 
 function approvalsView() {
   const list = h("div", {});
-  if (!S.approvals.length) list.append(h("div", { class: "empty" }, h("h2", { text: "All caught up" }), h("p", { text: "Nothing is waiting for your OK." })));
+  if (!S.approvals.length) list.append(h("div", { class: "clear", enter: true }, h("span", { class: "big" }, icon(ICONS.tick)), h("h2", { text: "All caught up" }), h("p", { text: "Nothing is waiting for your OK." })));
   for (const ap of S.approvals) {
     const a = byKey(ap.agent);
     list.append(
       h(
         "div",
-        { class: "card" },
-        h("div", { class: "row" }, face(a.key), h("div", { class: "grow" }, h("b", { text: ap.title }), h("div", { class: "meta", text: `From ${a.god}` }))),
+        { class: "card", key: `ap${ap.id}`, exit: "fold" },
+        h("div", { class: "msg" }, face(a.key), h("div", { class: "grow" }, h("b", { text: ap.title }), h("div", { class: "meta", text: `From ${a.god}` }))),
         ap.why ? h("p", { class: "why", text: ap.why }) : null,
         h(
           "div",
-          { class: "row mt" },
-          h("button", { type: "button", class: "btn sm primary", onclick: (e) => ((e.target.disabled = true), decide(ap, "approve")) }, "Approve"),
-          h("button", { type: "button", class: "btn sm", onclick: (e) => ((e.target.disabled = true), decide(ap, "deny")) }, "Deny"),
-          h("a", { class: "btn sm", href: appUrl(`/approvals/${ap.id}`), target: "_blank", rel: "noopener" }, "Open in Morning Telos"),
+          { class: "row mt", inert: S.work.has(`ap:${ap.id}`) || S.work.has(`no:${ap.id}`) },
+          btn(`ap:${ap.id}`, "Approve", () => decide(ap, "approve"), { cls: "primary", done: "Approved" }),
+          btn(`no:${ap.id}`, "Deny", () => decide(ap, "deny"), { done: "Denied" }),
+          h("a", { class: "btn ghost", href: appUrl(`/approvals/${ap.id}`), target: "_blank", rel: "noopener" }, "Details"),
         ),
       ),
     );
   }
-  return h("div", { class: "scroll" }, S.line.text ? h("p", { class: `line ${S.line.tone}`, role: "status", text: S.line.text }) : null, list);
+  return h("div", { class: "scroll", key: "approvals-tab" }, list);
 }
 
 // ─────────────── settings ───────────────
 
 function settingsView() {
+  const line = (left, right) => h("div", { class: "ln" }, h("span", { class: "grow" }, left), right ?? null);
   const wsPick =
     (S.me?.workspaces ?? []).length > 1
       ? h(
           "select",
-          { class: "sel", "aria-label": "Workspace", onchange: (e) => pickWorkspace(e.target.value) },
+          { class: "sel", id: "ws", "aria-label": "Workspace", onchange: (e) => pickWorkspace(e.target.value) },
           S.me.workspaces.map((w) => h("option", { value: w.id, selected: w.id === S.ws?.id, text: w.name })),
         )
-      : h("p", { text: S.ws?.name ?? "" });
+      : line(S.ws?.name ?? "");
+  const group = (title, ...kids) => h("section", {}, h("h3", { text: title }), kids);
   return h(
     "div",
-    { class: "scroll" },
-    h("div", { class: "card" }, h("p", { class: "sh", text: "Account" }), h("p", { text: S.me?.email ?? "" }), h("p", { class: "hint", text: `Your role: ${S.ws?.role ?? ""}` })),
-    h("div", { class: "card" }, h("p", { class: "sh", text: "Workspace" }), wsPick),
+    { class: "scroll", key: "settings-tab" },
     h(
       "div",
-      { class: "card" },
-      h("p", { class: "sh", text: "Shortcut" }),
-      h("p", { text: "Alt+Shift+J opens Morning Telos." }),
-      h("button", { type: "button", class: "btn sm mt", onclick: () => chrome.tabs.create({ url: "chrome://extensions/shortcuts" }) }, "Change shortcut"),
+      { class: "set" },
+      group("Account", line(S.me?.email ?? "", h("span", { text: S.ws?.role ? S.ws.role[0].toUpperCase() + S.ws.role.slice(1) : "" }))),
+      group("Workspace", wsPick),
+      group("Shortcut", h("div", { class: "ln" }, h("span", { class: "grow" }, h("kbd", { text: "Alt+Shift+J" })), h("button", { type: "button", class: "btn", onclick: () => chrome.tabs.create({ url: "chrome://extensions/shortcuts" }) }, "Change"))),
+      group(
+        "Privacy",
+        h("p", { class: "hint", text: "The extension reads a page only when you click, never in the background. It never reads pages with a password box, bank pages or Chrome's own pages. It never clicks, submits or sends anything." }),
+        h("a", { class: "btn", href: PRIVACY_URL, target: "_blank", rel: "noopener" }, "Read the privacy note"),
+      ),
+      h("div", { class: "row" }, h("button", { type: "button", class: "btn", onclick: signOut }, "Sign out"), h("span", { class: "hint", text: `Version ${chrome.runtime.getManifest().version}` })),
     ),
-    h(
-      "div",
-      { class: "card" },
-      h("p", { class: "sh", text: "Privacy" }),
-      h("p", { class: "hint", text: "The extension reads a page only when you click, never in the background. It never reads pages with a password box, bank pages or Chrome's own pages. It never clicks, submits or sends anything." }),
-      h("a", { class: "btn sm mt", href: PRIVACY_URL, target: "_blank", rel: "noopener" }, "Read the privacy note"),
-    ),
-    h("div", { class: "row mt" }, h("button", { type: "button", class: "btn", onclick: signOut }, "Sign out"), h("span", { class: "hint", text: `Version ${chrome.runtime.getManifest().version}` })),
   );
 }
 
@@ -779,6 +945,7 @@ async function signOut() {
 
 function switchTab(id) {
   S.tab = id;
+  S.menu = false;
   S.line = { text: "", tone: "" };
   render();
   if (id === "approvals") void loadApprovals();
@@ -820,6 +987,11 @@ chrome.storage.onChanged.addListener((changes, area) => {
   if (area === "local" && changes.auth && Boolean(changes.auth.newValue) !== Boolean(changes.auth.oldValue)) booting = boot();
   if (area === "session" && changes.pending?.newValue) void handlePending();
 });
+// The + menu closes on a click anywhere else, or Escape.
+const closeMenu = (e) => S.menu && (e.key ? e.key === "Escape" : !e.target.closest("#menu, #more")) && ((S.menu = false), render());
+document.addEventListener("click", closeMenu);
+document.addEventListener("keydown", closeMenu);
 setInterval(() => void watchGmail(), 2000);
+void document.fonts.ready.then(render);
 render();
 booting = boot();

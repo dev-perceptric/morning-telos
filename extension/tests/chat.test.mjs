@@ -1,8 +1,8 @@
 // The chat stream, replies, @ tagging and the quick action messages.
 import assert from "node:assert/strict";
 import test from "node:test";
-import { chatBody, inlineParts, plainReply, readLines } from "../src/chat.js";
-import { domainOf, draftMessage, QUICK, quickMessage } from "../src/quick.js";
+import { chatBody, inlineParts, plainReply, readLines, splitBlanks } from "../src/chat.js";
+import { domainOf, draftMessage, quickMessage, REWRITE, shownText } from "../src/quick.js";
 import { AGENTS, insertMention, mentionMatches, mentionQuery, parseMentions } from "../src/team.js";
 
 test("readLines splits whole NDJSON lines and keeps the rest", () => {
@@ -48,7 +48,22 @@ test("quick actions tag the right teammate and name the page's domain", () => {
   assert.match(quickMessage("lead", page), /^@Midas .*CRM.*wait.*OK.*which app to connect/s);
   assert.match(quickMessage("summary", page), /^@Alexander /);
   assert.throws(() => quickMessage("other", page));
-  assert.deepEqual(QUICK.map((q) => parseMentions(quickMessage(q.id, page))[0]), ["seo", "sales", "chief"]);
+  assert.deepEqual(["check", "lead", "summary"].map((id) => parseMentions(quickMessage(id, page))[0]), ["seo", "sales", "chief"]);
   assert.match(draftMessage("Irene"), /^@Irene Draft a reply/);
-  for (const q of QUICK) assert.doesNotMatch(quickMessage(q.id, page), /[–—]/);
+  for (const id of ["check", "lead", "summary"]) assert.doesNotMatch(quickMessage(id, page), /[–—]/);
+});
+
+test("the chat shows a button's first sentence and what the person added, never the long instructions", () => {
+  const page = { url: "https://www.anasbakery.com/menu" };
+  assert.equal(shownText(draftMessage("Irene")), "@Irene Draft a reply to this email.");
+  assert.equal(shownText(`${draftMessage("Midas")}\n\nKeep it short. Thanks`), "@Midas Draft a reply to this email.\n\nKeep it short. Thanks");
+  assert.equal(shownText(quickMessage("lead", page)), "@Midas Save this as a lead.");
+  assert.equal(shownText(quickMessage("check", page)), "@Theseus Check this site: anasbakery.com.");
+  assert.equal(shownText(REWRITE), "Rewrite the selected text.");
+  for (const own of ["Hi. How are you?", "@Irene Is this right? Thanks. Ana", "One line"]) assert.equal(shownText(own), own);
+});
+
+test("splitBlanks marks what the person still has to fill in", () => {
+  assert.deepEqual(splitBlanks("It's [price] now."), [{ text: "It's ", blank: false }, { text: "[price]", blank: true }, { text: " now.", blank: false }]);
+  assert.deepEqual(splitBlanks("No blanks [] here"), [{ text: "No blanks [] here", blank: false }]);
 });

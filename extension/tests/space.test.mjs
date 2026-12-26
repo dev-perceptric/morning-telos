@@ -11,13 +11,14 @@ test("emailUrl: opening a reply box is still the same email, another email isn't
   assert.equal(emailUrl(undefined), "");
 });
 
-test("spaceFacts: the last meeting and the lead, when there are any", () => {
-  assert.deepEqual(spaceFacts({ meeting: { at: "2026-12-24T12:00:00Z", text: "They want 40." }, lead: { name: "Bo", next: "Send the quote" } }), [
-    { label: "Last meeting, Dec 24", text: "They want 40." },
-    { label: "Lead", text: "Bo: Send the quote" },
+test("spaceFacts: the last meeting, the next step and the notes, when there are any", () => {
+  assert.deepEqual(spaceFacts({ meeting: { at: "2026-12-24T12:00:00Z", text: "They want 40." }, lead: { name: "Bo", next: "Send the quote" }, space: { about: "Pays on Fridays." } }), [
+    { label: "Met Dec 24", text: "They want 40." },
+    { label: "Next step", text: "Send the quote" },
+    { label: "Notes", text: "Pays on Fridays." },
   ]);
   assert.deepEqual(spaceFacts({ meeting: null, lead: { name: "Bo", next: "" } }), [{ label: "Lead", text: "Bo" }]);
-  assert.deepEqual(spaceFacts({ meeting: null, lead: null }), []);
+  assert.deepEqual(spaceFacts({ meeting: null, lead: null, space: null }), []);
 });
 
 test("the timer never reads who an email is with: only the Show Space click does", () => {
