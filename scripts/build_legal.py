@@ -8,7 +8,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 BASE = "https://morningtelos.com"
-UPDATED = "November 17, 2026"
+UPDATED = {"terms": "November 17, 2026", "privacy": "December 28, 2026"}
 
 HOME = (SITE / "index.html").read_text()
 HEAD = HOME[:HOME.index("<main")]
@@ -57,7 +57,7 @@ PRIVACY = """
 <ul><li>To run your AI team and the services we operate for your business.</li><li>To send account emails, like email verification, password resets and billing notices.</li><li>To keep the app secure and fix problems.</li></ul>
 <p>We don't sell your data, we don't use it for ads, and we don't use it to train AI models.</p>
 <h2>Who helps us run the service</h2>
-<ul><li><b>Anthropic</b> (Claude): the AI models your team uses.</li><li><b>Stripe:</b> payments.</li><li><b>Hostinger:</b> our servers.</li><li><b>Resend:</b> account emails.</li><li><b>Cloudflare:</b> encrypted backups.</li><li><b>Arrowsterr and Capybaroar:</b> SEO, AI visibility and social media tools we run for your business.</li><li><b>Google Fonts:</b> fonts on our pages.</li></ul>
+<ul><li><b>Anthropic</b> (Claude): the AI models your team uses.</li><li><b>Stripe:</b> payments.</li><li><b>OVHcloud:</b> our servers.</li><li><b>Amazon Web Services and Resend:</b> account and team emails.</li><li><b>Cloudflare:</b> encrypted backups.</li><li><b>Arrowsterr and Capybaroar:</b> SEO, AI visibility and social media tools we run for your business.</li><li><b>Google Fonts:</b> fonts on our pages.</li></ul>
 <h2>How we protect it</h2>
 <ul><li>Passwords are hashed. Service keys are encrypted.</li><li>Each business's data is kept separate, and your AI team can only reach your own brand in the services we run.</li><li>Backups are encrypted and kept for 30 days.</li></ul>
 <h2>How long we keep it</h2>
@@ -75,7 +75,7 @@ def page(slug, title, desc, h1, body):
     head = re.sub(r"<title>.*?</title>", f"<title>{html.escape(title)}</title>", HEAD, count=1)
     head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(desc)}">', head, count=1)
     head = head.replace("</head>", f'<link rel="canonical" href="{BASE}/{slug}/">\n{STYLE}\n</head>', 1)
-    main = f'<main id="top" class="legal-page"><div class="wrap"><span class="eyebrow">Legal</span><h1>{h1}</h1><p class="upd">Last updated {UPDATED}</p>{body}</div></main>'
+    main = f'<main id="top" class="legal-page"><div class="wrap"><span class="eyebrow">Legal</span><h1>{h1}</h1><p class="upd">Last updated {UPDATED[slug]}</p>{body}</div></main>'
     out = SITE / slug / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(head + main + FOOT[len("</main>"):])
