@@ -1,7 +1,7 @@
 // Supabase's Send Email hook, copied from Arrowsterr's src/app/api/auth/email-hook. Supabase calls the route for
-// every account email, and Morning Telos designs it and sends it through Resend. This file holds the logic: check
+// every account email, and Morning Telos designs it and sends it (./email.ts). This file holds the logic: check
 // the signature, pick the email for each email_action_type, send. The route wires in the server's settings.
-import { sendBuilt, type ResendDeps } from "./email.ts";
+import { canSend, sendBuilt, type MailDeps } from "./email.ts";
 import type { Email } from "./emailKit.ts";
 import { authEmail, securityNoticeEmail, type AuthData, type AuthKind } from "./emails.ts";
 import { verifyWebhook } from "./standardWebhooks.ts";
@@ -89,8 +89,7 @@ export function emailsFor(p: HookPayload, u: HookUrls): Outgoing[] {
 export type HookDeps = HookUrls & {
   /** SEND_EMAIL_HOOK_SECRET. */
   secret: string | undefined;
-  /** Null when RESEND_API_KEY isn't set. */
-  resend: ResendDeps | null;
+  mail: MailDeps;
   now?: number;
 };
 
@@ -105,7 +104,7 @@ function isPayload(p: unknown): p is HookPayload {
 
 export async function handleEmailHook(req: { headers: Headers; body: string }, d: HookDeps): Promise<HookResult> {
   if (!verifyWebhook(req.headers, req.body, d.secret, d.now)) return fail("Bad or missing signature.");
-  if (!d.resend || !d.supabaseUrl) return fail("Email is not set up on the server.", 500);
+  if (!canSend(d.mail) || !d.supabaseUrl) return fail("Email is not set up on the server.", 500);
   let p: unknown;
   try {
     p = JSON.parse(req.body);
@@ -115,7 +114,7 @@ export async function handleEmailHook(req: { headers: Headers; body: string }, d
   if (!isPayload(p)) return fail("Bad body.", 400);
   const id = req.headers.get("webhook-id");
   try {
-    for (const m of emailsFor(p, d)) await sendBuilt([m.to], m.mail, d.resend, { idempotencyKey: `auth-${id}-${m.to}` });
+    for (const m of emailsFor(p, d)) await sendBuilt([m.to], m.mail, d.mail, { group: "account", idempotencyKey: `auth-${id}-${m.to}` });
   } catch (e) {
     return fail(`Couldn't send the email: ${e instanceof Error ? e.message : String(e)}`, 500);
   }

@@ -1,12 +1,13 @@
 import { cancelPlans, type BillingIds } from "@/lib/billing";
 import { closeWorkspace } from "@/lib/closeoutDb";
-import { adminClient, resendSettings, roleGate } from "@/lib/serverAuth";
+import { adminClient, roleGate } from "@/lib/serverAuth";
+import { mailSettings } from "@/lib/email";
 import { sendMail } from "@/lib/workspaceMail";
 import { deleteWorkspace } from "@/lib/workspaceRoutes";
 import { logError, routeError } from "@/lib/routeError";
 
 // Delete a whole workspace (owner only). The person types the business name to confirm. Members, invites
-// and everything else with this workspace_id go with it (on delete cascade). Sends a goodbye email when Resend is set.
+// and everything else with this workspace_id go with it (on delete cascade). Sends a goodbye email when email is set up.
 // Before anything is deleted, every Stripe subscription still billing the workspace is canceled (src/lib/billing.ts).
 // First its brand keys in Arrowsterr and Capybaroar are revoked and each brand's removal is queued for 30 days later
 // (src/lib/closeout.ts). A partner that is down never stops the delete: its revoke is queued and tried again.
@@ -14,7 +15,7 @@ export async function POST(request: Request) {
   const body = (await request.json().catch(() => ({}))) as Record<string, unknown>;
   const ws = body.workspaceId;
   const { gate, client } = roleGate(request, ws);
-  const mail = resendSettings();
+  const mail = mailSettings(process.env);
   try {
     const out = await deleteWorkspace(body, {
       gate,

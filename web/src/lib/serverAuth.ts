@@ -1,7 +1,6 @@
 import "server-only";
 import { createClient, type SupabaseClient, type User } from "@supabase/supabase-js";
 import { userCache } from "./userCache.ts";
-import { DEFAULT_FROM } from "./workspaceMail.ts";
 
 // Who is calling and what they may do, for API routes. Copied from Arrowsterr's serverAuth.ts.
 
@@ -92,9 +91,4 @@ export function appOrigin(request: Request): string {
   const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? url.host;
   const proto = request.headers.get("x-forwarded-proto") ?? url.protocol.replace(":", "");
   return `${proto}://${host}`;
-}
-
-/** Resend settings from the server's environment. An empty key means email is off. */
-export function resendSettings() {
-  return { key: process.env.RESEND_API_KEY?.trim() ?? "", from: process.env.EMAIL_FROM?.trim() || DEFAULT_FROM, fetch };
 }

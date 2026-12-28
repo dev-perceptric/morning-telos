@@ -51,7 +51,7 @@ function setup(o: { list?: StoredWorkspace[]; spent?: number; digestOn?: boolean
   let now = Date.parse("2026-11-22T15:00:00Z");
   const deps: LifecycleDeps = {
     store,
-    resend: { key: "re_test", from: "Morning Telos <meet@morningtelos.com>", fetch: fakeFetch },
+    mail: { key: "re_test", from: "Morning Telos <meet@morningtelos.com>", fetch: fakeFetch },
     appUrl: "https://chat.example.test",
     now: () => now,
     unsubscribeUrl: (ws, user) => (o.link === undefined ? `https://chat.example.test/api/email/unsubscribe?t=${ws}.${user}` : o.link),
@@ -60,10 +60,10 @@ function setup(o: { list?: StoredWorkspace[]; spent?: number; digestOn?: boolean
   return { deps, claims, unclaimed, statsAsked, sent, logs, at: (iso: string) => (now = Date.parse(iso)), fail: (s: number) => (status = s) };
 }
 
-test("nothing is sent and nothing is claimed while Resend isn't set up", async () => {
+test("nothing is sent and nothing is claimed while email isn't set up", async () => {
   const s = setup();
-  const run = await sendLifecycleEmails({ ...s.deps, resend: { ...s.deps.resend, key: "" } });
-  assert.equal(run.off, "RESEND_API_KEY is not set.");
+  const run = await sendLifecycleEmails({ ...s.deps, mail: { ...s.deps.mail, key: "" } });
+  assert.equal(run.off, "CLARITIA_API_KEY and RESEND_API_KEY are not set.");
   assert.equal(s.sent.length, 0);
   assert.equal(s.claims.size, 0);
 });

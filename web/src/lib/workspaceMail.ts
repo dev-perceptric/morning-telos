@@ -1,5 +1,6 @@
-// The invite and goodbye emails, and sending through Resend. Plain on purpose: the auth emails work (P1.4)
-// gives every email the Morning Telos look later. Sending is copied from Arrowsterr's src/lib/email.ts.
+// The invite and goodbye emails. Plain on purpose: the auth emails work (P1.4) gives every email the Morning Telos
+// look later.
+import { sendBuilt, type MailDeps } from "./email.ts";
 import { roleLabel, type Role } from "./workspace.ts";
 
 export type Mail = { subject: string; html: string; text: string };
@@ -37,20 +38,5 @@ export function goodbyeMail(p: { workspace: string }): Mail {
   return { subject: `${p.workspace} was deleted`, html: page(lines), text: `${lines.join("\n\n")}\n` };
 }
 
-export type ResendSettings = { key: string; from: string; fetch: typeof fetch };
-
-/** Send one email through Resend. Returns false when Resend isn't set up, and throws when Resend says no. */
-export async function sendMail(r: ResendSettings, to: string, mail: Mail): Promise<boolean> {
-  if (!r.key || !to) return false;
-  const res = await r.fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: { Authorization: `Bearer ${r.key}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: r.from, to: [to], subject: mail.subject, html: mail.html, text: mail.text }),
-    signal: AbortSignal.timeout(15_000),
-  });
-  if (!res.ok) throw new Error(`Resend returned ${res.status}`);
-  return true;
-}
-
-// Same sender as account emails (src/lib/email.ts) and the current app.
-export const DEFAULT_FROM = "Morning Telos <meet@morningtelos.com>";
+/** Send one email. Returns false when email isn't set up, and throws when it can't be sent. */
+export const sendMail = (d: MailDeps, to: string, mail: Mail): Promise<boolean> => sendBuilt(to ? [to] : [], mail, d, { group: "workspace" });
