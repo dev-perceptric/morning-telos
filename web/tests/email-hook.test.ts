@@ -30,7 +30,7 @@ function fakeResend(status = 200) {
     calls.push({ url: String(url), headers: Object.fromEntries(new Headers(init?.headers).entries()), body: JSON.parse(String(init?.body)) });
     return new Response(status === 200 ? '{"id":"e_1"}' : '{"message":"nope"}', { status });
   }) as typeof globalThis.fetch;
-  const deps: HookDeps = { ...urls, secret: SECRET, now: NOW, resend: { key: "re_test", from: DEFAULT_FROM, fetch } };
+  const deps: HookDeps = { ...urls, secret: SECRET, now: NOW, mail: { key: "re_test", from: DEFAULT_FROM, fetch } };
   return { calls, deps };
 }
 
@@ -152,7 +152,7 @@ test("fails with 500 when Resend isn't set up or says no, and 400 for a bad body
   const bad = await handleEmailHook(request(payload("recovery")), deps);
   assert.equal(bad.status, 500);
   assert.match(String((bad.body.error as { message: string }).message), /Resend returned 422/);
-  assert.equal((await handleEmailHook(request(payload("recovery")), { ...deps, resend: null })).status, 500);
+  assert.equal((await handleEmailHook(request(payload("recovery")), { ...deps, mail: { ...deps.mail, key: "" } })).status, 500);
   assert.equal((await handleEmailHook(request("{not json"), deps)).status, 400);
   assert.equal((await handleEmailHook(request({ user: {}, email_data: {} }), deps)).status, 400);
 });

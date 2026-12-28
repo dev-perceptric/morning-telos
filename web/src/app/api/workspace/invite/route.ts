@@ -1,15 +1,16 @@
-import { appOrigin, resendSettings, roleGate } from "@/lib/serverAuth";
+import { appOrigin, roleGate } from "@/lib/serverAuth";
+import { mailSettings } from "@/lib/email";
 import { sendMail } from "@/lib/workspaceMail";
 import { createInvite, type Invite } from "@/lib/workspaceRoutes";
 import { routeError } from "@/lib/routeError";
 
-// Invite someone to a workspace by email (admins and the owner). Emails the link through Resend when
-// RESEND_API_KEY is set. Either way the answer has the link, so the screen can show it to copy.
+// Invite someone to a workspace by email (admins and the owner). Emails the link when email
+// is set up. Either way the answer has the link, so the screen can show it to copy.
 export async function POST(request: Request) {
   const body = (await request.json().catch(() => ({}))) as Record<string, unknown>;
   const ws = body.workspaceId;
   const { gate, client } = roleGate(request, ws);
-  const mail = resendSettings();
+  const mail = mailSettings(process.env);
   try {
     const out = await createInvite(body, {
       gate,

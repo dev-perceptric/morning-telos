@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { DEFAULT_FROM, type ResendDeps } from "./email.ts";
+import { mailSettings } from "./email.ts";
 import { appUrl } from "./emailKit.ts";
 import type { Handler } from "./jobs.ts";
 import { sendLifecycleEmails, type LifecycleStore, type StoredWorkspace } from "./lifecycleSend.ts";
@@ -9,7 +9,7 @@ import { isAgentKey, type AgentKey } from "./team.ts";
 import type { Usage } from "./teamEmails.ts";
 import { unsubscribeToken, unsubscribeUrl } from "./unsubscribe.ts";
 
-// lifecycleSend.ts wired to Supabase (the full-access client) and Resend from the server's settings. Used by the
+// lifecycleSend.ts wired to Supabase (the full-access client) and email from the server's settings. Used by the
 // worker's hourly lifecycle_emails job (supabase/018_email_log.sql).
 
 const PAGE = 1000;
@@ -145,9 +145,8 @@ function linkMaker(base: string, log: (m: string) => void) {
 /** The hourly lifecycle_emails job. */
 export function lifecycleEmailsHandler(db: SupabaseClient, o: { fetcher?: typeof fetch; log: (m: string) => void }): Handler {
   return async () => {
-    const resend: ResendDeps = { key: process.env.RESEND_API_KEY?.trim() ?? "", from: process.env.EMAIL_FROM?.trim() || DEFAULT_FROM, fetch: o.fetcher ?? fetch };
     const base = appUrl();
-    const run = await sendLifecycleEmails({ store: lifecycleStore(db), resend, appUrl: base, now: () => Date.now(), unsubscribeUrl: linkMaker(base, o.log), log: o.log });
+    const run = await sendLifecycleEmails({ store: lifecycleStore(db), mail: mailSettings(process.env, o.fetcher), appUrl: base, now: () => Date.now(), unsubscribeUrl: linkMaker(base, o.log), log: o.log });
     if (run.sent || run.failed) console.log(`Lifecycle emails: ${run.sent} sent, ${run.skipped} skipped, ${run.failed} failed.`);
     return { status: "done" };
   };

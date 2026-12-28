@@ -2,10 +2,10 @@
 // the owner once. Copied from Arrowsterr's sendNudges and once(). The database sits behind LifecycleStore
 // (src/lib/lifecycleDb.ts wires it to Supabase), so tests pass a fake store and a fake fetch.
 //
-// Once only: the email_log row goes in first (the claim). A second run finds the row and skips. If Resend says no,
-// the row is taken out again so the next run tries again, with the same idempotency key so Resend never sends twice.
+// Once only: the email_log row goes in first (the claim). A second run finds the row and skips. If it can't be sent,
+// the row is taken out again so the next run tries again, with the same idempotency key so it never goes twice.
 
-import { sendBuilt, type ResendDeps } from "./email.ts";
+import { canSend, sendBuilt, type MailDeps } from "./email.ts";
 import type { Email } from "./emailKit.ts";
 import { aiAllowanceEmail, trialDay12Email, trialDay7Email, trialEndedEmail, trialLastDayEmail, weeklyDigestEmail, type OwnerMail, type TeamStats } from "./emails.ts";
 import { digestWeek, dueEmails, isOptional, needsSpend, needsUsage, zoneOf, type DueEmail, type LifecycleWorkspace } from "./lifecycle.ts";
@@ -39,7 +39,7 @@ export type LifecycleStore = {
 
 export type LifecycleDeps = {
   store: LifecycleStore;
-  resend: ResendDeps;
+  mail: MailDeps;
   appUrl: string;
   now: () => number;
   /** The unsubscribe link for this person, or null when links can't be made (no SEALING_KEYS). */
@@ -101,7 +101,7 @@ async function build(ws: StoredWorkspace, due: DueEmail, owner: Owner, d: Lifecy
 /** One run. Each workspace and each email has its own try, so one bad row never stops the rest. */
 export async function sendLifecycleEmails(d: LifecycleDeps): Promise<LifecycleRun> {
   const run: LifecycleRun = { sent: 0, skipped: 0, failed: 0 };
-  if (!d.resend.key) return { ...run, off: "RESEND_API_KEY is not set." };
+  if (!canSend(d.mail)) return { ...run, off: "CLARITIA_API_KEY and RESEND_API_KEY are not set." };
   const list = await d.store.workspaces();
   for (const ws of list) {
     const now = d.now();
@@ -145,8 +145,8 @@ export async function sendLifecycleEmails(d: LifecycleDeps): Promise<LifecycleRu
             run.skipped++;
             continue;
           }
-          const ok = await sendBuilt([owner.email], made.mail, d.resend, { idempotencyKey: `lifecycle/${item.kind}/${ws.id}/${owner.userId}/${item.periodKey}`, headers: made.headers });
-          if (!ok) throw new Error("Resend is not set up.");
+          const ok = await sendBuilt([owner.email], made.mail, d.mail, { group: "lifecycle", idempotencyKey: `lifecycle/${item.kind}/${ws.id}/${owner.userId}/${item.periodKey}`, headers: made.headers });
+          if (!ok) throw new Error("Email is not set up.");
           run.sent++;
         } catch (e) {
           run.failed++;

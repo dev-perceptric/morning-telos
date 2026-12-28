@@ -19,6 +19,8 @@ set -euo pipefail
 # the server reads stdin itself and hands that whole line on as GIVEN_MOLTSETS_KEY. A newer copy (below) gets the keys
 # through GIVEN_KEYS, or reads stdin itself when the older copy on the server doesn't know to read it.
 GIVEN_NAMES="MOLTSETS_API_KEY TELNYX_API_KEY TELNYX_FROM TELNYX_MESSAGING_PROFILE_ID TELNYX_PUBLIC_KEY TELEGRAM_BOT_TOKEN TELEGRAM_BOT_USERNAME TELEGRAM_WEBHOOK_SECRET DEEPGRAM_API_KEY COMPOSIO_AUTH_CONFIG_GOOGLEMEET STRIPE_SECRET_KEY SLACK_CLIENT_ID SLACK_CLIENT_SECRET SLACK_SIGNING_SECRET"
+# Keys made on this server (web/scripts/emails.sh) and read from .env. GitHub never sends them.
+SERVER_NAMES="CLARITIA_API_KEY CLARITIA_WEBHOOK_SECRET"
 if [ -z "${GIVEN_KEYS:-}" ] && [ -n "${GIVEN_MOLTSETS_KEY:-}" ]; then
   GIVEN_KEYS="MOLTSETS_API_KEY=$GIVEN_MOLTSETS_KEY"
 fi
@@ -69,7 +71,7 @@ if [ -z "$SERVICE" ]; then
   exit 1
 fi
 # The compose file on the server may be older than this repo's and miss the keys GitHub sends, and the deploy user
-# can't edit it. So a small file of its own (KEYS_OVERRIDE) goes on top, passing each of GIVEN_NAMES to the app from
+# can't edit it. So a small file of its own (KEYS_OVERRIDE) goes on top, passing each of GIVEN_NAMES and SERVER_NAMES to the app from
 # this script's environment, like web-compose.yml does. It holds names only, never a value.
 write_keys_override() {
   local name
@@ -77,7 +79,7 @@ write_keys_override() {
     echo "services:"
     echo "  $SERVICE:"
     echo "    environment:"
-    for name in $GIVEN_NAMES; do printf '      %s: ${%s:-}\n' "$name" "$name"; done
+    for name in $GIVEN_NAMES $SERVER_NAMES; do printf '      %s: ${%s:-}\n' "$name" "$name"; done
   } > "$1"
 }
 KEYS_OVERRIDE=${KEYS_OVERRIDE:-$HOME/.morningtelos/keys-override.yml}
