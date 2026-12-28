@@ -14,6 +14,7 @@ import { readLines } from "@/lib/chat";
 import { IDLE, LIVE_WORDS, started as startLive, step, type Live } from "@/lib/liveReply";
 import { answerTheme, BRAND_COLUMNS, DEFAULT_THEME, type AnswerTheme, type BrandRow } from "@/lib/brand";
 import { hideNames, storedCards, type Card } from "@/lib/cards";
+import { GREETING_TITLE, isGreeting } from "@/lib/chatTitle";
 import { CHECKIN_LABEL } from "@/lib/goals";
 import { parseMarkdown, partialMarkdown, type Block, type Inline, type List, type Table } from "@/lib/markdown";
 import { MODEL_CHOICES, type ModelChoice } from "@/lib/models";
@@ -985,14 +986,18 @@ export function ThreadPage({
   });
   // A new chat gets a short name from the server once the first reply is sent (src/lib/chatTitleServer.ts). The page
   // looks for it a few times, then shows it here and in the sidebar.
+  // One that opened with only a hello is named after a later reply, so the page keeps looking until it has a name.
+  const unnamed = useRef<string | null>(null);
   const watchTitle = useCallback(
     (id: string) => {
+      unnamed.current = id;
       const check = async (attempt: number): Promise<void> => {
         await new Promise((done) => setTimeout(done, TITLE_CHECKS_MS[attempt]));
         if (thread.current !== id) return;
         const r = await sb.from("threads").select("title, title_smart_at").eq("id", id).eq("workspace_id", ws.id).maybeSingle();
         const row = r.data as { title: string; title_smart_at: string | null } | null;
         if (row?.title_smart_at) {
+          unnamed.current = null;
           setTitle(row.title);
           announceThreads({ id, title: row.title });
           return;
@@ -1081,7 +1086,7 @@ export function ThreadPage({
         setDraft("");
         setItems((xs) => [...xs, { kind: "user", text, files }]);
       }
-      if (!thread.current) setTitle(routine ? `Routine: ${routine.title}` : wordsFor(text, files).replace(/\s+/g, " ").trim());
+      if (!thread.current) setTitle(routine ? `Routine: ${routine.title}` : isGreeting(text) ? GREETING_TITLE : wordsFor(text, files).replace(/\s+/g, " ").trim());
       // The first feedback comes at once: who answers, when the screen can tell, or "Finding the right teammate".
       show(startLive(routine ? null : quickRoute(text, asHistory(itemsRef.current), workingAgents(), agent)), true);
       // Approval cards wait for the reply that prepared them, so they show under it, as they do after a reload.
@@ -1153,7 +1158,7 @@ export function ThreadPage({
       })();
       running.current = work;
       await work;
-      if (fresh && thread.current) void watchTitle(thread.current);
+      if (thread.current && (fresh || unnamed.current === thread.current)) void watchTitle(thread.current);
     },
     [sb, ws.id, onThread, model, show, watchTitle],
   );
