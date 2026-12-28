@@ -12,7 +12,9 @@ import { costOf, tokensOf } from "./meter.ts";
 /** The naming call gets this long. */
 export const TITLE_TIMEOUT_MS = 8000;
 /** Messages read from the start of the chat to find the first exchange. */
-const FIRST_ROWS = 8;
+const FIRST_ROWS = 20;
+/** A busy or dropped call is tried again this many times. A chat that still has no name is tried again after its next reply. */
+const TITLE_RETRIES = 2;
 
 /** Names still being made, so tests can wait for them. */
 const running = new Set<Promise<void>>();
@@ -34,7 +36,7 @@ export async function nameThread(d: Deps): Promise<string | null> {
     if (rows.error) return null;
     const first = firstExchange((rows.data ?? []) as TitleMessage[]);
     if (!first) return null;
-    const reply = await d.client.messages.create(titleRequest(first), { timeout: TITLE_TIMEOUT_MS, maxRetries: 0 });
+    const reply = await d.client.messages.create(titleRequest(first), { timeout: TITLE_TIMEOUT_MS, maxRetries: TITLE_RETRIES });
     const t2 = tokensOf(reply.usage);
     await meterCall(d.db, {
       workspace_id: d.workspaceId,

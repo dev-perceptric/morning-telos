@@ -3,13 +3,15 @@
 // server does this after the reply has been sent, so it never slows the reply (src/lib/chatTitleServer.ts).
 //
 // A chat keeps the name a person gave it (threads.title_set_by_user, set by supabase/054_chat_threads.sql), and a
-// routine's chat keeps "Routine: <title>". A chat is named once (threads.title_smart_at).
+// routine's chat keeps "Routine: <title>". A chat is named once (threads.title_smart_at). A chat that
+// opens with only a hello is "New chat" until the person says what they need, and is named then.
 //
 // Pure, so tests check the request and the cleanup without calling Claude.
 
 import type Anthropic from "@anthropic-ai/sdk";
 import { hideNames } from "./cards.ts";
 import { MODELS } from "./models.ts";
+import { AGENTS, ORDER } from "./team.ts";
 
 /** The model that names chats. About $0.0001 a name (tests/chatTitle.test.ts checks the math). */
 export const TITLE_MODEL = MODELS.haiku;
@@ -132,9 +134,20 @@ export type TitleMessage = { role: string; content: string | null; meta?: Record
 /** Replies the team wrote about itself (errors, limits, paused) don't say what the chat is about. */
 const NOTE_FLAGS = ["error", "blocked", "limit", "soon", "paused"];
 
-/** The first message from the person and the first real reply to it. Null until both are there. */
+/** What a chat is called while the person has only said hello. */
+export const GREETING_TITLE = "New chat";
+// Only a hello, with or without a teammate's name: matches "hey", "Hi there!" and "good morning @Leo", not
+// "hey, find me leads". https://regex101.com/?flavor=javascript&flags=i&regex=%5E(%3F%3Ahey%2B%7Chi%2B%7Chello%7Cyo%7Csup%7Ctest%7Cgood%20(%3F%3Amorning%7Cafternoon%7Cevening))(%3F%3A%20there%7C%20team%7C%20%40%3F(%3F%3Aalexander%7Cleo))%3F%24&testString=hey%0Ahey%20find%20me%20leads
+const GREETING = new RegExp(`^(?:hey+|hi+|hello+|yo|sup|test|good (?:morning|afternoon|evening))(?: (?:there|team|all|everyone|${ORDER.map((k) => AGENTS[k].god).join("|")}))?$`, "i");
+// Everything but letters and numbers, folded to one space: matches "! @" in "hi! @Leo".
+// https://regex101.com/?flavor=javascript&flags=gu&regex=%5B%5E%5Cp%7BL%7D%5Cp%7BN%7D%5D%2B&testString=hi!%20%40Leo
+const NOT_WORDS = /[^\p{L}\p{N}]+/gu;
+/** True when a message is only a hello, which doesn't say what the chat is about. */
+export const isGreeting = (text: string) => GREETING.test(String(text ?? "").replace(NOT_WORDS, " ").trim());
+
+/** The person's first message that is more than a hello, and the first real reply to it. Null until both are there. */
 export function firstExchange(rows: TitleMessage[]): { message: string; reply: string } | null {
-  const first = rows.findIndex((m) => m.role === "user" && String(m.content ?? "").trim());
+  const first = rows.findIndex((m) => m.role === "user" && String(m.content ?? "").trim() && !isGreeting(String(m.content)));
   if (first < 0) return null;
   const reply = rows.slice(first + 1).find((m) => m.role === "agent" && String(m.content ?? "").trim() && !NOTE_FLAGS.some((f) => m.meta?.[f]));
   return reply ? { message: String(rows[first].content), reply: String(reply.content) } : null;

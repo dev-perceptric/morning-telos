@@ -7,6 +7,7 @@ import { CHAT_MESSAGES, ndjsonLine, rateLimiter, readChat } from "@/lib/chat";
 import { preflight, refuseOtherExtension, withCors } from "@/lib/cors";
 import { pageForStore, readPage, readScreenshot } from "@/lib/pageContext";
 import { brainTools, teamContext } from "@/lib/brainServer";
+import { GREETING_TITLE, isGreeting } from "@/lib/chatTitle";
 import { nameThreadLater } from "@/lib/chatTitleServer";
 import { teamClient, titleClient } from "@/lib/claude";
 import { loadRoutine, startRoutineThread } from "@/lib/routinesServer";
@@ -114,7 +115,7 @@ async function chat(request: Request) {
       }
       if (!threadId) {
         threadId = randomUUID();
-        const { error } = await db.from("threads").insert({ id: threadId, workspace_id: ws, title: threadTitle(wordsFor(text, files)), created_by: who.userId });
+        const { error } = await db.from("threads").insert({ id: threadId, workspace_id: ws, title: isGreeting(text) ? GREETING_TITLE : threadTitle(wordsFor(text, files)), created_by: who.userId });
         if (error) throw new Error(error.message);
       }
       const { error } = await db.from("messages").insert({ thread_id: threadId, workspace_id: ws, role: "user", agent: null, content: text, meta: { user: who.email ?? who.userId, ...(page.value ? { page: pageForStore(page.value) } : {}), ...(files.length ? { files } : {}) } });

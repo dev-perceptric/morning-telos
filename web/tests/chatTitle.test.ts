@@ -2,7 +2,7 @@
 // Nothing reaches Anthropic.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { cleanTitle, firstExchange, needsTitle, parseTitle, ROUTINE_PREFIX, TITLE_MAX_CHARS, TITLE_MAX_WORDS, TITLE_MODEL, TITLE_SYSTEM, titleRequest } from "../src/lib/chatTitle.ts";
+import { cleanTitle, firstExchange, isGreeting, needsTitle, parseTitle, ROUTINE_PREFIX, TITLE_MAX_CHARS, TITLE_MAX_WORDS, TITLE_MODEL, TITLE_SYSTEM, titleRequest } from "../src/lib/chatTitle.ts";
 import { costOf } from "../src/lib/meter.ts";
 import { routineThreadTitle } from "../src/lib/routines.ts";
 
@@ -75,5 +75,13 @@ test("the first exchange: the person's first message and the first real reply, s
     ]),
     { message: "can you find me leads?", reply: "Here are leads." },
   );
-  assert.equal(firstExchange([{ role: "user", content: "hi" }, { role: "agent", content: "Oops", meta: { error: true } }]), null);
+  assert.equal(firstExchange([{ role: "user", content: "find leads" }, { role: "agent", content: "Oops", meta: { error: true } }]), null);
+});
+
+test("a hello isn't what the chat is about: the name waits for the first real message", () => {
+  for (const t of ["hey", "Hi there!", "hello", "good morning", "hey @Leo", "Hey, Alexander"]) assert.equal(isGreeting(t), true, t);
+  for (const t of ["hey, find me leads", "hire a bookkeeper", "test my form", "", "Leo"]) assert.equal(isGreeting(t), false, t);
+  const hello = [{ role: "user", content: "hey" }, { role: "agent", content: "Hey! What do you need?" }];
+  assert.equal(firstExchange(hello), null);
+  assert.deepEqual(firstExchange([...hello, { role: "user", content: "find me leads" }, { role: "agent", content: "Here are 10." }]), { message: "find me leads", reply: "Here are 10." });
 });

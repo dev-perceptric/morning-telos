@@ -197,3 +197,18 @@ test("usage: a database error says to try again", async () => {
   assert.equal(res.status, 500);
   assert.match((await res.json()).error, /Try again/);
 });
+
+test("a chat that opens with only a hello is New chat, then is named after the first real message", async () => {
+  const start = await post({ text: "hey" });
+  await start.text();
+  await titlesSettled();
+  const made = db.tables.threads.find((t) => t.id !== THREAD && t.id !== OTHER_THREAD)!;
+  assert.equal(made.title, "New chat");
+  // The column's default in supabase/054_chat_threads.sql, which the fake database doesn't fill in.
+  made.title_set_by_user = false;
+  assert.equal(asked.length, 0, "a hello costs nothing to name");
+  const next = await post({ text: "can you find me leads tho?", threadId: made.id });
+  await next.text();
+  await titlesSettled();
+  assert.equal(made.title, "Find new sales leads");
+});
