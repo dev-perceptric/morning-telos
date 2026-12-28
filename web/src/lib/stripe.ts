@@ -55,6 +55,8 @@ export type Subscription = {
   status: string;
   metadata: Record<string, string>;
   current_period_start?: number;
+  /** When its free days end, or ended. */
+  trial_end?: number | null;
   items: { data: { id: string; price: Price; current_period_start?: number }[] };
 };
 export type StripeEvent = { id: string; type: string; data: { object: Record<string, unknown> } };

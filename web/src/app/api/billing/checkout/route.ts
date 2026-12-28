@@ -1,11 +1,11 @@
 import { customerFor, syncSubscription } from "@/lib/billing";
-import { isPaidPlan, lookupKey } from "@/lib/plans";
+import { firstChargeAt, isPaidPlan, lookupKey } from "@/lib/plans";
 import { adminClient, requireRole } from "@/lib/serverAuth";
 import { getSubscription, originOf, priceFor, PAYMENTS_OFF, stripe, stripeReady, type Subscription } from "@/lib/stripe";
 import { routeError } from "@/lib/routeError";
 
 // Pick or change a plan. Owner only. Copied from Arrowsterr's checkout route.
-// With no subscription yet, this opens Stripe Checkout. With one, it switches the plan at once and charges or credits the difference.
+// With no subscription yet, this opens Stripe Checkout, and days left in the trial stay free (a first plan only). With one, it switches the plan at once and charges or credits the difference.
 export async function POST(request: Request) {
   const body = await request.json().catch(() => ({}));
   const auth = await requireRole(request, body.workspaceId, "owner");
@@ -16,7 +16,7 @@ export async function POST(request: Request) {
   const plan = body.plan;
   if (!isPaidPlan(plan)) return Response.json({ error: "Pick Starter or Pro." }, { status: 400 });
 
-  const { data: ws, error } = await db.from("workspaces").select("id, name, stripe_customer_id, stripe_subscription_id").eq("id", body.workspaceId).maybeSingle();
+  const { data: ws, error } = await db.from("workspaces").select("id, name, plan, status, trial_ends_at, stripe_customer_id, stripe_subscription_id").eq("id", body.workspaceId).maybeSingle();
   if (error) return routeError(error, "billing-checkout", "We couldn't open checkout. Try again.");
   if (!ws) return Response.json({ error: "Workspace not found." }, { status: 404 });
 
@@ -44,6 +44,7 @@ export async function POST(request: Request) {
     }
 
     const customer = await customerFor(db, ws, auth.user.email);
+    const firstCharge = firstChargeAt(ws);
     const session = await stripe<{ url: string }>("POST", "checkout/sessions", {
       mode: "subscription",
       customer,
@@ -52,7 +53,7 @@ export async function POST(request: Request) {
       allow_promotion_codes: true,
       billing_address_collection: "auto",
       customer_update: { address: "auto", name: "auto" },
-      subscription_data: { metadata: { workspace_id: ws.id } },
+      subscription_data: { metadata: { workspace_id: ws.id }, ...(firstCharge ? { trial_end: Math.floor(firstCharge.getTime() / 1000) } : {}) },
       metadata: { workspace_id: ws.id },
       success_url: `${origin}/billing?checkout=done`,
       cancel_url: `${origin}/billing`,

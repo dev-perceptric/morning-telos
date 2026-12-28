@@ -1,4 +1,5 @@
 import { topupBalance } from "@/lib/aiUsageDb";
+import { removalOf } from "@/lib/closeout";
 import { creditsResetAt, spendWindowStart } from "@/lib/meter";
 import { canBuyCredits, creditsOf, effectivePlan } from "@/lib/plans";
 import { adminClient, requireRole } from "@/lib/serverAuth";
@@ -32,5 +33,13 @@ export async function POST(request: Request) {
     resetsAt: creditsResetAt(ws),
     canBuy: canBuyCredits(plan.plan),
   };
-  return Response.json({ plan: plan.plan, daysLeft: plan.daysLeft, status: plan.status, used, allowance, percent, since, credits, hasBilling: Boolean(ws.stripe_customer_id) });
+  // With no plan, what will be deleted and when. The page works without it.
+  const removal =
+    plan.plan === "expired"
+      ? await removalOf(db, body.workspaceId).then(
+          (r) => r.removal,
+          (e) => (console.error("What's left to delete wasn't read:", e instanceof Error ? e.message : e), null),
+        )
+      : null;
+  return Response.json({ plan: plan.plan, daysLeft: plan.daysLeft, status: plan.status, used, allowance, percent, since, credits, hasBilling: Boolean(ws.stripe_customer_id), removal });
 }

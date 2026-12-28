@@ -7,12 +7,13 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { track } from "@/lib/analytics";
-import { CREDIT_PACKS, creditsLine, effectivePlan, formatCredits, monthlyCredits, PACK_IDS, PAID_PLANS, PLANS, type CreditPack, type CreditsView, type PaidPlan } from "@/lib/plans";
+import { CREDIT_PACKS, creditsLine, effectivePlan, firstChargeAt, formatCredits, monthlyCredits, PACK_IDS, PAID_PLANS, PLANS, type CreditPack, type CreditsView, type PaidPlan, type PlanState } from "@/lib/plans";
+import { KEPT_LINE, removalLine, type Removal } from "@/lib/removal";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
 import { ErrorText, Notice, PageHead, Section } from "./ui";
 
-type Usage = { plan: string; daysLeft: number; used: number; allowance: number | null; percent: number; credits?: CreditsView; hasBilling: boolean };
+type Usage = { plan: string; daysLeft: number; used: number; allowance: number | null; percent: number; credits?: CreditsView; hasBilling: boolean; removal?: Removal | null };
 
 const BLURB: Record<PaidPlan, string> = {
   starter: `Your full AI team with ${formatCredits(monthlyCredits("starter"))} AI credits a month.`,
@@ -48,6 +49,18 @@ export function BuyCredits({ sb, ws, small = false }: { sb: SupabaseClient; ws: 
       {error ? <ErrorText>{error}</ErrorText> : null}
     </div>
   );
+}
+
+/** "January 14, 2027" */
+const longDate = (d: Date) => d.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+/** A plan picked during the trial, before its first payment. */
+const pickedInTrial = (p: PlanState) => p.paid && p.plan !== "internal" && p.status === "trialing";
+
+/** By the plan buttons: the day of the first payment, while there are free days left. Nothing otherwise. */
+export function FirstCharge({ ws }: { ws: Workspace }) {
+  const plan = effectivePlan(ws);
+  const at = plan.plan === "internal" ? null : pickedInTrial(plan) ? new Date(ws.trial_ends_at) : firstChargeAt(ws);
+  return at ? <p className="mb-2 text-[13px] text-ink-3">You won&apos;t be charged until {longDate(at)}.</p> : null;
 }
 
 /** `embedded`: drawn inside Settings, which shows the title, so only the Manage billing button stays. */
@@ -105,7 +118,7 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
   };
 
   const name = plan.plan === "trial" ? "Free trial" : plan.plan === "internal" ? "Morning Telos team" : plan.plan === "expired" ? "No plan" : PLANS[plan.plan].name;
-  const badge = plan.plan === "trial" ? `${plan.daysLeft} day${plan.daysLeft === 1 ? "" : "s"} left` : plan.plan === "expired" ? "Ended" : (plan.status ?? "active").replace(/_/g, " ");
+  const badge = pickedInTrial(plan) ? `Free until ${longDate(new Date(ws.trial_ends_at))}` : plan.plan === "trial" ? `${plan.daysLeft} day${plan.daysLeft === 1 ? "" : "s"} left` : plan.plan === "expired" ? "Ended" : (plan.status ?? "active").replace(/_/g, " ");
 
   return (
     <>
@@ -145,6 +158,11 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
                   : usageError
                     ? "We couldn't read your AI use right now. Try again later."
                     : "Checking your AI use..."}</p>
+            {plan.plan === "expired" && usage?.removal ? (
+              <p className="mt-2 text-[13px] text-ink-3">
+                {removalLine(usage.removal)} {KEPT_LINE} Pick a plan before then to keep it all.
+              </p>
+            ) : null}
           </>
         )}
       </div>
@@ -161,6 +179,7 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
         </div>
       ) : null}
       <Section title="Plans">
+        {owner ? <FirstCharge ws={ws} /> : null}
         <div className="plans">
           {PAID_PLANS.map((p) => {
             const current = plan.plan === p;

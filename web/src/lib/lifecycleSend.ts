@@ -11,6 +11,7 @@ import { aiAllowanceEmail, trialDay12Email, trialDay7Email, trialEndedEmail, tri
 import { digestWeek, dueEmails, isOptional, needsSpend, needsUsage, zoneOf, type DueEmail, type LifecycleWorkspace } from "./lifecycle.ts";
 import { spendWindowStart } from "./meter.ts";
 import { effectivePlan, TRIAL_DAYS } from "./plans.ts";
+import type { Removal } from "./removal.ts";
 import { approvalsWaitingEmail, firstChatEmail, paymentFailedEmail, tipEmail, topicById, welcomeEmail, winbackEmail, type Usage, type WinbackDay } from "./teamEmails.ts";
 import { unsubscribeHeaders } from "./unsubscribe.ts";
 
@@ -25,6 +26,8 @@ export type LifecycleStore = {
   spend: (workspaceId: string, since: string) => Promise<number>;
   /** Who owns the workspace (one person), with an email address. */
   owners: (workspaceId: string) => Promise<Owner[]>;
+  /** What a closed workspace has waiting to be deleted, and whether it's closed yet (removalOf in closeout.ts). */
+  removal: (workspaceId: string) => Promise<{ closed: boolean; removal: Removal | null }>;
   /** False when the person turned off the weekly digest and tips for this workspace. */
   digestOn: (workspaceId: string, userId: string) => Promise<boolean>;
   /** What the workspace has done so far, and the emails it got lately, for the team emails. */
@@ -49,7 +52,7 @@ export type LifecycleDeps = {
 
 export type LifecycleRun = { sent: number; skipped: number; failed: number; off?: string };
 
-/** The email itself, from what's due and the facts it needs. Null when it can't be made (no unsubscribe link). */
+/** The email itself, from what's due and the facts it needs. Null when it can't be made now (no unsubscribe link, or the trial isn't closed yet). */
 async function build(ws: StoredWorkspace, due: DueEmail, owner: Owner, d: LifecycleDeps, now: number, spentUsd: number | null, usage: Usage | null): Promise<{ mail: Email; headers?: Record<string, string> } | null> {
   const o: OwnerMail = { email: owner.email, workspace: ws.name, appUrl: d.appUrl, timezone: zoneOf(ws.timezone) };
   const ends = new Date(ws.trial_ends_at ?? now);
@@ -62,7 +65,13 @@ async function build(ws: StoredWorkspace, due: DueEmail, owner: Owner, d: Lifecy
     const topic = due.topic ? topicById(due.topic) : undefined;
     return topic ? optional((url) => tipEmail(o, topic, due.kind, url)) : null;
   }
-  if (due.kind.startsWith("winback_")) return optional((url) => winbackEmail(o, Number(due.kind.slice(8)) as WinbackDay, url));
+  if (due.kind === "trial_ended" || due.kind.startsWith("winback_")) {
+    // These say when things are deleted. The daily job sets that date, so before it has run the email waits an hour.
+    const { closed, removal } = await d.store.removal(ws.id);
+    if (!closed) return null;
+    if (due.kind === "trial_ended") return { mail: trialEndedEmail(o, removal) };
+    return optional((url) => winbackEmail(o, Number(due.kind.slice(8)) as WinbackDay, url, removal));
+  }
   switch (due.kind) {
     case "welcome":
       return { mail: welcomeEmail(o) };
@@ -80,8 +89,6 @@ async function build(ws: StoredWorkspace, due: DueEmail, owner: Owner, d: Lifecy
       return { mail: trialDay12Email(o, ends) };
     case "trial_last_day":
       return { mail: trialLastDayEmail(o, ends, new Date(now)) };
-    case "trial_ended":
-      return { mail: trialEndedEmail(o) };
     case "ai_80": {
       const plan = effectivePlan(ws, now);
       const spent = spentUsd ?? 0;

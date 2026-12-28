@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { removalOf } from "./closeout.ts";
 import { mailSettings } from "./email.ts";
 import { appUrl } from "./emailKit.ts";
 import type { Handler } from "./jobs.ts";
@@ -58,6 +59,7 @@ export function lifecycleStore(db: SupabaseClient): LifecycleStore {
       if (error) throw fail("the owner", error.message);
       return ((data ?? []) as { user_id: string; email: string | null }[]).filter((m) => m.email).map((m) => ({ userId: m.user_id, email: m.email! }));
     },
+    removal: (ws) => removalOf(db, ws),
     digestOn: async (ws, user) => {
       const { data, error } = await db.from("email_prefs").select("digest").eq("workspace_id", ws).eq("user_id", user).maybeSingle();
       if (error) throw fail("email settings", error.message);

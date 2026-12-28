@@ -9,6 +9,7 @@
 // message typed in the box (src/lib/emailLinks.ts). It's never sent until the person sends it.
 
 import { renderEmail, type Block, type Email, type Face, type Link } from "./emailKit.ts";
+import { KEPT_LINE, removalLine, type Removal } from "./removal.ts";
 import { AGENTS, type AgentKey } from "./team.ts";
 
 /** What one email needs about its owner. The same shape as OwnerMail in emails.ts. */
@@ -469,8 +470,9 @@ export function approvalsWaitingEmail(o: TeamMail, w: { agent: AgentKey; count: 
 export const WINBACK_DAYS = [4, 7, 14, 30] as const;
 export type WinbackDay = (typeof WINBACK_DAYS)[number];
 
-/** Some days after a trial ended with no plan. The last one says it's the last. */
-export function winbackEmail(o: TeamMail, day: WinbackDay, unsubscribeUrl: string): Email {
+/** Some days after a trial ended with no plan. The last one says it's the last. `removal` is what will be deleted and when, if anything. */
+export function winbackEmail(o: TeamMail, day: WinbackDay, unsubscribeUrl: string, removal: Removal | null = null): Email {
+  const deleted = removal ? [removalLine(removal, o.timezone)] : [];
   const c = `winback_${day}`;
   const plan: Link = { label: "Pick a plan", url: appLink(o, "/billing", c) };
   const ws = clip(o.workspace, 50);
@@ -483,7 +485,9 @@ export function winbackEmail(o: TeamMail, day: WinbackDay, unsubscribeUrl: strin
       body: [
         "Hi, it's Irene. It's been a few quiet days without you.",
         "I keep thinking about your inbox, and all those emails landing back on your plate.",
-        "Everything you set up is saved. Pick a plan, and I'll get right back to it.",
+        KEPT_LINE,
+        ...deleted,
+        "Pick a plan, connect your inbox again, and I'll get right back to it.",
       ],
       paused: true,
     },
@@ -495,18 +499,22 @@ export function winbackEmail(o: TeamMail, day: WinbackDay, unsubscribeUrl: strin
       body: [
         "Hey, it's Leo. A week's gone by. Have you posted?",
         "No judgment at all. It's hard to keep up alone, and that's what I'm here for.",
-        "Your brand and plans are saved, so I can start again the day you're back.",
+        ...deleted,
+        removal ? "Pick a plan before then, and your posts will be here when you're back." : "Pick a plan, and I can start again the day you're back.",
+        KEPT_LINE,
       ],
       paused: true,
     },
     14: {
       agent: "chief",
-      subject: "Your setup is saved, whenever you're ready",
-      preview: "We kept everything right where you left it.",
-      title: "We kept everything for you",
+      subject: "What we're keeping for you",
+      preview: removal ? "And one date to know about." : "Your chats, knowledge and settings are saved.",
+      title: "Your workspace is still here",
       body: [
-        `Hi, it's Alexander. I wanted to let you know we kept everything for ${ws}.`,
-        "Your chats, knowledge and settings are right where you left them.",
+        `Hi, it's Alexander, with a quick update on ${ws}.`,
+        KEPT_LINE,
+        ...deleted,
+        ...(removal ? ["If you'd like to keep that too, pick a plan before then."] : []),
         "If the timing wasn't right, that's completely fine. We'll be here when it is.",
       ],
       paused: true,
@@ -519,7 +527,8 @@ export function winbackEmail(o: TeamMail, day: WinbackDay, unsubscribeUrl: strin
       body: [
         "Hi, it's Alexander, with one last note.",
         "Thank you for giving the team a try. This is the last email we'll send about your trial.",
-        "Your workspace stays saved. If you ever want a hand, pick a plan and we'll be right there.",
+        ...deleted,
+        `${KEPT_LINE} If you ever want a hand, pick a plan and we'll be right there.`,
         "We hope business is going well.",
       ],
       paused: false,

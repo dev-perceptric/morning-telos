@@ -146,6 +146,21 @@ export function effectivePlan(ws: PlanFields, now = Date.now()): PlanState {
   return { plan: "expired", trial: false, daysLeft: 0, paid: false, status, aiAllowance: 0 };
 }
 
+/** Whether the workspace ever picked a plan. One whose first payment never went through doesn't count. */
+export const hadPlan = (ws: PlanFields): boolean => isPaidPlan(ws.plan) && !ws.status?.startsWith("incomplete");
+
+/** Stripe Checkout needs a trial to end at least 48 hours out. The extra hour covers the time to open it. */
+const MIN_FREE_MS = 49 * 3_600_000;
+
+/**
+ * When a plan picked now is first charged: when the trial ends, or in 49 hours when less than that is left. Null means
+ * right away: the trial is over, or the workspace had a plan before.
+ */
+export function firstChargeAt(ws: PlanFields, now = Date.now()): Date | null {
+  const ends = ws.trial_ends_at ? Date.parse(ws.trial_ends_at) : NaN;
+  return !hadPlan(ws) && ends > now ? new Date(Math.max(ends, now + MIN_FREE_MS)) : null;
+}
+
 /** Most new-lead searches a day on this plan. None once the plan has ended. */
 export const leadSearchLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].leadSearches);
 /** Most meetings with AI notes a month on this plan. None once the plan has ended. */

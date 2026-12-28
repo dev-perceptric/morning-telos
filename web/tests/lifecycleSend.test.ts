@@ -13,7 +13,7 @@ type Sent = { url: string; headers: Record<string, string>; body: Record<string,
 
 const USAGE: Usage = { chats: 2, agents: [], apps: 0, knowledge: 0, routines: 0, approvalsDone: 0, waiting: null, texting: false, social: false, sent: [] };
 
-function setup(o: { list?: StoredWorkspace[]; spent?: number; digestOn?: boolean; status?: number; link?: string | null; failSpendFor?: string; usage?: Partial<Usage> } = {}) {
+function setup(o: { list?: StoredWorkspace[]; spent?: number; digestOn?: boolean; status?: number; link?: string | null; failSpendFor?: string; removal?: Awaited<ReturnType<LifecycleStore["removal"]>>; usage?: Partial<Usage> } = {}) {
   const claims = new Set<string>();
   const unclaimed: LogRow[] = [];
   const statsAsked: [string, string, string][] = [];
@@ -28,6 +28,7 @@ function setup(o: { list?: StoredWorkspace[]; spent?: number; digestOn?: boolean
       return o.spent ?? 0;
     },
     owners: async () => [OWNER],
+    removal: async () => o.removal ?? { closed: true, removal: null },
     digestOn: async () => o.digestOn ?? true,
     usage: async () => ({ ...USAGE, ...o.usage }),
     stats: async (ws, from, to) => {
@@ -187,4 +188,28 @@ test("day 7 leaves out the teammates the owner already used", async () => {
   await sendLifecycleEmails(s.deps);
   assert.doesNotMatch(String(s.sent[0].body.text), /- Irene can answer/);
   assert.match(String(s.sent[0].body.text), /- Cleo can book meetings/);
+});
+
+test("the ended email waits until the trial is closed, so it can say when things are deleted", async () => {
+  const o: Parameters<typeof setup>[0] = { removal: { closed: false, removal: null } };
+  const s = setup(o);
+  s.at("2026-12-01T15:00:00Z");
+  assert.deepEqual(await sendLifecycleEmails(s.deps), { sent: 0, skipped: 1, failed: 0 });
+  assert.equal(s.claims.size, 0, "not claimed, so the next run sends it");
+  o!.removal = { closed: true, removal: { at: "2026-12-31T00:05:00.000Z", products: ["capybaroar"] } };
+  assert.equal((await sendLifecycleEmails(s.deps)).sent, 1);
+  // 6:05 PM the day before in Chicago, the workspace's time zone.
+  assert.match(String(s.sent[0].body.text), /On Wednesday, December 30, we'll delete your social media posts and channels\./);
+  assert.equal((await sendLifecycleEmails(s.deps)).sent, 0, "once");
+});
+
+test("someone who picked a plan gets no trial emails, even after canceling it", async () => {
+  for (const status of ["trialing", "canceled"]) {
+    for (const at of ["2026-11-28T15:00:00Z", "2026-11-30T15:00:00Z", "2026-12-01T15:00:00Z", "2026-12-07T15:00:00Z"]) {
+      const s = setup({ list: [{ ...trial, plan: "starter", status }] });
+      s.at(at);
+      await sendLifecycleEmails(s.deps);
+      assert.deepEqual([...s.claims].filter((c) => /trial_|winback_/.test(c)), [], `${status} at ${at}`);
+    }
+  }
 });

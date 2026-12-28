@@ -99,6 +99,8 @@ export async function syncSubscription(db: SupabaseClient, sub: Subscription): P
       stripe_customer_id: customer,
       stripe_subscription_id: ended ? null : sub.id,
       ...(start && !ended ? { period_start: start } : {}),
+      // Picked in the last two days of the trial, a plan starts a little after it: the day shown is Stripe's.
+      ...(sub.status === "trialing" && sub.trial_end ? { trial_ends_at: iso(sub.trial_end) } : {}),
     })
     .eq("id", ws.id);
   // Throwing makes the webhook answer 500, so Stripe sends the event again.

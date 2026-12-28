@@ -25,6 +25,8 @@ import {
 } from "../src/lib/teamEmails.ts";
 
 const owner = { email: "ana@example.com", workspace: "Ana's <Bakery>", appUrl: "https://chat.example.test", timezone: "America/Chicago" };
+// The longest line there is: a long day name and both products.
+const removal = { at: "2026-12-30T18:00:00.000Z", products: ["arrowsterr" as const, "capybaroar" as const] };
 const unsub = "https://chat.example.test/api/email/unsubscribe?t=abc";
 const T = (iso: string) => Date.parse(iso);
 
@@ -39,6 +41,7 @@ const all: [string, Email][] = [
   ["payment", paymentFailedEmail(owner)],
   ...TOPICS.map((t): [string, Email] => [`tip ${t.id}`, tipEmail(owner, t, `tip_${t.id}`, unsub)]),
   ...WINBACK_DAYS.map((d): [string, Email] => [`winback ${d}`, winbackEmail(owner, d, unsub)]),
+  ...WINBACK_DAYS.map((d): [string, Email] => [`winback ${d} with a date`, winbackEmail(owner, d, unsub, removal)]),
 ];
 
 // The warm voice rules in CLAUDE.md, as far as a test can check them.
@@ -66,6 +69,7 @@ const lifecycle: [string, Email][] = [
   ["day12", trialDay12Email(owner, ends)],
   ["last", trialLastDayEmail(owner, ends, ends)],
   ["ended", trialEndedEmail(owner)],
+  ["ended with a date", trialEndedEmail(owner, removal)],
   ["ai trial", aiAllowanceEmail(owner, { percent: 81, trial: true, top: false })],
   ["ai paid", aiAllowanceEmail(owner, { percent: 81, trial: false, top: false })],
   ["digest", weeklyDigestEmail(owner, { chats: 0, approvals: 0, routines: 0 }, week, unsub)],

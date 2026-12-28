@@ -22,10 +22,14 @@ process.env.CAPYBAROAR_PARTNER_URL = "https://cb.test";
 process.env.CAPYBAROAR_PARTNER_KEY = "cb_partner_test";
 process.env.SEALING_KEYS = `t1:${randomBytes(32).toString("base64")}`;
 
-const { trialOver } = await import("../../src/lib/closeout.ts");
+const { REMOVE_AFTER_DAYS, trialOver } = await import("../../src/lib/closeout.ts");
 type PlanFields = import("../../src/lib/plans.ts").PlanFields;
 const del = await import("../../src/app/api/workspace/delete/route.ts");
 const { PLAN_NOT_CANCELED } = await import("../../src/lib/workspaceRoutes.ts");
+const { lifecycleStore } = await import("../../src/lib/lifecycleDb.ts");
+const { trialEndedEmail } = await import("../../src/lib/emails.ts");
+const { winbackEmail } = await import("../../src/lib/teamEmails.ts");
+const usage = await import("../../src/app/api/billing/usage/route.ts");
 const webhook = await import("../../src/app/api/billing/webhook/route.ts");
 const worker = await import("../../src/app/api/worker/route.ts");
 
@@ -354,6 +358,41 @@ describe("the daily expire_trials job", () => {
       assert.ok(wait >= 30 * DAY && wait < 30 * DAY + 60_000, `run_at is 30 days out (${wait})`);
     }
     assert.deepEqual(jobsOf("revoke_keys"), []);
+  });
+
+  test("the ended emails and Billing say the day the brands are really deleted", async () => {
+    onTrial(-1);
+    db.tables.workspaces[0].timezone = "UTC";
+    db.tables.workspace_members = [{ workspace_id: WS, user_id: "owner1", role: "owner", email: "ana@example.com" }];
+    const store = lifecycleStore(db as never);
+    // Before the daily job has run there's no date yet.
+    assert.deepEqual(await store.removal(WS), { closed: false, removal: null });
+    await tick();
+    const { closed, removal } = await store.removal(WS);
+    assert.equal(closed, true);
+    assert.deepEqual(removal!.products, ["arrowsterr", "capybaroar"]);
+
+    // The day in the text is the day of the closeout constant, counted from the close.
+    const words = (at: number) => new Date(at).toLocaleDateString("en-US", { timeZone: "UTC", weekday: "long", month: "long", day: "numeric" });
+    const closedAt = Date.parse(String(jobsOf("remove_brand")[0].run_at)) - REMOVE_AFTER_DAYS * DAY;
+    assert.ok(Math.abs(Date.now() - closedAt) < 60_000);
+    const day = words(closedAt + REMOVE_AFTER_DAYS * DAY);
+    const o = { email: "ana@example.com", workspace: "Ana's Bakery", appUrl: "https://app.test", timezone: "UTC" };
+    for (const m of [trialEndedEmail(o, removal), winbackEmail(o, 7, "https://app.test/u", removal), winbackEmail(o, 14, "https://app.test/u", removal)]) {
+      assert.ok(m.text.includes(`On ${day}, we'll delete your SEO work and your social media posts and channels.`), m.text);
+      assert.match(m.text, /Your chats, knowledge and settings stay saved\./);
+    }
+    db.rpcs.ai_spend = () => 0;
+    const billing = await (await usage.POST(new Request("https://app.test/api/billing/usage", { method: "POST", headers: { Authorization: "Bearer owner1" }, body: JSON.stringify({ workspaceId: WS }) }))).json();
+    assert.deepEqual(billing.removal, removal);
+
+    // Nothing is deleted before that time, and it is at that time.
+    await tick();
+    assert.equal(brands.size, 2);
+    timePasses();
+    await tick();
+    assert.equal(brands.size, 0);
+    assert.equal((await store.removal(WS)).removal, null, "nothing left to announce");
   });
 
   test("trial over: services with no brand yet (pending, waiting) are marked removed with no partner call", async () => {

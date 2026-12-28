@@ -5,6 +5,7 @@ import { renderEmail, type Block, type Email, type EmailParts } from "./emailKit
 import { PAID_PLANS, PLANS } from "./plans.ts";
 import type { AgentKey } from "./team.ts";
 import { appLink, facesBlock, fromBlock, personBlock, TEAM_ORDER } from "./teamEmails.ts";
+import { KEPT_LINE, removalLine, type Removal } from "./removal.ts";
 
 type Footer = EmailParts["footer"];
 
@@ -263,8 +264,8 @@ export function trialLastDayEmail(o: OwnerMail, ends: Date, now: Date): Email {
   });
 }
 
-/** The morning after a trial ended with no plan. */
-export function trialEndedEmail(o: OwnerMail): Email {
+/** The morning after a trial ended with no plan. `removal` is what will be deleted and when, if anything. */
+export function trialEndedEmail(o: OwnerMail, removal: Removal | null = null): Email {
   return renderEmail({
     subject: "Your AI team is paused",
     preview: "Pick a plan to wake them up.",
@@ -272,8 +273,14 @@ export function trialEndedEmail(o: OwnerMail): Email {
     blocks: [
       facesBlock(o, true),
       { t: "p", text: `Your free trial for ${clip(o.workspace, 50)} has ended, so the team is taking a little nap.` },
-      { t: "p", text: "Your chats and knowledge are safe and sound." },
-      { t: "p", text: "Pick a plan whenever you're ready, and everyone picks up right where they left off." },
+      { t: "p", text: KEPT_LINE },
+      ...(removal
+        ? [
+            { t: "p" as const, text: removalLine(removal, o.timezone) },
+            { t: "p" as const, text: "Pick a plan before then, and we'll keep all of it." },
+          ]
+        : [{ t: "p" as const, text: "Pick a plan whenever you're ready, and the team gets back to work." }]),
+      { t: "p", text: "We've signed out of any apps you connected, like Gmail, so you'd connect those again." },
     ],
     button: { label: "Pick a plan", url: billingUrl(o, "trial_ended") },
     footer: ownerFooter(o),

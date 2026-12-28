@@ -331,6 +331,51 @@ test("checkout: with a live subscription, switches its price instead of making a
   assert.equal(ws().plan, "pro");
 });
 
+const buy = () => checkout.POST(new Request("https://app.test/api/billing/checkout", { method: "POST", headers: { Authorization: "Bearer owner1" }, body: JSON.stringify({ workspaceId: "ws1", plan: "starter" }) }));
+const sessionTrialEnd = () => calls.filter((c) => c.path === "checkout/sessions").at(-1)!.body.get("subscription_data[trial_end]");
+const inHours = (h: number) => new Date(Date.now() + h * 3_600_000).toISOString();
+const unix = (iso: string) => Math.floor(Date.parse(iso) / 1000);
+
+test("checkout: a first plan keeps the trial's free days, and never fewer than Stripe allows", async () => {
+  ws().trial_ends_at = inHours(200);
+  assert.equal((await buy()).status, 200);
+  assert.equal(Number(sessionTrialEnd()), unix(ws().trial_ends_at as string));
+  // The last 2 days: 49 hours from now.
+  ws().trial_ends_at = inHours(1);
+  await buy();
+  const left = Number(sessionTrialEnd()) - Date.now() / 1000;
+  assert.ok(left > 48.9 * 3600 && left <= 49 * 3600, `${left / 3600} hours`);
+  // A first payment that never went through isn't a plan.
+  Object.assign(ws(), { plan: "starter", status: "incomplete_expired", trial_ends_at: inHours(200) });
+  await buy();
+  assert.ok(sessionTrialEnd());
+});
+
+test("checkout: charges at once when the trial is over or the workspace had a plan before", async () => {
+  await buy();
+  assert.equal(sessionTrialEnd(), null);
+  Object.assign(ws(), { plan: "starter", status: "canceled", trial_ends_at: inHours(200) });
+  await buy();
+  assert.equal(sessionTrialEnd(), null, "no second trial");
+});
+
+test("webhook: a plan picked during the trial counts as paid, then follows Stripe", async () => {
+  ws().trial_ends_at = inHours(1);
+  const end = unix(inHours(49));
+  const step = async (n: number, status: string) => {
+    subs.set("sub_1", { ...subOf("sub_1", "starter", { status }), trial_end: end } as Sub);
+    assert.equal((await hook(subEvent(`evt_t${n}`, n ? "invoice.paid" : "customer.subscription.created", n ? { subscription: "sub_1", amount_paid: 0 } : { id: "sub_1" }))).status, 200);
+    return effectivePlan(ws() as never);
+  };
+  const free = await step(0, "trialing");
+  assert.deepEqual([free.plan, free.paid, free.trial, free.aiAllowance], ["starter", true, false, 12]);
+  assert.equal(unix(ws().trial_ends_at as string), end, "the day shown is Stripe's");
+  assert.equal((await step(1, "active")).plan, "starter");
+  assert.equal((await step(2, "past_due")).plan, "starter");
+  await step(3, "canceled");
+  assert.deepEqual([ws().plan, ws().status, ws().stripe_subscription_id], ["starter", "canceled", null]);
+});
+
 test("portal: only the owner, and only after a plan was picked", async () => {
   assert.equal((await post(portal, "admin1", { workspaceId: "ws1" })).status, 403);
   assert.equal((await post(portal, null, { workspaceId: "ws1" })).status, 401);

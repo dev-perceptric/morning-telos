@@ -31,7 +31,7 @@ import { ApprovalCard } from "./Approvals";
 import { AnswerCards, CardsProvider, GoalPin, type CardsEnv } from "./Cards";
 import { Icon, type IconName } from "./icons";
 import { callApi, message, navigate } from "./nav";
-import { BuyCredits } from "./Billing";
+import { BuyCredits, FirstCharge } from "./Billing";
 import type { Workspace } from "./Settings";
 import { Empty, ErrorText, Notice, to } from "./ui";
 import { announceThreads, RenameField, renameThread, ThreadMenu, useThreadsChanged } from "./ThreadMenu";
@@ -1544,6 +1544,7 @@ export function PickPlan({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
   };
   return (
     <div className="mt-2 flex flex-col gap-2">
+      <FirstCharge ws={ws} />
       <div className="flex flex-wrap gap-2">
         {(["starter", "pro"] as const).map((p) => (
           <button key={p} type="button" className="btn sm" disabled={busy} onClick={() => choose(p)}>

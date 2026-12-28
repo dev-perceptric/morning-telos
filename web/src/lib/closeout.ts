@@ -12,10 +12,12 @@
 //   expireTrials:   the daily expire_trials job. Stripe sends nothing when a trial ends with no subscription, so
 //                   this closes those workspaces through the same close (supabase/010_expire_trials.sql).
 
+import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Job, JobResult } from "./jobs.ts";
 import { PRODUCTS, type Partner, type Product } from "./partner.ts";
 import { effectivePlan, type PlanFields } from "./plans.ts";
 import { errorLine, type ServiceStatus } from "./provision.ts";
+import type { Removal } from "./removal.ts";
 
 export const REMOVE_AFTER_DAYS = 30;
 const DAY_MS = 86_400_000;
@@ -106,6 +108,23 @@ export async function closeServices(workspaceId: string, d: CloseDeps): Promise<
     out.push({ product: s.product, revoked: true, removeAt: null });
   }
   return out;
+}
+
+/**
+ * What a closed workspace still has waiting to be deleted, read from the remove_brand jobs closeServices queued, so the
+ * date people see is the date it happens. `closed` is false while the daily job hasn't closed the workspace yet.
+ */
+export async function removalOf(db: SupabaseClient, workspaceId: string, now = Date.now()): Promise<{ closed: boolean; removal: Removal | null }> {
+  const [services, jobs] = await Promise.all([
+    db.from("services").select("status").eq("workspace_id", workspaceId),
+    db.from("jobs").select("run_at, payload").eq("workspace_id", workspaceId).eq("kind", "remove_brand").is("done_at", null).gt("run_at", new Date(now).toISOString()).order("run_at"),
+  ]);
+  const error = services.error ?? jobs.error;
+  if (error) throw new Error(`Could not read what's left to delete: ${error.message}`);
+  const closed = ((services.data ?? []) as { status: ServiceStatus }[]).every((s) => CLOSED.has(s.status));
+  const waiting = (jobs.data ?? []) as { run_at: string; payload: Record<string, unknown> }[];
+  const products = PRODUCTS.filter((p) => waiting.some((j) => j.payload.product === p));
+  return { closed, removal: closed && products.length ? { at: waiting[0].run_at, products } : null };
 }
 
 // ─────────────── reopen ───────────────

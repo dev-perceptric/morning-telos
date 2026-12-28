@@ -24,7 +24,7 @@
 // the owner never gets a pile of email in one day.
 
 import { spendWindowStart, type MeterWorkspace } from "./meter.ts";
-import { effectivePlan, TRIAL_DAYS } from "./plans.ts";
+import { effectivePlan, hadPlan, TRIAL_DAYS } from "./plans.ts";
 import { TOPICS, TRIAL_TOPICS, WINBACK_DAYS, type Usage } from "./teamEmails.ts";
 
 export const LIFECYCLE_KINDS = [
@@ -237,8 +237,10 @@ export function dueEmails(ws: LifecycleWorkspace, o: { now: number; spentUsd: nu
     if (plan.plan === "trial") {
       // A workspace made after day 7 (a second workspace starts with what's left of the person's trial) skips it.
       if (t.day7 <= now && now < t.day12 && !(created > t.day7)) out.push({ kind: "trial_day7", periodKey: key });
-      if (t.day12 <= now && now < t.lastDay) out.push({ kind: "trial_day12", periodKey: key });
-      if (t.lastDay <= now && now < ends) out.push({ kind: "trial_last_day", periodKey: key });
+      // Someone who picked a plan and then canceled it knows: they aren't asked to pick one again.
+      const asked = hadPlan(ws);
+      if (!asked && t.day12 <= now && now < t.lastDay) out.push({ kind: "trial_day12", periodKey: key });
+      if (!asked && t.lastDay <= now && now < ends) out.push({ kind: "trial_last_day", periodKey: key });
     }
     // Only a trial that ended with no plan. A first payment still going through ('incomplete') is left to Stripe.
     if (plan.plan === "expired" && ws.plan === "trial" && ws.status !== "incomplete" && t.ended <= now && now < t.ended + ENDED_GRACE_MS) {
