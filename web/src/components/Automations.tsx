@@ -103,7 +103,7 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
 
   return (
     <>
-      <PageHead title="Automations" sub="Archon links your apps so work happens on its own. Ask him in chat what you want done, and he builds it. Nothing turns on until you say so.">
+      <PageHead title="Automations" sub="Work that starts when something happens in your apps, like a new form or email. Ask Archon what you want done, and he builds it. Nothing turns on until you say so.">
         {onAsk ? (
           <button type="button" className="btn" onClick={() => onAsk("web", AUTOMATION_ASK)}>
             <Icon name="message" small />

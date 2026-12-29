@@ -6,6 +6,8 @@ export type SettingsTab = "general" | "account" | "notifications" | "brand" | "m
 export type Route =
   | { page: "home" }
   | { page: "useCases" }
+  // Every chat. One chat is "thread".
+  | { page: "chats" }
   | { page: "thread"; id: string | null }
   | { page: "team" }
   | { page: "agent"; key: AgentKey }
@@ -95,6 +97,7 @@ export function parseRoute(path: string): Route {
   if (p === "/settings/text") return { page: "settings", tab: "text" };
   if (p === "/settings/billing") return { page: "billing" };
   if (p === "/use-cases") return { page: "useCases" };
+  if (p === "/chats") return { page: "chats" };
   if (p === "/team") return { page: "team" };
   // One teammate's own page, like the current app's #agent/<key>.
   // Their name works too: /team/alexander opens the same page as /team/chief.
@@ -109,7 +112,8 @@ export function parseRoute(path: string): Route {
   if (chat && UUID.test(chat[1])) return { page: "thread", id: chat[1].toLowerCase() };
   if (p === "/knowledge") return { page: "knowledge" };
   if (p === "/knowledge/start") return { page: "knowledgeStart" };
-  if (p === "/routines") return { page: "routines" };
+  // Jobs in the menu (src/lib/menu.ts) opens on Routines.
+  if (p === "/routines" || p === "/jobs") return { page: "routines" };
   if (p === "/automations") return { page: "automations" };
   if (p === "/memory") return { page: "memory" };
   if (p === "/meetings") return { page: "meetings" };
@@ -131,6 +135,7 @@ export function routePath(r: Route): string {
   if (r.page === "invite") return `/invite/${r.token}`;
   if (r.page === "socialReturn") return "/settings/social/return";
   if (r.page === "thread") return r.id ? `/chat/${r.id}` : "/chat";
+  if (r.page === "chats") return "/chats";
   if (r.page === "useCases") return "/use-cases";
   if (r.page === "team") return "/team";
   if (r.page === "agent") return `/team/${r.key}`;

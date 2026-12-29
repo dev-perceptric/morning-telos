@@ -34,3 +34,9 @@
 .rc.rc-edit{padding:0 6px;background:none;box-shadow:none}
 .th-rename.th-rename-h{flex:1;height:38px;font:500 20px/1.2 var(--serif)}
 .th-h .th-more-b{margin-left:auto}
+
+/* The Chats page: search and the filter menu on one line, then the chats. */
+.chats-bar{display:flex;align-items:center;gap:8px;margin-bottom:18px}
+.chats-bar input{flex:1;min-width:0;max-width:420px}
+.chat-row:hover{background:var(--sunk)}
+.chat-row .th-more-b{width:30px;height:30px}
