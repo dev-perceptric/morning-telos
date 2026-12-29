@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="canonical" href="https://morningtelos.com/use-cases/spot-customers-who-may-leave/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this a prediction?", "acceptedAnswer": {"@type": "Answer", "text": "It's closer to a careful read. He points at signs a person could spot with enough time, and shows you where he saw them."}}, {"@type": "Question", "name": "How many customers do I need?", "acceptedAnswer": {"@type": "Answer", "text": "It helps once you can't remember everyone, which for many owners is around 30. Below that, you probably already know."}}, {"@type": "Question", "name": "What should I say to someone on the list?", "acceptedAnswer": {"@type": "Answer", "text": "Ask an open question, like \"what's been frustrating lately?\", and then listen. A discount before you know the problem can make things worse."}}, {"@type": "Question", "name": "We don't use Zendesk. Does it still work?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. Alexander can read your support email in Gmail or Outlook instead. Tell him which address customers write to."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this a prediction?", "acceptedAnswer": {"@type": "Answer", "text": "It's closer to a careful read. He points at signs a person could spot with enough time, and shows you where he saw them."}}, {"@type": "Question", "name": "How many customers do I need?", "acceptedAnswer": {"@type": "Answer", "text": "It helps once you can't remember everyone, which for many owners is around 30. Below that, you probably already know."}}, {"@type": "Question", "name": "What should I say to someone on the list?", "acceptedAnswer": {"@type": "Answer", "text": "Ask an open question, like \"what's been frustrating lately?\", and then listen. A discount before you know the problem can make things worse."}}, {"@type": "Question", "name": "We don't use Zendesk. Does it still work?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pick Gmail or Outlook in the message, and tell Alexander which address customers write to. You'll get more from tickets, because they show what was solved."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://morningtelos.com/"}, {"@type": "ListItem", "position": 2, "name": "Use cases", "item": "https://morningtelos.com/use-cases/"}, {"@type": "ListItem", "position": 3, "name": "Customer success", "item": "https://morningtelos.com/use-cases/customer-success/"}, {"@type": "ListItem", "position": 4, "name": "Spot customers who may leave", "item": "https://morningtelos.com/use-cases/spot-customers-who-may-leave/"}]}</script>
 <style>
   .uc-hero { padding: 48px 0 40px; }
@@ -80,10 +80,21 @@
   .uc-bar span { display: inline-flex; align-items: center; gap: 8px; }
   .uc-rows .app-logo { grid-row: span 2; align-self: center; }
   .uc-draft .uc-from { display: flex; align-items: center; gap: 8px; }
-  .uc-pick { display: inline-flex; align-items: center; gap: 6px; line-height: 1.4; vertical-align: middle; background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 6px 3px 8px; }
-  .uc-pick:hover, .uc-pick:focus-within { border-color: var(--clay); }
-  .uc-pick select { font: inherit; font-weight: 500; color: var(--ink); background: none; border: 0; cursor: pointer; }
-  .uc-pick select:focus { outline: none; }
+  .uc-pick { position: relative; display: inline-block; line-height: 1.4; vertical-align: middle; }
+  .uc-pick > span, .uc-pick button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 500; color: var(--ink); background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 10px 3px 8px; }
+  .uc-pick b { font-weight: 500; }
+  .uc-pick button { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+  .uc-pick button::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 2px; border: solid var(--ink-3); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .15s; }
+  .uc-pick button:hover, .uc-pick button[aria-expanded="true"] { border-color: var(--clay); }
+  .uc-pick button:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-pick button[aria-expanded="true"]::after { transform: translateY(4px) rotate(225deg); }
+  .uc-pick ul { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 50px -20px rgba(46,41,38,.35); transform-origin: top left; animation: uc-pop .14s ease-out; }
+  .uc-pick li { display: flex; align-items: center; gap: 10px; padding: 9px 12px 9px 10px; border-radius: 9px; font-size: 16px; white-space: nowrap; cursor: pointer; }
+  .uc-pick li.at { background: var(--ivory-2); }
+  .uc-pick li[aria-selected="true"] { font-weight: 500; }
+  .uc-pick li[aria-selected="true"]::after { content: ""; width: 5px; height: 10px; margin: -3px 4px 0 auto; border: solid var(--clay); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  @keyframes uc-pop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+  @media (prefers-reduced-motion: reduce) { .uc-pick ul { animation: none; } }
   .uc-world { padding: 88px 0 72px; overflow: hidden; text-align: center; }
   .uc-world h2.big, .uc-all h2.big { margin-bottom: 14px; }
   .uc-world .lead { margin: 0 auto; }
@@ -182,7 +193,7 @@
         <div class="crumb"><a href="/">Home</a> / <a href="/use-cases/">Use cases</a> / <a href="/use-cases/customer-success/">Customer success</a> / Spot customers who may leave</div>
         <h1>Notice the quiet ones <span class="clay">before they cancel.</span></h1>
         <p class="lead">Customers rarely announce that they&#x27;re leaving. They complain a little, then they stop writing. Alexander looks at your tickets and your deals together, which is where the signs show up.</p>
-        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Compare%20tickets%20in%20Zendesk%20with%20customers%20in%20HubSpot%20for%20the%20last%2030%20days.%20Find%20people%20who%20may%20leave%3A%20repeat%20complaints%2C%20sudden%20silence%2C%20questions%20about%20canceling%20or%20exporting%20data%2C%20or%20a%20contract%20that%20ends%20in%2060%20days.%20Rank%20them%20by%20value%2C%20give%20the%20evidence%2C%20and%20say%20what%20you%27d%20do.&amp;from=spot-customers-who-may-leave#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
+        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Compare%20messages%20in%20Zendesk%20with%20customers%20in%20HubSpot%20for%20the%20last%2030%20days.%20Find%20people%20who%20may%20leave%3A%20repeat%20complaints%2C%20sudden%20silence%2C%20questions%20about%20canceling%20or%20exporting%20data%2C%20or%20a%20contract%20that%20ends%20in%2060%20days.%20Rank%20them%20by%20value%2C%20give%20the%20evidence%2C%20and%20say%20what%20you%27d%20do.&amp;from=spot-customers-who-may-leave#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
         <p class="uc-small">Free for 14 days. No card needed.</p>
         <div class="uc-with">Works with <div class="uc-apps"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span><span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy">HubSpot</span></div></div>
         <div class="uc-by"><img src="/img/team/alexander-face.webp" alt="" width="34" height="34" loading="lazy"><span><b>Alexander</b>, your AI chief of staff, does this one</span></div>
@@ -207,8 +218,8 @@
   <section class="uc-sec uc-tint" id="try">
     <div class="wrap uc-try">
       <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Alexander with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
-      <div class="uc-prompt"><div class="uc-words"><span>Compare tickets in </span><span class="uc-pick"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="zendesk">Zendesk</option></select></span><span> with customers in </span><span class="uc-pick"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="hubspot">HubSpot</option><option data-logo="pipedrive">Pipedrive</option><option data-logo="salesforce">Salesforce</option></select></span><span> for the last </span><input value="30 days" aria-label="30 days, change this" size="8"><span>. Find people who may leave: repeat complaints, sudden silence, questions about </span><input value="canceling or exporting data" aria-label="canceling or exporting data, change this" size="28"><span>, or a contract that ends in </span><input value="60 days" aria-label="60 days, change this" size="8"><span>. Rank them by value, give the evidence, and say what you&#x27;d do.</span></div>
-        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Compare%20tickets%20in%20Zendesk%20with%20customers%20in%20HubSpot%20for%20the%20last%2030%20days.%20Find%20people%20who%20may%20leave%3A%20repeat%20complaints%2C%20sudden%20silence%2C%20questions%20about%20canceling%20or%20exporting%20data%2C%20or%20a%20contract%20that%20ends%20in%2060%20days.%20Rank%20them%20by%20value%2C%20give%20the%20evidence%2C%20and%20say%20what%20you%27d%20do.&amp;from=spot-customers-who-may-leave#signup">Ask Alexander this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Compare messages in </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-0-1" aria-label="App: Zendesk"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"><b>Zendesk</b></button><ul role="listbox" id="uc-pick-0-1" aria-label="Pick the app" hidden><li role="option" id="uc-pick-0-1-0" aria-selected="true"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="22" height="22" loading="lazy">Zendesk</li><li role="option" id="uc-pick-0-1-1" aria-selected="false"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="22" height="22" loading="lazy">Gmail</li><li role="option" id="uc-pick-0-1-2" aria-selected="false"><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="22" height="22" loading="lazy">Outlook</li></ul></span><span> with customers in </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-0-3" aria-label="App: HubSpot"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><b>HubSpot</b></button><ul role="listbox" id="uc-pick-0-3" aria-label="Pick the app" hidden><li role="option" id="uc-pick-0-3-0" aria-selected="true"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="22" height="22" loading="lazy">HubSpot</li><li role="option" id="uc-pick-0-3-1" aria-selected="false"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="22" height="22" loading="lazy">Pipedrive</li><li role="option" id="uc-pick-0-3-2" aria-selected="false"><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="22" height="22" loading="lazy">Salesforce</li><li role="option" id="uc-pick-0-3-3" aria-selected="false"><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="22" height="22" loading="lazy">Google Sheets</li></ul></span><span> for the last </span><input value="30 days" aria-label="30 days, change this" size="8"><span>. Find people who may leave: repeat complaints, sudden silence, questions about </span><input value="canceling or exporting data" aria-label="canceling or exporting data, change this" size="28"><span>, or a contract that ends in </span><input value="60 days" aria-label="60 days, change this" size="8"><span>. Rank them by value, give the evidence, and say what you&#x27;d do.</span></div>
+        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Compare%20messages%20in%20Zendesk%20with%20customers%20in%20HubSpot%20for%20the%20last%2030%20days.%20Find%20people%20who%20may%20leave%3A%20repeat%20complaints%2C%20sudden%20silence%2C%20questions%20about%20canceling%20or%20exporting%20data%2C%20or%20a%20contract%20that%20ends%20in%2060%20days.%20Rank%20them%20by%20value%2C%20give%20the%20evidence%2C%20and%20say%20what%20you%27d%20do.&amp;from=spot-customers-who-may-leave#signup">Ask Alexander this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
 
@@ -224,7 +235,7 @@
     <h2 class="big">How it works</h2>
     <ol class="uc-steps"><li><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Reads the tickets</b><p>Alexander looks for repeat problems and a change in tone.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Adds the value</b><p>He checks what each customer pays and when they renew.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="lighthouse" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Finds the warning signs</b><p>Silence counts too, if somebody used to write often.</p></li><li><svg class="fig " data-fig="steps" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Ranks them for you</b><p>Each name comes with the evidence, so you can judge it yourself.</p></li></ol>
     <div class="uc-facts">
-      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span><span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy">HubSpot</span><span><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="20" height="20" loading="lazy">Pipedrive</span><span><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="20" height="20" loading="lazy">Salesforce</span></div><p>Zendesk for tickets and your CRM for contracts. Renewal dates in the CRM make the list much sharper.</p></div>
+      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span><span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy">HubSpot</span><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="20" height="20" loading="lazy">Outlook</span><span><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="20" height="20" loading="lazy">Pipedrive</span><span><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="20" height="20" loading="lazy">Salesforce</span><span><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="20" height="20" loading="lazy">Google Sheets</span></div><p>Zendesk or your support inbox for messages, and your CRM or a Google Sheet for contracts. Renewal dates in the CRM make the list much sharper.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>It runs once when you send the message. To repeat it, save the same words on the Routines page and pick the days and time. Once a week leaves enough time to act before a renewal date.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="gate" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What needs your OK</h3><p>Nothing, because Alexander only reads. If you&#x27;d like a note sent, he hands it to Irene, and it waits for you.</p></div>
     </div>
@@ -238,7 +249,7 @@
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">What to try next</h2>
-    <div class="uc-more"><a class="uc-card" href="/use-cases/prepare-an-account-review/" data-words="prepare an account review gathers a customer&#x27;s history, tickets and value into a one-page review you can talk through. alexander hubspot zendesk pipedrive salesforce"><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Prepare an account review</h3><p>Gathers a customer&#x27;s history, tickets and value into a one-page review you can talk through.</p><div class="uc-foot"><span><img src="/img/team/alexander-face.webp" alt="" width="26" height="26" loading="lazy">Alexander</span><div class="uc-mini"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/check-in-after-30-days/" data-words="check in after 30 days finds customers who bought about a month ago and drafts a personal note to see how it&#x27;s going. midas hubspot gmail pipedrive salesforce outlook"><svg class="fig " data-fig="calendar" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Check in after 30 days</h3><p>Finds customers who bought about a month ago and drafts a personal note to see how it&#x27;s going.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/say-sorry-the-right-way/" data-words="say sorry the right way writes an honest apology that says what happened, what you&#x27;re doing, and what comes next. irene gmail outlook"><svg class="fig " data-fig="pen" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Say sorry the right way</h3><p>Writes an honest apology that says what happened, what you&#x27;re doing, and what comes next.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
+    <div class="uc-more"><a class="uc-card" href="/use-cases/prepare-an-account-review/" data-words="prepare an account review gathers a customer&#x27;s history, tickets and value into a one-page review you can talk through. alexander hubspot zendesk pipedrive salesforce google sheets gmail outlook"><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Prepare an account review</h3><p>Gathers a customer&#x27;s history, tickets and value into a one-page review you can talk through.</p><div class="uc-foot"><span><img src="/img/team/alexander-face.webp" alt="" width="26" height="26" loading="lazy">Alexander</span><div class="uc-mini"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/check-in-after-30-days/" data-words="check in after 30 days finds customers who bought about a month ago and drafts a personal note to see how it&#x27;s going. midas hubspot gmail pipedrive salesforce google sheets outlook"><svg class="fig " data-fig="calendar" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Check in after 30 days</h3><p>Finds customers who bought about a month ago and drafts a personal note to see how it&#x27;s going.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/say-sorry-the-right-way/" data-words="say sorry the right way writes an honest apology that says what happened, what you&#x27;re doing, and what comes next. irene gmail outlook"><svg class="fig " data-fig="pen" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Say sorry the right way</h3><p>Writes an honest apology that says what happened, what you&#x27;re doing, and what comes next.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
   </div></section>
 
   <section class="uc-all">
@@ -253,7 +264,7 @@
       <div class="qa rv"><button aria-expanded="false">Is this a prediction?<span class="pm"></span></button><div class="ans"><div><p>It&#x27;s closer to a careful read. He points at signs a person could spot with enough time, and shows you where he saw them.</p></div></div></div>
       <div class="qa rv"><button aria-expanded="false">How many customers do I need?<span class="pm"></span></button><div class="ans"><div><p>It helps once you can&#x27;t remember everyone, which for many owners is around 30. Below that, you probably already know.</p></div></div></div>
       <div class="qa rv"><button aria-expanded="false">What should I say to someone on the list?<span class="pm"></span></button><div class="ans"><div><p>Ask an open question, like &quot;what&#x27;s been frustrating lately?&quot;, and then listen. A discount before you know the problem can make things worse.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">We don&#x27;t use Zendesk. Does it still work?<span class="pm"></span></button><div class="ans"><div><p>Partly. Alexander can read your support email in Gmail or Outlook instead. Tell him which address customers write to.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">We don&#x27;t use Zendesk. Does it still work?<span class="pm"></span></button><div class="ans"><div><p>Yes. Pick Gmail or Outlook in the message, and tell Alexander which address customers write to. You&#x27;ll get more from tickets, because they show what was solved.</p></div></div></div>
       <div class="qa rv"><button aria-expanded="false">What does it cost?<span class="pm"></span></button><div class="ans"><div><p>You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month.</p></div></div></div>
       </div>
     </div>
@@ -318,14 +329,61 @@
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
+  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
-  picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));
+  // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
+  picks.forEach((p) => {
+    const b = p.querySelector("button"), list = p.querySelector("ul");
+    if (!b) return;
+    const items = [...list.children];
+    let at = 0;
+    const go = (i) => {
+      at = (i + items.length) % items.length;
+      items.forEach((o, n) => o.classList.toggle("at", n === at));
+      b.setAttribute("aria-activedescendant", items[at].id);
+    };
+    const show = (open) => {
+      list.hidden = !open;
+      b.setAttribute("aria-expanded", String(open));
+      if (!open) { b.removeAttribute("aria-activedescendant"); return; }
+      go(items.findIndex((o) => o.getAttribute("aria-selected") === "true"));
+      // Keep the list on the screen when its button is near the right edge.
+      list.style.left = "0";
+      list.style.left = Math.min(0, document.documentElement.clientWidth - 12 - list.getBoundingClientRect().right) + "px";
+    };
+    const pick = (o) => {
+      items.forEach((x) => x.setAttribute("aria-selected", String(x === o)));
+      b.querySelector("b").textContent = o.textContent;
+      b.querySelector("img").src = o.querySelector("img").src;
+      b.setAttribute("aria-label", "App: " + o.textContent);
+      show(false);
+      link();
+    };
+    // Safari doesn't focus a button on click, and the list closes when its button loses focus.
+    b.addEventListener("mousedown", (e) => { e.preventDefault(); b.focus(); });
+    b.addEventListener("click", () => show(list.hidden));
+    b.addEventListener("blur", () => show(false));
+    b.addEventListener("keydown", (e) => {
+      const open = !list.hidden, k = e.key;
+      if (k === "Escape" || k === "Tab") { if (open) show(false); return; }
+      if (k === "Enter" || k === " ") { if (open) { e.preventDefault(); pick(items[at]); } return; }
+      const to = { ArrowDown: at + 1, ArrowUp: at - 1, Home: 0, End: items.length - 1 }[k];
+      const typed = k.length === 1 && !e.metaKey && !e.ctrlKey ? [...items.keys()].map((n) => (at + 1 + n) % items.length).find((n) => items[n].textContent.toLowerCase().startsWith(k.toLowerCase())) : undefined;
+      if (to === undefined && typed === undefined) return;
+      e.preventDefault();
+      if (!open) show(true);
+      if (typed !== undefined) go(typed); else if (open) go(to);
+    });
+    // The button keeps the focus, so a tap on the list doesn't close it first.
+    list.addEventListener("mousedown", (e) => e.preventDefault());
+    list.addEventListener("click", (e) => { const o = e.target.closest("li"); if (o) pick(o); });
+    items.forEach((o, n) => o.addEventListener("mousemove", () => go(n)));
+  });
   link();
   $("#uc-copy").addEventListener("click", async (e) => {
     const b = e.currentTarget;

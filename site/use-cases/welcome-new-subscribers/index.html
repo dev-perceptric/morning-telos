@@ -80,10 +80,21 @@
   .uc-bar span { display: inline-flex; align-items: center; gap: 8px; }
   .uc-rows .app-logo { grid-row: span 2; align-self: center; }
   .uc-draft .uc-from { display: flex; align-items: center; gap: 8px; }
-  .uc-pick { display: inline-flex; align-items: center; gap: 6px; line-height: 1.4; vertical-align: middle; background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 6px 3px 8px; }
-  .uc-pick:hover, .uc-pick:focus-within { border-color: var(--clay); }
-  .uc-pick select { font: inherit; font-weight: 500; color: var(--ink); background: none; border: 0; cursor: pointer; }
-  .uc-pick select:focus { outline: none; }
+  .uc-pick { position: relative; display: inline-block; line-height: 1.4; vertical-align: middle; }
+  .uc-pick > span, .uc-pick button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 500; color: var(--ink); background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 10px 3px 8px; }
+  .uc-pick b { font-weight: 500; }
+  .uc-pick button { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+  .uc-pick button::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 2px; border: solid var(--ink-3); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .15s; }
+  .uc-pick button:hover, .uc-pick button[aria-expanded="true"] { border-color: var(--clay); }
+  .uc-pick button:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-pick button[aria-expanded="true"]::after { transform: translateY(4px) rotate(225deg); }
+  .uc-pick ul { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 50px -20px rgba(46,41,38,.35); transform-origin: top left; animation: uc-pop .14s ease-out; }
+  .uc-pick li { display: flex; align-items: center; gap: 10px; padding: 9px 12px 9px 10px; border-radius: 9px; font-size: 16px; white-space: nowrap; cursor: pointer; }
+  .uc-pick li.at { background: var(--ivory-2); }
+  .uc-pick li[aria-selected="true"] { font-weight: 500; }
+  .uc-pick li[aria-selected="true"]::after { content: ""; width: 5px; height: 10px; margin: -3px 4px 0 auto; border: solid var(--clay); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  @keyframes uc-pop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+  @media (prefers-reduced-motion: reduce) { .uc-pick ul { animation: none; } }
   .uc-world { padding: 88px 0 72px; overflow: hidden; text-align: center; }
   .uc-world h2.big, .uc-all h2.big { margin-bottom: 14px; }
   .uc-world .lead { margin: 0 auto; }
@@ -224,7 +235,7 @@
     <h2 class="big">How it works</h2>
     <ol class="uc-steps"><li><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Asks about you</b><p>Cyrus needs your offer, your story and how you like to sound.</p></li><li><svg class="fig " data-fig="pen" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Writes the series</b><p>Each email does one job, so people know what to do next.</p></li><li><svg class="fig " data-fig="mailbox" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Saves it as a draft</b><p>It goes on your Campaigns tab, where you send yourself a test.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Goes out after your OK</b><p>Your own inbox sends it, a few at a time.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></li></ol>
     <div class="uc-facts">
-      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="20" height="20" loading="lazy">Outlook</span></div><p>Gmail or Outlook, and your list of subscribers, which you can import in Settings.</p></div>
+      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span></div><p>Gmail or Outlook, and your list of subscribers, which you can import in Settings.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>Whenever you ask in chat. You press send for each group of new people. A welcome that fires by itself the moment someone joins isn&#x27;t something he does yet.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="gate" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What needs your OK</h3><p>The email, the list and the test. Nothing goes to your subscribers until you approve it.</p></div>
     </div>
@@ -238,7 +249,7 @@
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">What to try next</h2>
-    <div class="uc-more"><a class="uc-card" href="/use-cases/write-a-cold-email-series/" data-words="write a cold email series writes a short set of first emails and follow-ups that sound like you and respect people&#x27;s time. midas gmail outlook"><svg class="fig " data-fig="pen" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Write a cold email series</h3><p>Writes a short set of first emails and follow-ups that sound like you and respect people&#x27;s time.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/send-a-customer-survey/" data-words="send a customer survey writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short. cyrus gmail outlook"><svg class="fig " data-fig="faders" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Send a customer survey</h3><p>Writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short.</p><div class="uc-foot"><span><img src="/img/team/cyrus-face.webp" alt="" width="26" height="26" loading="lazy">Cyrus</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/plan-a-week-of-posts/" data-words="plan a week of posts plans and writes a week of social posts for your channels, ready for you to approve. leo instagram facebook linkedin tiktok"><svg class="fig " data-fig="search" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Plan a week of posts</h3><p>Plans and writes a week of social posts for your channels, ready for you to approve.</p><div class="uc-foot"><span><img src="/img/team/leo-face.webp" alt="" width="26" height="26" loading="lazy">Leo</span><div class="uc-mini"><img class="app-logo" src="/img/apps/instagram.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/facebook.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/linkedin.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
+    <div class="uc-more"><a class="uc-card" href="/use-cases/write-a-cold-email-series/" data-words="write a cold email series writes a short set of first emails and follow-ups that sound like you and respect people&#x27;s time. midas gmail"><svg class="fig " data-fig="pen" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Write a cold email series</h3><p>Writes a short set of first emails and follow-ups that sound like you and respect people&#x27;s time.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/send-a-customer-survey/" data-words="send a customer survey writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short. cyrus gmail"><svg class="fig " data-fig="faders" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Send a customer survey</h3><p>Writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short.</p><div class="uc-foot"><span><img src="/img/team/cyrus-face.webp" alt="" width="26" height="26" loading="lazy">Cyrus</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/plan-a-week-of-posts/" data-words="plan a week of posts plans and writes a week of social posts for your channels, ready for you to approve. leo instagram facebook linkedin tiktok"><svg class="fig " data-fig="search" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Plan a week of posts</h3><p>Plans and writes a week of social posts for your channels, ready for you to approve.</p><div class="uc-foot"><span><img src="/img/team/leo-face.webp" alt="" width="26" height="26" loading="lazy">Leo</span><div class="uc-mini"><img class="app-logo" src="/img/apps/instagram.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/facebook.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/linkedin.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
   </div></section>
 
   <section class="uc-all">
@@ -318,14 +329,61 @@
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
+  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
-  picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));
+  // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
+  picks.forEach((p) => {
+    const b = p.querySelector("button"), list = p.querySelector("ul");
+    if (!b) return;
+    const items = [...list.children];
+    let at = 0;
+    const go = (i) => {
+      at = (i + items.length) % items.length;
+      items.forEach((o, n) => o.classList.toggle("at", n === at));
+      b.setAttribute("aria-activedescendant", items[at].id);
+    };
+    const show = (open) => {
+      list.hidden = !open;
+      b.setAttribute("aria-expanded", String(open));
+      if (!open) { b.removeAttribute("aria-activedescendant"); return; }
+      go(items.findIndex((o) => o.getAttribute("aria-selected") === "true"));
+      // Keep the list on the screen when its button is near the right edge.
+      list.style.left = "0";
+      list.style.left = Math.min(0, document.documentElement.clientWidth - 12 - list.getBoundingClientRect().right) + "px";
+    };
+    const pick = (o) => {
+      items.forEach((x) => x.setAttribute("aria-selected", String(x === o)));
+      b.querySelector("b").textContent = o.textContent;
+      b.querySelector("img").src = o.querySelector("img").src;
+      b.setAttribute("aria-label", "App: " + o.textContent);
+      show(false);
+      link();
+    };
+    // Safari doesn't focus a button on click, and the list closes when its button loses focus.
+    b.addEventListener("mousedown", (e) => { e.preventDefault(); b.focus(); });
+    b.addEventListener("click", () => show(list.hidden));
+    b.addEventListener("blur", () => show(false));
+    b.addEventListener("keydown", (e) => {
+      const open = !list.hidden, k = e.key;
+      if (k === "Escape" || k === "Tab") { if (open) show(false); return; }
+      if (k === "Enter" || k === " ") { if (open) { e.preventDefault(); pick(items[at]); } return; }
+      const to = { ArrowDown: at + 1, ArrowUp: at - 1, Home: 0, End: items.length - 1 }[k];
+      const typed = k.length === 1 && !e.metaKey && !e.ctrlKey ? [...items.keys()].map((n) => (at + 1 + n) % items.length).find((n) => items[n].textContent.toLowerCase().startsWith(k.toLowerCase())) : undefined;
+      if (to === undefined && typed === undefined) return;
+      e.preventDefault();
+      if (!open) show(true);
+      if (typed !== undefined) go(typed); else if (open) go(to);
+    });
+    // The button keeps the focus, so a tap on the list doesn't close it first.
+    list.addEventListener("mousedown", (e) => e.preventDefault());
+    list.addEventListener("click", (e) => { const o = e.target.closest("li"); if (o) pick(o); });
+    items.forEach((o, n) => o.addEventListener("mousemove", () => go(n)));
+  });
   link();
   $("#uc-copy").addEventListener("click", async (e) => {
     const b = e.currentTarget;

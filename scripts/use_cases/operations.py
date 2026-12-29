@@ -13,7 +13,7 @@ JOBS = [
             ("Can't wait", "2 emails", "Both need you before noon", "Can't wait", "Hartley School wants the insurance papers before your call at 10. They're in an email from March 4.\n\nYour landlord needs a yes or no on the parking spaces today.", "Gmail"),
             ("Can wait", "17 emails", "Nothing is on fire", "Can wait", "Three are from suppliers, two are thank-you notes, and the rest are newsletters.\n\nYour free hour at 2:00 would be a good time for these.", "Gmail"),
         ],
-        prompt="Give me a brief for [today]. Look at my {Google Calendar} and new emails in {Gmail|Outlook}. Tell me what's on and when to leave, which emails need me before [noon] and why, and what can wait. If an email has something I need for a meeting, say so. Keep it short enough to read in [two minutes].",
+        prompt="Give me a brief for [today]. Look at my {Google Calendar|Calendly} and new emails in {Gmail|Outlook}. Tell me what's on and when to leave, which emails need me before [noon] and why, and what can wait. If an email has something I need for a meeting, say so. Keep it short enough to read in [two minutes].",
         steps=[
             ("calendar", "Reads your calendar", "Alexander checks times, places and who you're meeting.", ["Google Calendar"]),
             ("mailbox", "Reads new email", "He looks for people waiting on you and deadlines that end today.", ["Gmail"]),
@@ -35,7 +35,7 @@ JOBS = [
             ("Does he see my private events?", "He sees what's in the calendar you connect. If you keep private things in another calendar, leave that one out."),
         ],
         final="Ask Alexander what today looks like.",
-    ) | {"or": ["Outlook"]},
+    ),
     dict(
         name="Plan my week", who="Alexander", freq="weekly",
         line="Looks at your calendar and your goals, then suggests where the important work will fit.",
@@ -83,7 +83,7 @@ JOBS = [
             ("Money", "$6,100 in", "Less than half of what you sold", "Money", "$6,100 came in and $8,300 went out.\n\nThree of last week's four deals haven't been invoiced yet, so the money simply hasn't been asked for.", "QuickBooks"),
             ("Customers", "2 complaints", "Both about late delivery", "Customers", "38 emails from customers, which is normal.\n\nTwo were complaints, and both were about deliveries on Thursday. That was the day the van broke down.", "Gmail"),
         ],
-        prompt="Write a one-page report on [last week]. From {HubSpot|Pipedrive|Salesforce}: deals won, lost and new leads. From {QuickBooks}: money in, money out and what's late. From {Gmail|Outlook}: what customers complained about. Tell me how these connect, and end with the [3] things to do this week. Real numbers only.",
+        prompt="Write a one-page report on [last week]. From {HubSpot|Pipedrive|Salesforce|Google Sheets}: deals won, lost and new leads. From {QuickBooks|Google Sheets}: money in, money out and what's late. From {Gmail|Outlook}: what customers complained about. Tell me how these connect, and end with the [3] things to do this week. Real numbers only.",
         steps=[
             ("drawer", "Reads each app", "Alexander takes sales from your CRM and money from your books.", ["HubSpot", "QuickBooks"]),
             ("mailbox", "Listens to customers", "He reads what people wrote, looking for the same complaint twice.", ["Gmail"]),
@@ -105,7 +105,7 @@ JOBS = [
             ("Can he compare months?", "Yes. Ask for this month next to the last one, or next to the same month a year ago if your apps go back that far."),
         ],
         final="Ask Alexander how last week went.",
-    ) | {"or": ["Pipedrive", "Salesforce", "Outlook"]},
+    ),
     dict(
         name="Cut down on no-shows", who="Cleo", freq="daily",
         line="Finds the appointments most likely to be missed and offers each person an easy way to confirm.",
@@ -140,7 +140,7 @@ JOBS = [
             ("Can she fill the empty slot?", "She can write to people who asked for an earlier time, if you keep a list. Each message waits for your OK."),
         ],
         final="See which of this week's bookings look shaky.",
-    ) | {"or": ["Calendly", "Outlook"]},
+    ),
     dict(
         name="Chase late tasks", who="Cleo", freq="daily",
         line="Finds tasks past their due date and drafts a friendly comment for whoever owns each one.",
@@ -154,7 +154,7 @@ JOBS = [
             ("Clean up the shared drive", "16 days late", "Nobody needs it yet", "Suggested change", "This one has moved four times, and nothing depends on it.\n\nI'd set a new date in August, so it stops showing up as late every morning."),
         ],
         label="", sends="Asana", sent="In the real app, it's saved on the task in Asana.", skip="Skipped. The task stays as it is.",
-        prompt="Find tasks in {Asana|Trello} for [the store opening] that are past their due date. Tell me which ones hold up other people, and put those first. Read the comments for a reason, then draft a friendly comment to each owner that offers help. If nobody needs a task soon, suggest a new date. Show me first.",
+        prompt="Find tasks in {Asana|Trello|Linear} for [the store opening] that are past their due date. Tell me which ones hold up other people, and put those first. Read the comments for a reason, then draft a friendly comment to each owner that offers help. If nobody needs a task soon, suggest a new date. Show me first.",
         steps=[
             ("clock", "Finds what's late", "Cleo compares every due date with today.", ["Asana"]),
             ("dominoes", "Sees what it holds up", "A late task that blocks three people goes to the top.", []),
@@ -163,7 +163,7 @@ JOBS = [
         ],
         apps=["Asana"],
         world="She works inside the task tool your team already has. No one needs a new login.",
-        apps_note="Asana or Trello, with a due date and an owner on each task.",
+        apps_note="Asana, Trello or Linear, with a due date and an owner on each task.",
         runs="Weekday mornings are best, while there's still time to act that day.",
         ok="Every comment and every new date. She never marks a task as done or deletes one.",
         calc=("Time spent chasing people", [("Late tasks each week", 1, 100, 1, 10, ""), ("Minutes to check and ask about one", 1, 30, 1, 7, " min")], 52 / 60, "hourglass", 300, " hours", "Spent chasing each year", "If the same person is late every week, the comment isn't the fix. Have a talk about their workload."),
@@ -176,7 +176,7 @@ JOBS = [
             ("Does she notice if someone's overloaded?", "Ask her to count open tasks for each person. If one name has most of the late ones, you've found the real problem."),
         ],
         final="Find out what's late, and what it's holding up.",
-    ) | {"or": ["Trello"]},
+    ),
     dict(
         name="Prepare a meeting agenda", who="Alexander", freq="ask",
         line="Builds a short agenda from the invite, your notes and what was left open last time.",
@@ -211,7 +211,7 @@ JOBS = [
             ("What if I don't keep notes?", "Tell him in a sentence what was left open last time. After a few meetings you'll have notes to work from."),
         ],
         final="Name your next meeting and get a plan for it.",
-    ) | {"or": ["Google Drive"]},
+    ),
     dict(
         name="Write a process guide", who="Irene", freq="ask",
         line="Turns the way you explain a job out loud into a step-by-step guide anyone can follow.",
@@ -247,7 +247,7 @@ JOBS = [
             ("Can the team ask her questions about it?", "Yes. Add the guide to your Knowledge in Morning Telos, and your whole AI team can answer from it."),
         ],
         final="Explain one job to Irene and read the guide she writes.",
-    ) | {"or": ["Notion"]},
+    ),
     dict(
         name="Onboard a new hire", who="Cleo", freq="ask",
         line="Plans a new person's first two weeks: tasks, meetings and a warm welcome email.",
@@ -261,7 +261,7 @@ JOBS = [
             ("Meetings", "5 invites", "Short, and spread out", "5 calendar invites", "Monday 9:30, welcome with Kay\nTuesday 2:00, how we order, with Miguel\nThursday 4:00, 15 minutes with you\nNext Monday 9:30, how was week one?\nDay 10 at 3:00, what should change?", "Google Calendar"),
         ],
         label="", sends="Asana", mixed=True, sent="In the real app, this part is set up in your own apps.", skip="Skipped. This part isn't set up.",
-        prompt="[Lena] starts on [Monday] as [shop manager]. Plan the first [two weeks]. Make tasks in {Asana|Trello} with owners and dates, starting with what must be ready before day one. Suggest [5] short meetings that fit our {Google Calendar}. Draft a warm welcome email from my {Gmail|Outlook}. Show me each part first.",
+        prompt="[Lena] starts on [Monday] as [shop manager]. Plan the first [two weeks]. Make tasks in {Asana|Trello|Linear} with owners and dates, starting with what must be ready before day one. Suggest [5] short meetings that fit our {Google Calendar}. Draft a warm welcome email from my {Gmail|Outlook}. Show me each part first.",
         steps=[
             ("table", "Makes the task list", "Keys, logins and paperwork come before day one.", ["Asana"]),
             ("calendar", "Finds meeting times", "Cleo checks who's free, so nobody gets double-booked.", ["Google Calendar"]),
@@ -283,7 +283,7 @@ JOBS = [
             ("How much should happen on day one?", "Less than you'd think. A tour, some paperwork, lunch with someone friendly, and one small thing they can finish."),
         ],
         final="Tell Cleo who's starting and when.",
-    ) | {"or": ["Trello", "Outlook"]},
+    ),
     dict(
         name="Post a daily team update", who="Alexander", freq="daily",
         line="Sums up yesterday's progress in Asana and prepares a short post for your team's Slack.",
@@ -297,7 +297,7 @@ JOBS = [
             ("Worth a thank-you", "Miguel", "Saved you 5 days", "Only you see this", "Miguel found a printer that delivers on the 18th, so the opening is safe.\n\nHe wrote it in a comment last night, and nobody has answered him yet.", "Asana"),
         ],
         label="", sends="Slack", mixed=True, sent="In the real app, Irene would post it in your Slack channel.", skip="Skipped. Nothing was posted.",
-        prompt="Read [the store opening] project in {Asana|Trello} and write a short team update: what got done [yesterday], what's happening today, and where we need help. Thank people by name for finished work. Tell me privately if something's late. Ask Irene to post it in [#team] on {Slack} after I approve it.",
+        prompt="Read [the store opening] project in {Asana|Trello|Linear} and write a short team update: what got done [yesterday], what's happening today, and where we need help. Thank people by name for finished work. Tell me privately if something's late. Ask Irene to post it in [#team] on {Slack} after I approve it.",
         steps=[
             ("search", "Reads the project", "Alexander looks at what was finished, moved or commented on.", ["Asana"]),
             ("gate", "Decides what's public", "Good news goes in the post. Worries come to you alone.", []),
@@ -306,7 +306,7 @@ JOBS = [
         ],
         apps=["Asana", "Slack"],
         world="Alexander reads your task tool, and Irene has the keys to Slack. You ask once, and they sort out the rest.",
-        apps_note="Asana or Trello for the work, and Slack for the post.",
+        apps_note="Asana, Trello or Linear for the work, and Slack for the post.",
         runs="First thing in the morning, so it replaces the \"what's going on?\" messages.",
         ok="The post itself, each day. You'll see it along with the private notes.",
         calc=("Time spent keeping people informed", [("People on your team", 2, 60, 1, 8, ""), ("Minutes each spends asking or searching a day", 1, 30, 1, 6, " min")], 250 / 60, "hourglass", 1000, " hours", "Spent across the team each year", "A post helps only if it's short. Cut it when people stop reading to the end."),
@@ -319,7 +319,7 @@ JOBS = [
             ("What if nothing happened yesterday?", "Then the post is one line about today. A short post on a quiet day keeps people reading."),
         ],
         final="See today's team update before you share it.",
-    ) | {"or": ["Trello"]},
+    ),
     dict(
         name="Track supplier orders", who="Midas", freq="weekly",
         line="Matches your order sheet with supplier emails and tells you what's late, short or missing.",
@@ -355,7 +355,7 @@ JOBS = [
             ("Can he place an order?", "He can draft an order by email for you to approve. Ordering on a supplier's website is something you'd do."),
         ],
         final="Find out which orders need a phone call.",
-    ) | {"or": ["Outlook"]},
+    ),
 ]
 
 DEPT = {
