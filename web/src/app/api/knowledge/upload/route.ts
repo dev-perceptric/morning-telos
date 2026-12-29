@@ -26,7 +26,7 @@ export async function POST(request: Request) {
   if (file.size > UPLOAD_MAX_BYTES) return fail("That file is too big. Files can be up to 5 MB.", 413);
   const read = await readUpload(file.name, new Uint8Array(await file.arrayBuffer()));
   if (!read.ok) return fail(read.error);
-  const doc = cleanDoc({ title: read.title, body: read.text, agent: form.get("agent") });
+  const doc = cleanDoc({ title: read.title, body: read.text });
   if (!doc.ok) return fail(doc.error);
 
   try {

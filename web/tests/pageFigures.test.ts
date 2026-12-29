@@ -3,11 +3,11 @@ import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
-import { APP_ACCESS, APPS } from "../src/lib/composio/catalog.ts";
+import { APPS } from "../src/lib/composio/catalog.ts";
 import { askFromLink, ASK_MAX } from "../src/lib/emailLinks.ts";
 import { figureSeconds, TURN, type FigureName, type Shape } from "../src/lib/figures/figures.ts";
 import { coins, drawAny, hourglass, isDrawing, PAGE_FIGURES, scene, SCENE, SPOT_COUNT } from "../src/lib/figures/pages.ts";
-import { AGENTS } from "../src/lib/team.ts";
+import type { AgentKey } from "../src/lib/team.ts";
 import { PLANS, TRIAL_DAYS } from "../src/lib/plans.ts";
 
 const ROOT = new URL("../../", import.meta.url);
@@ -70,19 +70,21 @@ test("the website's script is built from the drawings as they are now", () => {
 const fromBuilder = (what: string): unknown =>
   JSON.parse(execFileSync("python3", ["-c", `import sys, json; sys.path.insert(0, 'scripts'); import build_use_case as b; print(json.dumps(${what}))`], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }));
 
-test("the use case pages only show apps people can connect, and give each teammate the right ones", () => {
+test("the use case pages only show apps people can connect, and give each kind of job the right ones", () => {
   const [logo, seen, canUse] = fromBuilder("[b.LOGO, b.SEEN, b.CAN_USE]") as [Record<string, string>, Record<string, string>, Record<string, string[]>];
   const social = ["Instagram", "LinkedIn", "TikTok"];
   assert.deepEqual(Object.keys(logo).filter((n) => !social.includes(n)).sort(), APPS.filter((a) => a.managed).map((a) => a.name).sort());
   for (const slug of [...Object.values(logo), ...Object.values(seen)]) assert.ok(existsSync(new URL(`site/img/apps/${slug}.svg`, ROOT)), slug);
+  // The site's kinds of jobs, by the app's (forAgents in the catalog). Planning looks across every app.
+  const KIND: Record<string, AgentKey | null> = { sales: "sales", support: "support", scheduling: "forms", email: "email", social: "social", seo: "seo", automations: "web", planning: null };
+  assert.deepEqual(Object.keys(canUse).sort(), Object.keys(KIND).sort());
   for (const [who, names] of Object.entries(canUse)) {
-    const key = (Object.keys(AGENTS) as (keyof typeof AGENTS)[]).find((k) => AGENTS[k].god === who)!;
-    const all = APPS.filter((a) => a.managed).map((a) => a.toolkit);
-    const may = APP_ACCESS[key]?.toolkits ?? [];
-    // Leo posts to his social channels through his own tools, so they aren't in APP_ACCESS.
+    const kind = KIND[who];
+    const all = APPS.filter((a) => a.managed && (kind === null || a.forAgents.includes(kind))).map((a) => a.toolkit);
+    // Posts go out through Telos's own social tools, so these channels aren't in the catalog.
     const mine = names.filter((n) => !social.includes(n)).map((n) => logo[n]);
-    assert.deepEqual(mine.sort(), (may.includes("*") ? all : all.filter((t) => may.includes(t))).sort(), who);
-    assert.equal(names.some((n) => social.includes(n)), who === "Leo", who);
+    assert.deepEqual(mine.sort(), all.sort(), who);
+    assert.equal(names.some((n) => social.includes(n)), who === "social", who);
   }
 });
 
@@ -116,23 +118,25 @@ test("the pricing page is the one the builder makes, and the homepage gives the 
   assert.ok(read("site/sitemap.xml").includes("https://morningtelos.com/pricing/"));
 });
 
-test("the teammate pages are the ones the builder makes, and only show apps each teammate can use", () => {
-  const [made, copy, canUse, seen, who] = JSON.parse(
-    execFileSync("python3", ["-c", "import sys, json; sys.path.insert(0, 'scripts'); import build_agent as b; print(json.dumps([b.built(), b.AGENTS, b.U.CAN_USE, list(b.U.SEEN), {t[0]: t[1] for t in b.TEAM}]))"], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }),
-  ) as [Record<string, string>, { key: string; works: string[]; stage: string[]; does: [string, string, string, string[]][]; rules: [string, string, string][] }[], Record<string, string[]>, string[], Record<string, string>];
-  assert.equal(Object.keys(made).length, 8);
+test("the job pages are the ones the builder makes, and only show apps that go with each job", () => {
+  const [made, copy, canUse, seen, logos] = JSON.parse(
+    execFileSync("python3", ["-c", "import sys, json; sys.path.insert(0, 'scripts'); import build_agent as b; print(json.dumps([b.built(), b.AGENTS, b.U.CAN_USE, list(b.U.SEEN), list(b.U.LOGO)]))"], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }),
+  ) as [Record<string, string>, { key: string; works: string[]; does: [string, string, string, string[]][]; rules: [string, string, string][] }[], Record<string, string[]>, string[], string[]];
+  assert.equal(Object.keys(made).length, 9, "eight jobs and the page that lists them");
   for (const [slug, html] of Object.entries(made)) {
-    assert.ok(read(`site/ai-employees/${slug}/index.html`) === html, `${slug}: run python3 scripts/build_agent.py`);
+    assert.ok(read(`site/ai-employees/${slug ? `${slug}/` : ""}index.html`) === html, `${slug}: run python3 scripts/build_agent.py`);
     assert.ok(!/undefined|&amp;rsquo;|Help Scout|Google Meet|Stripe/.test(html.slice(html.indexOf("<main"), html.indexOf("</main>"))), slug);
     // Matches href="/use-cases/sales/" and src="/img/a.webp", nothing in href="https://x.com/".
     // https://regex101.com/?regex=%28%3F%3Asrc%7Chref%29%3D%22%5C%2F%28%5B%5E%22%23%5D%2B%29%22&flags=g&testString=href%3D%22%2Fuse-cases%2Fsales%2F%22
     for (const [, to] of html.matchAll(/(?:src|href)="\/([^"#]+)"/g)) assert.ok(existsSync(new URL(`site/${to.endsWith("/") ? `${to}index.html` : to}`, ROOT)), `${slug}: ${to}`);
   }
-  // Archon links hundreds of apps through automations, so he has no list of his own.
-  for (const a of copy.filter((x) => x.key !== "archon"))
-    for (const app of [...a.works, ...a.stage, ...a.does.flatMap((d) => d[3])]) assert.ok(canUse[who[a.key]].includes(app) || (a.key === "theseus" && seen.includes(app)), `${a.key}: ${app}`);
-  // Alexander only reads, so nothing on his page asks for approval.
-  assert.ok(copy.find((a) => a.key === "alexander")!.rules.every((r) => r[2] === "read"));
+  for (const a of copy) {
+    // An automation can link any app, and SEO looks at places nobody connects.
+    const may = a.key === "automations" ? logos : a.key === "seo" ? [...canUse.seo, ...seen] : canUse[a.key];
+    for (const app of [...a.works, ...a.does.flatMap((d) => d[3])]) assert.ok(may.includes(app), `${a.key}: ${app}`);
+    // Anything that changes something outside waits for the owner, so no such row may say it only reads.
+    for (const [, what, how] of a.rules) if (/^(Add|Answer|Book|Email|Pause|Publish|Reply|Send|Turn|Update)\b/.test(what)) assert.notEqual(how, "read", `${a.key}: ${what}`);
+  }
 });
 
 test("every use case page has its own title, description and heading, and is in the sitemap", () => {

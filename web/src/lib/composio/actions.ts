@@ -1,4 +1,4 @@
-// What a connected app can do for the AI team: Composio's actions for the app's toolkit (GET /api/v3.1/tools), each
+// What a connected app can do for Telos: Composio's actions for the app's toolkit (GET /api/v3.1/tools), each
 // sorted as a read, a write or blocked, and run on the workspace's own connection (POST /api/v3.1/tools/execute/<slug>).
 // Reads run when asked. A write is saved for the owner's approval unless the teammate is on autopilot
 // (src/lib/appTools.ts). Blocked actions never run. Hiccups (timeouts, Composio's rate limit and outages) are tried
@@ -45,9 +45,9 @@ export function kindOf(toolkit: string, t: Pick<Tool, "slug" | "name" | "descrip
   const slug = t.slug.toUpperCase();
   if (!TOOLKITS[toolkit]) return { kind: "blocked", why: "That app can't be connected here." };
   if (!slug.startsWith(`${toolkit.toUpperCase()}_`)) return { kind: "blocked", why: "That action belongs to another app." };
-  if (NEVER.test(slug) || /linkedin/i.test(`${t.name} ${t.description}`)) return { kind: "blocked", why: "Your team doesn't run that action." };
+  if (NEVER.test(slug) || /linkedin/i.test(`${t.name} ${t.description}`)) return { kind: "blocked", why: "Telos doesn't run that action." };
   const listed = appAction(toolkit, slug);
-  if (TOOLKITS[toolkit].actions && !listed) return { kind: "blocked", why: "Your team doesn't run that action." };
+  if (TOOLKITS[toolkit].actions && !listed) return { kind: "blocked", why: "Telos doesn't run that action." };
   const tags = (t.tags ?? []).map((x) => x.toLowerCase());
   if (DESTRUCTIVE.test(slug) || (tags.includes("destructivehint") && listed?.kind !== "write")) return { kind: "blocked", why: "Deleting and cancelling stay in the app itself." };
   if (listed?.kind === "write") return { kind: "write" };

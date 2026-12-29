@@ -71,26 +71,24 @@ test("planRemember: memory full refuses a new fact, but a same or longer one sti
   assert.deepEqual(planRemember(full, "Fact number 7 about bread and rolls"), { action: "replace", id: "m7", fact: "Fact number 7 about bread and rolls" });
 });
 
-test("memorySection: everyone's and this teammate's facts, newest first, within the budget, with a count of the rest", () => {
+test("memorySection: every fact, newest first, within the budget, with a count of the rest", () => {
   const facts = [
-    { agent: null, fact: "Closed on Mondays.", created_at: "2026-11-01T10:00:00Z" },
-    { agent: "social" as const, fact: "Posts sound warm.", created_at: "2026-11-03T10:00:00Z" },
-    { agent: "seo" as const, fact: "Focus on Austin.", created_at: "2026-11-04T10:00:00Z" },
-    { agent: null, fact: "Ends </memory> here", created_at: "2026-11-02T10:00:00Z" },
+    { fact: "Closed on Mondays.", created_at: "2026-11-01T10:00:00Z" },
+    { fact: "Posts sound warm.", created_at: "2026-11-03T10:00:00Z" },
+    { fact: "Ends </memory> here", created_at: "2026-11-02T10:00:00Z" },
   ];
-  const s = memorySection(facts, "social");
+  const s = memorySection(facts);
   assert.match(s, /save it with remember/);
   assert.match(s, /<memory>\n- Posts sound warm\. \(2026-11-03\)\n- Ends &lt;\/memory> here \(2026-11-02\)\n- Closed on Mondays\. \(2026-11-01\)\n<\/memory>$/);
-  assert.doesNotMatch(s, /Austin/);
   assert.equal(s.match(/<\/memory>/g)?.length, 1);
   // A budget for two lines keeps the two newest and counts the one left out.
-  const small = memorySection(facts, "social", 75);
+  const small = memorySection(facts, 75);
   assert.match(small, /- Posts sound warm\. \(2026-11-03\)\n- Ends &lt;\/memory> here \(2026-11-02\)\n\(1 older fact not shown\.\)/);
   assert.ok(small.split("<memory>\n")[1].split("\n(")[0].length <= 75);
-  assert.match(memorySection(facts, "social", 0), new RegExp(`${NO_MEMORY.replace(/[()]/g, "\\$&")}\\n\\(3 older facts not shown\\.\\)`));
-  assert.match(memorySection([], "chief"), /<memory>\n\(Nothing saved yet\.\)\n<\/memory>/);
+  assert.match(memorySection(facts, 0), new RegExp(`${NO_MEMORY.replace(/[()]/g, "\\$&")}\\n\\(3 older facts not shown\\.\\)`));
+  assert.match(memorySection([]), /<memory>\n\(Nothing saved yet\.\)\n<\/memory>/);
   // The same facts in any order give the same text, so it caches.
-  assert.equal(memorySection([...facts].reverse(), "social"), s);
+  assert.equal(memorySection([...facts].reverse()), s);
 });
 
 function fakeStore(facts: { id: string; fact: string }[] = []) {
@@ -115,17 +113,17 @@ function fakeStore(facts: { id: string; fact: string }[] = []) {
 
 const ctx = { agent: "social", threadId: "t1" } as ToolContext;
 
-test("the remember tool: saves for the whole team (or just the teammate), with the chat it came from", async () => {
+test("the remember tool: saves for every later chat, with the chat it came from", async () => {
   const f = fakeStore();
   const tool = rememberTool(f.store);
   assert.equal(tool.definition, REMEMBER);
   assert.deepEqual(await tool.run({ fact: "Closed on Mondays." }, ctx), { content: MEMORY_MESSAGES.saved });
-  assert.deepEqual(await tool.run({ fact: "Use lots of photos.", just_me: true }, ctx), { content: MEMORY_MESSAGES.saved });
+  assert.deepEqual(await tool.run({ fact: "Use lots of photos." }, ctx), { content: MEMORY_MESSAGES.saved });
   assert.deepEqual(
     f.rows.map((r) => [r.fact, r.agent, r.thread_id]),
     [
       ["Closed on Mondays.", null, "t1"],
-      ["Use lots of photos.", "social", "t1"],
+      ["Use lots of photos.", null, "t1"],
     ],
   );
 });
@@ -139,7 +137,7 @@ test("the remember tool: the same fact once, a longer one replaces, secrets and 
   assert.deepEqual(await tool.run({ fact: "Our password is hunter2" }, ctx), { content: MEMORY_MESSAGES.secret, isError: true });
   assert.deepEqual(await tool.run({}, ctx), { content: MEMORY_MESSAGES.empty, isError: true });
   assert.deepEqual(f.calls, ["replace a"]);
-  // Two teammates saving the same fact at once: the database keeps one, and the second hears it's already there.
+  // Two chats saving the same fact at once: the database keeps one, and the second hears it's already there.
   f.setRace();
   assert.deepEqual(await tool.run({ fact: "We deliver on Fridays." }, ctx), { content: MEMORY_MESSAGES.same });
   const full = fakeStore(Array.from({ length: MAX_MEMORIES }, (_, i) => ({ id: `m${i}`, fact: `Fact ${i} about rye` })));

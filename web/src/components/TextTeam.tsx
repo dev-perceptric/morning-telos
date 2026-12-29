@@ -1,6 +1,6 @@
 "use client";
 
-// Settings > You > Text your team: link a mobile number with a 6-digit code, then text the team from it and pick
+// Settings > You > Text Telos: link a mobile number with a 6-digit code, then text the team from it and pick
 // which alerts come by text (src/lib/sms.ts, POST /api/sms/phone, supabase/049_sms.sql). Each member manages only
 // their own phone. Before the server has TELNYX_* it says texting isn't set up yet.
 
@@ -204,14 +204,14 @@ function TextFlow() {
       steps={[
         { title: "Add your number", text: "We text you a 6-digit code, so we know the phone is yours.", art: <ArtCode /> },
         {
-          title: "Text your team anytime",
+          title: "Text Telos anytime",
           text: "Ask from your phone, the way you'd text a coworker. Telegram works too.",
           art: (
             <ArtChat
               phone
               lines={[
                 { me: true, text: "Any new leads today?" },
-                { agent: "sales", text: "3 new ones. Replies wait for your OK." },
+                { telos: true, text: "3 new ones. Replies wait for your OK." },
               ]}
             />
           ),

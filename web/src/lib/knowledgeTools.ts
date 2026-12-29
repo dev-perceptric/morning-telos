@@ -1,9 +1,8 @@
-// search_knowledge: every working agent can look up the business's own facts in Knowledge (supabase/012_knowledge.sql)
+// search_knowledge: Telos can look up the business's own facts in Knowledge (supabase/012_knowledge.sql)
 // when the docs in its prompt don't cover the question. Reads only. Pure: the search comes in (knowledgeServer.ts
 // searchKnowledge on the server), and it always searches the agent's own workspace.
 import type { ToolDef } from "./agentLoop.ts";
 import type { ToolSource } from "./toolRegistry.ts";
-import { AGENTS } from "./team.ts";
 
 export type KnowledgeSearch = (workspaceId: string, query: string, limit: number) => Promise<{ title: string; snippet: string }[]>;
 
@@ -13,7 +12,7 @@ export function knowledgeTool(search: KnowledgeSearch): ToolDef {
   return {
     definition: {
       name: SEARCH_KNOWLEDGE,
-      description: "Search this business's Knowledge (services, prices, area, tone, notes the team added) for facts. Use it before saying you don't know a fact about the business.",
+      description: "Search this business's Knowledge (services, prices, area, tone, notes people added) for facts. Use it before saying you don't know a fact about the business.",
       input_schema: {
         type: "object",
         properties: {
@@ -38,5 +37,5 @@ export function knowledgeTool(search: KnowledgeSearch): ToolDef {
 /** search_knowledge for every teammate who can take work. */
 export function knowledgeToolSource(search: KnowledgeSearch): ToolSource {
   const tool = knowledgeTool(search);
-  return async (ctx) => ({ tools: AGENTS[ctx.agent]?.soon ? [] : [tool], missing: [] });
+  return async () => ({ tools: [tool], missing: [] });
 }

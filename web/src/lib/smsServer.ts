@@ -9,7 +9,6 @@ import { textAlertRows, workspaceAlertDeps } from "./alertsServer.ts";
 import { brainTools, teamContext } from "./brainServer.ts";
 import type { Handler } from "./jobs.ts";
 import { effectivePlan, textSegmentLimit, type PlanFields } from "./plans.ts";
-import { claudeRouter } from "./router.ts";
 import {
   CODE_MINUTES,
   CODE_TRIES,
@@ -204,7 +203,6 @@ export function smsJobHandlers(db: SupabaseClient, deps: SmsServerDeps, appUrl: 
             { workspace, threadId, text },
             {
               client,
-              router: client ? claudeRouter(client as Parameters<typeof claudeRouter>[0]) : null,
               store,
               emit,
               log,

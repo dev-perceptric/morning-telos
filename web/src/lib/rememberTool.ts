@@ -1,4 +1,4 @@
-// The remember tool: a teammate saves one short, lasting fact about the business (src/lib/memory.ts). Deduped, at
+// The remember tool: Telos saves one short, lasting fact about the business (src/lib/memory.ts). Deduped, at
 // most 500 characters and 200 facts per workspace, and never a secret. It only writes inside Morning Telos, so it
 // needs no approval. A standalone AgentTool (src/lib/agentLoop.ts): the database comes in as a MemoryStore.
 import type { AgentTool } from "./agentLoop.ts";
@@ -26,7 +26,7 @@ export function rememberTool(store: MemoryStore): AgentTool {
         await store.replace(plan.id, { fact: plan.fact, thread_id: ctx.threadId });
         return { content: MEMORY_MESSAGES.updated };
       }
-      const added = await store.add({ agent: input.just_me === true ? ctx.agent : null, fact: plan.fact, thread_id: ctx.threadId });
+      const added = await store.add({ agent: null, fact: plan.fact, thread_id: ctx.threadId });
       return { content: added ? MEMORY_MESSAGES.saved : MEMORY_MESSAGES.same };
     },
   };

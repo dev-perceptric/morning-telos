@@ -1,9 +1,10 @@
 // A person's own inbox: reading Gmail and Outlook into one shape, sorting, labels, drafts and one whole read, with a
 // fake inbox and a fake Claude (src/lib/mail.ts, src/lib/mailSync.ts). Nothing reaches Composio or Anthropic.
 import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { AppSetupError, reconnectText } from "../src/lib/composio/actions.ts";
-import { canReply, draftPrompt, draftSystem, draftWords, gmailMails, LABELS, newestByThread, outlookMails, personOf, readDraft, readSorted, SORT_SCHEMA, sortPrompt, withCategory, type Mail } from "../src/lib/mail.ts";
+import { canCheck, canReply, draftPrompt, draftSystem, draftWords, gmailMails, LABELS, linkParts, newestByThread, openNotes, openThread, outlookMails, personOf, readDraft, readSorted, replyTarget, SORT_SCHEMA, sortPrompt, withCategory, type Mail } from "../src/lib/mail.ts";
 import { DRAFTS_PER_SYNC, LOOK_BACK_MS, MAIL_ACTIONS, MailPause, nextSyncAt, syncMailbox, writeDraft, type Box, type Known, type MailDeps, type SavedThread } from "../src/lib/mailSync.ts";
 import { parseRoute, routePath } from "../src/lib/routes.ts";
 import type { AskClaude } from "../src/lib/siteScan.ts";
@@ -93,6 +94,60 @@ test("nextSyncAt waits 5 minutes, then doubles, up to 6 hours", () => {
 
 test("the sync can only read, label and draft", () => {
   for (const slug of Object.values(MAIL_ACTIONS).flat()) assert.doesNotMatch(slug, /SEND|DELETE|TRASH|ARCHIVE|FORWARD|FILTER/, slug);
+});
+
+test("only the send route can send: nothing else loads it, so the worker and Telos's tools can't", () => {
+  const files = readdirSync("src", { recursive: true, encoding: "utf8" }).filter((f) => /\.tsx?$/.test(f));
+  const loads = files.filter((f) => /sendReply["']|mailbox\/send\/sendReply/.test(readFileSync(`src/${f}`, "utf8").replace(/^\s*\/\/.*$/gm, "")));
+  assert.deepEqual(loads, ["app/api/mailbox/send/route.ts"]);
+  const route = files.filter((f) => readFileSync(`src/${f}`, "utf8").includes("/api/mailbox/send\""));
+  assert.deepEqual(route, ["components/MailInbox.tsx"]);
+});
+
+// ─────────────── the open email on the page ───────────────
+
+test("replyTarget: the newest email from someone else, at their Reply-To, and never a robot", () => {
+  const theirs = mail({ id: "a", at: at(9) });
+  assert.equal(replyTarget([theirs, mail({ id: "b", at: at(5), mine: true }), mail({ id: "c", at: at(1), draft: true })])!.mail.id, "a");
+  assert.equal(replyTarget([mail({ mine: true })]), null);
+  assert.equal(replyTarget([mail({ fromEmail: "no-reply@x.com" })]), null);
+  const form = gmailMails({ messages: [g({ sender: "Web form <no-reply@forms.com>", payload: { headers: [{ name: "Reply-To", value: "Cy <Cy@x.com>" }] } })] }, null);
+  assert.equal(replyTarget(form)!.to, "cy@x.com");
+  const o = { id: "o1", conversationId: "c1", from: { emailAddress: { name: "Bo", address: "bo@acme.com" } }, replyTo: [{ emailAddress: { address: "desk@acme.com" } }], receivedDateTime: at(3) };
+  assert.equal(replyTarget(outlookMails({ value: [o] }, () => false))!.to, "desk@acme.com");
+});
+
+test("openThread: oldest first without drafts, quotes tucked away, and the newest id to check before sending", () => {
+  const o = openThread([mail({ id: "2", at: at(1), text: "Any news?\n\nOn Mon, Ana wrote:\n> Let me check." }), mail({ id: "1", at: at(9), mine: true, text: "Let me\n\n\ncheck." }), mail({ id: "3", at: at(0), draft: true, text: "SECRET DRAFT" })]);
+  assert.deepEqual(o.messages.map((m) => [m.id, m.text, Boolean(m.full)]), [["1", "Let me\n\ncheck.", false], ["2", "Any news?", true]]);
+  assert.deepEqual([o.last, o.reply, o.draftThere], ["2", { name: "Bo Diaz", email: "bo@acme.com" }, true]);
+  assert.doesNotMatch(JSON.stringify(o), /SECRET DRAFT/);
+  assert.deepEqual(openThread([]), { messages: [], last: "", reply: null, draftThere: false });
+});
+
+test("linkParts: only web addresses become links, and every character stays", () => {
+  const text = "See https://x.com/a?b=1. Or (http://y.com), javascript:alert(1) <b>";
+  const parts = linkParts(text);
+  assert.deepEqual(parts.flatMap((p) => p.href ?? []), ["https://x.com/a?b=1", "http://y.com"]);
+  assert.equal(parts.map((p) => p.t).join(""), text);
+});
+
+test("openNotes finds what a draft left to fill in", () => {
+  assert.deepEqual(openNotes("It's [price] on [date]."), ["[price]", "[date]"]);
+  assert.deepEqual(openNotes("It's $60."), []);
+});
+
+test("canCheck: a half minute between reads, never two at once, and a failed or stuck read doesn't lock the inbox", () => {
+  const box = (o: Partial<Parameters<typeof canCheck>[0]>) => canCheck({ synced_at: null, next_sync_at: at(0), updated_at: at(60), last_error: null, ...o }, NOW);
+  const started = (sec: number) => new Date(NOW - sec * 1000 + 300_000).toISOString();
+  const ago = (sec: number) => new Date(NOW - sec * 1000).toISOString();
+  assert.equal(box({}), true, "just connected");
+  assert.equal(box({ next_sync_at: started(60) }), false, "being read now");
+  assert.equal(box({ next_sync_at: started(200) }), true, "stuck");
+  assert.equal(box({ next_sync_at: started(60), synced_at: ago(10) }), false, "read moments ago");
+  assert.equal(box({ next_sync_at: started(60), synced_at: ago(40) }), true);
+  assert.equal(box({ next_sync_at: at(-300), last_error: "x", updated_at: ago(40) }), true, "a failure waiting hours can still be tried by hand");
+  assert.equal(box({ next_sync_at: at(-300), last_error: "x", updated_at: ago(5) }), false);
 });
 
 // ─────────────── one whole read ───────────────
@@ -234,8 +289,8 @@ test("Outlook: our category joins theirs, the last message's comes off, and the 
   assert.deepEqual(w.ran.at(-1), { slug: "OUTLOOK_CREATE_DRAFT_REPLY", args: { user_id: "me", message_id: "o2", comment: "Hi Bo, it's [price]. Ana" } });
 });
 
-test("draftWords says where the draft is, and the page has its own address", () => {
-  assert.equal(draftWords({ label: "reply", draft_state: "ready" }, "Gmail"), "Ready in Gmail. Open it to change it and send.");
+test("draftWords says how the draft stands, and the page has its own address", () => {
+  assert.equal(draftWords({ label: "reply", draft_state: "ready" }, "Gmail"), "Telos wrote this reply. Change anything you like, then send it.");
   assert.equal(draftWords({ label: "fyi", draft_state: "none" }, "Gmail"), "");
   assert.deepEqual(parseRoute("/inbox"), { page: "inbox" });
   assert.equal(routePath({ page: "inbox" }), "/inbox");

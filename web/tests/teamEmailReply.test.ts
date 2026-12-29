@@ -5,9 +5,9 @@ import test from "node:test";
 import { markdownHtml, markdownText } from "../src/lib/emailMarkdown.ts";
 import { MAX_REFERENCES, replyFrom, replyFromName, replyHeaders, teamReplyEmail } from "../src/lib/teamEmailReply.ts";
 
-test("from: '<Teammate> at Morning Telos' at the workspace's own address", () => {
-  assert.equal(replyFromName("sales"), "Midas at Morning Telos");
-  assert.equal(replyFrom("chief", "acme", "team.morningtelos.com"), "Alexander at Morning Telos <acme@team.morningtelos.com>");
+test("from: 'Telos at Morning Telos' at the workspace's own address", () => {
+  assert.equal(replyFromName("chief"), "Telos at Morning Telos");
+  assert.equal(replyFrom("chief", "acme", "team.morningtelos.com"), "Telos at Morning Telos <acme@team.morningtelos.com>");
 });
 
 test("reply headers: In-Reply-To is the email answered, References the conversation ending with it", () => {
@@ -40,7 +40,7 @@ test("markdown to email HTML: headings, bold, lists, tables with numbers on the 
 
 test("the answer email: subject Re:, the answer, each approval with Approve and Open, and Open in Morning Telos", () => {
   const m = teamReplyEmail({
-    agent: "social",
+    agent: "chief",
     text: "I drafted **3 posts** for next week.",
     subject: "Fwd: posts for next week",
     approvals: [
@@ -51,7 +51,7 @@ test("the answer email: subject Re:, the answer, each approval with Approve and 
     address: "acme@team.morningtelos.com",
   });
   assert.equal(m.subject, "Re: posts for next week");
-  assert.match(m.html, /Leo answered/);
+  assert.match(m.html, /Telos answered/);
   assert.match(m.html, /<strong[^>]*>3 posts<\/strong>/);
   assert.match(m.html, /These 2 need your OK:/);
   assert.match(m.html, /Schedule 3 posts[\s\S]*href="https:\/\/chat.test\/api\/email\/approve\?a=7&amp;t=tok"[^>]*>Approve<\/a>[\s\S]*href="https:\/\/chat.test\/approvals\/7"[^>]*>Open<\/a>/);

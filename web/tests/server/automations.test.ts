@@ -43,12 +43,14 @@ const WS = "11111111-2222-4333-8444-555555555555";
 const OTHER = "11111111-2222-4333-8444-666666666666";
 
 type User = { id: string; email: string; password: string; projectId: string };
-type Flow = { id: string; projectId: string; status: string; name: string };
-const ap = { users: [] as User[], tokens: new Map<string, User>(), flows: new Map<string, Flow>(), connections: [] as Record<string, unknown>[], calls: [] as string[] };
+type Flow = { id: string; projectId: string; status: string; name: string; steps?: string[] };
+const ap = { users: [] as User[], tokens: new Map<string, User>(), flows: new Map<string, Flow>(), connections: [] as Record<string, unknown>[], calls: [] as string[], runs: new Map<string, Record<string, unknown>>(), bodies: [] as Record<string, unknown>[], failAt: "" };
 let n = 0;
 const newId = (p: string) => `${p}${String(++n).padStart(ID_DIGITS, "0")}`;
 const OPENAI = { name: "@activepieces/piece-openai", displayName: "OpenAI", version: "0.1.0", auth: { type: "SECRET_TEXT", displayName: "API key", required: true }, triggers: {}, actions: {} };
-const flowJson = (f: Flow) => ({ id: f.id, projectId: f.projectId, status: f.status, publishedVersionId: "ver0000000001", version: { displayName: f.name, state: "LOCKED", trigger: { name: "trigger", settings: {} } } });
+const flowJson = (f: Flow) => ({ id: f.id, projectId: f.projectId, status: f.status, publishedVersionId: "ver0000000001", version: { id: `ver-${f.id}`, displayName: f.name, state: "LOCKED", trigger: { name: "trigger", settings: {}, nextAction: chain(f.steps ?? []) } } });
+/** The steps the way Activepieces nests them, one inside the other. */
+const chain = (steps: string[]): object | undefined => (steps.length ? { name: steps[0], displayName: steps[0], type: "PIECE", settings: { pieceName: "@activepieces/piece-notes", actionName: "add_note" }, nextAction: chain(steps.slice(1)) } : undefined);
 
 globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) => {
   const url = new URL(typeof input === "string" || input instanceof URL ? input : input.url);
@@ -86,10 +88,26 @@ globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) =>
   }
   if (path === "/v1/app-connections") return j(HTTP.ok, { data: ap.connections.filter((c) => c.projectId === me.projectId) });
   if (path === "/v1/flows") return url.searchParams.get("projectId") === me.projectId ? j(HTTP.ok, { data: [...ap.flows.values()].filter((f) => f.projectId === me.projectId).map(flowJson) }) : deny();
-  if (path === "/v1/flow-runs") return j(HTTP.ok, { data: [] });
+  if (path === "/v1/flow-runs") return j(HTTP.ok, { data: [...ap.runs.values()].filter((r) => r.projectId === me.projectId && r.flowId === (url.searchParams.get("flowId") ?? r.flowId)) });
+  if (path === "/v1/sample-data/test-step") {
+    if (json.projectId !== me.projectId) return deny();
+    const failed = json.stepName === ap.failAt;
+    const run = { id: newId("run"), projectId: me.projectId, flowId: String(json.flowVersionId).slice("ver-".length), status: failed ? "FAILED" : "SUCCEEDED", environment: "TESTING", steps: { [json.stepName]: failed ? { status: "FAILED", errorMessage: "No such sheet" } : { status: "SUCCEEDED", output: { ok: true } } } };
+    ap.runs.set(run.id, run);
+    return j(HTTP.ok, run);
+  }
+  if (path.startsWith("/v1/flow-runs/")) {
+    const run = ap.runs.get(path.slice("/v1/flow-runs/".length));
+    return run && run.projectId === me.projectId ? j(HTTP.ok, run) : j(HTTP.missing, { code: "ENTITY_NOT_FOUND" });
+  }
   const f = ap.flows.get(path.slice("/v1/flows/".length));
   if (!f) return j(HTTP.missing, { code: "ENTITY_NOT_FOUND" });
   if (f.projectId !== me.projectId) return deny();
+  if (method === "DELETE") {
+    ap.flows.delete(f.id);
+    return j(HTTP.empty, null);
+  }
+  if (method === "POST") ap.bodies.push(json);
   if (method === "POST" && json.type === "CHANGE_STATUS") f.status = json.request.status;
   return j(HTTP.ok, flowJson(f));
 }) as typeof fetch;
@@ -105,6 +123,9 @@ beforeEach(() => {
     [`owner2:${OTHER}`, "owner"],
   ]);
   ap.calls = [];
+  ap.runs = new Map();
+  ap.bodies = [];
+  ap.failAt = "";
 });
 
 const post = (user: string | null, body: Record<string, unknown>) =>
@@ -114,7 +135,7 @@ const signUps = () => ap.calls.filter((c) => c === "POST /v1/authentication/sign
 test("who can do what: members see the tab, owners and admins connect apps, editors switch automations on and off", async () => {
   assert.equal((await post(null, { workspaceId: WS, action: "overview" })).status, HTTP.unauthorized);
   assert.equal((await post("owner2", { workspaceId: WS, action: "overview" })).status, HTTP.forbidden, "another workspace's owner");
-  assert.equal((await post("viewer1", { workspaceId: WS, action: "nope" })).status, HTTP.missing);
+  for (const action of ["nope", "toString", ""]) assert.equal((await post("viewer1", { workspaceId: WS, action })).status, HTTP.missing, action);
   const viewer = await post("viewer1", { workspaceId: WS, action: "connect", app: "openai", answers: { secret_text: "sk-1" } });
   assert.equal(viewer.status, HTTP.forbidden);
   assert.deepEqual(await viewer.json(), { error: "Only owners and admins can connect apps." });
@@ -164,6 +185,90 @@ test("switching an automation on or off works only on the workspace's own; anoth
   assert.equal(theirs.status, "ENABLED", "the other workspace's automation didn't change");
   const flows = (await (await post("viewer1", { workspaceId: WS, action: "overview" })).json()).flows;
   assert.deepEqual(flows.map((f: { name: string }) => f.name), ["Mine"]);
+});
+
+/** One automation in each workspace, each with two steps. */
+async function twoFlows() {
+  await post("owner1", { workspaceId: WS, action: "connect", app: "openai", answers: { secret_text: "sk-1" } });
+  await post("owner2", { workspaceId: OTHER, action: "connect", app: "openai", answers: { secret_text: "sk-2" } });
+  const rows = db.tables.automation_accounts as { workspace_id: string; ap_project_id: string }[];
+  const add = (ws: string, name: string): Flow => {
+    const f = { id: newId("flw"), projectId: rows.find((r) => r.workspace_id === ws)!.ap_project_id, status: "DISABLED", name, steps: ["step_1", "step_2"] };
+    ap.flows.set(f.id, f);
+    return f;
+  };
+  const flows = { mine: add(WS, "Mine"), theirs: add(OTHER, "Theirs") };
+  ap.calls = [];
+  return flows;
+}
+const tested = () => ap.calls.filter((c) => c === "POST /v1/sample-data/test-step").length;
+
+test("flow: any member reads one automation with its steps and its runs; strangers don't", async () => {
+  const { mine } = await twoFlows();
+  await post("editor1", { workspaceId: WS, action: "test", flowId: mine.id });
+  const res = await post("viewer1", { workspaceId: WS, action: "flow", flowId: mine.id });
+  assert.equal(res.status, HTTP.ok);
+  const body = await res.json();
+  assert.deepEqual([body.flow.id, body.flow.name, body.flow.on, body.flow.steps.map((s: { name: string }) => s.name)], [mine.id, "Mine", false, ["step_1", "step_2"]]);
+  assert.deepEqual(body.runs.map((r: { flowId: string; test: boolean }) => [r.flowId, r.test]), [[mine.id, true], [mine.id, true]]);
+  assert.equal((await post("owner2", { workspaceId: WS, action: "flow", flowId: mine.id })).status, HTTP.forbidden);
+  assert.equal((await post(null, { workspaceId: WS, action: "flow", flowId: mine.id })).status, HTTP.unauthorized);
+});
+
+test("test: an editor's own click runs each step once, with the sample, and saves no approval", async () => {
+  const { mine } = await twoFlows();
+  const res = await post("editor1", { workspaceId: WS, action: "test", flowId: mine.id, sample: { body: { email: "ana@example.com" } } });
+  assert.equal(res.status, HTTP.ok);
+  const body = await res.json();
+  assert.equal(body.ok, true);
+  assert.deepEqual(body.steps.map((s: { step: string; status: string }) => [s.step, s.status]), [["step_1", "SUCCEEDED"], ["step_2", "SUCCEEDED"]]);
+  assert.equal(tested(), 2);
+  assert.deepEqual(ap.bodies, [{ type: "SAVE_SAMPLE_DATA", request: { stepName: "trigger", payload: { body: { email: "ana@example.com" } }, type: "OUTPUT" } }]);
+  assert.equal((db.tables.approvals ?? []).length, 0);
+  assert.equal(mine.status, "DISABLED", "testing never turns it on");
+});
+
+test("test: stops at the first step that fails, with its reason", async () => {
+  const { mine } = await twoFlows();
+  ap.failAt = "step_1";
+  const body = await (await post("editor1", { workspaceId: WS, action: "test", flowId: mine.id })).json();
+  assert.deepEqual(body, { ok: false, steps: [{ step: "step_1", status: "FAILED", output: "No such sheet" }] });
+  assert.equal(tested(), 1);
+  // An automation with no steps tested nothing, so it didn't pass.
+  mine.steps = [];
+  assert.deepEqual(await (await post("editor1", { workspaceId: WS, action: "test", flowId: mine.id })).json(), { ok: false, steps: [] });
+});
+
+test("delete: an editor's own click removes the automation", async () => {
+  const { mine, theirs } = await twoFlows();
+  const res = await post("editor1", { workspaceId: WS, action: "delete", flowId: mine.id });
+  assert.deepEqual([res.status, await res.json()], [HTTP.ok, { ok: true }]);
+  assert.ok(!ap.flows.has(mine.id));
+  assert.ok(ap.flows.has(theirs.id));
+});
+
+test("test and delete: viewers, strangers and signed-out people are refused before anything is called", async () => {
+  const { mine } = await twoFlows();
+  for (const action of ["test", "delete"]) {
+    assert.equal((await post("viewer1", { workspaceId: WS, action, flowId: mine.id })).status, HTTP.forbidden, action);
+    assert.equal((await post("owner2", { workspaceId: WS, action, flowId: mine.id })).status, HTTP.forbidden, action);
+    assert.equal((await post(null, { workspaceId: WS, action, flowId: mine.id })).status, HTTP.unauthorized, action);
+  }
+  assert.deepEqual(ap.calls, []);
+  assert.ok(ap.flows.has(mine.id));
+});
+
+test("flow, test and delete refuse another workspace's automation, and a made-up id", async () => {
+  const { theirs } = await twoFlows();
+  for (const action of ["flow", "test", "delete"]) {
+    for (const flowId of [theirs.id, "../flows", undefined]) {
+      const res = await post("owner1", { workspaceId: WS, action, flowId });
+      assert.equal(res.status, HTTP.bad, `${action} ${flowId}`);
+      assert.ok(!JSON.stringify(await res.json()).includes("Theirs"), action);
+    }
+  }
+  assert.equal(tested(), 0);
+  assert.ok(ap.flows.has(theirs.id));
 });
 
 test("off: the tab says so and nothing is called", async () => {

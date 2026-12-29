@@ -1,21 +1,18 @@
 // Pages inside the one client app (src/app/[[...slug]]). The address bar holds the page, so links and Back work.
-import { agentByGod, isAgentKey, type AgentKey } from "./team.ts";
 import { can, inviteTokenFromPath, type Action, type Role } from "./workspace.ts";
 
-export type SettingsTab = "general" | "account" | "notifications" | "brand" | "members" | "billing" | "social" | "apps" | "skills" | "email" | "extension" | "text" | "connected";
+export type SettingsTab = "telos" | "knowledge" | "memory" | "general" | "account" | "notifications" | "brand" | "members" | "billing" | "social" | "apps" | "skills" | "email" | "extension" | "text" | "connected";
 export type Route =
   | { page: "home" }
   | { page: "useCases" }
   // Every chat. One chat is "thread".
   | { page: "chats" }
   | { page: "thread"; id: string | null }
-  | { page: "team" }
-  | { page: "agent"; key: AgentKey }
+  | { page: "work"; work: WorkPage }
   | { page: "billing" }
   | { page: "knowledge" }
   // The first step after sign-up, and again from Home until Knowledge has a doc (src/components/KnowledgeStart.tsx).
   | { page: "knowledgeStart" }
-  | { page: "routines" }
   | { page: "automations" }
   | { page: "integrations" }
   | { page: "memory" }
@@ -30,6 +27,36 @@ export type Route =
   // The staff console. Its routes answer 404 to anyone who isn't staff (src/lib/staff.ts).
   | { page: "staff"; id: string | null };
 
+/** What Telos works on, each on a page that cards in the chat and search open. */
+export const WORK = {
+  goals: { title: "Goals", sub: "What you're working toward, and how it's going." },
+  leads: { title: "Leads", sub: "People who might buy, and the next step with each one." },
+  replies: { title: "Customer replies", sub: "Answers Telos wrote for you. Nothing goes out until you say yes." },
+  calendar: { title: "Calendar", sub: "Your meetings, and invites waiting for your OK." },
+  campaigns: { title: "Campaigns", sub: "Emails to your list. Telos writes them, and you press send." },
+  posts: { title: "Posts", sub: "Your social calendar, with posts waiting for your OK." },
+  visibility: { title: "Visibility", sub: "How people find you on Google and in AI answers." },
+} as const;
+export type WorkPage = keyof typeof WORK;
+const isWork = (v: string): v is WorkPage => Object.hasOwn(WORK, v);
+/**
+ * Where the old teammate pages (/team/sales, /team/hermes) go now. Emails already sent and saved links still use them.
+ * A name that isn't here opens Telos's settings.
+ */
+const OLD_TEAM: Record<string, Route> = Object.fromEntries(
+  (
+    [
+      ["goals", "chief", "alexander", "athena"],
+      ["leads", "sales", "midas", "hermes"],
+      ["replies", "support", "irene", "hestia"],
+      ["calendar", "forms", "cleo", "hora"],
+      ["campaigns", "email", "cyrus", "iris"],
+      ["posts", "social", "leo", "aphrodite"],
+      ["visibility", "seo", "theseus", "artemis"],
+    ] as [WorkPage, ...string[]][]
+  ).flatMap(([work, ...names]) => names.map((n) => [n, { page: "work", work } as Route])),
+);
+
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 /** One Settings section: its address, its label, its icon and who sees it. */
@@ -41,14 +68,23 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
     items: [
       { id: "account", label: "Account", icon: "user", sub: "Who you are signed in as." },
       { id: "notifications", label: "Notifications", icon: "bell", sub: "Which emails you get from us.", ownerOnly: true },
-      { id: "text", label: "Text your team", icon: "message", sub: "Reach your team by text or Telegram, and hear from them when something needs you.", need: "chat" },
+      { id: "text", label: "Text Telos", icon: "message", sub: "Reach Telos by text or Telegram, and hear back when something needs you.", need: "chat" },
+    ],
+  },
+  {
+    label: "Telos",
+    items: [
+      { id: "telos", label: "How Telos works", icon: "bolt", sub: "What Telos may do without asking you first." },
+      { id: "knowledge", label: "Knowledge", icon: "book", sub: "What Telos knows about your business." },
+      { id: "memory", label: "Memory", icon: "idea", sub: "Facts Telos picked up along the way." },
+      { id: "skills", label: "Skills", icon: "file", sub: "How Telos does each job." },
     ],
   },
   {
     label: "Workspace",
     items: [
       { id: "general", label: "General", icon: "building", sub: "Your business name, website and time zone." },
-      { id: "brand", label: "Brand", icon: "palette", sub: "The colors and fonts your team writes in.", need: "editSettings" },
+      { id: "brand", label: "Brand", icon: "palette", sub: "The colors and fonts Telos writes in.", need: "editSettings" },
       { id: "members", label: "Members", icon: "team", sub: "The people in this workspace and what they can do." },
       { id: "billing", label: "Plans & billing", icon: "card", sub: "Your plan and your AI credits." },
     ],
@@ -56,12 +92,11 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
   {
     label: "Connections",
     items: [
-      { id: "social", label: "Social accounts", icon: "message", sub: "The accounts your team posts to." },
-      { id: "apps", label: "Apps", icon: "grid", sub: "The tools your team can read and work in." },
-      { id: "email", label: "Team email", icon: "mail", sub: "An address that sends email straight to your team." },
-      { id: "skills", label: "Skills", icon: "idea", sub: "How your team does each job." },
-      { id: "extension", label: "Chrome extension", icon: "puzzle", sub: "Send any web page to your team." },
-      { id: "connected", label: "Connected apps", icon: "shield", sub: "AI apps like Claude and ChatGPT that reach your team as you." },
+      { id: "social", label: "Social accounts", icon: "message", sub: "The accounts Telos posts to." },
+      { id: "apps", label: "Apps", icon: "grid", sub: "The tools Telos can read and work in." },
+      { id: "email", label: "Email Telos", icon: "mail", sub: "An address that sends email straight to Telos." },
+      { id: "extension", label: "Chrome extension", icon: "puzzle", sub: "Send any web page to Telos." },
+      { id: "connected", label: "Connected apps", icon: "shield", sub: "AI apps like Claude and ChatGPT that reach Telos as you." },
     ],
   },
 ];
@@ -71,7 +106,7 @@ export const settingsGroups = (role: Role) =>
   SETTINGS_GROUPS.map((g) => ({ ...g, items: g.items.filter((i) => (i.ownerOnly ? role === "owner" : i.need ? can(role, i.need) : true)) })).filter((g) => g.items.length);
 
 /** A section's address. Billing keeps /billing, where Stripe sends people back. Apps is the Integrations page. */
-const TAB_PATHS: Partial<Record<SettingsTab, string>> = { general: "/settings", billing: "/billing", apps: "/integrations" };
+const TAB_PATHS: Partial<Record<SettingsTab, string>> = { general: "/settings", billing: "/billing", knowledge: "/knowledge", memory: "/memory", apps: "/integrations" };
 export const settingsPath = (tab: SettingsTab) => TAB_PATHS[tab] ?? `/settings/${tab}`;
 
 /** A section's label and short line. */
@@ -87,6 +122,9 @@ export function parseRoute(path: string): Route {
   if (p === "/settings/social/return") return { page: "socialReturn" };
   // Settings, Apps is the Integrations page now. The old address still opens it.
   if (p === "/settings/apps" || p === "/integrations") return { page: "integrations" };
+  if (p === "/settings/telos" || p === "/team") return { page: "settings", tab: "telos" };
+  if (p === "/settings/knowledge") return { page: "knowledge" };
+  if (p === "/settings/memory") return { page: "memory" };
   if (p === "/settings/skills") return { page: "settings", tab: "skills" };
   if (p === "/settings/extension") return { page: "settings", tab: "extension" };
   if (p === "/settings/connected") return { page: "settings", tab: "connected" };
@@ -98,12 +136,11 @@ export function parseRoute(path: string): Route {
   if (p === "/settings/billing") return { page: "billing" };
   if (p === "/use-cases") return { page: "useCases" };
   if (p === "/chats") return { page: "chats" };
-  if (p === "/team") return { page: "team" };
-  // One teammate's own page, like the current app's #agent/<key>.
-  // Their name works too: /team/alexander opens the same page as /team/chief.
-  const agent = /^\/team\/([a-z]+)$/i.exec(p);
-  const key = agent ? (isAgentKey(agent[1]) ? agent[1] : agentByGod(agent[1])) : null;
-  if (key) return { page: "agent", key };
+  const work = /^\/work\/([a-z]+)$/.exec(p);
+  if (work && isWork(work[1])) return { page: "work", work: work[1] };
+  const old = /^\/team\/([a-z]+)$/i.exec(p)?.[1].toLowerCase();
+  if (old === "web" || old === "archon" || old === "hephaestus") return { page: "automations" };
+  if (old) return Object.hasOwn(OLD_TEAM, old) ? OLD_TEAM[old] : { page: "settings", tab: "telos" };
   // Stripe Checkout and the billing portal come back here.
   if (p === "/billing") return { page: "billing" };
   // A new chat is /chat until its first reply names the thread, then /chat/<thread id>.
@@ -112,9 +149,8 @@ export function parseRoute(path: string): Route {
   if (chat && UUID.test(chat[1])) return { page: "thread", id: chat[1].toLowerCase() };
   if (p === "/knowledge") return { page: "knowledge" };
   if (p === "/knowledge/start") return { page: "knowledgeStart" };
-  // Jobs in the menu (src/lib/menu.ts) opens on Routines.
-  if (p === "/routines" || p === "/jobs") return { page: "routines" };
-  if (p === "/automations") return { page: "automations" };
+  // Routines are schedules on the Automations tab now.
+  if (p === "/automations" || p === "/routines" || p === "/jobs") return { page: "automations" };
   if (p === "/memory") return { page: "memory" };
   if (p === "/meetings") return { page: "meetings" };
   if (p === "/inbox") return { page: "inbox" };
@@ -137,12 +173,10 @@ export function routePath(r: Route): string {
   if (r.page === "thread") return r.id ? `/chat/${r.id}` : "/chat";
   if (r.page === "chats") return "/chats";
   if (r.page === "useCases") return "/use-cases";
-  if (r.page === "team") return "/team";
-  if (r.page === "agent") return `/team/${r.key}`;
+  if (r.page === "work") return `/work/${r.work}`;
   if (r.page === "billing") return "/billing";
   if (r.page === "knowledge") return "/knowledge";
   if (r.page === "knowledgeStart") return "/knowledge/start";
-  if (r.page === "routines") return "/routines";
   if (r.page === "automations") return "/automations";
   if (r.page === "integrations") return "/integrations";
   if (r.page === "memory") return "/memory";

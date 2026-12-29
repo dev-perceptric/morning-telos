@@ -5,7 +5,6 @@ import type { ToolDef } from "./agentLoop.ts";
 import type { Lead } from "./leads.ts";
 import type { Meeting } from "./meetingNotes.ts";
 import { sortTodos, spaceTimeline, type Space, type SpaceItem } from "./spaces.ts";
-import type { AgentKey } from "./team.ts";
 import type { ToolSource } from "./toolRegistry.ts";
 
 export type SpaceToolDeps = {
@@ -14,8 +13,6 @@ export type SpaceToolDeps = {
   open: (workspaceId: string, spaceId: string) => Promise<{ items: SpaceItem[]; meetings: Meeting[]; leads: Lead[] }>;
 };
 
-/** Who works with clients: Alexander, Midas, Irene and Cleo. */
-export const SPACE_READERS: readonly AgentKey[] = ["chief", "sales", "support", "forms"];
 const LISTED = 50;
 const TIMELINE = 20;
 const ENTRY_CHARS = 600;
@@ -70,5 +67,5 @@ export function spaceTools(deps: SpaceToolDeps): ToolDef[] {
 export function spaceToolSource(deps: SpaceToolDeps): ToolSource {
   const tools = spaceTools(deps);
   // Only once the workspace has a Space, so nobody hears about a page they don't have.
-  return async (ctx) => ({ tools: SPACE_READERS.includes(ctx.agent) && (await deps.list(ctx.workspace.id)).length ? tools : [], missing: [] });
+  return async (ctx) => ({ tools: (await deps.list(ctx.workspace.id)).length ? tools : [], missing: [] });
 }

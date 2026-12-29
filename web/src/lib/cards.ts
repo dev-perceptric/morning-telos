@@ -14,7 +14,7 @@
 // Pure and shared with the browser.
 
 import { setPath } from "./approvals.ts";
-import { AGENTS, agentByGod, isAgentKey, type AgentKey } from "./team.ts";
+import { agentByGod, isAgentKey, type AgentKey } from "./team.ts";
 
 // ─────────────── names the person never sees ───────────────
 
@@ -43,10 +43,10 @@ export const namesInternal = (text: string) => SWAP.some(([re]) => new RegExp(re
 
 /** Kinds that show one teammate's work: leads, a quote, a doc, open times, call notes, a campaign, ads, AI visibility, the morning summary. */
 export const WORK_KINDS = ["lead_list", "quote_preview", "doc_preview", "times", "meeting_notes", "campaign_preview", "ad_results", "visibility", "summary"] as const;
-export const CARD_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "connect_apps", "post_preview", "email_preview", "goal", "plan", "progress", ...WORK_KINDS] as const;
+export const CARD_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "connect_apps", "post_preview", "email_preview", "goal", "plan", "progress", "automation", ...WORK_KINDS] as const;
 export type CardKind = (typeof CARD_KINDS)[number];
 /**
- * Kinds the show_card tool makes. Goal, plan and progress come from set_goal, set_plan and log_progress. A campaign
+ * Kinds the show_card tool makes. Goal, plan and progress come from set_goal, set_plan and log_progress, and automation from build_flow and save_schedule. A campaign
  * preview comes only from save_campaign, so it always points at a real draft.
  */
 export const SHOW_KINDS = ["choices", "quick_replies", "table", "chart", "connect", "connect_apps", "post_preview", "email_preview", ...WORK_KINDS.filter((k) => k !== "campaign_preview")] as const;
@@ -77,11 +77,13 @@ export type ChartCard = Base & { kind: "chart"; type: "line" | "bar"; labels: st
 export type ConnectCard = Base & { kind: "connect"; app: string; text: string };
 /** One app on a connect_apps card, with why it helps. */
 export type ConnectAppItem = { app: string; why: string };
-/** Several apps to connect, each with a short reason, picked with checkboxes (Alexander's connect help). */
+/** Several apps to connect, each with a short reason, picked with checkboxes (Telos's connect help). */
 export type ConnectAppsCard = Base & { kind: "connect_apps"; apps: ConnectAppItem[]; text: string | null };
 export type PostPreviewCard = Base & { kind: "post_preview"; brand: string; posts: PostItem[] };
 export type EmailPreviewCard = Base & { kind: "email_preview"; approval_id: number | null; to: string; subject: string; body: string };
 export type GoalCard = Base & { kind: "goal"; metric: Metric; lead: string; target: number; unit: string; due: string; step: number };
+/** An automation Telos built: a flow (when something happens in an app) or a schedule. Its state is read live, by item. */
+export type AutomationCard = Base & { kind: "automation"; ref: "flow" | "schedule"; item: string };
 export type PlanCard = Base & { kind: "plan"; steps: PlanStep[]; go: string };
 export type ProgressCard = Base & { kind: "progress"; goal_id: string; lead: string; target: number; unit: string; due: string; start: string; current: number; points: Point[]; status: GoalStatus };
 
@@ -89,14 +91,14 @@ export type ProgressCard = Base & { kind: "progress"; goal_id: string; lead: str
 export const CARD_LINKS = {
   approvals: "/approvals",
   meetings: "/meetings",
-  leads: "/team/sales",
-  campaigns: "/team/email",
-  pages: "/team/web",
-  visibility: "/team/seo",
-  posts: "/team/social",
-  calendar: "/team/forms",
-  inbox: "/team/support",
-  goals: "/team/chief",
+  leads: "/work/leads",
+  campaigns: "/work/campaigns",
+  pages: "/automations",
+  visibility: "/work/visibility",
+  posts: "/work/posts",
+  calendar: "/work/calendar",
+  inbox: "/work/replies",
+  goals: "/work/goals",
 } as const;
 export type CardLink = keyof typeof CARD_LINKS;
 export const LINK_NAMES = Object.keys(CARD_LINKS) as CardLink[];
@@ -136,7 +138,7 @@ export type AdResultsCard = Base & { kind: "ad_results"; currency: string; rows:
 export type VisibilityCard = Base & { kind: "visibility"; score: number; change: number | null; period: string | null; trend: number[]; competitors: Competitor[] };
 export type SummaryCard = Base & { kind: "summary"; rows: SummaryRow[] };
 export type WorkCard = LeadListCard | QuotePreviewCard | DocPreviewCard | TimesCard | MeetingNotesCard | CampaignPreviewCard | AdResultsCard | VisibilityCard | SummaryCard;
-export type Card = ChoicesCard | QuickRepliesCard | TableCard | ChartCard | ConnectCard | ConnectAppsCard | PostPreviewCard | EmailPreviewCard | GoalCard | PlanCard | ProgressCard | WorkCard;
+export type Card = ChoicesCard | QuickRepliesCard | TableCard | ChartCard | ConnectCard | ConnectAppsCard | PostPreviewCard | EmailPreviewCard | GoalCard | PlanCard | ProgressCard | AutomationCard | WorkCard;
 
 export type GoalStatus = "on_track" | "needs_you" | "done";
 export const GOAL_STATUS_LABEL: Record<GoalStatus, string> = { on_track: "On track", needs_you: "Needs you", done: "Done" };
@@ -284,7 +286,7 @@ function day(v: unknown, path: string): string {
 function teammate(v: unknown, path: string, fallback: AgentKey): AgentKey {
   if (v === undefined || v === null || v === "") return fallback;
   const k = isAgentKey(v) ? v : agentByGod(v);
-  if (!k) bad(path, "must be a teammate's name, like Leo");
+  if (!k) bad(path, "must be left out, or be Telos");
   return k as AgentKey;
 }
 
@@ -496,6 +498,14 @@ const READERS: Record<CardKind, { fields: string[]; read: Reader }> = {
       }),
       go: maybeText(o.go, "go", LIMITS.submit) ?? "Go",
     }),
+  },
+  automation: {
+    fields: ["ref", "item"],
+    read: (o) => {
+      const item = text(o.item, "item", 64);
+      if (!/^[A-Za-z0-9_-]{8,64}$/.test(item)) bad("item", "must be an automation's id");
+      return { kind: "automation", ref: oneOf(o.ref, "ref", ["flow", "schedule"] as const), item };
+    },
   },
   progress: {
     fields: ["goal_id", "lead", "target", "unit", "due", "start", "current", "points", "status"],
@@ -915,7 +925,7 @@ export const goalStartText = (g: { lead: string; target: number; unit: string; d
 
 /** The person's answer to a plan's Go, naming the steps they kept, in order. */
 export const planGoText = (steps: { title: string; agent: AgentKey }[]) =>
-  `Go. Run the plan: ${steps.map((s, i) => `${i + 1}. ${s.title.replace(/[.\s]+$/, "")} (${AGENTS[s.agent].god}).`).join(" ")}`;
+  `Go. Run the plan: ${steps.map((s, i) => `${i + 1}. ${s.title.replace(/[.\s]+$/, "")}.`).join(" ")}`;
 
 /** The meter's words: "12 of 150 followers". */
 export const meterText = (current: number, target: number, unit: string) => `${numLabel(Math.max(0, current))} of ${numLabel(target)} ${unit}`;
@@ -1002,7 +1012,9 @@ export function cardsNote(cards: Card[]): string {
       case "goal":
         return `[Card: goal. ${goalSentence(c)}. Waits for Start.]`;
       case "plan":
-        return `[Card: plan. ${c.steps.map((s, i) => `${i + 1}. ${s.title} (${AGENTS[s.agent].god})`).join(" ")} Waits for ${c.go}.]`;
+        return `[Card: plan. ${c.steps.map((s, i) => `${i + 1}. ${s.title}`).join(" ")} Waits for ${c.go}.]`;
+      case "automation":
+        return `[Card: ${c.ref === "flow" ? "automation" : "schedule"} "${c.title ?? "Untitled"}" (${c.ref === "flow" ? "flow_id" : "schedule_id"} ${c.item}). Its screen shows whether it is on.]`;
       case "progress":
         return `[Card: progress. ${meterText(c.current, c.target, c.unit)}, ${GOAL_STATUS_LABEL[c.status]}.]`;
       case "lead_list":

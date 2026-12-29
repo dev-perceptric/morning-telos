@@ -1,5 +1,5 @@
 // Messaging the team on Telegram: a member taps Connect Telegram in Settings, taps Start in our bot, and then messages
-// the bot to reach their AI team, plus the alerts they turn on. Telegram goes alongside texting (src/lib/sms.ts).
+// the bot to reach Telos, plus the alerts they turn on. Telegram goes alongside texting (src/lib/sms.ts).
 // This file is the pure part (and safe in the browser), shared by the server (src/lib/telegramInbound.ts,
 // src/lib/telegramServer.ts), the Settings screen (src/components/TelegramTeam.tsx), the agent loop and tests: the
 // bot's commands, its replies, the answer format and where alerts go.
@@ -67,7 +67,7 @@ export type TelegramAnswer = {
 
 const plural = (n: number, one: string, many: string) => (n === 1 ? `1 ${one}` : `${n} ${many}`);
 
-/** The message that goes back: "Leo: " and the answer as plain words, then a line about changes waiting for an OK. */
+/** The message that goes back: "Telos: " and the answer as plain words, then a line about changes waiting for an OK. */
 export function telegramAnswer(a: TelegramAnswer): string {
   const waits = a.approvals ? `\n\n${plural(a.approvals, "change waits", "changes wait")} for your OK: ${a.approvalsUrl}` : "";
   return `${a.name}: ${plainReply(a.text)}${waits}`;
@@ -75,7 +75,7 @@ export function telegramAnswer(a: TelegramAnswer): string {
 
 /** The line every Telegram turn starts with, so the teammate answers short and plain. */
 export const TELEGRAM_SAYS =
-  "The person messaged the team on Telegram, and your answer goes back there as plain text. Answer in a few short, plain sentences. No Markdown, tables or cards. For anything long, say the full answer is in the chat in the app.";
+  "The person messaged you on Telegram, and your answer goes back there as plain text. Answer in a few short, plain sentences. No Markdown, tables or cards. For anything long, say the full answer is in the chat in the app.";
 
 /** A Telegram message's words for Claude, after the line above. */
 export const telegramBlock = (text: string) => `${TELEGRAM_SAYS}\n\n${text}`;
@@ -93,8 +93,8 @@ export const TELEGRAM_IN_PER_HOUR = 20;
 
 /** What the bot says back. */
 export const BOT = {
-  welcome: (workspace: string) => `You're connected to ${workspace} in Morning Telos. Send a message here anytime to reach your team. Send /stop to disconnect.`,
-  connectFirst: "To use this bot, open Settings in Morning Telos, go to Text your team, and tap Connect Telegram.",
+  welcome: (workspace: string) => `You're connected to ${workspace} in Morning Telos. Send a message here anytime to reach Telos. Send /stop to disconnect.`,
+  connectFirst: "To use this bot, open Settings in Morning Telos, go to Text Telos, and tap Connect Telegram.",
   badLink: "That link expired or was already used. Open Settings in Morning Telos and tap Connect Telegram again.",
   notLinked: "This chat isn't connected to Morning Telos. Open Settings in Morning Telos and tap Connect Telegram.",
   notMember: "You're no longer on that team in Morning Telos, or you can only view it. Ask the owner for editor access.",
@@ -105,8 +105,8 @@ export const BOT = {
 } as const;
 
 export const TELEGRAM_MESSAGES = {
-  title: "Message your team on Telegram",
-  intro: "Connect Telegram to message your AI team and get answers back there. You can also get alerts there when something needs you.",
+  title: "Message Telos on Telegram",
+  intro: "Connect Telegram to message Telos and get answers back there. You can also get alerts there when something needs you.",
   notSetUp: "Telegram is not set up yet. Check back soon.",
   connect: "Connect Telegram",
   open: "Open Telegram",
@@ -127,5 +127,5 @@ export const TELEGRAM_MESSAGES = {
   viaSmsHint: "Alerts go by text, so the Telegram alerts below are off.",
   quiet: "We never send alerts from 9 pm to 8 am in your time zone. They wait until morning.",
   notLinked: "Connect Telegram first.",
-  viewers: "Viewers can't message the team. Ask the owner for editor access.",
+  viewers: "Viewers can't message Telos. Ask the owner for editor access.",
 } as const;

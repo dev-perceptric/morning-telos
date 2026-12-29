@@ -1,6 +1,6 @@
-// Cyrus's campaign tools (src/lib/campaigns.ts): save_campaign writes or changes a draft on his Campaigns tab, and
+// Telos's campaign tools (src/lib/campaigns.ts): save_campaign writes or changes a draft on his Campaigns tab, and
 // mailing_lists says who's on the business's lists. Nothing is sent: the person approves a campaign on the tab, which
-// schedules it (src/lib/emailWork.ts). So they need no approval. Only Cyrus gets them. Pure: the database comes in.
+// schedules it (src/lib/emailWork.ts). So they need no approval. Only Telos gets them. Pure: the database comes in.
 import type { ToolDef, ToolResult } from "./agentLoop.ts";
 import { CARD_RESULTS } from "./cardTools.ts";
 import { readCard } from "./cards.ts";
@@ -78,8 +78,8 @@ export function campaignTools(deps: CampaignToolDeps): ToolDef[] {
   return [save, lists];
 }
 
-/** save_campaign and mailing_lists for Cyrus only. */
+/** save_campaign and mailing_lists for Telos only. */
 export function campaignToolSource(deps: CampaignToolDeps): ToolSource {
   const tools = campaignTools(deps);
-  return async (ctx) => ({ tools: ctx.agent === "email" ? tools : [], missing: [] });
+  return async () => ({ tools, missing: [] });
 }

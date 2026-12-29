@@ -1,4 +1,4 @@
-// MoltSets (developer.moltsets.com): a B2B database of people and companies. Midas searches it for new leads
+// MoltSets (developer.moltsets.com): a B2B database of people and companies. Telos searches it for new leads
 // (prospectTools.ts). Every tool is POST https://api.moltsets.com/api/v1/tools/<name> with a bearer key. A miss is
 // HTTP 200 with status "not_found" and costs nothing; errors come back as { error: { code, message } }.
 // Copied from Omniscient's src/lib/enrichment/moltsets.ts and trimmed to the two searches. A hiccup (timeout, dropped

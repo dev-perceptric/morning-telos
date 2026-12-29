@@ -6,6 +6,9 @@
 /* Chat menus, pins and the chat list filter. */
 @import "./threads.css";
 @import "./figures.css";
+@import "./inbox.css";
+/* The look, the Automations tab and the screen beside a chat. Last, so it wins. */
+@import "./telos.css";
 
 /* Morning Telos colors and fonts: the MorningTelos design system (warm neutrals, Claude orange, Inter like Omniscient). Same values as :root in mt.css. */
 @theme {

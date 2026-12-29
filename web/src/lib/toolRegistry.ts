@@ -1,4 +1,4 @@
-// The AI team's tool registry: a list of tool sources, put together for one agent in one workspace.
+// Telos's tool registry: a list of tool sources, put together for one agent in one workspace.
 // A tool source is anything that, given the agent and workspace (ToolContext), returns that agent's tools and the
 // services it should have but can't use right now. Sources: Arrowsterr and Capybaroar through the workspace's brand
 // keys (productTools.ts), the customer's own apps through Composio (composio/appAction.ts), search_knowledge

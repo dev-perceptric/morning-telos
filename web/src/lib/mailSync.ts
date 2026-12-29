@@ -18,6 +18,7 @@ import {
   readDraft,
   readSorted,
   readVoice,
+  replyTarget,
   sortPrompt,
   SORT_SCHEMA,
   SORT_SYSTEM,
@@ -48,6 +49,8 @@ export const LOOK_BACK_MS = 3 * DAY;
 const OVERLAP_MS = 10 * MINUTE;
 const PAGE = 50;
 const MAX_PAGES = 3;
+/** Outlook's newest messages of one thread. */
+const THREAD_TOP = 25;
 const SORT_AT_ONCE = 20;
 /** Drafts per read, so a full first inbox doesn't use the month's credits at once. The page writes the others on request. */
 export const DRAFTS_PER_SYNC = 5;
@@ -101,7 +104,7 @@ const day = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 
 // ─────────────── reading ───────────────
 
-const OUTLOOK_FIELDS = ["id", "conversationId", "from", "toRecipients", "subject", "bodyPreview", "receivedDateTime", "sentDateTime", "isDraft", "webLink", "categories"];
+const OUTLOOK_FIELDS = ["id", "conversationId", "from", "toRecipients", "subject", "bodyPreview", "receivedDateTime", "sentDateTime", "isDraft", "webLink", "categories", "replyTo"];
 
 async function pages(read: (token: string) => Promise<unknown>, take: (d: unknown) => Mail[]): Promise<Mail[]> {
   const out: Mail[] = [];
@@ -133,11 +136,11 @@ export async function readSince(box: Pick<Box, "toolkit" | "address">, sinceMs: 
 }
 
 /** One thread's messages, with their text. */
-async function readThread(box: Pick<Box, "toolkit" | "address">, thread: string, run: MailDeps["run"]): Promise<Mail[]> {
+export async function readThread(box: Pick<Box, "toolkit" | "address">, thread: string, run: MailDeps["run"]): Promise<Mail[]> {
   if (box.toolkit === "gmail") return gmailMails(await run("GMAIL_FETCH_MESSAGE_BY_THREAD_ID", { user_id: "me", thread_id: thread }), box.address);
   // Outlook only sorts by a field that its filter names first, so the filter starts with a date every email passes.
   const filter = `receivedDateTime ge 1990-01-01T00:00:00Z and conversationId eq '${thread.replace(/'/g, "''")}'`;
-  const d = await run("OUTLOOK_LIST_MESSAGES", { user_id: "me", folder: "allfolders", filter, orderby: ["receivedDateTime desc"], top: 10, select: [...OUTLOOK_FIELDS, "body"] });
+  const d = await run("OUTLOOK_LIST_MESSAGES", { user_id: "me", folder: "allfolders", filter, orderby: ["receivedDateTime desc"], top: THREAD_TOP, select: [...OUTLOOK_FIELDS, "body"] });
   return outlookMails(d, (from) => box.address !== null && from === box.address.toLowerCase());
 }
 
@@ -214,16 +217,17 @@ export async function composeReply(mails: Mail[], voice: string | null, d: Pick<
 export async function writeDraft(box: Box, thread: string, d: MailDeps): Promise<{ state: MailThread["draft_state"]; draft: string | null }> {
   const mails = await readThread(box, thread, d.run);
   const last = newestByThread(mails)[0];
+  const target = replyTarget(mails);
   const done = async (state: MailThread["draft_state"], draft: string | null) => {
     await d.saveDraft(thread, { draft, draft_state: state });
     return { state, draft };
   };
   if (mails.some((m) => m.draft)) return done("yours", null);
-  if (!last || !canReply(last)) return done("none", null);
+  if (!last || last.mine || !target) return done("none", null);
   const body = await composeReply(mails, await voiceOf(box, d), d);
   if (!body) return done("failed", null);
   // No subject: Gmail starts a new thread when a reply's draft has one.
-  if (box.toolkit === "gmail") await d.run("GMAIL_CREATE_EMAIL_DRAFT", { user_id: "me", thread_id: thread, recipient_email: last.fromEmail, body, is_html: false });
+  if (box.toolkit === "gmail") await d.run("GMAIL_CREATE_EMAIL_DRAFT", { user_id: "me", thread_id: thread, recipient_email: target.to, body, is_html: false });
   else await d.run("OUTLOOK_CREATE_DRAFT_REPLY", { user_id: "me", message_id: last.id, comment: body });
   return done("ready", body);
 }

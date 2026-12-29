@@ -1,21 +1,20 @@
-// The team emails (src/lib/teamEmails.ts), when each is due (src/lib/lifecycle.ts), the ask= links
-// (src/lib/emailLinks.ts) and the digest's per-teammate counts (src/lib/lifecycleDb.ts). All pure: nothing is sent.
+// The emails from Telos (src/lib/teamEmails.ts), when each is due (src/lib/lifecycle.ts), the ask= links
+// (src/lib/emailLinks.ts) and which areas have done work (src/lib/lifecycleDb.ts). All pure: nothing is sent.
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import test from "node:test";
 import { askFromLink, ASK_MAX, ASK_WAIT_MS, askToKeep, keptAsk, withoutAsk } from "../src/lib/emailLinks.ts";
 import { esc, renderEmail, type Email } from "../src/lib/emailKit.ts";
-import { agentLine, aiAllowanceEmail, trialDay12Email, trialDay7Email, trialEndedEmail, trialLastDayEmail, weeklyDigestEmail } from "../src/lib/emails.ts";
+import { aiAllowanceEmail, trialDay12Email, trialDay7Email, trialEndedEmail, trialLastDayEmail, weeklyDigestEmail } from "../src/lib/emails.ts";
 import { dueEmails, isOptional, needsUsage, nextTrialTip, TIP_DAYS, weeklyTopic, type LifecycleWorkspace } from "../src/lib/lifecycle.ts";
-import { byAgent } from "../src/lib/lifecycleDb.ts";
-import { AGENTS } from "../src/lib/team.ts";
+import { areasDone } from "../src/lib/lifecycleDb.ts";
+import { usedName } from "../src/lib/progress.ts";
 import {
   appLink,
   approvalsWaitingEmail,
   firstChatEmail,
   paymentFailedEmail,
   tipEmail,
-  TEAM_ORDER,
   TOPICS,
   TRIAL_TOPICS,
   welcomeEmail,
@@ -37,7 +36,7 @@ const fresh = (o: Partial<Usage> = {}): Usage => ({ chats: 0, agents: [], apps: 
 const all: [string, Email][] = [
   ["welcome", welcomeEmail(owner)],
   ["first chat", firstChatEmail(owner, unsub)],
-  ["approvals", approvalsWaitingEmail(owner, { agent: "social", count: 3 }, unsub)],
+  ["approvals", approvalsWaitingEmail(owner, { count: 3 }, unsub)],
   ["payment", paymentFailedEmail(owner)],
   ...TOPICS.map((t): [string, Email] => [`tip ${t.id}`, tipEmail(owner, t, `tip_${t.id}`, unsub)]),
   ...WINBACK_DAYS.map((d): [string, Email] => [`winback ${d}`, winbackEmail(owner, d, unsub)]),
@@ -84,15 +83,15 @@ test("every paragraph is one or two lines, and no email runs long", () => {
   }
 });
 
-test("each email shows a teammate's picture from the app's own address, and every picture exists", () => {
+test("each email shows Telos's picture from the app's own address, and every picture exists", () => {
   for (const [name, m] of all) {
     const imgs = [...m.html.matchAll(/<img src="([^"]+)"[^>]*alt="([^"]+)"/g)];
     assert.ok(imgs.length >= 1, name);
     for (const [, src, alt] of imgs) {
-      const k = /^https:\/\/chat\.example\.test\/img\/email\/([a-z]+)(-paused)?\.png$/.exec(src);
+      const k = /^https:\/\/chat\.example\.test\/img\/email\/telos(-paused)?\.png$/.exec(src);
       assert.ok(k, `${name}: ${src}`);
-      assert.equal(alt, AGENTS[k[1] as keyof typeof AGENTS].god, name);
-      assert.ok(existsSync(new URL(`../public/img/email/${k[1]}${k[2] ?? ""}.png`, import.meta.url)), src);
+      assert.equal(alt, "Telos", name);
+      assert.ok(existsSync(new URL(`../public/img/email/telos${k[1] ?? ""}.png`, import.meta.url)), src);
     }
   }
 });
@@ -104,68 +103,101 @@ test("tips, nudges and win-backs carry the unsubscribe link. The welcome and bil
   }
 });
 
-test("a tip comes from its teammate, signs off, and its button types the ask into the app with utm tags", () => {
-  const irene = TOPICS.find((t) => t.id === "support")!;
-  const m = tipEmail(owner, irene, "tip_support", unsub);
-  assert.match(m.text, /^From Irene, Customer Support on your team$/m);
-  assert.match(m.text, /Talk soon, Irene/);
-  const url = new URL(/Ask Irene to check my inbox: (\S+)/.exec(m.text)![1]);
+test("a tip comes from Telos, signs off, and its button types the ask into the app with utm tags", () => {
+  const inbox = TOPICS.find((t) => t.id === "support")!;
+  const m = tipEmail(owner, inbox, "tip_support", unsub);
+  assert.match(m.text, /^From Telos, Your assistant$/m);
+  assert.match(m.text, /Talk soon, Telos/);
+  const url = new URL(/Ask Telos to check my inbox: (\S+)/.exec(m.text)![1]);
   assert.equal(url.origin + url.pathname, "https://chat.example.test/");
   assert.equal(url.searchParams.get("utm_campaign"), "tip_support");
   assert.equal(url.searchParams.get("utm_source"), "email");
-  assert.equal(askFromLink(url.search), irene.button.ask);
+  assert.equal(askFromLink(url.search), inbox.button.ask);
   assert.ok(m.html.includes(`href="${esc(url.toString())}"`));
 });
 
-test("every ask in a tip tags a real teammate, and every topic has its own id", () => {
+test("no email names an old teammate or tags one, and every topic has its own id", () => {
   assert.equal(new Set(TOPICS.map((t) => t.id)).size, TOPICS.length);
   for (const t of TOPICS) {
-    if (t.button.ask) assert.match(t.button.ask, new RegExp(`^@${AGENTS[t.agent].god} `), t.id);
+    if (t.button.ask) assert.doesNotMatch(t.button.ask, /@/, t.id);
     assert.ok(t.button.path.startsWith("/"), t.id);
   }
+  for (const [name, m] of [...all, ...lifecycle]) assert.doesNotMatch(m.subject + m.preview + m.text, /\b(Alexander|Midas|Irene|Cleo|Cyrus|Leo|Theseus|Archon|teammates?|AI team)\b/, name);
   assert.equal(TRIAL_TOPICS.length, TIP_DAYS.length, "one tip for each tip day of the trial");
 });
 
-test("the welcome email introduces all eight teammates with their roles", () => {
+test("the welcome email introduces Telos, what it does, automations and approvals", () => {
   const m = welcomeEmail(owner);
-  for (const k of TEAM_ORDER) assert.match(m.text, new RegExp(`- ${AGENTS[k].god}, ${AGENTS[k].name.replace("+", "\\+")}`));
-  assert.equal(m.subject, "Meet your team at Ana's <Bakery>");
+  assert.equal(m.subject, "Meet Telos at Ana's <Bakery>");
+  for (const job of ["Answer your email", "Follow up with leads", "Book meetings", "Write your posts"]) assert.match(m.text, new RegExp(`- ${job}`));
+  assert.match(m.text, /turn it into an automation/);
+  assert.match(m.text, /Nothing goes out until you say yes/);
+  assert.match(welcomeEmail(owner, "Ana").text, /Hi Ana, I'm Telos\./);
 });
 
-test("the paused win-backs show gray faces, and the 30-day one says it's the last", () => {
-  assert.match(winbackEmail(owner, 4, unsub).html, /img\/email\/support-paused\.png/);
+test("the paused win-backs show a gray face, and the 30-day one says it's the last", () => {
+  assert.match(winbackEmail(owner, 4, unsub).html, /img\/email\/telos-paused\.png/);
   assert.doesNotMatch(winbackEmail(owner, 30, unsub).html, /-paused\.png/);
-  assert.match(winbackEmail(owner, 30, unsub).text, /last email we'll send about your trial/);
+  assert.match(winbackEmail(owner, 30, unsub).text, /last email I'll send about your trial/);
 });
 
-test("the approvals nudge names who is waiting, or how many things wait", () => {
-  assert.equal(approvalsWaitingEmail(owner, { agent: "social", count: 1 }, unsub).subject, "Leo has something ready for your OK");
-  assert.equal(approvalsWaitingEmail(owner, { agent: "social", count: 3 }, unsub).subject, "3 things are waiting for your OK");
+test("the approvals nudge says one thing is ready, or how many things wait", () => {
+  assert.equal(approvalsWaitingEmail(owner, { count: 1 }, unsub).subject, "I have something ready for your OK");
+  assert.equal(approvalsWaitingEmail(owner, { count: 3 }, unsub).subject, "3 things are waiting for your OK");
 });
 
-test("day 7 shows teammates the owner hasn't used yet, and the digest one line per busy teammate", () => {
-  const d7 = trialDay7Email(owner, { chats: 2, approvals: 0, routines: 0 }, ["support", "seo"]);
-  assert.doesNotMatch(d7.text, /- Irene /);
-  assert.match(d7.text, /- Cleo can book meetings/);
-  const all7 = trialDay7Email(owner, { chats: 9, approvals: 3, routines: 1 }, ["support", "forms", "seo", "web", "social", "sales", "email"]);
-  assert.match(all7.text, /A routine is a good next step/);
-
-  const d = weeklyDigestEmail(owner, { chats: 4, approvals: 2, routines: 0, byAgent: { social: { replies: 3, approvals: 2 }, support: { replies: 1, approvals: 0 }, seo: { replies: 0, approvals: 0 } } }, week, unsub);
-  assert.match(d.text, /- Leo sent 3 replies and finished 2 approved jobs\./);
-  assert.match(d.text, /- Irene sent 1 reply\./);
-  assert.doesNotMatch(d.text, /- Theseus/);
-  assert.equal(agentLine({ replies: 0, approvals: 1 }), "finished 1 approved job.");
+test("day 7 lists jobs to try next and offers an automation; a busy digest has no nudge", () => {
+  const d7 = trialDay7Email(owner, { chats: 2, approvals: 0, routines: 0 });
+  assert.match(d7.text, /- 2 chats\n- 0 approvals done\n- 0 routines run/);
+  for (const job of ["answer your inbox", "find new leads", "book meetings", "plan and write your posts"]) assert.match(d7.text, new RegExp(`- I can ${job}`));
+  assert.match(d7.text, /turn it into an automation/);
+  const week1 = { chats: 4, approvals: 2, routines: 0 };
+  assert.doesNotMatch(weeklyDigestEmail(owner, week1, week, unsub).text, /A quiet one/);
+  assert.match(weeklyDigestEmail(owner, { chats: 0, approvals: 0, routines: 0 }, week, unsub).text, /A quiet one/);
 });
 
-test("byAgent counts each teammate's replies and finished approvals and drops unknown names", () => {
-  assert.deepEqual(byAgent([{ agent: "social" }, { agent: "social" }, { agent: "nope" }, { agent: null }], [{ agent: "social" }, { agent: "seo" }]), {
-    social: { replies: 2, approvals: 1 },
-    seo: { replies: 0, approvals: 1 },
-  });
+test("areasDone: work saved under one key still counts for its area, by what was made", () => {
+  const none = { agents: ["chief"], approvals: [], used: [], leads: 0, campaigns: 0, meetings: 0, mailboxes: 0 };
+  assert.deepEqual(areasDone(none), ["chief"], "a chat alone is no area's work");
+  const made = (o: Partial<Parameters<typeof areasDone>[0]>) => areasDone({ ...none, ...o }).filter((k) => k !== "chief");
+  assert.deepEqual(made({ leads: 1 }), ["sales"]);
+  assert.deepEqual(made({ campaigns: 1 }), ["email"]);
+  assert.deepEqual(made({ meetings: 1 }), ["forms"]);
+  assert.deepEqual(made({ mailboxes: 1 }), ["support"]);
+  // Approvals, by the product and tool they run.
+  const by = (product: string, tool = "X") => made({ approvals: [{ product, tool }] });
+  assert.deepEqual([by("capybaroar"), by("arrowsterr"), by("hubspot"), by("googlecalendar"), by("zendesk")], [["social"], ["seo"], ["sales"], ["forms"], ["support"]]);
+  assert.deepEqual(by("gmail", "GMAIL_REPLY_TO_THREAD"), ["support"]);
+  assert.deepEqual(by("gmail", "GMAIL_SEND_EMAIL"), [], "a new email isn't inbox work");
+  assert.deepEqual(by("notion"), []);
+  // Search work only reads, so it shows in the names of the tools a reply used.
+  const label = (name: string, l: string) => usedName({ name, label: l });
+  assert.deepEqual(made({ used: [label("arrowsterr__get_ai_visibility", "SEO and AI visibility: get ai visibility")] }), ["seo"]);
+  assert.deepEqual(made({ used: [label("arrowsterr__domain_overview", "SEO and AI visibility: domain overview")] }), ["seo"]);
+  assert.deepEqual(made({ used: [label("capybaroar__get_analytics", "Social media: get analytics"), label("search_knowledge", "Searching Knowledge")] }), []);
+  // Older work keeps its own key, and unknown names are dropped.
+  assert.deepEqual(areasDone({ ...none, agents: ["social", "social", "nope", null] }), ["social"]);
+});
+
+test("every tip about an area stops once that area has done work the new way", () => {
+  const none = { agents: ["chief"], approvals: [], used: [], leads: 0, campaigns: 0, meetings: 0, mailboxes: 0 };
+  const work: Record<string, Partial<Parameters<typeof areasDone>[0]>> = {
+    support: { mailboxes: 1 },
+    social: { approvals: [{ product: "capybaroar", tool: "create_posts" }] },
+    forms: { meetings: 1 },
+    sales: { leads: 1 },
+    email: { campaigns: 1 },
+    seo: { used: ["ai visibility"] },
+  };
+  for (const [id, w] of Object.entries(work)) {
+    const topic = TOPICS.find((t) => t.id === id)!;
+    assert.equal(topic.done!(fresh({ agents: areasDone(none) })), false, id);
+    assert.equal(topic.done!(fresh({ agents: areasDone({ ...none, ...w }) })), true, id);
+  }
 });
 
 test("pictures only show from https addresses", () => {
-  const m = renderEmail({ subject: "s", preview: "p", title: "t", blocks: [{ t: "from", name: "X", role: "r", img: "javascript:alert(1)" }, { t: "faces", people: [{ name: "Y", img: "http://x.test/a.png" }] }], footer: { text: "f" } });
+  const m = renderEmail({ subject: "s", preview: "p", title: "t", blocks: [{ t: "from", name: "X", role: "r", img: "javascript:alert(1)" }, { t: "person", name: "Y", img: "http://x.test/a.png", text: "z" }], footer: { text: "f" } });
   assert.doesNotMatch(m.html, /<img/);
 });
 

@@ -99,11 +99,11 @@ export type Blocked = { reason: "expired" | "allowance"; text: string };
 
 /** What the team says when it can't start a turn. Plain words, shown in the chat. */
 export const CAP_MESSAGES = {
-  trialOver: "Your free trial has ended. Pick a plan to keep your team working.",
-  stopped: "Your plan isn't active right now. Pick a plan to keep your team working.",
-  trialAllowance: "Your team has used all the AI credits in the free trial. Pick a plan to keep your team working.",
-  allowance: "Your team has used this month's AI credits. Buy more credits to keep working now. Or wait for your credits to reset next month.",
-  startingUp: "Your AI team is starting up. Please try again in a few minutes.",
+  trialOver: "Your free trial has ended. Pick a plan to keep Telos working.",
+  stopped: "Your plan isn't active right now. Pick a plan to keep Telos working.",
+  trialAllowance: "Telos has used all the AI credits in the free trial. Pick a plan to keep Telos working.",
+  allowance: "Telos has used this month's AI credits. Buy more credits to keep working now. Or wait for your credits to reset next month.",
+  startingUp: "Telos is starting up. Please try again in a few minutes.",
 } as const;
 
 /**

@@ -71,8 +71,8 @@ export function slackAnswer(a: { name: string; text: string; approvals: number; 
 
 const SHORT = "Answer in a few short, plain sentences. No tables or cards. For anything long, say the full answer is in the chat in the app.";
 const SLACK_SAYS: Record<SlackPlace, string> = {
-  dm: `The person messaged the team in Slack, and your answer goes back there. ${SHORT}`,
-  channel: `The person asked the team in a Slack channel, and everyone in it can read your answer. ${SHORT} Here you only have the business's Knowledge. You can't see emails, clients, apps or saved memory, or change anything. If they need that, ask them to send you a direct message instead.`,
+  dm: `The person messaged you in Slack, and your answer goes back there. ${SHORT}`,
+  channel: `The person asked you in a Slack channel, and everyone in it can read your answer. ${SHORT} Here you only have the business's Knowledge. You can't see emails, clients, apps or saved memory, or change anything. If they need that, ask them to send you a direct message instead.`,
 };
 
 /** A Slack message's words for Claude, after a line that says where it came from. */
@@ -92,8 +92,8 @@ export const SLACK_IN_PER_HOUR = 40;
 export const BOT = {
   working: "On it...",
   linked: "You're connected. Message me here anytime, or mention me in a channel.",
-  badCode: "That code expired or was already used. Get a new one in Morning Telos: Settings, Text your team.",
-  connectFirst: "I don't know who you are yet. In Morning Telos, open Settings, then Text your team, and tap Link my Slack.",
+  badCode: "That code expired or was already used. Get a new one in Morning Telos: Settings, Text Telos.",
+  connectFirst: "I don't know who you are yet. In Morning Telos, open Settings, then Text Telos, and tap Link my Slack.",
   notMember: "You're no longer on this team in Morning Telos, or you can only view it. Ask the owner for editor access.",
   outsiders: "People from another company are in this conversation, so I don't answer here. Send me a direct message instead.",
   hello: "Hi! What do you need?",
@@ -103,12 +103,12 @@ export const BOT = {
 } as const;
 
 export const SLACK_MESSAGES = {
-  intro: "Message your AI team where you already work.",
+  intro: "Message Telos where you already work.",
   add: "Add to Slack",
   adding: "Opening Slack...",
   connected: "Connected to",
   link: "Link my Slack",
-  linkFirst: "Link your own account to message the team.",
+  linkFirst: "Link your own account to message Telos.",
   linkHint: "Copy this and send it to Morning Telos in Slack as a direct message. It works once, for 15 minutes.",
   waiting: "Waiting for your message...",
   copy: "Copy",
@@ -117,7 +117,7 @@ export const SLACK_MESSAGES = {
   reconnect: "Reconnect",
   unlink: "Unlink my account",
   disconnect: "Disconnect Slack",
-  disconnectAsk: "Disconnect Slack for everyone on the team? Nobody can message the AI team there after this.",
+  disconnectAsk: "Disconnect Slack for everyone on the team? Nobody can message Telos there after this.",
   disconnectYes: "Yes, disconnect",
   disconnecting: "Disconnecting...",
   keep: "Keep it",
@@ -128,12 +128,12 @@ export const SLACK_MESSAGES = {
   channelText: "Start with @Morning Telos, then just reply in the thread. Everyone there can read the answers, so they only come from your Knowledge.",
   notSetUp: "Slack is not set up yet. Check back soon.",
   notAllowed: "Only the owner and admins can connect or disconnect Slack.",
-  notEditor: "Viewers can't message the team. Ask the owner for editor access.",
+  notEditor: "Viewers can't message Telos. Ask the owner for editor access.",
 } as const;
 
 /** What Settings says when Slack sends the person back, by the ?slack= word in the address. */
 export const SLACK_BACK: Record<string, { ok: boolean; text: string }> = {
-  ok: { ok: true, text: "Slack is connected. Say hi to your team there." },
+  ok: { ok: true, text: "Slack is connected. Say hi to Telos there." },
   taken: { ok: false, text: "That Slack is already connected to another Morning Telos workspace. Disconnect it there first." },
   expired: { ok: false, text: "That took too long, or the page was opened in another browser. Tap Add to Slack again." },
   denied: { ok: false, text: "Slack wasn't connected, because the request was canceled." },

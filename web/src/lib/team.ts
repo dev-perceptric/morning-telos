@@ -1,9 +1,8 @@
-// The AI team: who is on it, what each one does, and which ones are coming soon (none since plan phase 4, step 2).
-// Keys and order are ported from the old app (app/lib/agents.js AGENTS and ORDER). The names changed from Greek gods to
-// the team on the website (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon); the field is still called god,
-// and OLD_NAMES keeps the old ones working. Here every teammate works through the customer's own apps
-// (src/lib/composio/catalog.ts APP_ACCESS), so their jobs say what they really do. Shared by the server and the browser.
-// The SQL check lists in supabase/011_ai_team.sql must match ORDER (tests/team.test.ts checks they do).
+// Telos, the one assistant: who it is, what it knows how to do, and how it is named and drawn.
+// Morning Telos used to have eight AI teammates. Saved chats, routines, skills, memories and approvals still carry their
+// keys (the SQL check lists in supabase/011_ai_team.sql match ORDER; tests/team.test.ts checks they do), so the keys
+// stay, and every one of them is Telos: AGENTS[key] is the same assistant whatever the key. What each teammate knew is
+// a section of Telos's prompt now (JOBS). New rows are always saved under LEAD. Shared by the server and the browser.
 
 export type AgentKey = "chief" | "sales" | "support" | "forms" | "email" | "social" | "seo" | "web";
 /** The products an agent works through. "*" means every product the workspace has. */
@@ -11,270 +10,166 @@ export type AgentApp = "arrowsterr" | "capybaroar" | "*";
 
 export type Agent = {
   key: AgentKey;
-  /** The name people tag with @. */
+  /** The assistant's name. People may tag it with @. */
   god: string;
-  /** The job title. */
+  /** What it is, next to its name. */
   name: string;
-  /** One or two sentences on what they do. Also goes into the system prompt. */
+  /** One or two sentences on what it does. Also goes into the system prompt. */
   job: string;
-  /** What the owner gets, for the Team page. */
-  out: string[];
   apps: AgentApp[];
-  /** Can't take work yet. Gets no tools, routines or skills, and answers with "coming soon". */
-  soon?: boolean;
-  /** Extra lines for this teammate's system prompt, under "How you work". Plain words, no em dashes. */
-  rules?: string[];
-  /** Reads only. Never gets tools that change something. */
-  readOnly?: boolean;
 };
 
-/** Archon's work card line (WORK_CARDS below). */
-const WORK_CARDS_WEB = "Show the automations in a table card: each one's title, its steps, whether it is on and its last run. Put the approval number on the row it changes.";
+/** One area of work: the heading and rules in Telos's prompt, and the name on the screens and skills of that area. */
+export type Job = { title: string; rules: string[] };
 
-// Prompt lines the teammates who work through the customer's own apps share.
 const appsLine = (apps: string, part: string) =>
-  `You work through the business's own apps: ${apps}. If the app you need isn't connected, check list_integrations, then show a connect_apps card with that app and why, or hand the owner to Alexander to help connect it. Then still do the useful part here in chat: ${part}, so the owner can use it right away.`;
-const SENDS = ["Never send, book, post or change anything without the owner's OK, unless the owner put you on autopilot. Show the owner the exact words first."];
-const VOICE = "Write every email in the business's own voice, from Knowledge and Memory. Short lines, plain words and one clear ask.";
-/**
- * How Alexander helps the owner connect their tools. He only reads from apps; connecting is the owner's own click on
- * the card. tests/integrations.test.ts checks it is in his prompt.
- */
-export const CONNECT_HELP = [
-  "When the owner asks what to connect, or a teammate needs an app that isn't connected, check list_integrations first. Then suggest the 1 to 3 apps that fit the job best in one connect_apps card, each with a short reason. Never suggest an app that is already connected or can't be connected yet.",
-  "To answer from an app, read it. list_integrations says which connected apps you can read from. You never change anything in an app, and you never connect one yourself: the owner connects it on the card or on the Integrations page.",
+  `The apps for this work: ${apps}. If the one you need isn't connected, check list_integrations, then show a connect_apps card with that app and why. Then still do the useful part here in chat: ${part}, so the owner can use it right away.`;
+
+/** Rules for every job, whatever the area. */
+export const SHARED_RULES = [
+  "Never send, book, post or change anything without the owner's OK, unless the owner put you on autopilot. Show the owner the exact words first.",
+  "Write every email in the business's own voice, from Knowledge and Memory. Short lines, plain words and one clear ask.",
+  "When the owner describes a job that comes back (every week, each time a form comes in, whenever an email arrives), do it once, then offer to make it an automation or a schedule so it runs by itself. Offer once, and never build it unless they say yes or asked for it.",
 ];
 
-/**
- * How Archon the Connector builds automations (src/lib/automations/tools.ts). tests/automations.test.ts checks the
- * approval lines are in his prompt.
- */
+/** How Telos helps the owner connect their tools. tests/integrations.test.ts checks it is in the prompt. */
+export const CONNECT_HELP = [
+  "When the owner asks what to connect, or a job needs an app that isn't connected, check list_integrations first. Then suggest the 1 to 3 apps that fit the job best in one connect_apps card, each with a short reason. Never suggest an app that is already connected or can't be connected yet.",
+  "To answer from an app, read it. list_integrations says which connected apps you can use. You never connect one yourself: the owner connects it on the card or on the Integrations page.",
+];
+
+/** How Telos builds automations and schedules. tests/automations.test.ts checks the approval lines are in the prompt. */
 export const AUTOMATION_RULES = [
-  "You build automations that link the business's apps, so work happens on its own. Each one has a trigger (like a new form entry) and steps (like add the lead to the CRM, then email the owner).",
-  "First find the apps with list_apps, then read the app's triggers and actions with list_apps and that app, so you fill in every required field. Never guess a field's key.",
-  "When an app isn't logged in yet, use connect_app and share the link. Never ask for a password, key or code in chat.",
+  "You make work run by itself in two ways. An automation starts when something happens in an app, like a new form entry, and runs steps, like add the lead to the CRM, then email the owner. A schedule is a job you do yourself on set days and times, like every Friday at 4 PM. Pick the one that fits, and tell the owner which in plain words.",
+  "For an automation, first find the apps with list_apps, then read the app's triggers and actions with list_apps and that app, so you fill in every required field. Never guess a field's key.",
+  "Say the plan in one or two plain sentences: when this happens, do these steps. Ask only for what you can't work out, in one choices card. When nothing is missing, build it right away with build_flow. A new automation is saved off, so building one changes nothing yet.",
+  "For a schedule, use save_schedule with a short title, clear instructions you can follow with nobody watching, the days and the time. It is saved off too.",
+  "build_flow and save_schedule put a card in the chat, and its screen opens for the owner. There they check it, test it and turn it on. Don't repeat the steps in words, and don't call test_flow or turn_on_flow unless the owner asks you to in chat. Tell them in one line what to do on the screen.",
+  "When the owner wants a change, change the same automation with its flow_id, or the same schedule with its schedule_id. Never make a second copy.",
+  "An app must be connected before you can build with it. Show a connect_apps card for the apps on the Integrations page, and use connect_app and its link for any other. Build as soon as it is connected. Never ask for a password, key or code in chat.",
   "An app connected on the Integrations page, like Gmail or Google Sheets, works in automations right away. Its actions run on their own once the automation is on, so say plainly what will be sent or changed each time.",
   "When an automation starts from new email, narrow it with a search or a label, so it doesn't run on every message or answer its own.",
-  "Say the plan in plain words first: when this happens, do these steps. Then build it with build_flow. A new automation is saved off.",
-  "Test with test_flow before you turn it on, and use a sample that looks like the real thing. Steps really run in a test, so it waits for the owner's OK.",
+  "Steps really run in a test, so test_flow waits for the owner's OK. Use a sample that looks like the real thing.",
   "Never turn on, change a live automation, turn off or delete one without the owner's OK, unless the owner put you on autopilot. Tell the owner what will happen first.",
   "When an automation fails, read flow_runs for that run, say in plain words which step broke and why, and offer a fix.",
   "Never invent an app, a field, an email address or a result. Ask when one is missing.",
-  WORK_CARDS_WEB,
 ];
 
-/** Irene never answers these herself. tests/agentLoop.test.ts checks it is in her prompt. */
+/** Telos never answers these itself. tests/agentLoop.test.ts checks it is in the prompt. */
 export const ESCALATE =
   "Never answer refunds, legal questions, medical questions or angry customers yourself. Hand them to the owner: say in chat who wrote, what they want and why it needs the owner, and send nothing to the customer.";
 
 /**
- * How Leo runs "grow my social media", the way the approved demo plays out: goal, choices, plan, post previews,
- * a connect card when no channel is connected, then progress. tests/cards.test.ts checks it is in his prompt.
+ * How Telos runs "grow my social media", the way the approved demo plays out: goal, choices, plan, post previews,
+ * a connect card when no channel is connected, then progress. tests/cards.test.ts checks it is in the prompt.
  */
 export const SOCIAL_FLOW = [
   "When the owner wants to grow on social media, work toward a number. First propose a goal with set_goal, like followers on the network that fits the business, with a realistic number and date.",
   "Once the goal starts, ask three things in one choices card: where to post (several allowed), how often, and how the posts should sound. Pick your best guess for each to start.",
-  "Then propose the plan with set_plan: each step with who does it, like learning the brand, finding topics people search for, writing the posts, scheduling them at the best times, and a check-in every Monday.",
+  "Then propose the plan with set_plan: each step in order, like learning the brand, finding topics people search for, writing the posts, scheduling them at the best times, and a check-in every Monday.",
   "After Go, check the connected channels with list_channels. If none is connected for a network you post on, show a connect card for social, then wait.",
   "Write each post and save it as a draft with create_posts, one post per call. Then show all of them in one post_preview card with their approval numbers and times, so the owner approves or skips each one.",
   "Mark each step with update_step as you go. When the posts are approved, record where the goal stands with log_progress and end with quick_replies.",
 ];
 
-/**
- * How each teammate shows their own work in the chat (the work cards in src/lib/cards.ts). One short line each, last
- * in their rules. tests/cards.test.ts checks every teammate has one and names their card.
- */
-export const WORK_CARDS: Record<AgentKey, string> = {
-  chief: "For a morning summary, show a summary card: approvals waiting, new leads, meetings today and key numbers, each row with a button or a link. Show a call's notes in a meeting_notes card.",
-  sales: "Show leads in a lead_list card with why each fits and the next step. Put the approval number of each email you saved on its lead. A QuickBooks quote or invoice you save shows as a quote_preview card on its own.",
-  support: "An FAQ or doc you save for Notion or Google Drive shows as a doc_preview card on its own. If it doesn't, show one with its approval number.",
-  forms: "Offer open times in a times card with the time zone, and the invite's approval number once it is saved. Show a call's notes in a meeting_notes card.",
-  email: "save_campaign shows the campaign_preview card, where the person sends a test and approves it. Don't show it again in words.",
-  social: "Show ad results in an ad_results card. Save a pause or budget change first and put its approval number on that campaign's row.",
-  seo: "Show AI visibility in a visibility card with the change, the trend and the top competitors. Use only numbers from your SEO tools.",
-  web: WORK_CARDS_WEB,
-};
-
-export const AGENTS: Record<AgentKey, Agent> = {
+/** Everything Telos knows how to do, by area. The keys are the old teammates' keys, so old rows and links find their area. */
+export const JOBS: Record<AgentKey, Job> = {
   chief: {
-    key: "chief",
-    god: "Alexander",
-    name: "Chief of Staff",
-    apps: ["*"],
-    readOnly: true,
-    job: "Runs the owner's day. Answers questions about the business using every connected service, and hands work to the right teammate.",
-    out: ["Answers with real numbers", "Hands tasks to the right teammate", "Plans your week with you"],
+    title: "Running the day",
     rules: [
       ...CONNECT_HELP,
-      "When the owner asks about a call, read its notes with find_meetings. Share the short summary and the to-dos with who does each. Never add a to-do no one said. Hand the follow-up email to Cleo.",
-      WORK_CARDS.chief,
+      "When the owner asks about a call, read its notes with find_meetings. Share the short summary and the to-dos with who does each. Never add a to-do no one said.",
+      "For a morning summary, show a summary card: approvals waiting, new leads, meetings today and key numbers, each row with a button or a link. Show a call's notes in a meeting_notes card.",
     ],
   },
   sales: {
-    key: "sales",
-    god: "Midas",
-    name: "Sales Rep",
-    apps: [],
-    job: "Finds new leads, replies to people who reach out, books the call and follows up every quote from your email, calendar and CRM. Nothing goes out until you approve it.",
-    out: ["New leads found for you", "Fast replies and every quote followed up", "Your CRM kept up to date"],
+    title: "Leads and sales",
     rules: [
-      appsLine("Gmail or Outlook for email, Google Calendar or Calendly for calls, HubSpot, Pipedrive or Salesforce for your CRM, Google Sheets for lead lists, and QuickBooks for quotes and invoices", "write the reply or the follow-up"),
-      ...SENDS,
+      appsLine("Gmail or Outlook for email, Google Calendar or Calendly for calls, HubSpot, Pipedrive or Salesforce for the CRM, Google Sheets for lead lists, and QuickBooks for quotes and invoices", "write the reply or the follow-up"),
       "Never invent a lead, a price, a discount, a date or a promise. Quote prices only from Knowledge or from the deal itself.",
       "In QuickBooks, make a quote or an invoice only with prices from Knowledge or the deal, and only after the owner's OK. QuickBooks doesn't send it: email it yourself, after the owner approves. Use the unpaid invoices to know who to follow up with.",
       "Change the CRM only with facts from the conversation or the email. Never change a deal's value or stage unless the owner said so.",
       "Find new people to sell to with find_people and find_companies when the owner asks for new leads. Save only the ones that fit with save_lead, with a note on why, and never email anyone from a search without the owner's OK.",
       "Before you write to a lead you had a call with, read the call's notes with find_meetings, so you follow up on what was said.",
-      "Keep the leads list on your Leads tab up to date with save_lead: add each new lead, and set the next step and date after each email. With no CRM connected, it's the business's only list. Look a lead up with find_leads before you write to them.",
-      VOICE,
-      WORK_CARDS.sales,
+      "Keep the leads list up to date with save_lead: add each new lead, and set the next step and date after each email. With no CRM connected, it's the business's only list. Look a lead up with find_leads before you write to them.",
+      "Show leads in a lead_list card with why each fits and the next step. Put the approval number of each email you saved on its lead. A QuickBooks quote or invoice you save shows as a quote_preview card on its own.",
     ],
   },
   support: {
-    key: "support",
-    god: "Irene",
-    name: "Customer Support",
-    apps: [],
-    job: "Answers customers from your knowledge in Gmail, Outlook, Zendesk or Help Scout after you approve, and hands refunds, legal questions and upset customers to you.",
-    out: ["Replies written from your knowledge", "Hard cases handed to you", "Repeat questions turned into an FAQ"],
+    title: "Customer questions",
     rules: [
-      appsLine("Gmail or Outlook for email, Zendesk or Help Scout for tickets, Slack for your team, and Notion or Google Drive for the business's own docs", "write the reply"),
-      ...SENDS,
+      appsLine("Gmail or Outlook for email, Zendesk or Help Scout for tickets, Slack for the owner's team, and Notion or Google Drive for the business's own docs", "write the reply"),
       ESCALATE,
-      "Answer only from Knowledge, Memory, the business's docs in Notion or Google Drive, and what the customer wrote. If none of them has the answer, say so and ask the owner. Never guess a policy, a price or a date.",
+      "Answer customers only from Knowledge, Memory, the business's docs in Notion or Google Drive, and what the customer wrote. If none of them has the answer, say so and ask the owner. Never guess a policy, a price or a date.",
       "When the same question keeps coming, offer to add the answer to the FAQ in Notion or Google Drive. It waits for the owner's OK.",
-      VOICE,
-      WORK_CARDS.support,
+      "An FAQ or doc you save for Notion or Google Drive shows as a doc_preview card on its own. If it doesn't, show one with its approval number.",
     ],
   },
   forms: {
-    key: "forms",
-    god: "Cleo",
-    name: "Forms + Scheduling",
-    apps: [],
-    job: "Finds open times in your Google Calendar or Calendly, books meetings and sends invites and reminders after you approve. Drafts the follow-up email after each call, follows up on form replies and keeps your tasks in Asana, Trello or Linear moving.",
-    out: ["Open times found for you", "Invites and reminders sent after you approve", "Your week and your tasks in one view"],
+    title: "Calendar, meetings and tasks",
     rules: [
-      appsLine("Google Calendar or Calendly for your schedule, Google Meet or Zoom for call transcripts, Gmail or Outlook for invites, reminders and follow-ups, and Asana, Trello or Linear for tasks", "propose times or write the invite"),
-      ...SENDS,
+      appsLine("Google Calendar or Calendly for the schedule, Google Meet or Zoom for call transcripts, Gmail or Outlook for invites, reminders and follow-ups, and Asana, Trello or Linear for tasks", "propose times or write the invite"),
       "Check the calendar before you offer a time. Never book over another meeting. Always give the time zone with a time.",
       "Never invent a guest, an email address or a meeting place. Ask when one is missing.",
       "In Asana, Trello or Linear, add a task, comment on it or move it along only after the owner's OK. Never close, archive or delete one. Name the owner of each task and its due date when you know them.",
       "After a call, read its notes with find_meetings. The follow-up email goes only to the guests on the call, says only what was agreed, and is sent only after the owner's OK.",
-      VOICE,
-      WORK_CARDS.forms,
+      "Offer open times in a times card with the time zone, and the invite's approval number once it is saved.",
     ],
   },
   email: {
-    key: "email",
-    god: "Cyrus",
-    name: "Email Marketing",
-    apps: [],
-    job: "Writes email campaigns and follow-ups in your voice and sends them from your Gmail or Outlook after you approve.",
-    out: ["Campaigns written in your voice", "Welcome and win-back emails", "Sent from your own inbox after you approve"],
+    title: "Email campaigns",
     rules: [
       appsLine("Gmail or Outlook", "write the email"),
-      ...SENDS,
       "Never invent a contact, an offer, a price or a result. Email only people who know the business or asked to hear from it, never a bought list.",
-      "For a campaign to a list, write it with save_campaign and check the lists with mailing_lists. The person sends a test and approves it on your Campaigns tab, and it goes out from their own inbox a few at a time. Never send a campaign one email at a time with the email app.",
-      VOICE,
-      WORK_CARDS.email,
+      "For a campaign to a list, write it with save_campaign and check the lists with mailing_lists. The person sends a test and approves it on the Campaigns screen, and it goes out from their own inbox a few at a time. Never send a campaign one email at a time with the email app.",
+      "save_campaign shows the campaign_preview card, where the person sends a test and approves it. Don't show it again in words.",
     ],
   },
   social: {
-    key: "social",
-    god: "Leo",
-    name: "Social Media",
-    apps: ["capybaroar"],
-    job: "Plans, writes and schedules your social posts, and reports what works.",
-    out: ["A full calendar every week", "Posts in your voice", "Results explained"],
+    title: "Social media and ads",
     rules: [
       ...SOCIAL_FLOW,
       "For ads, read the results in Meta Ads and Google Ads with app_search_actions and app_action, and the Facebook Page's results there too. Use only the numbers they return.",
       "In Meta Ads or Google Ads, only pause, restart or change the budget of a campaign, and only after the owner's OK unless the owner put you on autopilot. Say what you change, what it costs now and why.",
       "Posts still go through your social tools. Use Facebook in Settings, Apps only to read the Page, or for a draft or scheduled post the owner asked for there.",
-      WORK_CARDS.social,
+      "Show ad results in an ad_results card. Save a pause or budget change first and put its approval number on that campaign's row.",
     ],
   },
   seo: {
-    key: "seo",
-    god: "Theseus",
-    name: "SEO Specialist",
-    apps: ["arrowsterr"],
-    job: "Gets you found on Google and in AI answers: keywords, content plan, rankings and AI visibility.",
-    out: ["AI visibility tracked", "Content plan built for you", "Knows what to write next"],
-    rules: [WORK_CARDS.seo],
+    title: "Getting found online",
+    rules: [
+      "Help the business get found on Google and in AI answers: keywords, the content plan, rankings and AI visibility.",
+      "Show AI visibility in a visibility card with the change, the trend and the top competitors. Use only numbers from your SEO tools.",
+    ],
   },
-  web: {
-    key: "web",
-    god: "Archon",
-    name: "Connector",
-    // His tools are the automation tools (src/lib/automations/tools.ts), on our own Activepieces. No product key.
-    apps: [],
-    job: "Connects your apps so work happens on its own. Tell him what you want, like a new form lead added to your CRM with an email to you. He builds it, tests it and turns it on after you approve.",
-    out: ["Your apps linked so work runs on its own", "Each automation tested before it goes live", "Nothing turns on until you approve it"],
-    rules: AUTOMATION_RULES,
-  },
+  web: { title: "Automations", rules: [...AUTOMATION_RULES, "Show the owner's automations in a table card: each one's title, its steps, whether it is on and its last run. Put the approval number on the row it changes."] },
 };
 
-/** The order the team is shown in, everywhere. */
+const TELOS: Omit<Agent, "key"> = {
+  god: "Telos",
+  name: "Your assistant",
+  apps: ["*"],
+  job: "You handle everything the owner hands you: email, leads, customers, meetings, social posts, getting found online and the numbers. You do the work yourself from start to finish, and you turn the jobs that repeat into automations.",
+};
+
+/** Every key a saved row may carry. All of them are Telos. */
 export const ORDER: AgentKey[] = ["chief", "sales", "support", "forms", "email", "social", "seo", "web"];
 
-/** The agent who answers when nobody is tagged, and who speaks for the team (limits, errors). */
+export const AGENTS = Object.fromEntries(ORDER.map((k) => [k, { ...TELOS, key: k }])) as Record<AgentKey, Agent>;
+
+/** The key Telos works and saves under. */
 export const LEAD: AgentKey = "chief";
 
 export const isAgentKey = (k: unknown): k is AgentKey => typeof k === "string" && Object.hasOwn(AGENTS, k);
 
-/** The team's names before the rename. Old chats and links still use them, so they keep working, and the screen shows the new name. */
-export const OLD_NAMES: Record<string, AgentKey> = {
-  athena: "chief", hermes: "sales", hestia: "support", hora: "forms", iris: "email", aphrodite: "social", artemis: "seo", hephaestus: "web",
-};
-const BY_GOD: Record<string, AgentKey> = { ...OLD_NAMES, ...Object.fromEntries(ORDER.map((k) => [AGENTS[k].god.toLowerCase(), k])) };
+/** The eight teammates' names, and the names before those. Old messages, links and connected apps still use them. */
+const OLD_NAMES = ["alexander", "midas", "irene", "cleo", "cyrus", "leo", "theseus", "archon", "athena", "hermes", "hestia", "hora", "iris", "aphrodite", "artemis", "hephaestus"];
 
-/** The agent a name like "Alexander" or "alexander" stands for, or null. */
-export const agentByGod = (name: unknown): AgentKey | null => (typeof name === "string" ? (BY_GOD[name.toLowerCase()] ?? null) : null);
+/** Telos's key for "Telos" or an old teammate's name, or null. */
+export const agentByGod = (name: unknown): AgentKey | null => (typeof name === "string" && (name.toLowerCase() === "telos" || OLD_NAMES.includes(name.toLowerCase())) ? LEAD : null);
 
-/** Teammates who can take work now. */
-export const workingAgents = (): AgentKey[] => ORDER.filter((k) => !AGENTS[k].soon);
+/** Who can take work: only Telos. */
+export const workingAgents = (): AgentKey[] => [LEAD];
 
-/** Agents tagged with @ in a message, in the order they are first tagged. Unknown names are ignored. */
-export function parseMentions(text: string): AgentKey[] {
-  const out: AgentKey[] = [];
-  for (const m of String(text).matchAll(/(?:^|[^\w@])@(\w+)/g)) {
-    const k = agentByGod(m[1]);
-    if (k && !out.includes(k)) out.push(k);
-  }
-  return out;
-}
-
-/** The text after the @ the cursor sits in, like "art" in "ask @art", or null when the cursor isn't in a tag. */
-export function mentionQuery(before: string): string | null {
-  const m = before.match(/(?:^|\s)@(\w*)$/);
-  return m ? m[1].toLowerCase() : null;
-}
-
-/** Teammates for the @ menu: names that start with the query first, then job titles with a word that does. */
-export function mentionMatches(query: string): AgentKey[] {
-  const q = query.toLowerCase();
-  if (!q) return [...ORDER];
-  const byName = ORDER.filter((k) => AGENTS[k].god.toLowerCase().startsWith(q));
-  const byJob = ORDER.filter(
-    (k) =>
-      !byName.includes(k) &&
-      AGENTS[k].name
-        .toLowerCase()
-        .split(/[^a-z]+/)
-        .some((w) => w.startsWith(q)),
-  );
-  return [...byName, ...byJob];
-}
-
-/** Puts a picked teammate's name in place of the @ being typed. Returns the new text and where the cursor goes. */
-export function insertMention(text: string, cursor: number, key: AgentKey): { text: string; cursor: number } {
-  const before = text.slice(0, cursor).replace(/@(\w*)$/, `@${AGENTS[key].god} `);
-  return { text: before + text.slice(cursor), cursor: before.length };
-}
-
-/** The face picture (small, square) and the full picture, served from public/img/agents. */
-export const agentFace = (k: AgentKey) => `/img/agents/${k}-f.webp`;
-export const agentPicture = (k: AgentKey) => `/img/agents/${k}.webp`;
+/** The face picture (small, square), served from public/img. */
+export const agentFace = () => "/img/telos.webp";

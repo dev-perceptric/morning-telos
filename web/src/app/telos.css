@@ -1,0 +1,92 @@
+/* The Morning Telos look, over mt.css: big light headings, hairline rails with + marks where they cross, a dot grid
+   behind the message box, and mono chips. Also the Automations tab and the screen that opens beside a chat. Colors and
+   fonts are the tokens in mt.css. */
+:root{--dots:radial-gradient(rgba(46,41,38,.16) 1px,transparent 1.2px);--plus:linear-gradient(var(--clay-2),var(--clay-2)) center/9px 1px no-repeat,linear-gradient(var(--clay-2),var(--clay-2)) center/1px 9px no-repeat;--screen-w:440px}
+
+/* Headings: larger, lighter and tighter */
+.ph h1{font-size:38px;font-weight:400;letter-spacing:-.035em;line-height:1.08}
+.ph p{font-size:15px;color:var(--ink-3)}
+.th-h h1{font-weight:450}
+.set-title,.set-head h2{font-weight:450;letter-spacing:-.03em}
+.sh h2,.uc-sec h2{font-weight:500;letter-spacing:-.02em}
+
+/* The page's top rail, with a + at each end */
+.ph{position:relative;padding-bottom:20px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.ph:before,.ph:after{content:"";position:absolute;bottom:-5px;width:9px;height:9px;background:var(--plus)}
+.ph:before{left:-4px}
+.ph:after{right:-4px}
+.set-panel .ph{padding-bottom:16px}
+.sb{border-right:1px solid var(--line)}
+.nl.on{box-shadow:0 0 0 1px var(--line),0 0 0 4px rgba(46,41,38,.03)}
+.btn.primary{box-shadow:0 0 0 1px var(--ink),0 0 0 4px rgba(46,41,38,.07)}
+.btn.primary:hover{box-shadow:0 0 0 1px var(--wash),0 0 0 5px rgba(46,41,38,.09)}
+.btn.primary:disabled{box-shadow:none}
+
+/* Home: the message box in a framed field of dots */
+.hhero{position:relative;padding:56px 40px 48px;margin-top:12px;border:1px solid var(--line);background:var(--dots) 0 0/16px 16px;isolation:isolate}
+.hhero:before,.hhero:after{content:"";position:absolute;inset:-5px;pointer-events:none;z-index:1;background:linear-gradient(var(--clay-2),var(--clay-2)) 0 4px/9px 1px no-repeat,linear-gradient(var(--clay-2),var(--clay-2)) 4px 0/1px 9px no-repeat,linear-gradient(var(--clay-2),var(--clay-2)) 100% 4px/9px 1px no-repeat,linear-gradient(var(--clay-2),var(--clay-2)) calc(100% - 4px) 0/1px 9px no-repeat}
+.hhero:after{transform:scaleY(-1)}
+.hhero-q{font-size:clamp(32px,4.4vw,46px);font-weight:400;letter-spacing:-.04em;line-height:1.05}
+.hhero .composer{background:var(--surface)}
+.sug-c{border-radius:0;box-shadow:none;border:1px solid var(--line);margin:0 -1px -1px 0}
+.sug-c:hover{background:var(--sunk)}
+.sug-grid{gap:0}
+
+/* A small label in the code font */
+.mono-chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;font:500 12px/1 var(--mono);letter-spacing:-.01em;color:var(--ink-3);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.mono-chip .ico{color:var(--clay-2)}
+button.mono-chip{transition:box-shadow .2s var(--ease),color .2s var(--ease)}
+button.mono-chip:hover{color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-2),0 0 0 4px rgba(46,41,38,.04)}
+
+/* ---------- Automations ---------- */
+.au-new{padding:24px;margin-bottom:28px;border:1px solid var(--line);background:var(--dots) 0 0/16px 16px}
+.au-new .composer textarea{min-height:64px}
+.au-send{display:flex;justify-content:flex-end;padding:4px 12px 12px}
+.au-ideas{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.au-row{display:flex;align-items:center;gap:12px;flex:1;min-width:0}
+.au-row .lg-img,.au-step .lg-img{display:grid;place-items:center;flex:none}
+
+/* The screen beside the chat */
+.au-screen{position:fixed;z-index:30;top:0;right:0;bottom:0;width:var(--screen-w);display:flex;flex-direction:column;background:var(--bg);border-left:1px solid var(--line);animation:au-in .35s var(--ease)}
+@keyframes au-in{from{transform:translateX(24px);opacity:0}}
+.mainp:has(.with-screen){padding-right:calc(var(--screen-w) + 32px)}
+.au-bar{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line)}
+.au-in{display:flex;flex-direction:column;gap:16px;min-width:0}
+.au-screen .au-in{flex:1;overflow-y:auto;padding:24px 20px;background:var(--dots) 0 0/16px 16px}
+.au-screen .au-in>*{flex:none}
+.au-h{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.au-h h2{font-size:24px;font-weight:450;letter-spacing:-.03em;line-height:1.15;overflow-wrap:anywhere}
+.au-h .status{flex:none;margin-top:6px}
+.au-steps{display:flex;flex-direction:column;gap:12px;list-style:none}
+.au-steps li{position:relative;display:flex;align-items:flex-start;gap:10px}
+.au-steps li:not(:last-child):after{content:"";position:absolute;left:11px;top:30px;bottom:-10px;width:1px;background:var(--line-2)}
+.au-n{flex:none;display:grid;place-items:center;width:23px;height:23px;margin-top:4px;border-radius:999px;font:500 11px/1 var(--mono);background:var(--clay-bg);color:var(--orange-ink)}
+.au-step{display:flex;align-items:center;gap:12px;flex:1;min-width:0;padding:12px 14px;border-radius:14px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.au-step .main{display:flex;flex-direction:column;gap:2px;min-width:0}
+.au-step small{font-size:12px;color:var(--ink-4)}
+.au-step b{font-weight:500;font-size:14px}
+.au-ok,.au-step .au-ok{color:var(--green)}
+.au-bad,.au-step .au-bad{color:var(--red)}
+.au-need{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:14px;background:var(--amber-bg);color:var(--amber);font-size:13.5px}
+.au-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.au-ask{display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:14px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--orange-line);font-size:13.5px}
+.au-sub{font-size:13px;font-weight:600;padding-top:14px;border-top:1px solid var(--line)}
+.au-runs{display:flex;flex-direction:column;gap:8px;list-style:none;font-size:13.5px}
+.au-runs li{display:flex;align-items:center;gap:8px}
+.au-runs small{margin-left:auto;color:var(--ink-4)}
+.au-tip{padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
+.au-form{border:0;min-width:0}
+
+@media (max-width:1180px){
+  .mainp:has(.with-screen){padding-right:48px}
+  .au-screen{box-shadow:var(--sh-lg)}
+}
+@media (max-width:900px){
+  .ph h1{font-size:30px}
+  .mainp:has(.with-screen){padding-right:16px}
+  .au-screen{z-index:60;top:auto;width:100%;max-height:88dvh;border-left:0;border-top:1px solid var(--line);border-radius:20px 20px 0 0;padding-bottom:env(safe-area-inset-bottom);animation-name:au-up}
+  .hhero{padding:32px 14px 24px}
+  .au-new{padding:14px}
+}
+@keyframes au-up{from{transform:translateY(40px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.au-screen{animation:none}}

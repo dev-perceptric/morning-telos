@@ -1,9 +1,8 @@
-// find_meetings: the team reads the business's meeting notes (src/lib/meetingNotes.ts), so Alexander can share the
-// summary and to-dos, Cleo can follow up, and Midas can see what a lead said on a call. It only reads, so it needs no
+// find_meetings: the team reads the business's meeting notes (src/lib/meetingNotes.ts), so Telos can share the
+// summary and to-dos, Telos can follow up, and Telos can see what a lead said on a call. It only reads, so it needs no
 // approval. Pure: the database comes in as deps (src/lib/teamTools.ts wires the real one).
 import type { ToolDef } from "./agentLoop.ts";
 import { SOURCE_WORD, type Meeting } from "./meetingNotes.ts";
-import type { AgentKey } from "./team.ts";
 import type { ToolSource } from "./toolRegistry.ts";
 
 export type MeetingToolDeps = {
@@ -11,8 +10,6 @@ export type MeetingToolDeps = {
   find: (workspaceId: string, q: { text?: string; limit: number }) => Promise<Meeting[]>;
 };
 
-/** Who reads meeting notes: Alexander shares them, Cleo follows up, Midas keeps leads moving. */
-export const MEETING_READERS: readonly AgentKey[] = ["chief", "forms", "sales"];
 const DEFAULT_LIMIT = 5;
 const MAX_LIMIT = 20;
 const MAX_QUERY = 120;
@@ -63,5 +60,5 @@ export function meetingTools(deps: MeetingToolDeps): ToolDef[] {
 
 export function meetingToolSource(deps: MeetingToolDeps): ToolSource {
   const tools = meetingTools(deps);
-  return async (ctx) => ({ tools: MEETING_READERS.includes(ctx.agent) ? tools : [], missing: [] });
+  return async () => ({ tools, missing: [] });
 }

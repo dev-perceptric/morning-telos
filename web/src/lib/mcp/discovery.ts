@@ -9,7 +9,7 @@ export const MCP_NAME = "com.morningtelos.chat/team";
 export const MCP_VERSION = "1.0.0";
 export const MCP_TITLE = "Morning Telos";
 /** At most 100 characters (the card's schema). */
-export const MCP_DESCRIPTION = "Talk to your AI team, approve their work, and read your leads, meetings and morning summary.";
+export const MCP_DESCRIPTION = "Talk to Telos, approve its work, and read your leads, meetings and morning summary.";
 export const MCP_URL = "https://chat.morningtelos.com/api/mcp";
 export const WEBSITE = "https://morningtelos.com";
 export const SERVER_CARD_SCHEMA = "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json";

@@ -9,9 +9,9 @@ import { createContext, useCallback, useContext, useEffect, useState } from "rea
 import { approvalRequest } from "@/lib/cards";
 import type { StepRow } from "@/lib/goals";
 import { STATUS_LABEL, type ApprovalStatus } from "@/lib/approvals";
-import type { AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { appLogo } from "@/lib/composio/catalog";
+import type { AutomationRef } from "./AutomationPanel";
 import { Icon, type IconName } from "./icons";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
@@ -24,14 +24,16 @@ export type CardsEnv = {
   sb: SupabaseClient;
   ws: Workspace;
   threadId: string | null;
-  /** Sends the person's answer as their next message, to the teammate who showed the card. */
-  reply: (text: string, agent: AgentKey) => void;
+  /** Sends the person's answer as their next message. */
+  reply: (text: string) => void;
   busy: boolean;
   /** Steps moved on the stream (update_step), by plan and position. */
   steps: Record<string, Record<number, StepStatus>>;
   /** Goes up when a goal changes (log_progress, a goal started here), so goal views read it again. */
   goalTick: number;
   onGoal: () => void;
+  /** Opens an automation's screen beside the chat. */
+  openAutomation: (a: AutomationRef) => void;
 };
 const CardsContext = createContext<CardsEnv | null>(null);
 export const CardsProvider = CardsContext.Provider;

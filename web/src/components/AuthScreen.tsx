@@ -17,7 +17,7 @@ type Mode = "signin" | "signup" | "forgot" | "code";
 const message = (e: unknown) => (e instanceof Error ? e.message : String(e));
 
 const TITLES: Record<Mode, [string, string]> = {
-  signin: ["Log in", "Welcome back to your AI team."],
+  signin: ["Log in", "Welcome back to Telos."],
   signup: ["Start your free trial", "14 days free. No card needed."],
   forgot: ["Reset your password", "We'll email you a link to choose a new one."],
   code: ["Log in with a code", "We'll email you a 6-digit code. No password needed."],
@@ -264,7 +264,7 @@ export function AuthScreen({
                         Website <span className="font-normal text-ink-4">(optional)</span>
                       </label>
                       <input id="website" inputMode="url" autoCapitalize="none" spellCheck={false} placeholder="yourbusiness.com" value={website} onChange={(e) => setWebsite(e.target.value)} className={input} />
-                      <p className="hint-s mt-1">Your team reads it to learn your business.</p>
+                      <p className="hint-s mt-1">Telos reads it to learn your business.</p>
                     </div>
                   </>
                 )}

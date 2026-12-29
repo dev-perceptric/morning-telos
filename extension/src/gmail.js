@@ -1,5 +1,5 @@
 // Gmail (mail.google.com). The side panel looks for an open compose or reply box (hasReplyBox), reads the open email
-// when the person clicks "Draft a reply" (readEmail), reads who it's with for "Show Space" (readPeople), and puts the teammate's draft into the box when they click
+// when the person clicks "Draft a reply" (readEmail), reads who it's with for "Show Space" (readPeople), and puts Telos's draft into the box when they click
 // "Put in reply box" (insertReply). These run in the Gmail tab through chrome.scripting.executeScript, so each one
 // keeps its helpers inside itself. Nothing here ever clicks Send or anything else: the person sends it themselves.
 
@@ -98,16 +98,4 @@ export function insertReply(text, doc = document) {
   // A short glow shows where the words went. It leaves nothing behind on the page.
   box.animate?.([{ boxShadow: "0 0 0 2px #d97757, 0 0 0 7px rgba(217,119,87,.25)" }, { boxShadow: "0 0 0 2px rgba(217,119,87,0), 0 0 0 7px rgba(217,119,87,0)" }], { duration: 1400, easing: "ease-out" });
   return { ok: true };
-}
-
-const SALES = /\b(quote|quotes|pricing|price|prices|cost|costs|estimate|proposal|buy|purchase|discount|demo|interested|availability|book a call|hire|rates?)\b/i;
-
-/**
- * Who drafts the reply: whoever the person tagged, else Midas for sales mail (prices, quotes, buying) and Irene for
- * everything else (questions, problems, support). Returns the teammate's name.
- */
-export function pickReplyAgent(email, typed = "") {
-  const tag = /(?:^|[^\w@])@(Alexander|Midas|Irene|Cleo|Cyrus|Leo|Theseus|Archon)\b/i.exec(String(typed));
-  if (tag) return tag[1][0].toUpperCase() + tag[1].slice(1).toLowerCase();
-  return SALES.test(`${email?.title ?? ""}\n${email?.text ?? ""}`) ? "Midas" : "Irene";
 }

@@ -1,5 +1,5 @@
-// Cyrus's campaigns: the list and the words (src/lib/campaigns.ts), the sender (src/lib/campaignSend.ts), approving
-// and testing (src/lib/emailWork.ts) and his tools (src/lib/campaignTools.ts). Fakes only: no Gmail, no database.
+// Campaigns: the list and the words (src/lib/campaigns.ts), the sender (src/lib/campaignSend.ts), approving
+// and testing (src/lib/emailWork.ts) and the tools (src/lib/campaignTools.ts). Fakes only: no Gmail, no database.
 import assert from "node:assert/strict";
 import test from "node:test";
 import type { ToolContext } from "../src/lib/agentLoop.ts";
@@ -175,12 +175,12 @@ test("unsubscribePage asks first, so a mail scanner opening the link can't unsub
   assert.match(unsubscribePage("bad"), /That link didn't work\./);
 });
 
-// ─────────────── Cyrus's tools ───────────────
+// ─────────────── the tools ───────────────
 
 const WS = { id: "w1", name: "B", website: null } as ToolContext["workspace"];
-const ctx = (agent: ToolContext["agent"]): ToolContext => ({ workspace: WS, agent, threadId: "t1", trust: 0, emit: () => {} });
+const ctx = (): ToolContext => ({ workspace: WS, agent: "chief", threadId: "t1", trust: 0, emit: () => {} });
 
-test("only Cyrus gets save_campaign and mailing_lists; drafts are saved and changed, sent ones aren't", async () => {
+test("save_campaign and mailing_lists: drafts are saved and changed, sent ones aren't", async () => {
   const calls: string[] = [];
   const deps: CampaignToolDeps = {
     byId: async (_ws, id) => (id === ID ? { id, status: "draft", subject: "Old" } : id === "22222222-2222-4222-8222-222222222222" ? { id, status: "sent", subject: "Done" } : null),
@@ -189,12 +189,13 @@ test("only Cyrus gets save_campaign and mailing_lists; drafts are saved and chan
     lists: async () => [{ list: "Customers", people: 212 }],
   };
   const src = campaignToolSource(deps);
-  assert.deepEqual((await src(ctx("sales"))).tools, []);
-  const [save, lists] = (await src(ctx("email"))).tools;
-  assert.match(String((await save.run({ subject: "News", body: "Hi {{first_name}}" }, ctx("email"))).content), /^Saved the draft "News" \(id 33333333/);
-  assert.match(String((await save.run({ id: ID, subject: "New", body: "x" }, ctx("email"))).content), /^Changed the draft "New"/);
-  assert.equal((await save.run({ id: "22222222-2222-4222-8222-222222222222", subject: "x", body: "y" }, ctx("email"))).isError, true);
-  assert.deepEqual(await save.run({ subject: "", body: "y" }, ctx("email")), { content: "Write the subject.", isError: true });
+  const { tools } = await src(ctx());
+  assert.deepEqual(tools.map((t) => t.definition.name), ["save_campaign", "mailing_lists"]);
+  const [save, lists] = tools;
+  assert.match(String((await save.run({ subject: "News", body: "Hi {{first_name}}" }, ctx())).content), /^Saved the draft "News" \(id 33333333/);
+  assert.match(String((await save.run({ id: ID, subject: "New", body: "x" }, ctx())).content), /^Changed the draft "New"/);
+  assert.equal((await save.run({ id: "22222222-2222-4222-8222-222222222222", subject: "x", body: "y" }, ctx())).isError, true);
+  assert.deepEqual(await save.run({ subject: "", body: "y" }, ctx()), { content: "Write the subject.", isError: true });
   assert.deepEqual(calls, ["insert w1 News iris", `update w1 ${ID} New`]);
-  assert.equal((await lists.run({}, ctx("email"))).content, "Customers: 212 people");
+  assert.equal((await lists.run({}, ctx())).content, "Customers: 212 people");
 });

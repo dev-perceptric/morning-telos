@@ -12,28 +12,12 @@ export type KnowledgeDoc = {
   id: string;
   title: string;
   body: string;
-  /** null: for everyone on the team. */
+  /** The old teammate a doc was for. Telos reads every doc, whatever this says. */
   agent: string | null;
   source: DocSource;
   source_url: string | null;
   updated_at: string;
 };
-
-/**
- * Who a doc can be for. Keys match the old app's roster (app/lib/agents.js) and the agent loop's agentKey.
- * Every teammate can take work now (none is marked soon), so a doc for any of them is read the next time they answer.
- */
-export const DOC_AGENTS: { key: string; name: string; job: string }[] = [
-  { key: "chief", name: "Alexander", job: "Chief of staff" },
-  { key: "seo", name: "Theseus", job: "SEO and AI visibility" },
-  { key: "web", name: "Archon", job: "Website pages" },
-  { key: "social", name: "Leo", job: "Social posts" },
-  { key: "email", name: "Cyrus", job: "Email campaigns" },
-  { key: "forms", name: "Cleo", job: "Forms and booking" },
-  { key: "sales", name: "Midas", job: "Sales follow-up" },
-  { key: "support", name: "Irene", job: "Customer support" },
-];
-export const agentName = (key: string | null) => (key ? (DOC_AGENTS.find((a) => a.key === key)?.name ?? key) : "Everyone");
 
 export const SOURCE_LABEL: Record<DocSource, string> = { manual: "Added by hand", website: "From your website", file: "From a file" };
 
@@ -63,15 +47,13 @@ export function capText(text: string, max = MAX_BODY): { text: string; cut: bool
 }
 
 /** Check a doc from the form. Returns what to save, or a message to show. */
-export function cleanDoc(input: { title?: unknown; body?: unknown; agent?: unknown }): { ok: true; value: { title: string; body: string; agent: string | null } } | { ok: false; error: string } {
+export function cleanDoc(input: { title?: unknown; body?: unknown }): { ok: true; value: { title: string; body: string } } | { ok: false; error: string } {
   const title = String(input.title ?? "").replace(/\s+/g, " ").trim();
   if (!title) return { ok: false, error: "Give the doc a title." };
   if (title.length > MAX_TITLE) return { ok: false, error: `The title can be up to ${MAX_TITLE} letters.` };
   const body = String(input.body ?? "").replace(/\r\n?/g, "\n");
   if (body.length > MAX_BODY) return { ok: false, error: "This doc is too long. Split it into two docs." };
-  const raw = input.agent === undefined || input.agent === null || input.agent === "" ? null : String(input.agent);
-  if (raw !== null && !DOC_AGENTS.some((a) => a.key === raw)) return { ok: false, error: "Pick who uses this doc." };
-  return { ok: true, value: { title, body, agent: raw } };
+  return { ok: true, value: { title, body } };
 }
 
 // ─────────────── uploads ───────────────
@@ -101,20 +83,17 @@ export const CUT_NOTE = `This file was long, so we kept the first ${MAX_BODY.toL
 
 // ─────────────── the prompt ───────────────
 
-type PromptDoc = Pick<KnowledgeDoc, "title" | "body" | "agent" | "source" | "updated_at">;
+type PromptDoc = Pick<KnowledgeDoc, "title" | "body" | "source" | "updated_at">;
 
 /** The line an agent sees when there are no docs yet (the old app's words). */
 export const NO_DOCS = "(Nothing added yet. Ask for the details you need, and suggest adding them in Knowledge.)";
 
 /**
- * The docs an agent reads, in the order it should trust them: the doc made from the website, then docs written for
- * this agent, then docs for everyone, newest first. Docs for other agents are left out.
+ * The docs Telos reads, in the order it should trust them: the doc made from the website, then the rest, newest first.
  */
-export function docsFor<T extends PromptDoc>(docs: T[], agentKey: string): T[] {
-  const weight = (d: T) => (d.source === "website" ? 0 : d.agent === agentKey ? 1 : 2);
-  return docs
-    .filter((d) => d.agent === null || d.agent === agentKey)
-    .sort((a, b) => weight(a) - weight(b) || b.updated_at.localeCompare(a.updated_at));
+export function docsFor<T extends PromptDoc>(docs: T[]): T[] {
+  const weight = (d: T) => (d.source === "website" ? 0 : 1);
+  return [...docs].sort((a, b) => weight(a) - weight(b) || b.updated_at.localeCompare(a.updated_at));
 }
 
 // Text from websites and files must not close our tags and pass for our own instructions.
@@ -127,8 +106,8 @@ const safeAttr = (s: string) => s.replace(/["<>\n\r]/g, " ").replace(/\s+/g, " "
  * 400 characters). A doc skipped for being too big doesn't stop smaller ones after it. Docs that didn't fit (or were cut) are named
  * at the end, so the agent can look them up with search_knowledge.
  */
-export function buildKnowledgePrompt(docs: PromptDoc[], agentKey: string, budgetChars: number): string {
-  const list = docsFor(docs, agentKey);
+export function buildKnowledgePrompt(docs: PromptDoc[], budgetChars: number): string {
+  const list = docsFor(docs);
   if (!list.length) return NO_DOCS;
   const budget = Math.max(0, Math.floor(budgetChars));
   const parts: string[] = [];
@@ -136,7 +115,7 @@ export function buildKnowledgePrompt(docs: PromptDoc[], agentKey: string, budget
   let used = 0;
   let cut = false;
   for (const d of list) {
-    const open = `<doc title="${safeAttr(d.title)}"${d.agent ? ` for="${safeAttr(agentName(d.agent))}"` : ""}${d.source === "website" ? ' source="website"' : d.source === "file" ? ' source="file"' : ""}>\n`;
+    const open = `<doc title="${safeAttr(d.title)}"${d.source === "website" ? ' source="website"' : d.source === "file" ? ' source="file"' : ""}>\n`;
     const close = "\n</doc>";
     const body = safeBody(d.body.trim());
     const room = budget - used - open.length - close.length - (parts.length ? 1 : 0);

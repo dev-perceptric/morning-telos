@@ -4,27 +4,24 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { CAP_MESSAGES } from "../src/lib/meter.ts";
 import { cleanRoutine, daysText, MAX_INSTRUCTION, routineThreadTitle, SKIP_NOTES, timeText } from "../src/lib/routines.ts";
-import { withSoon } from "./soon.ts";
 
-const ok = { agent: "social", title: "  Plan   the week ", instruction: " Draft 5 posts.\r\nUse photos. ", days: [5, 1, "3", 1], at_time: "08:30" };
+const ok = { title: "  Plan   the week ", instruction: " Draft 5 posts.\r\nUse photos. ", days: [5, 1, "3", 1], at_time: "08:30" };
 
-test("cleanRoutine: a teammate marked coming soon can't take a routine", async () => {
-  await withSoon("sales", () => assert.deepEqual(cleanRoutine({ ...ok, agent: "sales" }), { ok: false, error: "Pick a teammate." }));
-});
-
-test("cleanRoutine: a working teammate, a name, what to do, at least one day and a time", () => {
-  assert.deepEqual(cleanRoutine(ok), { ok: true, value: { agent: "social", title: "Plan the week", instruction: "Draft 5 posts.\nUse photos.", days: [1, 3, 5], at_time: "08:30" } });
-  for (const agent of ["sales", "support", "forms", "email"]) assert.equal(cleanRoutine({ ...ok, agent }).ok, true, `${agent} takes routines now`);
-  assert.deepEqual(cleanRoutine({ ...ok, agent: "zeus" }), { ok: false, error: "Pick a teammate." });
-  assert.deepEqual(cleanRoutine({ ...ok, title: " " }), { ok: false, error: "Give the routine a name." });
+test("cleanRoutine: saved under Telos, with a name, what to do, at least one day and a time", () => {
+  assert.deepEqual(cleanRoutine(ok), { ok: true, value: { agent: "chief", title: "Plan the week", instruction: "Draft 5 posts.\nUse photos.", days: [1, 3, 5], at_time: "08:30" } });
+  // An old screen or a made-up name can't put a schedule under anyone else.
+  for (const agent of ["sales", "zeus"]) {
+    const r = cleanRoutine({ ...ok, agent } as never);
+    assert.equal(r.ok && r.value.agent, "chief", agent);
+  }
+  assert.deepEqual(cleanRoutine({ ...ok, title: " " }), { ok: false, error: "Give the schedule a name." });
   assert.equal(cleanRoutine({ ...ok, title: "x".repeat(121) }).ok, false);
-  assert.deepEqual(cleanRoutine({ ...ok, instruction: "" }), { ok: false, error: "Say what the teammate should do." });
+  assert.deepEqual(cleanRoutine({ ...ok, instruction: "" }), { ok: false, error: "Say what Telos should do." });
   assert.equal(cleanRoutine({ ...ok, instruction: "x".repeat(MAX_INSTRUCTION + 1) }).ok, false);
   assert.deepEqual(cleanRoutine({ ...ok, days: [] }), { ok: false, error: "Pick at least one day." });
   assert.deepEqual(cleanRoutine({ ...ok, days: [7, -1, 2.5, "x"] }), { ok: false, error: "Pick at least one day." });
   for (const t of ["8:30", "24:00", "08:60", "", "08:30:00"]) assert.deepEqual(cleanRoutine({ ...ok, at_time: t }), { ok: false, error: "Pick a time." }, t);
   assert.equal(cleanRoutine({ ...ok, at_time: "23:59" }).ok, true);
-  assert.equal(cleanRoutine({ ...ok, agent: "chief" }).ok, true);
 });
 
 test("daysText and timeText read the schedule in plain words", () => {
@@ -42,7 +39,7 @@ test("daysText and timeText read the schedule in plain words", () => {
 test("a run's chat title, and the notes left when a run is skipped", () => {
   assert.equal(routineThreadTitle("Plan the week"), "Routine: Plan the week");
   assert.equal(routineThreadTitle("x".repeat(300)).length, 200);
-  assert.equal(SKIP_NOTES.paused("social"), "Skipped: Leo is paused. Turn them back on in Team.");
+  assert.equal(SKIP_NOTES.paused, "Skipped: Telos is paused. Turn it back on in Settings, Telos.");
   assert.equal(SKIP_NOTES.blocked(CAP_MESSAGES.allowance), `Skipped. ${CAP_MESSAGES.allowance}`);
-  for (const n of [SKIP_NOTES.paused("seo"), SKIP_NOTES.soon("sales"), SKIP_NOTES.starting, SKIP_NOTES.blocked(CAP_MESSAGES.trialAllowance)]) assert.ok(n.length <= 300);
+  for (const n of [SKIP_NOTES.paused, SKIP_NOTES.starting, SKIP_NOTES.blocked(CAP_MESSAGES.trialAllowance)]) assert.ok(n.length <= 300);
 });

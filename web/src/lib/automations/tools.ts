@@ -1,8 +1,8 @@
-// Archon the Connector's tools: automations that link the business's apps, on our own Activepieces (one Activepieces
+// Telos the Connector's tools: automations that link the business's apps, on our own Activepieces (one Activepieces
 // user and project per workspace, tenant.ts). Reads and drafts run at once:
 //   list_apps, connect_app, list_flows, flow_runs   read, or send the owner to the Automations tab to log in to an app
 //   build_flow                                      writes a new automation as a draft that is off
-// Everything that runs or changes a live automation waits for the owner's approval unless Archon is on autopilot, and
+// Everything that runs or changes a live automation waits for the owner's approval unless Telos is on autopilot, and
 // runAutomationApproval checks it again before it runs:
 //   test_flow (it runs each step once, for real), turn_on_flow, turn_off_flow, delete_flow, and build_flow on an
 //   automation that is on.
@@ -12,7 +12,8 @@
 import type { ToolContext, ToolDef, ToolResult, Trust } from "../agentLoop.ts";
 import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } from "../approvals.ts";
 import type { ActivityRow } from "../productTools.ts";
-import { AGENTS, type AgentKey } from "../team.ts";
+import type { AgentKey } from "../team.ts";
+import { readCard } from "../cards.ts";
 import type { ToolSource } from "../toolRegistry.ts";
 import { appName } from "../composio/catalog.ts";
 import { forget, INTEGRATIONS_PATH, kitDetails, kitFor, searchKits, switchOff, switchOn, type AppLink } from "./apps.ts";
@@ -24,7 +25,7 @@ import { AUTOMATION_MESSAGES, type Session } from "./tenant.ts";
 /** Approvals saved here carry this as their product. */
 export const AUTOMATION_PRODUCT = "automations";
 export const isAutomationApproval = (ap: Pick<Approval, "product">) => ap.product === AUTOMATION_PRODUCT;
-/** The teammate who builds automations: Archon the Connector. */
+/** The teammate who builds automations: Telos the Connector. */
 export const AUTOMATION_AGENT: AgentKey = "web";
 /** Why automations can't be used right now, for the agent's prompt. */
 export const AUTOMATIONS_MISSING = "Automations (not set up on this server yet)";
@@ -53,6 +54,7 @@ const MAX_LOG = 300;
 const MAX_DATA = 12_000;
 const APPS_LISTED = 20;
 const RUNS_LISTED = 10;
+const CARD_TITLE = 80;
 const MAX_DESCRIPTION = 200;
 const AUTOPILOT: Trust = 2;
 const fail = (content: string): ToolResult => ({ content, isError: true });
@@ -61,7 +63,7 @@ const data = (tool: string, d: unknown): ToolResult => {
   return { content: JSON.stringify({ tool, data: s.length > MAX_DATA ? `${s.slice(0, MAX_DATA)}... (cut short; ask for less)` : s }) };
 };
 
-/** A failure as one short line for Archon. */
+/** A failure as one short line for Telos. */
 function failed(e: unknown, deps: AutomationToolDeps, ws: string): string {
   if (e instanceof ApError && e.status > 0 && e.status < SERVER_ERROR) return `Activepieces said: ${e.message}`;
   if (e instanceof ApError && e.status === 0) return e.message;
@@ -70,7 +72,7 @@ function failed(e: unknown, deps: AutomationToolDeps, ws: string): string {
 }
 const SERVER_ERROR = 500;
 
-/** The fields of one trigger or action, short, for Archon to fill in. */
+/** The fields of one trigger or action, short, for Telos to fill in. */
 const fieldsOf = (props: unknown) =>
   Object.entries(obj(props))
     .map(([k, p]) => [k, obj(p)] as const)
@@ -267,7 +269,9 @@ async function runTool(name: string, input: Input, ctx: ToolContext, deps: Autom
     if (existing && flowInfo(existing).on && !autopilot(ctx.trust)) return ask(name, { ...input, flow_id: str(existing.id) }, ctx, s, deps);
     if (existing && flowInfo(existing).on) return { content: await change(name, { ...input, flow_id: str(existing.id) }, s, deps) };
     const f = flowInfo(await buildFlow(s, resolved.value, existing ? str(existing.id) : null, deps.apps));
-    return data(name, { flow_id: f.id, title: f.name, on: f.on, trigger: f.trigger, steps: f.steps, note: "Saved as a draft. It is off. Test it with test_flow, then turn it on with turn_on_flow. Both wait for the owner's OK." });
+    const card = readCard({ kind: "automation", ref: "flow", item: f.id, title: f.name.slice(0, CARD_TITLE) }, ctx.agent);
+    const saved = data(name, { flow_id: f.id, title: f.name, on: f.on, trigger: f.trigger, steps: f.steps, note: "Saved as a draft. It is off. Its screen is open for the owner, who can test it and turn it on there." });
+    return { ...saved, ...(card.ok ? { cards: [card.card] } : {}) };
   }
   // test_flow, turn_on_flow, turn_off_flow, delete_flow
   if (!isApId(input.flow_id)) return fail("That automation wasn't found. Check list_flows for its id.");
@@ -301,24 +305,20 @@ function automationTool(name: string, spec: Spec, ctx: ToolContext, deps: Automa
   };
 }
 
-/** Whether this teammate gets the automation tools: Archon, unless he is coming soon. */
-export const mayAutomate = (agent: AgentKey) => agent === AUTOMATION_AGENT && !AGENTS[agent].soon;
-
-/** The tool source for teamTools(): the automation tools for Archon, when automations are set up on this server. */
+/** The tool source for teamTools(): the automation tools, when automations are set up on this server. */
 export function automationToolSource(deps: AutomationToolDeps): ToolSource {
   return async (ctx) => {
-    if (!mayAutomate(ctx.agent)) return { tools: [], missing: [] };
     if (!deps.on) return { tools: [], missing: [AUTOMATIONS_MISSING] };
     return { tools: Object.entries(AUTOMATION_TOOLS).map(([name, spec]) => automationTool(name, spec, ctx, deps)), missing: [] };
   };
 }
 
 /**
- * Runs an approved automation change, after checking it is still allowed: Archon's own, a change that needs approval,
+ * Runs an approved automation change, after checking it is still allowed: a change that needs approval,
  * the workspace still has its automations, and the automation is still this workspace's own.
  */
 export async function runAutomationApproval(ap: Pick<Approval, "workspace_id" | "agent" | "product" | "tool" | "input">, deps: AutomationToolDeps): Promise<RunResult> {
-  if (ap.product !== AUTOMATION_PRODUCT || !mayAutomate(ap.agent) || !Object.hasOwn(WRITE_TITLES, ap.tool)) return { ok: false, text: "This change isn't allowed." };
+  if (ap.product !== AUTOMATION_PRODUCT || !Object.hasOwn(WRITE_TITLES, ap.tool)) return { ok: false, text: "This change isn't allowed." };
   if (!deps.on) return { ok: false, text: AUTOMATION_MESSAGES.off };
   const input = obj(ap.input);
   if (!isApId(input.flow_id)) return { ok: false, text: "That automation wasn't found." };

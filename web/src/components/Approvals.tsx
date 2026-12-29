@@ -9,7 +9,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useState } from "react";
 import { track } from "@/lib/analytics";
 import { fieldLabel, setPath, STATUS_LABEL, type Approval, type ApprovalStatus, type Path } from "@/lib/approvals";
-import { AGENTS, isAgentKey, type AgentKey } from "@/lib/team";
+import { isAgentKey, type AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { ago } from "@/lib/home";
 import { editedApproval, reviewPosts } from "@/lib/socialWork";
@@ -20,7 +20,7 @@ import { Icon } from "./icons";
 import { PostReview } from "./PostReview";
 import { callApi, message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { Dropdown, Empty, ErrorText, input, Notice, PageHead, to } from "./ui";
+import { Empty, ErrorText, input, Notice, PageHead, to } from "./ui";
 import { plainError } from "@/lib/plainError";
 
 type Row = Pick<Approval, "id" | "thread_id" | "agent" | "product" | "tool" | "input" | "title" | "why" | "status" | "result" | "created_at" | "decided_at">;
@@ -203,7 +203,7 @@ export function Review({ sb, ws, ap, onDecided, compact }: { sb: SupabaseClient;
   const [error, setError] = useState("");
   const [said, setSaid] = useState("");
   const set = useCallback((path: Path, next: unknown) => setDraft((d) => setPath(d, path, next)), []);
-  // Leo's posts show as posts, not fields.
+  // Telos's posts show as posts, not fields.
   const posts = reviewPosts(ap.product, ap.tool, ap.input);
 
   const decide = async (action: "approve" | "deny") => {
@@ -211,7 +211,7 @@ export function Review({ sb, ws, ap, onDecided, compact }: { sb: SupabaseClient;
     setError("");
     try {
       const out = await callApi<{ status?: ApprovalStatus; result?: string }>(sb, `/api/approvals/${ap.id}`, { workspaceId: ws.id, action, ...(action === "approve" && editing ? { input: draft } : {}) });
-      setSaid(out.status === "done" ? "Done." : out.status === "denied" ? `Not approved. ${AGENTS[agent].god} won't run it.` : `It didn't work. ${out.result ?? ""}`.trim());
+      setSaid(out.status === "done" ? "Done." : out.status === "denied" ? `Not approved. Telos won't run it.` : `It didn't work. ${out.result ?? ""}`.trim());
       setEditing(false);
       track("approval_decided", { action, agent, edited: action === "approve" && editing });
       onDecided();
@@ -224,10 +224,10 @@ export function Review({ sb, ws, ap, onDecided, compact }: { sb: SupabaseClient;
   return (
     <div className="review">
       <div className="rv-top">
-        <Face agent={agent} size={40} />
+        <Face size={40} />
         <div className="min-w-0 flex-1">
           <span className="eyebrow">
-            {AGENTS[agent].god} · {AGENTS[agent].name}
+            Telos prepared this
           </span>
           <h3>{ap.title}</h3>
           <div className="rv-meta">
@@ -303,14 +303,13 @@ export function Review({ sb, ws, ap, onDecided, compact }: { sb: SupabaseClient;
 }
 
 function ListRow({ ap, picked, onPick }: { ap: Row; picked: boolean; onPick: () => void }) {
-  const agent = agentOf(ap.agent);
   return (
     <button type="button" aria-current={picked ? "true" : undefined} className={`row${picked ? " sel" : ""}`} onClick={onPick}>
-      <Face agent={agent} />
+      <Face />
       <span className="main">
         <b>{ap.title}</b>
         <small>
-          {AGENTS[agent].god} · {ap.tool.replace(/_/g, " ")}
+          {ap.tool.replace(/_/g, " ")}
         </small>
       </span>
       {ap.status === "pending" ? <span className="meta">{ago(ap.created_at)}</span> : <StatusTag status={ap.status} />}
@@ -322,7 +321,6 @@ function ListRow({ ap, picked, onPick }: { ap: Row; picked: boolean; onPick: () 
 
 export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; ws: Workspace; id: number | null; onDecided?: () => void }) {
   const [tab, setTab] = useState<"open" | "done">("open");
-  const [who, setWho] = useState("all");
   const [version, setVersion] = useState(0);
   const list = useApprovals(sb, ws.id, tab === "open", 100, version);
   // An approval opened from a link may be in either list, so it is read on its own.
@@ -340,10 +338,8 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
       live = false;
     };
   }, [sb, ws.id, id, version]);
-  const all = list.rows ?? [];
-  const agents = [...new Set(all.map((r) => agentOf(r.agent)))];
-  const rows = who === "all" ? all : all.filter((r) => agentOf(r.agent) === who);
-  const picked = (id ? (all.find((r) => r.id === id) ?? (linked?.id === id ? linked.row : null)) : rows[0]) ?? null;
+  const rows = list.rows ?? [];
+  const picked = (id ? (rows.find((r) => r.id === id) ?? (linked?.id === id ? linked.row : null)) : rows[0]) ?? null;
   // Still finding the approval: the list hasn't loaded, or a linked one isn't in it and hasn't arrived yet.
   const finding = !picked && (list.rows === null || (!!id && linked?.id !== id));
   const refresh = useCallback(() => {
@@ -353,7 +349,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
 
   return (
     <>
-      <PageHead title="Approvals" sub="Changes your team prepared. Nothing runs until you approve it.">
+      <PageHead title="Needs your OK" sub="Changes Telos prepared. Nothing runs until you approve it.">
         <span className="seg" role="tablist" aria-label="Approvals">
           {(
             [
@@ -368,7 +364,6 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
               aria-selected={tab === k}
               onClick={() => {
                 setTab(k);
-                setWho("all");
                 navigate("/approvals");
               }}
             >
@@ -376,19 +371,13 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
             </button>
           ))}
         </span>
-        <Dropdown
-          label="Filter by teammate"
-          value={agents.includes(who as AgentKey) ? who : "all"}
-          onChange={setWho}
-          items={[{ v: "all", t: "All teammates", n: all.length }, ...agents.map((k) => ({ v: k, t: AGENTS[k].god, img: `/img/agents/${k}-f.webp`, n: all.filter((r) => agentOf(r.agent) === k).length }))]}
-        />
       </PageHead>
       {list.error ? <ErrorText>{list.error}</ErrorText> : null}
       {list.rows !== null && !rows.length && !picked && !finding ? (
         // Nothing in the list: one empty card across the page, not an empty list beside an empty review pane.
         <div className="card">
           <Empty art="stamp" title={tab === "open" ? "All caught up" : "Nothing here yet"}>
-            {tab === "open" ? "When your team prepares a change, it shows up here." : "Approved and denied changes show up here."}
+            {tab === "open" ? "When Telos prepares a change, it shows up here." : "Approved and denied changes show up here."}
           </Empty>
         </div>
       ) : (
@@ -399,7 +388,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
           ) : rows.length ? (
             rows.map((r) => <ListRow key={r.id} ap={r} picked={picked?.id === r.id} onPick={() => navigate(`/approvals/${r.id}`)} />)
           ) : (
-            <Empty title={tab === "open" ? "All caught up" : "Nothing here yet"}>{tab === "open" ? "When your team prepares a change, it shows up here." : "Approved and denied changes show up here."}</Empty>
+            <Empty title={tab === "open" ? "All caught up" : "Nothing here yet"}>{tab === "open" ? "When Telos prepares a change, it shows up here." : "Approved and denied changes show up here."}</Empty>
           )}
         </div>
         <div className="card pad pane">

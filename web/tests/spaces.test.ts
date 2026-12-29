@@ -5,7 +5,7 @@ import type { ToolContext } from "../src/lib/agentLoop.ts";
 import type { Meeting } from "../src/lib/meetingNotes.ts";
 import { parseRoute, routePath } from "../src/lib/routes.ts";
 import { cleanSpace, domainFrom, newTodos, sortTodos, spaceFor, spaceTimeline, type Space, type SpaceItem } from "../src/lib/spaces.ts";
-import { SPACE_READERS, spaceTools, spaceToolSource } from "../src/lib/spaceTools.ts";
+import { spaceTools, spaceToolSource } from "../src/lib/spaceTools.ts";
 
 const space = (o: Partial<Space> = {}): Space => ({ id: "s1", workspace_id: "w", name: "Acme", about: "Orders cakes monthly.", domain: "acme.com", emails: [], created_at: "2026-12-01T00:00:00Z", updated_at: "2026-12-01T00:00:00Z", ...o });
 const item = (o: Partial<SpaceItem> = {}): SpaceItem => ({ id: "i1", space_id: "s1", kind: "note", title: "", body: "Likes lemon.", who: null, done: false, at: "2026-12-10T00:00:00Z", created_by: null, ...o });
@@ -48,7 +48,7 @@ test("the timeline mixes notes, emails and meetings, newest first; to-dos have t
   assert.deepEqual(newTodos(meeting, [item({ kind: "todo", title: "send prices" })]), []);
 });
 
-test("find_spaces: one match is read in full, several are listed, and only client-facing teammates get it, once there is a Space", async () => {
+test("find_spaces: one match is read in full, several are listed, and Telos gets it once there is a Space", async () => {
   const opened: [string, string][] = [];
   const deps = {
     list: async () => [space(), space({ id: "s2", name: "Acme North", domain: null, emails: ["bo@gmail.com"] })],
@@ -62,7 +62,7 @@ test("find_spaces: one match is read in full, several are listed, and only clien
   assert.match(await ask("acme"), /Spaces: Acme, Acme North/);
   assert.match(await ask("zebra"), /No Space matches "zebra"/);
   const source = spaceToolSource(deps);
-  for (const agent of ["chief", "email", "seo"] as const) assert.equal((await source({ ...ctx, agent } as never)).tools.length, SPACE_READERS.includes(agent) ? 1 : 0, agent);
+  assert.deepEqual((await source({ ...ctx, agent: "chief" } as never)).tools.map((t) => t.definition.name), ["find_spaces"]);
   assert.equal((await spaceToolSource({ ...deps, list: async () => [] })({ ...ctx, agent: "chief" } as never)).tools.length, 0);
 });
 

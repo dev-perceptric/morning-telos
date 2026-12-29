@@ -1,13 +1,12 @@
 "use client";
 
-// Alexander's Goals tab: every goal the team is working on, with its steps and who owns each, and one drawer to change,
+// Telos's Goals tab: every goal Telos is working on, with its steps, and one drawer to change,
 // finish, stop or delete one. Goals are made in chat (set_goal, src/lib/cardTools.ts); editors change them here
 // straight in the database, under the goals policies (024_goals.sql).
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { GOAL_STATUS_LABEL, goalStatus, numLabel, type GoalStatus } from "@/lib/cards";
 import { GOAL_COLUMNS, goalLine, goalOf, goalPercent, goalsSummary, STEP_COLUMNS, type GoalRow, type StepRow } from "@/lib/goals";
-import { AGENTS, type AgentKey } from "@/lib/team";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
 import { Face } from "./Chat";
@@ -38,7 +37,7 @@ export function AthenaGoals({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
       sb.from("approvals").select("thread_id").eq("workspace_id", ws.id).eq("status", "pending").limit(500),
     ]).then(([g, s, a]) => {
       if (!live) return;
-      if (g.error || s.error) return setError("We couldn't load the team's goals. Try again.");
+      if (g.error || s.error) return setError("We couldn't load your goals. Try again.");
       const waiting = new Map<string, number>();
       for (const r of (a.data ?? []) as { thread_id: string | null }[]) if (r.thread_id) waiting.set(r.thread_id, (waiting.get(r.thread_id) ?? 0) + 1);
       const steps = (s.data ?? []) as StepRow[];
@@ -78,7 +77,7 @@ export function AthenaGoals({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
     <>
       {summary ? (
         <p className="po-sum">
-          <Face agent="chief" size={26} />
+          <Face size={26} />
           <span>{summary}</span>
         </p>
       ) : null}
@@ -103,11 +102,10 @@ export function AthenaGoals({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
       </div>
       <div className="card list vis">
         {list.map((i) => {
-          const owners = [...new Set([i.goal.agent, ...i.steps.map((s) => s.agent)])] as AgentKey[];
           const pct = goalPercent(i.goal);
           return (
             <button key={i.goal.id} type="button" className="row" onClick={() => setOpen(i)}>
-              <Face agent={i.goal.agent} size={36} />
+              <Face size={36} />
               <span className="main">
                 <b>{goalLine(i.goal)}</b>
                 <small>
@@ -116,11 +114,6 @@ export function AthenaGoals({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
                 </small>
               </span>
               <span className="goal-r">
-                <span className="faces">
-                  {owners.map((a) => (
-                    <Face key={a} agent={a} size={22} />
-                  ))}
-                </span>
                 <span className="pg" title={`${pct}% of the way`}>
                   <i style={{ width: `${pct}%` }} />
                 </span>
@@ -131,7 +124,7 @@ export function AthenaGoals({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
         })}
         {items && !list.length ? (
           view === "active" ? (
-            <Empty art="steps" title="No goals yet">Tell Alexander what you want to reach, like 20 new leads by the end of the month. He splits it into steps for the team.</Empty>
+            <Empty art="steps" title="No goals yet">Tell Telos what you want to reach, like 20 new leads by the end of the month. It splits the goal into steps and starts on the first one.</Empty>
           ) : (
             <Empty art="steps" title="Nothing done yet">Finished and stopped goals show up here.</Empty>
           )
@@ -222,11 +215,11 @@ function GoalDrawer({
           <div className="gsteps">
             {item.steps.map((s) => (
               <div key={s.id} className="gstep">
-                <Face agent={s.agent} size={28} />
+                <Face size={28} />
                 <span className="mn">
                   <b>{s.title}</b>
                   <small>
-                    {AGENTS[s.agent].god}, {STEP_WORD[s.status]}
+                    {STEP_WORD[s.status]}
                   </small>
                 </span>
                 <i className={`ic ${s.status === "done" ? "done" : ""}`} />
@@ -234,7 +227,7 @@ function GoalDrawer({
             ))}
           </div>
         ) : (
-          <p className="hint-s">No steps yet. Ask Alexander to plan them in the goal&apos;s chat.</p>
+          <p className="hint-s">No steps yet. Ask Telos to plan them in the goal&apos;s chat.</p>
         )}
       </div>
       <div className="po-foot">

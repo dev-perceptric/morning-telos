@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { register } from "node:module";
 import { beforeEach, test } from "node:test";
 import { fakeDb } from "./fakeDb.ts";
-import { claude, isRouter, routerReply } from "./stubs/claude.ts";
+import { claude } from "./stubs/claude.ts";
 import { auth } from "./stubs/serverAuth.ts";
 
 register("./tsResolve.mjs", import.meta.url);
@@ -36,7 +36,7 @@ const UNAUTHORIZED = 401;
 const NO_METHOD = -32601;
 const HOUR = 3_600_000;
 const DAY = 86_400_000;
-const TEAM_SIZE = 8;
+const JOB_COUNT = 8;
 const EDITOR_TOOLS = 10;
 const PROMPTS = 4;
 const TRIAL_DAYS = 5;
@@ -150,7 +150,6 @@ beforeEach(() => {
     beta: {
       messages: {
         create: async (p: { model: string; system: { text: string }[] }) => {
-          if (isRouter(p)) return routerReply("Alexander");
           const text = `Answer ${replies.length + 1} from your team.`;
           replies.push(text);
           return { id: "m", type: "message", role: "assistant", model: p.model, content: [{ type: "text", text }], stop_reason: "end_turn", usage: { input_tokens: IN_TOKENS, output_tokens: OUT_TOKENS, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } };
@@ -196,7 +195,7 @@ test("the handshake, notifications, unknown methods and batches", async () => {
   const init = (await rpc(ED, "initialize", { protocolVersion: "2025-06-18" })).result as { protocolVersion: string; serverInfo: { name: string }; instructions: string };
   assert.equal(init.protocolVersion, "2025-06-18");
   assert.equal(init.serverInfo.name, "morningtelos");
-  assert.ok(init.instructions.includes("Approvals"));
+  assert.ok(init.instructions.includes("waits for the owner's OK") && init.instructions.includes("ask_telos"));
   assert.equal((await post(ED, { jsonrpc: "2.0", method: "notifications/initialized" })).status, ACCEPTED);
   assert.equal((await rpc(ED, "nope")).error?.code, NO_METHOD);
   const batch = (await (await post(ED, [{ jsonrpc: "2.0", id: 1, method: "ping" }, { jsonrpc: "2.0", id: ID2, method: "ping" }])).json()) as unknown[];
@@ -204,23 +203,23 @@ test("the handshake, notifications, unknown methods and batches", async () => {
   assert.ok(db.tables.oauth_tokens[0].last_used_at, "last use is saved for Settings");
 });
 
-test("tools and prompts by role: viewers read; editors also message the team, run routines and decide approvals", async () => {
+test("tools and prompts by role: viewers read; editors also message Telos, run routines and decide approvals", async () => {
   const names = async (token: string) => ((await rpc(token, "tools/list")).result as { tools: { name: string; annotations: { readOnlyHint: boolean } }[] }).tools;
   const editor = await names(ED);
   assert.equal(editor.length, EDITOR_TOOLS);
-  assert.deepEqual(editor.map((t) => t.name), ["list_team", "ask_employee", "list_approvals", "approve", "skip", "find_leads", "find_meetings", "get_morning_summary", "list_routines", "run_routine"]);
-  assert.deepEqual((await names(VI)).map((t) => t.name), ["list_team", "list_approvals", "find_leads", "find_meetings", "get_morning_summary", "list_routines"]);
+  assert.deepEqual(editor.map((t) => t.name), ["telos_status", "ask_telos", "list_approvals", "approve", "skip", "find_leads", "find_meetings", "get_morning_summary", "list_routines", "run_routine"]);
+  assert.deepEqual((await names(VI)).map((t) => t.name), ["telos_status", "list_approvals", "find_leads", "find_meetings", "get_morning_summary", "list_routines"]);
   assert.ok((await names(VI)).every((t) => t.annotations.readOnlyHint));
   const prompts = async (token: string) => ((await rpc(token, "prompts/list")).result as { prompts: { name: string }[] }).prompts.map((p) => p.name);
   assert.equal((await prompts(ED)).length, PROMPTS);
   assert.deepEqual(await prompts(VI), []);
   const got = (await rpc(ED, "prompts/get", { name: "plan-my-week", arguments: { request: "Focus on Friday." } })).result as { messages: { content: { text: string } }[] };
-  assert.ok(got.messages[0].content.text.includes("Alexander") && got.messages[0].content.text.includes("Focus on Friday."));
+  assert.ok(got.messages[0].content.text.includes("ask_telos") && got.messages[0].content.text.includes("Focus on Friday."));
   assert.ok((await rpc(VI, "prompts/get", { name: "plan-my-week" })).error, "a viewer can't get a prompt they can't follow");
 });
 
-test("a viewer can't message the team, run a routine or decide; nothing changes", async () => {
-  const tries: [string, Record<string, unknown>][] = [["ask_employee", { employee: "Midas", message: "hi" }], ["approve", { id: 1 }], ["skip", { id: 1 }], ["run_routine", { id: ROUTINE }]];
+test("a viewer can't message Telos, run a routine or decide; nothing changes", async () => {
+  const tries: [string, Record<string, unknown>][] = [["ask_telos", { message: "hi" }], ["ask_employee", { employee: "Midas", message: "hi" }], ["approve", { id: 1 }], ["skip", { id: 1 }], ["run_routine", { id: ROUTINE }]];
   const results = await Promise.all(tries.map(([n, a]) => call(VI, n, a)));
   results.forEach((r) => assert.ok(r.isError && text(r).includes("role")));
   assert.equal(db.tables.approvals[0].status, "pending");
@@ -238,7 +237,7 @@ test("list_approvals shows only this workspace's, with their details", async () 
   const r = await call(VI, "list_approvals");
   const list = r.structuredContent!.approvals as { id: number; from: string; details: string; url: string }[];
   assert.deepEqual(list.map((a) => a.id), [1]);
-  assert.equal(list[0].from, "Leo");
+  assert.equal(list[0].from, "Telos");
   assert.ok(list[0].details.includes("Post 1"));
   assert.equal(list[0].url, `${APP}/approvals/1`);
   const all = (await call(VI, "list_approvals", { include_done: true })).structuredContent!.approvals as { id: number }[];
@@ -271,7 +270,7 @@ test("find_leads, find_meetings, list_routines and the morning summary read only
   const meetings = text(await call(VI, "find_meetings"));
   assert.ok(meetings.includes("Bakery supplier call") && !meetings.includes("Secret board call"));
   const routines = (await call(VI, "list_routines")).structuredContent!.routines as { id: string; who: string; when: string }[];
-  assert.deepEqual(routines.map((r) => [r.id, r.who, r.when]), [[ROUTINE, "Alexander", "Mon at 8:00 AM"]]);
+  assert.deepEqual(routines.map((r) => [r.id, r.who, r.when]), [[ROUTINE, "Telos", "Mon at 8:00 AM"]]);
   const summary = await call(VI, "get_morning_summary");
   const s = summary.structuredContent as { done: number; approvals_waiting: number; recent_work: { did: string }[]; meetings_with_new_notes: { title: string }[] };
   assert.deepEqual([s.done, s.approvals_waiting], [1, 1]);
@@ -280,26 +279,26 @@ test("find_leads, find_meetings, list_routines and the morning summary read only
   assert.ok(text(summary).startsWith("Good morning from Morning Telos."));
 });
 
-test("list_team: the 8 teammates, their status and which apps are connected", async () => {
-  const team = (await call(VI, "list_team")).structuredContent!.team as { name: string; status: string; autopilot: boolean; apps: { name: string; connected: boolean }[]; built_in: string[] }[];
-  assert.equal(team.length, TEAM_SIZE);
-  const midas = team.find((t) => t.name === "Midas")!;
-  assert.deepEqual(midas.apps.find((a) => a.name === "Gmail"), { name: "Gmail", connected: true });
-  assert.equal(midas.apps.find((a) => a.name === "HubSpot")?.connected, false);
-  const leo = team.find((t) => t.name === "Leo")!;
-  assert.equal(leo.autopilot, true);
-  assert.deepEqual(leo.built_in, ["Social media"]);
-  assert.ok(!JSON.stringify(team).toLowerCase().includes("capybaroar"), "the products behind the team are never named");
+test("telos_status: what Telos does, whether it is working, and only the apps this business connected", async () => {
+  type Status = { name: string; does: string[]; status: string; autopilot: boolean; apps: string[] };
+  const status = async () => (await call(VI, "telos_status")).structuredContent as Status;
+  const s = await status();
+  assert.deepEqual([s.name, s.status, s.apps], ["Telos", "Working", ["Gmail"]]);
+  assert.equal(s.does.length, JOB_COUNT);
+  assert.equal(s.autopilot, false, "an old teammate's autopilot isn't Telos's");
+  assert.ok(!/capybaroar|arrowsterr|Midas|Alexander/i.test(JSON.stringify(s)), "the products behind Telos and the old names are never told");
+  db.tables.agent_prefs = [{ workspace_id: WS, agent: "chief", enabled: false, trust: AUTOPILOT, model: "auto" }];
+  db.tables.app_connections[0].status = "reconnect";
+  assert.deepEqual([(await status()).status, (await status()).autopilot, (await status()).apps], ["Paused", true, []]);
+  assert.deepEqual((await call(O2, "telos_status")).structuredContent!.apps, [], "another workspace's apps don't show");
 });
 
-test("ask_employee: saved in the chat as if typed, answered by that teammate, and the chat goes on", async () => {
-  const bad = await call(ED, "ask_employee", { employee: "Zeus", message: "hi" });
-  assert.ok(bad.isError && text(bad).includes("Alexander"));
-  assert.ok((await call(ED, "ask_employee", { employee: "Midas", message: "  " })).isError);
+test("ask_telos: saved in the chat as if typed, answered by Telos, and the chat goes on", async () => {
+  assert.ok((await call(ED, "ask_telos", { message: "  " })).isError);
 
-  const r = await call(ED, "ask_employee", { employee: "midas", message: "Who should I follow up with?" });
+  const r = await call(ED, "ask_telos", { message: "Who should I follow up with?" });
   assert.equal(r.isError, undefined);
-  assert.equal(r.structuredContent!.answered_by, "Midas");
+  assert.equal(r.structuredContent!.answered_by, "Telos");
   assert.equal(r.structuredContent!.answer, "Answer 1 from your team.");
   const threadId = db.tables.oauth_tokens[0].thread_id as string;
   assert.ok(threadId);
@@ -307,16 +306,21 @@ test("ask_employee: saved in the chat as if typed, answered by that teammate, an
   assert.deepEqual(db.tables.threads.find((t) => t.id === threadId)?.workspace_id, WS);
   const mine = db.tables.messages.filter((m) => m.thread_id === threadId);
   assert.deepEqual(mine.map((m) => [m.role, m.agent, m.content]), [
-    ["user", null, "@Midas Who should I follow up with?"],
-    ["agent", "sales", "Answer 1 from your team."],
+    ["user", null, "Who should I follow up with?"],
+    ["agent", "chief", "Answer 1 from your team."],
   ]);
   assert.deepEqual(mine[0].meta, { user: "ed@ana.test", mcp: "Claude" });
 
-  await call(ED, "ask_employee", { employee: "Cleo", message: "@Cleo book Dana for Friday" });
-  const again = db.tables.messages.filter((m) => m.thread_id === threadId && m.role === "user");
-  assert.equal(again.length, TWO, "a message soon after goes on in the same chat");
-  assert.equal(again[1].content, "@Cleo book Dana for Friday", "already tagged, so not tagged twice");
+  await call(ED, "ask_telos", { message: "Book Dana for Friday" });
+  assert.equal(db.tables.messages.filter((m) => m.thread_id === threadId && m.role === "user").length, TWO, "a message soon after goes on in the same chat");
   assert.ok(db.tables.messages.every((m) => m.workspace_id === WS));
+});
+
+test("AI apps that connected before Telos: the old tool names still work, and aren't listed any more", async () => {
+  assert.equal((await call(VI, "list_team")).structuredContent!.name, "Telos");
+  const r = await call(ED, "ask_employee", { employee: "Midas", message: "Any new leads?" });
+  assert.equal(r.structuredContent!.answered_by, "Telos");
+  assert.equal(db.tables.messages[0].content, "Any new leads?");
 });
 
 test("run_routine: runs this workspace's routine now in a new chat; another workspace's is not found", async () => {
@@ -324,7 +328,7 @@ test("run_routine: runs this workspace's routine now in a new chat; another work
   assert.ok(cross.isError && text(cross).includes("not found"));
   assert.ok((await call(ED, "run_routine", { id: "nope" })).isError);
   const r = await call(ED, "run_routine", { id: ROUTINE });
-  assert.equal(r.structuredContent!.answered_by, "Alexander");
+  assert.equal(r.structuredContent!.answered_by, "Telos");
   const thread = db.tables.threads.find((t) => t.title === "Routine: Monday plan");
   assert.ok(thread && thread.workspace_id === WS);
   assert.ok(db.tables.routines[0].last_thread_id === thread!.id);

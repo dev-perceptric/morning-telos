@@ -1,4 +1,4 @@
-// Settings > Text your team > Telegram, as a pure route (POST /api/telegram/link). The gate, the database and the
+// Settings > Text Telos > Telegram, as a pure route (POST /api/telegram/link). The gate, the database and the
 // config come in as deps, so tests run it without Supabase or Telegram. One body, one action:
 //   status      where things stand: is Telegram set up, is this member's chat linked, alerts and workspaces
 //   connect     makes a one-time code and answers the t.me link that carries it (editors and up)

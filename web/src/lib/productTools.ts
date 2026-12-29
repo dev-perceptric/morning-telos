@@ -1,9 +1,9 @@
-// The AI team's tools in Arrowsterr and Capybaroar, through each workspace's own brand key.
+// Telos's tools in Arrowsterr and Capybaroar, through each workspace's own brand key.
 // Ported from the old app's buildTools and executeApproval (app/lib/agents.js). The old app shared one key for every
 // customer, so a gateway (SCOPE) rewrote each call to the customer's brand. A brand key sees only its own brand (the
 // products check it before any tool runs), so the gateway is gone. What stays:
 //   - which agent may use which app (AGENTS[k].apps in team.ts: social on Capybaroar, seo and web on Arrowsterr,
-//     Alexander on every app, reads only),
+//     Telos on every app, reads only),
 //   - reads run, changes (isWrite in approvals.ts) are saved for approval unless the agent is on autopilot,
 //   - an approved change runs only after checking it is still allowed, and every change is logged in activity.
 //
@@ -45,7 +45,7 @@ export const HIDDEN: Record<Product, ReadonlySet<string>> = {
 /** The products an agent works through. "*" is every product. */
 export function productsFor(agent: AgentKey): Product[] {
   const a = AGENTS[agent];
-  if (!a || a.soon) return [];
+  if (!a) return [];
   return a.apps.includes("*") ? [...PRODUCTS] : PRODUCTS.filter((p) => a.apps.includes(p));
 }
 
@@ -153,7 +153,6 @@ export function productToolSource(deps: ProductToolDeps): ToolSource {
   return async (ctx) => {
     const want = productsFor(ctx.agent);
     if (!want.length) return { tools: [], missing: [] };
-    const readOnly = AGENTS[ctx.agent].readOnly === true;
     const rows = await deps.services(ctx.workspace.id);
     const parts = await Promise.all(want.map(async (product) => ({ product, c: await connect(product, ctx.workspace.id, rows, deps) })));
     const tools: ToolDef[] = [];
@@ -166,7 +165,6 @@ export function productToolSource(deps: ProductToolDeps): ToolSource {
       for (const t of c.tools) {
         if (HIDDEN[product].has(t.name)) continue;
         const write = isWrite(t);
-        if (write && readOnly) continue;
         tools.push(productTool(product, t, c.server, write, ctx, deps));
       }
     }
@@ -182,7 +180,7 @@ export async function runApproval(ap: Pick<Approval, "workspace_id" | "agent" | 
   const product = PRODUCTS.find((p) => p === ap.product);
   if (!product) return { ok: false, text: "This kind of change isn't supported." };
   const a = AGENTS[ap.agent];
-  if (!a || a.readOnly || !productsFor(ap.agent).includes(product)) return { ok: false, text: "This teammate can't make this change any more." };
+  if (!a || !productsFor(ap.agent).includes(product)) return { ok: false, text: "Telos can't make this change any more." };
   if (HIDDEN[product].has(ap.tool)) return { ok: false, text: "This change isn't allowed." };
   const c = await connect(product, ap.workspace_id, await deps.services(ap.workspace_id), deps);
   if (!c.ok) return { ok: false, text: blockedText(product, c.status) };
@@ -216,7 +214,7 @@ export async function productRead(workspaceId: string, product: Product, tool: s
   }
 }
 
-/** The changes a person may make from a screen (Leo's calendar, Theseus's Visibility tab), by product. Every other tool is refused. */
+/** The changes a person may make from a screen (Telos's calendar, Telos's Visibility tab), by product. Every other tool is refused. */
 export const SCREEN_WRITES: Record<Product, ReadonlySet<string>> = {
   arrowsterr: new Set(["add_prompts", "add_to_content_plan", "update_content_plan", "remove_from_content_plan"]),
   capybaroar: new Set(["create_posts", "update_post", "delete_post"]),

@@ -10,13 +10,10 @@ import type { Approval, NewApproval } from "../src/lib/approvals.ts";
 import { AppSetupError, forgetTools, kindOf, runTool, toolsOf, verbOf } from "../src/lib/composio/actions.ts";
 import { access, ACTION_TOOL, appToolSource, isAppApproval, missingApp, notConnected, runApproval, SEARCH_TOOL, toolkitOf, type AppToolDeps } from "../src/lib/composio/appAction.ts";
 import {
-  APP_ACCESS,
   appArgs,
   appName,
   APPS,
-  appsFor,
   ASANA_ACTIONS,
-  changesApps,
   changeTitle,
   FACEBOOK_ACTIONS,
   GOOGLEADS_ACTIONS,
@@ -39,10 +36,9 @@ import { accountLabel, activeAccount, authConfigFor, connectLink, dropAccount, f
 import { closeApps, type ConnRow } from "../src/lib/composio/store.ts";
 import type { ActivityRow } from "../src/lib/productTools.ts";
 import type { Keyring } from "../src/lib/sealing.ts";
-import { AGENTS, ORDER, type AgentKey } from "../src/lib/team.ts";
+import { LEAD, ORDER, type AgentKey } from "../src/lib/team.ts";
 import { BASE, fakeComposio, KEY } from "./fakeComposio.ts";
 import { fakeDb } from "./server/fakeDb.ts";
-import { withSoon } from "./soon.ts";
 
 const ENV = { COMPOSIO_API_KEY: KEY, COMPOSIO_BASE_URL: BASE };
 /** The notes, files, projects, bookkeeping and ads apps (047_more_apps.sql), in the catalog's order. */
@@ -55,7 +51,7 @@ const noWait = async () => {};
 
 // ─────────────── the catalog ───────────────
 
-test("catalog: the twenty-two apps the team needs, with their Composio slugs, and the SQL check allows each one", () => {
+test("catalog: the twenty-two apps Telos needs, with their Composio slugs, and the SQL check allows each one", () => {
   assert.deepEqual(
     APPS.map((a) => a.toolkit),
     ["gmail", "outlook", "googlecalendar", "calendly", "googlemeet", "zoom", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", ...MORE_APPS],
@@ -87,33 +83,16 @@ test("catalog: each app's own auth config can be set in .env.example (and so in 
   for (const k of ["COMPOSIO_API_KEY", "COMPOSIO_BASE_URL", ...APPS.map((a) => `COMPOSIO_AUTH_CONFIG_${a.toolkit.toUpperCase()}`)]) assert.match(example, new RegExp(`^${k}=$`, "m"), k);
 });
 
-test("access: Alexander reads every app; Cyrus, Cleo, Midas, Irene and Leo use their own apps and may change things; Theseus and Archon get none", () => {
-  assert.deepEqual(Object.keys(APP_ACCESS).sort(), ["chief", "email", "forms", "sales", "social", "support"]);
-  assert.deepEqual(access("chief"), { toolkits: APPS.map((a) => a.toolkit), reads: true });
-  assert.deepEqual(access("email"), { toolkits: ["gmail", "outlook"], reads: false });
-  assert.deepEqual(access("forms"), { toolkits: ["googlecalendar", "calendly", "gmail", "outlook", "googlemeet", "zoom", "asana", "trello", "linear"], reads: false });
-  assert.deepEqual(access("sales"), { toolkits: ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "googlesheets", "quickbooks"], reads: false });
-  assert.deepEqual(access("support"), { toolkits: ["gmail", "outlook", "slack", "zendesk", "help_scout", "notion", "googledrive"], reads: false });
-  // Leo: the ads and the Facebook Page.
-  assert.deepEqual(access("social"), { toolkits: ["metaads", "googleads", "facebook"], reads: false });
-  // Archon's website builders were removed with website building.
-  assert.deepEqual(access("web"), { toolkits: [], reads: true });
-  assert.deepEqual(access("seo"), { toolkits: [], reads: true });
-  // The Apps page's "for" list says the same as the access map.
-  for (const a of APPS) assert.deepEqual([...a.forAgents].sort(), ORDER.filter((k) => k !== "chief" && access(k).toolkits.includes(a.toolkit)).sort(), a.toolkit);
-  // Every toolkit named is a real one.
-  for (const v of Object.values(APP_ACCESS)) if (Array.isArray(v.toolkits)) for (const t of v.toolkits) assert.ok(TOOLKITS[t], t);
-  // Who gets the Ask me first or Autopilot setting for apps.
-  assert.deepEqual(ORDER.filter((k) => changesApps(k)), ["sales", "support", "forms", "email", "social"]);
-  // A teammate that is coming soon gets nothing, whatever the map says.
-  assert.deepEqual(appsFor("sales", true), { toolkits: [], reads: true });
-  assert.equal(changesApps("sales", true), false);
-  assert.equal(AGENTS.chief.readOnly, true);
-});
-
-test("access: a teammate marked coming soon loses its apps", async () => {
-  await withSoon("support", () => assert.deepEqual(access("support"), { toolkits: [], reads: true }));
-  assert.equal(access("support").reads, false);
+test("access: Telos may use every app in the catalog and change things in it, whoever's old key it runs under", () => {
+  assert.deepEqual(access(), { toolkits: APPS.map((a) => a.toolkit), reads: false });
+  for (const t of access().toolkits) assert.ok(TOOLKITS[t], t);
+  // Each app says which kinds of work it is for, so a list can be shown by job.
+  const forWork = (k: AgentKey) => APPS.filter((a) => a.forAgents.includes(k)).map((a) => a.toolkit).sort();
+  assert.deepEqual(forWork("email"), ["gmail", "outlook"]);
+  assert.deepEqual(forWork("forms"), ["asana", "calendly", "gmail", "googlecalendar", "googlemeet", "linear", "outlook", "trello", "zoom"]);
+  assert.deepEqual(forWork("sales"), ["calendly", "gmail", "googlecalendar", "googlesheets", "hubspot", "outlook", "pipedrive", "quickbooks", "salesforce"]);
+  assert.deepEqual(forWork("support"), ["gmail", "googledrive", "help_scout", "notion", "outlook", "slack", "zendesk"]);
+  assert.deepEqual(forWork("social"), ["facebook", "googleads", "metaads"]);
 });
 
 test("connectable: needs the server key; Help Scout also needs our own auth config", () => {
@@ -280,7 +259,7 @@ test("runTool: runs on the connection's account and Composio user; hiccups are t
 
 // ─────────────── the app tools ───────────────
 
-function setup(o: { on?: boolean; rows?: Partial<ConnRow>[]; access?: Partial<Record<AgentKey, { toolkits: string[]; reads: boolean }>> } = {}) {
+function setup(o: { on?: boolean; rows?: Partial<ConnRow>[]; access?: { toolkits: string[]; reads: boolean } } = {}) {
   forgetTools();
   const c = fakeComposio();
   const user = composioUser(WS_ID);
@@ -307,149 +286,119 @@ function setup(o: { on?: boolean; rows?: Partial<ConnRow>[]; access?: Partial<Re
     activity: async (r) => void activity.push(r),
     markReconnect: async (ws, toolkit) => void reconnects.push(`${ws}:${toolkit}`),
     net: { fetcher: c.fetch, env: ENV, sleep: noWait },
-    ...(o.access ? { access: (k: AgentKey) => o.access![k] ?? { toolkits: [], reads: true } } : {}),
+    ...(o.access ? { access: () => o.access! } : {}),
   };
   return { c, rows, approvals, activity, reconnects, deps, source: appToolSource(deps), gmail, hub };
 }
 
-const ctx = (agent: AgentKey, trust: Trust = 0): ToolContext => ({ workspace: WS, agent, threadId: "t-1", trust, emit: () => {} });
+/** Only reads, as the source still supports. */
+const READER = { toolkits: APPS.map((a) => a.toolkit), reads: true };
+const ctx = (trust: Trust = 0): ToolContext => ({ workspace: WS, agent: LEAD, threadId: "t-1", trust, emit: () => {} });
 const tool = (tools: ToolDef[], name: string) => tools.find((t) => t.definition.name === name)!;
 const run = async (tools: ToolDef[], name: string, input: Record<string, unknown>, c: ToolContext) => tool(tools, name).run(input, c);
 
-test("app tools: Alexander gets the two tools for the apps his workspace connected, reads only", async () => {
+test("app tools: Telos gets the two tools for the apps this workspace connected, with the changes it may ask for", async () => {
   const s = setup();
-  const set = await s.source(ctx("chief"));
+  const set = await s.source(ctx());
   assert.deepEqual(set.tools.map((t) => t.definition.name), [SEARCH_TOOL, ACTION_TOOL]);
-  assert.deepEqual(set.missing, []);
-  assert.equal(tool(set.tools, ACTION_TOOL).write, false);
+  assert.equal(tool(set.tools, ACTION_TOOL).write, true);
   const schema = tool(set.tools, ACTION_TOOL).definition.input_schema as { properties: { app: { enum: string[] } } };
   assert.deepEqual(schema.properties.app.enum, ["gmail", "hubspot"], "another workspace's Slack is never offered");
-  assert.match(tool(set.tools, ACTION_TOOL).definition.description!, /You can only read/);
-  const apps = JSON.parse((await run(set.tools, SEARCH_TOOL, {}, ctx("chief"))).content);
+  assert.doesNotMatch(tool(set.tools, ACTION_TOOL).definition.description!, /You can only read/);
+  const apps = JSON.parse((await run(set.tools, SEARCH_TOOL, {}, ctx())).content);
   assert.deepEqual(apps.apps, [{ app: "gmail", name: "Gmail" }, { app: "hubspot", name: "HubSpot" }]);
-  const list = JSON.parse((await run(set.tools, SEARCH_TOOL, { app: "Gmail" }, ctx("chief"))).content);
-  assert.deepEqual(list.actions.map((a: { action: string }) => a.action), ["GMAIL_FETCH_EMAILS", "GMAIL_GET_PROFILE"], "no changes and nothing blocked for a reader");
-  const one = JSON.parse((await run(set.tools, SEARCH_TOOL, { app: "gmail", action: "gmail_fetch_emails" }, ctx("chief"))).content);
+  const list = JSON.parse((await run(set.tools, SEARCH_TOOL, { app: "Gmail" }, ctx())).content);
+  assert.deepEqual(list.actions.map((a: { action: string }) => a.action).sort(), ["GMAIL_CREATE_EMAIL_DRAFT", "GMAIL_FETCH_EMAILS", "GMAIL_GET_PROFILE", "GMAIL_REPLY_TO_THREAD", "GMAIL_SEND_EMAIL"], "nothing blocked");
+  const one = JSON.parse((await run(set.tools, SEARCH_TOOL, { app: "gmail", action: "gmail_fetch_emails" }, ctx())).content);
   assert.deepEqual(one.inputs, { query: { type: "string", about: "A Gmail search." } });
-  assert.equal((await run(set.tools, SEARCH_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL" }, ctx("chief"))).isError, true);
-  assert.equal((await run(set.tools, SEARCH_TOOL, { app: "slack" }, ctx("chief"))).isError, true);
+  assert.equal((await run(set.tools, SEARCH_TOOL, { app: "slack" }, ctx())).isError, true);
+  // Read-only access lists no changes.
+  const r = setup({ access: READER });
+  const rs = await r.source(ctx());
+  assert.equal(tool(rs.tools, ACTION_TOOL).write, false);
+  assert.match(tool(rs.tools, ACTION_TOOL).definition.description!, /You can only read/);
+  const reads = JSON.parse((await run(rs.tools, SEARCH_TOOL, { app: "gmail" }, ctx())).content);
+  assert.deepEqual(reads.actions.map((a: { action: string }) => a.action), ["GMAIL_FETCH_EMAILS", "GMAIL_GET_PROFILE"]);
+  assert.equal((await run(rs.tools, SEARCH_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL" }, ctx())).isError, true);
 });
 
 test("app tools: a read runs at once on the workspace's own account; a change is refused for a reader; nothing is saved", async () => {
-  const s = setup();
-  const set = await s.source(ctx("chief"));
-  const r = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS", arguments: { query: "from:bob" } }, ctx("chief"));
+  const s = setup({ access: READER });
+  const set = await s.source(ctx());
+  const r = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS", arguments: { query: "from:bob" } }, ctx());
   assert.equal(r.isError, undefined);
   assert.deepEqual(JSON.parse(r.content), { app: "Gmail", action: "GMAIL_FETCH_EMAILS", data: { ran: "GMAIL_FETCH_EMAILS", args: { query: "from:bob" } } });
   assert.deepEqual(s.c.ran, [{ slug: "GMAIL_FETCH_EMAILS", account: s.gmail, user: `mt_${WS_ID}`, args: { query: "from:bob" } }]);
-  const w = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: { recipient_email: "a@b.c", body: "Hi" } }, ctx("chief"));
+  const w = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: { recipient_email: "a@b.c", body: "Hi" } }, ctx());
   assert.deepEqual(w, { content: "You can only read from this app.", isError: true });
-  assert.equal((await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_DELETE_MESSAGE" }, ctx("chief"))).content, "Deleting and cancelling stay in the app itself.");
-  assert.equal((await run(set.tools, ACTION_TOOL, { app: "slack", action: "SLACK_LIST_CHANNELS" }, ctx("chief"))).isError, true);
-  assert.equal((await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_NOPE" }, ctx("chief"))).isError, true);
-  // A registry is for one workspace and teammate.
-  assert.deepEqual(await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, { ...ctx("chief"), workspace: { ...WS, id: OTHER_ID } }), { content: "That tool isn't available.", isError: true });
+  assert.equal((await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_DELETE_MESSAGE" }, ctx())).content, "Deleting and cancelling stay in the app itself.");
+  assert.equal((await run(set.tools, ACTION_TOOL, { app: "slack", action: "SLACK_LIST_CHANNELS" }, ctx())).isError, true);
+  assert.equal((await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_NOPE" }, ctx())).isError, true);
+  // A registry is for one workspace.
+  assert.deepEqual(await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, { ...ctx(), workspace: { ...WS, id: OTHER_ID } }), { content: "That tool isn't available.", isError: true });
   assert.equal(s.c.ran.length, 1);
   assert.equal(s.approvals.length, 0);
 });
 
-test("app tools: nothing without the Composio key, for teammates with no apps, for apps not connected or not allowed", async () => {
-  assert.deepEqual(await setup({ on: false }).source(ctx("chief")), { tools: [], missing: [] });
-  assert.deepEqual(await setup().source(ctx("seo")), { tools: [], missing: [] });
-  await withSoon("sales", async () => assert.deepEqual(await setup().source(ctx("sales")), { tools: [], missing: [] }));
-  assert.deepEqual(await setup({ rows: [] }).source(ctx("chief")), { tools: [], missing: [] });
-  // An app that needs signing in again is said in the prompt, not offered.
-  const gone = setup({ rows: [{ id: "r1", workspace_id: WS_ID, toolkit: "gmail", composio_account: "ca_x", status: "reconnect", account_label: null }] });
-  assert.deepEqual(await gone.source(ctx("chief")), { tools: [], missing: [missingApp("gmail")] });
-  assert.equal(missingApp("gmail"), "Gmail (it needs to be connected again in Settings, Apps)");
-  // Allowed only HubSpot: Gmail isn't offered even though it's connected.
-  const hubOnly = setup({ access: { sales: { toolkits: ["hubspot"], reads: false } } });
-  const set = await hubOnly.source(ctx("sales"));
-  assert.deepEqual((tool(set.tools, ACTION_TOOL).definition.input_schema as { properties: { app: { enum: string[] } } }).properties.app.enum, ["hubspot"]);
-});
-
-test("app tools with the real map: each teammate gets app_action only for connected apps it may use, and is told what to connect", async () => {
-  // The workspace has Gmail and HubSpot (and another workspace has Slack).
-  const s = setup();
-  const enumOf = (tools: ToolDef[]) => (tool(tools, ACTION_TOOL).definition.input_schema as { properties: { app: { enum: string[] } } }).properties.app.enum;
-  const cyrus = await s.source(ctx("email"));
-  assert.deepEqual(enumOf(cyrus.tools), ["gmail"], "Cyrus never gets HubSpot");
-  assert.equal(tool(cyrus.tools, ACTION_TOOL).write, true);
-  assert.deepEqual(cyrus.missing, []);
-  const midas = await s.source(ctx("sales"));
-  assert.deepEqual(enumOf(midas.tools), ["gmail", "hubspot"]);
-  assert.deepEqual(midas.missing, ["Calendar and booking (connect Google Calendar or Calendly in Settings, Apps)"]);
-  const cleo = await s.source(ctx("forms"));
-  assert.deepEqual(enumOf(cleo.tools), ["gmail"]);
-  assert.deepEqual(cleo.missing, ["Calendar and booking (connect Google Calendar or Calendly in Settings, Apps)"]);
-  const irene = await s.source(ctx("support"));
-  assert.deepEqual(enumOf(irene.tools), ["gmail"], "another workspace's Slack is never offered");
-  assert.deepEqual(irene.missing, ["Team chat (connect Slack in Settings, Apps)", "Customer support (connect Zendesk or Help Scout in Settings, Apps)"]);
-  // Nothing connected: no app tools, and the prompt says which apps to connect.
-  const none = setup({ rows: [] });
-  assert.deepEqual(await none.source(ctx("email")), { tools: [], missing: ["Email (connect Gmail or Outlook in Settings, Apps)"] });
-  assert.deepEqual((await none.source(ctx("sales"))).missing, [
+test("app tools: nothing for apps not connected or not allowed; a lost sign-in and a missing kind of app are said", async () => {
+  const CONNECT = [
     "Email (connect Gmail or Outlook in Settings, Apps)",
     "Calendar and booking (connect Google Calendar or Calendly in Settings, Apps)",
     "CRM (connect HubSpot, Pipedrive or Salesforce in Settings, Apps)",
-  ]);
-  // A lost sign-in says connect it again, not connect another app.
-  const lost = setup({ rows: [{ id: "r1", workspace_id: WS_ID, toolkit: "gmail", composio_account: "ca_x", status: "reconnect", account_label: null }] });
-  assert.deepEqual(await lost.source(ctx("email")), { tools: [], missing: [missingApp("gmail")] });
-  // Apps not set up on the server: one line, so the teammate does the work in chat.
-  assert.deepEqual(await setup({ on: false }).source(ctx("email")), { tools: [], missing: ["Gmail or Outlook (connecting apps isn't ready yet, so do the work here in chat)"] });
+    "Team chat (connect Slack in Settings, Apps)",
+    "Customer support (connect Zendesk or Help Scout in Settings, Apps)",
+  ];
+  // Gmail and HubSpot are connected here; another workspace's Slack doesn't count.
+  const some = await setup().source(ctx());
+  assert.deepEqual(some.missing, [CONNECT[1], CONNECT[3], CONNECT[4]]);
+  const none = await setup({ rows: [] }).source(ctx());
+  assert.deepEqual(none, { tools: [], missing: CONNECT });
+  for (const m of CONNECT) assert.doesNotMatch(m, /[\u2013\u2014]/);
+  // An app that needs signing in again is said in the prompt, not offered, and no other mail app is asked for.
+  const gone = setup({ rows: [{ id: "r1", workspace_id: WS_ID, toolkit: "gmail", composio_account: "ca_x", status: "reconnect", account_label: null }] });
+  assert.deepEqual(await gone.source(ctx()), { tools: [], missing: [missingApp("gmail"), ...CONNECT.slice(1)] });
+  assert.equal(missingApp("gmail"), "Gmail (it needs to be connected again in Settings, Apps)");
+  // Allowed only HubSpot: Gmail isn't offered even though it's connected.
+  const hubOnly = setup({ access: { toolkits: ["hubspot"], reads: false } });
+  const set = await hubOnly.source(ctx());
+  assert.deepEqual((tool(set.tools, ACTION_TOOL).definition.input_schema as { properties: { app: { enum: string[] } } }).properties.app.enum, ["hubspot"]);
+  // Apps not set up on the server: one line, so the work still gets done in chat.
+  const off = await setup({ on: false }).source(ctx());
+  assert.deepEqual(off.tools, []);
+  assert.equal(off.missing.length, 1);
+  assert.match(off.missing[0], /^Gmail, Outlook, .*\(connecting apps isn't ready yet, so do the work here in chat\)$/);
   assert.deepEqual(notConnected([], [], true), []);
-  for (const m of [...midas.missing, ...irene.missing]) assert.doesNotMatch(m, /[—–]/);
 });
 
-test("app tools with the real map: a send by Cyrus, a CRM change by Midas and a reply by Irene wait for approval", async () => {
+test("app tools: a send and a CRM change wait for approval, a read runs at once, deleting never runs, even on autopilot", async () => {
   const s = setup();
   const send = { recipient_email: "bob@x.com", subject: "Hi", body: "Hello Bob" };
-  for (const k of ["email", "forms", "sales", "support"] as AgentKey[]) {
-    const set = await s.source(ctx(k));
-    const r = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: send }, ctx(k));
-    assert.ok(r.approval, `${k}'s send waits`);
-    // A read runs at once.
-    assert.equal((await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, ctx(k))).isError, undefined, k);
-    // Deleting never runs, even on autopilot.
-    assert.equal((await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_DELETE_MESSAGE" }, ctx(k, 2))).isError, true, k);
-  }
-  const midas = await s.source(ctx("sales"));
-  assert.ok((await run(midas.tools, ACTION_TOOL, { app: "hubspot", action: "HUBSPOT_UPDATE_DEAL", arguments: { id: "9" } }, ctx("sales"))).approval);
-  // Cyrus can't reach HubSpot even if he names it.
-  const cyrus = await s.source(ctx("email"));
-  assert.equal((await run(cyrus.tools, ACTION_TOOL, { app: "hubspot", action: "HUBSPOT_UPDATE_DEAL", arguments: { id: "9" } }, ctx("email"))).isError, true);
-  assert.deepEqual(
-    s.approvals.map((a) => [a.agent, a.product, a.tool]),
-    [
-      ["email", "gmail", "GMAIL_SEND_EMAIL"],
-      ["forms", "gmail", "GMAIL_SEND_EMAIL"],
-      ["sales", "gmail", "GMAIL_SEND_EMAIL"],
-      ["support", "gmail", "GMAIL_SEND_EMAIL"],
-      ["sales", "hubspot", "HUBSPOT_UPDATE_DEAL"],
-    ],
-  );
-  // Only the reads ran.
-  assert.deepEqual(s.c.ran.map((x) => x.slug), ["GMAIL_FETCH_EMAILS", "GMAIL_FETCH_EMAILS", "GMAIL_FETCH_EMAILS", "GMAIL_FETCH_EMAILS"]);
-  // The approved send runs for Midas; a HubSpot change saved by Cyrus (somehow) never would.
+  const set = await s.source(ctx());
+  assert.ok((await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: send }, ctx())).approval);
+  assert.equal((await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, ctx())).isError, undefined);
+  assert.equal((await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_DELETE_MESSAGE" }, ctx(2))).isError, true);
+  assert.ok((await run(set.tools, ACTION_TOOL, { app: "hubspot", action: "HUBSPOT_UPDATE_DEAL", arguments: { id: "9" } }, ctx())).approval);
+  assert.deepEqual(s.approvals.map((a) => [a.agent, a.product, a.tool]), [["chief", "gmail", "GMAIL_SEND_EMAIL"], ["chief", "hubspot", "HUBSPOT_UPDATE_DEAL"]]);
+  // Only the read ran.
+  assert.deepEqual(s.c.ran.map((x) => x.slug), ["GMAIL_FETCH_EMAILS"]);
+  // The approved send runs, also one an old teammate saved before.
   assert.equal((await runApproval({ workspace_id: WS_ID, agent: "sales", product: "gmail", tool: "GMAIL_SEND_EMAIL", input: send }, s.deps)).ok, true);
-  assert.deepEqual(await runApproval({ workspace_id: WS_ID, agent: "email", product: "hubspot", tool: "HUBSPOT_UPDATE_DEAL", input: { id: "9" } }, s.deps), { ok: false, text: "This teammate can't make this change any more." });
 });
 
 test("app tools: a change waits for approval below autopilot, with the app as the product; on autopilot it runs and is logged", async () => {
-  const s = setup({ access: { sales: { toolkits: ["gmail", "hubspot"], reads: false } } });
-  const set = await s.source(ctx("sales"));
+  const s = setup({ access: { toolkits: ["gmail", "hubspot"], reads: false } });
+  const set = await s.source(ctx());
   assert.equal(tool(set.tools, ACTION_TOOL).write, true);
-  const missing = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: { recipient_email: "bob@x.com" } }, ctx("sales"));
+  const missing = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: { recipient_email: "bob@x.com" } }, ctx());
   assert.deepEqual(missing, { content: "Missing body. app_search_actions with this action lists the inputs.", isError: true });
   const args = { recipient_email: "bob@x.com", subject: "Your quote", body: "Hi Bob" };
-  const r = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: args }, ctx("sales", 1));
+  const r = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: args }, ctx(1));
   assert.deepEqual(r.approval, { id: 1, title: "Send email (Gmail)" });
   assert.match(r.content, /Saved for the owner's approval as #1\. It has not run yet\./);
-  assert.deepEqual(s.approvals, [{ id: 1, workspace_id: WS_ID, thread_id: "t-1", agent: "sales", product: "gmail", tool: "GMAIL_SEND_EMAIL", input: args, title: "Send email (Gmail)", why: "This changes something in your Gmail account." }]);
+  assert.deepEqual(s.approvals, [{ id: 1, workspace_id: WS_ID, thread_id: "t-1", agent: "chief", product: "gmail", tool: "GMAIL_SEND_EMAIL", input: args, title: "Send email (Gmail)", why: "This changes something in your Gmail account." }]);
   assert.equal(s.c.ran.length, 0, "nothing was sent");
   assert.deepEqual(s.activity.map((a) => a.text), ['prepared "Send email (Gmail)" for your approval']);
-  const auto = await run(set.tools, ACTION_TOOL, { app: "hubspot", action: "HUBSPOT_UPDATE_DEAL", arguments: { id: "9" } }, ctx("sales", 2));
+  const auto = await run(set.tools, ACTION_TOOL, { app: "hubspot", action: "HUBSPOT_UPDATE_DEAL", arguments: { id: "9" } }, ctx(2));
   assert.equal(auto.approval, undefined);
   assert.deepEqual(s.c.ran, [{ slug: "HUBSPOT_UPDATE_DEAL", account: s.hub, user: `mt_${WS_ID}`, args: { id: "9" } }]);
   assert.equal(s.activity.at(-1)!.text, 'ran "Update deal (HubSpot)" on autopilot');
@@ -459,8 +408,8 @@ test("app tools: a change waits for approval below autopilot, with the app as th
 test("app tools: a read on an account Composio says is gone marks it to connect again", async () => {
   const s = setup();
   s.c.finish(s.gmail, "EXPIRED");
-  const set = await s.source(ctx("chief"));
-  const r = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, ctx("chief"));
+  const set = await s.source(ctx());
+  const r = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, ctx());
   assert.deepEqual(r, { content: "Connect Gmail again in Settings, Apps.", isError: true });
   assert.deepEqual(s.reconnects, [`${WS_ID}:gmail`]);
 });
@@ -479,7 +428,7 @@ test("toolkitOf: the app by its slug or name", () => {
 const approved = (o: Partial<Approval> = {}) => ({ workspace_id: WS_ID, agent: "sales" as AgentKey, product: "gmail", tool: "GMAIL_SEND_EMAIL", input: { recipient_email: "bob@x.com", body: "Edited" }, ...o });
 
 test("runApproval runs the (edited) change on the workspace's own account", async () => {
-  const s = setup({ access: { sales: { toolkits: ["gmail"], reads: false } } });
+  const s = setup({ access: { toolkits: ["gmail"], reads: false } });
   assert.equal(isAppApproval({ product: "gmail" }), true);
   assert.equal(isAppApproval({ product: "capybaroar" }), false);
   const out = await runApproval(approved(), s.deps);
@@ -487,18 +436,17 @@ test("runApproval runs the (edited) change on the workspace's own account", asyn
   assert.deepEqual(s.c.ran, [{ slug: "GMAIL_SEND_EMAIL", account: s.gmail, user: `mt_${WS_ID}`, args: { recipient_email: "bob@x.com", body: "Edited" } }]);
 });
 
-test("runApproval checks again: a disconnected app, a lost sign-in, a teammate no longer allowed, no key, an action now blocked", async () => {
-  const s = setup({ access: { sales: { toolkits: ["gmail"], reads: false } } });
-  const disconnected = setup({ rows: [], access: { sales: { toolkits: ["gmail"], reads: false } } });
+test("runApproval checks again: a disconnected app, a lost sign-in, access that only reads, no key, an action now blocked", async () => {
+  const s = setup({ access: { toolkits: ["gmail"], reads: false } });
+  const disconnected = setup({ rows: [], access: { toolkits: ["gmail"], reads: false } });
   assert.deepEqual(await runApproval(approved(), disconnected.deps), { ok: false, text: "Gmail isn't connected any more. Connect it in Settings, Apps, then ask again." });
-  const lost = setup({ rows: [{ id: "r1", workspace_id: WS_ID, toolkit: "gmail", composio_account: "ca_1", status: "reconnect", account_label: null }], access: { sales: { toolkits: ["gmail"], reads: false } } });
+  const lost = setup({ rows: [{ id: "r1", workspace_id: WS_ID, toolkit: "gmail", composio_account: "ca_1", status: "reconnect", account_label: null }], access: { toolkits: ["gmail"], reads: false } });
   assert.deepEqual(await runApproval(approved(), lost.deps), { ok: false, text: "Connect Gmail again in Settings, Apps, then ask again." });
   // Only another workspace has Gmail: never used for this one.
-  const theirs = setup({ rows: [{ id: "r9", workspace_id: OTHER_ID, toolkit: "gmail", composio_account: "ca_9", status: "active", account_label: null }], access: { sales: { toolkits: ["gmail"], reads: false } } });
+  const theirs = setup({ rows: [{ id: "r9", workspace_id: OTHER_ID, toolkit: "gmail", composio_account: "ca_9", status: "active", account_label: null }], access: { toolkits: ["gmail"], reads: false } });
   assert.equal((await runApproval(approved(), theirs.deps)).ok, false);
-  assert.deepEqual(await runApproval(approved({ agent: "chief" }), setup().deps), { ok: false, text: "This teammate can't make this change any more." });
-  assert.deepEqual(await runApproval(approved({ agent: "social" }), setup().deps), { ok: false, text: "This teammate can't make this change any more." }, "the real map gives Leo no email app");
-  await withSoon("sales", async () => assert.deepEqual(await runApproval(approved(), setup().deps), { ok: false, text: "This teammate can't make this change any more." }, "a coming soon teammate"));
+  assert.deepEqual(await runApproval(approved(), setup({ access: READER }).deps), { ok: false, text: "Telos can't make this change any more." });
+  assert.deepEqual(await runApproval(approved(), setup({ access: { toolkits: ["hubspot"], reads: false } }).deps), { ok: false, text: "Telos can't make this change any more." }, "an app no longer allowed");
   assert.deepEqual(await runApproval(approved(), { ...s.deps, on: false }), { ok: false, text: "Apps aren't set up on the server yet." });
   assert.deepEqual(await runApproval(approved({ tool: "GMAIL_DELETE_MESSAGE" }), s.deps), { ok: false, text: "This change isn't allowed." });
   assert.deepEqual(await runApproval(approved({ tool: "GMAIL_FETCH_EMAILS" }), s.deps), { ok: false, text: "This change isn't allowed." });
@@ -653,7 +601,7 @@ test("more apps: each lists a few real Composio actions, not deprecated; every o
   blocked.forEach(([toolkit, slug]) => assert.equal(kindOf(toolkit, { slug, name: slug, description: "", tags: [] }).kind, "blocked", slug));
 });
 
-test("more apps: in their own groups on the Apps page; the team uses them when connected and never nags to connect them", () => {
+test("more apps: in their own groups on the Apps page; Telos uses them when connected and never nags to connect them", () => {
   assert.deepEqual(
     GROUPS.map((g) => g.id),
     ["mail", "calendar", "meetings", "crm", "chat", "support", "files", "projects", "books", "ads"],
@@ -662,14 +610,14 @@ test("more apps: in their own groups on the Apps page; the team uses them when c
   assert.deepEqual(MORE_APPS.map((t) => groupOf(t)), ["files", "files", "files", "projects", "projects", "projects", "books", "ads", "ads", "ads"]);
   MORE_APPS.forEach((t) => assert.equal(isExtra(t), true, t));
   ["gmail", "hubspot", "zendesk"].forEach((t) => assert.equal(isExtra(t), false, t));
-  // Midas with nothing connected is told about email, calendar and CRM, not Sheets or QuickBooks.
-  assert.deepEqual(notConnected(access("sales").toolkits, [], true), [
+  // With nothing connected, the prompt asks for email, calendar and CRM, not Sheets or QuickBooks.
+  assert.deepEqual(notConnected(["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "googlesheets", "quickbooks"], [], true), [
     "Email (connect Gmail or Outlook in Settings, Apps)",
     "Calendar and booking (connect Google Calendar or Calendly in Settings, Apps)",
     "CRM (connect HubSpot, Pipedrive or Salesforce in Settings, Apps)",
   ]);
-  assert.deepEqual(notConnected(access("social").toolkits, [], true), [], "Leo posts through his social tools without an ad app");
-  assert.deepEqual(notConnected(access("social").toolkits, [], false), []);
+  assert.deepEqual(notConnected([...MORE_APPS], [], true), [], "posting needs no ad app");
+  assert.deepEqual(notConnected([...MORE_APPS], [], false), []);
   assert.deepEqual(notConnected(["gmail", "notion"], [], false), ["Gmail (connecting apps isn't ready yet, so do the work here in chat)"]);
 });
 
@@ -704,46 +652,34 @@ test("appArgs: a Meta change can only pause or restart, a Google Ads batch can o
   assert.equal(appArgs("asana", "ASANA_CREATE_A_TASK", task), task);
 });
 
-test("more apps on the team: Leo's ad change and Midas's invoice wait for the owner and run as checked; Alexander only reads", async () => {
+test("more apps: an ad change and an invoice wait for the owner and run as checked", async () => {
   const s = appSetup({ rows: [...MORE_APPS], tools: { ...MORE, gmail: [] } });
-  const leo = await s.source(ctx("social"));
+  const telos = await s.source(ctx());
   const enumOf = (tools: ToolDef[]) => (tool(tools, ACTION_TOOL).definition.input_schema as { properties: { app: { enum: string[] } } }).properties.app.enum;
-  assert.deepEqual(enumOf(leo.tools), ["metaads", "googleads", "facebook"]);
-  assert.deepEqual(leo.missing, []);
-  const listed = JSON.parse((await run(leo.tools, SEARCH_TOOL, { app: "Meta Ads" }, ctx("social"))).content);
+  assert.deepEqual(enumOf(telos.tools), [...MORE_APPS]);
+  const listed = JSON.parse((await run(telos.tools, SEARCH_TOOL, { app: "Meta Ads" }, ctx())).content);
   assert.deepEqual(listed.actions.map((a: { action: string }) => a.action).sort(), Object.keys(METAADS_ACTIONS).sort());
   // A read runs at once.
-  assert.equal((await run(leo.tools, ACTION_TOOL, { app: "metaads", action: "METAADS_GET_INSIGHTS", arguments: { object_id: "act_1" } }, ctx("social"))).isError, undefined);
+  assert.equal((await run(telos.tools, ACTION_TOOL, { app: "metaads", action: "METAADS_GET_INSIGHTS", arguments: { object_id: "act_1" } }, ctx())).isError, undefined);
   assert.deepEqual(s.c.ran.map((x) => x.slug), ["METAADS_GET_INSIGHTS"]);
   // Asked to delete a campaign: the status is dropped from the change saved for approval, so nothing is deleted.
-  const del = await run(leo.tools, ACTION_TOOL, { app: "metaads", action: "METAADS_SET_AD_OBJECT_STATUS", arguments: { object_id: "9", status: "DELETED" } }, ctx("social"));
+  const del = await run(telos.tools, ACTION_TOOL, { app: "metaads", action: "METAADS_SET_AD_OBJECT_STATUS", arguments: { object_id: "9", status: "DELETED" } }, ctx());
   assert.ok(del.approval);
   assert.deepEqual([s.approvals[0].title, s.approvals[0].input], ["Pause or restart a Meta ad or campaign", { object_id: "9" }]);
   // An approval edited to delete still can't.
   assert.equal((await runApproval({ workspace_id: WS_ID, agent: "social", product: "metaads", tool: "METAADS_SET_AD_OBJECT_STATUS", input: { object_id: "9", status: "DELETED" } }, s.deps)).ok, true);
   assert.deepEqual(s.c.ran.at(-1)!.args, { object_id: "9" });
-  // Midas makes an invoice: it waits, under a plain title.
-  const midas = await s.source(ctx("sales"));
-  assert.deepEqual(enumOf(midas.tools), ["googlesheets", "quickbooks"]);
-  const inv = await run(midas.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_CREATE_INVOICE", arguments: { customer_id: "5", lines: [{ amount: "120.00" }] } }, ctx("sales"));
+  // An invoice: it waits, under a plain title.
+  const inv = await run(telos.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_CREATE_INVOICE", arguments: { customer_id: "5", lines: [{ amount: "120.00" }] } }, ctx());
   assert.ok(inv.approval);
   assert.equal(s.approvals.at(-1)!.title, "Make an invoice in QuickBooks");
   assert.equal(inv.cards, undefined, "no words for its lines: no preview card");
   // A quote with its lines shows as a quote preview tied to its approval.
-  const quote = await run(midas.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_CREATE_ESTIMATE", arguments: { customer_id: "5", lines: [{ Amount: 900, Description: "New roof", DetailType: "SalesItemLineDetail", SalesItemLineDetail: { Qty: 1, UnitPrice: 900 } }] } }, ctx("sales"));
+  const quote = await run(telos.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_CREATE_ESTIMATE", arguments: { customer_id: "5", lines: [{ Amount: 900, Description: "New roof", DetailType: "SalesItemLineDetail", SalesItemLineDetail: { Qty: 1, UnitPrice: 900 } }] } }, ctx());
   const qc = quote.cards?.[0];
   assert.equal(qc?.kind, "quote_preview");
   if (qc?.kind === "quote_preview") assert.deepEqual([qc.approval_id, qc.customer, qc.total], [quote.approval!.id, "Your customer", 900]);
   assert.match(quote.content, /quote preview is on screen/);
-  // Cleo and Irene get their own apps; Theseus none.
-  assert.deepEqual(enumOf((await s.source(ctx("forms"))).tools), ["asana", "trello", "linear"]);
-  assert.deepEqual(enumOf((await s.source(ctx("support"))).tools), ["notion", "googledrive"]);
-  assert.deepEqual(await s.source(ctx("seo")), { tools: [], missing: [] });
-  // Alexander reads QuickBooks and every other one, and changes nothing.
-  const alex = await s.source(ctx("chief"));
-  assert.deepEqual(enumOf(alex.tools), [...MORE_APPS]);
-  assert.equal(tool(alex.tools, ACTION_TOOL).write, false);
-  assert.equal((await run(alex.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_GET_PROFIT_AND_LOSS_REPORT", arguments: {} }, ctx("chief"))).isError, undefined);
-  assert.equal((await run(alex.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_CREATE_INVOICE", arguments: { customer_id: "5", lines: [] } }, ctx("chief"))).isError, true);
-  assert.deepEqual(await runApproval({ workspace_id: WS_ID, agent: "chief", product: "quickbooks", tool: "QUICKBOOKS_CREATE_INVOICE", input: {} }, s.deps), { ok: false, text: "This teammate can't make this change any more." });
+  // A report reads at once.
+  assert.equal((await run(telos.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_GET_PROFIT_AND_LOSS_REPORT", arguments: {} }, ctx())).isError, undefined);
 });

@@ -24,12 +24,11 @@ import {
   type NotesInput,
 } from "../src/lib/meetingNotes.ts";
 import { isDue, LOOKBACK_DAYS, MAX_ATTEMPTS, meetCandidates, RECHECK_MS, SETTLE_MS, syncMeetings, zoomCandidates, type Check, type RunAction, type SyncDeps } from "../src/lib/meetingSync.ts";
-import { MEETING_READERS, meetingText, meetingToolSource } from "../src/lib/meetingTools.ts";
+import { meetingText, meetingToolSource } from "../src/lib/meetingTools.ts";
 import { baseName, followUpState, meetingMeta, summarySnippet, todoLine } from "../src/lib/meetingView.ts";
 import { forwardedHeader, notetakerEmail, notetakerOf, notetakerTitle } from "../src/lib/notetaker.ts";
 import { meetingNoteLimit, PLANS } from "../src/lib/plans.ts";
 import type { ClaudeAnswer } from "../src/lib/siteScan.ts";
-import { AGENTS } from "../src/lib/team.ts";
 import { merge, parseTranscript, transcriptText } from "../src/lib/transcript.ts";
 
 const WS = "11111111-2222-4333-8444-555555555555";
@@ -77,9 +76,8 @@ test("meeting apps: Google Meet and Zoom in their own group, read only, each act
     });
     assert.equal(TOOLKITS[toolkit].actions, list);
   });
-  // Cleo reads them for follow-ups. Nobody else changes anything there: there is nothing to change.
-  assert.ok(access("forms").toolkits.includes("googlemeet") && access("forms").toolkits.includes("zoom"));
-  assert.ok(access("chief").reads);
+  // Telos reads them for notes and follow-ups. There is nothing to change in them.
+  assert.ok(access().toolkits.includes("googlemeet") && access().toolkits.includes("zoom"));
 });
 
 test("meeting_sync asks Composio only for listed reads, with inputs each action really takes", async () => {
@@ -268,7 +266,7 @@ function notesWorld(o: { claude?: NotesDeps["claude"]; cap?: { ok: true } | { ok
 
 const INPUT: NotesInput = { workspaceId: WS, source: "upload", lines: [{ speaker: "Ana", text: "I'll send it Friday" }, { speaker: "Bo", text: "Great" }], startedAt: "2026-12-18T13:00:00Z", by: "u-ana" };
 
-test("writeMeetingNotes: saves the checked notes, links the lead, and Cleo's follow-up waits for approval to the guests only", async () => {
+test("writeMeetingNotes: saves the checked notes, links the lead, and the follow-up waits for approval to the guests only", async () => {
   const w = notesWorld();
   const out = await writeMeetingNotes(INPUT, w.d, NOW);
   assert.deepEqual(out, { id: "m-1", title: "Pricing call with Bo", summary: "Bo wants the new price list, by Friday.", todos: TWO, followUpApproval: APPROVAL_ID });
@@ -290,7 +288,7 @@ test("writeMeetingNotes: saves the checked notes, links the lead, and Cleo's fol
   assert.ok(!JSON.stringify(m).includes("I'll send it Friday"), "the transcript itself is never stored");
   assert.deepEqual(w.approvals, [{ app: "gmail", title: "Pricing call with Bo", to: ["bo@shop.com"] }]);
   assert.equal(w.lines[0].agent, NOTES_AGENT);
-  assert.ok(w.lines[0].text.includes("2 to-dos") && w.lines[0].text.includes("Cleo drafted the follow-up"));
+  assert.ok(w.lines[0].text.includes("2 to-dos") && w.lines[0].text.includes("Telos drafted the follow-up"));
   assert.deepEqual(w.lines[1], { agent: FOLLOW_UP_AGENT, text: 'drafted the follow-up email for "Pricing call with Bo" for your approval', approval: APPROVAL_ID });
   assert.equal(w.meter.length, 1);
   assert.ok(w.prompts[0].user.includes("<transcript>") && w.prompts[0].user.includes("Ana: I'll send it Friday"));
@@ -331,13 +329,10 @@ test("cleanNotes, guestsOf, followUpArgs and notesPrompt", () => {
   assert.ok(p.includes("Team: Ana's Bakery (ana@bakery.com)") && p.includes("Meeting: Call on 2026-12-18") && p.includes("Bo <bo@shop.com>"));
 });
 
-test("the follow-up is Cleo's, who may send email; Alexander only tells the owner, and stays read-only", () => {
-  assert.equal(FOLLOW_UP_AGENT, "forms");
-  assert.ok(!AGENTS[FOLLOW_UP_AGENT].readOnly);
-  assert.ok(access(FOLLOW_UP_AGENT).toolkits.includes("gmail") && access(FOLLOW_UP_AGENT).toolkits.includes("outlook"));
+test("the notes and the follow-up are Telos's, who may send email once the owner says yes", () => {
+  assert.equal(FOLLOW_UP_AGENT, "chief");
   assert.equal(NOTES_AGENT, "chief");
-  assert.equal(AGENTS[NOTES_AGENT].readOnly, true);
-  assert.equal(access(NOTES_AGENT).reads, true);
+  assert.ok(access().toolkits.includes("gmail") && access().toolkits.includes("outlook"));
 });
 
 test("plan caps: notes per month by plan, none once the plan ended", () => {
@@ -492,7 +487,7 @@ const MEETING: Meeting = {
   created_at: "2026-12-18T14:00:00Z",
 };
 
-test("find_meetings: Alexander, Cleo and Midas read the workspace's notes; nobody else gets the tool", async () => {
+test("find_meetings reads the workspace's own notes, a few at a time", async () => {
   const asked: [string, { text?: string; limit: number }][] = [];
   const source = meetingToolSource({
     find: async (ws, q) => {
@@ -500,17 +495,15 @@ test("find_meetings: Alexander, Cleo and Midas read the workspace's notes; nobod
       return q.text === "nobody" ? [] : [MEETING];
     },
   });
-  assert.deepEqual(MEETING_READERS, ["chief", "forms", "sales"]);
-  const ctx = (agent: string) => ({ agent, workspace: { id: WS } }) as unknown as Parameters<typeof source>[0];
-  assert.equal((await source(ctx("social"))).tools.length, 0);
-  const [tool] = (await source(ctx("chief"))).tools;
+  const ctx = () => ({ agent: "chief", workspace: { id: WS } }) as unknown as Parameters<typeof source>[0];
+  const [tool] = (await source(ctx())).tools;
   assert.equal(tool.definition.name, "find_meetings");
   const TOO_MANY = 99;
   const MOST = 20;
-  const out = await tool.run({ query: "  Bo ", limit: TOO_MANY }, ctx("chief"));
+  const out = await tool.run({ query: "  Bo ", limit: TOO_MANY }, ctx());
   assert.deepEqual(asked[0], [WS, { text: "Bo", limit: MOST }]);
   assert.ok(String(out.content).includes("Send prices (Ana) by 2026-12-19"));
-  assert.ok(String((await tool.run({ query: "nobody" }, ctx("chief"))).content).includes('No meeting notes match "nobody"'));
+  assert.ok(String((await tool.run({ query: "nobody" }, ctx())).content).includes('No meeting notes match "nobody"'));
   assert.ok(meetingText(MEETING).includes("waiting for approval 9"));
 });
 

@@ -1,4 +1,4 @@
-// The database and product calls behind Leo's Posts tab (src/lib/socialWork.ts). Server only.
+// The database and product calls behind Telos's Posts tab (src/lib/socialWork.ts). Server only.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import * as Sentry from "@sentry/nextjs";
 import type { Channel } from "./socialWork.ts";
@@ -23,7 +23,7 @@ export function socialData(db: SupabaseClient, ws: string) {
     read: (tool: string, input: Record<string, unknown>) => productRead(ws, "capybaroar", tool, input, products),
     write: (tool: string, input: Record<string, unknown>) => productWrite(ws, "capybaroar", tool, input, products),
     approvals: async () =>
-      must(await db.from("approvals").select("id, tool, input, status").eq("workspace_id", ws).eq("agent", "social").eq("product", "capybaroar").eq("status", "pending").order("id").limit(100)) as {
+      must(await db.from("approvals").select("id, tool, input, status").eq("workspace_id", ws).eq("product", "capybaroar").eq("status", "pending").order("id").limit(100)) as {
         id: number;
         tool: string;
         input: Record<string, unknown> | null;

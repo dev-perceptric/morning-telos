@@ -10,7 +10,7 @@ export const atLeast = (role: Role | null | undefined, min: Role) => (role ? ROL
 export const ROLES: { id: Role; label: string; can: string }[] = [
   { id: "owner", label: "Owner", can: "Everything, including billing and deleting the workspace." },
   { id: "admin", label: "Admin", can: "Changes settings, invites people and changes their roles." },
-  { id: "editor", label: "Editor", can: "Chats with the team and approves their work." },
+  { id: "editor", label: "Editor", can: "Chats with Telos and approves its work." },
   { id: "viewer", label: "Viewer", can: "Sees everything but can't change anything." },
 ];
 /** Roles someone can be invited as or changed to. Nobody becomes owner this way. */

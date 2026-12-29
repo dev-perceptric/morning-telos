@@ -17,7 +17,7 @@ The questions customers ask most, each with one short answer the whole team can 
 - app_search_actions: shows the connected email and help desk apps and their actions.
 - app_action: reads recent emails and tickets. It only reads here.
 - search_knowledge: the facts each answer needs.
-- remember: saves an answer the owner approves, so the team uses it.
+- remember: saves an answer the owner approves, so you use it next time.
 
 ## Steps
 1. Check the apps with app_search_actions. Read the last 30 days of customer emails or tickets with app_action.

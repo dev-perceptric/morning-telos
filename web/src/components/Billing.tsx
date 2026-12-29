@@ -16,8 +16,8 @@ import { ErrorText, Notice, PageHead, Section } from "./ui";
 type Usage = { plan: string; daysLeft: number; used: number; allowance: number | null; percent: number; credits?: CreditsView; hasBilling: boolean; removal?: Removal | null };
 
 const BLURB: Record<PaidPlan, string> = {
-  starter: `Your full AI team with ${formatCredits(monthlyCredits("starter"))} AI credits a month.`,
-  pro: `Your full AI team with ${formatCredits(monthlyCredits("pro"))} AI credits a month.`,
+  starter: `Your full AI assistant with ${formatCredits(monthlyCredits("starter"))} AI credits a month.`,
+  pro: `Your full AI assistant with ${formatCredits(monthlyCredits("pro"))} AI credits a month.`,
 };
 
 /** The two top-up buttons. Owner only (the route checks too). Opens Stripe Checkout for a one-time payment. */
@@ -132,7 +132,7 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
         return embedded ? (
           manage ? <div className="set-act">{manage}</div> : null
         ) : (
-          <PageHead title="Billing" sub="Your plan and how many AI credits your team has left.">
+          <PageHead title="Billing" sub="Your plan and how many AI credits Telos has left.">
             {manage}
           </PageHead>
         );
@@ -154,7 +154,7 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
             <p className="text-[13px] text-ink-3">{usage?.credits
                 ? creditsLine(usage.plan, usage.credits)
                 : plan.plan === "expired"
-                  ? "Pick a plan to keep your team working."
+                  ? "Pick a plan to keep Telos working."
                   : usageError
                     ? "We couldn't read your AI use right now. Try again later."
                     : "Checking your AI use..."}</p>
@@ -173,7 +173,7 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
             <span className="status">{formatCredits(usage.credits.topup)} left</span>
           </div>
           <p className="mb-3 text-[13px] text-ink-3">
-            Top-up credits never expire. Your team uses them only after this month&apos;s credits run out.
+            Top-up credits never expire. Telos uses them only after this month&apos;s credits run out.
           </p>
           {usage.credits.canBuy ? <BuyCredits sb={sb} ws={ws} /> : <p className="text-[13px] text-ink-3">Pick a plan first. Then you can buy more credits.</p>}
         </div>

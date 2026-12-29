@@ -1,5 +1,5 @@
 // The Integrations page's tiles and sections (src/lib/integrations.ts), list_integrations (src/lib/integrationTools.ts),
-// Alexander's connect_apps card (src/lib/cards.ts, src/lib/cardTools.ts) and his connect rules (src/lib/team.ts).
+// the connect_apps card (src/lib/cards.ts, src/lib/cardTools.ts) and the connect rules (src/lib/team.ts).
 // Fakes only: nothing reaches Composio, Supabase or Anthropic.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -8,11 +8,10 @@ import type { TeamWorkspace, ToolContext } from "../src/lib/agentLoop.ts";
 import { cardTools, CARD_RESULTS, type CardToolDeps } from "../src/lib/cardTools.ts";
 import { cardsNote, CARD_KINDS, readCard, SHOW_KINDS } from "../src/lib/cards.ts";
 import { APPS, isToolkit, TOOLKITS } from "../src/lib/composio/catalog.ts";
-import { andList, connectedNote, filterTiles, hasConnection, integrationLines, OWN_TILES, POPULAR, TILE_GROUPS, tileOf, TILES, tileSections, tileState, usersOf, type IntegrationState } from "../src/lib/integrations.ts";
+import { andList, connectedNote, filterTiles, hasConnection, integrationLines, OWN_TILES, POPULAR, TILE_GROUPS, tileOf, TILES, tileSections, tileState, type IntegrationState } from "../src/lib/integrations.ts";
 import { integrationState, integrationToolSource, integrationTools, LIST_INTEGRATIONS, accessOf, type IntegrationToolDeps } from "../src/lib/integrationTools.ts";
 import { parseRoute, settingsPath } from "../src/lib/routes.ts";
-import { AGENTS, CONNECT_HELP, ORDER, type AgentKey } from "../src/lib/team.ts";
-import { withSoon } from "./soon.ts";
+import { CONNECT_HELP, JOBS, ORDER, type AgentKey } from "../src/lib/team.ts";
 
 const WS: TeamWorkspace = { id: "11111111-2222-4333-8444-555555555555", name: "Ana's Bakery", website: null, plan: "trial", status: "trialing", trial_ends_at: "2027-01-01T00:00:00Z", period_start: "2026-12-01T00:00:00Z" };
 const OTHER = "99999999-2222-4333-8444-555555555555";
@@ -35,7 +34,7 @@ test("tiles: every catalog app and our own ways in, once each; popular apps are 
   // Every tile's group is one the filter offers, and each group has a tile.
   for (const t of TILES) assert.ok(TILE_GROUPS.some((g) => g.id === t.group), t.id);
   for (const g of TILE_GROUPS) assert.ok(TILES.some((t) => t.group === g.id), g.id);
-  // Teammates on a tile are the catalog's own list.
+  // The kinds of work on a tile are the catalog's own list.
   assert.deepEqual(tileOf("gmail")!.agents, TOOLKITS.gmail.forAgents);
   assert.equal(tileOf("nope"), undefined);
 });
@@ -80,22 +79,21 @@ test("tileSections: connected first, then popular in order, then the rest; nothi
   assert.ok(f.rest.some((t) => t.id === "outlook"));
 });
 
-test("integrationLines: one line per app the team can read from, with plain status words", () => {
+test("integrationLines: one line per app Telos can read from, with plain status words", () => {
   const lines = integrationLines(with_({ connections: [{ toolkit: "gmail", status: "active" }] }), (app) => (app === "gmail" ? "read" : "none"));
   assert.equal(lines.length, TILES.length - OWN_TILES.length + 1, "our own ways in are left out, social accounts stay");
-  assert.deepEqual(lines.find((l) => l.app === "gmail"), { app: "gmail", name: "Gmail", group: "Email", status: "connected", used_by: ["Midas", "Irene", "Cleo", "Cyrus"], you_can: "read" });
+  assert.deepEqual(lines.find((l) => l.app === "gmail"), { app: "gmail", name: "Gmail", group: "Email", status: "connected", you_can: "read" });
   assert.equal(lines.find((l) => l.app === "social")!.status, "not connected");
 });
 
-test("connectedNote: names the apps and the teammates who can use them now", () => {
+test("connectedNote: names the apps, and that Telos can use them now", () => {
   assert.equal(andList([]), "");
   assert.equal(andList(["A"]), "A");
   assert.equal(andList(["A", "B"]), "A and B");
   assert.equal(andList(["A", "B", "C"]), "A, B and C");
-  assert.deepEqual(usersOf(["gmail"]), ["sales", "support", "forms", "email"]);
-  assert.equal(connectedNote(["gmail"]), "Gmail is connected. Midas, Irene, Cleo and Cyrus can use it now.");
-  assert.equal(connectedNote(["hubspot", "slack"]), "HubSpot and Slack are connected. Midas and Irene can use them now.");
-  assert.equal(connectedNote(["team_email"]), "Team email is connected. Your team can use it now.");
+  assert.equal(connectedNote(["gmail"]), "Gmail is connected. Telos can use it now.");
+  assert.equal(connectedNote(["hubspot", "slack"]), "HubSpot and Slack are connected. Telos can use them now.");
+  assert.equal(connectedNote(["team_email"]), `${tileOf("team_email")!.name} is connected. Telos can use it now.`);
   assert.equal(connectedNote([]), "");
   // Plain words: no em dashes.
   for (const t of TILES) assert.ok(!t.blurb.includes("\u2014"), t.id);
@@ -103,19 +101,10 @@ test("connectedNote: names the apps and the teammates who can use them now", () 
 
 // ─────────────── list_integrations ───────────────
 
-test("accessOf: Alexander reads every app; the others read and change their own; nobody else's", () => {
-  assert.equal(accessOf("chief", "gmail"), "read");
-  assert.equal(accessOf("chief", "zendesk"), "read");
-  assert.equal(accessOf("chief", "social"), "read");
-  assert.equal(accessOf("chief", "wordpress"), "none");
-  assert.equal(accessOf("sales", "gmail"), "read and change");
-  assert.equal(accessOf("sales", "slack"), "none");
-  assert.equal(accessOf("social", "social"), "read and change");
-  assert.equal(accessOf("web", "wordpress"), "none");
-  assert.equal(accessOf("seo", "gmail"), "none");
-  assert.equal(accessOf("sales", "team_email"), "none");
-  // Every app is readable by Alexander, so he can answer from any connected one.
-  for (const a of APPS) assert.equal(accessOf("chief", a.toolkit), "read", a.toolkit);
+test("accessOf: Telos reads and changes every app it can connect, and social; nothing else", () => {
+  for (const a of APPS) assert.equal(accessOf(a.toolkit), "read and change", a.toolkit);
+  assert.equal(accessOf("social"), "read and change");
+  for (const app of ["wordpress", "team_email", "text", "nope", ""]) assert.equal(accessOf(app), "none", app);
 });
 
 const deps = (o: Partial<IntegrationToolDeps> = {}): IntegrationToolDeps => ({
@@ -131,7 +120,7 @@ const deps = (o: Partial<IntegrationToolDeps> = {}): IntegrationToolDeps => ({
 });
 const ctx = (agent: AgentKey): ToolContext => ({ workspace: WS, agent, threadId: "t", trust: 0, emit: () => {} });
 
-test("list_integrations: what is connected and what each teammate can read, never another workspace's", async () => {
+test("list_integrations: what is connected and what Telos can do there, never another workspace's", async () => {
   const s = await integrationState(WS.id, deps());
   assert.deepEqual(s.connections, [{ toolkit: "gmail", status: "active" }, { toolkit: "hubspot", status: "reconnect" }]);
   assert.ok(s.connectable.includes("gmail") && !s.connectable.includes("help_scout"));
@@ -143,24 +132,24 @@ test("list_integrations: what is connected and what each teammate can read, neve
   const out = await tool.run({}, ctx("chief"));
   const [head, body] = String(out.content).split("\n");
   assert.equal(head, "You can read from: Gmail.");
-  const rows = JSON.parse(body) as { app: string; status: string; you_can: string; used_by: string[] }[];
+  const rows = JSON.parse(body) as { app: string; status: string; you_can: string }[];
   assert.equal(rows.find((r) => r.app === "gmail")!.status, "connected");
   assert.equal(rows.find((r) => r.app === "hubspot")!.status, "needs the owner to sign in again");
   assert.equal(rows.find((r) => r.app === "slack")!.status, "not connected", "another workspace's Slack doesn't count");
   assert.equal(rows.find((r) => r.app === "help_scout")!.status, "can't be connected yet (not set up on the server)");
-  assert.deepEqual(rows.find((r) => r.app === "gmail")!.used_by, ["Midas", "Irene", "Cleo", "Cyrus"]);
+  assert.equal(rows.find((r) => r.app === "gmail")!.you_can, "read and change");
   assert.ok(rows.some((r) => r.app === "social") && !rows.some((r) => r.app === "team_email"));
 
-  const conn = JSON.parse(String((await tool.run({ only: "connected" }, ctx("sales"))).content).split("\n")[1]) as { app: string; you_can: string }[];
+  const conn = JSON.parse(String((await tool.run({ only: "connected" }, ctx("chief"))).content).split("\n")[1]) as { app: string; you_can: string }[];
   assert.deepEqual(conn.map((r) => [r.app, r.you_can]), [["gmail", "read and change"]]);
-  const notYet = JSON.parse(String((await tool.run({ only: "not_connected" }, ctx("seo"))).content).split("\n")[1]) as { app: string }[];
+  const notYet = JSON.parse(String((await tool.run({ only: "not_connected" }, ctx("chief"))).content).split("\n")[1]) as { app: string }[];
   assert.ok(!notYet.some((r) => r.app === "gmail"));
-  assert.equal(String((await tool.run({}, ctx("seo"))).content).split("\n")[0], "No app you can use is connected yet.");
+  const [none] = integrationTools(deps({ connections: async () => [{ workspace_id: OTHER, toolkit: "gmail", status: "active" }] }));
+  assert.equal(String((await none.run({}, ctx("chief"))).content).split("\n")[0], "No app you can use is connected yet.");
 });
 
-test("list_integrations: every teammate who can take work has it", async () => {
+test("list_integrations: Telos has it under every saved key", async () => {
   for (const k of ORDER) assert.deepEqual((await integrationToolSource(deps())(ctx(k))).tools.map((t) => t.definition.name), [LIST_INTEGRATIONS], k);
-  await withSoon("email", async () => assert.deepEqual((await integrationToolSource(deps())(ctx("email"))).tools, []));
 });
 
 // ─────────────── the connect_apps card ───────────────
@@ -169,10 +158,10 @@ test("connect_apps: a checked card, shown with show_card", () => {
   assert.ok((CARD_KINDS as readonly string[]).includes("connect_apps"));
   assert.ok((SHOW_KINDS as readonly string[]).includes("connect_apps"));
   assert.match(CARD_RESULTS.connect_apps, /Stop here and wait/);
-  const ok = readCard({ kind: "connect_apps", apps: [{ app: " Gmail ", why: "So Midas can answer leads." }, { app: "hubspot", why: "Your deals." }], text: "Two apps would help." }, "chief");
+  const ok = readCard({ kind: "connect_apps", apps: [{ app: " Gmail ", why: "So Telos can answer leads." }, { app: "hubspot", why: "Your deals." }], text: "Two apps would help." }, "chief");
   assert.ok(ok.ok);
   if (ok.ok && ok.card.kind === "connect_apps") {
-    assert.deepEqual(ok.card.apps, [{ app: "gmail", why: "So Midas can answer leads." }, { app: "hubspot", why: "Your deals." }]);
+    assert.deepEqual(ok.card.apps, [{ app: "gmail", why: "So Telos can answer leads." }, { app: "hubspot", why: "Your deals." }]);
     assert.equal(ok.card.text, "Two apps would help.");
     assert.equal(cardsNote([ok.card]), "[Card: connect apps. gmail, hubspot]");
   }
@@ -202,17 +191,15 @@ test("show_card connect_apps: only apps the business can connect here", async ()
   assert.match(JSON.stringify(show.definition.input_schema), /connect_apps/);
 });
 
-// ─────────────── Alexander's rules ───────────────
+// ─────────────── the connect rules ───────────────
 
-test("Alexander checks list_integrations and suggests 1 to 3 apps in a connect_apps card; he stays read-only", () => {
-  assert.equal(AGENTS.chief.readOnly, true);
-  assert.deepEqual(AGENTS.chief.apps, ["*"]);
-  for (const line of CONNECT_HELP) assert.ok(AGENTS.chief.rules!.includes(line));
+test("Telos checks list_integrations and suggests 1 to 3 apps in a connect_apps card", () => {
+  for (const line of CONNECT_HELP) assert.ok(JOBS.chief.rules.includes(line));
   assert.match(CONNECT_HELP.join(" "), /list_integrations/);
   assert.match(CONNECT_HELP.join(" "), /1 to 3 apps/);
   assert.match(CONNECT_HELP.join(" "), /connect_apps/);
-  // The teammates who work through apps send the owner to the card or to Alexander, not to a settings page.
-  for (const k of ["sales", "support", "forms", "email"] as AgentKey[]) assert.match(AGENTS[k].rules!.join(" "), /list_integrations, then show a connect_apps card .* Alexander/, k);
+  // Work that goes through apps sends the owner to the card, not to a settings page.
+  for (const k of ["sales", "support", "forms", "email"] as AgentKey[]) assert.match(JOBS[k].rules.join(" "), /list_integrations, then show a connect_apps card with that app and why/, k);
   for (const line of CONNECT_HELP) assert.ok(!line.includes("\u2014"));
 });
 

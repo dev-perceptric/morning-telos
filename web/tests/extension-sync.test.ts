@@ -1,13 +1,13 @@
 // The Chrome extension (../extension) keeps its own copies of a few app rules, because it is built apart from the
-// app. These tests fail when the two drift: the block list, the size caps, the team and the connect messages.
+// app. These tests fail when the two drift: the block list, the size caps, Telos and the connect messages.
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { TEST_ID } from "../src/lib/cors.ts";
 import { CONNECTED, EXTENSION_MARK, handoverMessage, HANDOVER, isConnected } from "../src/lib/extensionConnect.ts";
 import { BLOCKED_HOSTS, PAGE_TEXT_MAX, SELECTION_MAX, SHOT_MAX, TITLE_MAX } from "../src/lib/pageContext.ts";
-import { AGENTS, ORDER } from "../src/lib/team.ts";
+import { agentFace, AGENTS, LEAD } from "../src/lib/team.ts";
 
 const ext = (p: string) => new URL(`../../extension/${p}`, import.meta.url);
 const guard = await import(ext("src/guard.js").href);
@@ -29,11 +29,14 @@ test("the extension cuts pages to the server's limits", () => {
   assert.equal(config.SHOT_MAX, SHOT_MAX);
 });
 
-test("the extension's team is the app's team, in the same order", () => {
-  assert.deepEqual(
-    team.AGENTS,
-    ORDER.map((k) => ({ key: k, god: AGENTS[k].god, name: AGENTS[k].name })),
-  );
+test("the extension has the app's one Telos, with the app's face, and no old teammates", () => {
+  assert.deepEqual(team.TELOS, { key: LEAD, god: AGENTS[LEAD].god, name: AGENTS[LEAD].name });
+  assert.ok(readFileSync(ext("src/sidepanel.js"), "utf8").includes(`}${agentFace()}\``), "the panel shows the app's picture");
+  const files = [...readdirSync(ext("src")).filter((f) => /\.(js|html)$/.test(f)).map((f) => `src/${f}`), "manifest.json", "store-listing.json"];
+  for (const f of files) {
+    const s = readFileSync(ext(f), "utf8").replace(/^\/\/.*$/gm, "");
+    assert.doesNotMatch(s, /\b(Alexander|Midas|Irene|Cleo|Cyrus|Leo|Theseus|Archon)\b|img\/agents|AI team/, f);
+  }
 });
 
 test("Settings and the extension's content script use the same connect messages", () => {

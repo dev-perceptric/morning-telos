@@ -11,7 +11,7 @@ import { PRODUCT_NAME, type Product } from "@/lib/partner";
 import type { EffectivePlan } from "@/lib/plans";
 import { PLANS } from "@/lib/plans";
 import { isStaffPlan, MAX_TRIAL_DAYS, PLAN_ORDER, planPatch, readDays, searchWorkspaces, STAFF_PLANS, trialEndingSoon, type StaffAction, type StaffApproval, type StaffJob, type StaffService, type StaffSummary, type StaffWorkspace } from "@/lib/staff";
-import { AGENTS, isAgentKey } from "@/lib/team";
+import { isAgentKey, JOBS } from "@/lib/team";
 import { Icon } from "./icons";
 import { callApi, message, navigate } from "./nav";
 import { Dropdown, Empty, ErrorText, input, Notice, PageHead, Section, to } from "./ui";
@@ -317,7 +317,7 @@ function WorkspaceDetail({ sb, id, onChanged }: { sb: SupabaseClient; id: string
             <div key={a.id} className="row">
               <span className="main">
                 <b>{a.title}</b>
-                <small>{isAgentKey(a.agent) ? AGENTS[a.agent].god : a.agent}</small>
+                <small>{isAgentKey(a.agent) ? JOBS[a.agent].title : a.agent}</small>
               </span>
               <span className="meta">{ago(a.created_at)}</span>
             </div>

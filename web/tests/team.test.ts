@@ -1,80 +1,62 @@
-// The roster (src/lib/team.ts): the same 8 agents as the old app, @ tags, and the lists in SQL and on disk that must match.
+// Telos (src/lib/team.ts): one assistant under eight saved keys, its areas of work, the names people used before, and
+// the lists in SQL that must match.
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { MODEL_CHOICES, MODELS, modelFor, ROUTINE_MODEL } from "../src/lib/models.ts";
-import { agentByGod, agentFace, agentPicture, AGENTS, insertMention, LEAD, mentionMatches, mentionQuery, OLD_NAMES, ORDER, parseMentions, workingAgents } from "../src/lib/team.ts";
+import { agentByGod, agentFace, AGENTS, AUTOMATION_RULES, CONNECT_HELP, ESCALATE, isAgentKey, JOBS, LEAD, ORDER, SHARED_RULES, SOCIAL_FLOW, workingAgents } from "../src/lib/team.ts";
 
-test("the same 8 agents, job titles and order as the old app, with the new names; every one works now", () => {
+test("one assistant: every saved key is Telos, and only Telos takes work", () => {
+  // Saved rows still carry these keys, so they stay, in this order.
   assert.deepEqual(ORDER, ["chief", "sales", "support", "forms", "email", "social", "seo", "web"]);
-  assert.deepEqual(
-    ORDER.map((k) => AGENTS[k].god),
-    ["Alexander", "Midas", "Irene", "Cleo", "Cyrus", "Leo", "Theseus", "Archon"],
-  );
-  // Plan phase 4 gate: Cyrus, Cleo, Midas and Irene left Coming soon.
-  assert.deepEqual(workingAgents(), ORDER);
-  for (const k of ORDER) assert.equal(AGENTS[k].soon, undefined, k);
+  assert.deepEqual(Object.keys(AGENTS), ORDER);
+  for (const k of ORDER) assert.deepEqual(AGENTS[k], { ...AGENTS.chief, key: k }, k);
+  assert.equal(AGENTS.chief.god, "Telos");
+  assert.deepEqual(AGENTS.chief.apps, ["*"]);
   assert.equal(LEAD, "chief");
-  assert.ok(AGENTS.chief.readOnly);
-  // The old app (app/lib/agents.js) still uses the Greek god names (OLD_NAMES here), with the same job titles. Its jobs
-  // match for the four teammates that worked there; Cyrus, Cleo, Midas and Irene are still "coming soon" in the old app,
-  // and here they work through the customer's own apps, so their jobs say that instead (an intended difference until launch).
-  const old = readFileSync(new URL("../../app/lib/agents.js", import.meta.url), "utf8");
-  const oldName = (k: string) => {
-    const n = Object.keys(OLD_NAMES).find((x) => OLD_NAMES[x] === k)!;
-    return n[0].toUpperCase() + n.slice(1);
-  };
-  for (const k of ORDER) {
-    const a = AGENTS[k];
-    assert.equal(a.key, k);
-    // Archon became the Connector here; the old app still calls him the Website Builder.
-    const name = k === "web" ? "Website Builder" : a.name;
-    assert.ok(old.includes(`god: "${oldName(k)}", name: "${name}"`), `${k} name`);
-    const appsTeammate = ["sales", "support", "forms", "email"].includes(k);
-    assert.equal(old.includes(`${k}: { god: "${oldName(k)}", name: "${a.name}", apps: [], soon: true`), appsTeammate, `${k} is coming soon only in the old app`);
-    // Archon builds automations here, a new job the old app doesn't have (checked in the Archon test below).
-    if (k === "web") continue;
-    if (!appsTeammate) assert.ok(old.includes(a.job), `${k} job`);
-    assert.doesNotMatch(a.job + a.out.join(" ") + (a.rules ?? []).join(" "), /[—–]/);
-  }
+  assert.deepEqual(workingAgents(), [LEAD]);
+  assert.ok(isAgentKey("sales") && !isAgentKey("telos") && !isAgentKey("toString") && !isAgentKey(null));
 });
 
-test("Cyrus, Cleo, Midas and Irene: honest jobs that name their apps and the owner's OK", () => {
-  assert.match(AGENTS.email.job, /Gmail or Outlook after you approve/);
-  assert.match(AGENTS.forms.job, /Google Calendar or Calendly/);
-  assert.match(AGENTS.sales.job, /Nothing goes out until you approve it/);
-  assert.match(AGENTS.support.job, /hands refunds, legal questions and upset customers to you/);
-  for (const k of ["sales", "support", "forms", "email"] as const) {
-    const a = AGENTS[k];
-    assert.equal(a.out.length, 3, k);
-    assert.ok(a.rules && a.rules.length >= 4, k);
-    // Short sentences for the Team page.
-    for (const s of a.job.split(/\. /)) assert.ok(s.split(" ").length <= 25, `${k}: ${s}`);
+test("every area of work has a title and rules, in plain words that name nobody but Telos", () => {
+  assert.deepEqual(Object.keys(JOBS), ORDER);
+  assert.deepEqual(ORDER.map((k) => JOBS[k].title), ["Running the day", "Leads and sales", "Customer questions", "Calendar, meetings and tasks", "Email campaigns", "Social media and ads", "Getting found online", "Automations"]);
+  const text = [AGENTS.chief.job, ...SHARED_RULES, ...ORDER.flatMap((k) => JOBS[k].rules)];
+  for (const t of text) {
+    assert.doesNotMatch(t, /[—–]/, t);
+    assert.doesNotMatch(t, /\b(Alexander|Midas|Irene|Cleo|Cyrus|Leo|Theseus|Archon)\b|teammate/i, t);
   }
+  for (const k of ORDER) assert.ok(JOBS[k].rules.length >= 2, k);
+  for (const s of AGENTS.chief.job.split(/\. /)) assert.ok(s.split(" ").length <= 25, s);
 });
 
-test("Archon the Connector: an honest job about automations, the owner's OK, and approval rules for anything live", () => {
-  const a = AGENTS.web;
-  assert.equal(a.god, "Archon");
-  assert.equal(a.name, "Connector");
-  // His tools are the automation tools, not one of our products.
-  assert.deepEqual(a.apps, []);
-  assert.match(a.job, /Connects your apps/);
-  assert.match(a.job, /after you approve/);
-  assert.equal(a.out.length, 3);
-  const rules = a.rules!.join(" ");
+test("the rules that keep the owner in charge are there: the OK before anything goes out, the hand over of hard questions, honest facts", () => {
+  assert.match(SHARED_RULES.join(" "), /Never send, book, post or change anything without the owner's OK, unless the owner put you on autopilot\./);
+  assert.ok(JOBS.support.rules.includes(ESCALATE));
+  assert.match(ESCALATE, /refunds, legal questions, medical questions or angry customers/);
+  for (const line of CONNECT_HELP) assert.ok(JOBS.chief.rules.includes(line));
+  for (const line of SOCIAL_FLOW) assert.ok(JOBS.social.rules.includes(line));
+  // The apps for each kind of work, and the useful part in chat when one isn't connected.
+  for (const [k, apps] of [["sales", /HubSpot/], ["support", /Zendesk/], ["forms", /Google Calendar or Calendly/], ["email", /Gmail or Outlook/]] as const) {
+    assert.match(JOBS[k].rules[0], apps, k);
+    assert.match(JOBS[k].rules[0], /show a connect_apps card/, k);
+  }
+  for (const k of ["sales", "forms", "email"] as const) assert.match(JOBS[k].rules.join(" "), /Never invent/, k);
+});
+
+test("automations: made off, the owner's OK for anything live, and no passwords in chat", () => {
+  for (const line of AUTOMATION_RULES) assert.ok(JOBS.web.rules.includes(line));
+  const rules = JOBS.web.rules.join(" ");
+  assert.match(rules, /A new automation is saved off/);
+  assert.match(rules, /use save_schedule/);
   assert.match(rules, /Never turn on, change a live automation, turn off or delete one without the owner's OK, unless the owner put you on autopilot\./);
   assert.match(rules, /Never ask for a password, key or code in chat\./);
   assert.match(rules, /Never invent/);
   assert.doesNotMatch(rules, /Framer|Webflow|Shopify|publish_site/);
-  for (const r of a.rules!) assert.doesNotMatch(r, /[–—]/);
-  for (const s of a.job.split(/\. /)) assert.ok(s.split(" ").length <= 25, s);
 });
 
-test("every agent has both pictures in public/img/agents", () => {
-  for (const k of ORDER) {
-    for (const p of [agentFace(k), agentPicture(k)]) assert.ok(existsSync(new URL(`../public${p}`, import.meta.url)), `${p} is missing`);
-  }
+test("Telos's picture is in public/img", () => {
+  assert.ok(existsSync(new URL(`../public${agentFace()}`, import.meta.url)), `${agentFace()} is missing`);
 });
 
 test("the SQL agent and model lists match team.ts and models.ts", () => {
@@ -98,38 +80,9 @@ test("the agent lists in 014 (routines, skills, memories) match team.ts", () => 
   for (const list of lists) assert.deepEqual(list, ORDER);
 });
 
-test("agentByGod and parseMentions", () => {
-  assert.equal(agentByGod("ATHENA"), "chief");
-  assert.equal(agentByGod("Zeus"), null);
-  assert.equal(agentByGod(undefined), null);
-  assert.deepEqual(parseMentions("@Theseus, @archon! and @Theseus"), ["seo", "web"]);
-  assert.deepEqual(parseMentions("(@Cyrus) mail ana@cyrus.com"), ["email"]);
-  assert.deepEqual(parseMentions("@@Alexander"), []);
-  assert.deepEqual(parseMentions(""), []);
-});
-
-test("old names from before the rename still reach the same teammate", () => {
-  assert.deepEqual(parseMentions("@Hermes and @athena, then @Midas"), ["sales", "chief"]);
-  assert.equal(agentByGod("Iris"), "email");
-  assert.equal(agentByGod("hephaestus"), "web");
-  // The @ menu offers only the new names.
-  assert.deepEqual(mentionMatches("her"), []);
-});
-
-test("the @ menu: what's being typed, who matches, and putting the name in", () => {
-  assert.equal(mentionQuery("ask @Art"), "art");
-  assert.equal(mentionQuery("@"), "");
-  assert.equal(mentionQuery("ana@art"), null);
-  assert.equal(mentionQuery("ask @Art now"), null);
-  assert.deepEqual(mentionMatches(""), ORDER);
-  assert.deepEqual(mentionMatches("a"), ["chief", "web"]);
-  // A job title word matches too, after the names.
-  assert.deepEqual(mentionMatches("so"), ["social"]);
-  assert.deepEqual(mentionMatches("conn"), ["web"]);
-  assert.deepEqual(mentionMatches("sales"), ["sales"]);
-  assert.deepEqual(mentionMatches("zzz"), []);
-  assert.deepEqual(insertMention("hi @the please", 7, "seo"), { text: "hi @Theseus  please", cursor: 12 });
-  assert.deepEqual(insertMention("@", 1, "chief"), { text: "@Alexander ", cursor: 11 });
+test("agentByGod: Telos, and every name a teammate had before, is Telos; anyone else is nobody", () => {
+  for (const n of ["Telos", "TELOS", "Alexander", "Midas", "Irene", "Cleo", "Cyrus", "Leo", "Theseus", "Archon", "ATHENA", "Hermes", "Hestia", "Hora", "Iris", "Aphrodite", "Artemis", "hephaestus"]) assert.equal(agentByGod(n), LEAD, n);
+  for (const n of ["Zeus", "", "toString", undefined, null, 7]) assert.equal(agentByGod(n), null, String(n));
 });
 
 test("modelFor: an explicit choice, then the agent's setting, then auto", () => {

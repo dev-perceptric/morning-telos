@@ -1,8 +1,8 @@
 // Meeting notes. A transcript goes in (or a notetaker's summary email), the AI writes a short summary, notes, the
 // to-dos with who said they'd do them, and a follow-up email for the people on the call. The transcript itself is
 // never stored. Copied from Omniscient's src/lib/calls.ts (processCall) and trimmed: Morning Telos has no CRM deal to
-// file facts on, so the notes go on a meetings row (supabase/048_meeting_notes.sql), on the matching lead from Midas's
-// list, and to the owner through Alexander on Home. Cleo drafts the follow-up email, which waits for the owner's OK in
+// file facts on, so the notes go on a meetings row (supabase/048_meeting_notes.sql), on the matching lead from Telos's
+// list, and to the owner through Telos on Home. Telos drafts the follow-up email, which waits for the owner's OK in
 // Approvals before it goes out from the business's own Gmail or Outlook.
 // Pure: the database, the AI and the apps come in as deps (src/lib/meetingServer.ts wires the real ones).
 
@@ -65,9 +65,9 @@ const DAY_CHARS = 10;
 export const MEETING_MESSAGES = {
   empty: "That transcript looks empty. Paste the full text, or upload a .txt, .vtt or .srt file.",
   cap: (n: number) => `You've used this month's ${n} meeting notes on your plan. Upgrade in Settings, Plans & billing for more.`,
-  ended: "Your plan has ended, so the team can't write meeting notes. Pick a plan in Settings, Plans & billing.",
-  noAi: "The AI team is starting up. Try again in a few minutes.",
-  failed: "The team couldn't write notes for this call. Try again.",
+  ended: "Your plan has ended, so Telos can't write meeting notes. Pick a plan in Settings, Plans & billing.",
+  noAi: "Telos is starting up. Try again in a few minutes.",
+  failed: "Telos couldn't write notes for this call. Try again.",
   seen: "These notes are already on your Meetings page.",
   noAudio: "Recording uploads aren't set up yet. Upload the transcript file instead.",
 } as const;
@@ -191,9 +191,9 @@ export function followUpArgs(app: "gmail" | "outlook", f: FollowUp): Record<stri
   return { to: first, ...(rest.length ? { cc_emails: rest } : {}), subject: f.subject, body: f.body, is_html: false };
 }
 export const SEND_ACTION: Record<"gmail" | "outlook", string> = { gmail: "GMAIL_SEND_EMAIL", outlook: "OUTLOOK_SEND_EMAIL" };
-/** The teammate who drafts and sends follow-ups: Cleo, who books the meetings and sends from Gmail or Outlook. */
-export const FOLLOW_UP_AGENT: AgentKey = "forms";
-/** The teammate who tells the owner the notes are ready, on Home: Alexander. */
+/** Who drafts and sends follow-ups: Telos, like all new work. */
+export const FOLLOW_UP_AGENT: AgentKey = "chief";
+/** Who tells the owner the notes are ready, on Home: Telos. */
 export const NOTES_AGENT: AgentKey = "chief";
 
 /** The ai_usage row for one notes call: no agent and no thread, so it counts against the month's allowance only. */
@@ -212,12 +212,12 @@ export type NotesDeps = {
   seen: (workspaceId: string, source: MeetingSource, externalId: string) => Promise<boolean>;
   /** The business's name and its team's emails (members), so a follow-up never goes to the team itself. */
   team: (workspaceId: string) => Promise<{ name: string; emails: string[]; domain: string | null }>;
-  /** The lead on Midas's list with one of these emails, or null. */
+  /** The lead on Telos's list with one of these emails, or null. */
   leadByEmails: (workspaceId: string, emails: string[]) => Promise<string | null>;
   save: (m: NewMeeting) => Promise<{ id: string }>;
   /** The connected inbox to send from, Gmail first, or null. */
   inbox: (workspaceId: string) => Promise<"gmail" | "outlook" | null>;
-  /** Saves the follow-up email as Cleo's change waiting for the owner's OK. Returns its approval id. */
+  /** Saves the follow-up email as Telos's change waiting for the owner's OK. Returns its approval id. */
   approval: (workspaceId: string, app: "gmail" | "outlook", meetingTitle: string, f: FollowUp) => Promise<number>;
   setApproval: (workspaceId: string, meetingId: string, approvalId: number) => Promise<void>;
   /** A line on Home from a teammate. */
@@ -260,7 +260,7 @@ export function notesPrompt(input: NotesInput, team: { name: string; emails: str
 /**
  * Write notes for one meeting and save them. Checks, in order: the notes aren't there already, the AI is on, the plan
  * has notes left this month. Then the AI call, the meetings row, the follow-up waiting for approval when the business
- * has an inbox connected and there are guests with emails, and a line on Home from Alexander.
+ * has an inbox connected and there are guests with emails, and a line on Home from Telos.
  */
 export async function writeMeetingNotes(input: NotesInput, d: NotesDeps, now = Date.now()): Promise<NotesResult> {
   const ws = input.workspaceId;
@@ -319,7 +319,7 @@ export async function writeMeetingNotes(input: NotesInput, d: NotesDeps, now = D
     }
   }
   const todoWord = out.todos.length === 1 ? "1 to-do" : `${out.todos.length} to-dos`;
-  const line = `Notes from "${title}" are ready on your Meetings page, with ${todoWord}.${approvalId ? " Cleo drafted the follow-up email for your OK." : ""}`;
+  const line = `Notes from "${title}" are ready on your Meetings page, with ${todoWord}.${approvalId ? " Telos drafted the follow-up email for your OK." : ""}`;
   await d.activity(ws, NOTES_AGENT, line, null).catch((e) => d.log(`Activity for meeting ${saved.id} wasn't saved: ${String((e as Error)?.message ?? e)}`));
   if (approvalId) await d.activity(ws, FOLLOW_UP_AGENT, `drafted the follow-up email for "${title}" for your approval`, approvalId).catch(() => {});
   return { id: saved.id, title, summary: out.summary, todos: out.todos.length, followUpApproval: approvalId };

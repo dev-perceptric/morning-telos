@@ -110,12 +110,12 @@ const safe = (s: string) => s.replace(/<\/?(memory|fact)\b/gi, (m) => m.replace(
 export const NO_MEMORY = "(Nothing saved yet.)";
 
 /**
- * The memory part of a teammate's system prompt: facts for everyone and for this teammate, newest first, while they
- * fit in `budgetChars`. Older facts that don't fit are left out (and counted). Stable between turns, so it caches.
+ * The memory part of the system prompt: every saved fact, newest first, while they fit in `budgetChars`. Older facts
+ * that don't fit are left out (and counted). Stable between turns, so it caches.
  */
-export function memorySection(facts: Pick<Memory, "agent" | "fact" | "created_at">[], agent: AgentKey, budgetChars = MEMORY_BUDGET): string {
-  const list = facts.filter((f) => f.agent === null || f.agent === agent).sort((a, b) => b.created_at.localeCompare(a.created_at));
-  const intro = `What the team has learned about this business in earlier chats. Trust it unless the person says otherwise. When you learn a lasting fact the team should keep (a preference, a rule, a detail that isn't in Knowledge), save it with remember. Never save passwords, keys or card numbers.`;
+export function memorySection(facts: Pick<Memory, "fact" | "created_at">[], budgetChars = MEMORY_BUDGET): string {
+  const list = [...facts].sort((a, b) => b.created_at.localeCompare(a.created_at));
+  const intro = `What you have learned about this business in earlier chats. Trust it unless the person says otherwise. When you learn a lasting fact worth keeping (a preference, a rule, a detail that isn't in Knowledge), save it with remember. Never save passwords, keys or card numbers.`;
   if (!list.length) return `${intro}\n\n<memory>\n${NO_MEMORY}\n</memory>`;
   const lines: string[] = [];
   let used = 0;
@@ -138,7 +138,6 @@ export const REMEMBER: Anthropic.Beta.BetaTool = {
     type: "object",
     properties: {
       fact: { type: "string", description: "The fact in one plain sentence, like 'The bakery is closed on Mondays.'" },
-      just_me: { type: "boolean", description: "True when only you need it. Default false: the whole team sees it." },
     },
     required: ["fact"],
   },

@@ -13,10 +13,12 @@ import { BrandSettings } from "./Brand";
 import { ConnectedApps } from "./ConnectedApps";
 import { ExtensionSettings } from "./Extension";
 import { IntegrationsPage } from "./Integrations";
+import { KnowledgePage } from "./Knowledge";
+import { MemoryPage } from "./Memory";
+import { TelosSettings } from "./TelosSettings";
 import { settingsGroups, settingsItem, settingsPath, type SettingsTab } from "@/lib/routes";
 import { BillingPage } from "./Billing";
 import { Icon, type IconName } from "./icons";
-import type { AgentKey } from "@/lib/team";
 import { ASSIGNABLE, can, cleanSettings, deleteConfirmMatches, inviteLink, memberActions, roleLabel, ROLES, type MemberRow, type Role } from "@/lib/workspace";
 import { initial } from "@/lib/home";
 import { callApi, message, navigate } from "./nav";
@@ -32,6 +34,9 @@ export type Workspace = { id: string; name: string; website: string | null; time
 type Invite = { id: string; email: string; role: Role; token: string; expires_at: string; expired?: boolean };
 
 const shortDate = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+
+/** Sections that bring their own title. */
+const OWN_TITLE: ReadonlySet<SettingsTab> = new Set<SettingsTab>(["apps", "knowledge", "memory"]);
 
 export function SettingsPage({
   sb,
@@ -56,8 +61,8 @@ export function SettingsPage({
   email: string;
   name: string;
   onLogout: () => void;
-  /** Starts a message to a teammate, for the button on Integrations. */
-  onAsk?: (agent: AgentKey, text?: string) => void;
+  /** Starts a message to Telos, for the button on Integrations. */
+  onAsk?: (text?: string) => void;
 }) {
   const groups = settingsGroups(ws.role);
   // A section this person can't open (an old link, a role change) shows General.
@@ -87,9 +92,8 @@ export function SettingsPage({
           </div>
         ))}
       </nav>
-      <div className={`set-panel${open === "apps" ? " wide" : ""}`}>
-        {/* Integrations brings its own title. */}
-        {open === "apps" ? null : (
+      <div className={`set-panel${OWN_TITLE.has(open) ? " wide" : ""}`}>
+        {OWN_TITLE.has(open) ? null : (
           <div className="set-head">
             <h2>{item.label}</h2>
             <p>{item.sub}</p>
@@ -119,6 +123,12 @@ export function SettingsPage({
           <MembersSettings key={ws.id} sb={sb} ws={ws} userId={userId} onGone={onGone} />
         ) : open === "billing" ? (
           <BillingPage sb={sb} ws={ws} onChanged={onChanged} embedded />
+        ) : open === "telos" ? (
+          <TelosSettings key={`telos-${ws.id}`} sb={sb} ws={ws} />
+        ) : open === "knowledge" ? (
+          <KnowledgePage key={`know-${ws.id}`} sb={sb} ws={ws} />
+        ) : open === "memory" ? (
+          <MemoryPage key={`memory-${ws.id}`} sb={sb} ws={ws} />
         ) : open === "apps" ? (
           <IntegrationsPage key={`apps-${ws.id}`} sb={sb} ws={ws} onAsk={onAsk} />
         ) : open === "email" ? (
@@ -221,7 +231,7 @@ function EmailSettings({ sb, ws, userId }: { sb: SupabaseClient; ws: Workspace; 
       <div className="flex items-center justify-between gap-3">
         <span className="min-w-0">
           <b className="block text-[14px]">Weekly digest and tips</b>
-          <small className="block text-[12.5px] text-ink-4">What your team did each week, sent on Monday morning.</small>
+          <small className="block text-[12.5px] text-ink-4">What Telos did each week, sent on Monday morning.</small>
         </span>
         <Switch on={Boolean(on)} label="Weekly digest and tips" disabled={on === null || busy} onChange={change} />
       </div>
@@ -612,7 +622,7 @@ function DeleteWorkspace({ sb, ws, onGone }: { sb: SupabaseClient; ws: Workspace
       </div>
       <form onSubmit={remove} className="card pad" autoComplete="off">
         <p className="mb-3 text-[13.5px] text-ink-3">
-          This deletes {ws.name} for good: your people, chats, knowledge, approvals and routines, and it cancels your plan. All members lose access. It can&apos;t be undone.
+          This deletes {ws.name} for good: your people, chats, knowledge, approvals and schedules, and it cancels your plan. All members lose access. It can&apos;t be undone.
         </p>
         <div className="fld">
           <label className={label} htmlFor="ws-delete">

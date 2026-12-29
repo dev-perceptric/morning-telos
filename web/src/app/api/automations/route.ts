@@ -1,11 +1,13 @@
 import * as Sentry from "@sentry/nextjs";
-import { kitFor, switchOff, switchOn } from "@/lib/automations/apps";
+import { forget, kitFor, switchOff, switchOn } from "@/lib/automations/apps";
 import { ApError } from "@/lib/automations/client";
 import { loginForm, loginValue, startOAuth } from "@/lib/automations/connect";
-import { allApps, appDetails, listConnections, removeConnection, saveConnection, searchApps, flowInfo } from "@/lib/automations/flows";
+import { deleteFlow, allApps, appDetails, listConnections, removeConnection, saveConnection, searchApps, flowInfo, getFlow, listRuns } from "@/lib/automations/flows";
 import { appLink, automationsBase, oauthApps, sessionOf } from "@/lib/automations/server";
 import { AUTOMATION_MESSAGES } from "@/lib/automations/tenant";
+import { testFlow } from "@/lib/automations/build";
 import { flowsWithRuns } from "@/lib/automations/tools";
+import { automationDeps } from "@/lib/teamTools";
 import { envKeyring } from "@/lib/sealing";
 import { adminClient, appOrigin, roleGate } from "@/lib/serverAuth";
 import { NEEDS, type Action } from "@/lib/workspace";
@@ -19,11 +21,16 @@ import { NEEDS, type Action } from "@/lib/workspace";
 //   connect      owners and admins: { app, answers } saves the login in the workspace's project
 //   oauth        owners and admins: { app } answers with the app's own sign-in page (back at /api/automations/oauth)
 //   disconnect   owners and admins: { id } removes a login
-//   turn_on, turn_off  editors: { flowId }. The person's own click is the OK.
+//   flow         members: one automation with its steps and its last runs { flowId }
+//   turn_on, turn_off, delete  editors: { flowId }. The person's own click is the OK.
+//   test         editors: { flowId, sample? } runs each step once, for real. The person's own click is the OK.
 export const dynamic = "force-dynamic";
+// A test waits for each step.
+export const maxDuration = 300;
 
-const NEED: Record<string, Action> = { overview: "viewApps", apps: "viewApps", form: "connectApps", connect: "connectApps", oauth: "connectApps", disconnect: "connectApps", turn_on: "approve", turn_off: "approve" };
+const NEED: Record<string, Action> = { overview: "viewApps", flow: "viewApps", apps: "viewApps", form: "connectApps", connect: "connectApps", oauth: "connectApps", disconnect: "connectApps", turn_on: "approve", turn_off: "approve", delete: "approve", test: "approve" };
 const APPS_SHOWN = 40;
+const RUNS_SHOWN = 5;
 
 function log(message: string) {
   console.error(message);
@@ -85,6 +92,22 @@ export async function POST(request: Request) {
     if (!s) return reply({ error: "That wasn't found." }, 404);
     if (action === "disconnect") {
       await removeConnection(s, body.id);
+      return reply({ ok: true });
+    }
+    if (action === "flow") {
+      const [f, runs] = await Promise.all([getFlow(s, body.flowId), listRuns(s, { flowId: String(body.flowId), limit: RUNS_SHOWN })]);
+      return reply({ flow: flowInfo(f), runs });
+    }
+    if (action === "test") {
+      const id = flowInfo(await getFlow(s, body.flowId)).id;
+      const sample = body.sample && typeof body.sample === "object" && !Array.isArray(body.sample) ? (body.sample as Record<string, unknown>) : null;
+      const steps = await testFlow(s, id, sample, automationDeps(db, log).wait);
+      return reply({ ok: steps.length > 0 && steps.every((x) => x.status === "SUCCEEDED"), steps });
+    }
+    if (action === "delete") {
+      const id = flowInfo(await getFlow(s, body.flowId)).id;
+      await deleteFlow(s, id);
+      await forget(s, id, link);
       return reply({ ok: true });
     }
     const f = flowInfo(action === "turn_on" ? await switchOn(s, body.flowId, link) : await switchOff(s, body.flowId, link));

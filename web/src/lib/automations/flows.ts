@@ -1,4 +1,4 @@
-// What Archon and the Automations tab do in a workspace's own Activepieces project: the apps (pieces), app logins
+// What Telos and the Automations tab do in a workspace's own Activepieces project: the apps (pieces), app logins
 // (app connections), automations (flows) and their runs. Every call goes through the workspace's own Session
 // (tenant.ts), and every flow, run or login Activepieces hands back is checked to be in that workspace's project, on
 // top of Activepieces' own check.
@@ -16,7 +16,7 @@ type J = Record<string, unknown>;
 
 export const PIECE_PREFIX = "@activepieces/piece-";
 /**
- * Apps Archon never uses: they can call any address, server or database, including ones on our own private network.
+ * Apps Telos never uses: they can call any address, server or database, including ones on our own private network.
  * tests/automations.test.ts checks build_flow refuses them.
  */
 export const BLOCKED_APPS: ReadonlySet<string> = new Set(["http", "graphql", "soap", "sftp", "ftp", "ssh", "postgres", "mysql", "microsoft-sql-server", "mongodb", "redis", "smtp", "imap", "snowflake", "clickhouse", "mcp", "subflows", "connections", "store"]);
@@ -113,7 +113,7 @@ const NOT_FOUND = 404;
 
 const engineCache = new Map<string, { at: number; piece: J }>();
 /**
- * The http or webhook piece's name and version, for the steps we write ourselves (apps.ts). Archon can't pick http:
+ * The http or webhook piece's name and version, for the steps we write ourselves (apps.ts). Telos can't pick http:
  * pieceName refuses it.
  */
 export async function enginePiece(base: string, app: "http" | "webhook", net?: ApNet, now = Date.now()): Promise<{ pieceName: string; pieceVersion: string }> {
@@ -178,7 +178,8 @@ export async function removeConnection(s: Session, id: unknown): Promise<void> {
 
 // ─────────────── automations ───────────────
 
-export type StepInfo = { name: string; app: string; action: string; label: string };
+/** kit: the step runs on an app from the Integrations page, and not on a login kept for automations only. */
+export type StepInfo = { name: string; app: string; action: string; label: string; kit?: true };
 export type FlowInfo = { id: string; name: string; on: boolean; published: boolean; unpublishedChanges: boolean; trigger: StepInfo | null; steps: StepInfo[]; updated: string };
 
 /** The header Composio's events reach an automation with. Its value is startValue(). */
@@ -207,9 +208,9 @@ export function connectedStep(settings: J): Start | null {
   }
 }
 /** The step's app and action, the connected app's own when it has one. */
-function faceOf(settings: J, action: string): { app: string; action: string } {
+function faceOf(settings: J, action: string): { app: string; action: string; kit?: true } {
   const at = connectedStep(settings);
-  return at ? { app: at.app, action: at.action } : { app: shortName(str(settings.pieceName)), action };
+  return at ? { app: at.app, action: at.action, kit: true } : { app: shortName(str(settings.pieceName)), action };
 }
 
 /** The trigger and its steps, in order. */

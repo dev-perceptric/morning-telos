@@ -113,14 +113,14 @@ test("alertsGoBy: text only without Telegram; with it, the member's pick of text
 });
 
 test("telegramAnswer: name first, plain words, then changes waiting for an OK", () => {
-  assert.equal(telegramAnswer({ name: "Midas", text: "**Twelve** new leads.", approvals: 0, approvalsUrl: "https://app/approvals" }), "Midas: Twelve new leads.");
+  assert.equal(telegramAnswer({ name: "Telos", text: "**Twelve** new leads.", approvals: 0, approvalsUrl: "https://app/approvals" }), "Telos: Twelve new leads.");
   assert.equal(
-    telegramAnswer({ name: "Cyrus", text: "Drafted it.", approvals: TWO, approvalsUrl: "https://app/approvals" }),
-    "Cyrus: Drafted it.\n\n2 changes wait for your OK: https://app/approvals",
+    telegramAnswer({ name: "Telos", text: "Drafted it.", approvals: TWO, approvalsUrl: "https://app/approvals" }),
+    "Telos: Drafted it.\n\n2 changes wait for your OK: https://app/approvals",
   );
 });
 
-test("a Telegram message in the chat asks the teammate for a short, plain answer; other messages don't", () => {
+test("a Telegram message in the chat asks Telos for a short, plain answer; other messages don't", () => {
   const rows = [
     { role: "user" as const, agent: null, content: "How many leads this week?", meta: { user: "a@b.com", telegram: true } },
     { role: "agent" as const, agent: "sales" as const, content: "Twelve.", meta: {} },
@@ -129,7 +129,7 @@ test("a Telegram message in the chat asks the teammate for a short, plain answer
   assert.ok(isTelegramMeta(rows[0].meta) && !isTelegramMeta(rows[2].meta) && !isTelegramMeta(null));
   assert.ok(telegramBlock("Hi").startsWith(TELEGRAM_SAYS));
   const h = historyFor(rows, "sales");
-  assert.ok(JSON.stringify(h[0].content).includes("messaged the team on Telegram"));
+  assert.ok(JSON.stringify(h[0].content).includes(TELEGRAM_SAYS));
   assert.ok(!JSON.stringify(h.at(-1)?.content).includes("on Telegram"));
 });
 

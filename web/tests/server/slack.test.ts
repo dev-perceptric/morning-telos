@@ -8,7 +8,6 @@ import { beforeEach, test } from "node:test";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { LoopClient } from "../../src/lib/agentLoop.ts";
 import { fakeDb } from "./fakeDb.ts";
-import { isRouter, routerReply } from "./stubs/claude.ts";
 import { auth } from "./stubs/serverAuth.ts";
 
 register("./tsResolve.mjs", import.meta.url);
@@ -44,7 +43,6 @@ const claude = {
   beta: {
     messages: {
       create: async (p: (typeof asked)[number] & { model: string }) => {
-        if (isRouter(p)) return routerReply("Alexander");
         asked.push(structuredClone(p));
         return { id: "m", type: "message", role: "assistant", model: p.model, content: [{ type: "text", text: "We open at 8." }], stop_reason: "end_turn", usage: { input_tokens: 10, output_tokens: 5, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } };
       },

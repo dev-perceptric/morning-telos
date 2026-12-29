@@ -10,7 +10,6 @@ import { fileReader, saveFile } from "./attachmentsServer.ts";
 import { brainTools, teamContext } from "./brainServer.ts";
 import { getReceivedEmail, listReceivedAttachments, sendBuilt } from "./email.ts";
 import type { Handler } from "./jobs.ts";
-import { claudeRouter } from "./router.ts";
 import { envKeyring } from "./sealing.ts";
 import { capTrust, pickAttachments, type DropReason, type SenderRow } from "./teamEmail.ts";
 import type { InboundDeps, JobDeps } from "./teamEmailInbound.ts";
@@ -132,7 +131,6 @@ export function teamEmailJobHandlers(db: SupabaseClient, deps: TeamEmailServerDe
             { workspace, threadId, text },
             {
               client,
-              router: client ? claudeRouter(client as Parameters<typeof claudeRouter>[0]) : null,
               store,
               emit,
               log,

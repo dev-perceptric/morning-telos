@@ -199,8 +199,8 @@ test("trimTo and splitText: cut at a sentence when possible; split into messages
 });
 
 test("smsAnswer: name first, plain words, 3 segments at most with a link to the chat, and approvals waiting", () => {
-  const base = { name: "Leo", chatUrl: "https://app/chat/t1", approvals: 0, approvalsUrl: "https://app/approvals" };
-  assert.equal(smsAnswer({ ...base, text: "**Done.** Three posts are planned." }), "Leo: Done. Three posts are planned.");
+  const base = { name: "Telos", chatUrl: "https://app/chat/t1", approvals: 0, approvalsUrl: "https://app/approvals" };
+  assert.equal(smsAnswer({ ...base, text: "**Done.** Three posts are planned." }), "Telos: Done. Three posts are planned.");
   const long = Array.from({ length: SENTENCES }, (_, i) => `Sentence number ${i} says something useful.`).join(" ");
   const out = smsAnswer({ ...base, text: long });
   assert.ok(out.includes("More in the app: https://app/chat/t1"));
@@ -239,15 +239,15 @@ test("codes: 6 digits, typed with spaces or dashes; stored only as an HMAC", () 
   assert.notEqual(h, codeHash("123457", "u1", "+14155550123"));
 });
 
-test("a text in the chat asks the teammate for a short, plain answer; other messages don't", () => {
+test("a text in the chat asks Telos for a short, plain answer; other messages don't", () => {
   const rows = [
     { role: "user" as const, agent: null, content: "How many leads this week?", meta: { user: "a@b.com", sms: true } },
     { role: "agent" as const, agent: "sales" as const, content: "Twelve.", meta: {} },
     { role: "user" as const, agent: null, content: "Thanks", meta: { user: "a@b.com" } },
   ];
   assert.ok(isSmsMeta(rows[0].meta) && !isSmsMeta(rows[2].meta) && !isSmsMeta(null));
-  const h = historyFor(rows, "sales");
+  const h = historyFor(rows, "chief");
   const first = JSON.stringify(h[0].content);
-  assert.ok(first.includes("texted the team") && first.includes("How many leads this week?"));
-  assert.ok(!JSON.stringify(h.at(-1)?.content).includes("texted the team"));
+  assert.ok(first.includes(SMS_SAYS) && first.includes("How many leads this week?"));
+  assert.ok(!JSON.stringify(h.at(-1)?.content).includes(SMS_SAYS));
 });

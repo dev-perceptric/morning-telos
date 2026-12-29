@@ -1,4 +1,4 @@
-// Archon the Connector's automations (src/lib/automations): one Activepieces user per workspace, the tools, the
+// Telos's automations (src/lib/automations): one Activepieces user per workspace, the tools, the
 // approvals and the login screen. A fake Activepieces stands in for the real one: it keeps users, projects and flows,
 // and refuses a user's call to another user's project the way Activepieces 0.95.0 does (403 AUTHORIZATION).
 import assert from "node:assert/strict";
@@ -11,9 +11,9 @@ import { apSettings } from "../src/lib/automations/client.ts";
 import { loginForm, loginValue, oauthClients, readState, signState } from "../src/lib/automations/connect.ts";
 import { isApId, pieceName, resetAppCacheForTests } from "../src/lib/automations/flows.ts";
 import { loginAad, resetAdminForTests, sessionFor, tokenCache, type AccountRow, type TenantDeps } from "../src/lib/automations/tenant.ts";
-import { AUTOMATION_PRODUCT, AUTOMATION_TOOLS, automationToolSource, AUTOMATIONS_MISSING, mayAutomate, runAutomationApproval, type AutomationToolDeps } from "../src/lib/automations/tools.ts";
+import { AUTOMATION_PRODUCT, AUTOMATION_TOOLS, automationToolSource, AUTOMATIONS_MISSING, runAutomationApproval, type AutomationToolDeps } from "../src/lib/automations/tools.ts";
 import { openWith, sealWith, type Keyring } from "../src/lib/sealing.ts";
-import { AGENTS, AUTOMATION_RULES } from "../src/lib/team.ts";
+import { AUTOMATION_RULES, JOBS, ORDER } from "../src/lib/team.ts";
 
 const BASE = "http://ap.test";
 const WS_A = "aaaaaaaa-1111-4111-8111-111111111111";
@@ -49,6 +49,11 @@ type User = { id: string; email: string; password: string; projectId: string; ro
 type Flow = { id: string; projectId: string; status: "ENABLED" | "DISABLED"; name: string; published: boolean };
 type Seen = { method: string; path: string; token: string | null; json: unknown };
 
+const PIECES = [
+  { name: "@activepieces/piece-webhook", displayName: "Webhook", version: "0.1.0", triggers: { catch_webhook: { name: "catch_webhook", displayName: "Catch webhook", props: {} } }, actions: {} },
+  { name: "@activepieces/piece-notes", displayName: "Notes", version: "0.1.0", triggers: {}, actions: { add_note: { name: "add_note", displayName: "Add note", props: { text: { type: "SHORT_TEXT", required: true } } } } },
+];
+
 /** A small Activepieces: sign-up, sign-in, flows, flow operations, runs and logins. */
 function fakeAp() {
   const users: User[] = [];
@@ -83,11 +88,18 @@ function fakeAp() {
       const u = users.find((x) => x.email === json.email && x.password === json.password);
       return u ? reply(HTTP.ok, signedIn(u)) : reply(HTTP.unauthorized, { code: "INVALID_CREDENTIALS", params: { message: "bad login" } });
     }
+    // Two apps that need no login, for building.
+    const piece = PIECES.find((x) => path === `/v1/pieces/${x.name}`);
+    if (piece) return reply(HTTP.ok, piece);
     const me = token ? tokens.get(token) : undefined;
     if (!me) return reply(HTTP.unauthorized, { code: "UNAUTHORIZED", params: { message: "sign in" } });
     if (path === "/v1/flows" && method === "GET") {
       if (url.searchParams.get("projectId") !== me.projectId) return deny();
       return reply(HTTP.ok, { data: [...flows.values()].filter((f) => f.projectId === me.projectId).map(flowJson) });
+    }
+    if (path === "/v1/flows" && method === "POST") {
+      if (json.projectId !== me.projectId) return deny();
+      return reply(HTTP.ok, flowJson(addFlow(me.projectId, { name: json.displayName })));
     }
     if (path === "/v1/flow-runs") {
       if (url.searchParams.get("projectId") !== me.projectId) return deny();
@@ -107,6 +119,7 @@ function fakeAp() {
     }
     if (f && method === "POST") {
       if (json.type === "LOCK_AND_PUBLISH") Object.assign(f, { published: true, status: "ENABLED" });
+      if (json.type === "CHANGE_NAME") f.name = json.request.displayName;
       if (json.type === "CHANGE_STATUS") f.status = json.request.status;
       return reply(HTTP.ok, flowJson(f));
     }
@@ -236,7 +249,7 @@ test("an expired token signs in again once, as the same workspace", async () => 
 // ─────────────── tools and approvals ───────────────
 
 const workspace = (id: string): TeamWorkspace => ({ id, name: "Ana's Bakery", website: null, plan: "trial", status: "trialing", trial_ends_at: null, period_start: null });
-const ctxFor = (ws: string, trust: Trust = 0): ToolContext => ({ workspace: workspace(ws), agent: "web", threadId: "thread-1", trust, emit: () => {} });
+const ctxFor = (ws: string, trust: Trust = 0): ToolContext => ({ workspace: workspace(ws), agent: "chief", threadId: "thread-1", trust, emit: () => {} });
 
 function toolsFor(ap: ReturnType<typeof fakeAp>) {
   const t = tenancy(ap);
@@ -262,16 +275,12 @@ function toolsFor(ap: ReturnType<typeof fakeAp>) {
   return { deps, approvals, run, t };
 }
 
-test("Archon gets the nine automation tools; nobody else does; off means a missing line instead", async () => {
+test("Telos gets the nine automation tools; off means a missing line instead", async () => {
   const ap = fakeAp();
   const { deps } = toolsFor(ap);
   const names = (await automationToolSource(deps)(ctxFor(WS_A))).tools.map((x) => x.definition.name);
   assert.deepEqual(names.sort(), ["build_flow", "connect_app", "delete_flow", "flow_runs", "list_apps", "list_flows", "test_flow", "turn_off_flow", "turn_on_flow"]);
   assert.deepEqual(Object.keys(AUTOMATION_TOOLS).sort(), names);
-  await inOrder(["chief", "sales", "support", "forms", "email", "social", "seo"] as const, async (k) => {
-    assert.equal(mayAutomate(k), false, k);
-    assert.deepEqual(await automationToolSource(deps)({ ...ctxFor(WS_A), agent: k }), { tools: [], missing: [] });
-  });
   assert.deepEqual(await automationToolSource({ ...deps, on: false })(ctxFor(WS_A)), { tools: [], missing: [AUTOMATIONS_MISSING] });
 });
 
@@ -294,10 +303,10 @@ test("turning on, off, testing and deleting wait for the owner's approval; nothi
     },
   );
   assert.deepEqual(approvals.map((a) => [a.product, a.tool, a.agent, a.workspace_id]), [
-    [AUTOMATION_PRODUCT, "turn_on_flow", "web", WS_A],
-    [AUTOMATION_PRODUCT, "turn_off_flow", "web", WS_A],
-    [AUTOMATION_PRODUCT, "test_flow", "web", WS_A],
-    [AUTOMATION_PRODUCT, "delete_flow", "web", WS_A],
+    [AUTOMATION_PRODUCT, "turn_on_flow", "chief", WS_A],
+    [AUTOMATION_PRODUCT, "turn_off_flow", "chief", WS_A],
+    [AUTOMATION_PRODUCT, "test_flow", "chief", WS_A],
+    [AUTOMATION_PRODUCT, "delete_flow", "chief", WS_A],
   ]);
   // Still off, still there.
   assert.equal(ap.flows.get(f.id)!.status, "DISABLED");
@@ -317,9 +326,9 @@ test("on autopilot the change runs at once; an approved change runs after it is 
   assert.equal(ap.flows.get(f.id)!.status, "ENABLED");
   const ok = await runAutomationApproval({ workspace_id: WS_A, agent: "web", product: AUTOMATION_PRODUCT, tool: "turn_off_flow", input: { flow_id: f.id } }, deps);
   assert.deepEqual(ok, { ok: true, text: '"New lead to CRM" is off.' });
-  // Only Archon's own approvals, only the changes that need one, only a real flow id.
+  // An approval saved under any old teammate's key runs. Only automations' own approvals, only the changes that need one, only a real flow id.
   const not = { ok: false, text: "This change isn't allowed." };
-  assert.deepEqual(await runAutomationApproval({ workspace_id: WS_A, agent: "seo", product: AUTOMATION_PRODUCT, tool: "turn_on_flow", input: { flow_id: f.id } }, deps), not);
+  await inOrder(ORDER, async (agent) => assert.equal((await runAutomationApproval({ workspace_id: WS_A, agent, product: AUTOMATION_PRODUCT, tool: "turn_off_flow", input: { flow_id: f.id } }, deps)).ok, true, agent));
   assert.deepEqual(await runAutomationApproval({ workspace_id: WS_A, agent: "web", product: "arrowsterr", tool: "turn_on_flow", input: { flow_id: f.id } }, deps), not);
   assert.deepEqual(await runAutomationApproval({ workspace_id: WS_A, agent: "web", product: AUTOMATION_PRODUCT, tool: "list_flows", input: {} }, deps), not);
   assert.equal((await runAutomationApproval({ workspace_id: WS_A, agent: "web", product: AUTOMATION_PRODUCT, tool: "delete_flow", input: { flow_id: "../x" } }, deps)).ok, false);
@@ -378,6 +387,42 @@ test("checkSpec: a title, a trigger and 1 to 10 steps; apps that reach any addre
   assert.deepEqual(missingFields({ to: { required: true }, cc: { required: false }, note: { required: true, type: "MARKDOWN" }, auth: { required: true } }, {}), ["to"]);
 });
 
+const PLAN = { title: "New lead to my notes", trigger: { app: "webhook", trigger: "catch_webhook", input: {} }, steps: [{ app: "notes", action: "add_note", input: { text: "{{trigger['output'].body.email}}" }, label: "Write it down" }] };
+
+test("build_flow saves a draft that is off, with no approval, and its card opens that automation's screen", async () => {
+  const ap = fakeAp();
+  const { deps, approvals, run } = toolsFor(ap);
+  const out = await run(WS_A, "build_flow", PLAN);
+  assert.equal(out.isError, undefined, out.content);
+  const [f] = [...ap.flows.values()];
+  assert.deepEqual([ap.flows.size, f.status, f.published, f.projectId], [1, "DISABLED", false, (await deps.session(WS_A, false))!.projectId]);
+  assert.partialDeepStrictEqual(out.cards, [{ kind: "automation", ref: "flow", item: f.id, title: "New lead to my notes" }]);
+  has(out.content, "It is off.");
+  assert.equal(approvals.length, 0);
+  assert.ok(!ap.seen.some((x) => ["LOCK_AND_PUBLISH", "CHANGE_STATUS"].includes((x.json as { type?: string } | undefined)?.type ?? "")), "building never turns anything on");
+  // A change to a draft keeps the same automation and opens the same screen.
+  const again = await run(WS_A, "build_flow", { ...PLAN, title: "Lead to notes", flow_id: f.id });
+  assert.partialDeepStrictEqual(again.cards, [{ kind: "automation", ref: "flow", item: f.id, title: "Lead to notes" }]);
+  assert.equal(ap.flows.size, 1);
+});
+
+test("build_flow: a field left out or an unknown app saves nothing and shows no card; one that is on waits for the owner", async () => {
+  const ap = fakeAp();
+  const { approvals, run } = toolsFor(ap);
+  const missing = await run(WS_A, "build_flow", { ...PLAN, steps: [{ app: "notes", action: "add_note", input: {} }] });
+  assert.deepEqual([missing.isError, missing.cards], [true, undefined]);
+  has(missing.content, "fill in text");
+  const unknown = await run(WS_A, "build_flow", { ...PLAN, steps: [{ app: "nothing-here", action: "x", input: {} }] });
+  assert.deepEqual([unknown.isError, unknown.cards], [true, undefined]);
+  assert.equal(ap.flows.size, 0);
+  await run(WS_A, "build_flow", PLAN);
+  const [f] = [...ap.flows.values()];
+  Object.assign(f, { status: "ENABLED", published: true });
+  const live = await run(WS_A, "build_flow", { ...PLAN, title: "Changed", flow_id: f.id });
+  assert.equal(live.approval?.title, 'Change the live automation "New lead to my notes"');
+  assert.deepEqual([approvals.length, live.cards, f.name], [1, undefined, "New lead to my notes"]);
+});
+
 // ─────────────── logins ───────────────
 
 test("the login form: a key field, a username and password, OAuth only with our client id, and the value Activepieces wants", () => {
@@ -413,8 +458,8 @@ test("settings: automations are off without a plain ACTIVEPIECES_URL; the admin 
   assert.deepEqual(apSettings({ ACTIVEPIECES_URL: "http://activepieces:80", ACTIVEPIECES_ADMIN_EMAIL: "a@b.c", ACTIVEPIECES_ADMIN_PASSWORD: "long-enough" }), { url: "http://activepieces:80", admin: { email: "a@b.c", password: "long-enough" } });
 });
 
-test("Archon's prompt keeps the approval rules, in plain words", () => {
-  assert.equal(AGENTS.web.rules, AUTOMATION_RULES);
+test("Telos's prompt keeps the approval rules, in plain words", () => {
+  AUTOMATION_RULES.forEach((r) => assert.ok(JOBS.web.rules.includes(r), r));
   AUTOMATION_RULES.forEach((r) => assert.ok(!r.includes("\u2013") && !r.includes("\u2014"), r));
   has(AUTOMATION_RULES.join(" "), "Never turn on, change a live automation, turn off or delete one without the owner's OK");
   resetAppCacheForTests();

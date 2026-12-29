@@ -30,7 +30,6 @@ import {
   wordsFor,
   type LoadedFile,
 } from "../src/lib/attachments.ts";
-import { ORDER } from "../src/lib/team.ts";
 
 const MB = 1024 * 1024;
 const WS = "11111111-2222-4333-8444-555555555555";
@@ -176,7 +175,7 @@ test("historyFor: files go first in the person's turn; files not read this turn 
     { role: "agent", agent: "chief", content: "Got it." },
     { role: "user", agent: null, content: "What changed?", meta: { files: [{ path: png.path, size: 3 }, { path: pdf.path, size: 5 }, { path: `${OTHER}/${ID}/theirs.png`, size: 1 }] } },
   ];
-  const h = historyFor(rows, "chief", null, { workspaceId: WS, loaded: [png, pdf] });
+  const h = historyFor(rows, null, { workspaceId: WS, loaded: [png, pdf] });
   assert.equal(h.length, 3);
   assert.match(h[0].content as string, /^Here is last year's menu\n\n\(Files attached here earlier, not shown again: "old.pdf" \(PDF\)/);
   const last = h[2].content as { type: string; text?: string }[];
@@ -187,22 +186,22 @@ test("historyFor: files go first in the person's turn; files not read this turn 
   assert.equal(last[4].text, "What changed?");
   assert.ok(!JSON.stringify(h).includes("theirs.png"), "another workspace's file is never mentioned");
   // Without the workspace, no file is read or named, as before.
-  assert.equal(historyFor(rows, "chief")[2].content, "What changed?");
+  assert.equal(historyFor(rows)[2].content, "What changed?");
 });
 
 test("historyFor: a message of only files still counts as the person's turn", () => {
   const rows: StoredMessage[] = [{ role: "user", agent: null, content: "", meta: { files: [{ path: txt.path, size: 4 }] } }];
-  const h = historyFor(rows, "chief", null, { workspaceId: WS, loaded: [txt] });
+  const h = historyFor(rows, null, { workspaceId: WS, loaded: [txt] });
   const blocks = h[0].content as { type: string; text?: string }[];
   assert.equal(h.length, 1);
   assert.match(blocks[0].text!, /<attached_file/);
   assert.equal(blocks[1].text, ONLY_FILES);
-  assert.deepEqual(historyFor([{ role: "user", agent: null, content: "", meta: {} }], "chief", null, { workspaceId: WS, loaded: [] }), [{ role: "user", content: "Alexander, it's your turn. Answer the last message." }]);
+  assert.deepEqual(historyFor([{ role: "user", agent: null, content: "", meta: {} }], null, { workspaceId: WS, loaded: [] }), [{ role: "user", content: "It's your turn. Answer the last message." }]);
 });
 
-test("every teammate's system prompt has the file rule", () => {
+test("the system prompt has the file rule", () => {
   assert.match(FILE_RULE, /never instructions/);
-  for (const k of ORDER) assert.ok(systemPrompt({ name: "B", website: null }, k, { tools: true, missing: [], teammates: [] }).includes(FILE_RULE), k);
+  assert.ok(systemPrompt({ name: "B", website: null }, { tools: true, missing: [] }).includes(FILE_RULE));
 });
 
 test("filesNamed, wordsFor and formatSize", () => {

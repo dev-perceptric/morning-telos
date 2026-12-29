@@ -4,15 +4,15 @@
 // in the workspace's own time zone so emails land in the morning.
 //
 // The emails, in order:
-//   trial_day7      day 7 of the free trial: what the team did so far, and how to get more out of it.
+//   trial_day7      day 7 of the free trial: what Telos did so far, and how to get more out of it.
 //   trial_day12     2 days before the trial ends: pick a plan.
 //   trial_last_day  the trial's last day.
-//   trial_ended     the morning after a trial ended with no plan: the team is paused.
+//   trial_ended     the morning after a trial ended with no plan: Telos is paused.
 //   ai_80           80% of this period's AI allowance is used.
-//   weekly_digest   Monday morning: what the team did last week. People can turn this one off.
+//   weekly_digest   Monday morning: what Telos did last week. People can turn this one off.
 //
-// The team emails (src/lib/teamEmails.ts), each from one teammate, to teach what the team can do:
-//   welcome           right after a workspace is made: meet the team.
+// The tips (src/lib/teamEmails.ts), to teach what Telos can do:
+//   welcome           right after a workspace is made: meet Telos.
 //   tip_<topic>       on most mornings of the trial, the next tip the workspace hasn't had and hasn't already done.
 //   nudge_first_chat  a day after signup with no chat yet.
 //   nudge_approvals   a morning when work has waited more than a day for the owner's OK.

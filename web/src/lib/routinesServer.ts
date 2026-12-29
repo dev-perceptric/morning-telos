@@ -14,7 +14,7 @@ import type { Handler } from "./jobs.ts";
 import { aiBlock, spendWindowStart } from "./meter.ts";
 import { ROUTINE_MODEL } from "./models.ts";
 import { routineThreadTitle, SKIP_NOTES, type Routine } from "./routines.ts";
-import { isAgentKey, AGENTS } from "./team.ts";
+import { isAgentKey, LEAD } from "./team.ts";
 import { isUuid, loadWorkspace, teamStore } from "./teamStore.ts";
 import { teamTools } from "./teamTools.ts";
 
@@ -77,14 +77,10 @@ export function routineJobHandlers(db: SupabaseClient, deps: RoutineDeps): Recor
       if (!r || !r.enabled) return { status: "done" };
       const workspace = await loadWorkspace(db, ws);
       if (!workspace) return { status: "done" };
-      if (AGENTS[r.agent].soon) {
-        await note(db, r, SKIP_NOTES.soon(r.agent));
-        return { status: "done" };
-      }
       const store = teamStore(db, ws);
       const prefs = await store.prefs();
-      if (prefs[r.agent]?.enabled === false) {
-        await note(db, r, SKIP_NOTES.paused(r.agent));
+      if (prefs[LEAD]?.enabled === false) {
+        await note(db, r, SKIP_NOTES.paused);
         return { status: "done" };
       }
       const client = deps.client();
@@ -102,7 +98,7 @@ export function routineJobHandlers(db: SupabaseClient, deps: RoutineDeps): Recor
       const threadId = await startRoutineThread(db, r, { userId: r.created_by });
       await runTurn(
         // Routines always run on the routine model, whatever the agent's setting.
-        { workspace, threadId, text: r.instruction, forced: r.agent, model: ROUTINE_MODEL },
+        { workspace, threadId, text: r.instruction, model: ROUTINE_MODEL },
         {
           client,
           store,

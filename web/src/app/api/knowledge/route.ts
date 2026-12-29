@@ -34,7 +34,7 @@ async function save(request: Request) {
   }
   const body = capText(cleanText(b.body), 50_000);
   if (!body) return fail("There is no text to save.");
-  const doc = cleanDoc({ title: capText(cleanText(b.title).replace(/\s+/g, " "), 200) || (sourceUrl ? new URL(sourceUrl).hostname : ""), body, agent: b.agent });
+  const doc = cleanDoc({ title: capText(cleanText(b.title).replace(/\s+/g, " "), 200) || (sourceUrl ? new URL(sourceUrl).hostname : ""), body });
   if (!doc.ok) return fail(doc.error);
 
   try {

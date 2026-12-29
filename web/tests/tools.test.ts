@@ -13,8 +13,7 @@ import type { Product } from "../src/lib/partner.ts";
 import { MCP_DEFAULTS, mcpUrls, missingReason, productsFor, productToolSource, productWrite, runApproval, toolName, type ActivityRow, type ProductToolDeps, type ServiceRow } from "../src/lib/productTools.ts";
 import { openWith, sealWith, type Keyring } from "../src/lib/sealing.ts";
 import { clipResult, composeTools, MAX_TOOL_RESULT, staticSource } from "../src/lib/toolRegistry.ts";
-import { AGENTS, type AgentKey } from "../src/lib/team.ts";
-import { withSoon } from "./soon.ts";
+import { ORDER, type AgentKey } from "../src/lib/team.ts";
 import { ARROWSTERR_TOOLS, CAPYBAROAR_TOOLS, fakeMcp } from "./fakeMcp.ts";
 
 const NOW = Date.parse("2026-11-18T12:00:00Z");
@@ -85,30 +84,25 @@ test("composeTools: sources run together, a failing source is left out, the firs
   assert.deepEqual(clipResult({ content: "abc", isError: true }, 10), { content: "abc", isError: true });
 });
 
-// ─────────────── which agent gets what ───────────────
+// ─────────────── what Telos gets ───────────────
 
-test("productsFor: social on Capybaroar, seo on Arrowsterr, Alexander on both; Cyrus, Cleo, Midas and Irene work through the customer's own apps instead", async () => {
-  assert.deepEqual(productsFor("social"), ["capybaroar"]);
-  assert.deepEqual(productsFor("seo"), ["arrowsterr"]);
-  // Archon works through the automation tools (src/lib/automations/tools.ts), not one of our products.
-  assert.deepEqual(productsFor("web"), []);
-  assert.deepEqual(productsFor("chief"), ["arrowsterr", "capybaroar"]);
-  for (const k of ["sales", "support", "forms", "email"] as AgentKey[]) assert.deepEqual(productsFor(k), [], k);
-  await withSoon("social", () => assert.deepEqual(productsFor("social"), [], "coming soon teammates get none"));
+test("productsFor: Telos works through both products, whatever old key a row carries", () => {
+  for (const k of ORDER) assert.deepEqual(productsFor(k), ["arrowsterr", "capybaroar"], k);
 });
 
-test("each agent gets its own apps' tools, namespaced; Alexander gets reads only; hidden tools never show", async () => {
+test("Telos gets both products' tools, namespaced, with the changes marked; hidden tools never show", async () => {
   const s = setup();
-  assert.deepEqual(names((await s.source(ctx("social"))).tools), ["capybaroar__create_posts", "capybaroar__generate_media", "capybaroar__list_channels"]);
-  assert.deepEqual(names((await s.source(ctx("seo"))).tools), ["arrowsterr__add_to_content_plan", "arrowsterr__get_ai_visibility", "arrowsterr__list_brands", "arrowsterr__remove_from_content_plan"]);
-  const chief = await s.source(ctx("chief"));
-  assert.deepEqual(names(chief.tools), ["arrowsterr__get_ai_visibility", "arrowsterr__list_brands", "capybaroar__list_channels"]);
-  assert.ok(chief.tools.every((t) => !t.write));
-  assert.deepEqual((await s.source(ctx("sales"))).tools, []);
+  const { tools, missing } = await s.source(ctx("chief"));
+  assert.deepEqual(names(tools), ALL_PRODUCT_TOOLS);
+  assert.deepEqual(names(tools.filter((t) => !t.write)), ["arrowsterr__get_ai_visibility", "arrowsterr__list_brands", "capybaroar__list_channels"]);
+  assert.deepEqual(missing, []);
   // Each product was reached with its own brand key only.
   assert.deepEqual([...new Set(s.srv.calls.filter((c) => c.url.startsWith(URLS.capybaroar)).map((c) => c.key))], [CB_KEY]);
   assert.deepEqual([...new Set(s.srv.calls.filter((c) => c.url.startsWith(URLS.arrowsterr)).map((c) => c.key))], [AW_KEY]);
 });
+
+/** Every product tool Telos gets: hidden ones (HIDDEN in productTools.ts) never show. */
+const ALL_PRODUCT_TOOLS = ["arrowsterr__add_to_content_plan", "arrowsterr__get_ai_visibility", "arrowsterr__list_brands", "arrowsterr__remove_from_content_plan", "capybaroar__create_posts", "capybaroar__generate_media", "capybaroar__list_channels"];
 
 test("a tool definition: label, description that says it changes something, the schema without $schema", async () => {
   const s = setup();
@@ -133,7 +127,7 @@ test("services that aren't ready are in missing, in plain English, and nothing i
   assert.equal(missingReason("capybaroar", "removed"), "Social media (turned off for this business)");
   assert.equal(missingReason("arrowsterr", "pending"), "SEO and AI visibility (still being set up for this business)");
   // Ready with no key yet counts as still being set up.
-  assert.deepEqual((await setup({ services: { capybaroar: { sealed_key: null } } }).source(ctx("social"))).missing, ["Social media (still being set up for this business)"]);
+  assert.deepEqual((await setup({ services: { capybaroar: { sealed_key: null } } }).source(ctx("chief"))).missing, ["Social media (still being set up for this business)"]);
 });
 
 test("a key that won't open or a server that won't list is 'temporarily unavailable', and staff get the details without the key", async () => {
@@ -145,7 +139,7 @@ test("a key that won't open or a server that won't list is 'temporarily unavaila
   moved.rows[1].sealed_key = sealWith(ring, CB_KEY, `99999999-2222-4333-8444-555555555555:capybaroar`);
   assert.deepEqual((await moved.source(ctx("social"))).missing, ["Social media (temporarily unavailable)"]);
   const down = setup({ listFails: true });
-  assert.deepEqual((await down.source(ctx("social"))).missing, ["Social media (temporarily unavailable)"]);
+  assert.deepEqual((await down.source(ctx("chief"))).missing, ["SEO and AI visibility (temporarily unavailable)", "Social media (temporarily unavailable)"]);
   assert.match(down.logs.join("\n"), /tools for workspace .* couldn't be listed: The server answered 503/);
   for (const l of [...s.logs, ...down.logs]) assert.ok(!l.includes(CB_KEY) && !l.includes(AW_KEY));
 });
@@ -241,12 +235,12 @@ test("a turn with product tools: namespaced tools reach Claude, a change becomes
 
   assert.deepEqual(
     (requests[0].tools as { name: string }[]).map((t) => t.name),
-    ["capybaroar__create_posts", "capybaroar__generate_media", "capybaroar__list_channels", "search_knowledge", "handoff"],
+    [...ALL_PRODUCT_TOOLS, "search_knowledge"],
   );
   assert.match((requests[0].system as { text: string }[])[0].text, /saved for the owner's approval instead of running/);
   const results = requests[1].messages.at(-1)!.content as Anthropic.Beta.BetaToolResultBlockParam[];
   assert.deepEqual(results.map((r) => r.content), ["list_channels ran with {}", "Saved for the owner's approval as #1. It has not run yet. Do not call it again.", "1. Prices\nSourdough $8"]);
-  assert.deepEqual(events.filter((e) => e.type === "approval"), [{ type: "approval", agent: "social", id: 1, title: "Create posts (Social media)" }]);
+  assert.deepEqual(events.filter((e) => e.type === "approval"), [{ type: "approval", agent: "chief", id: 1, title: "Create posts (Social media)" }]);
   assert.deepEqual(mem.messages.at(-1)!.meta.approvals, [{ id: 1, title: "Create posts (Social media)" }]);
   assert.equal(s.srv.calls.filter((c) => c.method === "tools/call").map((c) => c.params.name).join(), "list_channels");
 
@@ -268,9 +262,7 @@ test("runApproval runs the (edited) details with the workspace's brand key", asy
 
 test("runApproval checks again that it is still allowed", async () => {
   const s = setup();
-  assert.deepEqual(await runApproval(approved({ agent: "chief" }), s.deps), { ok: false, text: "This teammate can't make this change any more." });
-  assert.deepEqual(await runApproval(approved({ agent: "seo" }), s.deps), { ok: false, text: "This teammate can't make this change any more." });
-  assert.deepEqual(await runApproval(approved({ agent: "sales" }), s.deps), { ok: false, text: "This teammate can't make this change any more." });
+  assert.deepEqual(await runApproval(approved({ agent: "zeus" as AgentKey }), s.deps), { ok: false, text: "Telos can't make this change any more." });
   assert.deepEqual(await runApproval(approved({ product: "zapier" }), s.deps), { ok: false, text: "This kind of change isn't supported." });
   assert.deepEqual(await runApproval(approved({ tool: "create_webhook" }), s.deps), { ok: false, text: "This change isn't allowed." });
   assert.deepEqual(await runApproval(approved({ tool: "delete_everything" }), s.deps), { ok: false, text: "This action isn't available any more." });
@@ -279,6 +271,14 @@ test("runApproval checks again that it is still allowed", async () => {
   const none = setup({ services: { capybaroar: null } });
   assert.deepEqual(await runApproval(approved(), none.deps), { ok: false, text: "This service isn't set up for your business yet." });
   assert.equal(s.srv.calls.filter((c) => c.method === "tools/call").length, 0, "nothing ran");
+});
+
+test("runApproval: a change saved under any old teammate's key still runs once the owner approves it", async () => {
+  for (const agent of ORDER) {
+    const s = setup();
+    assert.equal((await runApproval(approved({ agent }), s.deps)).ok, true, agent);
+    assert.deepEqual(s.srv.calls.filter((c) => c.method === "tools/call").map((c) => c.key), [CB_KEY], agent);
+  }
 });
 
 test("runApproval: a product error is a failed result; a call that can't be made is a plain message", async () => {
@@ -310,7 +310,7 @@ test("productWrite runs a person's calendar change with the brand key, and only 
 
 // ─────────────── search_knowledge and settings ───────────────
 
-test("search_knowledge searches the agent's own workspace and says when nothing matches", async () => {
+test("search_knowledge searches the chat's own workspace and says when nothing matches", async () => {
   const asked: [string, string, number][] = [];
   const t = knowledgeTool(async (ws, q, n) => (asked.push([ws, q, n]), q === "cake" ? [{ title: "Cakes", snippet: "Wedding cakes from $200" }] : []));
   assert.deepEqual(await t.run({ query: " cake ", limit: 50 }, ctx("seo")), { content: "1. Cakes\nWedding cakes from $200" });
@@ -323,8 +323,6 @@ test("search_knowledge searches the agent's own workspace and says when nothing 
   assert.equal(t.write, undefined);
   const src = knowledgeToolSource(async () => []);
   assert.equal((await src(ctx("chief"))).tools.length, 1);
-  for (const k of ["sales", "support", "forms", "email"] as AgentKey[]) assert.equal((await src(ctx(k))).tools.length, 1, `${AGENTS[k].god} searches Knowledge`);
-  await withSoon("sales", async () => assert.equal((await src(ctx("sales"))).tools.length, 0, "coming soon teammates get none"));
 });
 
 test("mcpUrls: the live servers by default, the settings when given", () => {

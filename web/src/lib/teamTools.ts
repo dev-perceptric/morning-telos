@@ -1,4 +1,4 @@
-// The AI team's tools on the server: every tool source, put together (toolRegistry.ts), and the database side of
+// Telos's tools on the server: every tool source, put together (toolRegistry.ts), and the database side of
 // approvals (supabase/013_approvals.sql). Approvals run through runTeamApproval: Arrowsterr and Capybaroar changes
 // through productTools.ts, changes in the customer's own apps through src/lib/composio/appAction.ts. Used by POST /api/chat and POST /api/approvals/:id, and by anything else
 // that runs a turn (routines).
@@ -37,6 +37,7 @@ import { MEETING_COLUMNS, type Meeting } from "./meetingNotes.ts";
 import { meetingToolSource, type MeetingToolDeps } from "./meetingTools.ts";
 import { ITEM_COLUMNS, SPACE_COLUMNS, type Space, type SpaceItem } from "./spaces.ts";
 import { spaceToolSource, type SpaceToolDeps } from "./spaceTools.ts";
+import { scheduleToolSource, type Schedule, type ScheduleDeps } from "./scheduleTools.ts";
 import { automationToolSource, isAutomationApproval, runAutomationApproval, type AutomationToolDeps } from "./automations/tools.ts";
 import { appLink, automationsBase, sessionOf } from "./automations/server.ts";
 
@@ -134,7 +135,7 @@ export function cardDeps(db: SupabaseClient, log?: (message: string) => void): C
 const TEST_POLL_MS = 1500;
 const TEST_STEP_MAX_MS = 45_000;
 
-/** What Archon's automation tools need on the server: the workspace's own Activepieces login, approvals. */
+/** What Telos's automation tools need on the server: the workspace's own Activepieces login, approvals. */
 export function automationDeps(db: SupabaseClient, log?: (message: string) => void): AutomationToolDeps {
   const store = approvalStore(db);
   const base = automationsBase();
@@ -184,7 +185,7 @@ export function decideDeps(db: SupabaseClient, ws: string, log: (message: string
   };
 }
 
-/** The leads table for Midas's tools (028_leads.sql), as the server. Every call is for one workspace. */
+/** The leads table for Telos's tools (028_leads.sql), as the server. Every call is for one workspace. */
 /** "2026-12-17" out of an ISO time. */
 const ISO_DAY = 10;
 /** MoltSets with the server's one shared key (MOLTSETS_API_KEY), and each plan's daily cap on searches. */
@@ -271,7 +272,28 @@ export function leadDeps(db: SupabaseClient): LeadToolDeps {
   };
 }
 
-/** Cyrus's campaigns and lists (029_campaigns.sql), as the server. Every call is for one workspace. */
+const SCHEDULE_COLUMNS = "id, title, instruction, days, at_time, enabled, last_run_at, last_note";
+/** Telos's schedules (014_routines_skills_memory.sql), as the server. Every call is for one workspace. */
+export function scheduleDeps(db: SupabaseClient): ScheduleDeps {
+  return {
+    async list(ws) {
+      const { data, error } = await db.from("routines").select(SCHEDULE_COLUMNS).eq("workspace_id", ws).order("created_at");
+      if (error) throw new Error(error.message);
+      return (data ?? []) as Schedule[];
+    },
+    async insert(ws, r) {
+      const { data, error } = await db.from("routines").insert({ ...r, workspace_id: ws }).select("id").single();
+      if (error) throw new Error(error.message);
+      return data as { id: string };
+    },
+    async update(ws, id, r) {
+      const { error } = await db.from("routines").update(r).eq("workspace_id", ws).eq("id", id);
+      if (error) throw new Error(error.message);
+    },
+  };
+}
+
+/** Telos's campaigns and lists (029_campaigns.sql), as the server. Every call is for one workspace. */
 export function campaignDeps(db: SupabaseClient): CampaignToolDeps {
   return {
     inbox: (ws) => inboxOf(db, ws),
@@ -316,7 +338,7 @@ export function integrationDeps(db: SupabaseClient): IntegrationToolDeps {
 /** Every tool source, in order. The first source's tool wins when two share a name. */
 export function toolSources(db: SupabaseClient, log?: (message: string) => void): ToolSource[] {
   return [
-    // Archon's automations on our own Activepieces, in the workspace's own project, with approvals.
+    // Telos's automations on our own Activepieces, in the workspace's own project, with approvals.
     automationToolSource(automationDeps(db, log)),
     // Arrowsterr and Capybaroar through the workspace's brand keys, with approvals.
     productToolSource(productDeps(db, log)),
@@ -326,17 +348,19 @@ export function toolSources(db: SupabaseClient, log?: (message: string) => void)
     knowledgeToolSource((ws, q, n) => searchKnowledge(ws, q, n, db)),
     // Which apps are connected and what each teammate can read in them (list_integrations), for every working agent.
     integrationToolSource(integrationDeps(db)),
+    // Jobs Telos does on set days and times (save_schedule, list_schedules).
+    scheduleToolSource(scheduleDeps(db)),
     // Answer cards and goals for every working agent (show_card, set_goal, set_plan, update_step, log_progress).
     cardToolSource(cardDeps(db, log)),
-    // Midas's leads list (save_lead, find_leads).
+    // Telos's leads list (save_lead, find_leads).
     leadToolSource(leadDeps(db)),
-    // Meeting notes for Alexander, Cleo and Midas (find_meetings).
+    // Meeting notes for Telos (find_meetings).
     meetingToolSource(meetingDeps(db)),
-    // Clients' shared pages for Alexander, Midas, Irene and Cleo (find_spaces).
+    // Clients' shared pages for Telos (find_spaces).
     spaceToolSource(spaceDeps(db)),
-    // Midas finds new leads on MoltSets (find_people, find_companies), capped per plan a day.
+    // Telos finds new leads on MoltSets (find_people, find_companies), capped per plan a day.
     prospectToolSource(prospectDeps(db, log)),
-    // Cyrus's campaign drafts and lists (save_campaign, mailing_lists).
+    // Telos's campaign drafts and lists (save_campaign, mailing_lists).
     campaignToolSource(campaignDeps(db)),
   ];
 }

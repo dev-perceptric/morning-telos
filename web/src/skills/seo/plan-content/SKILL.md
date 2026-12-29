@@ -5,7 +5,7 @@ tools: get_content_plan, get_topic_bank, keyword_research, get_competitors, add_
 ---
 # Plan content
 
-A content plan the team can write from: what to write next, for which search, and by when.
+A content plan to write from: what to write next, for which search, and by when.
 
 ## When to use
 - The owner wants a plan for blog posts or pages.

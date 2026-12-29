@@ -8,5 +8,5 @@
     "read": ["list_brands", "list_channels", "list_channel_groups", "list_campaigns", "list_posts", "get_post", "list_media", "get_generation", "get_credits", "next_queue_slot", "get_analytics", "list_webhooks"],
     "write": ["create_posts", "update_post", "delete_post", "upload_media", "generate_media", "create_webhook", "set_webhook", "test_webhook", "delete_webhook"]
   },
-  "morningtelos": ["search_knowledge", "handoff", "use_skill", "remember"]
+  "morningtelos": ["search_knowledge", "use_skill", "remember"]
 }

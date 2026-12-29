@@ -18,18 +18,20 @@ register("./tsResolve.mjs", import.meta.url);
 process.env.SEALING_KEYS = `t1:${randomBytes(32).toString("base64")}`;
 process.env.COMPOSIO_API_KEY = KEY;
 process.env.COMPOSIO_BASE_URL = BASE;
-process.env.STAFF_EMAILS = "ed@telos.test, view@telos.test, admin@telos.test";
 delete process.env.ANTHROPIC_API_KEY;
 
 let composio = fakeComposio();
 /** What each inbox action answers. */
+/** Actions whose answer never comes back. */
+const dropped = new Set<string>();
 let answers: Record<string, (args: Record<string, unknown>) => unknown> = {};
-const ran: { slug: string; account: string; user: string }[] = [];
+const ran: { slug: string; account: string; user: string; args: Record<string, unknown> }[] = [];
 globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
   const slug = /\/tools\/execute\/(\w+)$/.exec(String(input))?.[1];
   if (!slug || slug === "proxy") return composio.fetch(input, init);
   const b = JSON.parse(String(init?.body)) as { connected_account_id: string; user_id: string; arguments: Record<string, unknown> };
-  ran.push({ slug, account: b.connected_account_id, user: b.user_id });
+  ran.push({ slug, account: b.connected_account_id, user: b.user_id, args: b.arguments });
+  if (dropped.has(slug)) throw new TypeError("fetch failed");
   const out = answers[slug]?.(b.arguments) ?? { id: "L1" };
   return Response.json(out instanceof Error ? { successful: false, error: out.message } : { successful: true, data: out });
 }) as typeof fetch;
@@ -38,6 +40,8 @@ const route = await import("../../src/app/api/mailbox/[action]/route.ts");
 const back = await import("../../src/app/api/apps/composio/route.ts");
 const { mailJobHandlers, mailDeps, draftNow } = await import("../../src/lib/mailServer.ts");
 const { forgetConfigs, signState } = await import("../../src/lib/composio/connect.ts");
+const sendRoute = await import("../../src/app/api/mailbox/send/route.ts");
+const { REPLIES_PER_HOUR, SEND_ACTION } = await import("../../src/app/api/mailbox/send/sendReply.ts");
 const { envKeyring } = await import("../../src/lib/sealing.ts");
 const { MAIL_MESSAGES } = await import("../../src/lib/mail.ts");
 
@@ -53,6 +57,7 @@ beforeEach(() => {
   composio = fakeComposio();
   forgetConfigs();
   answers = {};
+  dropped.clear();
   ran.length = 0;
   db = fakeDb({ mailboxes: ["workspace_id", "user_id"] }, { autoId: ["mailboxes", "mail_threads"] });
   db.tables.workspaces = [{ id: WS, name: "Ana's Bakery", plan: "internal", status: "active", trial_ends_at: null, period_start: null }];
@@ -78,7 +83,7 @@ const comeBack = async (state: string, account: string) => {
   return { path: u.pathname, ...Object.fromEntries(u.searchParams) } as Record<string, string>;
 };
 const own = (user = ED) => signState(envKeyring(), { ws: WS, user, toolkit: "gmail", own: true });
-const box = (o: Record<string, unknown> = {}) => ({ id: "b1", workspace_id: WS, user_id: ED, toolkit: "gmail", composio_account: "ca_mine", address: "ana@bakery.test", status: "active", organize: true, drafts: true, voice: "Short.", voice_at: new Date().toISOString(), labels: {}, synced_to: null, failures: 0, ...o });
+const box = (o: Record<string, unknown> = {}) => ({ id: "b1", workspace_id: WS, user_id: ED, toolkit: "gmail", composio_account: "ca_mine", address: "ana@bakery.test", status: "active", organize: true, drafts: true, voice: "Short.", voice_at: new Date().toISOString(), labels: {}, synced_to: null, failures: 0, synced_at: null, next_sync_at: new Date().toISOString(), updated_at: new Date(Date.now() - 60_000).toISOString(), last_error: null, ...o });
 const now = () => new Date(Date.now() - 60_000).toISOString();
 const question = () => ({ messages: [{ messageId: "m1", threadId: "t1", sender: "Bo <bo@acme.com>", to: "ana@bakery.test", subject: "Cake", messageText: "How much?", messageTimestamp: now(), labelIds: ["INBOX"] }] });
 const claude = async (r: { system: string; model: string }) => ({
@@ -101,10 +106,9 @@ test("connect: an editor signs in as their own Composio user; a viewer can't", a
   assert.equal((await post("send", ED, {})).status, 404);
 });
 
-test("only staff for now: a customer gets a 404 and never reaches Composio", async () => {
+test("the inbox is open to customers, with no staff list set", async () => {
   auth.emails.set(ED, "customer@bakery.test");
-  for (const [action, body] of [["connect", { toolkit: "gmail" }], ["draft", { threadId: "th1" }]] as const) assert.equal((await post(action, ED, body)).status, 404, action);
-  assert.equal(composio.calls.length, 0);
+  assert.equal((await post("connect", ED, { toolkit: "outlook" })).status, 200);
 });
 
 test("the way back saves the person's own inbox and leaves the workspace's app alone; the workspace's note does the opposite", async () => {
@@ -190,4 +194,113 @@ test("mailbox_drop removes the sign-in at Composio, and tries again when that fa
   assert.deepEqual(await drop(id), { status: "done" });
   assert.deepEqual(composio.deleted, [id]);
   assert.equal((await drop("ca_gone_already")).status, "retry");
+});
+
+const mine = () => {
+  db.tables.mailboxes.push(box());
+  db.tables.mail_threads.push({ id: "th1", mailbox_id: "b1", workspace_id: WS, user_id: ED, external_id: "t1", draft: "Hi", draft_state: "ready" });
+  const read = question();
+  answers = { GMAIL_FETCH_MESSAGE_BY_THREAD_ID: () => read, GMAIL_FETCH_EMAILS: () => ({ messages: [] }) };
+};
+const send = (user: string, body: Record<string, unknown> = {}) =>
+  sendRoute.POST(new Request("https://app.test/api/mailbox/send", { method: "POST", headers: { Authorization: `Bearer ${user}` }, body: JSON.stringify({ workspaceId: WS, threadId: "th1", text: "It's $60.", last: "m1", ...body }) }));
+const sent = () => ran.filter((r) => r.slug === SEND_ACTION.gmail);
+const says = async (res: Response) => [res.status, ((await res.json()) as { error?: string }).error];
+
+test("check: reads the person's own inbox once, and a second press right after waits", async () => {
+  mine();
+  assert.deepEqual(await (await post("check", ED, {})).json(), { ok: true, checked: true });
+  assert.ok(ran.length === 1 && ran[0].account === "ca_mine" && ran[0].user === MINE);
+  assert.ok(db.tables.mailboxes[0].synced_at);
+  assert.deepEqual(await (await post("check", ED, {})).json(), { ok: true, checked: false });
+  assert.equal(ran.length, 1);
+  assert.equal((await post("check", ADMIN, {})).status, 404, "an admin has no inbox of their own here");
+  assert.equal((await post("check", VIEW, {})).status, 403);
+});
+
+test("check: two at once read the inbox once, and a signed-out inbox isn't read", async () => {
+  mine();
+  const both = await Promise.all([post("check", ED, {}), post("check", ED, {})]);
+  assert.deepEqual((await Promise.all(both.map(async (r) => ((await r.json()) as { checked: boolean }).checked))).sort(), [false, true]);
+  assert.equal(ran.length, 1);
+  db.tables.mailboxes = [box({ status: "reconnect" })];
+  assert.deepEqual(await says(await post("check", ED, {})), [400, MAIL_MESSAGES.reconnect]);
+});
+
+test("thread: its person reads the live text, nobody else does, and no text is saved", async () => {
+  mine();
+  const out = (await (await post("thread", ED, { threadId: "th1" })).json()) as { thread: { messages: { text: string }[]; last: string; reply: { email: string } } };
+  assert.deepEqual([out.thread.messages[0].text, out.thread.last, out.thread.reply.email], ["How much?", "m1", "bo@acme.com"]);
+  assert.doesNotMatch(JSON.stringify(db.tables), /How much\?/);
+  ran.length = 0;
+  assert.equal((await post("thread", ADMIN, { threadId: "th1" })).status, 404);
+  assert.equal((await post("thread", VIEW, { threadId: "th1" })).status, 403);
+  assert.equal(ran.length, 0);
+});
+
+test("thread: a lost sign-in asks to connect again", async () => {
+  mine();
+  answers = { GMAIL_FETCH_MESSAGE_BY_THREAD_ID: () => new Error("Token has been expired or revoked.") };
+  assert.deepEqual(await says(await post("thread", ED, { threadId: "th1" })), [400, MAIL_MESSAGES.reconnect]);
+  assert.equal(db.tables.mailboxes[0].status, "reconnect");
+});
+
+test("send: the reply goes to the person in the thread, whatever address the browser adds", async () => {
+  mine();
+  const res = await send(ED, { to: "eve@evil.test", recipient_email: "eve@evil.test" });
+  assert.deepEqual(await res.json(), { ok: true, to: "bo@acme.com", draftThere: false });
+  assert.deepEqual(sent().map((r) => [r.account, r.user, r.args]), [["ca_mine", MINE, { user_id: "me", thread_id: "t1", recipient_email: "bo@acme.com", message_body: "It's $60.", is_html: false, include_signature: false }]]);
+  assert.deepEqual([db.tables.mail_threads[0].draft, db.tables.mail_threads[0].draft_state], [null, "none"]);
+});
+
+test("send: Outlook answers the newest email from them", async () => {
+  mine();
+  db.tables.mailboxes = [box({ toolkit: "outlook" })];
+  answers = { OUTLOOK_LIST_MESSAGES: () => ({ value: [{ id: "o1", conversationId: "t1", from: { emailAddress: { name: "Bo", address: "bo@acme.com" } }, bodyPreview: "How much?", receivedDateTime: now() }] }) };
+  assert.equal((await send(ED, { last: "o1" })).status, 200);
+  assert.deepEqual(ran.at(-1)!.args, { user_id: "me", message_id: "o1", comment: "It's $60.", is_html: false });
+  assert.equal(ran.at(-1)!.slug, SEND_ACTION.outlook);
+});
+
+test("send: not for a viewer, another person's thread, an empty reply, a robot, or a thread with something newer", async () => {
+  mine();
+  assert.equal((await send(VIEW)).status, 403);
+  assert.equal((await send(ADMIN)).status, 404);
+  assert.deepEqual(await says(await send(ED, { text: "  " })), [400, MAIL_MESSAGES.empty]);
+  assert.deepEqual(await says(await send(ED, { text: "a".repeat(20_001) })), [400, MAIL_MESSAGES.tooLong]);
+  assert.deepEqual(await says(await send(ED, { last: "m0" })), [409, MAIL_MESSAGES.newer]);
+  answers = { GMAIL_FETCH_MESSAGE_BY_THREAD_ID: () => ({ messages: [{ ...question().messages[0], sender: "no-reply@x.com" }] }) };
+  assert.deepEqual(await says(await send(ED)), [400, MAIL_MESSAGES.noReply]);
+  assert.equal(sent().length, 0);
+});
+
+test("send: pressed twice, it goes out once", async () => {
+  mine();
+  const both = await Promise.all([send(ED), send(ED)]);
+  assert.deepEqual(both.map((r) => r.status).sort(), [200, 409]);
+  assert.equal(sent().length, 1);
+});
+
+test("send: an answer that never comes is tried once and says to look first; a refusal says it wasn't sent", async () => {
+  mine();
+  dropped.add(SEND_ACTION.gmail);
+  assert.deepEqual(await says(await send(ED)), [502, MAIL_MESSAGES.unsure]);
+  assert.equal(sent().length, 1, "never tried again on its own");
+  assert.equal(db.tables.mail_threads[0].draft, "Hi", "the words are kept");
+  dropped.clear();
+  answers[SEND_ACTION.gmail] = () => new Error("Invalid recipient");
+  assert.deepEqual(await says(await send(ED)), [502, MAIL_MESSAGES.notSent]);
+});
+
+test("send: a reply that went out never says it didn't, even when our own save fails", async () => {
+  mine();
+  db.failNext.set("mail_threads", "down");
+  assert.equal((await send(ED)).status, 200);
+});
+
+test("send: a limit on replies per hour", async () => {
+  mine();
+  let last = 200;
+  for (let i = 0; i <= REPLIES_PER_HOUR && last !== 429; i++) last = (await send(ED)).status;
+  assert.equal(last, 429);
 });

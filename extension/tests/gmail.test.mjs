@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { LIMITS } from "../src/config.js";
-import { hasReplyBox, insertReply, pickReplyAgent, readEmail, readPeople } from "../src/gmail.js";
+import { hasReplyBox, insertReply, readEmail, readPeople } from "../src/gmail.js";
 import { FakeEl, fakeDoc } from "./fakeDom.mjs";
 
 const BOX = ['div[aria-label="Message Body"][contenteditable="true"]'];
@@ -80,14 +80,6 @@ test("readPeople: who the email is with, newest first, without the person or a w
   const out = readPeople(LIMITS, fakeDoc({ title: "Cake - for 40 - ana@bakery.com - Gmail", body: new FakeEl({ kids: [main] }) }));
   assert.deepEqual(out, { subject: "Cake - for 40", thread: "18c2", people: [{ email: "bo@acme.com", name: "Bo Diaz" }, { email: "kim@acme.com", name: "Kim" }] });
   assert.equal(readPeople(LIMITS, fakeDoc({ title: "Inbox - ana@bakery.com - Gmail" })), null);
-});
-
-test("pickReplyAgent: the tagged teammate, else Midas for sales mail and Irene for the rest", () => {
-  assert.equal(pickReplyAgent({ title: "Quote for 3 cakes", text: "" }), "Midas");
-  assert.equal(pickReplyAgent({ title: "Hello", text: "What's your pricing?" }), "Midas");
-  assert.equal(pickReplyAgent({ title: "My order is late", text: "Where is it" }), "Irene");
-  assert.equal(pickReplyAgent({ title: "Help", text: "The door code doesn't work" }), "Irene");
-  assert.equal(pickReplyAgent({ title: "Quote", text: "" }, "make it short @cyrus"), "Cyrus");
 });
 
 test("the Gmail functions run in the tab on their own", () => {

@@ -56,7 +56,7 @@ export function ConnectedApps({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
         steps={[
           {
             title: "Copy your address",
-            text: "It's the link your AI app uses to reach your team.",
+            text: "It's the link your AI app uses to reach Telos.",
             art: <ArtAddress text={address.replace(/^https?:\/\//, "")} />,
           },
           {
@@ -71,8 +71,8 @@ export function ConnectedApps({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
           },
           {
             title: "Ask there, approve here",
-            text: "Your team does the work. Anything that sends or changes something waits for your OK.",
-            art: <ArtAsk ask="Follow up with this week's leads" agent="sales" result="3 emails ready" />,
+            text: "Telos does the work. Anything that sends or changes something waits for your OK.",
+            art: <ArtAsk ask="Follow up with this week's leads" result="3 emails ready" />,
           },
         ]}
       />

@@ -86,7 +86,7 @@ export function ChatsPage({
 
   return (
     <>
-      <PageHead title="Chats" sub="Everything you and your team have talked about.">
+      <PageHead title="Chats" sub="Everything you and Telos have talked about.">
         {editor ? (
           <button type="button" className="btn" onClick={onNew}>
             <Icon name="plus" small />
@@ -118,7 +118,7 @@ export function ChatsPage({
             <Empty art="lighthouse" title="No chats found">Try another word from the chat&apos;s name.</Empty>
           ) : (
             <Empty title={view.who === "mine" ? "None of your chats yet" : "No chats yet"} art="bubbles">
-              Ask your team for something, and the chat shows up here.
+              Ask Telos for something, and the chat shows up here.
             </Empty>
           )}
         </div>

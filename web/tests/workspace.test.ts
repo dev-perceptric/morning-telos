@@ -1,7 +1,7 @@
 // Roles, invite links, the delete check, settings and page routes. Pure functions, no network.
 import assert from "node:assert/strict";
 import test from "node:test";
-import { parseRoute, routePath, SETTINGS_GROUPS, settingsGroups, settingsPath } from "../src/lib/routes.ts";
+import { parseRoute, routePath, SETTINGS_GROUPS, settingsGroups, settingsPath, WORK, type WorkPage } from "../src/lib/routes.ts";
 import {
   ASSIGNABLE,
   atLeast,
@@ -118,7 +118,7 @@ test("page routes", () => {
   assert.equal(routePath({ page: "socialReturn" }), "/settings/social/return");
   assert.deepEqual(parseRoute("/knowledge"), { page: "knowledge" });
   assert.deepEqual(parseRoute("/knowledge/"), { page: "knowledge" });
-  assert.deepEqual(parseRoute("/routines"), { page: "routines" });
+  for (const path of ["/automations", "/routines", "/jobs"]) assert.deepEqual(parseRoute(path), { page: "automations" }, path);
   assert.deepEqual(parseRoute("/memory/"), { page: "memory" });
   assert.deepEqual(parseRoute("/meetings"), { page: "meetings" });
   assert.deepEqual(parseRoute("/settings/skills"), { page: "settings", tab: "skills" });
@@ -142,7 +142,6 @@ test("page routes", () => {
   const token = "b".repeat(64);
   assert.deepEqual(parseRoute(`/invite/${token}`), { page: "invite", token });
   const thread = "11111111-2222-4333-8444-555555555555";
-  assert.deepEqual(parseRoute("/team"), { page: "team" });
   assert.deepEqual(parseRoute("/chat"), { page: "thread", id: null });
   assert.deepEqual(parseRoute(`/chat/${thread}`), { page: "thread", id: thread });
   assert.deepEqual(parseRoute(`/chat/${thread.toUpperCase()}/`), { page: "thread", id: thread });
@@ -151,19 +150,15 @@ test("page routes", () => {
   assert.deepEqual(parseRoute("/approvals/42"), { page: "approvals", id: 42 });
   assert.deepEqual(parseRoute("/approvals/0"), { page: "home" });
   assert.deepEqual(parseRoute("/approvals/abc"), { page: "home" });
-  assert.deepEqual(parseRoute("/team/seo"), { page: "agent", key: "seo" });
-  assert.deepEqual(parseRoute("/team/seo/"), { page: "agent", key: "seo" });
-  assert.deepEqual(parseRoute("/team/zeus"), { page: "home" });
-  // A teammate's name opens their page too.
-  assert.deepEqual(parseRoute("/team/alexander"), { page: "agent", key: "chief" });
-  assert.deepEqual(parseRoute("/team/Theseus"), { page: "agent", key: "seo" });
-  assert.deepEqual(parseRoute("/team/archon/"), { page: "agent", key: "web" });
   assert.deepEqual(parseRoute("/billing"), { page: "billing" });
   for (const r of [
     { page: "approvals", id: null },
     { page: "approvals", id: 42 },
     { page: "home" },
-    { page: "team" },
+    { page: "chats" },
+    { page: "inbox" },
+    { page: "spaces", id: null },
+    { page: "spaces", id: thread },
     { page: "thread", id: null },
     { page: "thread", id: thread },
     { page: "settings", tab: "general" },
@@ -171,16 +166,46 @@ test("page routes", () => {
     { page: "settings", tab: "social" },
     { page: "knowledge" },
     { page: "knowledgeStart" },
-    { page: "routines" },
+    { page: "automations" },
+    { page: "settings", tab: "telos" },
     { page: "memory" },
     { page: "meetings" },
     { page: "settings", tab: "skills" },
-    { page: "agent", key: "email" },
+    { page: "work", work: "campaigns" },
     { page: "billing" },
     { page: "invite", token },
   ] as const) {
     assert.deepEqual(parseRoute(routePath(r)), r);
   }
+});
+
+test("work pages: one address for each kind of work, and nothing else", () => {
+  assert.deepEqual(Object.keys(WORK), ["goals", "leads", "replies", "calendar", "campaigns", "posts", "visibility"]);
+  for (const work of Object.keys(WORK) as WorkPage[]) {
+    assert.deepEqual(parseRoute(`/work/${work}`), { page: "work", work });
+    assert.equal(routePath({ page: "work", work }), `/work/${work}`);
+    assert.doesNotMatch(`${WORK[work].title} ${WORK[work].sub}`, /[—–]|teammate/i, work);
+  }
+  for (const path of ["/work", "/work/nope", "/work/toString", "/work/constructor"]) assert.deepEqual(parseRoute(path), { page: "home" }, path);
+});
+
+test("the old team pages open where that work is now, by key and by both old names", () => {
+  assert.deepEqual(parseRoute("/team"), { page: "settings", tab: "telos" });
+  assert.deepEqual(parseRoute("/settings/telos"), { page: "settings", tab: "telos" });
+  assert.equal(settingsPath("telos"), "/settings/telos");
+  const moved: [WorkPage, string[]][] = [
+    ["goals", ["chief", "alexander", "athena"]],
+    ["leads", ["sales", "midas", "hermes"]],
+    ["replies", ["support", "irene", "hestia"]],
+    ["calendar", ["forms", "cleo", "hora"]],
+    ["campaigns", ["email", "cyrus", "iris"]],
+    ["posts", ["social", "leo", "aphrodite"]],
+    ["visibility", ["seo", "theseus", "artemis"]],
+  ];
+  for (const [work, names] of moved) for (const n of names) assert.deepEqual(parseRoute(`/team/${n}`), { page: "work", work }, n);
+  for (const n of ["web", "archon", "hephaestus"]) assert.deepEqual(parseRoute(`/team/${n}`), { page: "automations" }, n);
+  assert.deepEqual(parseRoute("/team/Theseus/"), { page: "work", work: "visibility" }, "any case, with a slash");
+  for (const n of ["zeus", "toString", "constructor"]) assert.deepEqual(parseRoute(`/team/${n}`), { page: "settings", tab: "telos" }, n);
 });
 
 test("invite and goodbye emails escape names and include the link", () => {
@@ -230,8 +255,8 @@ test("settings sections: addresses, routes and who sees them", () => {
   // Every section opens at an address that leads back to it.
   for (const i of SETTINGS_GROUPS.flatMap((g) => g.items)) {
     const back = parseRoute(settingsPath(i.id));
-    // Billing has its own page, and Apps is the Integrations page.
-    const own: Record<string, string> = { billing: "billing", apps: "integrations" };
+    // Billing, Knowledge and Memory have their own pages, and Apps is the Integrations page.
+    const own: Record<string, string> = { billing: "billing", apps: "integrations", knowledge: "knowledge", memory: "memory" };
     assert.ok(own[i.id] ? back.page === own[i.id] : back.page === "settings" && back.tab === i.id, i.id);
   }
   const ids = (role: "owner" | "admin" | "editor" | "viewer") => settingsGroups(role).flatMap((g) => g.items.map((i) => i.id));
@@ -239,11 +264,11 @@ test("settings sections: addresses, routes and who sees them", () => {
   assert.ok(!ids("admin").includes("notifications"));
   assert.ok(ids("admin").includes("brand"));
   assert.ok(!ids("editor").includes("brand"));
-  // Texting the team: anyone who can chat links their own phone.
+  // Texting Telos: anyone who can chat links their own phone.
   assert.ok(ids("editor").includes("text"));
   assert.ok(!ids("viewer").includes("text"));
   assert.deepEqual(parseRoute("/settings/text"), { page: "settings", tab: "text" });
-  assert.deepEqual(ids("viewer").slice(0, 2), ["account", "general"]);
+  assert.deepEqual(ids("viewer").slice(0, 2), ["account", "telos"]);
   // No empty groups.
   for (const role of ["owner", "admin", "editor", "viewer"] as const) assert.ok(settingsGroups(role).every((g) => g.items.length > 0));
 });

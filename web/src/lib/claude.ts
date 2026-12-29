@@ -2,7 +2,7 @@ import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
 import type { LoopClient } from "./agentLoop.ts";
 
-// The Claude client for the AI team, made from ANTHROPIC_API_KEY (the "Morning Telos" key in console.anthropic.com).
+// The Claude client for Telos, made from ANTHROPIC_API_KEY (the "Morning Telos" key in console.anthropic.com).
 // Null when the key isn't set, so the chat says the team is starting up instead of failing.
 // The SDK retries busy (429) and server (5xx) errors twice on its own.
 

@@ -41,6 +41,7 @@ import {
   type ChoicesCard,
   type ConnectCard,
   type EmailPreviewCard,
+  type AutomationCard,
   type GoalCard,
   type GoalStatus,
   type Network,
@@ -55,7 +56,6 @@ import { connectName } from "@/lib/cardTools";
 import { appLogo } from "@/lib/composio/catalog";
 import { GOAL_COLUMNS, goalInsert, goalOf, startError, STEP_COLUMNS, stepInserts, type GoalRow, type StepRow } from "@/lib/goals";
 import { STATUS_LABEL } from "@/lib/approvals";
-import { AGENTS } from "@/lib/team";
 import { networkName, sameNetwork } from "@/lib/socialChannels";
 import { can } from "@/lib/workspace";
 import { Icon } from "./icons";
@@ -109,9 +109,26 @@ function CardView({ card, answer }: { card: Card; answer: string | null }) {
       return <PlanView card={card} answered={answer !== null} />;
     case "progress":
       return <ProgressView card={card} />;
+    case "automation":
+      return <AutomationView card={card} />;
     default:
       return <WorkCardView card={card} answer={answer} />;
   }
+}
+
+/** An automation Telos built, with a button for its screen. The screen reads the live state. */
+function AutomationView({ card }: { card: AutomationCard }) {
+  const env = useEnv();
+  return (
+    <Shell title={card.ref === "flow" ? "Automation" : "Schedule"} accent icon={<Icon name={card.ref === "flow" ? "bolt" : "clock"} />}>
+      <p className="acard-lead">{card.title}</p>
+      <div className="acard-b">
+        <button type="button" className="btn primary sm" onClick={() => env.openAutomation({ ref: card.ref, id: card.item })}>
+          Open
+        </button>
+      </div>
+    </Shell>
+  );
 }
 
 // ─────────────── choices and quick replies ───────────────
@@ -127,7 +144,7 @@ function Choices({ card, answer }: { card: ChoicesCard; answer: string | null })
   const send = () => {
     if (locked || env.busy || !choicesReady(card, picks)) return;
     setSent(true);
-    env.reply(choicesText(card, picks), card.agent);
+    env.reply(choicesText(card, picks));
   };
   return (
     <Shell title={card.title ?? "A few choices"} note={card.note}>
@@ -177,7 +194,7 @@ function QuickReplies({ card, answered }: { card: QuickRepliesCard; answered: bo
           disabled={env.busy}
           onClick={() => {
             setGone(true);
-            env.reply(r, card.agent);
+            env.reply(r);
           }}
         >
           {r}
@@ -222,7 +239,7 @@ function TableView({ card }: { card: TableCard }) {
                 {hasRowActions ? (
                   <td className="al-r">
                     {r.action ? (
-                      <button type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(r.action!.message, card.agent)}>
+                      <button type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(r.action!.message)}>
                         {r.action.label}
                       </button>
                     ) : null}
@@ -236,7 +253,7 @@ function TableView({ card }: { card: TableCard }) {
       {editor && card.actions.length ? (
         <div className="acard-b">
           {card.actions.map((a, i) => (
-            <button key={a.label} type="button" className={`btn sm${i === 0 ? " primary" : ""}`} disabled={env.busy} onClick={() => env.reply(a.message, card.agent)}>
+            <button key={a.label} type="button" className={`btn sm${i === 0 ? " primary" : ""}`} disabled={env.busy} onClick={() => env.reply(a.message)}>
               {a.label}
             </button>
           ))}
@@ -355,7 +372,7 @@ function Connect({ card, answered }: { card: ConnectCard; answered: boolean }) {
       if (await isConnected(sb, ws.id, card.app, network)) {
         if (!live) return;
         setState("done");
-        reply(`${network ? networkName(network) : name} is connected. Please carry on.`, card.agent);
+        reply(`${network ? networkName(network) : name} is connected. Please carry on.`);
       }
     };
     const t = setInterval(look, 4000);
@@ -702,7 +719,7 @@ function GoalView({ card, answered }: { card: GoalCard; answered: boolean }) {
     }
     setBusy(false);
     env.onGoal();
-    env.reply(goalStartText({ lead: card.lead, target, unit: card.unit, due }), card.agent);
+    env.reply(goalStartText({ lead: card.lead, target, unit: card.unit, due }));
   };
   const shown = row ? { target: row.target, due: row.due_date } : { target, due };
   return (
@@ -791,7 +808,7 @@ function PlanView({ card, answered }: { card: PlanCard; answered: boolean }) {
     }
     setBusy(false);
     setLoadTick((n) => n + 1);
-    env.reply(planGoText(steps), card.agent);
+    env.reply(planGoText(steps));
   };
   const list = started
     ? rows!.map((r) => ({ key: r.id, title: r.title, agent: r.agent, note: card.steps.find((s) => s.title === r.title)?.note ?? null, status: live[r.position] ?? r.status, i: -1 }))
@@ -805,8 +822,7 @@ function PlanView({ card, answered }: { card: PlanCard; answered: boolean }) {
             <span className="min-w-0 flex-1">
               <b className="wrap">{s.title}</b>
               <small>
-                {AGENTS[s.agent].god}
-                {s.note ? ` · ${s.note}` : ""}
+                {s.note}
                 <span className="sr">. {STEP_WORDS[s.status]}</span>
               </small>
             </span>

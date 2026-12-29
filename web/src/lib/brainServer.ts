@@ -14,7 +14,7 @@ import { MAX_MEMORIES, memorySection, type Memory } from "./memory.ts";
 import { rememberTool, type MemoryStore } from "./rememberTool.ts";
 import { pickedSkill, pickedSkillPrompt, skillCatalog, skillsFor, type SkillRow } from "./skills.ts";
 import { skillTool } from "./skillTool.ts";
-import { isAgentKey, type AgentKey } from "./team.ts";
+import { isAgentKey } from "./team.ts";
 import type { ToolSource } from "./toolRegistry.ts";
 
 /** How much of the prompt Knowledge may use (the same as before memory and skills came). */
@@ -60,24 +60,24 @@ export function memoryStore(db: SupabaseClient, workspaceId: string): MemoryStor
  */
 export function teamContext(db: SupabaseClient, o: { text?: string; log?: Log } = {}): PromptContext {
   let rows: Promise<SkillRow[]> | null = null;
-  return async (key: AgentKey, w) => {
+  return async (_key, w) => {
     const part = async (name: string, fn: () => Promise<string>) => {
       try {
         return await fn();
       } catch (e) {
-        o.log?.(`${name} for ${key} in workspace ${w.id} left out: ${why(e)}`);
+        o.log?.(`${name} in workspace ${w.id} left out: ${why(e)}`);
         return "";
       }
     };
     rows ??= skillRows(db, w.id);
-    const skills = await rows.then((r) => skillsFor(key, r)).catch((e) => {
-      o.log?.(`Skills for ${key} in workspace ${w.id} left out: ${why(e)}`);
-      return skillsFor(key, []);
+    const skills = await rows.then((r) => skillsFor(r)).catch((e) => {
+      o.log?.(`Skills in workspace ${w.id} left out: ${why(e)}`);
+      return skillsFor([]);
     });
     const picked = o.text ? pickedSkill(o.text, skills) : null;
     const parts = [
-      await part("Knowledge", async () => knowledgeSection(w.name, await knowledgeForPrompt(w.id, key, KNOWLEDGE_BUDGET, db))),
-      await part("Memory", async () => memorySection(await memoryRows(db, w.id), key)),
+      await part("Knowledge", async () => knowledgeSection(w.name, await knowledgeForPrompt(w.id, KNOWLEDGE_BUDGET, db))),
+      await part("Memory", async () => memorySection(await memoryRows(db, w.id))),
       skillCatalog(skills),
       picked ? pickedSkillPrompt(picked) : "",
     ];
@@ -88,13 +88,13 @@ export function teamContext(db: SupabaseClient, o: { text?: string; log?: Log } 
 /** use_skill (when the teammate has skills) and remember, for one workspace. A tool source for teamTools (src/lib/teamTools.ts). */
 export function brainTools(db: SupabaseClient, workspaceId: string): ToolSource {
   let rows: Promise<SkillRow[]> | null = null;
-  const load = (agent: AgentKey) => {
+  const load = () => {
     rows ??= skillRows(db, workspaceId);
-    return rows.then((r) => skillsFor(agent, r));
+    return rows.then((r) => skillsFor(r));
   };
   return async (ctx) => {
     if (ctx.workspace.id !== workspaceId) throw new Error("These tools are for another workspace.");
-    const has = await load(ctx.agent).then((s) => s.length > 0).catch(() => false);
+    const has = await load().then((s) => s.length > 0).catch(() => false);
     return { tools: [...(has ? [skillTool(load)] : []), rememberTool(memoryStore(db, workspaceId))], missing: [] };
   };
 }

@@ -153,7 +153,7 @@ export function progressCard(g: GoalRow, o: { now?: number; pending?: number } =
 export function checkinPrompt(g: Pick<GoalRow, "title" | "target" | "unit" | "due_date" | "current" | "agent">, now = Date.now()): string {
   return [
     `Weekly check-in for the goal "${goalLine(g, now)}". It stands at ${numLabel(g.current)} of ${numLabel(g.target)} ${g.unit}.`,
-    `${AGENTS[g.agent].god}, post this week's check-in: call log_progress first, then say the number, what the team did this week, and the one change for next week. Keep it to a few short lines. End with quick_replies.`,
+    `${AGENTS[g.agent].god}, post this week's check-in: call log_progress first, then say the number, what you did this week, and the one change for next week. Keep it to a few short lines. End with quick_replies.`,
   ].join(" ");
 }
 
@@ -170,7 +170,7 @@ export function goalPercent(g: Pick<GoalRow, "current" | "target" | "baseline" |
   return Math.max(0, Math.min(100, Math.round(((g.current - from) / span) * 100)));
 }
 
-/** Alexander's line at the top of his Goals tab. Null with no goals yet. */
+/** Telos's line at the top of his Goals tab. Null with no goals yet. */
 export function goalsSummary(statuses: readonly string[]): string | null {
   if (!statuses.length) return null;
   const active = statuses.filter((s) => s !== "done").length;

@@ -189,7 +189,7 @@ export const STAFF_MESSAGES = {
   days: `Enter a whole number of days from 1 to ${MAX_TRIAL_DAYS}.`,
   noJob: "That job is not a failed job in this workspace. It may have run again already.",
   failed: "Something went wrong. Try again.",
-  toolsNotBack: "The plan changed, but the team's tools didn't turn back on. Check the server log.",
+  toolsNotBack: "The plan changed, but Telos's tools didn't turn back on. Check the server log.",
 } as const;
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;

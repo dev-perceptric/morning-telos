@@ -19,7 +19,7 @@ import { AD_NETWORKS, BILL_KINDS, CALENDAR_APPS, DOC_PLACES, docWords, emailWord
 import { appName, groupOf, isToolkit } from "./composio/catalog.ts";
 import { applyReading, goalLine, METRIC_SOURCE, progressCard, type GoalRow, type StepRow } from "./goals.ts";
 import type { ToolSource } from "./toolRegistry.ts";
-import { AGENTS, workingAgents, type AgentKey } from "./team.ts";
+import type { AgentKey } from "./team.ts";
 
 export type ApprovalFace = Pick<Approval, "id" | "thread_id" | "product" | "tool" | "status" | "input">;
 export type GoalPatch = Pick<GoalRow, "current" | "baseline" | "history" | "checked_at" | "status">;
@@ -55,6 +55,7 @@ export const CARD_RESULTS: Record<CardKind, string> = {
   email_preview: "The email preview is on screen. The owner can edit and approve it there. Stop here and wait.",
   goal: "The goal card is on screen. Stop here and wait for Start. The person can change the number and the date first.",
   plan: "The plan card is on screen. Stop here and wait for Go. The person's next message lists the steps they kept. Then start on step 1 and mark it with update_step.",
+  automation: "The automation's screen is open. The owner can test it and turn it on there.",
   progress: "The progress card is on screen.",
   lead_list: "The leads are on screen. Don't list them again in words.",
   quote_preview: "The quote preview is on screen. The owner approves or skips it there. Stop here and wait.",
@@ -159,7 +160,7 @@ export const SHOW_CARD_TOOL: Anthropic.Beta.BetaTool = {
       apps: {
         type: "array",
         description: "connect_apps: 1 to 6 apps that aren't connected yet, best first. Check list_integrations first.",
-        items: { type: "object", properties: { app: s("The app id, the same ids as connect's app."), why: s("Why it helps, in one short line, like 'So Midas can answer leads from your inbox.'") }, required: ["app", "why"] },
+        items: { type: "object", properties: { app: s("The app id, the same ids as connect's app."), why: s("Why it helps, in one short line, like 'So Telos can answer leads from your inbox.'") }, required: ["app", "why"] },
       },
       brand: s("post_preview: the name the posts appear under. Defaults to the business."),
       posts: {
@@ -242,7 +243,6 @@ export const SET_GOAL_TOOL: Anthropic.Beta.BetaTool = {
       target: { type: "number", description: "The number to reach, like 150." },
       unit: s("The unit after the number, like 'followers', '% of AI answers' or 'bookings'."),
       due: s("The due date, YYYY-MM-DD. Pick a realistic one, often the end of a month."),
-      owner: s("Optional. The teammate who owns it, by name. Defaults to you."),
     },
     required: ["metric", "lead", "target", "unit", "due"],
   },
@@ -250,14 +250,14 @@ export const SET_GOAL_TOOL: Anthropic.Beta.BetaTool = {
 
 export const SET_PLAN_TOOL: Anthropic.Beta.BetaTool = {
   name: "set_plan",
-  description: "Propose a plan of steps, each with the teammate who does it. Shows a plan card where the person can remove steps, then taps Go. Use it after a goal starts, or for any job with a few clear steps.",
+  description: "Propose a plan of the steps you will do. Shows a plan card where the person can remove steps, then taps Go. Use it after a goal starts, or for any job with a few clear steps.",
   input_schema: {
     type: "object",
     properties: {
       steps: {
         type: "array",
         description: "1 to 8 steps, in order.",
-        items: { type: "object", properties: { title: s("The step, like 'Write 3 posts for next week'."), owner: s("The teammate who does it, by name."), note: s("Optional. A few words under it, like 'you approve each'.") }, required: ["title", "owner"] },
+        items: { type: "object", properties: { title: s("The step, like 'Write 3 posts for next week'."), note: s("Optional. A few words under it, like 'you approve each'.") }, required: ["title"] },
       },
       go: s("Optional. The button's words. Defaults to 'Go'."),
     },
@@ -285,10 +285,9 @@ export const LOG_PROGRESS_TOOL: Anthropic.Beta.BetaTool = {
   },
 };
 
-/** Card tools for every teammate who can take work. */
+/** Telos's card tools. */
 export function cardToolSource(deps: CardToolDeps): ToolSource {
   return async (ctx) => {
-    if (!workingAgents().includes(ctx.agent)) return { tools: [], missing: [] };
     return { tools: cardTools(ctx, deps), missing: [] };
   };
 }
@@ -399,13 +398,9 @@ export function cardTools(ctx: ToolContext, deps: CardToolDeps): AgentTool[] {
     }),
 
     tool(SET_GOAL_TOOL, "Setting a goal", async (input, c) => {
-      const owner = input.owner;
       const checked = readCard({ kind: "goal", title: "Goal", note: "Change the number or the date", metric: input.metric, lead: input.lead, target: input.target, unit: input.unit, due: input.due }, c.agent);
       if (!checked.ok || checked.card.kind !== "goal") return fail(`The goal wasn't shown. ${checked.ok ? "" : checked.error}.`);
       const card = checked.card;
-      const k = typeof owner === "string" && owner.trim() ? workingAgents().find((a) => AGENTS[a].god.toLowerCase() === owner.trim().toLowerCase()) : c.agent;
-      if (!k) return fail(`The goal wasn't shown. owner must be a teammate who can take work, like ${AGENTS[c.agent].god}.`);
-      card.agent = k;
       const today = new Date(now()).toISOString().slice(0, 10);
       const twoYears = new Date(now() + 730 * 864e5).toISOString().slice(0, 10);
       if (!isDay(card.due) || card.due <= today || card.due > twoYears) return fail("The goal wasn't shown. due must be after today and within two years.");
@@ -418,8 +413,6 @@ export function cardTools(ctx: ToolContext, deps: CardToolDeps): AgentTool[] {
       const checked = readCard({ kind: "plan", title: "Plan", note: undefined, steps: input.steps, go: input.go }, c.agent);
       if (!checked.ok || checked.card.kind !== "plan") return fail(`The plan wasn't shown. ${checked.ok ? "" : checked.error}.`);
       const card = checked.card;
-      const off = card.steps.find((st) => !workingAgents().includes(st.agent));
-      if (off) return fail(`The plan wasn't shown. ${AGENTS[off.agent].god} can't take work right now. Give that step to someone else.`);
       card.note = `${card.steps.length} step${card.steps.length === 1 ? "" : "s"}`;
       return shown(card);
     }),

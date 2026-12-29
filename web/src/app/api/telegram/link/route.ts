@@ -3,7 +3,7 @@ import { adminClient, roleGate } from "@/lib/serverAuth";
 import { linkRoute } from "@/lib/telegramRoutes";
 import { linkDeps } from "@/lib/telegramServer";
 
-// Settings > Text your team > Telegram (src/lib/telegramRoutes.ts): POST { workspaceId, action, ... }. Each member
+// Settings > Text Telos > Telegram (src/lib/telegramRoutes.ts): POST { workspaceId, action, ... }. Each member
 // links and manages only their own chat. Works with TELEGRAM_* empty too: status then says Telegram isn't set up yet.
 export const dynamic = "force-dynamic";
 

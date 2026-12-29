@@ -122,7 +122,7 @@ function TrendArrow({ values, what }: { values: number[]; what: string }) {
   );
 }
 
-// ─────────────── Midas: leads and quotes ───────────────
+// ─────────────── Telos: leads and quotes ───────────────
 
 function LeadList({ card }: { card: LeadListCard }) {
   const env = useEnv();
@@ -156,7 +156,7 @@ function LeadList({ card }: { card: LeadListCard }) {
                 ) : null}
               </span>
               {editor && l.approval_id === null ? (
-                <button type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(writeToText(l), card.agent)}>
+                <button type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(writeToText(l))}>
                   <Ico name="mail" />
                   Write to {l.name.split(" ")[0]}
                 </button>
@@ -227,7 +227,7 @@ function QuotePreview({ card }: { card: QuotePreviewCard }) {
   );
 }
 
-// ─────────────── Irene: a doc before it goes out ───────────────
+// ─────────────── Telos: a doc before it goes out ───────────────
 
 function DocPreview({ card }: { card: DocPreviewCard }) {
   return (
@@ -249,7 +249,7 @@ function DocPreview({ card }: { card: DocPreviewCard }) {
 const DOC_LINE_EM = 1.5;
 const DOC_ROWS_MAX = 14;
 
-// ─────────────── Cleo: open times and call notes ───────────────
+// ─────────────── Telos: open times and call notes ───────────────
 
 function Times({ card, answer }: { card: TimesCard; answer: string | null }) {
   const env = useEnv();
@@ -268,7 +268,7 @@ function Times({ card, answer }: { card: TimesCard; answer: string | null }) {
             disabled={locked || env.busy}
             onClick={() => {
               setPicked(s);
-              env.reply(bookText(s, card.zone), card.agent);
+              env.reply(bookText(s, card.zone));
             }}
           >
             <Ico name="clock" />
@@ -329,7 +329,7 @@ function MeetingNotes({ card }: { card: MeetingNotesCard }) {
       ) : null}
       <div className="acard-b">
         {can(env.ws.role, "chat") ? (
-          <button type="button" className="btn primary sm" disabled={env.busy} onClick={() => env.reply(followUpText(card.call_title), card.agent)}>
+          <button type="button" className="btn primary sm" disabled={env.busy} onClick={() => env.reply(followUpText(card.call_title))}>
             <Ico name="mail" />
             Draft follow-up
           </button>
@@ -343,7 +343,7 @@ function MeetingNotes({ card }: { card: MeetingNotesCard }) {
   );
 }
 
-// ─────────────── Cyrus: a campaign ───────────────
+// ─────────────── Telos: a campaign ───────────────
 
 type CampaignState = "draft" | "scheduled" | "sending" | "sent" | "canceled" | string;
 
@@ -439,7 +439,7 @@ function CampaignPreview({ card }: { card: CampaignPreviewCard }) {
   );
 }
 
-// ─────────────── Leo: ad results ───────────────
+// ─────────────── Telos: ad results ───────────────
 
 function AdResults({ card }: { card: AdResultsCard }) {
   const env = useEnv();
@@ -493,7 +493,7 @@ function AdResults({ card }: { card: AdResultsCard }) {
             {r.approval_id === null && editor && r.actions.length ? (
               <div className="acard-b">
                 {r.actions.map((a) => (
-                  <button key={a.label} type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(a.message, card.agent)}>
+                  <button key={a.label} type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(a.message)}>
                     {a.label}
                   </button>
                 ))}
@@ -509,7 +509,7 @@ function AdResults({ card }: { card: AdResultsCard }) {
 /** The app each ad network's logo comes from. */
 const AD_APP: Record<AdResultsCard["rows"][number]["network"], string> = { meta: "metaads", google: "googleads" };
 
-// ─────────────── Theseus: AI visibility ───────────────
+// ─────────────── Telos: AI visibility ───────────────
 
 const PERCENT = 100;
 
@@ -556,7 +556,7 @@ function Visibility({ card }: { card: VisibilityCard }) {
   );
 }
 
-// ─────────────── Alexander: the morning summary ───────────────
+// ─────────────── Telos: the morning summary ───────────────
 
 function Summary({ card }: { card: SummaryCard }) {
   const env = useEnv();
@@ -575,7 +575,7 @@ function Summary({ card }: { card: SummaryCard }) {
               {r.detail ? <small className="wrap">{r.detail}</small> : null}
             </span>
             {r.action && editor ? (
-              <button type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(r.action!.message, card.agent)}>
+              <button type="button" className="btn sm" disabled={env.busy} onClick={() => env.reply(r.action!.message)}>
                 {r.action.label}
               </button>
             ) : null}

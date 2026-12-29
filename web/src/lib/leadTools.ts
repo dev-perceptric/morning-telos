@@ -1,5 +1,5 @@
-// Midas's lead tools (src/lib/leads.ts): save_lead adds or changes a lead on the business's own list, and find_leads
-// reads it. They only change the app's own data, never anything outside it, so they need no approval. Only Midas
+// Telos's lead tools (src/lib/leads.ts): save_lead adds or changes a lead on the business's own list, and find_leads
+// reads it. They only change the app's own data, never anything outside it, so they need no approval. Only Telos
 // gets them. Pure: the database comes in as deps (src/lib/teamTools.ts wires the real one).
 import type { ToolDef } from "./agentLoop.ts";
 import { cleanLead, type Lead, type LeadFields } from "./leads.ts";
@@ -79,8 +79,8 @@ export function leadTools(deps: LeadToolDeps): ToolDef[] {
   return [save, find];
 }
 
-/** save_lead and find_leads for Midas only. */
+/** save_lead and find_leads for Telos only. */
 export function leadToolSource(deps: LeadToolDeps): ToolSource {
   const tools = leadTools(deps);
-  return async (ctx) => ({ tools: ctx.agent === "sales" ? tools : [], missing: [] });
+  return async () => ({ tools, missing: [] });
 }

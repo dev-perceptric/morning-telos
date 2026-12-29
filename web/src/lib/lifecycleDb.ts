@@ -1,11 +1,12 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { removalOf } from "./closeout.ts";
+import { groupOf } from "./composio/catalog.ts";
 import { mailSettings } from "./email.ts";
 import { appUrl } from "./emailKit.ts";
 import type { Handler } from "./jobs.ts";
 import { sendLifecycleEmails, type LifecycleStore, type StoredWorkspace } from "./lifecycleSend.ts";
 import { envKeyring } from "./sealing.ts";
-import type { AgentStats } from "./emails.ts";
+
 import { isAgentKey, type AgentKey } from "./team.ts";
 import type { Usage } from "./teamEmails.ts";
 import { unsubscribeToken, unsubscribeUrl } from "./unsubscribe.ts";
@@ -25,7 +26,33 @@ async function rowsOf<T>(q: PromiseLike<{ data: unknown; error: { message: strin
   return (data ?? []) as T[];
 }
 
-const agentsIn = (rows: { agent: string | null }[]) => [...new Set(rows.map((r) => r.agent).filter((a): a is AgentKey => isAgentKey(a)))];
+/** What the search reads are called in a reply's "Used: ..." note (usedName in progress.ts). They never need an approval. */
+const SEARCH_READS = /visibility|keyword|domain overview|brand presence|competitors|cited sources|crawlers|search console|(site|google) analytics|content plan|topic bank|prompt/i;
+
+/** Which area an approval belongs to, by the product and tool it runs. An email counts for the inbox only when it's a reply. */
+function areaOf(product: string, tool: string): AgentKey | null {
+  if (product === "arrowsterr") return "seo";
+  if (product === "capybaroar") return "social";
+  const group = groupOf(product);
+  if (group === "support" || (group === "mail" && /REPLY/.test(tool))) return "support";
+  if (group === "calendar") return "forms";
+  if (group === "crm") return "sales";
+  return null;
+}
+
+/**
+ * The areas that have done any work. All new work is saved under one key ("chief"), so this goes by what was made:
+ * approvals by product, search reads, leads, campaigns, meetings and a connected inbox. Older work still has its own key.
+ */
+export function areasDone(w: { agents: (string | null)[]; approvals: { product: string; tool: string }[]; used: string[]; leads: number; campaigns: number; meetings: number; mailboxes: number }): AgentKey[] {
+  const made = [w.used.some((u) => SEARCH_READS.test(u)) && "seo", w.leads > 0 && "sales", w.campaigns > 0 && "email", w.meetings > 0 && "forms", w.mailboxes > 0 && "support"];
+  return [...new Set([...w.agents, ...w.approvals.map((a) => areaOf(a.product, a.tool)), ...made].filter((a): a is AgentKey => isAgentKey(a)))];
+}
+
+const usedIn = (meta: unknown): string[] => {
+  const used = (meta as { used?: unknown } | null)?.used;
+  return Array.isArray(used) ? used.filter((u): u is string => typeof u === "string") : [];
+};
 
 async function countOf(q: PromiseLike<{ count: number | null; error: { message: string } | null }>, what: string) {
   const { count, error } = await q;
@@ -67,10 +94,10 @@ export function lifecycleStore(db: SupabaseClient): LifecycleStore {
     },
     usage: async (ws, now): Promise<Usage> => {
       const since = new Date(now - SENT_LOOKBACK_MS).toISOString();
-      const [chats, replies, approvalAgents, routines, apps, knowledge, approvalsDone, waiting, waitingCount, sms, telegram, social, sent] = await Promise.all([
+      const [chats, replies, approvalAgents, routines, apps, knowledge, approvalsDone, waiting, waitingCount, sms, telegram, social, sent, leads, campaigns, meetings, mailboxes] = await Promise.all([
         countOf(db.from("threads").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "chats"),
-        rowsOf<{ agent: string | null }>(db.from("messages").select("agent").eq("workspace_id", ws).eq("role", "agent").order("id", { ascending: false }).limit(1000), "replies"),
-        rowsOf<{ agent: string | null }>(db.from("approvals").select("agent").eq("workspace_id", ws).order("id", { ascending: false }).limit(500), "approvals"),
+        rowsOf<{ agent: string | null; meta: unknown }>(db.from("messages").select("agent, meta").eq("workspace_id", ws).eq("role", "agent").order("id", { ascending: false }).limit(1000), "replies"),
+        rowsOf<{ agent: string | null; product: string; tool: string }>(db.from("approvals").select("agent, product, tool").eq("workspace_id", ws).order("id", { ascending: false }).limit(500), "approvals"),
         rowsOf<{ agent: string | null }>(db.from("routines").select("agent").eq("workspace_id", ws).limit(500), "routines"),
         countOf(db.from("app_connections").select("id", { count: "exact", head: true }).eq("workspace_id", ws).eq("status", "active"), "apps"),
         countOf(db.from("knowledge_docs").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "knowledge"),
@@ -81,11 +108,15 @@ export function lifecycleStore(db: SupabaseClient): LifecycleStore {
         countOf(db.from("telegram_chats").select("user_id", { count: "exact", head: true }).eq("workspace_id", ws), "Telegram"),
         countOf(db.from("social_channels").select("channel_id", { count: "exact", head: true }).eq("workspace_id", ws).eq("status", "connected"), "social accounts"),
         rowsOf<{ kind: string; sent_at: string }>(db.from("email_log").select("kind, sent_at").eq("workspace_id", ws).gte("sent_at", since).order("sent_at", { ascending: false }).limit(200), "the email log"),
+        countOf(db.from("leads").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "leads"),
+        countOf(db.from("campaigns").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "campaigns"),
+        countOf(db.from("meetings").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "meetings"),
+        countOf(db.from("mailboxes").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "mailboxes"),
       ]);
       const first = waiting[0];
       return {
         chats,
-        agents: agentsIn([...replies, ...approvalAgents, ...routines]),
+        agents: areasDone({ agents: [...replies, ...approvalAgents, ...routines].map((r) => r.agent), approvals: approvalAgents, used: replies.flatMap((r) => usedIn(r.meta)), leads, campaigns, meetings, mailboxes }),
         apps,
         knowledge,
         routines: routines.length,
@@ -97,14 +128,12 @@ export function lifecycleStore(db: SupabaseClient): LifecycleStore {
       };
     },
     stats: async (ws, from, to) => {
-      const [chats, approvals, routines, replies, finished] = await Promise.all([
+      const [chats, approvals, routines] = await Promise.all([
         countOf(db.from("threads").select("id", { count: "exact", head: true }).eq("workspace_id", ws).gte("created_at", from).lt("created_at", to), "chats"),
         countOf(db.from("approvals").select("id", { count: "exact", head: true }).eq("workspace_id", ws).gte("decided_at", from).lt("decided_at", to), "approvals"),
         countOf(db.from("jobs").select("id", { count: "exact", head: true }).eq("workspace_id", ws).eq("kind", "run_routine").gte("done_at", from).lt("done_at", to), "routine runs"),
-        rowsOf<{ agent: string | null }>(db.from("messages").select("agent").eq("workspace_id", ws).eq("role", "agent").gte("created_at", from).lt("created_at", to).limit(5000), "replies"),
-        rowsOf<{ agent: string | null }>(db.from("approvals").select("agent").eq("workspace_id", ws).eq("status", "done").gte("finished_at", from).lt("finished_at", to).limit(5000), "approvals"),
       ]);
-      return { chats, approvals, routines, byAgent: byAgent(replies, finished) };
+      return { chats, approvals, routines };
     },
     claim: async (row) => {
       const { error } = await db.from("email_log").insert(row);
@@ -117,19 +146,6 @@ export function lifecycleStore(db: SupabaseClient): LifecycleStore {
       if (error) throw new Error(error.message);
     },
   };
-}
-
-/** Each teammate's replies and finished approvals, from one row per reply and one per approval. */
-export function byAgent(replies: { agent: string | null }[], finished: { agent: string | null }[]): Partial<Record<AgentKey, AgentStats>> {
-  const out: Partial<Record<AgentKey, AgentStats>> = {};
-  const add = (a: string | null, field: keyof AgentStats) => {
-    if (!isAgentKey(a)) return;
-    const row = (out[a] ??= { replies: 0, approvals: 0 });
-    row[field]++;
-  };
-  for (const r of replies) add(r.agent, "replies");
-  for (const r of finished) add(r.agent, "approvals");
-  return out;
 }
 
 /** The unsubscribe link maker, or a maker that gives null while SEALING_KEYS isn't set (no digest then). */
