@@ -633,6 +633,8 @@ def built():
 
 
 if __name__ == "__main__":
+    # build_agent imports this file. Without this it would load twice, and add the shared questions twice.
+    sys.modules["build_use_case"] = sys.modules[__name__]
     import build_agent
     out = built()
     for slug, text in out.items():
