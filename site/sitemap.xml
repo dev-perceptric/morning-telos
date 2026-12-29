@@ -3,8 +3,10 @@
   <url><loc>https://morningtelos.com/</loc></url>
   <url><loc>https://morningtelos.com/blog/</loc></url>
   <url><loc>https://morningtelos.com/book/</loc></url>
+  <url><loc>https://morningtelos.com/pricing/</loc></url>
   <url><loc>https://morningtelos.com/privacy/</loc></url>
   <url><loc>https://morningtelos.com/terms/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/</loc></url>
   <url><loc>https://morningtelos.com/ai-employees/ai-automation-builder/</loc></url>
   <url><loc>https://morningtelos.com/ai-employees/ai-chief-of-staff/</loc></url>
   <url><loc>https://morningtelos.com/ai-employees/ai-customer-support/</loc></url>
@@ -34,11 +36,13 @@
   <url><loc>https://morningtelos.com/blog/best-ai-employees/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-executive-assistant/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-productivity-tools/</loc></url>
+  <url><loc>https://morningtelos.com/blog/best-ai-tools-for-electricians/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-tools-for-entrepreneurs/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-tools-for-founders/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-tools-for-freelancers/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-tools-for-gmail/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-tools-for-hvac-companies/</loc></url>
+  <url><loc>https://morningtelos.com/blog/best-ai-tools-for-linkedin/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-tools-for-local-business/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-tools-for-plumbers/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-ai-tools-for-small-business/</loc></url>
@@ -68,9 +72,12 @@
   <url><loc>https://morningtelos.com/blog/best-social-media-tools-for-hvac-companies/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-social-media-tools-for-plumbers/</loc></url>
   <url><loc>https://morningtelos.com/blog/best-tiktok-scheduler/</loc></url>
+  <url><loc>https://morningtelos.com/blog/birdeye-pricing/</loc></url>
+  <url><loc>https://morningtelos.com/blog/birdeye-review/</loc></url>
   <url><loc>https://morningtelos.com/blog/copy-ai-vs-rytr/</loc></url>
   <url><loc>https://morningtelos.com/blog/dental-appointment-reminder-templates/</loc></url>
   <url><loc>https://morningtelos.com/blog/dust-alternatives/</loc></url>
+  <url><loc>https://morningtelos.com/blog/google-business-profile-post-templates/</loc></url>
   <url><loc>https://morningtelos.com/blog/hootsuite-vs-publer/</loc></url>
   <url><loc>https://morningtelos.com/blog/how-to-automate-customer-service/</loc></url>
   <url><loc>https://morningtelos.com/blog/hubspot-service-hub-alternatives/</loc></url>
@@ -99,174 +106,173 @@
   <url><loc>https://morningtelos.com/solutions/real-estate/</loc></url>
   <url><loc>https://morningtelos.com/solutions/recruiting/</loc></url>
   <url><loc>https://morningtelos.com/solutions/saas/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/answer-can-we-afford-this/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/answer-comments-on-your-page/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/answer-questions-from-the-docs/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/answer-team-questions/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/answer-weekend-messages/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/brief-a-designer/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/brief-me-before-every-call/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/celebrate-customer-milestones/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/chase-late-tasks/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/chase-overdue-invoices/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/check-a-contract-question/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/check-ad-spend-every-morning/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/check-ads-before-they-go-live/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/check-for-missed-billing/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/check-in-after-30-days/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/check-progress-on-goals/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/check-your-automations-weekly/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/check-your-brand-voice/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/clean-up-the-pipeline/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/clear-the-inbox-on-friday/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/close-the-loop-on-ideas/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/coach-reps-from-call-notes/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/collect-receipts-from-email/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/collect-weekly-updates/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/compare-two-tools/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/compare-us-with-a-competitor/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/compare-vendor-quotes/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/connect-two-apps/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/customer-success/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/cut-down-on-no-shows/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/email-people-about-an-event/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/engineering/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/finance/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/find-duplicate-issues/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/find-keywords-worth-writing-about/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/find-new-leads-that-fit/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/find-odd-numbers/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/find-unanswered-emails/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/fix-missing-contact-details/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/flag-stuck-issues/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/follow-up-after-an-event/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/follow-up-on-closed-tickets/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/follow-up-on-expiring-estimates/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/follow-up-on-quiet-quotes/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/get-ready-for-a-price-talk/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/hand-a-customer-to-a-new-manager/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/hand-off-work-before-time-off/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/handle-an-objection/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/improve-email-subject-lines/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/invite-customers-to-a-training/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/keep-a-contact-list-current/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/launch-a-new-service/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/list-who-owes-you-money/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/log-mileage-and-expenses/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/log-site-visits/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/log-technical-decisions/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/look-ahead-at-cash/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/make-a-partner-email/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/make-a-project-plan/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/marketing/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/monday-call-list/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/morning-brief/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/morning-money-update/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/onboard-a-new-hire/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/operations/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/order-supplies-on-time/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/pause-ads-that-waste-money/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/plan-a-giveaway/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/plan-a-new-hire-s-first-week/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/plan-a-sales-territory/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/plan-a-small-ad-test/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/plan-a-week-of-posts/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/plan-an-event/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/plan-my-week/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/plan-staff-shifts/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/plan-the-next-sprint/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/post-a-daily-team-update/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/prepare-a-demo-script/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/prepare-a-loan-request/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/prepare-a-meeting-agenda/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/prepare-a-proposal-draft/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/prepare-a-renewal-talk/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/prepare-an-account-review/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/prepare-for-a-trade-show/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/prepare-for-travel/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/prepare-the-standup/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/promote-a-seasonal-offer/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/reach-out-on-linkedin/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/remind-before-an-invoice-is-due/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/remind-customers-of-appointments/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/remind-owners-of-due-dates/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/remind-people-about-renewals/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/remind-the-team-of-deadlines/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/reply-to-reviews/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/report-on-social-results/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/reschedule-a-busy-day/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/research-a-prospect/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/sales-numbers-every-morning/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/sales/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/say-sorry-the-right-way/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/score-leads-by-fit/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/see-if-ai-tools-mention-you/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/send-a-customer-survey/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/set-quarterly-goals/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/set-up-a-payment-plan-email/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/share-hiring-news/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/shift-budget-to-winning-ads/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/sort-new-issues/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/sort-the-inbox-every-morning/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/split-a-customer-list/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/spot-customers-who-may-leave/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/sum-up-a-long-document/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/summarize-a-long-issue/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/summarize-a-long-thread/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/tell-customers-about-a-delay/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/tell-the-team-about-ad-problems/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/thank-people-when-they-pay/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-brand-mentions/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-deals-closing-this-month/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-deposits-owed/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-job-applicants/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-licenses-and-renewals/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-onboarding-progress/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-promises-to-customers/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-software-renewals/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-supplier-orders/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/track-unpaid-work-by-project/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/turn-a-review-into-a-post/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/turn-a-video-into-posts/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/turn-estimates-into-invoices/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/turn-one-blog-into-five-posts/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/update-prices-for-next-year/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/update-the-roadmap-page/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/wake-up-stalled-deals/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/warn-about-deals-at-risk/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/watch-for-price-increases/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/watch-reply-times/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/watch-your-competitors/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/weekly-ad-report/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/weekly-business-report/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/weekly-cash-summary/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/weekly-engineering-update/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/weekly-pipeline-report/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/weekly-project-report/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/weekly-support-report/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/weekly-voice-of-the-customer/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/welcome-new-subscribers/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-a-case-study/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-a-cold-email-series/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-a-final-notice/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-a-how-to-guide/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-a-landing-page-draft/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-a-policy/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-a-process-guide/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-a-product-spec/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-a-status-update/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-ad-copy-that-fits/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-an-incident-review/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-product-descriptions/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-release-notes/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-setup-instructions/</loc></url>
+  <url><loc>https://morningtelos.com/use-cases/write-tiktok-ideas-and-scripts/</loc></url>
   <url><loc>https://morningtelos.com/blog/category/alternatives/</loc></url>
   <url><loc>https://morningtelos.com/blog/category/best-tools/</loc></url>
   <url><loc>https://morningtelos.com/blog/category/comparisons/</loc></url>
   <url><loc>https://morningtelos.com/blog/category/costs/</loc></url>
   <url><loc>https://morningtelos.com/blog/category/how-to-automate/</loc></url>
+  <url><loc>https://morningtelos.com/blog/category/reviews/</loc></url>
   <url><loc>https://morningtelos.com/blog/category/templates/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/sales/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/marketing/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/finance/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/customer-success/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/engineering/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/operations/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/follow-up-on-quiet-quotes/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/brief-me-before-every-call/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/find-new-leads-that-fit/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/wake-up-stalled-deals/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/clean-up-the-pipeline/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/score-leads-by-fit/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/research-a-prospect/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-a-cold-email-series/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/weekly-pipeline-report/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/monday-call-list/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/plan-a-week-of-posts/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/turn-one-blog-into-five-posts/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/check-ad-spend-every-morning/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/pause-ads-that-waste-money/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/weekly-ad-report/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/welcome-new-subscribers/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-ad-copy-that-fits/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/watch-your-competitors/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/see-if-ai-tools-mention-you/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/find-keywords-worth-writing-about/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/chase-overdue-invoices/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/weekly-cash-summary/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/list-who-owes-you-money/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/remind-before-an-invoice-is-due/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/thank-people-when-they-pay/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/morning-money-update/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/look-ahead-at-cash/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/turn-estimates-into-invoices/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/collect-receipts-from-email/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/watch-for-price-increases/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/sort-the-inbox-every-morning/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/check-in-after-30-days/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/spot-customers-who-may-leave/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/prepare-an-account-review/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/weekly-support-report/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/say-sorry-the-right-way/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/send-a-customer-survey/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/remind-customers-of-appointments/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/follow-up-on-closed-tickets/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/tell-customers-about-a-delay/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/weekly-engineering-update/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/find-duplicate-issues/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/prepare-the-standup/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-release-notes/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/sort-new-issues/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/flag-stuck-issues/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-a-product-spec/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/plan-the-next-sprint/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/log-technical-decisions/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/update-the-roadmap-page/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/morning-brief/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/plan-my-week/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/weekly-business-report/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/cut-down-on-no-shows/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/chase-late-tasks/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/prepare-a-meeting-agenda/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-a-process-guide/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/onboard-a-new-hire/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/post-a-daily-team-update/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-supplier-orders/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/remind-people-about-renewals/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/fix-missing-contact-details/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/prepare-a-proposal-draft/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/compare-us-with-a-competitor/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/handle-an-objection/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-deals-closing-this-month/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/prepare-for-a-trade-show/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/follow-up-after-an-event/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/warn-about-deals-at-risk/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/sales-numbers-every-morning/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/plan-a-sales-territory/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/get-ready-for-a-price-talk/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/follow-up-on-expiring-estimates/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/reach-out-on-linkedin/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/coach-reps-from-call-notes/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/report-on-social-results/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/promote-a-seasonal-offer/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/answer-comments-on-your-page/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/launch-a-new-service/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/turn-a-review-into-a-post/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-tiktok-ideas-and-scripts/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/shift-budget-to-winning-ads/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/email-people-about-an-event/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/improve-email-subject-lines/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/split-a-customer-list/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/tell-the-team-about-ad-problems/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/turn-a-video-into-posts/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-a-case-study/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/check-your-brand-voice/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-a-landing-page-draft/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/plan-a-giveaway/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/share-hiring-news/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/make-a-partner-email/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/brief-a-designer/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-brand-mentions/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-product-descriptions/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/check-ads-before-they-go-live/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/plan-a-small-ad-test/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/set-up-a-payment-plan-email/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/check-for-missed-billing/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-a-final-notice/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/prepare-a-loan-request/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-deposits-owed/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/update-prices-for-next-year/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/answer-can-we-afford-this/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-unpaid-work-by-project/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/find-odd-numbers/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/log-mileage-and-expenses/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/summarize-a-long-thread/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/find-unanswered-emails/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/celebrate-customer-milestones/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-onboarding-progress/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/reply-to-reviews/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/prepare-a-renewal-talk/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/watch-reply-times/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-a-how-to-guide/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/close-the-loop-on-ideas/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/invite-customers-to-a-training/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/hand-a-customer-to-a-new-manager/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/weekly-voice-of-the-customer/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/answer-weekend-messages/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/check-a-contract-question/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-a-status-update/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-an-incident-review/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/answer-questions-from-the-docs/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-setup-instructions/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/plan-a-new-hire-s-first-week/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/summarize-a-long-issue/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-promises-to-customers/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/prepare-a-demo-script/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/remind-owners-of-due-dates/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/compare-two-tools/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-software-renewals/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/remind-the-team-of-deadlines/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/answer-team-questions/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/keep-a-contact-list-current/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/reschedule-a-busy-day/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/plan-staff-shifts/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/make-a-project-plan/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/weekly-project-report/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/compare-vendor-quotes/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-licenses-and-renewals/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/sum-up-a-long-document/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/collect-weekly-updates/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/clear-the-inbox-on-friday/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/set-quarterly-goals/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/check-progress-on-goals/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/prepare-for-travel/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/write-a-policy/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/hand-off-work-before-time-off/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/log-site-visits/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/order-supplies-on-time/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/check-your-automations-weekly/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/connect-two-apps/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/plan-an-event/</loc></url>
-  <url><loc>https://morningtelos.com/use-cases/track-job-applicants/</loc></url>
-  <url><loc>https://morningtelos.com/pricing/</loc></url>
 </urlset>
