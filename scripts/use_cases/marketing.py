@@ -36,7 +36,7 @@ JOBS = [
             ("What if I have no past posts?", "Then he has no results to read, so he plans from what you tell him about your business. The plan gets smarter after a few weeks."),
         ],
         final="Tell Leo what's happening this week and see five drafts.",
-    ) | {"or": ["TikTok"]},
+    ),
     dict(
         name="Turn one blog into five posts", who="Leo", freq="ask",
         line="Takes a blog post you already wrote and turns it into five short posts, each with its own idea.",
@@ -50,7 +50,7 @@ JOBS = [
             ("The story", "Facebook", "From the third paragraph", "Facebook", "A family came home from a ski trip to three inches of water in the kitchen. The pipe that broke was behind the dishwasher, on an outside wall.\n\nThere's a five-minute check for that. It's in our new article.", "Facebook"),
         ],
         label="Draft for ", sent="In the real app, the draft is saved to your posting calendar.", skip="Skipped. The draft isn't saved.",
-        prompt="I'll paste a blog post next. Turn it into [5] social posts for {LinkedIn|Instagram|Facebook}. Give each post one idea from the article, and make every first line worth stopping for. Don't add facts that aren't in it. Put a link to the article in [2] of them, and save them as drafts.",
+        prompt="I'll paste a blog post next. Turn it into [5] social posts for {LinkedIn|Instagram|Facebook|TikTok}. Give each post one idea from the article, and make every first line worth stopping for. Don't add facts that aren't in it. Put a link to the article in [2] of them, and save them as drafts.",
         steps=[
             ("book", "Reads the article", "You paste it into the chat. Leo looks for ideas that stand on their own.", []),
             ("search", "Picks five ideas", "A surprise, a list, a story, a question and a tip is a good mix.", []),
@@ -72,7 +72,7 @@ JOBS = [
             ("Should every post link back to the article?", "No. Posts that work alone tend to get read more. We suggest a link in two out of five."),
         ],
         final="Paste your best article and see what Leo finds in it.",
-    ) | {"or": ["Facebook"]},
+    ),
     dict(
         name="Check ad spend every morning", who="Leo", freq="daily",
         title="Check Your Ad Spend Every Morning with AI | Morning Telos",
@@ -144,7 +144,7 @@ JOBS = [
             ("Does it work for Google Ads?", "Partly. In Google Ads he can pause or restart a whole campaign, but not a single ad inside it."),
         ],
         final="Set your rules and see which ads break them.",
-    ) | {"or": ["Google Ads"]},
+    ),
     dict(
         name="Weekly ad report", who="Leo", freq="weekly",
         line="Puts your Meta and Google results in one short report with what to keep, fix and stop.",
@@ -215,7 +215,7 @@ JOBS = [
             ("Can I use a list I bought?", "No, and Cyrus won't. People who never asked for your email mark it as spam, and that hurts the mail you send to customers."),
         ],
         final="Tell Cyrus about your business and read the first hello.",
-    ) | {"or": ["Outlook"]},
+    ),
     dict(
         name="Write ad copy that fits", who="Leo", freq="ask",
         line="Writes several versions of an ad with different angles, each inside the length limits.",

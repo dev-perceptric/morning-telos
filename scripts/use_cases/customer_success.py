@@ -35,7 +35,7 @@ JOBS = [
             ("How long until I can trust her replies?", "Read all of them for the first week or two. You'll soon see which kinds are always right, like opening hours."),
         ],
         final="Let Irene go through this morning's email.",
-    ) | {"or": ["Outlook"]},
+    ),
     dict(
         name="Check in after 30 days", who="Midas", freq="daily",
         line="Finds customers who bought about a month ago and drafts a personal note to see how it's going.",
@@ -48,7 +48,7 @@ JOBS = [
             ("Park Lane Dental, new phones", "31 days", "Two support emails in week one", "Park Lane Dental", "Hi Dr. Moss,\n\nYou've had the phones for a month. The first week was bumpy, with that voicemail problem, and I want to be sure it stayed fixed.\n\nIs the front desk happy with them?"),
             ("Joe Rinaldi, patio", "29 days", "First big project with you", "Joe", "Hi Joe,\n\nThe patio has been through its first month and a couple of storms. Are any stones moving, or is water sitting anywhere?\n\nIf so, send a photo and I'll come by."),
         ],
-        prompt="Find deals in {HubSpot|Pipedrive|Salesforce} that we won about [30 days] ago. For each customer, read our emails in {Gmail|Outlook} and draft a short note asking how it's going. Mention one real detail from their job. Ask one question, and don't sell anything. Show me each draft before it goes.",
+        prompt="Find deals in {HubSpot|Pipedrive|Salesforce|Google Sheets} that we won about [30 days] ago. For each customer, read our emails in {Gmail|Outlook} and draft a short note asking how it's going. Mention one real detail from their job. Ask one question, and don't sell anything. Show me each draft before it goes.",
         steps=[
             ("calendar", "Counts the days", "Midas looks for deals you won between 28 and 32 days ago.", ["HubSpot"]),
             ("bubbles", "Finds a real detail", "Something they asked, or a problem you fixed together.", ["Gmail"]),
@@ -70,7 +70,7 @@ JOBS = [
             ("I don't use a CRM. Can I still do this?", "Yes. If your customers are in a Google Sheet with the date they bought, tell Midas to use that instead."),
         ],
         final="See who bought from you a month ago.",
-    ) | {"or": ["Pipedrive", "Salesforce", "Outlook"]},
+    ),
     dict(
         name="Spot customers who may leave", who="Alexander", freq="weekly",
         line="Compares support tickets with your CRM to find customers who are going quiet or getting unhappy.",
@@ -83,7 +83,7 @@ JOBS = [
             ("Birch Hill School", "$4,200 a year", "Used to write weekly, now silent", "Birch Hill School", "They sent about one ticket a week until April, and none since. That could mean all is well.\n\nTheir usual contact, Ms. Doyle, left in April according to HubSpot. The new person may not know you."),
             ("Fresh Fold Laundry", "$1,900 a year", "Asked how to export their data", "Fresh Fold Laundry", "On Thursday they asked how to export everything. People often ask that before they switch.\n\nIrene could answer the question and ask, kindly, if something's missing."),
         ],
-        prompt="Compare tickets in {Zendesk} with customers in {HubSpot|Pipedrive|Salesforce} for the last [30 days]. Find people who may leave: repeat complaints, sudden silence, questions about [canceling or exporting data], or a contract that ends in [60 days]. Rank them by value, give the evidence, and say what you'd do.",
+        prompt="Compare messages in {Zendesk|Gmail|Outlook} with customers in {HubSpot|Pipedrive|Salesforce|Google Sheets} for the last [30 days]. Find people who may leave: repeat complaints, sudden silence, questions about [canceling or exporting data], or a contract that ends in [60 days]. Rank them by value, give the evidence, and say what you'd do.",
         steps=[
             ("bubbles", "Reads the tickets", "Alexander looks for repeat problems and a change in tone.", ["Zendesk"]),
             ("drawer", "Adds the value", "He checks what each customer pays and when they renew.", ["HubSpot"]),
@@ -92,7 +92,7 @@ JOBS = [
         ],
         apps=["Zendesk", "HubSpot"],
         world="This job needs two views at once: how customers feel and what they're worth. Alexander is the one who can read all your apps.",
-        apps_note="Zendesk for tickets and your CRM for contracts. Renewal dates in the CRM make the list much sharper.",
+        apps_note="Zendesk or your support inbox for messages, and your CRM or a Google Sheet for contracts. Renewal dates in the CRM make the list much sharper.",
         runs="Once a week leaves enough time to act before a renewal date.",
         ok="Nothing, because Alexander only reads. If you'd like a note sent, he hands it to Irene, and it waits for you.",
         calc=("What losing customers costs", [("Customers you have", 5, 1000, 5, 80, ""), ("Who leave each year", 1, 60, 1, 15, "%"), ("What one pays each year", 50, 20000, 50, 1200, "$")], 1, "coins", 60000, "$", "Lost each year", "You can't keep everybody. Saving one in five would already show."),
@@ -102,10 +102,10 @@ JOBS = [
             ("Is this a prediction?", "It's closer to a careful read. He points at signs a person could spot with enough time, and shows you where he saw them."),
             ("How many customers do I need?", "It helps once you can't remember everyone, which for many owners is around 30. Below that, you probably already know."),
             ("What should I say to someone on the list?", "Ask an open question, like \"what's been frustrating lately?\", and then listen. A discount before you know the problem can make things worse."),
-            ("We don't use Zendesk. Does it still work?", "Partly. Alexander can read your support email in Gmail or Outlook instead. Tell him which address customers write to."),
+            ("We don't use Zendesk. Does it still work?", "Yes. Pick Gmail or Outlook in the message, and tell Alexander which address customers write to. You'll get more from tickets, because they show what was solved."),
         ],
         final="Ask Alexander who's gone quiet lately.",
-    ) | {"or": ["Pipedrive", "Salesforce"]},
+    ),
     dict(
         name="Prepare an account review", who="Alexander", freq="ask",
         line="Gathers a customer's history, tickets and value into a one-page review you can talk through.",
@@ -118,7 +118,7 @@ JOBS = [
             ("What went wrong", "17 tickets", "6 were the same problem", "What went wrong", "Six tickets were about slow reports. The last was on May 9, so it looks fixed.\n\nBring it up before they do. It shows you noticed."),
             ("What to ask", "3 questions", "One is about price", "What to ask", "1. Which clinic uses us the least, and why?\n2. Who will look after this when Dr. Hahn retires in the fall?\n3. You pay for three clinics. Would a yearly plan be easier?"),
         ],
-        prompt="Prepare a one-page review of [Summit Clinics] for our meeting on [Thursday]. Use {HubSpot|Pipedrive|Salesforce} for what they've bought and {Zendesk} for their tickets in the last [12 months]. Cover what went well, what went wrong and if it's fixed, and three good questions to ask. Tell me what you couldn't find.",
+        prompt="Prepare a one-page review of [Summit Clinics] for our meeting on [Thursday]. Use {HubSpot|Pipedrive|Salesforce|Google Sheets} for what they've bought and {Zendesk|Gmail|Outlook} for their questions in the last [12 months]. Cover what went well, what went wrong and if it's fixed, and three good questions to ask. Tell me what you couldn't find.",
         steps=[
             ("drawer", "Pulls the history", "Alexander finds every deal, note and date for that one customer.", ["HubSpot"]),
             ("search", "Reads the tickets", "He groups them, so 17 tickets become three or four themes.", ["Zendesk"]),
@@ -127,7 +127,7 @@ JOBS = [
         ],
         apps=["HubSpot", "Zendesk"],
         world="He reads across your apps, so the review covers sales and support together. He can't change anything in either.",
-        apps_note="Your CRM and Zendesk. If you keep notes in Notion or Drive, connect those as well.",
+        apps_note="Your CRM, and Zendesk or the inbox customers write to. If you keep notes in Notion or Drive, connect those as well.",
         runs="Two days before the meeting gives you time to fix something small first.",
         ok="Nothing. The page is for you, and you choose what to share.",
         calc=("Time you spend getting ready", [("Reviews each year", 1, 100, 1, 16, ""), ("Hours to prepare one", 1, 10, 1, 3, " hours")], 1, "hourglass", 300, " hours", "Spent preparing each year", "Use part of the time you save to call the person who works with them every day."),
@@ -140,7 +140,7 @@ JOBS = [
             ("What if our CRM notes are thin?", "He'll tell you where the gaps are. Connect your email too, since the real story is often in there."),
         ],
         final="Name one customer and see their whole year.",
-    ) | {"or": ["Pipedrive", "Salesforce"]},
+    ),
     dict(
         name="Weekly support report", who="Irene", freq="weekly",
         line="Sums up what customers asked about this week, what's still open, and what to fix at the source.",
@@ -153,7 +153,7 @@ JOBS = [
             ("Same as always: returns", "19 tickets", "Most ask who pays for shipping", "Same as always: returns", "Your returns page doesn't say who pays for shipping.\n\nOne sentence there could save about a dozen tickets a week. Want me to write it?"),
             ("Still open", "6 tickets", "Oldest is 4 days", "Still open", "Two are waiting for you, both about refunds over $100.\n\nThe other four wait for the customer to reply."),
         ],
-        prompt="Read my {Zendesk} tickets from the last [7 days]. Group them by what people asked, with the count and how it compares with [the week before]. Tell me what's new, what keeps coming back, and which tickets have been open the longest. End with [one] change that would prevent the most tickets.",
+        prompt="Read customer messages in {Zendesk|Gmail|Outlook} from the last [7 days]. Group them by what people asked, with the count and how it compares with [the week before]. Tell me what's new, what keeps coming back, and which tickets have been open the longest. End with [one] change that would prevent the most tickets.",
         steps=[
             ("drawer", "Reads the week's tickets", "Irene goes by what people wrote, since tags are often wrong.", ["Zendesk"]),
             ("table", "Groups them by topic", "Similar questions land together with a count.", []),
@@ -210,7 +210,7 @@ JOBS = [
             ("What about a bad public review?", "She can write that reply too. Keep it to two sentences and move the rest to a phone call. You'd post it yourself."),
         ],
         final="Tell Irene what went wrong and get a first draft now.",
-    ) | {"or": ["Outlook"]},
+    ),
     dict(
         name="Send a customer survey", who="Cyrus", freq="ask",
         line="Writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short.",
@@ -246,7 +246,7 @@ JOBS = [
             ("What do I do with the answers?", "Pick one thing, fix it, and tell everyone you did. People answer the next survey when the last one changed something."),
         ],
         final="Tell Cyrus what you want to learn from your customers.",
-    ) | {"or": ["Outlook"]},
+    ),
     dict(
         name="Remind customers of appointments", who="Cleo", freq="daily",
         line="Finds tomorrow's appointments and drafts a reminder with the time, place and what to bring.",
@@ -281,7 +281,7 @@ JOBS = [
             ("Can customers move the appointment?", "They can reply, and she'll suggest open times from your calendar. If you use Calendly, put your booking link in the reminder."),
         ],
         final="Let Cleo write tomorrow's reminders.",
-    ) | {"or": ["Calendly", "Outlook"]},
+    ),
     dict(
         name="Follow up on closed tickets", who="Irene", freq="daily",
         line="Checks tickets you solved a few days ago and asks customers if the fix really worked.",
@@ -352,7 +352,7 @@ JOBS = [
             ("Can she tell a hundred people at once?", "For a big group with the same news, Cyrus can send it as a campaign to a list. Irene is better when each person needs their own note."),
         ],
         final="Tell Irene what's late and she'll write to everyone.",
-    ) | {"or": ["Outlook"]},
+    ),
 ]
 
 DEPT = {

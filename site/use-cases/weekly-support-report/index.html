@@ -80,10 +80,21 @@
   .uc-bar span { display: inline-flex; align-items: center; gap: 8px; }
   .uc-rows .app-logo { grid-row: span 2; align-self: center; }
   .uc-draft .uc-from { display: flex; align-items: center; gap: 8px; }
-  .uc-pick { display: inline-flex; align-items: center; gap: 6px; line-height: 1.4; vertical-align: middle; background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 6px 3px 8px; }
-  .uc-pick:hover, .uc-pick:focus-within { border-color: var(--clay); }
-  .uc-pick select { font: inherit; font-weight: 500; color: var(--ink); background: none; border: 0; cursor: pointer; }
-  .uc-pick select:focus { outline: none; }
+  .uc-pick { position: relative; display: inline-block; line-height: 1.4; vertical-align: middle; }
+  .uc-pick > span, .uc-pick button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 500; color: var(--ink); background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 10px 3px 8px; }
+  .uc-pick b { font-weight: 500; }
+  .uc-pick button { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+  .uc-pick button::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 2px; border: solid var(--ink-3); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .15s; }
+  .uc-pick button:hover, .uc-pick button[aria-expanded="true"] { border-color: var(--clay); }
+  .uc-pick button:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-pick button[aria-expanded="true"]::after { transform: translateY(4px) rotate(225deg); }
+  .uc-pick ul { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 50px -20px rgba(46,41,38,.35); transform-origin: top left; animation: uc-pop .14s ease-out; }
+  .uc-pick li { display: flex; align-items: center; gap: 10px; padding: 9px 12px 9px 10px; border-radius: 9px; font-size: 16px; white-space: nowrap; cursor: pointer; }
+  .uc-pick li.at { background: var(--ivory-2); }
+  .uc-pick li[aria-selected="true"] { font-weight: 500; }
+  .uc-pick li[aria-selected="true"]::after { content: ""; width: 5px; height: 10px; margin: -3px 4px 0 auto; border: solid var(--clay); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  @keyframes uc-pop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+  @media (prefers-reduced-motion: reduce) { .uc-pick ul { animation: none; } }
   .uc-world { padding: 88px 0 72px; overflow: hidden; text-align: center; }
   .uc-world h2.big, .uc-all h2.big { margin-bottom: 14px; }
   .uc-world .lead { margin: 0 auto; }
@@ -182,7 +193,7 @@
         <div class="crumb"><a href="/">Home</a> / <a href="/use-cases/">Use cases</a> / <a href="/use-cases/customer-success/">Customer success</a> / Weekly support report</div>
         <h1>What customers asked <span class="clay">and what to do about it.</span></h1>
         <p class="lead">Ticket counts tell you how busy you were. Irene reads the tickets themselves and tells you which questions keep coming back, so you can stop some of them for good.</p>
-        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Read%20my%20Zendesk%20tickets%20from%20the%20last%207%20days.%20Group%20them%20by%20what%20people%20asked%2C%20with%20the%20count%20and%20how%20it%20compares%20with%20the%20week%20before.%20Tell%20me%20what%27s%20new%2C%20what%20keeps%20coming%20back%2C%20and%20which%20tickets%20have%20been%20open%20the%20longest.%20End%20with%20one%20change%20that%20would%20prevent%20the%20most%20tickets.&amp;from=weekly-support-report#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
+        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Read%20customer%20messages%20in%20Zendesk%20from%20the%20last%207%20days.%20Group%20them%20by%20what%20people%20asked%2C%20with%20the%20count%20and%20how%20it%20compares%20with%20the%20week%20before.%20Tell%20me%20what%27s%20new%2C%20what%20keeps%20coming%20back%2C%20and%20which%20tickets%20have%20been%20open%20the%20longest.%20End%20with%20one%20change%20that%20would%20prevent%20the%20most%20tickets.&amp;from=weekly-support-report#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
         <p class="uc-small">Free for 14 days. No card needed.</p>
         <div class="uc-with">Works with <div class="uc-apps"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span></div></div>
         <div class="uc-by"><img src="/img/team/irene-face.webp" alt="" width="34" height="34" loading="lazy"><span><b>Irene</b>, your AI support rep, does this one</span></div>
@@ -207,8 +218,8 @@
   <section class="uc-sec uc-tint" id="try">
     <div class="wrap uc-try">
       <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Irene with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
-      <div class="uc-prompt"><div class="uc-words"><span>Read my </span><span class="uc-pick"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="zendesk">Zendesk</option></select></span><span> tickets from the last </span><input value="7 days" aria-label="7 days, change this" size="7"><span>. Group them by what people asked, with the count and how it compares with </span><input value="the week before" aria-label="the week before, change this" size="16"><span>. Tell me what&#x27;s new, what keeps coming back, and which tickets have been open the longest. End with </span><input value="one" aria-label="one, change this" size="4"><span> change that would prevent the most tickets.</span></div>
-        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Read%20my%20Zendesk%20tickets%20from%20the%20last%207%20days.%20Group%20them%20by%20what%20people%20asked%2C%20with%20the%20count%20and%20how%20it%20compares%20with%20the%20week%20before.%20Tell%20me%20what%27s%20new%2C%20what%20keeps%20coming%20back%2C%20and%20which%20tickets%20have%20been%20open%20the%20longest.%20End%20with%20one%20change%20that%20would%20prevent%20the%20most%20tickets.&amp;from=weekly-support-report#signup">Ask Irene this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Read customer messages in </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-0-1" aria-label="App: Zendesk"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"><b>Zendesk</b></button><ul role="listbox" id="uc-pick-0-1" aria-label="Pick the app" hidden><li role="option" id="uc-pick-0-1-0" aria-selected="true"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="22" height="22" loading="lazy">Zendesk</li><li role="option" id="uc-pick-0-1-1" aria-selected="false"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="22" height="22" loading="lazy">Gmail</li><li role="option" id="uc-pick-0-1-2" aria-selected="false"><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="22" height="22" loading="lazy">Outlook</li></ul></span><span> from the last </span><input value="7 days" aria-label="7 days, change this" size="7"><span>. Group them by what people asked, with the count and how it compares with </span><input value="the week before" aria-label="the week before, change this" size="16"><span>. Tell me what&#x27;s new, what keeps coming back, and which tickets have been open the longest. End with </span><input value="one" aria-label="one, change this" size="4"><span> change that would prevent the most tickets.</span></div>
+        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Read%20customer%20messages%20in%20Zendesk%20from%20the%20last%207%20days.%20Group%20them%20by%20what%20people%20asked%2C%20with%20the%20count%20and%20how%20it%20compares%20with%20the%20week%20before.%20Tell%20me%20what%27s%20new%2C%20what%20keeps%20coming%20back%2C%20and%20which%20tickets%20have%20been%20open%20the%20longest.%20End%20with%20one%20change%20that%20would%20prevent%20the%20most%20tickets.&amp;from=weekly-support-report#signup">Ask Irene this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
 
@@ -224,7 +235,7 @@
     <h2 class="big">How it works</h2>
     <ol class="uc-steps"><li><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Reads the week&#x27;s tickets</b><p>Irene goes by what people wrote, since tags are often wrong.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Groups them by topic</b><p>Similar questions land together with a count.</p></li><li><svg class="fig " data-fig="lighthouse" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Spots what&#x27;s new</b><p>A sudden jump in one topic usually means something broke.</p></li><li><svg class="fig " data-fig="sprout" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Suggests one fix</b><p>Often it&#x27;s a sentence that&#x27;s missing from your website.</p></li></ol>
     <div class="uc-facts">
-      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span></div><p>Zendesk, or the inbox where customers write if you don&#x27;t use a support tool.</p></div>
+      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="20" height="20" loading="lazy">Outlook</span></div><p>Zendesk, or the inbox where customers write if you don&#x27;t use a support tool.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>It runs once when you send the message. To repeat it, save the same words on the Routines page and pick the days and time. Friday afternoon lets you fix a small thing before the weekend rush.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="gate" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What needs your OK</h3><p>Nothing for the report. Posting it anywhere or replying to a ticket waits for you.</p></div>
     </div>
@@ -238,7 +249,7 @@
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">What to try next</h2>
-    <div class="uc-more"><a class="uc-card" href="/use-cases/sort-the-inbox-every-morning/" data-words="sort the inbox every morning goes through new email, answers the easy ones as drafts, and tells you which need you. irene gmail outlook"><svg class="fig " data-fig="mailbox" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Sort the inbox every morning</h3><p>Goes through new email, answers the easy ones as drafts, and tells you which need you.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/follow-up-on-closed-tickets/" data-words="follow up on closed tickets checks tickets you solved a few days ago and asks customers if the fix really worked. irene zendesk"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Follow up on closed tickets</h3><p>Checks tickets you solved a few days ago and asks customers if the fix really worked.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/find-duplicate-issues/" data-words="find duplicate issues finds issues that describe the same problem and suggests which one to keep. cleo linear"><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Find duplicate issues</h3><p>Finds issues that describe the same problem and suggests which one to keep.</p><div class="uc-foot"><span><img src="/img/team/cleo-face.webp" alt="" width="26" height="26" loading="lazy">Cleo</span><div class="uc-mini"><img class="app-logo" src="/img/apps/linear.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
+    <div class="uc-more"><a class="uc-card" href="/use-cases/sort-the-inbox-every-morning/" data-words="sort the inbox every morning goes through new email, answers the easy ones as drafts, and tells you which need you. irene gmail outlook"><svg class="fig " data-fig="mailbox" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Sort the inbox every morning</h3><p>Goes through new email, answers the easy ones as drafts, and tells you which need you.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/follow-up-on-closed-tickets/" data-words="follow up on closed tickets checks tickets you solved a few days ago and asks customers if the fix really worked. irene zendesk"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Follow up on closed tickets</h3><p>Checks tickets you solved a few days ago and asks customers if the fix really worked.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/find-duplicate-issues/" data-words="find duplicate issues finds issues that describe the same problem and suggests which one to keep. cleo linear asana trello"><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Find duplicate issues</h3><p>Finds issues that describe the same problem and suggests which one to keep.</p><div class="uc-foot"><span><img src="/img/team/cleo-face.webp" alt="" width="26" height="26" loading="lazy">Cleo</span><div class="uc-mini"><img class="app-logo" src="/img/apps/linear.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
   </div></section>
 
   <section class="uc-all">
@@ -318,14 +329,61 @@
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
+  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
-  picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));
+  // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
+  picks.forEach((p) => {
+    const b = p.querySelector("button"), list = p.querySelector("ul");
+    if (!b) return;
+    const items = [...list.children];
+    let at = 0;
+    const go = (i) => {
+      at = (i + items.length) % items.length;
+      items.forEach((o, n) => o.classList.toggle("at", n === at));
+      b.setAttribute("aria-activedescendant", items[at].id);
+    };
+    const show = (open) => {
+      list.hidden = !open;
+      b.setAttribute("aria-expanded", String(open));
+      if (!open) { b.removeAttribute("aria-activedescendant"); return; }
+      go(items.findIndex((o) => o.getAttribute("aria-selected") === "true"));
+      // Keep the list on the screen when its button is near the right edge.
+      list.style.left = "0";
+      list.style.left = Math.min(0, document.documentElement.clientWidth - 12 - list.getBoundingClientRect().right) + "px";
+    };
+    const pick = (o) => {
+      items.forEach((x) => x.setAttribute("aria-selected", String(x === o)));
+      b.querySelector("b").textContent = o.textContent;
+      b.querySelector("img").src = o.querySelector("img").src;
+      b.setAttribute("aria-label", "App: " + o.textContent);
+      show(false);
+      link();
+    };
+    // Safari doesn't focus a button on click, and the list closes when its button loses focus.
+    b.addEventListener("mousedown", (e) => { e.preventDefault(); b.focus(); });
+    b.addEventListener("click", () => show(list.hidden));
+    b.addEventListener("blur", () => show(false));
+    b.addEventListener("keydown", (e) => {
+      const open = !list.hidden, k = e.key;
+      if (k === "Escape" || k === "Tab") { if (open) show(false); return; }
+      if (k === "Enter" || k === " ") { if (open) { e.preventDefault(); pick(items[at]); } return; }
+      const to = { ArrowDown: at + 1, ArrowUp: at - 1, Home: 0, End: items.length - 1 }[k];
+      const typed = k.length === 1 && !e.metaKey && !e.ctrlKey ? [...items.keys()].map((n) => (at + 1 + n) % items.length).find((n) => items[n].textContent.toLowerCase().startsWith(k.toLowerCase())) : undefined;
+      if (to === undefined && typed === undefined) return;
+      e.preventDefault();
+      if (!open) show(true);
+      if (typed !== undefined) go(typed); else if (open) go(to);
+    });
+    // The button keeps the focus, so a tap on the list doesn't close it first.
+    list.addEventListener("mousedown", (e) => e.preventDefault());
+    list.addEventListener("click", (e) => { const o = e.target.closest("li"); if (o) pick(o); });
+    items.forEach((o, n) => o.addEventListener("mousemove", () => go(n)));
+  });
   link();
   $("#uc-copy").addEventListener("click", async (e) => {
     const b = e.currentTarget;

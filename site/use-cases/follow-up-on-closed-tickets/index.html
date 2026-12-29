@@ -80,10 +80,21 @@
   .uc-bar span { display: inline-flex; align-items: center; gap: 8px; }
   .uc-rows .app-logo { grid-row: span 2; align-self: center; }
   .uc-draft .uc-from { display: flex; align-items: center; gap: 8px; }
-  .uc-pick { display: inline-flex; align-items: center; gap: 6px; line-height: 1.4; vertical-align: middle; background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 6px 3px 8px; }
-  .uc-pick:hover, .uc-pick:focus-within { border-color: var(--clay); }
-  .uc-pick select { font: inherit; font-weight: 500; color: var(--ink); background: none; border: 0; cursor: pointer; }
-  .uc-pick select:focus { outline: none; }
+  .uc-pick { position: relative; display: inline-block; line-height: 1.4; vertical-align: middle; }
+  .uc-pick > span, .uc-pick button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 500; color: var(--ink); background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 10px 3px 8px; }
+  .uc-pick b { font-weight: 500; }
+  .uc-pick button { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+  .uc-pick button::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 2px; border: solid var(--ink-3); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .15s; }
+  .uc-pick button:hover, .uc-pick button[aria-expanded="true"] { border-color: var(--clay); }
+  .uc-pick button:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-pick button[aria-expanded="true"]::after { transform: translateY(4px) rotate(225deg); }
+  .uc-pick ul { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 50px -20px rgba(46,41,38,.35); transform-origin: top left; animation: uc-pop .14s ease-out; }
+  .uc-pick li { display: flex; align-items: center; gap: 10px; padding: 9px 12px 9px 10px; border-radius: 9px; font-size: 16px; white-space: nowrap; cursor: pointer; }
+  .uc-pick li.at { background: var(--ivory-2); }
+  .uc-pick li[aria-selected="true"] { font-weight: 500; }
+  .uc-pick li[aria-selected="true"]::after { content: ""; width: 5px; height: 10px; margin: -3px 4px 0 auto; border: solid var(--clay); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  @keyframes uc-pop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+  @media (prefers-reduced-motion: reduce) { .uc-pick ul { animation: none; } }
   .uc-world { padding: 88px 0 72px; overflow: hidden; text-align: center; }
   .uc-world h2.big, .uc-all h2.big { margin-bottom: 14px; }
   .uc-world .lead { margin: 0 auto; }
@@ -206,8 +217,8 @@
 
   <section class="uc-sec uc-tint" id="try">
     <div class="wrap uc-try">
-      <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Irene with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
-      <div class="uc-prompt"><div class="uc-words"><span>Look at </span><span class="uc-pick"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="zendesk">Zendesk</option></select></span><span> tickets we solved </span><input value="3 days" aria-label="3 days, change this" size="7"><span> ago. Pick the ones that may not be fixed: repeat problems, people who never replied, or </span><input value="refunds" aria-label="refunds, change this" size="8"><span>. Draft a short follow-up for each one that asks if it&#x27;s working now. Skip people who said thank you. Don&#x27;t send anything until I approve it.</span></div>
+      <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words. One click takes you to Irene with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Look at </span><span class="uc-pick"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"><b>Zendesk</b></span></span><span> tickets we solved </span><input value="3 days" aria-label="3 days, change this" size="7"><span> ago. Pick the ones that may not be fixed: repeat problems, people who never replied, or </span><input value="refunds" aria-label="refunds, change this" size="8"><span>. Draft a short follow-up for each one that asks if it&#x27;s working now. Skip people who said thank you. Don&#x27;t send anything until I approve it.</span></div>
         <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Look%20at%20Zendesk%20tickets%20we%20solved%203%20days%20ago.%20Pick%20the%20ones%20that%20may%20not%20be%20fixed%3A%20repeat%20problems%2C%20people%20who%20never%20replied%2C%20or%20refunds.%20Draft%20a%20short%20follow-up%20for%20each%20one%20that%20asks%20if%20it%27s%20working%20now.%20Skip%20people%20who%20said%20thank%20you.%20Don%27t%20send%20anything%20until%20I%20approve%20it.&amp;from=follow-up-on-closed-tickets#signup">Ask Irene this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
@@ -238,7 +249,7 @@
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">What to try next</h2>
-    <div class="uc-more"><a class="uc-card" href="/use-cases/weekly-support-report/" data-words="weekly support report sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source. irene zendesk"><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Weekly support report</h3><p>Sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/say-sorry-the-right-way/" data-words="say sorry the right way writes an honest apology that says what happened, what you&#x27;re doing, and what comes next. irene gmail outlook"><svg class="fig " data-fig="pen" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Say sorry the right way</h3><p>Writes an honest apology that says what happened, what you&#x27;re doing, and what comes next.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/send-a-customer-survey/" data-words="send a customer survey writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short. cyrus gmail outlook"><svg class="fig " data-fig="faders" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Send a customer survey</h3><p>Writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short.</p><div class="uc-foot"><span><img src="/img/team/cyrus-face.webp" alt="" width="26" height="26" loading="lazy">Cyrus</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
+    <div class="uc-more"><a class="uc-card" href="/use-cases/weekly-support-report/" data-words="weekly support report sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source. irene zendesk gmail outlook"><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Weekly support report</h3><p>Sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/say-sorry-the-right-way/" data-words="say sorry the right way writes an honest apology that says what happened, what you&#x27;re doing, and what comes next. irene gmail outlook"><svg class="fig " data-fig="pen" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Say sorry the right way</h3><p>Writes an honest apology that says what happened, what you&#x27;re doing, and what comes next.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/send-a-customer-survey/" data-words="send a customer survey writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short. cyrus gmail"><svg class="fig " data-fig="faders" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Send a customer survey</h3><p>Writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short.</p><div class="uc-foot"><span><img src="/img/team/cyrus-face.webp" alt="" width="26" height="26" loading="lazy">Cyrus</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
   </div></section>
 
   <section class="uc-all">
@@ -318,14 +329,61 @@
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
+  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
-  picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));
+  // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
+  picks.forEach((p) => {
+    const b = p.querySelector("button"), list = p.querySelector("ul");
+    if (!b) return;
+    const items = [...list.children];
+    let at = 0;
+    const go = (i) => {
+      at = (i + items.length) % items.length;
+      items.forEach((o, n) => o.classList.toggle("at", n === at));
+      b.setAttribute("aria-activedescendant", items[at].id);
+    };
+    const show = (open) => {
+      list.hidden = !open;
+      b.setAttribute("aria-expanded", String(open));
+      if (!open) { b.removeAttribute("aria-activedescendant"); return; }
+      go(items.findIndex((o) => o.getAttribute("aria-selected") === "true"));
+      // Keep the list on the screen when its button is near the right edge.
+      list.style.left = "0";
+      list.style.left = Math.min(0, document.documentElement.clientWidth - 12 - list.getBoundingClientRect().right) + "px";
+    };
+    const pick = (o) => {
+      items.forEach((x) => x.setAttribute("aria-selected", String(x === o)));
+      b.querySelector("b").textContent = o.textContent;
+      b.querySelector("img").src = o.querySelector("img").src;
+      b.setAttribute("aria-label", "App: " + o.textContent);
+      show(false);
+      link();
+    };
+    // Safari doesn't focus a button on click, and the list closes when its button loses focus.
+    b.addEventListener("mousedown", (e) => { e.preventDefault(); b.focus(); });
+    b.addEventListener("click", () => show(list.hidden));
+    b.addEventListener("blur", () => show(false));
+    b.addEventListener("keydown", (e) => {
+      const open = !list.hidden, k = e.key;
+      if (k === "Escape" || k === "Tab") { if (open) show(false); return; }
+      if (k === "Enter" || k === " ") { if (open) { e.preventDefault(); pick(items[at]); } return; }
+      const to = { ArrowDown: at + 1, ArrowUp: at - 1, Home: 0, End: items.length - 1 }[k];
+      const typed = k.length === 1 && !e.metaKey && !e.ctrlKey ? [...items.keys()].map((n) => (at + 1 + n) % items.length).find((n) => items[n].textContent.toLowerCase().startsWith(k.toLowerCase())) : undefined;
+      if (to === undefined && typed === undefined) return;
+      e.preventDefault();
+      if (!open) show(true);
+      if (typed !== undefined) go(typed); else if (open) go(to);
+    });
+    // The button keeps the focus, so a tap on the list doesn't close it first.
+    list.addEventListener("mousedown", (e) => e.preventDefault());
+    list.addEventListener("click", (e) => { const o = e.target.closest("li"); if (o) pick(o); });
+    items.forEach((o, n) => o.addEventListener("mousemove", () => go(n)));
+  });
   link();
   $("#uc-copy").addEventListener("click", async (e) => {
     const b = e.currentTarget;

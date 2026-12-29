@@ -80,10 +80,21 @@
   .uc-bar span { display: inline-flex; align-items: center; gap: 8px; }
   .uc-rows .app-logo { grid-row: span 2; align-self: center; }
   .uc-draft .uc-from { display: flex; align-items: center; gap: 8px; }
-  .uc-pick { display: inline-flex; align-items: center; gap: 6px; line-height: 1.4; vertical-align: middle; background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 6px 3px 8px; }
-  .uc-pick:hover, .uc-pick:focus-within { border-color: var(--clay); }
-  .uc-pick select { font: inherit; font-weight: 500; color: var(--ink); background: none; border: 0; cursor: pointer; }
-  .uc-pick select:focus { outline: none; }
+  .uc-pick { position: relative; display: inline-block; line-height: 1.4; vertical-align: middle; }
+  .uc-pick > span, .uc-pick button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 500; color: var(--ink); background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 10px 3px 8px; }
+  .uc-pick b { font-weight: 500; }
+  .uc-pick button { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+  .uc-pick button::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 2px; border: solid var(--ink-3); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .15s; }
+  .uc-pick button:hover, .uc-pick button[aria-expanded="true"] { border-color: var(--clay); }
+  .uc-pick button:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-pick button[aria-expanded="true"]::after { transform: translateY(4px) rotate(225deg); }
+  .uc-pick ul { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 50px -20px rgba(46,41,38,.35); transform-origin: top left; animation: uc-pop .14s ease-out; }
+  .uc-pick li { display: flex; align-items: center; gap: 10px; padding: 9px 12px 9px 10px; border-radius: 9px; font-size: 16px; white-space: nowrap; cursor: pointer; }
+  .uc-pick li.at { background: var(--ivory-2); }
+  .uc-pick li[aria-selected="true"] { font-weight: 500; }
+  .uc-pick li[aria-selected="true"]::after { content: ""; width: 5px; height: 10px; margin: -3px 4px 0 auto; border: solid var(--clay); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  @keyframes uc-pop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+  @media (prefers-reduced-motion: reduce) { .uc-pick ul { animation: none; } }
   .uc-world { padding: 88px 0 72px; overflow: hidden; text-align: center; }
   .uc-world h2.big, .uc-all h2.big { margin-bottom: 14px; }
   .uc-world .lead { margin: 0 auto; }
@@ -207,7 +218,7 @@
   <section class="uc-sec uc-tint" id="try">
     <div class="wrap uc-try">
       <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Midas with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
-      <div class="uc-prompt"><div class="uc-words"><span>Look ahead at my cash for the next </span><input value="4 weeks" aria-label="4 weeks, change this" size="8"><span>. Start from </span><input value="$12,000" aria-label="$12,000, change this" size="8"><span> in the bank. Use unpaid invoices in </span><span class="uc-pick"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="quickbooks">QuickBooks</option></select></span><span>, and how late each customer usually pays. My regular costs are </span><input value="wages $5,200 a week and rent $2,000 on the 1st" aria-label="wages $5,200 a week and rent $2,000 on the 1st, change this" size="47"><span>. Show each week, flag any that look short, and suggest what I could do.</span></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Look ahead at my cash for the next </span><input value="4 weeks" aria-label="4 weeks, change this" size="8"><span>. Start from </span><input value="$12,000" aria-label="$12,000, change this" size="8"><span> in the bank. Use unpaid invoices in </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-4-1" aria-label="App: QuickBooks"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy"><b>QuickBooks</b></button><ul role="listbox" id="uc-pick-4-1" aria-label="Pick the app" hidden><li role="option" id="uc-pick-4-1-0" aria-selected="true"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="22" height="22" loading="lazy">QuickBooks</li><li role="option" id="uc-pick-4-1-1" aria-selected="false"><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="22" height="22" loading="lazy">Google Sheets</li></ul></span><span>, and how late each customer usually pays. My regular costs are </span><input value="wages $5,200 a week and rent $2,000 on the 1st" aria-label="wages $5,200 a week and rent $2,000 on the 1st, change this" size="47"><span>. Show each week, flag any that look short, and suggest what I could do.</span></div>
         <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Look%20ahead%20at%20my%20cash%20for%20the%20next%204%20weeks.%20Start%20from%20%2412%2C000%20in%20the%20bank.%20Use%20unpaid%20invoices%20in%20QuickBooks%2C%20and%20how%20late%20each%20customer%20usually%20pays.%20My%20regular%20costs%20are%20wages%20%245%2C200%20a%20week%20and%20rent%20%242%2C000%20on%20the%201st.%20Show%20each%20week%2C%20flag%20any%20that%20look%20short%2C%20and%20suggest%20what%20I%20could%20do.&amp;from=look-ahead-at-cash#signup">Ask Midas this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
@@ -224,7 +235,7 @@
     <h2 class="big">How it works</h2>
     <ol class="uc-steps"><li><svg class="fig " data-fig="search" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Lists money due in</b><p>Midas takes your unpaid invoices and the dates they&#x27;re due.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Adjusts for slow payers</b><p>Someone who&#x27;s always ten days late gets counted ten days later.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="faders" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Takes away your costs</b><p>You tell him about wages, rent and tax, because he can&#x27;t see bills you haven&#x27;t paid yet.</p></li><li><svg class="fig " data-fig="steps" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Shows each week</b><p>You see which weeks are thin, with an idea or two for each.</p></li></ol>
     <div class="uc-facts">
-      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy">QuickBooks</span></div><p>QuickBooks, today&#x27;s bank balance and your main costs. Rough numbers are fine to start.</p></div>
+      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy">QuickBooks</span><span><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="20" height="20" loading="lazy">Google Sheets</span></div><p>QuickBooks or a Google Sheet of invoices, today&#x27;s bank balance and your main costs. Rough numbers are fine to start.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>It runs once when you send the message. To repeat it, save the same words on the Routines page and pick the days and time. Do it weekly while money is tight, and every month once it isn&#x27;t.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="gate" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What needs your OK</h3><p>Nothing. It&#x27;s a sketch to help you plan, and no money moves.</p></div>
     </div>
@@ -238,7 +249,7 @@
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">What to try next</h2>
-    <div class="uc-more"><a class="uc-card" href="/use-cases/weekly-cash-summary/" data-words="weekly cash summary shows what came in, what went out and what&#x27;s still owed, in a few plain sentences. midas quickbooks"><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Weekly cash summary</h3><p>Shows what came in, what went out and what&#x27;s still owed, in a few plain sentences.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/list-who-owes-you-money/" data-words="list who owes you money lists every unpaid invoice by customer and age, so you know who to talk to first. midas quickbooks"><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>List who owes you money</h3><p>Lists every unpaid invoice by customer and age, so you know who to talk to first.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/watch-for-price-increases/" data-words="watch for price increases finds emails about higher prices and renewals, and tells you what changes and by when. midas gmail outlook"><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Watch for price increases</h3><p>Finds emails about higher prices and renewals, and tells you what changes and by when.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
+    <div class="uc-more"><a class="uc-card" href="/use-cases/weekly-cash-summary/" data-words="weekly cash summary shows what came in, what went out and what&#x27;s still owed, in a few plain sentences. midas quickbooks google sheets"><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Weekly cash summary</h3><p>Shows what came in, what went out and what&#x27;s still owed, in a few plain sentences.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/list-who-owes-you-money/" data-words="list who owes you money lists every unpaid invoice by customer and age, so you know who to talk to first. midas quickbooks google sheets"><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>List who owes you money</h3><p>Lists every unpaid invoice by customer and age, so you know who to talk to first.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/watch-for-price-increases/" data-words="watch for price increases finds emails about higher prices and renewals, and tells you what changes and by when. midas gmail outlook"><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Watch for price increases</h3><p>Finds emails about higher prices and renewals, and tells you what changes and by when.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
   </div></section>
 
   <section class="uc-all">
@@ -318,14 +329,61 @@
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
+  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
-  picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));
+  // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
+  picks.forEach((p) => {
+    const b = p.querySelector("button"), list = p.querySelector("ul");
+    if (!b) return;
+    const items = [...list.children];
+    let at = 0;
+    const go = (i) => {
+      at = (i + items.length) % items.length;
+      items.forEach((o, n) => o.classList.toggle("at", n === at));
+      b.setAttribute("aria-activedescendant", items[at].id);
+    };
+    const show = (open) => {
+      list.hidden = !open;
+      b.setAttribute("aria-expanded", String(open));
+      if (!open) { b.removeAttribute("aria-activedescendant"); return; }
+      go(items.findIndex((o) => o.getAttribute("aria-selected") === "true"));
+      // Keep the list on the screen when its button is near the right edge.
+      list.style.left = "0";
+      list.style.left = Math.min(0, document.documentElement.clientWidth - 12 - list.getBoundingClientRect().right) + "px";
+    };
+    const pick = (o) => {
+      items.forEach((x) => x.setAttribute("aria-selected", String(x === o)));
+      b.querySelector("b").textContent = o.textContent;
+      b.querySelector("img").src = o.querySelector("img").src;
+      b.setAttribute("aria-label", "App: " + o.textContent);
+      show(false);
+      link();
+    };
+    // Safari doesn't focus a button on click, and the list closes when its button loses focus.
+    b.addEventListener("mousedown", (e) => { e.preventDefault(); b.focus(); });
+    b.addEventListener("click", () => show(list.hidden));
+    b.addEventListener("blur", () => show(false));
+    b.addEventListener("keydown", (e) => {
+      const open = !list.hidden, k = e.key;
+      if (k === "Escape" || k === "Tab") { if (open) show(false); return; }
+      if (k === "Enter" || k === " ") { if (open) { e.preventDefault(); pick(items[at]); } return; }
+      const to = { ArrowDown: at + 1, ArrowUp: at - 1, Home: 0, End: items.length - 1 }[k];
+      const typed = k.length === 1 && !e.metaKey && !e.ctrlKey ? [...items.keys()].map((n) => (at + 1 + n) % items.length).find((n) => items[n].textContent.toLowerCase().startsWith(k.toLowerCase())) : undefined;
+      if (to === undefined && typed === undefined) return;
+      e.preventDefault();
+      if (!open) show(true);
+      if (typed !== undefined) go(typed); else if (open) go(to);
+    });
+    // The button keeps the focus, so a tap on the list doesn't close it first.
+    list.addEventListener("mousedown", (e) => e.preventDefault());
+    list.addEventListener("click", (e) => { const o = e.target.closest("li"); if (o) pick(o); });
+    items.forEach((o, n) => o.addEventListener("mousemove", () => go(n)));
+  });
   link();
   $("#uc-copy").addEventListener("click", async (e) => {
     const b = e.currentTarget;

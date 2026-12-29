@@ -147,10 +147,21 @@ CSS = '''
   .uc-bar span { display: inline-flex; align-items: center; gap: 8px; }
   .uc-rows .app-logo { grid-row: span 2; align-self: center; }
   .uc-draft .uc-from { display: flex; align-items: center; gap: 8px; }
-  .uc-pick { display: inline-flex; align-items: center; gap: 6px; line-height: 1.4; vertical-align: middle; background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 6px 3px 8px; }
-  .uc-pick:hover, .uc-pick:focus-within { border-color: var(--clay); }
-  .uc-pick select { font: inherit; font-weight: 500; color: var(--ink); background: none; border: 0; cursor: pointer; }
-  .uc-pick select:focus { outline: none; }
+  .uc-pick { position: relative; display: inline-block; line-height: 1.4; vertical-align: middle; }
+  .uc-pick > span, .uc-pick button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 500; color: var(--ink); background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 10px 3px 8px; }
+  .uc-pick b { font-weight: 500; }
+  .uc-pick button { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+  .uc-pick button::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 2px; border: solid var(--ink-3); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .15s; }
+  .uc-pick button:hover, .uc-pick button[aria-expanded="true"] { border-color: var(--clay); }
+  .uc-pick button:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-pick button[aria-expanded="true"]::after { transform: translateY(4px) rotate(225deg); }
+  .uc-pick ul { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 50px -20px rgba(46,41,38,.35); transform-origin: top left; animation: uc-pop .14s ease-out; }
+  .uc-pick li { display: flex; align-items: center; gap: 10px; padding: 9px 12px 9px 10px; border-radius: 9px; font-size: 16px; white-space: nowrap; cursor: pointer; }
+  .uc-pick li.at { background: var(--ivory-2); }
+  .uc-pick li[aria-selected="true"] { font-weight: 500; }
+  .uc-pick li[aria-selected="true"]::after { content: ""; width: 5px; height: 10px; margin: -3px 4px 0 auto; border: solid var(--clay); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  @keyframes uc-pop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+  @media (prefers-reduced-motion: reduce) { .uc-pick ul { animation: none; } }
   .uc-world { padding: 88px 0 72px; overflow: hidden; text-align: center; }
   .uc-world h2.big, .uc-all h2.big { margin-bottom: 14px; }
   .uc-world .lead { margin: 0 auto; }
@@ -244,14 +255,61 @@ JS = '''
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
+  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
-  picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));
+  // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
+  picks.forEach((p) => {
+    const b = p.querySelector("button"), list = p.querySelector("ul");
+    if (!b) return;
+    const items = [...list.children];
+    let at = 0;
+    const go = (i) => {
+      at = (i + items.length) % items.length;
+      items.forEach((o, n) => o.classList.toggle("at", n === at));
+      b.setAttribute("aria-activedescendant", items[at].id);
+    };
+    const show = (open) => {
+      list.hidden = !open;
+      b.setAttribute("aria-expanded", String(open));
+      if (!open) { b.removeAttribute("aria-activedescendant"); return; }
+      go(items.findIndex((o) => o.getAttribute("aria-selected") === "true"));
+      // Keep the list on the screen when its button is near the right edge.
+      list.style.left = "0";
+      list.style.left = Math.min(0, document.documentElement.clientWidth - 12 - list.getBoundingClientRect().right) + "px";
+    };
+    const pick = (o) => {
+      items.forEach((x) => x.setAttribute("aria-selected", String(x === o)));
+      b.querySelector("b").textContent = o.textContent;
+      b.querySelector("img").src = o.querySelector("img").src;
+      b.setAttribute("aria-label", "App: " + o.textContent);
+      show(false);
+      link();
+    };
+    // Safari doesn't focus a button on click, and the list closes when its button loses focus.
+    b.addEventListener("mousedown", (e) => { e.preventDefault(); b.focus(); });
+    b.addEventListener("click", () => show(list.hidden));
+    b.addEventListener("blur", () => show(false));
+    b.addEventListener("keydown", (e) => {
+      const open = !list.hidden, k = e.key;
+      if (k === "Escape" || k === "Tab") { if (open) show(false); return; }
+      if (k === "Enter" || k === " ") { if (open) { e.preventDefault(); pick(items[at]); } return; }
+      const to = { ArrowDown: at + 1, ArrowUp: at - 1, Home: 0, End: items.length - 1 }[k];
+      const typed = k.length === 1 && !e.metaKey && !e.ctrlKey ? [...items.keys()].map((n) => (at + 1 + n) % items.length).find((n) => items[n].textContent.toLowerCase().startsWith(k.toLowerCase())) : undefined;
+      if (to === undefined && typed === undefined) return;
+      e.preventDefault();
+      if (!open) show(true);
+      if (typed !== undefined) go(typed); else if (open) go(to);
+    });
+    // The button keeps the focus, so a tap on the list doesn't close it first.
+    list.addEventListener("mousedown", (e) => e.preventDefault());
+    list.addEventListener("click", (e) => { const o = e.target.closest("li"); if (o) pick(o); });
+    items.forEach((o, n) => o.addEventListener("mousemove", () => go(n)));
+  });
   link();
   $("#uc-copy").addEventListener("click", async (e) => {
     const b = e.currentTarget;
@@ -280,16 +338,21 @@ def try_link(p):
     return f"{APP}?ask={urllib.parse.quote(plain_text(p['prompt']))}&from={p['slug']}#signup"
 
 
-def with_picks(text):
-    """The words around the ones to fill in, with each app to pick as its logo and a menu."""
+def with_picks(text, part):
+    """The words around the ones to fill in, with each app to pick as its logo and a menu. `part` keeps the ids apart."""
     out = ""
     for i, w in enumerate(PICK.split(text)):
         if i % 2 == 0:
             out += f"<span>{esc(w)}</span>" if w else ""
             continue
         names = w.split("|")
-        options = "".join(f'<option data-logo="{LOGO[n]}">{esc(n)}</option>' for n in names)
-        out += f'<span class="uc-pick">{logo(names[0])}<select aria-label="Pick the app" autocomplete="off">{options}</select></span>'
+        now = f"{logo(names[0])}<b>{esc(names[0])}</b>"
+        if len(names) == 1:
+            out += f'<span class="uc-pick"><span>{now}</span></span>'
+            continue
+        at = f"uc-pick-{part}-{i}"
+        options = "".join(f'<li role="option" id="{at}-{k}" aria-selected="{"false" if k else "true"}">{logo(n, 22)}{esc(n)}</li>' for k, n in enumerate(names))
+        out += f'<span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="{at}" aria-label="App: {esc(names[0])}">{now}</button><ul role="listbox" id="{at}" aria-label="Pick the app" hidden>{options}</ul></span>'
     return out
 
 
@@ -337,7 +400,7 @@ def page(p):
     go = lambda label, cls: f'<a class="btn {cls} btn-lg" data-try href="{esc(try_link(p))}">{label} <span class="arr">→</span></a>'
     rows = "".join(f'<li><button type="button" aria-pressed="{"true" if i == 0 else "false"}">{mark(r)}<span>{esc(r["name"])}</span><em>{esc(r["value"])}</em><small>{esc(r["why"])}</small></button></li>' for i, r in enumerate(p["rows"]))
     # Odd pieces are the words to fill in.
-    words = "".join(f'<input value="{esc(w)}" aria-label="{esc(w)}, change this" size="{len(w) + 1}">' if i % 2 else with_picks(w) for i, w in enumerate(FILL.split(p["prompt"])))
+    words = "".join(f'<input value="{esc(w)}" aria-label="{esc(w)}, change this" size="{len(w) + 1}">' if i % 2 else with_picks(w, i) for i, w in enumerate(FILL.split(p["prompt"])))
     steps = "".join(f"<li>{figure(f)}<b>{esc(a)}</b><p>{esc(b)}</p>{mini(apps)}</li>" for f, a, b, apps in p["steps"])
     others = [n for n in CAN_USE[who] if n not in p["apps"]]
     names = list(LOGO)
@@ -504,7 +567,7 @@ def fill(p):
         p["sent"] = "In the real app, the email goes out from your own inbox."
     p.setdefault("title", f"{title_case(p['name'])} with AI | Morning Telos")
     p.setdefault("desc", f"{p['line']} Try the sample, then use it free for 14 days.")
-    p.setdefault("try_lead", "Change the orange words" + (" and pick your own apps" if PICK.search(p["prompt"]) else "") + f". One click takes you to {p['who']} with your message typed in and ready to send.")
+    p.setdefault("try_lead", "Change the orange words" + (" and pick your own apps" if any("|" in w for w in PICK.findall(p["prompt"])) else "") + f". One click takes you to {p['who']} with your message typed in and ready to send.")
     p.setdefault("world_head", (f"{p['who']} works in", "the apps you have."))
     first = (p["apps"] + p["sees"] + [None])[0]
     p["rows"] = [dict(zip(("name", "value", "why", "to", "draft", "app"), (*r, first)[:6] if len(r) == 5 else r)) for r in p["rows"]]
@@ -512,6 +575,8 @@ def fill(p):
         # A job that writes to more than one app shows each row's own. A private note has nothing to approve.
         r["from"] = LOGO[r["app"]] if p.get("mixed") else None
         r["quiet"] = r["to"] == "Only you see this"
+    # Every other app they can pick, once each.
+    p["or"] = [n for n in dict.fromkeys([*p["or"], *(n for w in PICK.findall(p["prompt"]) for n in w.split("|"))]) if n not in p["apps"]]
     p["runs"] = (REPEAT if p["freq"] != "ask" else "Whenever you ask in chat.") + " " + p["runs"]
     c = p["calc"]
     p["calc"] = {**dict(zip(("head", "sliders", "times", "shows", "full", "unit", "label", "note"), c)), "lead": "Move the sliders to match your business. It's a rough guess to help you decide if this is worth your time."}
@@ -522,7 +587,8 @@ def fill(p):
 def check(p):
     s = p["slug"]
     ok = lambda yes, why: yes or sys.exit(f"{s}: {why}")
-    n = len(plain_text(p["prompt"]))
+    # The longest message someone can pick, before they type.
+    n = len(PICK.sub(lambda m: max(m[1].split("|"), key=len), FILL.sub(r"\1", p["prompt"])))
     ok(n <= ASK_MAX, f"the message is {n} characters, over {ASK_MAX}")
     ok(p["dept"] in DEPTS and p["freq"] in ("daily", "weekly", "ask"), "dept or freq")
     ok(len(p["title"]) <= 70, f"the title is {len(p['title'])} characters")
@@ -533,7 +599,6 @@ def check(p):
     picks = [n for w in PICK.findall(p["prompt"]) for n in w.split("|")]
     used = {*p["apps"], *p["or"], *picks, *(n for st in p["steps"] for n in st[3])} | ({p["sends"]} if p["sends"] else set())
     ok(used <= {*CAN_USE[p["who"]], *p["sees"]}, f"{p['who']} can't use {used - set(CAN_USE[p['who']])}")
-    ok({*picks} <= {*p["apps"], *p["or"]}, "a pick isn't in apps or or")
     ok("\u2014" not in json.dumps(p, ensure_ascii=False), "has a long dash")
 
 

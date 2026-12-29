@@ -14,7 +14,7 @@ JOBS = [
             ("Glen Park Dental, new lighting", "$3,150", "Sent 4 days ago, no reply yet", "Glen Park Dental", "Hi Dr. Shah,\n\nJust making sure the lighting quote reached you. We can do the work on a Saturday, so you won't need to close.\n\nDo you have any questions I can answer?"),
             ("Tom Becker, deck repair", "$1,900", "Sent 9 days ago, asked about price", "Tom", "Hi Tom,\n\nYou mentioned the deck quote was a little over budget. If we keep the current railings, it comes down to $1,450 and the rest of the work stays the same.\n\nWant me to send that version?"),
         ],
-        prompt="Find quotes in {Pipedrive|HubSpot|Salesforce} with no reply after [3 days]. Draft a short, friendly follow-up for each one from my {Gmail|Outlook}. Mention what they asked about. Show me every draft first, and don't send anything until I say yes.",
+        prompt="Find quotes in {Pipedrive|HubSpot|Salesforce|QuickBooks|Google Sheets} with no reply after [3 days]. Draft a short, friendly follow-up for each one from my {Gmail|Outlook}. Mention what they asked about. Show me every draft first, and don't send anything until I say yes.",
         steps=[
             ("search", "Finds the quiet ones", "Midas looks through your open deals for quotes with no reply after the number of days you picked.", ["Pipedrive"]),
             ("drawer", "Reads the history", "He checks your last emails with that person, so the note mentions what they really asked.", ["Gmail"]),
@@ -36,7 +36,7 @@ JOBS = [
             ("Do I need a CRM?", "It helps, but you can start without one. Tell Midas to look for quotes in your sent email instead, and he'll work from there."),
         ],
         final="Hand Midas your quiet quotes and see the first drafts today.",
-    ) | {"or": ["HubSpot", "Salesforce", "Outlook"]},
+    ),
     dict(
         name="Brief me before every call", who="Midas", freq="daily",
         line="Reads your calendar, CRM and email, then gives you a short brief on each person you'll talk to.",
@@ -50,7 +50,7 @@ JOBS = [
             ("Priya Nair, renewal", "4:00 PM", "Customer for a year, contract ends in 3 weeks", "Before you talk to Priya", "She emailed twice about late reports in May, and thanked you once it was fixed.\n\nDeal value: $4,800 a year.\n\nGood first question: have the reports been on time since?"),
         ],
         label="",
-        prompt="Look at my calls in {Google Calendar|Calendly} for [today]. For each person, read our past emails in {Gmail|Outlook} and their record in {HubSpot|Pipedrive|Salesforce}. Give me [5 lines] on who they are, what we said last, what I promised, and one good first question. Say so if you find nothing.",
+        prompt="Look at my calls in {Google Calendar|Calendly} for [today]. For each person, read our past emails in {Gmail|Outlook} and their record in {HubSpot|Pipedrive|Salesforce|Google Sheets}. Give me [5 lines] on who they are, what we said last, what I promised, and one good first question. Say so if you find nothing.",
         steps=[
             ("calendar", "Opens your day", "Midas lists the calls on your calendar and skips blocks with nobody else in them.", ["Google Calendar"]),
             ("drawer", "Pulls the record", "He finds the person in your CRM, along with any open deal and its notes.", ["HubSpot"]),
@@ -72,7 +72,7 @@ JOBS = [
             ("Can I get the brief for just one call?", "Yes. Ask him about one name, like \"brief me on Dana\", and he'll do only that one."),
         ],
         final="Ask Midas about your next call and see what he finds.",
-    ) | {"or": ["Calendly", "Outlook", "Pipedrive", "Salesforce"]},
+    ),
     dict(
         name="Find new leads that fit", who="Midas", freq="ask",
         line="Searches a business database for people who match your best customers and explains each pick.",
@@ -121,7 +121,7 @@ JOBS = [
             ("Juniper Cafe, menu boards", "$4,200", "23 days still, liked the design", "Juniper Cafe", "Hi Ben,\n\nYou liked the second menu board design, and then I think the patio opening took over.\n\nShould I hold your spot for this month, or is early next month better?"),
             ("Hale Property Group, signs", "$7,300", "31 days still, no reply to two emails", "Hale Property Group", "Hi Stacy,\n\nI haven't heard back, so I'm guessing the signs moved down the list. That's completely fine.\n\nShould I close this for now and check in again in the fall?"),
         ],
-        prompt="Find open deals in {HubSpot|Pipedrive|Salesforce} with no activity in [14 days]. For each one, tell me where we left off, then draft the next message from my {Gmail|Outlook}. If a deal has been still for over [30 days], ask politely if I should close it. Show me everything before it goes out.",
+        prompt="Find open deals in {HubSpot|Pipedrive|Salesforce|Google Sheets} with no activity in [14 days]. For each one, tell me where we left off, then draft the next message from my {Gmail|Outlook}. If a deal has been still for over [30 days], ask politely if I should close it. Show me everything before it goes out.",
         steps=[
             ("clock", "Checks for movement", "Midas looks at the last email, call or note on every open deal.", ["HubSpot"]),
             ("bubbles", "Finds where you left off", "He reads the last exchange to see who was meant to do what.", ["Gmail"]),
@@ -143,7 +143,7 @@ JOBS = [
             ("Can he give up on a deal for me?", "He can draft the \"should I close this?\" note, and he can mark the deal lost once you say so."),
         ],
         final="See which of your deals stopped moving.",
-    ) | {"or": ["Pipedrive", "Salesforce", "Outlook"]},
+    ),
     dict(
         name="Clean up the pipeline", who="Midas", freq="weekly",
         line="Finds deals with old dates, missing details or no next step, and suggests a fix for each one.",
@@ -157,7 +157,7 @@ JOBS = [
             ("Sam Ortega", "No next step", "Good call last week, nothing planned", "Change in HubSpot", "Sam said yes to a site visit, and it never made it into HubSpot.\n\nSuggested: add the task \"Book site visit with Sam\" for Monday."),
         ],
         label="", sent="In the real app, the change is saved in your CRM.", skip="Skipped. The deal stays as it is.",
-        prompt="Go through my open deals in {HubSpot|Pipedrive|Salesforce}. Find ones with a close date in the past, no next step, no contact, or a copy of another deal. For the [10] that matter most, tell me what's wrong and suggest one fix. Don't change anything until I approve it, and never delete a deal.",
+        prompt="Go through my open deals in {HubSpot|Pipedrive|Salesforce|Google Sheets}. Find ones with a close date in the past, no next step, no contact, or a copy of another deal. For the [10] that matter most, tell me what's wrong and suggest one fix. Don't change anything until I approve it, and never delete a deal.",
         steps=[
             ("table", "Reads every open deal", "Midas checks the dates, stages, contacts and next steps.", ["HubSpot"]),
             ("search", "Spots what's off", "Past close dates, twins and deals with no plan go to the top.", []),
@@ -179,7 +179,7 @@ JOBS = [
             ("Does it work if I don't have a CRM?", "Morning Telos has a simple leads list of its own, on Midas's Leads tab. He keeps that one up to date as you go."),
         ],
         final="Let Midas find the first ten things to fix.",
-    ) | {"or": ["Pipedrive", "Salesforce"]},
+    ),
     dict(
         name="Score leads by fit", who="Midas", freq="weekly",
         line="Compares new leads with your best customers and tells you who to call first, and why.",
@@ -193,7 +193,7 @@ JOBS = [
             ("Website form, no name", "Low", "No phone, outside your area", "Why this one is low", "The town is 70 miles away and the form has no phone number.\n\nA short email saying you don't cover the area would be kind. I can draft it."),
         ],
         label="",
-        prompt="Look at the leads added to {HubSpot|Pipedrive|Salesforce} in the last [7 days]. My best customers are [people with more than one property who want yearly service]. Mark each lead high, medium or low, and give me the reason in one line. Put the ones to call today at the top.",
+        prompt="Look at the leads added to {HubSpot|Pipedrive|Salesforce|Google Sheets} in the last [7 days]. My best customers are [people with more than one property who want yearly service]. Mark each lead high, medium or low, and give me the reason in one line. Put the ones to call today at the top.",
         steps=[
             ("keepsake", "Learns your best customer", "You describe them once, or he looks at the deals you've won.", ["HubSpot"]),
             ("table", "Lists the new leads", "Midas gathers what each lead told you: the job, the place and the size.", ["HubSpot"]),
@@ -215,7 +215,7 @@ JOBS = [
             ("Can he reply to the best ones?", "Yes. Connect your email and ask him to draft a reply for the high ones. You'll see each draft first."),
         ],
         final="Show Midas this week's leads and see the order he picks.",
-    ) | {"or": ["Pipedrive", "Salesforce"]},
+    ),
     dict(
         name="Research a prospect", who="Midas", freq="ask",
         line="Looks up a company's size, place and people, and suggests who to talk to and how to open.",
@@ -286,7 +286,7 @@ JOBS = [
             ("How many follow-ups are enough?", "Two after the first is plenty. If three good emails get no answer, more of them won't help."),
         ],
         final="Tell Midas who you want to reach and read the first email today.",
-    ) | {"or": ["Outlook"]},
+    ),
     dict(
         name="Weekly pipeline report", who="Midas", freq="weekly",
         line="Sums up what was won, what was lost, what moved and what needs you, in one page every week.",
@@ -300,7 +300,7 @@ JOBS = [
             ("Needs you", "2 things", "Before Tuesday", "Needs you", "1. Shore Dental wants to talk about price. It's your biggest open deal at $7,800.\n\n2. Fox Legal needs a call or a closed door. I can draft either one."),
         ],
         label="",
-        prompt="Read my pipeline in {HubSpot|Pipedrive|Salesforce} for the last [7 days]. Tell me what we won and lost with the amounts, which deals moved, which got stuck, and what's likely to close [this month]. End with the [2 or 3] things that need me. Keep it to one page and use only real numbers.",
+        prompt="Read my pipeline in {HubSpot|Pipedrive|Salesforce|Google Sheets} for the last [7 days]. Tell me what we won and lost with the amounts, which deals moved, which got stuck, and what's likely to close [this month]. End with the [2 or 3] things that need me. Keep it to one page and use only real numbers.",
         steps=[
             ("table", "Reads the numbers", "Midas pulls the deals that opened, closed or changed stage.", ["HubSpot"]),
             ("steps", "Compares the week", "He sorts them into won, lost, moving and stuck.", []),
@@ -322,7 +322,7 @@ JOBS = [
             ("Can I change what's in it?", "Yes. Change the words in the message, like asking for deals by salesperson, and keep that version for next week."),
         ],
         final="Ask Midas how the week went and get your answer on one page.",
-    ) | {"or": ["Pipedrive", "Salesforce"]},
+    ),
     dict(
         name="Monday call list", who="Midas", freq="weekly",
         line="Picks the people worth calling this week, puts them in order and gives you a line to open with.",
@@ -336,7 +336,7 @@ JOBS = [
             ("3. Joyce Kemp, past customer", "$900 last time", "One year since her last job", "Call Joyce third", "She bought in June last year and was happy.\n\nOpen with: \"It's been a year since we did the windows. How are they holding up?\""),
         ],
         label="",
-        prompt="Go through {Pipedrive|HubSpot|Salesforce} and pick the [8] people I should call this week. Start with anyone who asked for a call, then the deals closest to closing, then [past customers I haven't spoken to in a year]. For each one, give me the reason and one line to open with.",
+        prompt="Go through {Pipedrive|HubSpot|Salesforce|Google Sheets} and pick the [8] people I should call this week. Start with anyone who asked for a call, then the deals closest to closing, then [past customers I haven't spoken to in a year]. For each one, give me the reason and one line to open with.",
         steps=[
             ("search", "Goes through your deals", "Midas looks at open deals, notes and past customers.", ["Pipedrive"]),
             ("dominoes", "Puts them in order", "Anyone who asked for a call goes first, then the deals nearest to a yes.", []),
@@ -358,7 +358,7 @@ JOBS = [
             ("What do I do after a call?", "Tell him in a sentence how it went. He'll draft the note and the next step for your CRM, and save them when you approve."),
         ],
         final="Get your first call list before the coffee is cold.",
-    ) | {"or": ["HubSpot", "Salesforce"]},
+    ),
 ]
 
 DEPT = {

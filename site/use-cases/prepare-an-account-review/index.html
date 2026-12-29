@@ -80,10 +80,21 @@
   .uc-bar span { display: inline-flex; align-items: center; gap: 8px; }
   .uc-rows .app-logo { grid-row: span 2; align-self: center; }
   .uc-draft .uc-from { display: flex; align-items: center; gap: 8px; }
-  .uc-pick { display: inline-flex; align-items: center; gap: 6px; line-height: 1.4; vertical-align: middle; background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 6px 3px 8px; }
-  .uc-pick:hover, .uc-pick:focus-within { border-color: var(--clay); }
-  .uc-pick select { font: inherit; font-weight: 500; color: var(--ink); background: none; border: 0; cursor: pointer; }
-  .uc-pick select:focus { outline: none; }
+  .uc-pick { position: relative; display: inline-block; line-height: 1.4; vertical-align: middle; }
+  .uc-pick > span, .uc-pick button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 500; color: var(--ink); background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 10px 3px 8px; }
+  .uc-pick b { font-weight: 500; }
+  .uc-pick button { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+  .uc-pick button::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 2px; border: solid var(--ink-3); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .15s; }
+  .uc-pick button:hover, .uc-pick button[aria-expanded="true"] { border-color: var(--clay); }
+  .uc-pick button:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-pick button[aria-expanded="true"]::after { transform: translateY(4px) rotate(225deg); }
+  .uc-pick ul { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 50px -20px rgba(46,41,38,.35); transform-origin: top left; animation: uc-pop .14s ease-out; }
+  .uc-pick li { display: flex; align-items: center; gap: 10px; padding: 9px 12px 9px 10px; border-radius: 9px; font-size: 16px; white-space: nowrap; cursor: pointer; }
+  .uc-pick li.at { background: var(--ivory-2); }
+  .uc-pick li[aria-selected="true"] { font-weight: 500; }
+  .uc-pick li[aria-selected="true"]::after { content: ""; width: 5px; height: 10px; margin: -3px 4px 0 auto; border: solid var(--clay); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  @keyframes uc-pop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+  @media (prefers-reduced-motion: reduce) { .uc-pick ul { animation: none; } }
   .uc-world { padding: 88px 0 72px; overflow: hidden; text-align: center; }
   .uc-world h2.big, .uc-all h2.big { margin-bottom: 14px; }
   .uc-world .lead { margin: 0 auto; }
@@ -182,7 +193,7 @@
         <div class="crumb"><a href="/">Home</a> / <a href="/use-cases/">Use cases</a> / <a href="/use-cases/customer-success/">Customer success</a> / Prepare an account review</div>
         <h1>Walk into the review <span class="clay">with the whole story.</span></h1>
         <p class="lead">A yearly review goes well when you remember what happened in March. Alexander collects the deals, the problems and the promises, and lays them out on a page.</p>
-        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Prepare%20a%20one-page%20review%20of%20Summit%20Clinics%20for%20our%20meeting%20on%20Thursday.%20Use%20HubSpot%20for%20what%20they%27ve%20bought%20and%20Zendesk%20for%20their%20tickets%20in%20the%20last%2012%20months.%20Cover%20what%20went%20well%2C%20what%20went%20wrong%20and%20if%20it%27s%20fixed%2C%20and%20three%20good%20questions%20to%20ask.%20Tell%20me%20what%20you%20couldn%27t%20find.&amp;from=prepare-an-account-review#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
+        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Prepare%20a%20one-page%20review%20of%20Summit%20Clinics%20for%20our%20meeting%20on%20Thursday.%20Use%20HubSpot%20for%20what%20they%27ve%20bought%20and%20Zendesk%20for%20their%20questions%20in%20the%20last%2012%20months.%20Cover%20what%20went%20well%2C%20what%20went%20wrong%20and%20if%20it%27s%20fixed%2C%20and%20three%20good%20questions%20to%20ask.%20Tell%20me%20what%20you%20couldn%27t%20find.&amp;from=prepare-an-account-review#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
         <p class="uc-small">Free for 14 days. No card needed.</p>
         <div class="uc-with">Works with <div class="uc-apps"><span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy">HubSpot</span><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span></div></div>
         <div class="uc-by"><img src="/img/team/alexander-face.webp" alt="" width="34" height="34" loading="lazy"><span><b>Alexander</b>, your AI chief of staff, does this one</span></div>
@@ -207,8 +218,8 @@
   <section class="uc-sec uc-tint" id="try">
     <div class="wrap uc-try">
       <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Alexander with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
-      <div class="uc-prompt"><div class="uc-words"><span>Prepare a one-page review of </span><input value="Summit Clinics" aria-label="Summit Clinics, change this" size="15"><span> for our meeting on </span><input value="Thursday" aria-label="Thursday, change this" size="9"><span>. Use </span><span class="uc-pick"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="hubspot">HubSpot</option><option data-logo="pipedrive">Pipedrive</option><option data-logo="salesforce">Salesforce</option></select></span><span> for what they&#x27;ve bought and </span><span class="uc-pick"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="zendesk">Zendesk</option></select></span><span> for their tickets in the last </span><input value="12 months" aria-label="12 months, change this" size="10"><span>. Cover what went well, what went wrong and if it&#x27;s fixed, and three good questions to ask. Tell me what you couldn&#x27;t find.</span></div>
-        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Prepare%20a%20one-page%20review%20of%20Summit%20Clinics%20for%20our%20meeting%20on%20Thursday.%20Use%20HubSpot%20for%20what%20they%27ve%20bought%20and%20Zendesk%20for%20their%20tickets%20in%20the%20last%2012%20months.%20Cover%20what%20went%20well%2C%20what%20went%20wrong%20and%20if%20it%27s%20fixed%2C%20and%20three%20good%20questions%20to%20ask.%20Tell%20me%20what%20you%20couldn%27t%20find.&amp;from=prepare-an-account-review#signup">Ask Alexander this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Prepare a one-page review of </span><input value="Summit Clinics" aria-label="Summit Clinics, change this" size="15"><span> for our meeting on </span><input value="Thursday" aria-label="Thursday, change this" size="9"><span>. Use </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-4-1" aria-label="App: HubSpot"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><b>HubSpot</b></button><ul role="listbox" id="uc-pick-4-1" aria-label="Pick the app" hidden><li role="option" id="uc-pick-4-1-0" aria-selected="true"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="22" height="22" loading="lazy">HubSpot</li><li role="option" id="uc-pick-4-1-1" aria-selected="false"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="22" height="22" loading="lazy">Pipedrive</li><li role="option" id="uc-pick-4-1-2" aria-selected="false"><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="22" height="22" loading="lazy">Salesforce</li><li role="option" id="uc-pick-4-1-3" aria-selected="false"><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="22" height="22" loading="lazy">Google Sheets</li></ul></span><span> for what they&#x27;ve bought and </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-4-3" aria-label="App: Zendesk"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"><b>Zendesk</b></button><ul role="listbox" id="uc-pick-4-3" aria-label="Pick the app" hidden><li role="option" id="uc-pick-4-3-0" aria-selected="true"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="22" height="22" loading="lazy">Zendesk</li><li role="option" id="uc-pick-4-3-1" aria-selected="false"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="22" height="22" loading="lazy">Gmail</li><li role="option" id="uc-pick-4-3-2" aria-selected="false"><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="22" height="22" loading="lazy">Outlook</li></ul></span><span> for their questions in the last </span><input value="12 months" aria-label="12 months, change this" size="10"><span>. Cover what went well, what went wrong and if it&#x27;s fixed, and three good questions to ask. Tell me what you couldn&#x27;t find.</span></div>
+        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Prepare%20a%20one-page%20review%20of%20Summit%20Clinics%20for%20our%20meeting%20on%20Thursday.%20Use%20HubSpot%20for%20what%20they%27ve%20bought%20and%20Zendesk%20for%20their%20questions%20in%20the%20last%2012%20months.%20Cover%20what%20went%20well%2C%20what%20went%20wrong%20and%20if%20it%27s%20fixed%2C%20and%20three%20good%20questions%20to%20ask.%20Tell%20me%20what%20you%20couldn%27t%20find.&amp;from=prepare-an-account-review#signup">Ask Alexander this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
 
@@ -224,7 +235,7 @@
     <h2 class="big">How it works</h2>
     <ol class="uc-steps"><li><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Pulls the history</b><p>Alexander finds every deal, note and date for that one customer.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="search" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Reads the tickets</b><p>He groups them, so 17 tickets become three or four themes.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="book" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Writes one page</b><p>The good, the bad, and whether the bad part was fixed.</p></li><li><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Suggests what to ask</b><p>You get questions that need more than a yes or a no.</p></li></ol>
     <div class="uc-facts">
-      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy">HubSpot</span><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span><span><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="20" height="20" loading="lazy">Pipedrive</span><span><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="20" height="20" loading="lazy">Salesforce</span></div><p>Your CRM and Zendesk. If you keep notes in Notion or Drive, connect those as well.</p></div>
+      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy">HubSpot</span><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span><span><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="20" height="20" loading="lazy">Pipedrive</span><span><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="20" height="20" loading="lazy">Salesforce</span><span><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="20" height="20" loading="lazy">Google Sheets</span><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="20" height="20" loading="lazy">Outlook</span></div><p>Your CRM, and Zendesk or the inbox customers write to. If you keep notes in Notion or Drive, connect those as well.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>Whenever you ask in chat. Two days before the meeting gives you time to fix something small first.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="gate" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What needs your OK</h3><p>Nothing. The page is for you, and you choose what to share.</p></div>
     </div>
@@ -238,7 +249,7 @@
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">What to try next</h2>
-    <div class="uc-more"><a class="uc-card" href="/use-cases/spot-customers-who-may-leave/" data-words="spot customers who may leave compares support tickets with your crm to find customers who are going quiet or getting unhappy. alexander zendesk hubspot pipedrive salesforce"><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Spot customers who may leave</h3><p>Compares support tickets with your CRM to find customers who are going quiet or getting unhappy.</p><div class="uc-foot"><span><img src="/img/team/alexander-face.webp" alt="" width="26" height="26" loading="lazy">Alexander</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/brief-me-before-every-call/" data-words="brief me before every call reads your calendar, crm and email, then gives you a short brief on each person you&#x27;ll talk to. midas google calendar hubspot gmail calendly outlook pipedrive salesforce"><svg class="fig " data-fig="calendar" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Brief me before every call</h3><p>Reads your calendar, CRM and email, then gives you a short brief on each person you&#x27;ll talk to.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/weekly-support-report/" data-words="weekly support report sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source. irene zendesk"><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Weekly support report</h3><p>Sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
+    <div class="uc-more"><a class="uc-card" href="/use-cases/spot-customers-who-may-leave/" data-words="spot customers who may leave compares support tickets with your crm to find customers who are going quiet or getting unhappy. alexander zendesk hubspot gmail outlook pipedrive salesforce google sheets"><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Spot customers who may leave</h3><p>Compares support tickets with your CRM to find customers who are going quiet or getting unhappy.</p><div class="uc-foot"><span><img src="/img/team/alexander-face.webp" alt="" width="26" height="26" loading="lazy">Alexander</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/brief-me-before-every-call/" data-words="brief me before every call reads your calendar, crm and email, then gives you a short brief on each person you&#x27;ll talk to. midas google calendar hubspot gmail calendly outlook pipedrive salesforce google sheets"><svg class="fig " data-fig="calendar" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Brief me before every call</h3><p>Reads your calendar, CRM and email, then gives you a short brief on each person you&#x27;ll talk to.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/weekly-support-report/" data-words="weekly support report sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source. irene zendesk gmail outlook"><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Weekly support report</h3><p>Sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
   </div></section>
 
   <section class="uc-all">
@@ -318,14 +329,61 @@
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
+  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
-  picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));
+  // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
+  picks.forEach((p) => {
+    const b = p.querySelector("button"), list = p.querySelector("ul");
+    if (!b) return;
+    const items = [...list.children];
+    let at = 0;
+    const go = (i) => {
+      at = (i + items.length) % items.length;
+      items.forEach((o, n) => o.classList.toggle("at", n === at));
+      b.setAttribute("aria-activedescendant", items[at].id);
+    };
+    const show = (open) => {
+      list.hidden = !open;
+      b.setAttribute("aria-expanded", String(open));
+      if (!open) { b.removeAttribute("aria-activedescendant"); return; }
+      go(items.findIndex((o) => o.getAttribute("aria-selected") === "true"));
+      // Keep the list on the screen when its button is near the right edge.
+      list.style.left = "0";
+      list.style.left = Math.min(0, document.documentElement.clientWidth - 12 - list.getBoundingClientRect().right) + "px";
+    };
+    const pick = (o) => {
+      items.forEach((x) => x.setAttribute("aria-selected", String(x === o)));
+      b.querySelector("b").textContent = o.textContent;
+      b.querySelector("img").src = o.querySelector("img").src;
+      b.setAttribute("aria-label", "App: " + o.textContent);
+      show(false);
+      link();
+    };
+    // Safari doesn't focus a button on click, and the list closes when its button loses focus.
+    b.addEventListener("mousedown", (e) => { e.preventDefault(); b.focus(); });
+    b.addEventListener("click", () => show(list.hidden));
+    b.addEventListener("blur", () => show(false));
+    b.addEventListener("keydown", (e) => {
+      const open = !list.hidden, k = e.key;
+      if (k === "Escape" || k === "Tab") { if (open) show(false); return; }
+      if (k === "Enter" || k === " ") { if (open) { e.preventDefault(); pick(items[at]); } return; }
+      const to = { ArrowDown: at + 1, ArrowUp: at - 1, Home: 0, End: items.length - 1 }[k];
+      const typed = k.length === 1 && !e.metaKey && !e.ctrlKey ? [...items.keys()].map((n) => (at + 1 + n) % items.length).find((n) => items[n].textContent.toLowerCase().startsWith(k.toLowerCase())) : undefined;
+      if (to === undefined && typed === undefined) return;
+      e.preventDefault();
+      if (!open) show(true);
+      if (typed !== undefined) go(typed); else if (open) go(to);
+    });
+    // The button keeps the focus, so a tap on the list doesn't close it first.
+    list.addEventListener("mousedown", (e) => e.preventDefault());
+    list.addEventListener("click", (e) => { const o = e.target.closest("li"); if (o) pick(o); });
+    items.forEach((o, n) => o.addEventListener("mousemove", () => go(n)));
+  });
   link();
   $("#uc-copy").addEventListener("click", async (e) => {
     const b = e.currentTarget;
