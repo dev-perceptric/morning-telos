@@ -95,6 +95,19 @@ test("the use case pages on the site are the ones the builder makes now", () => 
   for (const [slug, html] of Object.entries(made)) assert.ok(pageOf(slug) === html, `${slug}: run python3 scripts/build_use_case.py`);
 });
 
+test("every page has the same top menu, the one the builder makes, and its links open pages", () => {
+  // The menu in a page. Matches <header class="nav">hi</header>, nothing in <header class="post">hi</header>.
+  // https://regex101.com/?regex=%3Cheader%20class%3D%22nav%22.%2A%3F%3C%5C%2Fheader%3E&flags=s&testString=%3Cheader%20class%3D%22nav%22%3Ehi%3C%2Fheader%3E
+  const HEADER = /<header class="nav".*?<\/header>/s;
+  const [now, count] = JSON.parse(execFileSync("python3", ["-c", "import sys, json; sys.path.insert(0, 'scripts'); import build_menu as m; print(json.dumps([m.header(m.HEADER.search((m.SITE / 'index.html').read_text())[0]), len(m.U.PAGES)]))"], { cwd: ROOT, encoding: "utf8" })) as [string, number];
+  assert.ok(now.includes(`Browse all ${count} jobs`));
+  const files = (readdirSync(new URL("site/", ROOT), { recursive: true }) as string[]).filter((f) => f.endsWith(".html") && !f.startsWith("demo"));
+  for (const f of files) assert.ok(read(`site/${f}`).match(HEADER)?.[0] === now, `${f}: run python3 scripts/build_menu.py`);
+  // Matches href="/blog/", nothing in href="/#how" or href="https://x.com/".
+  // https://regex101.com/?regex=href%3D%22%5C%2F%28%5B%5E%22%23%5D%2B%29%22&flags=g&testString=href%3D%22%2Fblog%2F%22
+  for (const [, to] of now.matchAll(/href="\/([^"#]+)"/g)) assert.ok(existsSync(new URL(`site/${to}index.html`, ROOT)), to);
+});
+
 test("every use case page has its own title, description and heading, and is in the sitemap", () => {
   const map = read("site/sitemap.xml");
   // A tag's text or content. Matches "<title>Hi</title>", nothing in "<title></title>".

@@ -81,11 +81,20 @@
 
 
   /* nav dropdown + mobile menu */
-  $$('.dd').forEach(dd => {
+  // One panel at a time. A mouse opens it on hover; a tap, a click or the keyboard opens and closes it.
+  const dds = $$('.dd'), openDd = one => dds.forEach(dd => { dd.classList.toggle('open', dd === one); $('.dd-btn', dd).setAttribute('aria-expanded', String(dd === one)); });
+  let leaving = 0, touch = false;
+  dds.forEach(dd => {
+    dd.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { clearTimeout(leaving); openDd(dd); } });
+    dd.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') leaving = setTimeout(openDd, 180); });
+    dd.addEventListener('focusout', e => { if (e.relatedTarget && !dd.contains(e.relatedTarget)) openDd(); });
     const b = $('.dd-btn', dd);
-    b.addEventListener('click', e => { e.stopPropagation(); const o = dd.classList.toggle('open'); b.setAttribute('aria-expanded', o); });
+    b.addEventListener('pointerdown', e => { touch = e.pointerType !== 'mouse'; });
+    // A mouse has already opened it by hovering, so its click must not close it again. detail is 0 for the keyboard.
+    b.addEventListener('click', e => { openDd(dd.classList.contains('open') && (touch || !e.detail) ? null : dd); });
   });
-  document.addEventListener('click', e => { $$('.dd.open').forEach(dd => { if (!dd.contains(e.target)) { dd.classList.remove('open'); $('.dd-btn', dd).setAttribute('aria-expanded', 'false'); } }); });
+  document.addEventListener('click', e => { if (!e.target.closest('.dd')) openDd(); });
+  document.addEventListener('keydown', e => { const on = e.key === 'Escape' && $('.dd.open'); if (on) { openDd(); $('.dd-btn', on).focus(); } });
   const mb = $('.menu-btn');
   if (mb && nav) mb.addEventListener('click', () => {
     const o = nav.classList.toggle('menu-open'); mb.setAttribute('aria-expanded', o); $('.mnav', nav).setAttribute('aria-hidden', !o);
