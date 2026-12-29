@@ -1,6 +1,6 @@
 // Archon the Connector's tools: automations that link the business's apps, on our own Activepieces (one Activepieces
 // user and project per workspace, tenant.ts). Reads and drafts run at once:
-//   list_apps, connect_app, list_flows, flow_runs   read, or send the owner to the Automations tab to log in to an app
+//   list_apps, connect_app, list_flows, flow_runs   read, or send the owner to the Jobs page to log in to an app
 //   build_flow                                      writes a new automation as a draft that is off
 // Everything that runs or changes a live automation waits for the owner's approval unless Archon is on autopilot, and
 // runAutomationApproval checks it again before it runs:
@@ -82,7 +82,7 @@ const partsOf = (list: unknown) =>
     .filter((a) => !BLOCKED_ACTIONS.has(str(a.name)))
     .map((a) => ({ name: str(a.name), label: str(a.displayName), about: str(a.description).slice(0, MAX_DESCRIPTION), fields: fieldsOf(a.props) }));
 
-/** Each flow with its last run, for list_flows and the Automations tab. */
+/** Each flow with its last run, for list_flows and the Jobs page. */
 export async function flowsWithRuns(s: Session): Promise<(FlowInfo & { lastRun: { status: string; at: string } | null })[]> {
   const [flows, runs] = await Promise.all([listFlows(s), listRuns(s, { limit: RUNS_FOR_LIST })]);
   return flows.map(flowInfo).map((f) => {
@@ -181,7 +181,7 @@ async function change(tool: string, input: Input, s: Session, deps: AutomationTo
   }
   if (tool === "turn_on_flow") {
     const f = flowInfo(await switchOn(s, id, deps.apps));
-    return f.on ? `"${f.name}" is on.` : `"${f.name}" didn't turn on. Check it on the Automations tab.`;
+    return f.on ? `"${f.name}" is on.` : `"${f.name}" didn't turn on. Check it on the Jobs page.`;
   }
   if (tool === "turn_off_flow") return `"${flowInfo(await switchOff(s, id, deps.apps)).name}" is off.`;
   if (tool === "delete_flow") {
@@ -237,7 +237,7 @@ async function runTool(name: string, input: Input, ctx: ToolContext, deps: Autom
       return data(name, { app: input.app, link: INTEGRATIONS_PATH, note: `Ask the owner to connect it on the Integrations page: ${INTEGRATIONS_PATH}. It connects once for the whole team. Never ask for a password or key in chat. Then check list_apps with this app.` });
     const piece = await appDetails(deps.base, input.app, deps.net);
     if (!piece) return fail("That app isn't one we have, or it can't be used. Check list_apps.");
-    return data(name, { app: shortName(str(piece.name)), link: connectPath(str(piece.name)), note: `Ask the owner to log in to ${str(piece.displayName)} here: ${connectPath(str(piece.name))} (the Automations tab). Never ask for a password or key in chat. Then check list_apps with this app for its login.` });
+    return data(name, { app: shortName(str(piece.name)), link: connectPath(str(piece.name)), note: `Ask the owner to log in to ${str(piece.displayName)} here: ${connectPath(str(piece.name))} (the Jobs page). Never ask for a password or key in chat. Then check list_apps with this app for its login.` });
   }
   if (name === "list_flows") {
     const s = await deps.session(ws, false);

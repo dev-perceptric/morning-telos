@@ -12,6 +12,7 @@ import { renamed, RENAME_MAX, SORT_LABELS, THREADS_CHANGED, threadLink, WHO_LABE
 import { creditsText, type ThreadUsage } from "@/lib/threadUsage";
 import { Icon } from "./icons";
 import { callApi, message, navigate } from "./nav";
+import { to } from "./ui";
 
 /** What changed, sent with THREADS_CHANGED so an open chat's header follows a rename made in the sidebar. */
 export type ThreadsChange = { id: string; title?: string; deleted?: boolean };
@@ -386,6 +387,19 @@ export function ChatLists({
           ) : null}
         </div>
         {recent.length ? recent.slice(0, shown).map((t) => row(t, false)) : <span className="rc none">{view.who === "mine" ? "None of your chats yet" : "No chats yet"}</span>}
+        {recent.length ? (
+          <a
+            className="rc all"
+            href={to("/chats")}
+            onClick={(e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+              e.preventDefault();
+              navigate("/chats");
+            }}
+          >
+            See all chats
+          </a>
+        ) : null}
       </div>
     </>
   );

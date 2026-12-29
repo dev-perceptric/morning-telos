@@ -1,9 +1,9 @@
 "use client";
 
-// Routines: a teammate does the same job on a schedule (supabase/014_routines_skills_memory.sql). Laid out like the
-// old app's Routines page (app/public/app.js renderRoutines): one list with Run now, an on and off switch and delete,
-// and New routine in a side sheet. Everyone in the workspace sees them; editors and up add, pause, delete and run
-// them now. The list runs as the signed-in person, so row level security decides.
+// Jobs on a schedule, called routines in the code and the database (supabase/014_routines_skills_memory.sql): the list
+// on the Jobs page (Jobs.tsx) with Run now, an on and off switch and delete, and the form for a new one. Everyone in the
+// workspace sees them; editors and up add, pause, delete and run them now. The list runs as the signed-in person, so
+// row level security decides.
 // Run now opens a new chat and streams the routine there (POST /api/chat with routineId).
 
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -18,21 +18,21 @@ import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { Drawer, Empty, ErrorText, input, label, PageHead, Switch } from "./ui";
+import { Empty, ErrorText, input, label, Switch } from "./ui";
 
 const COLUMNS = "id, agent, title, instruction, days, at_time, enabled, last_run_at, last_note, last_thread_id";
 
-export function RoutinesPage({ sb, ws, onRun }: { sb: SupabaseClient; ws: Workspace; onRun: (r: Routine) => void }) {
+/** The list. `reloadKey` changes when a job was added. Without `onAdd` this person can't add one. */
+export function RoutineJobs({ sb, ws, reloadKey, onRun, onAdd }: { sb: SupabaseClient; ws: Workspace; reloadKey: number; onRun: (r: Routine) => void; onAdd?: () => void }) {
   const editor = can(ws.role, "editRoutines");
   const [rows, setRows] = useState<Routine[] | null>(() => recall<Routine[]>(`routines:${ws.id}`));
   useKept(`routines:${ws.id}`, rows);
   const [error, setError] = useState("");
-  const [adding, setAdding] = useState(false);
   const [asking, setAsking] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     const { data, error } = await sb.from("routines").select(COLUMNS).eq("workspace_id", ws.id).order("created_at");
-    if (error) return setError(/routines/.test(error.message) ? "Routines aren't set up yet. Try again soon." : error.message);
+    if (error) return setError(/routines/.test(error.message) ? "Jobs on a schedule aren't set up yet. Try again soon." : error.message);
     setError("");
     setRows((data ?? []) as Routine[]);
   }, [sb, ws.id]);
@@ -40,7 +40,7 @@ export function RoutinesPage({ sb, ws, onRun }: { sb: SupabaseClient; ws: Worksp
     // Loading from Supabase on first render is the point of this effect.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     load();
-  }, [load]);
+  }, [load, reloadKey]);
 
   const act = async (fn: () => PromiseLike<{ error: { message: string } | null }>) => {
     setError("");
@@ -49,18 +49,17 @@ export function RoutinesPage({ sb, ws, onRun }: { sb: SupabaseClient; ws: Worksp
     load();
   };
   const full = Boolean(rows && rows.length >= MAX_ROUTINES);
-  const closeForm = useCallback(() => setAdding(false), []);
+  const empty = Boolean(rows && !rows.length);
 
   return (
-    <>
-      <PageHead title="Routines" sub={`Work that runs on a schedule, whether you open the app or not. Times are in ${ws.timezone.replace(/_/g, " ")}.`}>
-        {editor && rows && !full ? (
-          <button type="button" className="btn" onClick={() => setAdding(true)}>
-            <Icon name="plus" small />
-            New routine
-          </button>
-        ) : null}
-      </PageHead>
+    <section className={empty ? "" : "wide"} aria-label="On a schedule">
+      <div className="sh">
+        <h2>
+          <Icon name="clock" small />
+          On a schedule
+        </h2>
+        {rows?.length ? <span className="hint-s">Times are in {ws.timezone.replace(/_/g, " ")}</span> : null}
+      </div>
       {error ? <ErrorText>{error}</ErrorText> : null}
       <div className="card list">
         {rows === null ? null : rows.length ? (
@@ -98,7 +97,7 @@ export function RoutinesPage({ sb, ws, onRun }: { sb: SupabaseClient; ws: Worksp
                         Run now
                       </button>
                       <Switch on={r.enabled} label={`${r.title} on or off`} onChange={(on) => act(() => sb.from("routines").update({ enabled: on }).eq("id", r.id).eq("workspace_id", ws.id))} />
-                      <button type="button" className="icon-btn" aria-label="Delete routine" title="Delete routine" onClick={() => setAsking(r.id)}>
+                      <button type="button" className="icon-btn" aria-label="Delete job" title="Delete job" onClick={() => setAsking(r.id)}>
                         <Icon name="trash" small />
                       </button>
                     </>
@@ -110,25 +109,22 @@ export function RoutinesPage({ sb, ws, onRun }: { sb: SupabaseClient; ws: Worksp
             </div>
           ))
         ) : (
-          <Empty art="clock" title="No routines yet">Example: every Monday at 8am, Leo plans the week&apos;s posts.</Empty>
+          <Empty art="clock" title="Runs at a time you pick">
+            <p>Every Monday at 8:00, Leo plans the week&apos;s posts.</p>
+            {onAdd ? (
+              <button type="button" className="btn mt-4" onClick={onAdd}>
+                Pick a time
+              </button>
+            ) : null}
+          </Empty>
         )}
       </div>
-      {full ? <p className="hint-s">You have {MAX_ROUTINES} routines, the most you can have. Delete one to add another.</p> : null}
-      <Drawer open={adding} title="New routine" onClose={closeForm}>
-        <RoutineForm
-          sb={sb}
-          ws={ws}
-          onSaved={() => {
-            setAdding(false);
-            load();
-          }}
-        />
-      </Drawer>
-    </>
+      {full ? <p className="hint-s">You have {MAX_ROUTINES} jobs on a schedule, the most you can have. Delete one to add another.</p> : null}
+    </section>
   );
 }
 
-function RoutineForm({ sb, ws, onSaved }: { sb: SupabaseClient; ws: Workspace; onSaved: () => void }) {
+export function RoutineForm({ sb, ws, onSaved }: { sb: SupabaseClient; ws: Workspace; onSaved: () => void }) {
   const team = workingAgents();
   const [agent, setAgent] = useState<AgentKey>("social");
   const [title, setTitle] = useState("");
@@ -202,7 +198,7 @@ function RoutineForm({ sb, ws, onSaved }: { sb: SupabaseClient; ws: Workspace; o
       </div>
       {error ? <ErrorText>{error}</ErrorText> : null}
       <button type="submit" className="btn primary" disabled={busy}>
-        {busy ? "Saving..." : "Save routine"}
+        {busy ? "Saving..." : "Save job"}
       </button>
     </form>
   );

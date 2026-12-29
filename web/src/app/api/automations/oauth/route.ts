@@ -9,7 +9,7 @@ import { adminClient, appOrigin } from "@/lib/serverAuth";
 // Back from an app's own sign-in page (POST /api/automations, action oauth). The sealed note (state) says which
 // workspace, person and app; it only opens on this server and runs out after 15 minutes. The person must still be an
 // owner or admin there. Then Activepieces trades the code for a token, in the workspace's own project only, and the
-// person goes back to the Automations tab with one line to show. The code is never logged.
+// person goes back to the Jobs page with one line to show. The code is never logged.
 export const dynamic = "force-dynamic";
 
 function log(message: string) {

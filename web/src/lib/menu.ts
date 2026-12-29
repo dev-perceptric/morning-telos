@@ -1,13 +1,16 @@
-// The app's menu: six places, each with the pages that belong to it. A place with more than one page shows them as
+// The app's menu: six places (five in the sidebar, where chats have their own list), each with the pages that belong to it. A place with more than one page shows them as
 // tabs on top (src/components/App.tsx). Every page keeps its own address, so old links and emails still work.
 // Spaces has no place in the menu for now. Staff still open it from search or its address.
 import type { Route } from "./routes.ts";
 
 type Page = Route["page"];
 /** One page of a place. `count` shows how many approvals are waiting. */
-export type MenuTab = { page: Page; label: string; path: string; count?: boolean };
-/** One place in the menu. `icon` is a name from src/components/icons.tsx. */
-export type MenuItem = { id: string; label: string; path: string; icon: string; tabs: MenuTab[] };
+export type MenuTab = { page: Page; label: string; path: string; icon: string; count?: boolean };
+/**
+ * One place in the menu. `icon` is a name from src/components/icons.tsx. `phoneOnly`: the sidebar leaves it out, because
+ * what it opens is already there (recent chats, with a link to all of them).
+ */
+export type MenuItem = { id: string; label: string; path: string; icon: string; tabs: MenuTab[]; phoneOnly?: boolean };
 
 /** Pages only staff see while we try them on real inboxes. POST /api/mailbox checks the same list on the server. */
 export const STAFF_FIRST: ReadonlySet<string> = new Set(["/inbox", "/spaces"]);
@@ -19,21 +22,18 @@ const PLACES: MenuItem[] = [
     path: "/",
     icon: "home",
     tabs: [
-      { page: "home", label: "Overview", path: "/" },
-      { page: "useCases", label: "Use cases", path: "/use-cases" },
-      { page: "approvals", label: "Approvals", path: "/approvals", count: true },
+      { page: "home", label: "Overview", path: "/", icon: "home" },
+      { page: "useCases", label: "Use cases", path: "/use-cases", icon: "idea" },
+      { page: "approvals", label: "Approvals", path: "/approvals", icon: "checkCircle", count: true },
     ],
   },
-  { id: "chats", label: "Chats", path: "/chats", icon: "message", tabs: [{ page: "chats", label: "Chats", path: "/chats" }] },
+  { id: "chats", label: "Chats", path: "/chats", icon: "message", phoneOnly: true, tabs: [{ page: "chats", label: "Chats", path: "/chats", icon: "message" }] },
   {
     id: "jobs",
     label: "Jobs",
-    path: "/routines",
+    path: "/jobs",
     icon: "clock",
-    tabs: [
-      { page: "routines", label: "Routines", path: "/routines" },
-      { page: "automations", label: "Automations", path: "/automations" },
-    ],
+    tabs: [{ page: "routines", label: "Jobs", path: "/jobs", icon: "clock" }],
   },
   {
     id: "inbox",
@@ -41,8 +41,8 @@ const PLACES: MenuItem[] = [
     path: "/inbox",
     icon: "mail",
     tabs: [
-      { page: "inbox", label: "Email", path: "/inbox" },
-      { page: "meetings", label: "Meetings", path: "/meetings" },
+      { page: "inbox", label: "Email", path: "/inbox", icon: "mail" },
+      { page: "meetings", label: "Meetings", path: "/meetings", icon: "mic" },
     ],
   },
   {
@@ -51,16 +51,16 @@ const PLACES: MenuItem[] = [
     path: "/team",
     icon: "team",
     tabs: [
-      { page: "team", label: "Teammates", path: "/team" },
-      { page: "knowledge", label: "Knowledge", path: "/knowledge" },
-      { page: "memory", label: "Memory", path: "/memory" },
+      { page: "team", label: "Teammates", path: "/team", icon: "team" },
+      { page: "knowledge", label: "Knowledge", path: "/knowledge", icon: "book" },
+      { page: "memory", label: "Memory", path: "/memory", icon: "memory" },
     ],
   },
   // Settings has its own list of sections, and Integrations is one of them.
-  { id: "settings", label: "Settings", path: "/settings", icon: "gear", tabs: [{ page: "settings", label: "Settings", path: "/settings" }] },
+  { id: "settings", label: "Settings", path: "/settings", icon: "gear", tabs: [{ page: "settings", label: "Settings", path: "/settings", icon: "gear" }] },
 ];
 
-const STAFF_PLACE: MenuItem = { id: "staff", label: "Staff", path: "/staff", icon: "shield", tabs: [{ page: "staff", label: "Staff", path: "/staff" }] };
+const STAFF_PLACE: MenuItem = { id: "staff", label: "Staff", path: "/staff", icon: "shield", tabs: [{ page: "staff", label: "Staff", path: "/staff", icon: "shield" }] };
 /** Until customers get the email inbox, that place holds only their meetings, so it says Meetings. */
 const MEETINGS_ONLY = { label: "Meetings", path: "/meetings", icon: "mic" };
 
@@ -80,7 +80,7 @@ export function phoneMenu(items: MenuItem[]): { bar: MenuItem[]; more: MenuItem[
 }
 
 /** Pages that aren't tabs themselves, and the page they belong to. */
-const PARENT: Partial<Record<Page, Page>> = { thread: "chats", agent: "team", knowledgeStart: "knowledge", socialReturn: "settings", billing: "settings", integrations: "settings" };
+const PARENT: Partial<Record<Page, Page>> = { thread: "chats", automations: "routines", agent: "team", knowledgeStart: "knowledge", socialReturn: "settings", billing: "settings", integrations: "settings" };
 /** One chat and one teammate are pages of their own, with no tabs on top. */
 const NO_TABS: ReadonlySet<Page> = new Set<Page>(["thread", "agent"]);
 

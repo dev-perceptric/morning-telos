@@ -1,4 +1,4 @@
-// Logging in to an app for automations, from the Automations tab (POST /api/automations). The login is saved only in
+// Logging in to an app for automations, from the Jobs page (POST /api/automations). The login is saved only in
 // the workspace's own Activepieces project, never in our database.
 //   loginForm       what the screen asks for, from the app's own login (an API key, a user and password, a few
 //                   fields, or "Sign in with ..." for apps that use OAuth)

@@ -23,7 +23,7 @@ export function agentStatus(k: AgentKey, s: { paused: boolean; services: Readonl
   if (s.paused) return { tone: "idle", label: "Paused" };
   const products = a.apps.filter((p) => p !== "*");
   if (products.some((p) => s.services[p] !== "ready")) return { tone: "wait", label: "Setting up" };
-  // Archon logs in to apps on the Automations tab, so a missing app never stops him.
+  // Archon logs in to apps on the Jobs page, so a missing app never stops him.
   if (!products.length && !a.apps.includes("*") && !mayAutomate(k)) {
     const tk = agentToolkits(k);
     if (tk.length && !tk.some((t) => s.connected.includes(t))) return { tone: "wait", label: "Connect an app" };

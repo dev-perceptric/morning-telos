@@ -36,8 +36,7 @@ import { MailInboxPage } from "./MailInbox";
 import { MeetingNotesPage } from "./MeetingNotes";
 import { MemoryPage } from "./Memory";
 import { message, navigate, readLocal, useRoute, writeLocal } from "./nav";
-import { RoutinesPage } from "./Routines";
-import { AutomationsPage } from "./Automations";
+import { JobsPage } from "./Jobs";
 import { SettingsPage, type Workspace } from "./Settings";
 import { SpacesPage } from "./Spaces";
 import { ChatLists, useThreadsChanged } from "./ThreadMenu";
@@ -435,7 +434,7 @@ function Frame2({
           </button>
         </div>
         <nav className="grp" aria-label="Main">
-          {menu.map((n) => (
+          {menu.filter((n) => !n.phoneOnly).map((n) => (
             <a key={n.id} className={`nl${at.place === n.id ? " on" : ""}`} href={n.path} aria-current={current(n)} onClick={(e) => go(e, n.path)}>
               <Icon name={n.icon as IconName} />
               {n.label}
@@ -486,6 +485,7 @@ function Frame2({
             <nav className="tabs subnav" aria-label="Pages here">
               {at.tabs.map((t) => (
                 <a key={t.page} href={t.path} aria-current={at.tab === t.page ? "page" : undefined} onClick={(e) => go(e, t.path)}>
+                  <Icon name={t.icon as IconName} small />
                   {t.label}
                   {t.count && chrome.pending ? <span className="count">{chrome.pending}</span> : null}
                 </a>
@@ -526,10 +526,8 @@ function Frame2({
               <AgentPage key={route.key} sb={sb} ws={ws} agent={route.key} onAsk={ask} />
             ) : route.page === "knowledge" || route.page === "knowledgeStart" ? (
               <KnowledgePage sb={sb} ws={ws} />
-            ) : route.page === "routines" ? (
-              <RoutinesPage sb={sb} ws={ws} onRun={runRoutine} />
-            ) : route.page === "automations" ? (
-              <AutomationsPage key={ws.id} sb={sb} ws={ws} onAsk={ask} />
+            ) : route.page === "routines" || route.page === "automations" ? (
+              <JobsPage key={ws.id} sb={sb} ws={ws} onRun={runRoutine} onAsk={ask} />
             ) : route.page === "integrations" ? (
               <SettingsPage sb={sb} ws={ws} userId={session.user.id} tab="apps" onChanged={onChanged} onGone={onGone} email={email} name={name} onLogout={logout} onAsk={ask} />
             ) : route.page === "memory" ? (
@@ -618,7 +616,7 @@ function Frame2({
 /** Pages that stay on screen when only the id in the address changes, so picking another item doesn't reload the page. */
 const STAY = new Set(["thread", "staff", "approvals"]);
 
-const TITLES: Record<string, string> = { home: "Home", useCases: "Use cases", chats: "Chats", thread: "Chat", team: "Team", inbox: "Inbox", spaces: "Spaces", knowledge: "Knowledge", routines: "Routines", automations: "Automations", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
+const TITLES: Record<string, string> = { home: "Home", useCases: "Use cases", chats: "Chats", thread: "Chat", team: "Team", inbox: "Inbox", spaces: "Spaces", knowledge: "Knowledge", routines: "Jobs", automations: "Jobs", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
 const pageTitle = (r: Route) => (r.page === "agent" ? AGENTS[r.key].god : TITLES[r.page]);
 
 /** Put the cursor in Home's message box once Home is on screen. */
@@ -742,8 +740,7 @@ const PAGES: PaletteItem[] = [
   { label: "Approvals", group: "Pages", path: "/approvals" },
   { label: "Chats", group: "Pages", path: "/chats", keywords: "history conversations messages" },
   { label: "Team", group: "Pages", path: "/team", keywords: "teammates" },
-  { label: "Routines", group: "Pages", path: "/routines", keywords: "jobs schedule" },
-  { label: "Automations", group: "Pages", path: "/automations", keywords: "jobs archon connect apps zapier flows workflows" },
+  { label: "Jobs", group: "Pages", path: "/jobs", keywords: "routines schedule automations archon connect apps zapier flows workflows" },
   { label: "Knowledge", group: "Pages", path: "/knowledge", keywords: "docs" },
   { label: "Memory", group: "Pages", path: "/memory", keywords: "facts" },
   { label: "Meetings", group: "Pages", path: "/meetings", keywords: "calls notes transcript recording zoom meet follow-up" },

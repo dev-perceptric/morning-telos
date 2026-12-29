@@ -14,6 +14,10 @@ test("six places for customers, and Staff on top of that for staff", () => {
   assert.deepEqual(staff.map((i) => i.label), ["Home", "Chats", "Jobs", "Inbox", "Team", "Settings", "Staff"]);
 });
 
+test("the sidebar leaves out Chats, because it lists them itself", () => {
+  for (const items of [customer, staff]) assert.deepEqual(items.filter((i) => i.phoneOnly).map((i) => i.id), ["chats"]);
+});
+
 test("customers never get a link to a staff-first page", () => {
   const paths = customer.flatMap((i) => [i.path, ...i.tabs.map((t) => t.path)]);
   for (const p of STAFF_FIRST) assert.ok(!paths.includes(p), p);
@@ -37,7 +41,8 @@ test("pages that left the menu open from their old address, in their new place",
   const cases: [string, string, Route["page"]][] = [
     ["/use-cases", "home", "useCases"],
     ["/approvals/12", "home", "approvals"],
-    ["/automations", "jobs", "automations"],
+    ["/automations", "jobs", "routines"],
+    ["/routines", "jobs", "routines"],
     ["/jobs", "jobs", "routines"],
     ["/meetings", "inbox", "meetings"],
     ["/knowledge", "team", "knowledge"],
@@ -52,7 +57,8 @@ test("pages that left the menu open from their old address, in their new place",
 
 test("tabs show where a place has more than one page, but not on one chat or one teammate", () => {
   assert.deepEqual(at("/").tabs.map((t) => t.label), ["Overview", "Use cases", "Approvals"]);
-  assert.deepEqual(at("/routines").tabs.map((t) => t.label), ["Routines", "Automations"]);
+  // Work on a schedule and work that starts by itself share one page.
+  assert.deepEqual(at("/jobs").tabs, []);
   assert.deepEqual(at("/meetings").tabs, []);
   assert.deepEqual(at("/meetings", staff).tabs.map((t) => t.label), ["Email", "Meetings"]);
   assert.deepEqual(at("/settings").tabs, []);

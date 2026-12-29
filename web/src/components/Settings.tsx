@@ -300,7 +300,7 @@ function GeneralSettings({ sb, ws, onChanged }: { sb: SupabaseClient; ws: Worksp
             </option>
           ))}
         </select>
-        <small>Routines run on this time zone.</small>
+        <small>Jobs on a schedule use this time zone.</small>
       </div>
       {error ? <ErrorText>{error}</ErrorText> : null}
       {editable ? (

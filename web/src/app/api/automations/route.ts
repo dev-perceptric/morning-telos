@@ -10,7 +10,7 @@ import { envKeyring } from "@/lib/sealing";
 import { adminClient, appOrigin, roleGate } from "@/lib/serverAuth";
 import { NEEDS, type Action } from "@/lib/workspace";
 
-// The Automations tab (src/components/Automations.tsx). POST { workspaceId, action, ... }. Every call reaches
+// The automations on the Jobs page (src/components/Automations.tsx). POST { workspaceId, action, ... }. Every call reaches
 // Activepieces only as this workspace's own user, in its own project (src/lib/automations/tenant.ts).
 //   overview     members: the automations with their last run, and the app logins
 //   apps         members: apps that match { q }

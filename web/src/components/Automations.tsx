@@ -1,22 +1,21 @@
 "use client";
 
-// Automations: what Archon the Connector built to link the business's apps (src/lib/automations), on our own
-// Activepieces. One list of automations with on and off and the last run, the app logins they use, and Connect an app
-// in a side sheet. App logins are saved in the workspace's own Activepieces project, never here. Everything goes
+// Jobs that start when something happens in an app, called automations in the code: what Archon built to link the
+// business's apps (src/lib/automations), on our own Activepieces. The list on the Jobs page (Jobs.tsx) with on and off
+// and the last run, the extra app logins they use, and Connect an app in a side sheet. App logins are saved in the workspace's own Activepieces project, never here. Everything goes
 // through POST /api/automations, which reaches Activepieces only as this workspace.
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { ago } from "@/lib/home";
-import type { AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
 import { Icon } from "./icons";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
-import { Drawer, Empty, ErrorText, input, label, PageHead, Switch } from "./ui";
+import { Drawer, Empty, ErrorText, input, label, Switch } from "./ui";
 
 type Step = { name: string; app: string; action: string; label: string };
 type Flow = { id: string; name: string; on: boolean; unpublishedChanges: boolean; trigger: Step | null; steps: Step[]; lastRun: { status: string; at: string } | null };
@@ -48,7 +47,7 @@ function useAddress(): { open: string | null; note: Note | null; setNote: (n: No
     if (!c) return;
     // Reading the address once on first render is the point of this effect.
     /* eslint-disable react-hooks/set-state-in-effect */
-    if (c === "done") setNote({ ok: true, text: "Connected. Archon can use it in your automations now." });
+    if (c === "done") setNote({ ok: true, text: "Connected. Archon can use it in your jobs now." });
     else if (c === "error") setNote({ ok: false, text: (q.get("reason") ?? "That didn't work. Try again.").slice(0, MAX_REASON) });
     else setOpen(c);
     /* eslint-enable react-hooks/set-state-in-effect */
@@ -62,7 +61,8 @@ function useAddress(): { open: string | null; note: Note | null; setNote: (n: No
   return { open, note, setNote };
 }
 
-export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Workspace; onAsk?: (agent: AgentKey, text?: string) => void }) {
+/** The list. `onAsk` opens a chat with Archon; without it this person can't chat. */
+export function AutomationJobs({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Workspace; onAsk?: () => void }) {
   const admin = can(ws.role, "connectApps");
   const editor = can(ws.role, "approve");
   const [data, setData] = useState<{ on: boolean; flows: Flow[]; logins: Login[] } | null>(() => recall<{ on: boolean; flows: Flow[]; logins: Login[] }>(`automations:${ws.id}`));
@@ -105,21 +105,28 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
   }
 
   return (
-    <>
-      <PageHead title="Automations" sub="Work that starts when something happens in your apps, like a new form or email. Ask Archon what you want done, and he builds it. Nothing turns on until you say so.">
-        {onAsk ? (
-          <button type="button" className="btn" onClick={() => onAsk("web", AUTOMATION_ASK)}>
-            <Icon name="message" small />
-            Ask Archon
-          </button>
-        ) : null}
-      </PageHead>
+    <section className={data && !data.flows.length ? "" : "wide"} aria-label="When something happens">
+      <div className="sh">
+        <h2>
+          <Icon name="bolt" small />
+          When something happens
+        </h2>
+      </div>
       {address.note ? <p className={address.note.ok ? "hint-s" : "err"}>{address.note.text}</p> : null}
       {error ? <ErrorText>{error}</ErrorText> : null}
-      {data && !data.on ? <p className="hint-s">Automations aren&apos;t set up on this server yet. Check back soon.</p> : null}
+      {data && !data.on ? <p className="hint-s">These jobs aren&apos;t set up on this server yet. Check back soon.</p> : null}
 
       <div className="card list">
-        {data && !data.flows.length ? <Empty art="dominoes" title="No automations yet">Ask Archon, like: when a form comes in, add the lead to my CRM and email me.</Empty> : null}
+        {data && !data.flows.length ? (
+          <Empty art="dominoes" title="Starts by itself">
+            <p>When a form comes in, the lead goes into your CRM and you get an email.</p>
+            {onAsk && data.on ? (
+              <button type="button" className="btn mt-4" onClick={onAsk}>
+                Ask Archon
+              </button>
+            ) : null}
+          </Empty>
+        ) : null}
         {(data?.flows ?? []).map((f) => (
             <div key={f.id} className="row rt-row">
               <span className="main">
@@ -143,9 +150,10 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
           ))}
       </div>
 
-      <section className="card pad mt-6">
+      {data && (data.flows.length || data.logins.length) ? (
+      <div className="card pad mt-6">
         <div className="sh">
-          <h2>App logins</h2>
+          <h2>Extra app logins</h2>
           {admin && data?.on ? (
             <button type="button" className="btn sm" onClick={() => setConnecting("")}>
               <Icon name="plus" small />
@@ -158,7 +166,7 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
           <Link className="link" href="/integrations">
             Integrations page
           </Link>
-          . The logins here are extra ones, used in your automations only.
+          . The logins here are extra ones, used by these jobs only.
         </p>
         {data && !data.logins.length ? <p className="hint-s mt-4">No apps are logged in yet.</p> : null}
         {data && data.logins.length ? (
@@ -178,7 +186,8 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
             ))}
           </ul>
         ) : null}
-      </section>
+      </div>
+      ) : null}
 
       <Drawer open={connecting !== null} title="Connect an app" onClose={() => setConnecting(null)}>
         {connecting !== null ? (
@@ -188,13 +197,13 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
             start={connecting}
             onDone={() => {
               setConnecting(null);
-              address.setNote({ ok: true, text: "Connected. Archon can use it in your automations now." });
+              address.setNote({ ok: true, text: "Connected. Archon can use it in your jobs now." });
               void load();
             }}
           />
         ) : null}
       </Drawer>
-    </>
+    </section>
   );
 }
 

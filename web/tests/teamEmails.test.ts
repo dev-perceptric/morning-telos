@@ -148,7 +148,7 @@ test("day 7 shows teammates the owner hasn't used yet, and the digest one line p
   assert.doesNotMatch(d7.text, /- Irene /);
   assert.match(d7.text, /- Cleo can book meetings/);
   const all7 = trialDay7Email(owner, { chats: 9, approvals: 3, routines: 1 }, ["support", "forms", "seo", "web", "social", "sales", "email"]);
-  assert.match(all7.text, /A routine is a good next step/);
+  assert.match(all7.text, /Putting a job on a schedule is a good next step/);
 
   const d = weeklyDigestEmail(owner, { chats: 4, approvals: 2, routines: 0, byAgent: { social: { replies: 3, approvals: 2 }, support: { replies: 1, approvals: 0 }, seo: { replies: 0, approvals: 0 } } }, week, unsub);
   assert.match(d.text, /- Leo sent 3 replies and finished 2 approved jobs\./);
@@ -192,7 +192,7 @@ test("ask= is read, cleaned and capped, and taken out of the address without tou
   assert.equal(withoutAsk("/", "?ask=hi&utm_source=email"), "/?utm_source=email");
   assert.equal(withoutAsk("/", "?ask=hi"), "/");
   assert.equal(withoutAsk("/", "?ask=hi&from=chase-overdue-invoices"), "/");
-  assert.equal(new URL(appLink(owner, "/routines", "tip_routines")).searchParams.get("ask"), null);
+  assert.equal(new URL(appLink(owner, "/jobs", "tip_routines")).searchParams.get("ask"), null);
 });
 
 // ─────────────── when each is due ───────────────

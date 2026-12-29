@@ -35,7 +35,7 @@ export function cleanRoutine(input: { agent?: unknown; title?: unknown; instruct
   if (!isAgentKey(input.agent) || !workingAgents().includes(input.agent)) return { ok: false, error: "Pick a teammate." };
   const title = String(input.title ?? "").replace(/\s+/g, " ").trim();
   const instruction = String(input.instruction ?? "").replace(/\r\n?/g, "\n").trim();
-  if (!title) return { ok: false, error: "Give the routine a name." };
+  if (!title) return { ok: false, error: "Give the job a name." };
   if (title.length > MAX_TITLE) return { ok: false, error: `The name can be up to ${MAX_TITLE} letters.` };
   if (!instruction) return { ok: false, error: "Say what the teammate should do." };
   if (instruction.length > MAX_INSTRUCTION) return { ok: false, error: `Keep what to do under ${MAX_INSTRUCTION.toLocaleString("en-US")} letters.` };

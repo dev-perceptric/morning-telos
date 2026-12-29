@@ -16,7 +16,7 @@ test("cleanRoutine: a working teammate, a name, what to do, at least one day and
   assert.deepEqual(cleanRoutine(ok), { ok: true, value: { agent: "social", title: "Plan the week", instruction: "Draft 5 posts.\nUse photos.", days: [1, 3, 5], at_time: "08:30" } });
   for (const agent of ["sales", "support", "forms", "email"]) assert.equal(cleanRoutine({ ...ok, agent }).ok, true, `${agent} takes routines now`);
   assert.deepEqual(cleanRoutine({ ...ok, agent: "zeus" }), { ok: false, error: "Pick a teammate." });
-  assert.deepEqual(cleanRoutine({ ...ok, title: " " }), { ok: false, error: "Give the routine a name." });
+  assert.deepEqual(cleanRoutine({ ...ok, title: " " }), { ok: false, error: "Give the job a name." });
   assert.equal(cleanRoutine({ ...ok, title: "x".repeat(121) }).ok, false);
   assert.deepEqual(cleanRoutine({ ...ok, instruction: "" }), { ok: false, error: "Say what the teammate should do." });
   assert.equal(cleanRoutine({ ...ok, instruction: "x".repeat(MAX_INSTRUCTION + 1) }).ok, false);

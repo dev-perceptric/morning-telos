@@ -1,4 +1,4 @@
-// What Archon and the Automations tab do in a workspace's own Activepieces project: the apps (pieces), app logins
+// What Archon and the Jobs page do in a workspace's own Activepieces project: the apps (pieces), app logins
 // (app connections), automations (flows) and their runs. Every call goes through the workspace's own Session
 // (tenant.ts), and every flow, run or login Activepieces hands back is checked to be in that workspace's project, on
 // top of Activepieces' own check.

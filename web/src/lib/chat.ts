@@ -9,7 +9,7 @@ export const CHAT_MESSAGES = {
   empty: "Type a message.",
   tooLong: `That message is too long. Keep it under ${MAX_MESSAGE.toLocaleString("en-US")} letters.`,
   badThread: "That chat was not found.",
-  badRoutine: "That routine was not found.",
+  badRoutine: "That job was not found.",
   tooMany: "That's a lot of messages this hour. Try again soon.",
   nothingToRetry: "There is no message to answer again in this chat.",
 } as const;

@@ -175,7 +175,7 @@ export type OwnerMail = {
 };
 
 const count = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
-const statLines = (s: TeamStats) => [count(s.chats, "chat"), count(s.approvals, "approval done", "approvals done"), count(s.routines, "routine run", "routines run")];
+const statLines = (s: TeamStats) => [count(s.chats, "chat"), count(s.approvals, "approval done", "approvals done"), count(s.routines, "scheduled job run", "scheduled jobs run")];
 const dayOf = (at: Date, timezone: string) => at.toLocaleDateString("en-US", { timeZone: timezone, weekday: "long", month: "long", day: "numeric" });
 const timeOf = (at: Date, timezone: string) => at.toLocaleTimeString("en-US", { timeZone: timezone, hour: "numeric", minute: "2-digit" });
 const shortDay = (at: Date, timezone: string) => at.toLocaleDateString("en-US", { timeZone: timezone, month: "short", day: "numeric" });
@@ -207,7 +207,7 @@ export function trialDay7Email(o: OwnerMail, stats: TeamStats, used: AgentKey[] 
     ? [{ t: "p", text: quiet ? "Here's where we could help first:" : "A few of us haven't had a job yet. Here's where we could help next:" }, ...unused.map((k) => personBlock(o, k, UNUSED_LINES[k]!))]
     : [
         { t: "p", text: "You've already worked with most of us. Wonderful!" },
-        { t: "p", text: "A routine is a good next step, so the jobs you repeat happen on their own." },
+        { t: "p", text: "Putting a job on a schedule is a good next step, so the work you repeat happens on its own." },
       ];
   return renderEmail({
     subject: "Your first week with your AI team",
@@ -237,7 +237,7 @@ export function trialDay12Email(o: OwnerMail, ends: Date, plans: string[] = PLAN
       facesBlock(o),
       { t: "p", text: `Your free trial for ${clip(o.workspace, 50)} ends on ${dayOf(ends, o.timezone)} at ${timeOf(ends, o.timezone)}.` },
       { t: "p", text: "Pick a plan before then, and the team keeps going without a break." },
-      { t: "p", text: "Your chats, knowledge and routines all stay right where they are." },
+      { t: "p", text: "Your chats, knowledge and jobs all stay right where they are." },
       { t: "list", items: plans },
     ],
     button: { label: "Pick a plan", url: billingUrl(o, "trial_day12") },

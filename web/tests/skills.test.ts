@@ -134,7 +134,7 @@ test("Archon the Connector has the four automation skills and none of the old si
   assert.equal(systemSkills({ "web/write-a-page": "---\nname: write-a-page\ndescription: d\n---\n# W\n" }).length, 0);
 });
 
-test("Archon's automation skills: logins happen on the Automations tab, nothing goes live without the owner, and the check only reads", () => {
+test("Archon's automation skills: logins happen on the Jobs page, nothing goes live without the owner, and the check only reads", () => {
   for (const n of ["build-an-automation", "connect-an-app", "fix-a-broken-flow"]) assert.match(body(n), /Never ask for a password, key or code in chat/, n);
   assert.match(body("build-an-automation"), /Never turn on an automation without the owner's OK/);
   assert.match(body("fix-a-broken-flow"), /Never change, turn off or delete an automation without the owner's OK/);

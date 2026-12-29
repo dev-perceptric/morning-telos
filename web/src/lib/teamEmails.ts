@@ -242,11 +242,11 @@ export const TOPICS: Topic[] = [
     body: [
       "Archon again, with a quick one.",
       "Is there a job you do every week that you secretly dread?",
-      "A routine hands it to a teammate. You pick the days and the time, and they do it without being asked.",
+      "The Jobs page hands it to a teammate. You pick the days and the time, and they do it without being asked.",
       "The results wait for you in a chat, and anything that needs sending still waits for your OK.",
       "A nice first one: Irene checks your inbox every morning before you start.",
     ],
-    button: { label: "Set up a routine", path: "/routines" },
+    button: { label: "Set up a job", path: "/jobs" },
     done: (u) => u.routines > 0,
   },
   {
@@ -344,7 +344,7 @@ export const TOPICS: Topic[] = [
     body: [
       "Alexander here. It's Friday afternoon. How did the week really go?",
       "Ask me, and I'll pull together what the team did and what needs you next week.",
-      "Make it a routine, and it'll be waiting for you every Friday.",
+      "Put it on a schedule, and it'll be waiting for you every Friday.",
     ],
     button: { label: "Ask Alexander for a report", path: "/", ask: "@Alexander Give me a short report on how this week went." },
   },

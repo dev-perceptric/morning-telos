@@ -1,4 +1,4 @@
-// The Automations tab's routes (POST /api/automations and GET /api/automations/oauth) with a fake database and a fake
+// The Jobs page's automation routes (POST /api/automations and GET /api/automations/oauth) with a fake database and a fake
 // Activepieces behind globalThis.fetch. Any other address fails the test, so nothing reaches a real server.
 // Run with: node --conditions=react-server --test tests/server/*.test.ts (part of npm test).
 

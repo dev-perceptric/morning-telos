@@ -1,6 +1,6 @@
 ---
 name: connect-an-app
-description: Gets one of the business's apps logged in for automations, safely, on the Automations tab. Use it when someone says "connect my CRM", "log in to Google Sheets", "add my Typeform" or "what apps can you use". Do not use it to build the automation itself (use build-an-automation).
+description: Gets one of the business's apps logged in for automations, safely, on the Jobs page. Use it when someone says "connect my CRM", "log in to Google Sheets", "add my Typeform" or "what apps can you use". Do not use it to build the automation itself (use build-an-automation).
 tools: list_apps, connect_app
 ---
 # Connect an app
@@ -16,7 +16,7 @@ An app logged in for automations, with the owner's own login, saved apart from e
 
 ## What you have
 - list_apps: finds the app among about 500, and shows which ones the business already logged in to.
-- connect_app: the link to log in to that app on the Automations tab.
+- connect_app: the link to log in to that app on the Jobs page.
 
 ## Steps
 1. Find the app with list_apps. If two apps fit, ask which one they use.

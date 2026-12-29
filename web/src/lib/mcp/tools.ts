@@ -281,7 +281,7 @@ const listRoutines: Tool = {
     const routines = (rows ?? [])
       .filter((r) => r.workspace_id === ctx.ws && isAgentKey(r.agent))
       .map((r) => ({ id: r.id, who: AGENTS[r.agent as AgentKey].god, title: r.title, does: r.instruction, when: `${daysText(r.days)} at ${timeText(r.at_time)}`, on: r.enabled, last_run_at: r.last_run_at, note: r.last_note }));
-    return textResult({ routines }, routines.length ? undefined : "No routines yet. Add them on the Routines page.");
+    return textResult({ routines }, routines.length ? undefined : "No routines yet. Add them on the Jobs page.");
   },
 };
 
@@ -289,7 +289,7 @@ const runRoutine: Tool = {
   name: "run_routine",
   title: "Run a routine now",
   need: "chat",
-  description: "Run one routine from list_routines now, like Run now on the Routines page. Its teammate does the job in a new chat and you get the answer. Changes wait in Approvals. It can take a minute.",
+  description: "Run one routine from list_routines now, like Run now on the Jobs page. Its teammate does the job in a new chat and you get the answer. Changes wait in Approvals. It can take a minute.",
   inputSchema: { type: "object", properties: { id: { type: "string", description: "The routine's id, from list_routines." } }, required: ["id"], additionalProperties: false },
   annotations: { readOnlyHint: false, destructiveHint: false, openWorldHint: true },
   async run(ctx, args) {

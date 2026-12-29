@@ -208,7 +208,7 @@ test("Cyrus, Cleo, Midas and Irene: their prompts name their apps, where to conn
   assert.match(ESCALATE, /refunds, legal questions, medical questions or angry customers/);
   assert.match(ESCALATE, /send nothing to the customer/);
   for (const k of ["email", "forms", "sales", "chief", "social"] as AgentKey[]) assert.ok(!systemPrompt({ name: "B", website: null }, k, { tools: true, missing: [], teammates: [] }).includes(ESCALATE), k);
-  // Archon's prompt says how he builds automations, that logins happen on the Automations tab, and that nothing turns on
+  // Archon's prompt says how he builds automations, that logins happen on the Jobs page, and that nothing turns on
   // without the owner's OK.
   const heph = systemPrompt({ name: "B", website: null }, "web", { tools: true, writes: "ask", missing: [], teammates: [] });
   for (const t of ["list_apps", "connect_app", "build_flow", "test_flow", "flow_runs"]) assert.ok(heph.includes(t), `Archon's prompt names ${t}`);

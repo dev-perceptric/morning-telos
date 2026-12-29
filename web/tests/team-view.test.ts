@@ -23,7 +23,7 @@ test("agentStatus: paused, setting up, connect an app, working", () => {
   assert.deepEqual(agentToolkits("chief"), []);
 });
 
-test("Archon logs in to apps on the Automations tab, so a missing app never says Connect an app", () => {
+test("Archon logs in to apps on the Jobs page, so a missing app never says Connect an app", () => {
   const none = { paused: false, services: {} as Record<string, string>, connected: [] as string[] };
   assert.deepEqual(agentStatus("web", none), { tone: "ok", label: "Working" });
   assert.deepEqual(agentStatus("web", { ...none, paused: true }), { tone: "idle", label: "Paused" });
