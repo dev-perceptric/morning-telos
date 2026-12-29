@@ -1,6 +1,7 @@
 // Is a reply in a Slack thread meant for the team? In a thread the team already answered in, people ask it more without
 // mentioning it, and they also talk to each other. A fast, cheap Claude call reads the last few messages and says which
 // it is. Any doubt, error or slow answer means no: the team stays quiet, and mentioning it always works.
+// When one person started the thread by asking the team and nobody else spoke, a reply is for the team without a check.
 // Pure: the call comes in as a function, like the router's (src/lib/router.ts). src/lib/slackServer.ts wires it.
 import type Anthropic from "@anthropic-ai/sdk";
 import { ROUTER_MODEL, type RouterAsk, type RouterParams } from "./router.ts";
@@ -77,6 +78,20 @@ export function saysYes(reply: Anthropic.Beta.BetaMessage): boolean {
   }
 }
 
+// Only small words, like "thanks!", "ok got it" or an emoji. It may end the talk or answer a question, so the check still
+// reads it. Rejects "ok, now send it to Sam".
+// https://regex101.com/?flavor=javascript&flags=iu&regex=%5E%28%3F%3A%28%3F%3Aok%7Cokay%7Ck%7Ccool%7Cgreat%7Cnice%7Cperfect%7Cawesome%7Cgot%20it%7Cyes%7Cno%7Csure%7Cthanks%7Cthank%20you%7Cthx%7Cty%7Ccheers%7Cbye%7Clol%7Chaha%7Cso%20much%7Ca%20lot%29%5Cb%7C%5B%5E%5Cp%7BL%7D%5Cp%7BN%7D%3F%5D%29%2A%24&testString=ok%20thanks%21
+const SMALL = /^(?:(?:ok|okay|k|cool|great|nice|perfect|awesome|got it|yes|no|sure|thanks|thank you|thx|ty|cheers|bye|lol|haha|so much|a lot)\b|[^\p{L}\p{N}?])*$/iu;
+
+/** How long after a thread starts the team may be asked and still count as there from the start. */
+const START_MS = 60_000;
+
+/** Whether one person started this thread by asking the team, and nobody else has spoken in it. Then a reply can only be for the team. */
+export function onlyUs(root: string, before: Line[], newest: Line): boolean {
+  const first = Math.min(...before.map((l) => l.at));
+  return before.some((l) => l.by !== null && l.by === newest.by) && first - Number(root) * 1000 < START_MS && before.every((l) => l.by === "team" || l.by === newest.by);
+}
+
 export type ListenDeps = {
   ask: RouterAsk;
   /** Called with the reply, so its tokens are metered. */
@@ -85,11 +100,12 @@ export type ListenDeps = {
   log: (message: string) => void;
 };
 
-/** Whether the newest message is for the team. chat: what the team was asked and answered. side: what people said to each other. Never throws. */
-export async function isForTeam(before: { chat: Line[]; side: Line[] }, newest: Line, d: ListenDeps): Promise<boolean> {
+/** Whether the newest message is for the team. root: the thread, by Slack's time of its first message. chat: what the team was asked and answered. side: what people said to each other. Never throws. */
+export async function isForTeam(before: { root: string; chat: Line[]; side: Line[] }, newest: Line, d: ListenDeps): Promise<boolean> {
   const last = Math.max(...before.chat.map((l) => l.at));
   if (!before.chat.length || before.side.filter((l) => l.at > last).length >= QUIET_AFTER) return false;
   const lines = [...before.chat, ...before.side].sort((a, b) => a.at - b.at);
+  if (onlyUs(before.root, lines, newest) && !SMALL.test(newest.text)) return true;
   try {
     const reply = await d.ask(listenRequest(lines, newest), AbortSignal.timeout(LISTEN_TIMEOUT_MS));
     await d.onReply(reply).catch((e) => d.log(`A Slack reply check's usage wasn't saved: ${String((e as Error)?.message ?? e).slice(0, 300)}`));

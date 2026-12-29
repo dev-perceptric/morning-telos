@@ -69,7 +69,7 @@ async function forTeam(db: SupabaseClient, t: Thread & { chat: string }, line: L
   const said = rows
     .filter((m) => m.role !== "note" && slackPlace(m.meta) === "channel")
     .map((m): Line => ({ at: Date.parse(m.created_at), by: m.role === "agent" ? "team" : typeof m.meta?.by === "string" ? m.meta.by : null, text: m.content }));
-  return isForTeam({ chat: said, side: asides.read(threadKey(t), Date.now()) }, line, {
+  return isForTeam({ root: t.root, chat: said, side: asides.read(threadKey(t), Date.now()) }, line, {
     ask: claudeRouter(client as Parameters<typeof claudeRouter>[0], LISTEN_TIMEOUT_MS),
     log,
     onReply: async (m) => {
