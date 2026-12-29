@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import test from "node:test";
-import { askFromLink, ASK_MAX, withoutAsk } from "../src/lib/emailLinks.ts";
+import { askFromLink, ASK_MAX, ASK_WAIT_MS, askToKeep, keptAsk, withoutAsk } from "../src/lib/emailLinks.ts";
 import { esc, renderEmail, type Email } from "../src/lib/emailKit.ts";
 import { agentLine, aiAllowanceEmail, trialDay12Email, trialDay7Email, trialEndedEmail, trialLastDayEmail, weeklyDigestEmail } from "../src/lib/emails.ts";
 import { dueEmails, isOptional, needsUsage, nextTrialTip, TIP_DAYS, weeklyTopic, type LifecycleWorkspace } from "../src/lib/lifecycle.ts";
@@ -171,6 +171,18 @@ test("pictures only show from https addresses", () => {
 
 // ─────────────── links ───────────────
 
+test("a message waits for someone to finish signing up, for a day", () => {
+  const now = 1_800_000_000_000, raw = askToKeep("?ask=%40Midas%20find%20late%20invoices&from=chase-overdue-invoices", now);
+  assert.deepEqual(keptAsk(raw, now + 60_000), { text: "@Midas find late invoices", from: "chase-overdue-invoices" });
+  assert.deepEqual(keptAsk(raw, now), keptAsk(raw, now + ASK_WAIT_MS));
+  assert.equal(keptAsk(raw, now + ASK_WAIT_MS + 1), null);
+  assert.equal(keptAsk(raw, now - 1), null);
+  assert.equal(keptAsk(askToKeep("?ask=hi&from=../x", now), now)?.from, null);
+  for (const nothing of ["", "?from=x", "?ask=%20"]) assert.equal(askToKeep(nothing, now), null);
+  for (const broken of [null, "", "{", "null", "3", '{"text":5,"at":1}', '{"text":"hi"}']) assert.equal(keptAsk(broken, now), null);
+  assert.equal(keptAsk(JSON.stringify({ text: "x".repeat(900), at: now }), now)!.text.length, ASK_MAX);
+});
+
 test("ask= is read, cleaned and capped, and taken out of the address without touching the rest", () => {
   assert.equal(askFromLink("?ask=%40Leo%20plan%20my%20week&utm_source=email"), "@Leo plan my week");
   assert.equal(askFromLink("?ask=a%0A%0Db%00c"), "a b c");
@@ -179,6 +191,7 @@ test("ask= is read, cleaned and capped, and taken out of the address without tou
   assert.equal(askFromLink(`?ask=${"x".repeat(900)}`)!.length, ASK_MAX);
   assert.equal(withoutAsk("/", "?ask=hi&utm_source=email"), "/?utm_source=email");
   assert.equal(withoutAsk("/", "?ask=hi"), "/");
+  assert.equal(withoutAsk("/", "?ask=hi&from=chase-overdue-invoices"), "/");
   assert.equal(new URL(appLink(owner, "/routines", "tip_routines")).searchParams.get("ask"), null);
 });
 

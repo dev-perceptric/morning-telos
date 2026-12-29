@@ -5,11 +5,11 @@
 // signed in; on a phone a top bar and a bottom tab bar with More.
 
 import { keepFor } from "@/lib/kept";
-import { askFromLink, withoutAsk } from "@/lib/emailLinks";
+import { askFromLink, askToKeep, keptAsk, withoutAsk } from "@/lib/emailLinks";
 import type { Session, SupabaseClient } from "@supabase/supabase-js";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import type { StoredFile } from "@/lib/attachments";
-import { identify, inWorkspace, isRecent, pageView, resetAnalytics, trackOnce } from "@/lib/analytics";
+import { identify, inWorkspace, isRecent, pageView, resetAnalytics, track, trackOnce } from "@/lib/analytics";
 import { initial, paletteMatch, type PaletteItem } from "@/lib/home";
 import type { ModelChoice } from "@/lib/models";
 import { menuAt, menuFor, phoneMenu, STAFF_FIRST, type MenuItem } from "@/lib/menu";
@@ -49,6 +49,7 @@ import { btnPrimary, btnSecondary, Drawer, ErrorText, Frame, input, label, Notic
 
 // An invite token waits here from the moment the link is opened until the person is signed in.
 const INVITE_KEY = "mt.invite";
+const ASK_KEY = "mt.ask";
 // The workspace on screen, for people in more than one.
 const WS_KEY = "mt.workspace";
 const NOTICE_KEY = "mt.notice";
@@ -77,6 +78,11 @@ export function App({ supabase, turnstileSiteKey, google = false }: { supabase: 
     setConnect(null);
     if (connectQuery(window.location.pathname, window.location.search)) navigate("/", true);
   }, []);
+  // A link with a message typed in keeps it in the browser, so it's still there after someone new signs up.
+  useState(() => {
+    const ask = askToKeep(window.location.search, Date.now());
+    if (ask) writeLocal(ASK_KEY, ask);
+  });
   // Read once on load: the site's "Start free trial" link (#signup or /signup) opens the sign-up form.
   const [signup] = useState(() => wantsSignup(window.location.pathname, window.location.hash));
 
@@ -336,8 +342,9 @@ function Frame2({
   const [more, setMore] = useState(false);
   // What's typed on Home, the model picked there, the first message of a chat being started, and the chat this tab
   // started (its page keeps streaming while the address changes from /chat to /chat/<id>).
-  // A link from one of our emails with ask=<message> starts with that message typed in (src/lib/emailLinks.ts).
-  const [draft, setDraft] = useState(() => askFromLink(window.location.search) ?? "");
+  // A link from the website or one of our emails with ask=<message> starts with that message typed in (src/lib/emailLinks.ts).
+  const [linkAsk] = useState(() => keptAsk(readLocal(ASK_KEY) ?? askToKeep(window.location.search, Date.now()), Date.now()));
+  const [draft, setDraft] = useState(() => linkAsk?.text ?? "");
   const [model, setModel] = useState<ModelChoice>("auto");
   const [start, setStart] = useState<StartChat | null>(null);
   const [ownThread, setOwnThread] = useState<string | null>(null);
@@ -378,11 +385,13 @@ function Frame2({
   }, []);
   // Then the message is taken out of the address, so a reload doesn't type it in again, and Home opens with it.
   useEffect(() => {
-    if (askFromLink(window.location.search) === null) return;
-    window.history.replaceState(null, "", withoutAsk(window.location.pathname, window.location.search));
+    if (!linkAsk) return;
+    if (readLocal(ASK_KEY) !== null) track("ask_opened", { page: linkAsk.from });
+    writeLocal(ASK_KEY, null);
+    if (askFromLink(window.location.search) !== null) window.history.replaceState(null, "", withoutAsk(window.location.pathname, window.location.search));
     navigate("/");
     focusComposer();
-  }, []);
+  }, [linkAsk]);
   const newChat = useCallback(() => {
     navigate("/");
     focusComposer();

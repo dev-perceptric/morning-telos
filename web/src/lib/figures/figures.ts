@@ -21,54 +21,54 @@ export type Shape = { d: string; look: Look; opacity?: number };
 export const FIGURES = ["stamp", "bubbles", "clock", "dominoes", "book", "keepsake", "table", "mailbox", "steps", "lighthouse", "plane", "sprout"] as const;
 export type FigureName = (typeof FIGURES)[number];
 
-type View = { C: Camera; P: Projector; front: (q: Sample) => boolean };
+export type View = { C: Camera; P: Projector; front: (q: Sample) => boolean };
 /** `seconds` is one loop, `still` the moment shown when motion is off, `reach` the space the figure needs around its middle. */
-type Figure = { seconds: number; still: number; scale: number; reach: { r: number; top: number }; draw: (v: View, t: number) => Shape[] };
+export type Figure = { seconds: number; still: number; scale: number; reach: { r: number; top: number }; draw: (v: View, t: number) => Shape[] };
 
 /* ---------- time ---------- */
 
-const glide = bezier(0.32, 0.72, 0, 1);
-const swing = bezier(0.65, 0, 0.35, 1);
-const drop = bezier(0.55, 0, 0.9, 0.5);
+export const glide = bezier(0.32, 0.72, 0, 1);
+export const swing = bezier(0.65, 0, 0.35, 1);
+export const drop = bezier(0.55, 0, 0.9, 0.5);
 type Ease = (p: number) => number;
 /** 0 before `at`, 1 once `dur` seconds have passed, eased in between. */
-const step = (t: number, at: number, dur: number, ease: Ease = swing) => ease(clamp((t - at) / dur, 0, 1));
+export const step = (t: number, at: number, dur: number, ease: Ease = swing) => ease(clamp((t - at) / dur, 0, 1));
 /** Up from `at`, and back down from `off`. */
-const hold = (t: number, at: number, off: number, dur: number, ease: Ease = swing) => step(t, at, dur, ease) - step(t, off, dur, ease);
+export const hold = (t: number, at: number, off: number, dur: number, ease: Ease = swing) => step(t, at, dur, ease) - step(t, off, dur, ease);
 /** A bounce that dies out, from the moment something lands. */
-const settle = (t: number, at: number, size: number) => (t < at ? 0 : size * Math.exp(-(t - at) * 6) * Math.sin((t - at) * 22));
-const TAU = Math.PI * 2;
+export const settle = (t: number, at: number, size: number) => (t < at ? 0 : size * Math.exp(-(t - at) * 6) * Math.sin((t - at) * 22));
+export const TAU = Math.PI * 2;
 
 /* ---------- solids ---------- */
 
-const move = (ring: Ring, x: number, y: number): Ring => ring.map((q) => ({ ...q, u: q.u + x, v: q.v + y }));
+export const move = (ring: Ring, x: number, y: number): Ring => ring.map((q) => ({ ...q, u: q.u + x, v: q.v + y }));
 
-function solid(v: View, ring: Ring, inner: Ring | null, z0: number, z1: number, look: Look = "solid", opacity?: number): Shape[] {
+export function solid(v: View, ring: Ring, inner: Ring | null, z0: number, z1: number, look: Look = "solid", opacity?: number): Shape[] {
   const p = prism(v.P, v.front, ring, inner, z0, z1);
   return [{ d: p.sil, look, opacity }, ...(p.crease ? [{ d: p.crease, look: "inner" as const, opacity }] : [])];
 }
 /** A box with rounded corners. `bevel` is how far its inner line sits from the edge, 0 for none. */
-const box = (v: View, x0: number, y0: number, x1: number, y1: number, r: number, z0: number, z1: number, look?: Look, bevel = 2, opacity?: number) =>
+export const box = (v: View, x0: number, y0: number, x1: number, y1: number, r: number, z0: number, z1: number, look?: Look, bevel = 2, opacity?: number) =>
   solid(v, rrect(x0, y0, x1, y1, r, 6), bevel ? rrect(x0 + bevel, y0 + bevel, x1 - bevel, y1 - bevel, Math.max(0.5, r - bevel), 6) : null, z0, z1, look, opacity);
 /** A round slab. */
-const disc = (v: View, x: number, y: number, r: number, z0: number, z1: number, look?: Look, bevel = 2) =>
+export const disc = (v: View, x: number, y: number, r: number, z0: number, z1: number, look?: Look, bevel = 2) =>
   solid(v, move(circ(r, 48), x, y), bevel ? move(circ(r - bevel, 48), x, y) : null, z0, z1, look);
 /** A round solid whose top and foot differ in size, like a pot or a tower. */
-const cone = (v: View, r0: number, r1: number, z0: number, z1: number, look: Look = "solid"): Shape => ({ d: poly(hull(ringAt(v.P, circ(r0, 48), z0).concat(ringAt(v.P, circ(r1, 48), z1)))), look });
+export const cone = (v: View, r0: number, r1: number, z0: number, z1: number, look: Look = "solid"): Shape => ({ d: poly(hull(ringAt(v.P, circ(r0, 48), z0).concat(ringAt(v.P, circ(r1, 48), z1)))), look });
 /** A squashed ball: the grip of a stamp. */
-const dome = (v: View, r: number, tall: number, z: number) =>
+export const dome = (v: View, r: number, tall: number, z: number) =>
   poly(hull([-80, -55, -30, 0, 30, 55, 80].flatMap((a) => ringAt(v.P, circ(r * Math.cos(rad(a)), 32), z + tall * Math.sin(rad(a))))));
 /** The near half of a circle at height z: a band round a tower. */
 const band = (v: View, r: number, z: number): Shape => ({ d: open(ringAt(v.P, run(circ(r, 48), v.front), z)), look: "inner" });
 /** Points in the world as one closed shape, or as a line. */
-const flat = (v: View, pts: Vec3[], look: Look, opacity?: number): Shape => ({ d: poly(pts.map((p) => v.P(...p))), look, opacity });
-const line = (v: View, pts: Vec3[], look: Look, opacity?: number): Shape => ({ d: open(pts.map((p) => v.P(...p))), look, opacity });
+export const flat = (v: View, pts: Vec3[], look: Look, opacity?: number): Shape => ({ d: poly(pts.map((p) => v.P(...p))), look, opacity });
+export const line = (v: View, pts: Vec3[], look: Look, opacity?: number): Shape => ({ d: open(pts.map((p) => v.P(...p))), look, opacity });
 /** Solids joined into one: the outline goes round all of them, with no line where they meet. */
-const joined = (parts: string[], accent = false): Shape[] => [
+export const joined = (parts: string[], accent = false): Shape[] => [
   { d: parts.join(""), look: accent ? "wideAccent" : "wide" },
   { d: parts.join(""), look: "fill" },
 ];
-const nearer = (a: { x: number; y: number }, b: { x: number; y: number }) => a.x + a.y - (b.x + b.y);
+export const nearer = (a: { x: number; y: number }, b: { x: number; y: number }) => a.x + a.y - (b.x + b.y);
 
 /** A box placed anywhere by `at`, so it can lean or fall. Its faces that show meet in quiet lines. */
 function block(v: View, w: number, d: number, h: number, at: (x: number, y: number, z: number) => Vec3, look: Look = "solid"): Shape[] {
@@ -121,7 +121,7 @@ const stamp: Figure = {
 };
 
 /** A point on an upright board facing us from the left: across it, up it. */
-const upright = (y: number, ring: Vec2[]) => ring.map(([x, z]): Vec3 => [x, y, z]);
+export const upright = (y: number, ring: Vec2[]) => ring.map(([x, z]): Vec3 => [x, y, z]);
 
 /** Chats: someone is typing, and an answer pops up. */
 const bubbles: Figure = {
@@ -462,11 +462,11 @@ export const figureSeconds = (name: FigureName) => ALL[name].seconds;
 export const TURN = 14;
 
 /** A figure's shapes at `t` seconds, turned by `turn` degrees. With no time, its still picture. */
-export function drawFigure(name: FigureName, t?: number, turn = 0): Shape[] {
-  const f = ALL[name];
+export function draw(f: Figure, t?: number, turn = 0): Shape[] {
   const C = Cam(45, 0.5, f.scale), { r, top } = f.reach;
   fit(C, circ(r, 24).map((q): Vec3 => [q.u, q.v, 0]).concat([[0, 0, top]]), 200, 160);
   C.az = rad(45 + clamp(turn, -TURN, TURN));
   const now = t === undefined ? f.still : ((t % f.seconds) + f.seconds) % f.seconds;
   return f.draw({ C, P: proj(C), front: facing(C) }, now);
 }
+export const drawFigure = (name: FigureName, t?: number, turn = 0) => draw(ALL[name], t, turn);
