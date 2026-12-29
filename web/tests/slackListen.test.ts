@@ -14,11 +14,11 @@ const CHAT: Line[] = [
 ];
 const NEW: Line = { at: 9000, by: "U0BO", text: "and on Sundays?" };
 
-async function check(o: { chat?: Line[]; side?: Line[]; answer?: () => Promise<Anthropic.Beta.BetaMessage>; onReply?: () => Promise<void> } = {}) {
+async function check(o: { chat?: Line[]; side?: Line[]; answer?: () => Promise<Anthropic.Beta.BetaMessage>; onReply?: () => Promise<void>; root?: string; newest?: Line } = {}) {
   const asked: RouterParams[] = [];
   const logs: string[] = [];
   let metered = 0;
-  const out = await isForTeam({ chat: o.chat ?? CHAT, side: o.side ?? [] }, NEW, {
+  const out = await isForTeam({ root: o.root ?? "0.5", chat: o.chat ?? CHAT, side: o.side ?? [] }, o.newest ?? NEW, {
     ask: async (p) => (asked.push(p), o.answer ? o.answer() : reply(YES)),
     onReply: o.onReply ?? (async () => void metered++),
     log: (m) => void logs.push(m),
@@ -56,6 +56,20 @@ test("it isn't asked when the team was never here, or people have been talking f
   assert.deepEqual([after.out, after.asked], [false, []]);
   assert.equal((await check({ side: talk(1001) })).out, true, "before the team's last answer doesn't count");
   assert.equal((await check({ chat: CHAT.slice(0, 1) })).out, true, "a follow-up sent before the first answer is out");
+});
+
+test("one person alone with the team always gets an answer, without the check", async () => {
+  const ana = (text: string): Line => ({ at: 9000, by: "U0ANA", text });
+  const quiet = async () => reply('{"reason":"Unsure","for_team":false}');
+  for (const text of ["Can you reply to me here", "ok, now send it to Sam", "and Sundays?", "2"]) {
+    const r = await check({ newest: ana(text), answer: quiet });
+    assert.deepEqual([r.out, r.asked.length], [true, 0], text);
+  }
+  // Small words may end the talk or answer a question, so the check reads them.
+  for (const text of ["thanks!", "ok", "Got it, thank you so much", "👍"]) assert.equal((await check({ newest: ana(text), answer: quiet })).asked.length, 1, text);
+  // Somebody else is here, or was before the team was asked.
+  assert.equal((await check({ newest: ana("lunch?"), side: [{ at: 5000, by: "U0BO", text: "hi" }], answer: quiet })).out, false);
+  assert.equal((await check({ newest: ana("on it"), chat: CHAT.map((l) => ({ ...l, at: l.at + 100_000 })), answer: quiet })).asked.length, 1);
 });
 
 test("side talk is short, by thread, forgotten after a day, and never grows without end", () => {
