@@ -8,6 +8,7 @@ import { useCallback, useEffect, useState } from "react";
 import { ago } from "@/lib/home";
 import { arrangeThreads, CHATS_PAGE, nameLike, SORT_COLUMN, type ThreadRow, type ThreadView } from "@/lib/threadList";
 import { can } from "@/lib/workspace";
+import { keep, recall } from "@/lib/kept";
 import { Icon } from "./icons";
 import { message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
@@ -17,6 +18,9 @@ import { Empty, ErrorText, input, PageHead, to } from "./ui";
 const COLUMNS = "id, title, updated_at, created_at, created_by";
 /** How long typing rests before the search runs. */
 const SEARCH_WAIT_MS = 250;
+
+/** Where the list is kept between visits, one for each way of sorting it. */
+const chatsKey = (ws: string, view: ThreadView) => `chats:${ws}:${view.who}:${view.sort}`;
 
 export function ChatsPage({
   sb,
@@ -39,7 +43,7 @@ export function ChatsPage({
   const [typed, setTyped] = useState("");
   const [query, setQuery] = useState("");
   const [want, setWant] = useState(CHATS_PAGE);
-  const [rows, setRows] = useState<ThreadRow[] | null>(null);
+  const [rows, setRows] = useState<ThreadRow[] | null>(() => recall<ThreadRow[]>(chatsKey(ws.id, view)));
   const [more, setMore] = useState(false);
   const [error, setError] = useState("");
   const [version, setVersion] = useState(0);
@@ -67,12 +71,13 @@ export function ChatsPage({
         const got = (data ?? []) as ThreadRow[];
         setError("");
         setRows(got.slice(0, want));
+        if (!query) keep(chatsKey(ws.id, view), got.slice(0, CHATS_PAGE));
         setMore(got.length > want);
       });
     return () => {
       live = false;
     };
-  }, [sb, ws.id, userId, view.who, view.sort, query, want, version]);
+  }, [sb, ws.id, userId, view, query, want, version]);
 
   const pinIds = pinned.map((t) => t.id);
   // A search shows what it found, in order. Otherwise pinned chats come first.
@@ -94,7 +99,7 @@ export function ChatsPage({
         <ViewMenu view={view} onView={onView} />
       </div>
       {error ? <ErrorText>{error}</ErrorText> : null}
-      {rows === null && !error ? <div className="card empty">Loading...</div> : null}
+      {rows === null && !error ? <div className="card empty loading">Loading...</div> : null}
       {lists.pinned.length ? (
         <>
           <h2 className="grp-h">Pinned</h2>

@@ -102,7 +102,7 @@ export function ConnectedApps({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
         <div className="sh pad pb-0">
           <h2>Apps connected as you</h2>
         </div>
-        {apps === null && !error ? <p className="hint-s px-5 pb-5">Loading...</p> : null}
+        {apps === null && !error ? <p className="hint-s px-5 pb-5 loading">Loading...</p> : null}
         {apps && !apps.length ? (
           <Empty icon="puzzle" title="No apps yet">
             Once you add the address in an AI app and sign in, it shows up here.

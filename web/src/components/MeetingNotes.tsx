@@ -12,6 +12,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { MEETING_COLUMNS, type Meeting } from "@/lib/meetingNotes";
 import { baseName, FOLLOW_UP_WORDS, followUpState, meetingMeta, summarySnippet, todoLine } from "@/lib/meetingView";
 import { can } from "@/lib/workspace";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Icon } from "./icons";
 import { callApi, message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
@@ -27,7 +29,8 @@ type Status = Record<number, string>;
 
 /** The meetings, newest first, and each follow-up's approval status. */
 function useMeetings(sb: SupabaseClient, wsId: string, leadId?: string) {
-  const [rows, setRows] = useState<Meeting[] | null>(null);
+  const [rows, setRows] = useState<Meeting[] | null>(() => recall<Meeting[]>(`meetings:${wsId}:${leadId ?? ""}`));
+  useKept(`meetings:${wsId}:${leadId ?? ""}`, rows);
   const [status, setStatus] = useState<Status>({});
   const [error, setError] = useState("");
   const load = useCallback(async () => {

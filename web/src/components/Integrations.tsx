@@ -126,7 +126,7 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
       ) : null}
       {error || listError ? <ErrorText>{error || listError}</ErrorText> : null}
       {list && !list.on ? <p className="hint-s mb-3">{APP_MESSAGES.off} The apps that need it say Needs setup.</p> : null}
-      {!sections && !listError ? <div className="card empty">Loading...</div> : null}
+      {!sections && !listError ? <div className="card empty loading">Loading...</div> : null}
       {sections ? (
         <>
           {sections.connected.length ? <TileRow title="Connected" n={sections.connected.length}>{sections.connected.map(tile)}</TileRow> : null}

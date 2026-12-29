@@ -12,6 +12,8 @@ import { ago } from "@/lib/home";
 import { cleanRoutine, DAYS, DEFAULT_DAYS, DEFAULT_TIME, daysText, MAX_ROUTINES, timeText, type Routine } from "@/lib/routines";
 import { AGENTS, workingAgents, type AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { message, navigate } from "./nav";
@@ -22,7 +24,8 @@ const COLUMNS = "id, agent, title, instruction, days, at_time, enabled, last_run
 
 export function RoutinesPage({ sb, ws, onRun }: { sb: SupabaseClient; ws: Workspace; onRun: (r: Routine) => void }) {
   const editor = can(ws.role, "editRoutines");
-  const [rows, setRows] = useState<Routine[] | null>(null);
+  const [rows, setRows] = useState<Routine[] | null>(() => recall<Routine[]>(`routines:${ws.id}`));
+  useKept(`routines:${ws.id}`, rows);
   const [error, setError] = useState("");
   const [adding, setAdding] = useState(false);
   const [asking, setAsking] = useState<string | null>(null);

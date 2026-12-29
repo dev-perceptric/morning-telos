@@ -186,7 +186,7 @@ function WorkspaceDetail({ sb, id, onChanged }: { sb: SupabaseClient; id: string
     setBusy("");
   };
 
-  if (!d) return error ? <ErrorText>{error}</ErrorText> : <p className="hint-s">Loading...</p>;
+  if (!d) return error ? <ErrorText>{error}</ErrorText> : <p className="hint-s loading">Loading...</p>;
   const w = d.workspace;
   const pickedDays = readDays(days);
   const samePlan = isStaffPlan(plan) && plan === w.plan && planPatch(plan).status === w.status;

@@ -11,6 +11,8 @@ import { useCallback, useEffect, useState } from "react";
 import { ago } from "@/lib/home";
 import type { AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Icon } from "./icons";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
@@ -63,7 +65,8 @@ function useAddress(): { open: string | null; note: Note | null; setNote: (n: No
 export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Workspace; onAsk?: (agent: AgentKey, text?: string) => void }) {
   const admin = can(ws.role, "connectApps");
   const editor = can(ws.role, "approve");
-  const [data, setData] = useState<{ on: boolean; flows: Flow[]; logins: Login[] } | null>(null);
+  const [data, setData] = useState<{ on: boolean; flows: Flow[]; logins: Login[] } | null>(() => recall<{ on: boolean; flows: Flow[]; logins: Login[] }>(`automations:${ws.id}`));
+  useKept(`automations:${ws.id}`, data);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState("");
   const [connecting, setConnecting] = useState<string | null>(null);

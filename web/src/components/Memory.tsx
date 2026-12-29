@@ -11,6 +11,8 @@ import { ago } from "@/lib/home";
 import { MAX_MEMORIES, type Memory } from "@/lib/memory";
 import { AGENTS, isAgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { message, navigate } from "./nav";
@@ -19,7 +21,8 @@ import { Empty, ErrorText, PageHead } from "./ui";
 
 export function MemoryPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
   const remove = can(ws.role, "deleteMemory");
-  const [rows, setRows] = useState<Memory[] | null>(null);
+  const [rows, setRows] = useState<Memory[] | null>(() => recall<Memory[]>(`memory:${ws.id}`));
+  useKept(`memory:${ws.id}`, rows);
   const [error, setError] = useState("");
   const [asking, setAsking] = useState<string | null>(null);
 

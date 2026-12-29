@@ -7,6 +7,8 @@
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { BrandSettings } from "./Brand";
 import { ConnectedApps } from "./ConnectedApps";
 import { ExtensionSettings } from "./Extension";
@@ -363,7 +365,8 @@ function CopyButton({ text }: { text: string }) {
 function MembersSettings({ sb, ws, userId, onGone }: { sb: SupabaseClient; ws: Workspace; userId: string; onGone: (notice: string) => void }) {
   const me = { userId, role: ws.role };
   const admin = can(ws.role, "invite");
-  const [members, setMembers] = useState<MemberRow[] | null>(null);
+  const [members, setMembers] = useState<MemberRow[] | null>(() => recall<MemberRow[]>(`members:${ws.id}`));
+  useKept(`members:${ws.id}`, members);
   const [invites, setInvites] = useState<Invite[]>([]);
   const [email, setEmail] = useState("");
   const [role, setRole] = useState<Role>("editor");
@@ -485,7 +488,7 @@ function MembersSettings({ sb, ws, userId, onGone }: { sb: SupabaseClient; ws: W
             </div>
           );
         })}
-        {members === null ? <div className="empty">Loading...</div> : null}
+        {members === null ? <div className="empty loading">Loading...</div> : null}
       </div>
 
       {admin ? (

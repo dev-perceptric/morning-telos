@@ -8,6 +8,8 @@ import { useEffect, useState } from "react";
 import { GOAL_STATUS_LABEL, goalStatus, numLabel, type GoalStatus } from "@/lib/cards";
 import { GOAL_COLUMNS, goalLine, goalOf, goalPercent, goalsSummary, STEP_COLUMNS, type GoalRow, type StepRow } from "@/lib/goals";
 import { AGENTS, type AgentKey } from "@/lib/team";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { navigate } from "./nav";
@@ -20,7 +22,8 @@ const day = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString("en-US",
 
 export function AthenaGoals({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
   const [view, setView] = useState<"active" | "done">("active");
-  const [items, setItems] = useState<Item[] | null>(null);
+  const [items, setItems] = useState<Item[] | null>(() => recall<Item[]>(`goals:${ws.id}`));
+  useKept(`goals:${ws.id}`, items);
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<Item | null>(null);
@@ -133,7 +136,7 @@ export function AthenaGoals({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
             <Empty art="steps" title="Nothing done yet">Finished and stopped goals show up here.</Empty>
           )
         ) : null}
-        {items === null && !error ? <div className="empty">Loading...</div> : null}
+        {items === null && !error ? <div className="empty loading">Loading...</div> : null}
       </div>
 
       <Drawer open={open !== null} title="Goal" onClose={() => setOpen(null)}>

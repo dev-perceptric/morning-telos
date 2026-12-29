@@ -7,6 +7,8 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { fromInputs, inputsOf } from "@/lib/calendar";
 import { CAMPAIGN_COLUMNS, campaignsSummary, cleanAddress, cleanCampaign, DEFAULT_LIST, emailFor, footer, parseContacts, type Campaign } from "@/lib/campaigns";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, message, navigate } from "./nav";
@@ -37,8 +39,10 @@ async function loadSetup(sb: SupabaseClient, ws: string): Promise<Setup> {
 
 export function IrisCampaigns({ sb, ws, editor, onAsk, onSettings }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void; onSettings: () => void }) {
   const [view, setView] = useState<"draft" | "out" | "sent">("draft");
-  const [list, setList] = useState<Campaign[] | null>(null);
-  const [setup, setSetup] = useState<Setup | null>(null);
+  const [list, setList] = useState<Campaign[] | null>(() => recall<Campaign[]>(`campaigns:${ws.id}`));
+  useKept(`campaigns:${ws.id}`, list);
+  const [setup, setSetup] = useState<Setup | null>(() => recall<Setup>(`mailingSetup:${ws.id}`));
+  useKept(`mailingSetup:${ws.id}`, setup);
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<{ c: Campaign | null } | null>(null);
@@ -160,7 +164,7 @@ export function IrisCampaigns({ sb, ws, editor, onAsk, onSettings }: { sb: Supab
             <Empty art="plane" title="Nothing sent yet">Sent campaigns show up here.</Empty>
           )
         ) : null}
-        {list === null && !error ? <div className="empty">Loading...</div> : null}
+        {list === null && !error ? <div className="empty loading">Loading...</div> : null}
       </div>
 
       <Drawer open={open !== null} title={open?.c ? (open.c.status === "draft" ? "Draft" : open.c.status === "scheduled" || open.c.status === "sending" ? "Going out" : "Campaign") : "New campaign"} onClose={() => setOpen(null)}>

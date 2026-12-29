@@ -25,6 +25,8 @@ import {
   type AgentStatus,
 } from "@/lib/teamView";
 import { can } from "@/lib/workspace";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Face, useSkillRows } from "./Chat";
 import { Icon } from "./icons";
 import { navigate } from "./nav";
@@ -49,10 +51,14 @@ const makesChanges = (k: AgentKey) =>
 
 /** What every Team screen needs: who is paused or on autopilot, our products' setup, and the connected apps. */
 function useTeam(sb: SupabaseClient, ws: Workspace) {
-  const [paused, setPaused] = useState<Set<AgentKey>>(new Set());
-  const [autopilot, setAutopilot] = useState<Set<AgentKey>>(new Set());
-  const [services, setServices] = useState<Record<string, string>>({});
-  const [connected, setConnected] = useState<string[]>([]);
+  const [paused, setPaused] = useState<Set<AgentKey>>(() => recall<Set<AgentKey>>(`paused:${ws.id}`) ?? new Set());
+  useKept(`paused:${ws.id}`, paused);
+  const [autopilot, setAutopilot] = useState<Set<AgentKey>>(() => recall<Set<AgentKey>>(`autopilot:${ws.id}`) ?? new Set());
+  useKept(`autopilot:${ws.id}`, autopilot);
+  const [services, setServices] = useState<Record<string, string>>(() => recall<Record<string, string>>(`services:${ws.id}`) ?? {});
+  useKept(`services:${ws.id}`, services);
+  const [connected, setConnected] = useState<string[]>(() => recall<string[]>(`teamApps:${ws.id}`) ?? []);
+  useKept(`teamApps:${ws.id}`, connected);
   const [error, setError] = useState("");
   useEffect(() => {
     let live = true;
@@ -407,10 +413,14 @@ export function AgentPage({
   const [stats, setStats] = useState<{ replies: number; done: number } | null>(
     null,
   );
-  const [needs, setNeeds] = useState<ApRow[] | null>(null);
-  const [recent, setRecent] = useState<ActRow[] | null>(null);
-  const [chats, setChats] = useState<ChatRow[] | null>(null);
-  const [docs, setDocs] = useState<DocRow[] | null>(null);
+  const [needs, setNeeds] = useState<ApRow[] | null>(() => recall<ApRow[]>(`needs:${ws.id}:${k}`));
+  useKept(`needs:${ws.id}:${k}`, needs);
+  const [recent, setRecent] = useState<ActRow[] | null>(() => recall<ActRow[]>(`recent:${ws.id}:${k}`));
+  useKept(`recent:${ws.id}:${k}`, recent);
+  const [chats, setChats] = useState<ChatRow[] | null>(() => recall<ChatRow[]>(`agentChats:${ws.id}:${k}`));
+  useKept(`agentChats:${ws.id}:${k}`, chats);
+  const [docs, setDocs] = useState<DocRow[] | null>(() => recall<DocRow[]>(`agentDocs:${ws.id}:${k}`));
+  useKept(`agentDocs:${ws.id}:${k}`, docs);
   const st = team.status(k);
   const off = team.paused.has(k);
   const [menu, setMenu] = useState(false);
@@ -700,7 +710,7 @@ export function AgentPage({
               </div>
               <div className="card list">
                 {recent === null ? (
-                  <div className="empty">Loading...</div>
+                  <div className="empty loading">Loading...</div>
                 ) : recent.length ? (
                   recent.map((r) => (
                     <button

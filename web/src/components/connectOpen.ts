@@ -7,6 +7,8 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useState } from "react";
 import type { IntegrationState } from "@/lib/integrations";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { callApi, message } from "./nav";
 
 export type AppsList = {
@@ -21,7 +23,8 @@ export const stateOf = (l: AppsList): IntegrationState => ({ on: l.on, connectab
 
 /** The workspace's apps, read as the signed-in person, and a way to read them again. */
 export function useAppsList(sb: SupabaseClient, ws: string) {
-  const [list, setList] = useState<AppsList | null>(null);
+  const [list, setList] = useState<AppsList | null>(() => recall<AppsList>(`apps:${ws}`));
+  useKept(`apps:${ws}`, list);
   const [error, setError] = useState("");
   const load = useCallback(async (): Promise<AppsList | null> => {
     try {
