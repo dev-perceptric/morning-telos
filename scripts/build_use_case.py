@@ -161,7 +161,7 @@ CSS = '''
   .uc-sum { display: grid; grid-template-columns: 1fr .9fr; align-items: center; gap: 20px; --surface: var(--ink); border-radius: 18px; background: var(--ink); color: var(--white); padding: 32px; }
   .uc-sum b { display: block; font-weight: 500; font-size: clamp(40px, 5vw, 60px); line-height: 1.05; letter-spacing: -.02em; margin: 4px 0 10px; font-variant-numeric: tabular-nums; }
   .uc-sum p { color: rgba(255,255,255,.78); font-size: 15px; }
-  .uc-sum .fig path { stroke: var(--white); }
+  .uc-sum .fig path:not(.fig-fill) { stroke: var(--white); }
   .uc-sum .fig .fig-inner { stroke: rgba(255,255,255,.35); }
   .uc-sum .fig .fig-accent, .uc-sum .fig .fig-accentLine { stroke: var(--clay); }
   .uc-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
