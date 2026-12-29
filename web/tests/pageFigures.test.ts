@@ -55,6 +55,8 @@ test("every logo gets its own tile, and nothing leaves the scene", () => {
       assert.equal(new Set(s.tiles.map((l) => l.matrix)).size, SPOT_COUNT);
     }
   assert.equal(scene(0, 0, []).tiles.length, 0);
+  // A job that needs no app still moves its tiles, and sends nothing.
+  for (let t = 0; t < 5; t += 0.1) assert.equal(scene(SPOT_COUNT, 0, [], t).parcel.length, 0);
 });
 
 test("the website's script is built from the drawings as they are now", () => {
@@ -119,7 +121,8 @@ test("every link between the use case pages opens a page, and every picture is t
 
 test("each job's link types its whole message into the app", () => {
   const jobs = fromBuilder("[[p['slug'], b.plain_text(p['prompt']), b.try_link(p)] for p in b.PAGES]") as [string, string, string][];
-  assert.equal(jobs.length, 60);
+  // Every folder is a job, apart from the six department pages.
+  assert.equal(jobs.length, slugs.length - 6);
   for (const [slug, message, link] of jobs) {
     assert.ok(message.length <= ASK_MAX, slug);
     const url = new URL(link);

@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch Reply Times with AI | Morning Telos</title>
+<meta name="description" content="Checks how long customers are waiting for an answer and warns your team when it gets slow. Try the sample, then use it free for 14 days.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20'%3E%3Cg fill='%23D97757'%3E%3Crect x='8' y='0' width='12' height='4'/%3E%3Crect x='4' y='4' width='20' height='4'/%3E%3Crect x='0' y='8' width='28' height='4'/%3E%3Crect x='0' y='16' width='28' height='4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="canonical" href="https://morningtelos.com/use-cases/watch-reply-times/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will she warn us the minute a ticket is late?", "acceptedAnswer": {"@type": "Answer", "text": "No. She checks when the job runs, at the time you picked. For an instant alarm, use the rules built into your support tool."}}, {"@type": "Question", "name": "What's a good goal?", "acceptedAnswer": {"@type": "Answer", "text": "Look at what you manage on a normal day and aim a little under it. Customers care more about hearing the same day than about an exact number."}}, {"@type": "Question", "name": "Will my team feel watched?", "acceptedAnswer": {"@type": "Answer", "text": "They might, if it names people. The post talks about tickets only, and it helps to tell the team why you're doing this."}}, {"@type": "Question", "name": "Does an automatic \"we got your message\" count?", "acceptedAnswer": {"@type": "Answer", "text": "Tell her to ignore those. A customer who gets a robot reply is still waiting."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://morningtelos.com/"}, {"@type": "ListItem", "position": 2, "name": "Use cases", "item": "https://morningtelos.com/use-cases/"}, {"@type": "ListItem", "position": 3, "name": "Customer success", "item": "https://morningtelos.com/use-cases/customer-success/"}, {"@type": "ListItem", "position": 4, "name": "Watch reply times", "item": "https://morningtelos.com/use-cases/watch-reply-times/"}]}</script>
+<style>
+  .uc-hero { padding: 48px 0 40px; }
+  .uc-hero .wrap { display: grid; grid-template-columns: 1fr 1.02fr; gap: 56px; align-items: center; }
+  .uc-hero .crumb a:hover { color: var(--clay); }
+  .uc-hero h1 { font-weight: 500; font-size: clamp(38px, 4.5vw, 62px); line-height: 1.06; letter-spacing: -.025em; margin: 18px 0 20px; }
+  .uc-hero .lead { margin-bottom: 26px; }
+  .uc-small { margin-top: 16px; font-size: 14px; color: var(--ink-3); }
+  .uc-by { display: inline-flex; align-items: center; gap: 10px; padding: 5px 14px 5px 5px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; color: var(--ink-2); margin-top: 20px; }
+  .uc-by img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; background: var(--ivory-3); }
+  .uc-demo { border: 1px solid var(--line); border-radius: 20px; background: var(--white); box-shadow: 0 40px 80px -50px rgba(46,41,38,.5); overflow: hidden; }
+  .uc-bar { display: flex; justify-content: space-between; gap: 12px; padding: 12px 18px; border-bottom: 1px solid var(--line); background: var(--ivory-2); font-size: 13px; color: var(--ink-3); }
+  .uc-chat { padding: 20px 20px 22px; display: grid; gap: 14px; }
+  .uc-me { justify-self: end; max-width: 80%; background: var(--ivory-2); border-radius: 16px 16px 4px 16px; padding: 10px 14px; font-size: 15px; }
+  .uc-say { display: grid; grid-template-columns: 34px 1fr; gap: 12px; font-size: 15px; }
+  .uc-say > img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; background: var(--ivory-3); }
+  .uc-say b.who { display: block; font-weight: 600; font-size: 14px; }
+  .uc-rows { list-style: none; border: 1px solid var(--line); border-radius: 12px; margin-top: 10px; overflow: hidden; }
+  .uc-rows li { border-top: 1px solid var(--line); }
+  .uc-rows li:first-child { border-top: 0; }
+  .uc-rows button { display: grid; grid-template-columns: auto 1fr auto; gap: 2px 12px; width: 100%; text-align: left; padding: 10px 14px; font-size: 14px; }
+  .uc-rows button small { color: var(--ink-3); font-size: 13px; }
+  .uc-rows button em { font-style: normal; font-weight: 600; }
+  .uc-rows button[aria-pressed="true"] { background: var(--clay-bg); box-shadow: inset 3px 0 0 var(--clay); }
+  .uc-draft { border: 1px solid var(--clay-soft); border-radius: 12px; padding: 14px; margin-top: 10px; font-size: 14.5px; min-height: 178px; display: flex; flex-direction: column; }
+  .uc-draft small { color: var(--ink-3); display: block; margin-bottom: 6px; font-size: 13px; }
+  .uc-draft p { white-space: pre-line; flex: 1; }
+  .uc-acts { display: flex; align-items: center; gap: 8px; margin-top: 12px; min-height: 36px; font-size: 14px; }
+  .uc-acts button { padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line-2); font-weight: 500; }
+  .uc-acts button.yes { background: var(--ink); color: var(--white); border-color: var(--ink); }
+  .uc-acts .ok { color: #2f6d3b; font-weight: 500; }
+  .uc-note { font-size: 13px; color: var(--ink-3); margin-top: 12px; text-align: center; }
+  .uc-sec { padding: 72px 0; }
+  .uc-sec h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 14px; }
+  .uc-tint { background: var(--ivory-2); }
+  .uc-try { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 56px; align-items: start; }
+  .uc-prompt { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 24px; font-size: 18px; line-height: 2; box-shadow: 0 30px 60px -45px rgba(46,41,38,.5); }
+  .uc-fill { font-weight: 500; color: var(--orange-ink); background: var(--clay-bg); border-bottom: 2px solid var(--clay); border-radius: 6px 6px 0 0; padding: 2px 8px; cursor: text; overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .uc-fill:empty::before { content: attr(data-was); opacity: .45; }
+  .uc-fill:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-prompt .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; line-height: 1.5; }
+  .uc-steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
+  .uc-steps li { border-top: 2px solid var(--clay); padding-top: 16px; }
+  .uc-steps b { display: block; font-weight: 600; font-size: 18px; margin-bottom: 6px; }
+  .uc-steps p { color: var(--ink-3); font-size: 16px; }
+  .uc-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+  .uc-fact { border: 1px solid var(--line); border-radius: 16px; background: var(--white); padding: 20px; }
+  .uc-fact h3 { font-weight: 600; font-size: 16px; margin-bottom: 8px; }
+  .uc-fact p { color: var(--ink-3); font-size: 15px; }
+  .fig { display: block; width: 100%; max-width: 230px; aspect-ratio: 5/4; overflow: visible; touch-action: pan-y; }
+  .fig path, .fig-ink path { fill: var(--surface, var(--white)); stroke: var(--ink); stroke-width: 2.4; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+  .fig .fig-accent, .fig-ink .fig-accent { stroke: var(--clay); }
+  .fig .fig-inner, .fig-ink .fig-inner { fill: none; stroke: #cfc8c3; stroke-width: 2; }
+  .fig .fig-line, .fig-ink .fig-line { fill: none; }
+  .fig .fig-accentLine, .fig-ink .fig-accentLine { fill: none; stroke: var(--clay); stroke-width: 2.8; }
+  .fig .fig-trail, .fig-ink .fig-trail { fill: none; stroke: #b9b0aa; stroke-dasharray: 1 7; }
+  .fig .fig-glow { fill: var(--clay-bg); stroke: none; }
+  .fig .fig-wide { stroke-width: 4.8; }
+  .fig .fig-wideAccent { stroke: var(--clay); stroke-width: 4.8; }
+  .fig .fig-fill { stroke: none; }
+  .uc-tint { --surface: var(--ivory-2); }
+  .uc-fact, .uc-more > .uc-card { --surface: var(--white); }
+  .app-logo { border-radius: 22%; object-fit: contain; flex: none; }
+  .uc-apps { display: flex; flex-wrap: wrap; gap: 8px; }
+  .uc-apps span { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 14px 6px 8px; font-size: 14px; font-weight: 500; background: var(--white); }
+  .uc-with { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; font-size: 14px; color: var(--ink-3); }
+  .uc-bar span { display: inline-flex; align-items: center; gap: 8px; }
+  .uc-rows .app-logo { grid-row: span 2; align-self: center; }
+  .uc-draft .uc-from { display: flex; align-items: center; gap: 8px; }
+  .uc-pick { position: relative; display: inline-block; line-height: 1.4; vertical-align: middle; }
+  .uc-pick > span, .uc-pick button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 500; color: var(--ink); background: var(--white); border: 1px solid var(--line-2); border-radius: 10px; padding: 3px 10px 3px 8px; }
+  .uc-pick b { font-weight: 500; }
+  .uc-pick button { cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+  .uc-pick button::after { content: ""; width: 7px; height: 7px; margin: -4px 2px 0 2px; border: solid var(--ink-3); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .15s; }
+  .uc-pick button:hover, .uc-pick button[aria-expanded="true"] { border-color: var(--clay); }
+  .uc-pick button:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-pick button[aria-expanded="true"]::after { transform: translateY(4px) rotate(225deg); }
+  .uc-pick ul { position: absolute; z-index: 20; top: calc(100% + 8px); left: 0; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 24px 50px -20px rgba(46,41,38,.35); transform-origin: top left; animation: uc-pop .14s ease-out; }
+  .uc-pick li { display: flex; align-items: center; gap: 10px; padding: 9px 12px 9px 10px; border-radius: 9px; font-size: 16px; white-space: nowrap; cursor: pointer; }
+  .uc-pick li.at { background: var(--ivory-2); }
+  .uc-pick li[aria-selected="true"] { font-weight: 500; }
+  .uc-pick li[aria-selected="true"]::after { content: ""; width: 5px; height: 10px; margin: -3px 4px 0 auto; border: solid var(--clay); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  @keyframes uc-pop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
+  @media (prefers-reduced-motion: reduce) { .uc-pick ul { animation: none; } }
+  .uc-world { padding: 88px 0 72px; overflow: hidden; text-align: center; }
+  .uc-world h2.big, .uc-all h2.big { margin-bottom: 14px; }
+  .uc-world .lead { margin: 0 auto; }
+  .uc-try .fig { margin: 18px 0 0 -20px; }
+  .uc-scene { display: block; width: min(980px, 100%); margin: 12px auto 20px; overflow: visible; touch-action: pan-y; }
+  .uc-scene .logo { cursor: pointer; }
+  .uc-world .uc-apps { justify-content: center; margin-top: 14px; }
+  .uc-world .uc-apps span { padding: 9px 18px 9px 11px; font-size: 15px; }
+  .uc-world .uc-apps .on { border-color: var(--clay); background: var(--clay-bg); }
+  .uc-steps .fig { margin: 0 auto 4px; }
+  .uc-steps .uc-mini, .uc-more .uc-mini { display: flex; gap: 8px; margin-top: 14px; }
+  .uc-fact .fig { max-width: 180px; margin: 0 auto 8px; }
+  .uc-fact .uc-apps { margin-bottom: 10px; }
+  .uc-calc .fig { max-width: 300px; margin: 0 auto; }
+  .uc-more .fig { max-width: 190px; margin: 0 auto 10px; }
+  .uc-all { padding: 72px 0 40px; text-align: center; overflow: hidden; }
+  .uc-all .lead { margin: 0 auto 30px; }
+  .uc-belt { display: flex; width: max-content; gap: 16px; padding: 10px 0; animation: uc-belt 60s linear infinite; }
+  .uc-belt.back { animation-direction: reverse; }
+  .uc-belt span { display: inline-flex; align-items: center; gap: 14px; background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 16px 24px 16px 18px; font-size: 18px; font-weight: 500; white-space: nowrap; box-shadow: 0 16px 30px -26px rgba(46,41,38,.6); }
+  .uc-all:hover .uc-belt { animation-play-state: paused; }
+  @keyframes uc-belt { to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) { .uc-belt { animation: none; width: auto; flex-wrap: wrap; justify-content: center; } .uc-belt [aria-hidden] { display: none; } }
+  .faq-side .fig { max-width: 260px; margin-top: 28px; }
+  .uc-calc { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; margin-top: 28px; align-items: center; }
+  .uc-calc label { display: block; font-size: 15px; margin-bottom: 20px; }
+  .uc-calc label span { display: flex; justify-content: space-between; }
+  .uc-calc output { font-weight: 600; }
+  .uc-calc input { width: 100%; accent-color: var(--clay); margin-top: 8px; }
+  .uc-sum { display: grid; grid-template-columns: 1fr .9fr; align-items: center; gap: 20px; --surface: var(--ink); border-radius: 18px; background: var(--ink); color: var(--white); padding: 32px; }
+  .uc-sum b { display: block; font-weight: 500; font-size: clamp(40px, 5vw, 60px); line-height: 1.05; letter-spacing: -.02em; margin: 4px 0 10px; font-variant-numeric: tabular-nums; }
+  .uc-sum p { color: rgba(255,255,255,.78); font-size: 15px; }
+  .uc-sum .fig path { stroke: var(--white); }
+  .uc-sum .fig .fig-fill { stroke: none; }
+  .uc-sum .fig .fig-inner { stroke: rgba(255,255,255,.35); }
+  .uc-sum .fig .fig-accent, .uc-sum .fig .fig-accentLine { stroke: var(--clay); }
+  .uc-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+  .uc-more > .uc-card { border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: var(--white); }
+  .uc-more h2, .uc-more h3 { font-weight: 600; font-size: 18px; margin-bottom: 6px; }
+  .uc-more p { color: var(--ink-3); font-size: 15px; }
+  .uc-card { display: flex; flex-direction: column; transition: border-color .2s, transform .2s; }
+  .uc-card:hover, .uc-card:focus-visible { border-color: var(--clay); transform: translateY(-3px); }
+  .uc-card .uc-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 14px; min-height: 40px; font-size: 14px; color: var(--ink-3); }
+  .uc-card .uc-mini { margin: 0 !important; }
+  .uc-card .uc-foot > span { display: inline-flex; align-items: center; gap: 8px; }
+  .uc-card .uc-foot > span img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; background: var(--ivory-3); }
+  .uc-rows.bare button { grid-template-columns: 1fr auto; }
+  .uc-lib { padding: 56px 0 8px; }
+  .uc-lib .wrap { display: grid; grid-template-columns: 1.3fr .7fr; gap: 40px; align-items: center; }
+  .uc-lib h1 { font-weight: 500; font-size: clamp(38px, 5vw, 66px); line-height: 1.06; letter-spacing: -.025em; margin: 18px 0 20px; }
+  .uc-lib .fig { max-width: 340px; margin: 0 auto; }
+  .uc-find { width: 100%; max-width: 460px; margin-top: 24px; padding: 14px 18px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--white); font: inherit; }
+  .uc-find:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .uc-jump a { border: 1px solid var(--line-2); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 500; background: var(--white); }
+  .uc-jump a:hover, .uc-jump [aria-current] { border-color: var(--clay); background: var(--clay-bg); }
+  .uc-dept { padding: 44px 0; }
+  .uc-dept:not(.finding) .uc-card.more { display: none; }
+  .uc-dept-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
+  .uc-dept-h h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 10px; }
+  .uc-dept-h a { color: var(--orange-ink); font-weight: 500; }
+  .uc-start { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
+  .uc-start b { display: block; font-weight: 600; font-size: 18px; margin-bottom: 6px; }
+  .uc-start p { color: var(--ink-3); font-size: 16px; }
+  .uc-start .fig { max-width: 170px; margin-bottom: 8px; }
+  @media (max-width: 1000px) { .uc-lib .wrap, .uc-start { grid-template-columns: minmax(0, 1fr); } .uc-lib .fig { display: none; } } @media (min-width: 640px) and (max-width: 1000px) { .uc-more { grid-template-columns: 1fr 1fr !important; } }
+  @media (max-width: 1000px) { .uc-hero .wrap, .uc-try, .uc-calc { grid-template-columns: minmax(0, 1fr); gap: 32px; } .uc-steps { grid-template-columns: 1fr 1fr; } .uc-facts, .uc-more { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .uc-steps li { display: grid; grid-template-columns: 112px 1fr; column-gap: 16px; align-content: start; } .uc-steps .fig { grid-row: 1 / span 4; } .uc-steps .uc-mini { margin-top: 10px; } .uc-try .fig { display: none; } .uc-sum { grid-template-columns: 1fr; padding: 26px; } .uc-scene { width: 106%; margin-left: -3%; } .uc-world { padding: 56px 0 48px; } .uc-belt span { font-size: 16px; padding: 12px 18px 12px 14px; } .uc-steps { grid-template-columns: 1fr; } .uc-sec { padding: 52px 0; } .uc-chat { padding: 16px 14px; } .uc-prompt { font-size: 17px; padding: 18px; } }
+</style>
+
+
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="/#top" aria-label="Morning Telos home">
+      <span class="mark" aria-hidden="true"><i class="o"></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      Morning Telos
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <div class="dd"><button class="dd-btn" aria-expanded="false" aria-haspopup="true">AI team <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button><div class="dd-panel" role="menu"><div class="dd-grid"><a class="dd-item" href="/ai-employees/ai-chief-of-staff/"><img class="dd-face" src="/img/team/alexander-face.webp" alt="" width="40" height="40"><span class="dd-tx"><b>Alexander the Emperor</b><small>Chief of Staff</small></span></a><a class="dd-item" href="/ai-employees/ai-sales-rep/"><img class="dd-face" src="/img/team/midas-face.webp" alt="" width="40" height="40"><span class="dd-tx"><b>Midas the Merchant</b><small>Sales</small></span></a><a class="dd-item" href="/ai-employees/ai-customer-support/"><img class="dd-face" src="/img/team/irene-face.webp" alt="" width="40" height="40"><span class="dd-tx"><b>Irene the Peacemaker</b><small>Customer support</small></span></a><a class="dd-item" href="/ai-employees/ai-scheduling-assistant/"><img class="dd-face" src="/img/team/cleo-face.webp" alt="" width="40" height="40"><span class="dd-tx"><b>Cleo the Timekeeper</b><small>Scheduling</small></span></a><a class="dd-item" href="/ai-employees/ai-email-marketing/"><img class="dd-face" src="/img/team/cyrus-face.webp" alt="" width="40" height="40"><span class="dd-tx"><b>Cyrus the Messenger</b><small>Email marketing</small></span></a><a class="dd-item" href="/ai-employees/ai-social-media-manager/"><img class="dd-face" src="/img/team/leo-face.webp" alt="" width="40" height="40"><span class="dd-tx"><b>Leo the Storyteller</b><small>Social media</small></span></a><a class="dd-item" href="/ai-employees/ai-seo-specialist/"><img class="dd-face" src="/img/team/theseus-face.webp" alt="" width="40" height="40"><span class="dd-tx"><b>Theseus the Librarian</b><small>SEO</small></span></a><a class="dd-item" href="/ai-employees/ai-automation-builder/"><img class="dd-face" src="/img/team/archon-face.webp" alt="" width="40" height="40"><span class="dd-tx"><b>Archon the Connector</b><small>Automations</small></span></a></div><a class="dd-all" href="https://chat.morningtelos.com/#signup">Start your free trial →</a></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-haspopup="true">Solutions <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></button><div class="dd-panel wide" role="menu"><div class="dd-grid three"><a class="dd-item" href="/solutions/clinics/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span class="dd-tx"><b>Dental &amp; medical clinics</b><small>Your front desk, with backup</small></span></a><a class="dd-item" href="/solutions/home-services/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg><span class="dd-tx"><b>Home services</b><small>Every lead answered while you work</small></span></a><a class="dd-item" href="/solutions/real-estate/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg><span class="dd-tx"><b>Real estate</b><small>Never let a buyer go cold</small></span></a><a class="dd-item" href="/solutions/law-firms/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M2 14l3-7 3 7a3 3 0 01-6 0zM16 14l3-7 3 7a3 3 0 01-6 0z"/></svg><span class="dd-tx"><b>Law firms</b><small>More consultations, less admin</small></span></a><a class="dd-item" href="/solutions/ecommerce/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="dd-tx"><b>E-commerce</b><small>Support that answers while you ship</small></span></a><a class="dd-item" href="/solutions/accounting/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg><span class="dd-tx"><b>Accounting firms</b><small>Stop chasing documents</small></span></a><a class="dd-item" href="/solutions/fitness/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7v10M3 9.5v5M18 7v10M21 9.5v5M6 12h12"/></svg><span class="dd-tx"><b>Fitness studios &amp; gyms</b><small>More members, less front desk</small></span></a><a class="dd-item" href="/solutions/logistics/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span class="dd-tx"><b>Logistics &amp; distribution</b><small>An inbox that keeps up with freight</small></span></a><a class="dd-item" href="/solutions/agencies/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l7 4V6l-7 4z"/><path d="M17 9a4 4 0 010 6M7 14l1 5h2"/></svg><span class="dd-tx"><b>Marketing agencies</b><small>More clients, same team</small></span></a><a class="dd-item" href="/solutions/saas/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M10 12.5l-2 2 2 2M14 12.5l2 2-2 2"/></svg><span class="dd-tx"><b>SaaS &amp; startups</b><small>Run lean, grow like a big team</small></span></a><a class="dd-item" href="/solutions/insurance/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span class="dd-tx"><b>Insurance agencies</b><small>Quotes out fast, renewals on time</small></span></a><a class="dd-item" href="/solutions/recruiting/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M19 8v6M16 11h6"/></svg><span class="dd-tx"><b>Recruiting &amp; staffing</b><small>Fill roles faster, answer everyone</small></span></a></div><a class="dd-all" href="/#services">Don't see your industry? Let's talk →</a></div></div><a href="/blog/">Blog</a><a href="/#how">How it works</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-dark mag" href="https://chat.morningtelos.com/#signup"><span class="lg-only">Start free trial</span><span class="sm-only">Free trial</span></a>
+    </div>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    <div class="mnav" aria-hidden="true"><div class="mnav-in"><small>AI team</small><a class="mi" href="/ai-employees/ai-chief-of-staff/"><img class="dd-face" src="/img/team/alexander-face.webp" alt="" width="28" height="28"><span>Alexander the Emperor</span></a><a class="mi" href="/ai-employees/ai-sales-rep/"><img class="dd-face" src="/img/team/midas-face.webp" alt="" width="28" height="28"><span>Midas the Merchant</span></a><a class="mi" href="/ai-employees/ai-customer-support/"><img class="dd-face" src="/img/team/irene-face.webp" alt="" width="28" height="28"><span>Irene the Peacemaker</span></a><a class="mi" href="/ai-employees/ai-scheduling-assistant/"><img class="dd-face" src="/img/team/cleo-face.webp" alt="" width="28" height="28"><span>Cleo the Timekeeper</span></a><a class="mi" href="/ai-employees/ai-email-marketing/"><img class="dd-face" src="/img/team/cyrus-face.webp" alt="" width="28" height="28"><span>Cyrus the Messenger</span></a><a class="mi" href="/ai-employees/ai-social-media-manager/"><img class="dd-face" src="/img/team/leo-face.webp" alt="" width="28" height="28"><span>Leo the Storyteller</span></a><a class="mi" href="/ai-employees/ai-seo-specialist/"><img class="dd-face" src="/img/team/theseus-face.webp" alt="" width="28" height="28"><span>Theseus the Librarian</span></a><a class="mi" href="/ai-employees/ai-automation-builder/"><img class="dd-face" src="/img/team/archon-face.webp" alt="" width="28" height="28"><span>Archon the Connector</span></a><small>Solutions</small><a class="mi" href="/solutions/clinics/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Dental &amp; medical clinics</span></a><a class="mi" href="/solutions/home-services/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg><span>Home services</span></a><a class="mi" href="/solutions/real-estate/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg><span>Real estate</span></a><a class="mi" href="/solutions/law-firms/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M2 14l3-7 3 7a3 3 0 01-6 0zM16 14l3-7 3 7a3 3 0 01-6 0z"/></svg><span>Law firms</span></a><a class="mi" href="/solutions/ecommerce/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span>E-commerce</span></a><a class="mi" href="/solutions/accounting/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg><span>Accounting firms</span></a><a class="mi" href="/solutions/fitness/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7v10M3 9.5v5M18 7v10M21 9.5v5M6 12h12"/></svg><span>Fitness studios &amp; gyms</span></a><a class="mi" href="/solutions/logistics/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span>Logistics &amp; distribution</span></a><a class="mi" href="/solutions/agencies/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l7 4V6l-7 4z"/><path d="M17 9a4 4 0 010 6M7 14l1 5h2"/></svg><span>Marketing agencies</span></a><a class="mi" href="/solutions/saas/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M10 12.5l-2 2 2 2M14 12.5l2 2-2 2"/></svg><span>SaaS &amp; startups</span></a><a class="mi" href="/solutions/insurance/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Insurance agencies</span></a><a class="mi" href="/solutions/recruiting/"><svg class="dd-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M19 8v6M16 11h6"/></svg><span>Recruiting &amp; staffing</span></a><small>Company</small><a href="/blog/">Blog</a><a href="/#how">How it works</a><a href="/#team">AI team</a><a href="/#demo">Demo</a><a href="/#faq">FAQ</a><a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Start free trial →</a><a class="btn btn-ghost btn-lg" href="/#team">Meet the team</a></div></div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="uc-hero">
+    <div class="wrap">
+      <div>
+        <div class="crumb"><a href="/">Home</a> / <a href="/use-cases/">Use cases</a> / <a href="/use-cases/customer-success/">Customer success</a> / Watch reply times</div>
+        <h1>Catch the backlog <span class="clay">while it&#x27;s still small.</span></h1>
+        <p class="lead">Slow days creep up on a team. Everybody&#x27;s busy, each person thinks someone else has the old tickets, and by Thursday a customer has waited since Monday. Irene checks the clock and says something.</p>
+        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Check%20customer%20messages%20in%20Zendesk%20that%20are%20still%20waiting%20for%20a%20first%20answer.%20Our%20goal%20is%204%20working%20hours%2C%20and%20we%27re%20open%209%20to%205%2C%20Monday%20to%20Friday.%20Tell%20me%20how%20many%20are%20past%20it%2C%20which%20one%20has%20waited%20longest%2C%20and%20what%20most%20of%20them%20are%20about.%20If%20it%27s%20more%20than%203%2C%20draft%20a%20short%20post%20for%20%23support%20in%20Slack%20that%20asks%20for%20help%20and%20blames%20nobody.&amp;from=watch-reply-times#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
+        <p class="uc-small">Free for 14 days. No card needed.</p>
+        <div class="uc-with">Works with <div class="uc-apps"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span><span><img class="app-logo" src="/img/apps/slack.svg" alt="" width="20" height="20" loading="lazy">Slack</span></div></div>
+        <div class="uc-by"><img src="/img/team/irene-face.webp" alt="" width="34" height="34" loading="lazy"><span><b>Irene</b>, your AI support rep, does this one</span></div>
+      </div>
+      <div>
+        <div class="uc-demo" role="group" aria-label="A sample result you can try">
+          <div class="uc-bar"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="18" height="18" loading="lazy"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy">Thursday, 1:00 PM</span><span>Sample</span></div>
+          <div class="uc-chat">
+            <div class="uc-me">Are we keeping up with tickets today?</div>
+            <div class="uc-say"><img src="/img/team/irene-face.webp" alt="" width="34" height="34" loading="lazy"><div><b class="who">Irene</b>You&#x27;re slower than usual. Seven tickets are past your four-hour goal, and most are about the same thing.
+              <ul class="uc-rows"><li><button type="button" aria-pressed="true"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="26" height="26" loading="lazy"><span>Post for the team</span><em>7 late</em><small>Goal is 4 working hours</small></button></li><li><button type="button" aria-pressed="false"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"><span>Why it slowed down</span><em>1 cause</em><small>Started Wednesday noon</small></button></li><li><button type="button" aria-pressed="false"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"><span>Waiting the longest</span><em>20 hours</em><small>You may want this one</small></button></li></ul>
+              <div class="uc-draft"><small class="uc-from"><i id="uc-logo"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy"></i><span id="uc-to"></span></small><p id="uc-text"></p>
+                <div class="uc-acts" aria-live="polite"><span id="uc-ask"><button type="button" class="yes" id="uc-yes">Approve</button> <button type="button" id="uc-no">Skip</button></span><span class="ok" id="uc-done" hidden></span></div>
+              </div></div></div>
+          </div>
+        </div>
+        <p class="uc-note">Go ahead, press the buttons. The names and numbers are made up.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="uc-sec uc-tint" id="try">
+    <div class="wrap uc-try">
+      <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Irene with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Check customer messages in </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-0-1" aria-label="App: Zendesk"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"><b>Zendesk</b></button><ul role="listbox" id="uc-pick-0-1" aria-label="Pick the app" hidden><li role="option" id="uc-pick-0-1-0" aria-selected="true"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="22" height="22" loading="lazy">Zendesk</li><li role="option" id="uc-pick-0-1-1" aria-selected="false"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="22" height="22" loading="lazy">Gmail</li><li role="option" id="uc-pick-0-1-2" aria-selected="false"><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="22" height="22" loading="lazy">Outlook</li></ul></span><span> that are still waiting for a first answer. Our goal is </span><span class="uc-fill" role="textbox" contenteditable="plaintext-only" spellcheck="false" data-was="4 working hours" aria-label="4 working hours, change this">4 working hours</span><span>, and we&#x27;re open </span><span class="uc-fill" role="textbox" contenteditable="plaintext-only" spellcheck="false" data-was="9 to 5, Monday to Friday" aria-label="9 to 5, Monday to Friday, change this">9 to 5, Monday to Friday</span><span>. Tell me how many are past it, which one has waited longest, and what most of them are about. If it&#x27;s more than </span><span class="uc-fill" role="textbox" contenteditable="plaintext-only" spellcheck="false" data-was="3" aria-label="3, change this">3</span><span>, draft a short post for </span><span class="uc-fill" role="textbox" contenteditable="plaintext-only" spellcheck="false" data-was="#support" aria-label="#support, change this">#support</span><span> in </span><span class="uc-pick"><span><img class="app-logo" src="/img/apps/slack.svg" alt="" width="20" height="20" loading="lazy"><b>Slack</b></span></span><span> that asks for help and blames nobody.</span></div>
+        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Check%20customer%20messages%20in%20Zendesk%20that%20are%20still%20waiting%20for%20a%20first%20answer.%20Our%20goal%20is%204%20working%20hours%2C%20and%20we%27re%20open%209%20to%205%2C%20Monday%20to%20Friday.%20Tell%20me%20how%20many%20are%20past%20it%2C%20which%20one%20has%20waited%20longest%2C%20and%20what%20most%20of%20them%20are%20about.%20If%20it%27s%20more%20than%203%2C%20draft%20a%20short%20post%20for%20%23support%20in%20Slack%20that%20asks%20for%20help%20and%20blames%20nobody.&amp;from=watch-reply-times#signup">Ask Irene this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
+    </div>
+  </section>
+
+  <section class="uc-world"><div class="wrap">
+    <h2 class="big">Irene works in <span class="clay">the apps you have.</span></h2>
+    <p class="lead">She watches the place customers write to and speaks up in the place your team already talks.</p>
+    <svg class="uc-scene fig-ink" data-scene="2" viewBox="0 0 760 450" role="img" aria-label="Irene with Zendesk, Slack, Gmail, Outlook, Notion, Google Drive">
+      <g class="s-back"></g><g class="s-far"><g class="logo"><title>Zendesk</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/zendesk.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Slack</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/slack.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Gmail</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/gmail.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Outlook</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/outlook.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Notion</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/notion.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Google Drive</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/googledrive.svg" x="-50" y="-50" width="100" height="100"/></g></g></g><g class="s-rim"></g><image class="s-statue" href="/img/team/irene.webp" width="247" height="262"/><g class="s-socket"></g><g class="s-near"></g><g class="s-parcel"></g></svg>
+    <div class="uc-apps"><span class="on"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="24" height="24" loading="lazy">Zendesk</span><span class="on"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="24" height="24" loading="lazy">Slack</span><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="24" height="24" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="24" height="24" loading="lazy">Outlook</span><span><img class="app-logo" src="/img/apps/notion.svg" alt="" width="24" height="24" loading="lazy">Notion</span><span><img class="app-logo" src="/img/apps/googledrive.svg" alt="" width="24" height="24" loading="lazy">Google Drive</span></div>
+  </div></section>
+
+  <section class="uc-sec uc-tint"><div class="wrap">
+    <h2 class="big">How it works</h2>
+    <ol class="uc-steps"><li><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Checks every wait</b><p>Irene counts from the customer&#x27;s message to now, using only the hours you&#x27;re open.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="faders" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Compares with your goal</b><p>You set the number, and a few late ones can be fine.</p></li><li><svg class="fig " data-fig="search" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Looks for the cause</b><p>One confusing email from you can fill a whole afternoon with questions.</p></li><li><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Asks the team for help</b><p>The post says how many are late and where to start.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="26" height="26" loading="lazy"></div></li></ol>
+    <div class="uc-facts">
+      <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy">Zendesk</span><span><img class="app-logo" src="/img/apps/slack.svg" alt="" width="20" height="20" loading="lazy">Slack</span><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="20" height="20" loading="lazy">Outlook</span></div><p>Zendesk or a shared inbox to read, and Slack for the warning. Without Slack, she tells you in the chat.</p></div>
+      <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>It runs once when you send the message. To repeat it, save the same words on the Routines page and pick the days and time. Just after lunch is a smart time, since the afternoon is still long enough to catch up.</p></div>
+      <div class="uc-fact"><svg class="fig " data-fig="gate" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What needs your OK</h3><p>The post in Slack. If you&#x27;d rather not check each one, you can put Irene on autopilot later on.</p></div>
+    </div>
+  </div></section>
+
+  <section class="uc-sec"><div class="wrap">
+    <h2 class="big">How long your customers wait</h2>
+    <p class="lead">Move the sliders to match your business. It&#x27;s a rough guess to help you decide if this is worth your time.</p>
+    <div class="uc-calc"><div><label><span>New messages each day <output></output></span><input type="range" min="5" max="500" step="5" value="30" data-unit=""></label><label><span>Hours until the first answer <output></output></span><input type="range" min="1" max="48" step="1" value="6" data-unit=" hours"></label></div><div class="uc-sum" aria-live="polite"><div>Of customers waiting each week<b id="uc-total"></b><p>It adds up everyone&#x27;s waiting, so the total looks large. Watch which way it moves from month to month.</p></div><svg class="fig" data-level="hourglass" data-value="0" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div></div>
+  </div></section>
+
+  <section class="uc-sec uc-tint"><div class="wrap">
+    <h2 class="big">What to try next</h2>
+    <div class="uc-more"><a class="uc-card" href="/use-cases/find-unanswered-emails/" data-words="find unanswered emails lists the customers who&#x27;ve waited more than a day for an answer, with a reply drafted for each. irene gmail outlook zendesk"><svg class="fig " data-fig="gate" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Find unanswered emails</h3><p>Lists the customers who&#x27;ve waited more than a day for an answer, with a reply drafted for each.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/weekly-support-report/" data-words="weekly support report sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source. irene zendesk gmail outlook"><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Weekly support report</h3><p>Sums up what customers asked about this week, what&#x27;s still open, and what to fix at the source.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/follow-up-on-closed-tickets/" data-words="follow up on closed tickets checks tickets you solved a few days ago and asks customers if the fix really worked. irene zendesk"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Follow up on closed tickets</h3><p>Checks tickets you solved a few days ago and asks customers if the fix really worked.</p><div class="uc-foot"><span><img src="/img/team/irene-face.webp" alt="" width="26" height="26" loading="lazy">Irene</span><div class="uc-mini"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
+  </div></section>
+
+  <section class="uc-all">
+    <div class="wrap"><h2 class="big">23 apps, <span class="clay">one team.</span></h2><p class="lead">Your other teammates use these for posts, support, projects and more. Connect only the ones you need.</p></div>
+    <div class="uc-belt "><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="34" height="34" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="34" height="34" loading="lazy">Outlook</span><span><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="34" height="34" loading="lazy">Google Calendar</span><span><img class="app-logo" src="/img/apps/calendly.svg" alt="" width="34" height="34" loading="lazy">Calendly</span><span><img class="app-logo" src="/img/apps/zoom.svg" alt="" width="34" height="34" loading="lazy">Zoom</span><span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="34" height="34" loading="lazy">HubSpot</span><span><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="34" height="34" loading="lazy">Pipedrive</span><span><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="34" height="34" loading="lazy">Salesforce</span><span><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="34" height="34" loading="lazy">QuickBooks</span><span><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="34" height="34" loading="lazy">Google Sheets</span><span><img class="app-logo" src="/img/apps/slack.svg" alt="" width="34" height="34" loading="lazy">Slack</span><span><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="34" height="34" loading="lazy">Zendesk</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="34" height="34" loading="lazy">Gmail</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="34" height="34" loading="lazy">Outlook</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="34" height="34" loading="lazy">Google Calendar</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/calendly.svg" alt="" width="34" height="34" loading="lazy">Calendly</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/zoom.svg" alt="" width="34" height="34" loading="lazy">Zoom</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="34" height="34" loading="lazy">HubSpot</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="34" height="34" loading="lazy">Pipedrive</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="34" height="34" loading="lazy">Salesforce</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="34" height="34" loading="lazy">QuickBooks</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="34" height="34" loading="lazy">Google Sheets</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="34" height="34" loading="lazy">Slack</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="34" height="34" loading="lazy">Zendesk</span></div><div class="uc-belt back"><span><img class="app-logo" src="/img/apps/notion.svg" alt="" width="34" height="34" loading="lazy">Notion</span><span><img class="app-logo" src="/img/apps/googledrive.svg" alt="" width="34" height="34" loading="lazy">Google Drive</span><span><img class="app-logo" src="/img/apps/asana.svg" alt="" width="34" height="34" loading="lazy">Asana</span><span><img class="app-logo" src="/img/apps/trello.svg" alt="" width="34" height="34" loading="lazy">Trello</span><span><img class="app-logo" src="/img/apps/linear.svg" alt="" width="34" height="34" loading="lazy">Linear</span><span><img class="app-logo" src="/img/apps/metaads.svg" alt="" width="34" height="34" loading="lazy">Meta Ads</span><span><img class="app-logo" src="/img/apps/googleads.svg" alt="" width="34" height="34" loading="lazy">Google Ads</span><span><img class="app-logo" src="/img/apps/facebook.svg" alt="" width="34" height="34" loading="lazy">Facebook</span><span><img class="app-logo" src="/img/apps/instagram.svg" alt="" width="34" height="34" loading="lazy">Instagram</span><span><img class="app-logo" src="/img/apps/linkedin.svg" alt="" width="34" height="34" loading="lazy">LinkedIn</span><span><img class="app-logo" src="/img/apps/tiktok.svg" alt="" width="34" height="34" loading="lazy">TikTok</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/notion.svg" alt="" width="34" height="34" loading="lazy">Notion</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/googledrive.svg" alt="" width="34" height="34" loading="lazy">Google Drive</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/asana.svg" alt="" width="34" height="34" loading="lazy">Asana</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/trello.svg" alt="" width="34" height="34" loading="lazy">Trello</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/linear.svg" alt="" width="34" height="34" loading="lazy">Linear</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/metaads.svg" alt="" width="34" height="34" loading="lazy">Meta Ads</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/googleads.svg" alt="" width="34" height="34" loading="lazy">Google Ads</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/facebook.svg" alt="" width="34" height="34" loading="lazy">Facebook</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/instagram.svg" alt="" width="34" height="34" loading="lazy">Instagram</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/linkedin.svg" alt="" width="34" height="34" loading="lazy">LinkedIn</span><span aria-hidden="true"><img class="app-logo" src="/img/apps/tiktok.svg" alt="" width="34" height="34" loading="lazy">TikTok</span></div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="faq-side rv"><h2 class="big">Questions about reply times</h2><a href="mailto:meet@morningtelos.com">Ask us directly <span>→</span></a><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
+      <div class="faq-list">
+      <div class="qa rv"><button aria-expanded="false">Will she warn us the minute a ticket is late?<span class="pm"></span></button><div class="ans"><div><p>No. She checks when the job runs, at the time you picked. For an instant alarm, use the rules built into your support tool.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">What&#x27;s a good goal?<span class="pm"></span></button><div class="ans"><div><p>Look at what you manage on a normal day and aim a little under it. Customers care more about hearing the same day than about an exact number.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">Will my team feel watched?<span class="pm"></span></button><div class="ans"><div><p>They might, if it names people. The post talks about tickets only, and it helps to tell the team why you&#x27;re doing this.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">Does an automatic &quot;we got your message&quot; count?<span class="pm"></span></button><div class="ans"><div><p>Tell her to ignore those. A customer who gets a robot reply is still waiting.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">What does it cost?<span class="pm"></span></button><div class="ans"><div><p>You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FINAL -->
+  <section class="final wrap" id="book">
+    <div class="final-card rv rv-s" id="finalCard">
+      <img src="/img/thumbs.webp" alt="Marble bust of Aristotle in pixel sunglasses giving a thumbs up" width="1600" height="893" loading="lazy">
+      <div class="final-glow"></div>
+      <div class="final-copy">
+        <h2 class="big">Set your telos <span class="clay">free.</span></h2>
+        <p>Ask Irene how long your customers are waiting right now.</p>
+        <div class="hero-ctas"><a class="btn btn-dark btn-lg mag" href="https://chat.morningtelos.com/#signup">Start free trial <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="/#team">Meet the team</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-cta">
+        <a class="brand" href="/#top"><span class="mark" aria-hidden="true"><i class="o"></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Morning Telos</a>
+        <p>Hire your AI team. Free for 14 days.</p>
+        <a class="btn btn-dark" href="https://chat.morningtelos.com/#signup">Start free trial <span class="arr">→</span></a>
+      </div>
+      
+      <div class="col"><h5>Solutions</h5><a href="/solutions/clinics/">Dental &amp; medical clinics</a><a href="/solutions/home-services/">Home services</a><a href="/solutions/real-estate/">Real estate</a><a href="/solutions/law-firms/">Law firms</a><a href="/solutions/ecommerce/">E-commerce</a><a href="/solutions/accounting/">Accounting firms</a><a href="/solutions/fitness/">Fitness studios</a><a href="/solutions/logistics/">Logistics</a><a href="/solutions/agencies/">Marketing agencies</a><a href="/solutions/saas/">SaaS</a><a href="/solutions/insurance/">Insurance agencies</a><a href="/solutions/recruiting/">Recruiting</a></div>
+      <div class="col"><h5>Company</h5><a href="/#telos">Our telos</a><a href="/#how">How it works</a><a href="https://chat.morningtelos.com/#signup">Start free trial</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></div>
+      <div class="col"><h5>Resources</h5><a href="/use-cases/">Use cases</a><a href="/blog/">Blog</a><a href="/#faq">FAQ</a><a href="/#demo">Demo</a><a href="mailto:meet@morningtelos.com">Contact</a></div>
+      <div class="col"><h5>Connect</h5><a href="/#">LinkedIn</a><a href="/#">X / Twitter</a><a href="/#">YouTube</a><a href="mailto:meet@morningtelos.com">Email</a></div>
+    </div>
+    <div class="giant" id="giant" aria-hidden="true">Morning Telos</div>
+    <div class="legal"><span>© 2026 Morning Telos. All rights reserved.</span><span><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · meet@morningtelos.com</span></div>
+  </div>
+</footer>
+
+<script src="/assets/site.js" defer></script>
+<script type="application/json" id="uc-data">{"slug": "watch-reply-times", "label": "", "rows": [{"name": "Post for the team", "value": "7 late", "why": "Goal is 4 working hours", "to": "Post in #support", "draft": "Heads up: seven customers have waited longer than four hours, and the oldest wrote at 4:50 yesterday.\n\nFive of the seven ask about the new parking rules. I can draft one answer for all five.\n\nCould someone take Lakeside Dance? The last one is a refund question, so it goes to the owner.", "app": "Slack", "from": "slack", "quiet": false}, {"name": "Why it slowed down", "value": "1 cause", "why": "Started Wednesday noon", "to": "Only you see this", "draft": "New tickets doubled after the parking email went out on Wednesday. It didn't say where visitors should park.\n\nYour team is answering about as many as last week, so I don't think anyone's slacking.", "app": "Zendesk", "from": "zendesk", "quiet": true}, {"name": "Waiting the longest", "value": "20 hours", "why": "You may want this one", "to": "Only you see this", "draft": "Mr. Abara wrote at 4:50 PM yesterday. He's asking for his money back for the May class, so I haven't drafted an answer.\n\nHe was polite about it, but he does say it's his second email.", "app": "Zendesk", "from": "zendesk", "quiet": true}], "sent": "In the real app, it's posted in your Slack channel.", "skip": "Skipped. Nothing was posted.", "app": "https://chat.morningtelos.com/", "max": 500, "times": 5, "unit": " hours", "full": 4000}</script>
+<script>
+(() => {
+  const d = JSON.parse(document.getElementById("uc-data").textContent);
+  const $ = (s) => document.querySelector(s), all = (s) => [...document.querySelectorAll(s)];
+  const state = d.rows.map(() => "");
+  let at = 0;
+  const draw = () => {
+    all(".uc-rows button").forEach((b, i) => b.setAttribute("aria-pressed", String(i === at)));
+    $("#uc-to").textContent = d.label + d.rows[at].to;
+    $("#uc-text").textContent = d.rows[at].draft;
+    if (d.rows[at].from) $("#uc-logo img").src = "/img/apps/" + d.rows[at].from + ".svg";
+    if (!$("#uc-ask")) return;
+    const said = state[at] || (d.rows[at].quiet ? "Just for you. Nothing to approve." : "");
+    $("#uc-ask").hidden = Boolean(said);
+    $("#uc-done").hidden = !said;
+    $("#uc-done").textContent = said;
+  };
+  all(".uc-rows button").forEach((b, i) => b.addEventListener("click", () => { at = i; draw(); }));
+  if ($("#uc-ask")) {
+    $("#uc-yes").addEventListener("click", () => { state[at] = "Approved. " + d.sent; draw(); });
+    $("#uc-no").addEventListener("click", () => { state[at] = d.skip; draw(); });
+  }
+  draw();
+
+  const fills = all(".uc-fill"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.dataset.was ? e.textContent.trim() || e.dataset.was : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
+  const link = () => {
+    all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
+  };
+  fills.forEach((f) => {
+    // Older browsers only know "true". Only the text is ever read, so pasted styles don't matter.
+    if (f.contentEditable !== "plaintext-only") f.contentEditable = "true";
+    f.addEventListener("input", () => { if (!f.textContent.trim()) f.textContent = ""; link(); });
+    f.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); f.blur(); } });
+  });
+  // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
+  picks.forEach((p) => {
+    const b = p.querySelector("button"), list = p.querySelector("ul");
+    if (!b) return;
+    const items = [...list.children];
+    let at = 0;
+    const go = (i) => {
+      at = (i + items.length) % items.length;
+      items.forEach((o, n) => o.classList.toggle("at", n === at));
+      b.setAttribute("aria-activedescendant", items[at].id);
+    };
+    const show = (open) => {
+      list.hidden = !open;
+      b.setAttribute("aria-expanded", String(open));
+      if (!open) { b.removeAttribute("aria-activedescendant"); return; }
+      go(items.findIndex((o) => o.getAttribute("aria-selected") === "true"));
+      // Keep the list on the screen when its button is near the right edge.
+      list.style.left = "0";
+      list.style.left = Math.min(0, document.documentElement.clientWidth - 12 - list.getBoundingClientRect().right) + "px";
+    };
+    const pick = (o) => {
+      items.forEach((x) => x.setAttribute("aria-selected", String(x === o)));
+      b.querySelector("b").textContent = o.textContent;
+      b.querySelector("img").src = o.querySelector("img").src;
+      b.setAttribute("aria-label", "App: " + o.textContent);
+      show(false);
+      link();
+    };
+    // Safari doesn't focus a button on click, and the list closes when its button loses focus.
+    b.addEventListener("mousedown", (e) => { e.preventDefault(); b.focus(); });
+    b.addEventListener("click", () => show(list.hidden));
+    b.addEventListener("blur", () => show(false));
+    b.addEventListener("keydown", (e) => {
+      const open = !list.hidden, k = e.key;
+      if (k === "Escape" || k === "Tab") { if (open) show(false); return; }
+      if (k === "Enter" || k === " ") { if (open) { e.preventDefault(); pick(items[at]); } return; }
+      const to = { ArrowDown: at + 1, ArrowUp: at - 1, Home: 0, End: items.length - 1 }[k];
+      const typed = k.length === 1 && !e.metaKey && !e.ctrlKey ? [...items.keys()].map((n) => (at + 1 + n) % items.length).find((n) => items[n].textContent.toLowerCase().startsWith(k.toLowerCase())) : undefined;
+      if (to === undefined && typed === undefined) return;
+      e.preventDefault();
+      if (!open) show(true);
+      if (typed !== undefined) go(typed); else if (open) go(to);
+    });
+    // The button keeps the focus, so a tap on the list doesn't close it first.
+    list.addEventListener("mousedown", (e) => e.preventDefault());
+    list.addEventListener("click", (e) => { const o = e.target.closest("li"); if (o) pick(o); });
+    items.forEach((o, n) => o.addEventListener("mousemove", () => go(n)));
+  });
+  link();
+  $("#uc-copy").addEventListener("click", async (e) => {
+    const b = e.currentTarget;
+    try { await navigator.clipboard.writeText(text()); b.textContent = "Copied"; } catch { b.textContent = "Copy didn't work"; }
+    setTimeout(() => { b.textContent = "Copy the words"; }, 1800);
+  });
+
+  const nums = all(".uc-calc input"), show = (n, unit) => (unit === "$" ? "$" + n.toLocaleString("en-US") : n.toLocaleString("en-US") + unit);
+  const sum = () => {
+    nums.forEach((n) => { n.parentElement.querySelector("output").textContent = show(Number(n.value), n.dataset.unit); });
+    const total = nums.reduce((t, n) => t * Number(n.value) * (n.dataset.unit === "%" ? 0.01 : 1), d.times);
+    $("#uc-total").textContent = show(Math.round(total), d.unit);
+    $("svg[data-level]").dataset.value = Math.min(1, Math.sqrt(total / d.full));
+  };
+  nums.forEach((n) => n.addEventListener("input", sum));
+  sum();
+})();
+</script>
+<script src="/assets/figures.js" defer></script>
+</body>
+</html>

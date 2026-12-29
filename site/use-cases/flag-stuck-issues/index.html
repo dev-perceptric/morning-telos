@@ -47,10 +47,11 @@
   .uc-sec { padding: 72px 0; }
   .uc-sec h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 14px; }
   .uc-tint { background: var(--ivory-2); }
-  .uc-try { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
+  .uc-try { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 56px; align-items: start; }
   .uc-prompt { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 24px; font-size: 18px; line-height: 2; box-shadow: 0 30px 60px -45px rgba(46,41,38,.5); }
-  .uc-prompt input { font: inherit; font-weight: 500; line-height: 1.4; color: var(--orange-ink); background: var(--clay-bg); border: 0; border-bottom: 2px solid var(--clay); border-radius: 6px 6px 0 0; padding: 1px 8px; max-width: 100%; }
-  .uc-prompt input:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-fill { font-weight: 500; color: var(--orange-ink); background: var(--clay-bg); border-bottom: 2px solid var(--clay); border-radius: 6px 6px 0 0; padding: 2px 8px; cursor: text; overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .uc-fill:empty::before { content: attr(data-was); opacity: .45; }
+  .uc-fill:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
   .uc-prompt .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; line-height: 1.5; }
   .uc-steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
   .uc-steps li { border-top: 2px solid var(--clay); padding-top: 16px; }
@@ -152,6 +153,7 @@
   .uc-jump a { border: 1px solid var(--line-2); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 500; background: var(--white); }
   .uc-jump a:hover, .uc-jump [aria-current] { border-color: var(--clay); background: var(--clay-bg); }
   .uc-dept { padding: 44px 0; }
+  .uc-dept:not(.finding) .uc-card.more { display: none; }
   .uc-dept-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
   .uc-dept-h h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 10px; }
   .uc-dept-h a { color: var(--orange-ink); font-weight: 500; }
@@ -218,7 +220,7 @@
   <section class="uc-sec uc-tint" id="try">
     <div class="wrap uc-try">
       <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Cleo with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
-      <div class="uc-prompt"><div class="uc-words"><span>Find issues in </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-0-1" aria-label="App: Linear"><img class="app-logo" src="/img/apps/linear.svg" alt="" width="20" height="20" loading="lazy"><b>Linear</b></button><ul role="listbox" id="uc-pick-0-1" aria-label="Pick the app" hidden><li role="option" id="uc-pick-0-1-0" aria-selected="true"><img class="app-logo" src="/img/apps/linear.svg" alt="" width="22" height="22" loading="lazy">Linear</li><li role="option" id="uc-pick-0-1-1" aria-selected="false"><img class="app-logo" src="/img/apps/asana.svg" alt="" width="22" height="22" loading="lazy">Asana</li><li role="option" id="uc-pick-0-1-2" aria-selected="false"><img class="app-logo" src="/img/apps/trello.svg" alt="" width="22" height="22" loading="lazy">Trello</li></ul></span><span> for the </span><input value="web team" aria-label="web team, change this" size="9"><span> that are in progress or in review but haven&#x27;t changed in </span><input value="5 days" aria-label="5 days, change this" size="7"><span>. For each one, read the comments and tell me what it&#x27;s waiting for. Draft a kind comment to the person who can unblock it. Show me the list, and don&#x27;t post anything until I approve it.</span></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Find issues in </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-0-1" aria-label="App: Linear"><img class="app-logo" src="/img/apps/linear.svg" alt="" width="20" height="20" loading="lazy"><b>Linear</b></button><ul role="listbox" id="uc-pick-0-1" aria-label="Pick the app" hidden><li role="option" id="uc-pick-0-1-0" aria-selected="true"><img class="app-logo" src="/img/apps/linear.svg" alt="" width="22" height="22" loading="lazy">Linear</li><li role="option" id="uc-pick-0-1-1" aria-selected="false"><img class="app-logo" src="/img/apps/asana.svg" alt="" width="22" height="22" loading="lazy">Asana</li><li role="option" id="uc-pick-0-1-2" aria-selected="false"><img class="app-logo" src="/img/apps/trello.svg" alt="" width="22" height="22" loading="lazy">Trello</li></ul></span><span> for the </span><span class="uc-fill" role="textbox" contenteditable="plaintext-only" spellcheck="false" data-was="web team" aria-label="web team, change this">web team</span><span> that are in progress or in review but haven&#x27;t changed in </span><span class="uc-fill" role="textbox" contenteditable="plaintext-only" spellcheck="false" data-was="5 days" aria-label="5 days, change this">5 days</span><span>. For each one, read the comments and tell me what it&#x27;s waiting for. Draft a kind comment to the person who can unblock it. Show me the list, and don&#x27;t post anything until I approve it.</span></div>
         <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Find%20issues%20in%20Linear%20for%20the%20web%20team%20that%20are%20in%20progress%20or%20in%20review%20but%20haven%27t%20changed%20in%205%20days.%20For%20each%20one%2C%20read%20the%20comments%20and%20tell%20me%20what%20it%27s%20waiting%20for.%20Draft%20a%20kind%20comment%20to%20the%20person%20who%20can%20unblock%20it.%20Show%20me%20the%20list%2C%20and%20don%27t%20post%20anything%20until%20I%20approve%20it.&amp;from=flag-stuck-issues#signup">Ask Cleo this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
@@ -329,13 +331,17 @@
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
+  const fills = all(".uc-fill"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.dataset.was ? e.textContent.trim() || e.dataset.was : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
-    fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
-  fills.forEach((f) => f.addEventListener("input", link));
+  fills.forEach((f) => {
+    // Older browsers only know "true". Only the text is ever read, so pasted styles don't matter.
+    if (f.contentEditable !== "plaintext-only") f.contentEditable = "true";
+    f.addEventListener("input", () => { if (!f.textContent.trim()) f.textContent = ""; link(); });
+    f.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); f.blur(); } });
+  });
   // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
   picks.forEach((p) => {
     const b = p.querySelector("button"), list = p.querySelector("ul");
