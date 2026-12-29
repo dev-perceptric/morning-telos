@@ -47,10 +47,11 @@
   .uc-sec { padding: 72px 0; }
   .uc-sec h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 14px; }
   .uc-tint { background: var(--ivory-2); }
-  .uc-try { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
+  .uc-try { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 56px; align-items: start; }
   .uc-prompt { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 24px; font-size: 18px; line-height: 2; box-shadow: 0 30px 60px -45px rgba(46,41,38,.5); }
-  .uc-prompt input { font: inherit; font-weight: 500; line-height: 1.4; color: var(--orange-ink); background: var(--clay-bg); border: 0; border-bottom: 2px solid var(--clay); border-radius: 6px 6px 0 0; padding: 1px 8px; max-width: 100%; }
-  .uc-prompt input:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-fill { font-weight: 500; color: var(--orange-ink); background: var(--clay-bg); border-bottom: 2px solid var(--clay); border-radius: 6px 6px 0 0; padding: 2px 8px; cursor: text; overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .uc-fill:empty::before { content: attr(data-was); opacity: .45; }
+  .uc-fill:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
   .uc-prompt .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; line-height: 1.5; }
   .uc-steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
   .uc-steps li { border-top: 2px solid var(--clay); padding-top: 16px; }
@@ -219,7 +220,7 @@
   <section class="uc-sec uc-tint" id="try">
     <div class="wrap uc-try">
       <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Midas with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
-      <div class="uc-prompt"><div class="uc-words"><span>Go through my open deals in </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-0-1" aria-label="App: HubSpot"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><b>HubSpot</b></button><ul role="listbox" id="uc-pick-0-1" aria-label="Pick the app" hidden><li role="option" id="uc-pick-0-1-0" aria-selected="true"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="22" height="22" loading="lazy">HubSpot</li><li role="option" id="uc-pick-0-1-1" aria-selected="false"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="22" height="22" loading="lazy">Pipedrive</li><li role="option" id="uc-pick-0-1-2" aria-selected="false"><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="22" height="22" loading="lazy">Salesforce</li><li role="option" id="uc-pick-0-1-3" aria-selected="false"><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="22" height="22" loading="lazy">Google Sheets</li></ul></span><span>. Find ones with a close date in the past, no next step, no contact, or a copy of another deal. For the </span><input value="10" aria-label="10, change this" size="3"><span> that matter most, tell me what&#x27;s wrong and suggest one fix. Don&#x27;t change anything until I approve it, and never delete a deal.</span></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Go through my open deals in </span><span class="uc-pick"><button type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="uc-pick-0-1" aria-label="App: HubSpot"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><b>HubSpot</b></button><ul role="listbox" id="uc-pick-0-1" aria-label="Pick the app" hidden><li role="option" id="uc-pick-0-1-0" aria-selected="true"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="22" height="22" loading="lazy">HubSpot</li><li role="option" id="uc-pick-0-1-1" aria-selected="false"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="22" height="22" loading="lazy">Pipedrive</li><li role="option" id="uc-pick-0-1-2" aria-selected="false"><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="22" height="22" loading="lazy">Salesforce</li><li role="option" id="uc-pick-0-1-3" aria-selected="false"><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="22" height="22" loading="lazy">Google Sheets</li></ul></span><span>. Find ones with a close date in the past, no next step, no contact, or a copy of another deal. For the </span><span class="uc-fill" role="textbox" contenteditable="plaintext-only" spellcheck="false" data-was="10" aria-label="10, change this">10</span><span> that matter most, tell me what&#x27;s wrong and suggest one fix. Don&#x27;t change anything until I approve it, and never delete a deal.</span></div>
         <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Go%20through%20my%20open%20deals%20in%20HubSpot.%20Find%20ones%20with%20a%20close%20date%20in%20the%20past%2C%20no%20next%20step%2C%20no%20contact%2C%20or%20a%20copy%20of%20another%20deal.%20For%20the%2010%20that%20matter%20most%2C%20tell%20me%20what%27s%20wrong%20and%20suggest%20one%20fix.%20Don%27t%20change%20anything%20until%20I%20approve%20it%2C%20and%20never%20delete%20a%20deal.&amp;from=clean-up-the-pipeline#signup">Ask Midas this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
@@ -330,13 +331,17 @@
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
+  const fills = all(".uc-fill"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.dataset.was ? e.textContent.trim() || e.dataset.was : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
-    fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
-  fills.forEach((f) => f.addEventListener("input", link));
+  fills.forEach((f) => {
+    // Older browsers only know "true". Only the text is ever read, so pasted styles don't matter.
+    if (f.contentEditable !== "plaintext-only") f.contentEditable = "true";
+    f.addEventListener("input", () => { if (!f.textContent.trim()) f.textContent = ""; link(); });
+    f.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); f.blur(); } });
+  });
   // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
   picks.forEach((p) => {
     const b = p.querySelector("button"), list = p.querySelector("ul");

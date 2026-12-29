@@ -116,10 +116,11 @@ CSS = '''
   .uc-sec { padding: 72px 0; }
   .uc-sec h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 14px; }
   .uc-tint { background: var(--ivory-2); }
-  .uc-try { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
+  .uc-try { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 56px; align-items: start; }
   .uc-prompt { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 24px; font-size: 18px; line-height: 2; box-shadow: 0 30px 60px -45px rgba(46,41,38,.5); }
-  .uc-prompt input { font: inherit; font-weight: 500; line-height: 1.4; color: var(--orange-ink); background: var(--clay-bg); border: 0; border-bottom: 2px solid var(--clay); border-radius: 6px 6px 0 0; padding: 1px 8px; max-width: 100%; }
-  .uc-prompt input:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-fill { font-weight: 500; color: var(--orange-ink); background: var(--clay-bg); border-bottom: 2px solid var(--clay); border-radius: 6px 6px 0 0; padding: 2px 8px; cursor: text; overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .uc-fill:empty::before { content: attr(data-was); opacity: .45; }
+  .uc-fill:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
   .uc-prompt .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; line-height: 1.5; }
   .uc-steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
   .uc-steps li { border-top: 2px solid var(--clay); padding-top: 16px; }
@@ -258,13 +259,17 @@ JS = '''
   }
   draw();
 
-  const fills = all(".uc-prompt input"), picks = all(".uc-pick");
-  const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
+  const fills = all(".uc-fill"), picks = all(".uc-pick");
+  const text = () => all(".uc-words > *").map((e) => (e.dataset.was ? e.textContent.trim() || e.dataset.was : e.classList.contains("uc-pick") ? e.querySelector("b").textContent : e.textContent)).join("");
   const link = () => {
-    fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
     all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
-  fills.forEach((f) => f.addEventListener("input", link));
+  fills.forEach((f) => {
+    // Older browsers only know "true". Only the text is ever read, so pasted styles don't matter.
+    if (f.contentEditable !== "plaintext-only") f.contentEditable = "true";
+    f.addEventListener("input", () => { if (!f.textContent.trim()) f.textContent = ""; link(); });
+    f.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); f.blur(); } });
+  });
   // Each app menu: a button that opens a list. Arrows, Home, End, Enter, Escape and typing a first letter all work.
   picks.forEach((p) => {
     const b = p.querySelector("button"), list = p.querySelector("ul");
@@ -403,7 +408,7 @@ def page(p):
     go = lambda label, cls: f'<a class="btn {cls} btn-lg" data-try href="{esc(try_link(p))}">{label} <span class="arr">→</span></a>'
     rows = "".join(f'<li><button type="button" aria-pressed="{"true" if i == 0 else "false"}">{mark(r)}<span>{esc(r["name"])}</span><em>{esc(r["value"])}</em><small>{esc(r["why"])}</small></button></li>' for i, r in enumerate(p["rows"]))
     # Odd pieces are the words to fill in.
-    words = "".join(f'<input value="{esc(w)}" aria-label="{esc(w)}, change this" size="{len(w) + 1}">' if i % 2 else with_picks(w, i) for i, w in enumerate(FILL.split(p["prompt"])))
+    words = "".join(f'<span class="uc-fill" role="textbox" contenteditable="plaintext-only" spellcheck="false" data-was="{esc(w)}" aria-label="{esc(w)}, change this">{esc(w)}</span>' if i % 2 else with_picks(w, i) for i, w in enumerate(FILL.split(p["prompt"])))
     steps = "".join(f"<li>{figure(f)}<b>{esc(a)}</b><p>{esc(b)}</p>{mini(apps)}</li>" for f, a, b, apps in p["steps"])
     others = [n for n in CAN_USE[who] if n not in p["apps"]]
     names = list(LOGO)
@@ -414,7 +419,7 @@ def page(p):
         art = next(f for f in [m["art"], *(st[0] for st in m["steps"])] if f not in drawn)
         drawn.add(art)
         more += card(m, art=art)
-    works = f'Works with <div class="uc-apps">{chips(p["apps"])}</div>' if p["apps"] else f'Checks <div class="uc-apps">{chips(p["sees"])}</div>' if p["sees"] else "Nothing to connect first"
+    works = f'Works with <div class="uc-apps">{chips(p["apps"])}</div>' if p["apps"] else f'{"Links" if who == "Archon" else "Checks"} <div class="uc-apps">{chips(p["sees"])}</div>' if p["sees"] else "Nothing to connect first"
     acts = '''<span id="uc-ask"><button type="button" class="yes" id="uc-yes">Approve</button> <button type="button" id="uc-no">Skip</button></span><span class="ok" id="uc-done" hidden></span>''' if p["sent"] else esc(p["foot"])
     chip_row = "".join(f'<span class="on">{logo(n, 24)}{esc(n)}</span>' for n in p["apps"] + p["sees"]) + "".join(f"<span>{logo(n, 24)}{esc(n)}</span>" for n in others)
     data = json.dumps({"slug": p["slug"], "label": p["label"], "rows": p["rows"], "sent": p["sent"], "skip": p["skip"], "app": APP, "max": ASK_MAX, "times": p["calc"]["times"], "unit": p["calc"]["unit"], "full": p["calc"]["full"]}).replace("<", "\\u003c")

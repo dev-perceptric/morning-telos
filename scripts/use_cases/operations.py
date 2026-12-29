@@ -1047,7 +1047,7 @@ JOBS = [
         when="Monday, 9:00 AM", asked="How did my automations do last week?",
         answer="You have three turned on. One worked every time, one needs you today, and one hasn't run.",
         rows=[
-            ("New enquiry to HubSpot", "2 failed", "Out of its last 10 runs", "What broke, and what to do", "The HubSpot step failed on Thursday and Friday. The error says the sign-in has run out.\n\nTwo people never reached your CRM: Kim Doyle and Ray Abbott.\n\nConnect HubSpot again on the Integrations page. Then ask Midas to add those two, so they get a call today.", "HubSpot"),
+            ("New inquiry to HubSpot", "2 failed", "Out of its last 10 runs", "What broke, and what to do", "The HubSpot step failed on Thursday and Friday. The error says the sign-in has run out.\n\nTwo people never reached your CRM: Kim Doyle and Ray Abbott.\n\nConnect HubSpot again on the Integrations page. Then ask Midas to add those two, so they get a call today.", "HubSpot"),
             ("Order emails to your sheet", "7 worked", "About 35 minutes saved", "What it saved", "It ran 7 times, and every run finished without an error.\n\nYou told me that typing one in takes 5 minutes, so that's about 35 minutes last week.", "Google Sheets"),
             ("Big order alert in Slack", "No runs", "It may be fine", "Worth a look", "It's on, but I can't see a single run.\n\nIt starts when a row is added to the sheet \"Big orders\". Has anyone added one? If they have, the sheet may have been replaced. I can check the setup with you.", "Slack"),
         ],
@@ -1080,15 +1080,15 @@ JOBS = [
         line="Builds an automation that moves details from one app to another, so nobody types them twice.",
         h1=("Type it once.", "Let your apps pass it on."),
         lead="A form fills a sheet, and then someone copies the sheet into the CRM. Tell Archon what should happen, and he builds the link, tries it out and switches it on when you agree.",
-        when="Tuesday, 2:45 PM", asked="Put new rows from my enquiry sheet into HubSpot and email me.",
+        when="Tuesday, 2:45 PM", asked="Put new rows from my inquiry sheet into HubSpot and email me.",
         answer="That's one start and two steps. I've built it, and it's off until you say so.",
         rows=[
-            ("1. The plan", "Built, off", "Read it before we test", "New enquiry to HubSpot", "When: a new row is added to \"Enquiries\" in Google Sheets\n\nStep 1: add a contact to HubSpot with the name, email and phone from the row\nStep 2: email you from your Gmail with the same details and what they asked for\n\nIt works on new rows only. The 40 old ones stay where they are.", "Google Sheets"),
+            ("1. The plan", "Built, off", "Read it before we test", "New inquiry to HubSpot", "When: a new row is added to \"Inquiries\" in Google Sheets\n\nStep 1: add a contact to HubSpot with the name, email and phone from the row\nStep 2: email you from your Gmail with the same details and what they asked for\n\nIt works on new rows only. The 40 old ones stay where they are.", "Google Sheets"),
             ("2. The test", "Needs your OK", "It really runs", "Test with a made-up person", "I'll run it once for \"Test Person\", using your own email address.\n\nHubSpot will really get that contact, and you'll really get the email. Have a look at both, then delete the contact in HubSpot.", "HubSpot"),
-            ("3. Turn it on", "Needs your OK", "After the test looks right", "Turn on New enquiry to HubSpot", "From here on, each new row adds a contact and sends you an email without asking you each time.\n\nYou can turn it off again whenever you like. It stays saved.", "Gmail"),
+            ("3. Turn it on", "Needs your OK", "After the test looks right", "Turn on New inquiry to HubSpot", "From here on, each new row adds a contact and sends you an email without asking you each time.\n\nYou can turn it off again whenever you like. It stays saved.", "Gmail"),
         ],
         label="", sent="In the real app, Archon goes on to the next part.", skip="Skipped. The automation stays off.",
-        prompt="When [a new row is added to my Enquiries sheet] in {Google Sheets}, add the person to {HubSpot|Pipedrive|Salesforce}, then email [me] from {Gmail|Outlook} with [their name, phone number and what they asked for]. First check if I already have an automation like this. Tell me the plan in plain words and what will be sent or changed. Build it switched off, and test it with [a made-up person] before you ask me to turn it on.",
+        prompt="When [a new row is added to my Inquiries sheet] in {Google Sheets}, add the person to {HubSpot|Pipedrive|Salesforce}, then email [me] from {Gmail|Outlook} with [their name, phone number and what they asked for]. First check if I already have an automation like this. Tell me the plan in plain words and what will be sent or changed. Build it switched off, and test it with [a made-up person] before you ask me to turn it on.",
         steps=[
             ("bubbles", "Hears what you want", "\"When this happens, do that\" is all he needs. He asks if an app or a detail is missing.", []),
             ("plug", "Links the apps", "He matches the columns in your sheet with the fields in your CRM.", ["Google Sheets", "HubSpot"]),
