@@ -257,7 +257,7 @@ AGENTS = [
         desc="Meet Midas, your AI sales rep. He replies to new leads, books the call, follows up every quote and keeps your CRM up to date. Nothing goes out until you approve it.",
         h1=("Midas turns leads", "into gold."), h1_label="Midas, the AI sales rep who turns leads into gold",
         lead="Midas is your AI sales rep. He answers new leads in minutes, books the call and follows up on every quote, so no deal dies in your inbox. Nothing goes out until you approve it.",
-        img_alt="Marble statue of Midas the Merchant with a mustache, a coin purse and an open green ledger",
+        img_alt="Marble statue of Midas the Merchant with wavy hair, a short beard and an open green ledger",
         chips=[("New lead", "reply drafted"), ("Quote follow-up", "day 3, needs you"), ("Call booked", "Thu 10:00 AM"), ("CRM", "updated")],
         stall_head='Leads go cold <span class="clay">while you work.</span>',
         stall_lead="You're on a job, with a client or finally at dinner. By the time you reply, the lead has already hired someone else.",
