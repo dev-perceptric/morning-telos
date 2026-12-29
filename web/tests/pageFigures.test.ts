@@ -116,6 +116,25 @@ test("the pricing page is the one the builder makes, and the homepage gives the 
   assert.ok(read("site/sitemap.xml").includes("https://morningtelos.com/pricing/"));
 });
 
+test("the teammate pages are the ones the builder makes, and only show apps each teammate can use", () => {
+  const [made, copy, canUse, seen, who] = JSON.parse(
+    execFileSync("python3", ["-c", "import sys, json; sys.path.insert(0, 'scripts'); import build_agent as b; print(json.dumps([b.built(), b.AGENTS, b.U.CAN_USE, list(b.U.SEEN), {t[0]: t[1] for t in b.TEAM}]))"], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }),
+  ) as [Record<string, string>, { key: string; works: string[]; stage: string[]; does: [string, string, string, string[]][]; rules: [string, string, string][] }[], Record<string, string[]>, string[], Record<string, string>];
+  assert.equal(Object.keys(made).length, 8);
+  for (const [slug, html] of Object.entries(made)) {
+    assert.ok(read(`site/ai-employees/${slug}/index.html`) === html, `${slug}: run python3 scripts/build_agent.py`);
+    assert.ok(!/undefined|&amp;rsquo;|Help Scout|Google Meet|Stripe/.test(html.slice(html.indexOf("<main"), html.indexOf("</main>"))), slug);
+    // Matches href="/use-cases/sales/" and src="/img/a.webp", nothing in href="https://x.com/".
+    // https://regex101.com/?regex=%28%3F%3Asrc%7Chref%29%3D%22%5C%2F%28%5B%5E%22%23%5D%2B%29%22&flags=g&testString=href%3D%22%2Fuse-cases%2Fsales%2F%22
+    for (const [, to] of html.matchAll(/(?:src|href)="\/([^"#]+)"/g)) assert.ok(existsSync(new URL(`site/${to.endsWith("/") ? `${to}index.html` : to}`, ROOT)), `${slug}: ${to}`);
+  }
+  // Archon links hundreds of apps through automations, so he has no list of his own.
+  for (const a of copy.filter((x) => x.key !== "archon"))
+    for (const app of [...a.works, ...a.stage, ...a.does.flatMap((d) => d[3])]) assert.ok(canUse[who[a.key]].includes(app) || (a.key === "theseus" && seen.includes(app)), `${a.key}: ${app}`);
+  // Alexander only reads, so nothing on his page asks for approval.
+  assert.ok(copy.find((a) => a.key === "alexander")!.rules.every((r) => r[2] === "read"));
+});
+
 test("every use case page has its own title, description and heading, and is in the sitemap", () => {
   const map = read("site/sitemap.xml");
   // A tag's text or content. Matches "<title>Hi</title>", nothing in "<title></title>".

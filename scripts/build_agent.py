@@ -1,53 +1,22 @@
 #!/usr/bin/env python3
-"""Builds one landing page per AI employee.
+"""Builds one landing page per AI teammate: site/ai-employees/<slug>/. The copy is in agents.py.
 
-Usage: python3 scripts/build_agent.py
-Writes site/ai-employees/<slug>/index.html for every agent in AGENTS.
-Reuses build_service.build(), so the nav, logos, steps, ribbons, final
-call to action and footer all come from site/index.html.
-"""
+The sample jobs, their apps and their words come from scripts/use_cases/ through build_use_case.py, so a teammate's page
+only shows jobs and apps that have a page of their own. The menu and footer come from the homepage, the prices from
+build_pricing.py, and the moving drawings from site/assets/figures.js. Usage: python3 scripts/build_agent.py"""
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_service as bs  # noqa: E402
-from build_service import viz_resp, viz_chat, viz_data, viz_week, VIZ_YOU, VIZ_TOOLS  # noqa: E402
+import build_use_case as U  # noqa: E402
+from agents import AGENTS  # noqa: E402
 
 ROOT = bs.ROOT
 SECTION = "ai-employees"
-
-# ---------- icons (24x24, stroked) ----------
-I = dict(
-    mail='<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
-    cal='<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
-    clock='<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-    user='<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/>',
-    chat='<path d="M4 5h16v10H9l-5 4z"/><path d="M9 9h6M9 12h3"/>',
-    chart='<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
-    up='<path d="M4 18l6-6 4 4 6-8"/><path d="M15 8h5v5"/>',
-    search='<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
-    warn='<path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17v.5"/>',
-    doc='<path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4"/><path d="M10 12h6M10 16h4"/>',
-    grid='<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
-    target='<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/>',
-    send='<path d="M3 11l18-8-8 18-2-8z"/>',
-    heart='<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
-    photo='<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/>',
-    hammer='<path d="M14 6l4 4-8 8H6v-4z"/><path d="M4 20h16"/>',
-    page='<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h8M8 16h5"/>',
-    money='<circle cx="12" cy="12" r="9"/><path d="M15 9h-4a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H9M12 6v2M12 16v2"/>',
-    list='<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
-    shield='<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
-    bell='<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',
-    link='<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
-    spark='<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/>',
-)
-BIG = dict(  # 40x40 icons for viz_data
-    chart='<path d="M8 32V18M17 32V8M26 32V22M34 32H6"/>',
-    crm='<rect x="7" y="9" width="26" height="22" rx="3"/><path d="M7 16h26M14 16v15"/>',
-    cal='<rect x="6" y="9" width="28" height="24" rx="3"/><path d="M6 16h28M13 5v6M27 5v6"/>',
-)
-
+SIGN_UP = "https://chat.morningtelos.com/#signup"
+esc = U.esc
 
 # ---------- the team ----------
 # key, name, title, role, slug, image height, alt text
@@ -108,576 +77,388 @@ def team_strip(current=None, head='Meet the rest of <span class="clay">the team.
 '''
 
 
-def signature(a):
-    k, n = a["key"], a["name"]
-    msgs, dl = "", 0.3
-    for m in a["chat"]:
-        if m[0] == "you":
-            msgs += f'<div class="msg you" style="--dl:{dl:.2f}s"><span class="b">{m[1]}</span></div>'
-        elif m[0] == "ag":
-            msgs += f'<div class="msg" style="--dl:{dl:.2f}s"><img class="fav" src="/img/team/{k}-face.webp" alt=""><div><small>{n}</small><span class="b">{m[1]}</span></div></div>'
+CSS = """
+  .ag section { position: relative; }
+  .ag-sec { padding-top: 120px; }
+  .ag-sec > .head { max-width: 700px; margin-bottom: 36px; }
+  .ag-sec > .head .lead { margin-top: 14px; }
+  .ag-hero { padding: 52px 0 0; text-align: center; }
+  .ag-hero .crumb { margin-bottom: 20px; }
+  .ag-hero h1 { font-weight: 500; font-size: clamp(42px, 6vw, 80px); line-height: 1.03; letter-spacing: -.035em; margin: 0 auto 18px; max-width: 14ch; text-wrap: balance; }
+  .ag-hero .lead { max-width: 56ch; margin: 0 auto 26px; }
+  .ag-go { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+  .ag-facts { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 24px; margin-top: 20px; font-size: 14.5px; color: var(--ink-3); }
+  .ag-facts span { display: inline-flex; align-items: center; gap: 7px; }
+  .ag-facts svg { width: 17px; height: 17px; fill: none; stroke: var(--clay-hover); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .ag-stage { position: relative; margin-top: 34px; border-radius: 32px; background: var(--ivory-2); text-align: left; --surface: var(--white); }
+  .ag-stage .uc-scene { display: block; width: 80%; max-width: 900px; margin: 0 2% 0 auto; }
+  .ag-badge { position: absolute; left: 34px; top: -22px; width: 212px; transform: rotate(-5deg); transform-origin: 50% 0; border-radius: 18px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line), 0 30px 50px -28px rgba(46,41,38,.5); transition: transform .5s var(--ease); }
+  .ag-badge:hover { transform: rotate(0deg); }
+  .ag-badge .strap { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 9px 0 10px; border-radius: 18px 18px 0 0; background: var(--clay); color: #2e2926; font-size: 13px; font-weight: 600; }
+  .ag-badge .strap::before { content: ""; width: 40px; height: 7px; border-radius: 9px; background: var(--white); }
+  .ag-badge .in { padding: 16px 18px; }
+  .ag-badge img.me { display: block; width: 84px; height: 84px; margin: 0 auto 10px; border-radius: 50%; object-fit: cover; background: var(--ivory-2); }
+  .ag-badge b.n { display: block; text-align: center; font-size: 21px; font-weight: 600; letter-spacing: -.01em; }
+  .ag-badge .r { display: block; text-align: center; color: var(--ink-3); font-size: 14px; margin-bottom: 12px; }
+  .ag-badge dl { display: grid; gap: 9px; font-size: 13.5px; }
+  .ag-badge dt { color: var(--ink-3); font-size: 12.5px; }
+  .ag-badge dd { font-weight: 500; }
+  .ag-badge .app-logo { display: inline-block; width: 20px; height: 20px; margin-right: 6px; vertical-align: middle; }
+  .ag-toast { position: absolute; left: 50%; bottom: -34px; transform: translateX(-50%); width: min(600px, calc(100% - 28px)); display: grid; border-radius: 18px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line), 0 24px 44px -26px rgba(46,41,38,.45); }
+  .ag-toast > a { grid-area: 1 / 1; display: flex; align-items: center; gap: 12px; padding: 13px 16px; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .4s, transform .4s var(--ease), visibility .4s; }
+  .ag-toast > a.on { opacity: 1; visibility: visible; transform: none; }
+  .ag-toast img.me { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; background: var(--ivory-2); flex: none; }
+  .ag-toast span.t { min-width: 0; flex: 1; font-size: 15px; line-height: 1.35; }
+  .ag-toast b { display: block; font-weight: 600; }
+  .ag-toast small { color: var(--ink-3); font-size: 13.5px; }
+  .ag-toast .uc-mini { flex: none; }
+  .uc-mini { display: flex; gap: 6px; }
+  .uc-mini .app-logo { width: 24px; height: 24px; }
+  .app-logo { object-fit: contain; }
+  .ag-belt { padding-top: 92px; text-align: center; }
+  .ag-belt p { color: var(--ink-3); font-size: 15px; margin-bottom: 18px; }
+  .ag-belt div { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+  .ag-belt span { display: inline-flex; align-items: center; gap: 9px; padding: 9px 16px 9px 11px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--line); font-size: 15px; font-weight: 500; }
+  .ag-app { display: grid; grid-template-columns: 300px minmax(0, 1fr); border-radius: 24px; overflow: hidden; background: var(--ivory-2); box-shadow: inset 0 0 0 1px var(--line), 0 40px 70px -50px rgba(46,41,38,.5); }
+  .ag-list { padding: 12px; background: var(--white); border-right: 1px solid var(--line); }
+  .ag-list button { position: relative; display: block; width: 100%; padding: 13px 14px; border-radius: 14px; text-align: left; overflow: hidden; }
+  .ag-list button:hover { background: var(--ivory-2); }
+  .ag-list button[aria-selected=true] { background: var(--clay-bg); }
+  .ag-list b { display: block; font-size: 15px; font-weight: 600; }
+  .ag-list small { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 7px; color: var(--ink-3); font-size: 13px; }
+  .ag-list .app-logo { width: 18px; height: 18px; }
+  .ag-list button::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2.5px; width: 100%; background: var(--clay); transform: scaleX(0); transform-origin: 0 50%; }
+  .ag-app.auto .ag-list button[aria-selected=true]::after { animation: ag-fill 8s linear forwards; }
+  .ag-app.held .ag-list button::after { animation-play-state: paused !important; }
+  @keyframes ag-fill { to { transform: scaleX(1); } }
+  .ag-pane { padding: 26px 30px; display: grid; gap: 14px; align-content: start; min-height: 520px; }
+  .ag-pane[hidden] { display: none; }
+  .ag-you { justify-self: end; max-width: 80%; padding: 11px 16px; border-radius: 18px 18px 4px 18px; background: var(--ink); color: #fff; font-size: 15px; }
+  .ag-msg { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 12px; }
+  .ag-msg > img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; background: var(--ivory-3); }
+  .ag-msg p { font-size: 15.5px; }
+  .ag-msg .who { font-weight: 600; font-size: 14px; }
+  .ag-rows { list-style: none; margin-top: 12px; border-radius: 16px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); }
+  .ag-rows li { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 11px 16px; font-size: 14.5px; }
+  .ag-rows li.no { grid-template-columns: minmax(0, 1fr) auto; }
+  .ag-rows li + li { border-top: 1px solid var(--line); }
+  .ag-rows .app-logo { width: 22px; height: 22px; }
+  .ag-rows b { font-weight: 600; display: block; }
+  .ag-rows small { color: var(--ink-3); font-size: 13.5px; }
+  .ag-rows em { font-style: normal; font-weight: 500; font-size: 13.5px; padding: 3px 10px; border-radius: 99px; background: var(--ivory-2); }
+  .ag-card { margin-top: 12px; border-radius: 16px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+  .ag-card .h { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 11px 16px; border-bottom: 1px solid var(--line); font-size: 14.5px; font-weight: 600; }
+  .ag-pill { font-size: 12.5px; font-weight: 600; padding: 4px 11px; border-radius: 99px; background: var(--clay-bg); color: var(--orange-ink); white-space: nowrap; }
+  .ag-pill.read { background: var(--ivory-2); color: var(--ink-3); }
+  .ag-pill.auto { background: #e6f1e6; color: #2f5d33; }
+  .ag-card .d { padding: 13px 16px; white-space: pre-line; font-size: 14.5px; color: var(--ink-2); max-height: 172px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+  .ag-card .a { display: flex; align-items: center; gap: 8px; padding: 4px 16px 14px; font-size: 14px; color: var(--ink-3); }
+  .ag-card .a button { padding: 8px 15px; border-radius: 99px; font-size: 14px; font-weight: 600; box-shadow: inset 0 0 0 1px var(--line-2); color: var(--ink); }
+  .ag-card .a button:first-child { background: var(--ink); color: #fff; box-shadow: none; }
+  .ag-under { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 16px; font-size: 14.5px; color: var(--ink-3); }
+  .ag-under button { font-weight: 600; color: var(--ink); padding: 7px 14px; border-radius: 99px; box-shadow: inset 0 0 0 1px var(--line-2); }
+  .ag-does { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .ag-do { display: flex; flex-direction: column; padding: 22px 24px 24px; border-radius: 22px; box-shadow: inset 0 0 0 1px var(--line); transition: box-shadow .25s; }
+  .ag-do:hover { box-shadow: inset 0 0 0 1px var(--line-2), 0 24px 40px -34px rgba(46,41,38,.5); }
+  .ag-do .fig { max-width: 150px; margin: 0 0 12px -8px; }
+  .ag-do h3 { font-size: 19px; font-weight: 600; letter-spacing: -.01em; }
+  .ag-do p { margin: 6px 0 16px; color: var(--ink-3); font-size: 15.5px; }
+  .ag-do .uc-mini { margin-top: auto; min-height: 24px; }
+  .ag-pills { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
+  .ag-pills a { display: inline-flex; align-items: center; gap: 9px; padding: 9px 15px; border-radius: 99px; background: var(--ivory-2); font-size: 14.5px; font-weight: 500; transition: background .2s; }
+  .ag-pills a:hover { background: var(--clay-bg); }
+  .ag-pills a.all { background: var(--ink); color: #fff; }
+  .ag-pills .app-logo { width: 18px; height: 18px; }
+  .ag-h3 { margin-top: 44px; font-size: 19px; font-weight: 600; }
+  .ag-week { border-radius: 24px; box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+  .ag-week .row { display: grid; grid-template-columns: 290px repeat(5, minmax(0, 1fr)); }
+  .ag-week .row + .row { border-top: 1px solid var(--line); }
+  .ag-week .row > * { padding: 14px 10px; border-left: 1px solid var(--line); }
+  .ag-week .row > :first-child { border-left: 0; padding: 14px 20px; }
+  .ag-week .days { background: var(--ivory-2); font-size: 14px; font-weight: 600; }
+  .ag-week .job { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .ag-week .job b { display: block; font-size: 15px; font-weight: 600; }
+  .ag-week .job small { color: var(--ink-3); font-size: 13px; }
+  .ag-week .app-logo { width: 20px; height: 20px; }
+  .ag-slot { display: flex; align-items: center; gap: 7px; height: 100%; min-height: 40px; padding: 7px 10px; border-radius: 11px; background: var(--ivory-2); font-size: 13.5px; font-weight: 500; line-height: 1.25; opacity: 0; transform: scale(.9); transition: opacity .4s calc(var(--k) * 70ms), transform .4s var(--ease) calc(var(--k) * 70ms); }
+  .ag-slot.big { background: var(--clay-bg); color: var(--orange-ink); }
+  .ag-slot svg { width: 13px; height: 13px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .ag-week.in .ag-slot { opacity: 1; transform: none; }
+  .ag-slack { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: 56px; align-items: center; }
+  .ag-ways { list-style: none; display: grid; gap: 20px; margin-top: 28px; }
+  .ag-ways li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: center; }
+  .ag-ways .ic { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; box-shadow: inset 0 0 0 1px var(--line); }
+  .ag-ways .ic .app-logo { width: 24px; height: 24px; }
+  .ag-ways .ic.two { display: flex; justify-content: center; align-items: center; gap: 2px; } .ag-ways .ic.two .app-logo { width: 17px; height: 17px; }
+  .ag-ways .mark { transform: scale(.9); }
+  .ag-ways b { display: block; font-weight: 600; }
+  .ag-ways small { color: var(--ink-3); font-size: 14.5px; }
+  .sl-win { display: grid; grid-template-columns: 150px minmax(0, 1fr); border-radius: 20px; overflow: hidden; background: var(--white); box-shadow: inset 0 0 0 1px var(--line), 0 40px 70px -50px rgba(46,41,38,.6); }
+  .sl-side { padding: 16px 12px; background: #3f0e40; color: #d9c5da; font-size: 14px; display: grid; gap: 3px; align-content: start; }
+  .sl-side b { display: flex; align-items: center; gap: 8px; color: #fff; font-weight: 600; margin-bottom: 10px; }
+  .sl-side span { padding: 4px 8px; border-radius: 7px; } .sl-side span.on { background: #1164a3; color: #fff; }
+  .sl-main { padding: 0 20px 20px; min-height: 380px; }
+  .sl-main .top { padding: 14px 0; margin-bottom: 16px; border-bottom: 1px solid var(--line); font-weight: 600; font-size: 15px; }
+  .sl-m { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 11px; margin-bottom: 18px; font-size: 15px; }
+  .sl-m .av { width: 38px; height: 38px; border-radius: 9px; object-fit: cover; background: var(--ivory-3); display: grid; place-items: center; font-weight: 600; font-size: 14px; }
+  .sl-m .av .mark { transform: scale(.8); }
+  .sl-m b { font-weight: 600; } .sl-m time { color: var(--ink-3); font-size: 13px; margin-left: 6px; }
+  .sl-m i.at { font-style: normal; color: #1264a3; background: #e8f5fa; border-radius: 4px; padding: 0 3px; }
+  .sl-m ul { list-style: none; margin-top: 8px; padding-left: 12px; border-left: 3px solid var(--line-2); display: grid; gap: 5px; color: var(--ink-2); }
+  .ag-ctl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+  .ag-rules { padding: 10px; border-radius: 24px; background: var(--ivory-2); }
+  .ag-rules .h { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 8px 10px 14px; font-weight: 600; }
+  .ag-rules .h > span { display: inline-flex; align-items: center; gap: 10px; }
+  .ag-rules .h img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; background: var(--ivory-3); }
+  .ag-sw { display: flex; padding: 3px; border-radius: 99px; background: var(--ivory-3); }
+  .ag-sw button { padding: 7px 13px; border-radius: 99px; font-size: 13.5px; font-weight: 600; color: var(--ink-3); }
+  .ag-sw button[aria-pressed=true] { background: var(--white); color: var(--ink); box-shadow: 0 1px 3px rgba(46,41,38,.18); }
+  .ag-rules ul { list-style: none; border-radius: 16px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line); }
+  .ag-rules li { display: grid; grid-template-columns: 26px 1fr auto; align-items: center; gap: 12px; padding: 14px 16px; font-size: 15px; font-weight: 500; }
+  .ag-rules li + li { border-top: 1px solid var(--line); }
+  .ag-rules li .app-logo { width: 22px; height: 22px; } .ag-rules li svg { width: 22px; height: 22px; fill: none; stroke: var(--ink-3); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .ag-ctl .pts { list-style: none; display: grid; gap: 12px; margin-top: 24px; }
+  .ag-ctl .pts li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; color: var(--ink-2); }
+  .ag-ctl .pts svg { width: 18px; height: 18px; margin-top: 4px; fill: none; stroke: var(--clay-hover); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .ag-crew { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; padding: 14px 0 10px; }
+  .ag-crew a { border-radius: 16px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line), 0 18px 30px -26px rgba(46,41,38,.6); text-align: center; overflow: hidden; transform: rotate(var(--r)); transition: transform .35s var(--ease); }
+  .ag-crew a:hover { transform: translateY(-8px); }
+  .ag-crew .strap { display: block; height: 26px; background: var(--ivory-3); position: relative; }
+  .ag-crew .strap::after { content: ""; position: absolute; left: 50%; top: 10px; width: 30px; height: 6px; margin-left: -15px; border-radius: 9px; background: var(--white); }
+  .ag-crew a:hover .strap { background: var(--clay); }
+  .ag-crew img { display: block; width: 72px; height: 72px; margin: 16px auto 10px; border-radius: 50%; object-fit: cover; background: var(--ivory-2); }
+  .ag-crew b { display: block; font-weight: 600; } .ag-crew small { display: block; padding: 0 8px 18px; color: var(--ink-3); font-size: 13.5px; }
+  .ag-price { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 20px; padding: 20px 26px; border-radius: 18px; background: var(--ivory-2); }
+  .ag-price b { font-weight: 600; }
+  .ag .faq { padding: 120px 0 0; }
+  .ag-end { margin: 120px auto 110px; }
+  .ag-end > div { display: grid; grid-template-columns: 1fr 380px; align-items: end; gap: 30px; border-radius: 32px; background: var(--clay-bg); padding: 0 56px; overflow: hidden; }
+  .ag-end .copy { padding: 70px 0; align-self: center; }
+  .ag-end p { margin: 14px 0 26px; font-size: 18px; color: var(--ink-2); max-width: 44ch; }
+  .ag-end .ag-go { justify-content: flex-start; }
+  .ag-end img { display: block; width: 100%; height: auto; margin-top: 36px; }
+  @media (max-width: 1080px) {
+    .ag-badge { left: 16px; width: 178px; } .ag-stage .uc-scene { margin-right: 0; width: 80%; }
+    .ag-does { grid-template-columns: 1fr 1fr; } .ag-slack, .ag-ctl { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+    .ag-crew { display: flex; overflow-x: auto; margin: 0 -16px; padding: 14px 16px 26px; } .ag-crew a { flex: 0 0 138px; }
+    .ag-week .row { grid-template-columns: 220px repeat(5, minmax(0, 1fr)); }
+  }
+  @media (max-width: 760px) {
+    .ag-sec, .ag .faq { padding-top: 84px; }
+    .ag-stage { border-radius: 24px; padding: 6px 0 44px; } .ag-stage .uc-scene { width: 100%; }
+    .ag-badge { position: static; width: auto; margin: 8px 14px 0; transform: none; display: block; } .ag-badge .strap, .ag-badge dl { display: none; }
+    .ag-badge .in { display: grid; grid-template-columns: 52px 1fr; column-gap: 12px; align-items: center; padding: 12px 14px; }
+    .ag-badge img.me { width: 52px; height: 52px; margin: 0; grid-row: 1 / 3; } .ag-badge b.n { text-align: left; font-size: 18px; align-self: end; } .ag-badge .r { text-align: left; margin: 0; align-self: start; }
+    .ag-toast .uc-mini, .ag-pills a:nth-child(n+9):not(.all) { display: none; }
+    .ag-app { grid-template-columns: minmax(0, 1fr); } .ag-list { display: flex; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--line); } .ag-list button { flex: 0 0 210px; }
+    .ag-pane { padding: 18px 14px; min-height: 0; } .ag-msg { grid-template-columns: minmax(0, 1fr); } .ag-msg > img { display: none; }
+    .ag-does { grid-template-columns: minmax(0, 1fr); gap: 12px; } .ag-do { padding: 16px 20px 20px; } .ag-do .fig { max-width: 124px; }
+    .ag-week .row { grid-template-columns: repeat(5, minmax(0, 1fr)); } .ag-week .row > :first-child { grid-column: 1 / -1; padding: 12px 14px 4px; } .ag-week .days > :first-child { display: none; }
+    .ag-week .row > * { border-left: 0; padding: 6px 4px 12px; } .ag-week .days > * { padding: 10px 4px; text-align: center; } .ag-slot { padding: 6px 4px; font-size: 11.5px; justify-content: center; text-align: center; } .ag-slot svg { display: none; }
+    .sl-win { grid-template-columns: minmax(0, 1fr); } .sl-side { display: none; } .sl-main { padding: 0 16px 6px; min-height: 0; }
+    .ag-rules li { grid-template-columns: 24px 1fr; } .ag-rules li .ag-pill { grid-column: 2; justify-self: start; }
+    .ag-end > div { grid-template-columns: minmax(0, 1fr); padding: 0 24px; gap: 0; } .ag-end .copy { padding: 40px 0 0; } .ag-end img { max-width: 260px; margin: 24px auto 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { .ag-slot { opacity: 1; transform: none; transition: none; } }
+"""
+
+JS = """(() => {
+  const $ = (q, from = document) => from.querySelector(q), all = (q, from = document) => [...from.querySelectorAll(q)];
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // The news under the statue takes turns.
+  const news = all(".ag-toast > a");
+  let n = 0;
+  if (!still && news.length > 1) setInterval(() => { news[n].classList.remove("on"); n = (n + 1) % news.length; news[n].classList.add("on"); }, 4200);
+  // The week fills in when it scrolls into view.
+  new IntersectionObserver((seen, io) => seen.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.disconnect(); } }), { threshold: 0.3 }).observe($(".ag-week"));
+  // The jobs play by themselves while they are on screen, until someone picks one or presses Pause.
+  const app = $(".ag-app"), tabs = all("[role=tab]", app), panes = all(".ag-pane", app), pause = $("#ag-pause");
+  const show = (i) => { tabs.forEach((t, k) => { t.setAttribute("aria-selected", String(k === i)); t.tabIndex = k === i ? 0 : -1; panes[k].hidden = k !== i; }); };
+  const auto = (on) => { app.classList.toggle("auto", on); pause.textContent = on ? "Pause" : "Play"; };
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => { auto(false); show(i); });
+    t.addEventListener("animationend", () => show((i + 1) % tabs.length));
+    t.addEventListener("keydown", (e) => {
+      const to = { ArrowDown: i + 1, ArrowRight: i + 1, ArrowUp: i - 1, ArrowLeft: i - 1 }[e.key];
+      if (to === undefined) return;
+      e.preventDefault(); auto(false); const k = (to + tabs.length) % tabs.length; show(k); tabs[k].focus();
+    });
+  });
+  pause.addEventListener("click", () => auto(!app.classList.contains("auto")));
+  pause.hidden = still || tabs.length < 2;
+  if (!pause.hidden) new IntersectionObserver(([e], io) => { if (e.isIntersecting) { auto(true); io.disconnect(); } }, { threshold: 0.4 }).observe(app);
+  const hold = (on) => () => app.classList.toggle("held", on);
+  app.addEventListener("pointerenter", hold(true)); app.addEventListener("pointerleave", hold(false));
+  app.addEventListener("focusin", (e) => { if (e.target.matches(":focus-visible")) auto(false); });
+  all(".ag-card .a button").forEach((b) => b.addEventListener("click", () => { auto(false); const a = b.parentElement; a.textContent = b.dataset.say; a.tabIndex = -1; a.focus(); }));
+  // Ask me first, or autopilot: the rules that change say so.
+  const sw = all(".ag-sw button");
+  sw.forEach((b, i) => b.addEventListener("click", () => {
+    sw.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    all(".ag-pill[data-auto]").forEach((p) => { p.classList.toggle("auto", i === 1); p.textContent = i ? p.dataset.auto : p.dataset.ask; });
+  }));
+})();"""
+
+SVG = {
+    "gift": '<rect x="4" y="10" width="16" height="10" rx="1.5"/><path d="M3 7h18v3H3zM12 7v13M12 7c-4 0-5-4-2.500-4S12 7 12 7s0-4 2.500-4S16 7 12 7"/>'.replace("2.500", "2.5"),
+    "card": '<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M4 4l16 16"/>',
+    "shield": '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+    "read": '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    "hand": '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/>',
+    "bolt": '<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>',
+    "pen": '<path d="M4 20l1-4L16 5l3 3L8 19z"/>',
+}
+CHECK = bs.CHECK
+DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"]
+
+
+def svg(name):
+    return f'<svg viewBox="0 0 24 24" aria-hidden="true">{SVG[name]}</svg>'
+
+
+def apps_of(p):
+    return (p["apps"] + p["sees"])[:3]
+
+
+def mark(a_or_icon):
+    """An app's logo, or one of the line icons above."""
+    return svg(a_or_icon) if a_or_icon in SVG else U.logo(a_or_icon, 22)
+
+
+def pane(p, i, name):
+    """One sample job as a chat: what the owner asked, the answer, the list and the first draft."""
+    r = p["rows"]
+    rows = "".join(f'<li{"" if x["app"] else " class=\"no\""}>{U.logo(x["app"], 22) if x["app"] else ""}<span><b>{esc(x["name"])}</b><small>{esc(x["why"])}</small></span><em>{esc(x["value"])}</em></li>' for x in r)
+    sends = p["label"].startswith("Draft") and p["sends"]
+    pill = '<span class="ag-pill">Needs your OK</span>' if sends else '<span class="ag-pill read">For you to read</span>'
+    act = f'<div class="a"><button type="button" data-say="Approved. This is only a sample, so nothing was sent.">Approve</button><button type="button" data-say="{esc(p["skip"])}">Skip</button></div>' if sends else ""
+    return f'''<div class="ag-pane" role="tabpanel" id="ag-pane-{i}" aria-labelledby="ag-tab-{i}"{" hidden" if i else ""}>
+          <div class="ag-you">{esc(p["asked"])}</div>
+          <div class="ag-msg">{U.face(name, 36)}<div><span class="who">{name}</span><p>{esc(p["answer"])}</p>
+            <ul class="ag-rows">{rows}</ul>
+            <div class="ag-card"><div class="h"><span>{esc((p["label"] if sends else "") + r[0]["to"])}</span>{pill}</div><div class="d">{esc(r[0]["draft"])}</div>{act}</div></div></div>
+        </div>'''
+
+
+def week(a):
+    """The jobs that repeat, on Monday to Friday. A row is a use case page, or (name, note, five cells, apps)."""
+    out, k = "", 0
+    for job in a["week"]:
+        if isinstance(job, str):
+            p = U.BY_SLUG[job]
+            day, at = p["when"].split(", ")
+            assert p["freq"] in ("daily", "weekly"), f"{job} doesn't repeat"
+            on = next((i for i, d in enumerate(DAYS) if day.startswith(d)), 0)
+            name, apps = f'<a href="/use-cases/{job}/"><b>{esc(p["name"])}</b></a>', apps_of(p)
+            note = "Every weekday" if p["freq"] == "daily" else f"Every {['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'][on]}"
+            cells = [at if p["freq"] == "daily" or i == on else "" for i in range(5)]
+            big = p["freq"] == "weekly"
         else:
-            _, title, body, btns = m
-            b = ''.join(f'<span{" class=\"ok\"" if j == 0 else ""}>{x}</span>' for j, x in enumerate(btns))
-            msgs += (f'<div class="msg" style="--dl:{dl:.2f}s"><img class="fav" src="/img/team/{k}-face.webp" alt=""><div><small>{n}</small>'
-                     f'<div class="apcard"><div class="aphead"><b>{title}</b><span class="tag">Needs your OK</span></div>'
-                     f'<div class="apbody">{body}</div><div class="apbtns">{b}</div></div></div></div>')
-        dl += 0.7
-    p = a["profile"]
-    tools = ''.join(f'<span>{t}</span>' for t in p["tools"])
-    return f'''  <section class="agsig" id="demo">
-    <div class="wrap">
-      <div class="head">
-        <h2 class="big rv">{a["sig_head"]}</h2>
-        <p class="lead rv" style="--d:.1s">{a["sig_lead"]}</p>
-      </div>
-      <div class="agsig-grid">
-        <aside class="pcard rv">
-          <div class="top"><img src="/img/team/{k}-face.webp" alt="{n}" width="64" height="64"><div><span class="role">AI {a["role_long"]}</span><h3>{n} {a["title_word"]}</h3></div></div>
-          <dl>
-            <div><dt>Good at</dt><dd>{p["good"]}</dd></div>
-            <div><dt>Works in</dt><dd class="tools">{tools}</dd></div>
-            <div><dt>Says</dt><dd class="quote">&ldquo;{p["says"]}&rdquo;</dd></div>
-            <div><dt>Fun fact</dt><dd>{p["fact"]}</dd></div>
-          </dl>
-        </aside>
-        <div class="app chat draw rv rv-s">
-          <div class="app-bar"><i></i><i></i><i></i><span class="ttl">example · chat with {n}</span><span class="clock"><span class="dot-live"></span>online</span></div>
-          <div class="chat-body">{msgs}</div>
-        </div>
-      </div>
-      <p class="onote rv">Example chat. Names and numbers are made up.</p>
-    </div>
+            title, note, cells, apps = job
+            name, big = f"<b>{esc(title)}</b>", True
+        slots = ""
+        for c in cells:
+            k += 1
+            slots += "<div>" + (f'<span class="ag-slot{" big" if big else ""}" style="--k:{k}">{CHECK}{esc(c)}</span>' if c else "") + "</div>"
+        out += f'<div class="row"><div class="job"><span>{name}<small>{esc(note)}</small></span>{U.mini(apps[:3])}</div>{slots}</div>'
+    return f'<div class="ag-week"><div class="row days"><div>{a["week_label"]}</div>{"".join(f"<div>{d}</div>" for d in DAYS)}</div>{out}</div>'
+
+
+def page(a):
+    from build_pricing import DAYS as FREE_DAYS, STARTER
+    n, title, role, slug = next(x[1:] for x in TEAM if x[0] == a["key"])
+    he, his = a["pronouns"]
+    He = he.capitalize()
+    jobs = [U.BY_SLUG[s] for s in a["demo"]]
+    assert all(p["who"] == n for p in jobs), f"a sample job isn't {n}'s"
+    path = f"/{SECTION}/{slug}/"
+    crumb, trail = U.crumbs([("Home", "/"), ("AI team", "/#team"), (f"{n} {title}", path)])
+    app = {"@context": "https://schema.org", "@type": "Service", "name": f"{n} {title}", "serviceType": a["service_type"], "provider": {"@type": "Organization", "name": "Morning Telos", "url": U.SITE + "/"}, "url": U.SITE + path, "audience": {"@type": "BusinessAudience", "audienceType": "Small business owners"}}
+    head = U.head_for(a["title"], a["desc"], path, [U.faq_schema(a["faqs"]), trail, app])
+    fig_css = "\n".join(x for x in U.CSS.split("\n") if re.match(r"\s*(\.fig|\.uc-scene|\.logo|\.tile|\.s-)", x))
+    head = head.replace(f"<style>{U.CSS}</style>", f"<style>{CSS}{fig_css}</style>")
+    l1, l2 = a["h1"]
+    stage = dict(jobs[0], who=n, apps=[x for x in a["stage"] if x in U.LOGO], sees=[x for x in a["stage"] if x not in U.LOGO])
+    # Three tiles are lit, as if in use right now.
+    scene = U.scene(stage).replace(f'data-scene="{len(a["stage"])}"', f'data-scene="{min(3, len(a["stage"]))}"')
+    facts = "".join(f"<span>{svg(i)}{t}</span>" for i, t in [("gift", f"Free for {FREE_DAYS} days"), ("card", "No card needed"), ("shield", a["safe"])])
+    news = "".join(f'<a href="/use-cases/{p["slug"]}/"{" class=\"on\"" if i == 0 else ""}><img class="me" src="/img/team/{a["key"]}-face.webp" alt="" width="38" height="38"><span class="t"><b>{esc(t)}</b><small>{esc(s)}</small></span>{U.mini(apps_of(p))}</a>' for i, (p, (t, s)) in enumerate(zip(jobs, a["news"])))
+    badge = f'''<aside class="ag-badge"><div class="strap">Your business</div><div class="in"><img class="me" src="/img/team/{a["key"]}-face.webp" alt="" width="84" height="84"><b class="n">{n}</b><span class="r">AI {a["role_long"]}</span>
+        <dl><div><dt>Reports to</dt><dd>You</dd></div><div><dt>Works in</dt><dd>{"".join(U.logo(x) for x in a["works"][:5])}</dd></div><div><dt>Says</dt><dd>&ldquo;{a["says"]}&rdquo;</dd></div></dl></div></aside>'''
+    belt = "".join(f"<span>{U.logo(x, 22)}{esc(x)}</span>" for x in a["works"])
+    tabs = "".join(f'<button type="button" role="tab" id="ag-tab-{i}" aria-controls="ag-pane-{i}" aria-selected="{"false" if i else "true"}" tabindex="{-1 if i else 0}"><b>{esc(p["name"])}</b><small>{esc(p["when"])}{U.mini(apps_of(p))}</small></button>' for i, p in enumerate(jobs))
+    panes = "".join(pane(p, i, n) for i, p in enumerate(jobs))
+    does = "".join(f'<div class="ag-do">{U.figure(f)}<h3>{t}</h3><p>{d}</p>{U.mini(apps)}</div>' for f, t, d, apps in a["does"])
+    assert len({x[0] for x in a["does"]}) == 6, f"{n}'s drawings repeat"
+    mine = [p for p in U.PAGES if p["who"] == n]
+    pills = "".join(f'<a href="/use-cases/{p["slug"]}/">{"".join(U.logo(x, 18) for x in apps_of(p)[:2])}{esc(p["name"])}</a>' for p in mine[:14])
+    pills += f'<a class="all" href="/use-cases/">Browse all {len(U.PAGES)} jobs →</a>'
+    q = U.BY_SLUG[a["slack"]]
+    lines = "".join(f'<li><b>{esc(r["name"])}</b>: {esc(r["value"])}</li>' for r in q["rows"])
+    mk = re.search(r'<span class="mark".*?</span>', head, re.S)[0]
+    PILL = {"ask": '<span class="ag-pill" data-ask="Asks you first" data-auto="Does it for you">Asks you first</span>', "read": '<span class="ag-pill read">Only reads</span>', "you": '<span class="ag-pill">Always goes to you</span>', "draft": '<span class="ag-pill read">Writes a draft</span>', "never": '<span class="ag-pill read">Never</span>', "always": '<span class="ag-pill">Always asks you first</span>'}
+    rules = "".join(f"<li>{mark(i)}<span>{t}</span>{PILL[k]}</li>" for i, t, k in a["rules"])
+    switch = '<div class="ag-sw"><button type="button" aria-pressed="true">Ask me first</button><button type="button" aria-pressed="false">Autopilot</button></div>' if any(k == "ask" for *_, k in a["rules"]) else ""
+    points = "".join(f"<li>{CHECK}<span>{x}</span></li>" for x in a["points"])
+    i0 = [x[0] for x in TEAM].index(a["key"])
+    crew = "".join(f'<a href="/{SECTION}/{s}/" style="--r:{[-3, 2, -1.5, 1.5, -2, 2.5, -1][i]}deg"><span class="strap"></span><img src="/img/team/{k}-face.webp" alt="" width="72" height="72" loading="lazy"><b>{m}</b><small>{r}</small></a>' for i, (k, m, _, r, s) in enumerate(TEAM[i0 + 1:] + TEAM[:i0]))
+    pose, w, h = a["pose"]
+    return head + f"""<main id="top" class="ag">
+  <section class="ag-hero"><div class="wrap">
+    {crumb}
+    <h1>{l1} <span class="clay">{l2}</span></h1>
+    <p class="lead">{a["lead"]}</p>
+    <div class="ag-go"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Hire {n} free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#work">See {his} work</a></div>
+    <div class="ag-facts">{facts}</div>
+    <div class="ag-stage">{badge}{scene}<div class="ag-toast">{news}</div></div>
+  </div></section>
+  <section class="ag-belt wrap"><p>{a["works_line"]}</p><div>{belt}</div></section>
+  <section class="ag-sec wrap" id="work">
+    <div class="head"><h2 class="big">{a["work_head"]}</h2><p class="lead">{a["work_lead"]}</p></div>
+    <div class="ag-app"><div class="ag-list" role="tablist" aria-label="{n}&rsquo;s sample jobs">{tabs}</div><div>{panes}</div></div>
+    <div class="ag-under"><span>These are samples. The names and numbers are made up.</span><button type="button" id="ag-pause" hidden>Pause</button></div>
   </section>
-
-'''
-
-
-CSS = '''
-  .hero.svc .statue { mix-blend-mode: normal; -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); }
-  .hero .crumb b { color: var(--clay); font-weight: 500; }
-  .agsig { padding: 40px 0 120px; }
-  .agsig .head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; margin-bottom: 40px; }
-  .agsig-grid { display: grid; grid-template-columns: 340px 1fr; gap: 24px; align-items: start; }
-  .pcard { border: 1px solid var(--line); border-radius: 16px; background: var(--white); padding: 24px; }
-  .pcard .top { display: flex; gap: 14px; align-items: center; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
-  .pcard img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); flex: none; }
-  .pcard h3 { font-family: var(--serif); font-weight: 500; font-size: 25px; line-height: 1.15; }
-  .pcard .role { font-family: var(--sans); font-weight: 600; font-size: 10.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--clay); }
-  .pcard dl { display: grid; gap: 16px; }
-  .pcard dt { font-family: var(--sans); font-weight: 600; font-size: 10.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-4); margin-bottom: 5px; }
-  .pcard dd { font-size: 15px; line-height: 1.5; color: var(--ink-2); }
-  .pcard .quote { font-family: var(--serif); font-weight: 500; font-size: 21px; font-style: italic; color: var(--ink); }
-  .pcard .tools { display: flex; flex-wrap: wrap; gap: 6px; }
-  .pcard .tools span { font-size: 12.5px; border: 1px solid var(--line); border-radius: 99px; padding: 3px 10px; background: var(--ivory); }
-  .chat-body { padding: 24px; display: grid; gap: 16px; min-height: 400px; align-content: start; background: var(--ivory); }
-  .msg { display: flex; gap: 10px; align-items: flex-start; opacity: 0; transform: translateY(10px); transition: opacity .5s var(--dl), transform .6s var(--ease) var(--dl); }
-  .chat.in .msg { opacity: 1; transform: none; }
-  .msg.you { justify-content: flex-end; }
-  .msg .fav { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; flex: none; border: 1px solid var(--line); }
-  .msg small { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; color: var(--ink-2); }
-  .msg .b { display: inline-block; max-width: 540px; padding: 11px 15px; border-radius: 14px; font-size: 14.5px; line-height: 1.5; background: var(--white); border: 1px solid var(--line); }
-  .msg.you .b { background: var(--ink); color: var(--ivory); border-color: var(--ink); }
-  .apcard { max-width: 540px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); overflow: hidden; box-shadow: 0 14px 30px -22px rgba(46,41,38,.4); }
-  .aphead { display: flex; justify-content: space-between; gap: 10px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--line); font-size: 13.5px; }
-  .aphead .tag { font-family: var(--sans); font-weight: 600; font-size: 10px; letter-spacing: .04em; text-transform: uppercase; color: var(--clay); background: rgba(217,119,87,.1); padding: 3px 8px; border-radius: 99px; white-space: nowrap; }
-  .apbody { padding: 12px 14px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
-  .apbtns { display: flex; gap: 8px; padding: 0 14px 14px; flex-wrap: wrap; }
-  .apbtns span { font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 8px; border: 1px solid var(--line); }
-  .apbtns span.ok { background: var(--clay); color: #fff; border-color: var(--clay); }
-  @media (max-width: 1000px) { .agsig .head { grid-template-columns: 1fr; gap: 18px; } .agsig-grid { grid-template-columns: 1fr; } }
-  @media (max-width: 640px) { .chat-body { padding: 16px; min-height: 0; } .agsig { padding-bottom: 80px; } }
-'''
+  <section class="ag-sec wrap">
+    <div class="head"><h2 class="big">{a["does_head"]}</h2></div>
+    <div class="ag-does">{does}</div>
+    <h3 class="ag-h3">{"Try one of these today" if len(mine) < 14 else f"{len(mine)} jobs {he} can start today"}</h3><div class="ag-pills">{pills}</div>
+  </section>
+  <section class="ag-sec wrap">
+    <div class="head"><h2 class="big">{a["week_head"]}</h2><p class="lead">{a["week_lead"]}</p></div>
+    {week(a)}
+  </section>
+  <section class="ag-sec wrap"><div class="ag-slack">
+    <div><h2 class="big">Ask {a["him"]} from Slack.</h2><p class="lead" style="margin-top:14px">You don&rsquo;t have to open another app. Send a message the way you would to anyone on your team.</p>
+      <ul class="ag-ways">
+        <li><span class="ic">{U.logo("Slack", 24)}</span><span><b>Slack</b><small>Mention Morning Telos in a channel, or send a direct message.</small></span></li>
+        <li><span class="ic">{mk}</span><span><b>Morning Telos</b><small>Chat with {n} and see every draft waiting for you.</small></span></li>
+        <li><span class="ic two">{U.logo("Claude", 17)}{U.logo("ChatGPT", 17)}</span><span><b>Claude and ChatGPT</b><small>Reach your team from the AI app you already use.</small></span></li>
+      </ul></div>
+    <div class="sl-win"><div class="sl-side"><b>{U.logo("Slack", 18)}Your shop</b><span># general</span><span class="on"># {a["channel"]}</span><span># random</span></div>
+      <div class="sl-main"><div class="top"># {a["channel"]}</div>
+        <div class="sl-m"><span class="av">You</span><div><b>You</b><time>{q["when"].split(", ")[1]}</time><br><i class="at">@Morning Telos</i> {esc(q["asked"])}</div></div>
+        <div class="sl-m"><span class="av">{mk}</span><div><b>Morning Telos</b><time>{q["when"].split(", ")[1]}</time><br><b>{n}:</b> {esc(q["answer"])}<ul>{lines}</ul></div></div>
+      </div></div>
+  </div></section>
+  <section class="ag-sec wrap"><div class="ag-ctl">
+    <div class="ag-rules"><div class="h"><span>{U.face(n, 34)}{n}</span>{switch}</div><ul>{rules}</ul></div>
+    <div><h2 class="big">{a["ctl_head"]}</h2><p class="lead" style="margin-top:14px">{a["ctl_lead"]}</p><ul class="pts">{points}</ul></div>
+  </div></section>
+  <section class="ag-sec wrap" id="team">
+    <div class="head"><h2 class="big">{n} comes with seven coworkers.</h2></div>
+    <div class="ag-crew">{crew}</div>
+    <div class="ag-price"><span><b>You get all eight for ${STARTER["price"]} a month.</b> Everyone at your business can use them.</span><a class="btn btn-ghost" href="/pricing/">See pricing</a></div>
+  </section>
+{bs.faq_block(f"Questions about {n}", a["faqs"])}  <section class="ag-end wrap"><div>
+    <div class="copy"><h2 class="big">Give {n} a first job today.</h2><p>{a["final"]}</p><div class="ag-go"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Hire {n} free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="/book/">Book a call</a></div></div>
+    <img src="/img/team/{pose}.webp" alt="{n} {title}" width="{w}" height="{h}" loading="lazy">
+  </div></section>
+""" + bs.FOOTER.replace("</body>", f'<script>{JS}</script>\n<script src="/assets/figures.js" defer></script>\n</body>')
 
 
-# ---------- copy for each agent ----------
-AGENTS = [
-    dict(
-        key="alexander", role_long="Chief of Staff", service_type="AI chief of staff",
-        title="AI Chief of Staff for Small Business | Alexander | Morning Telos",
-        desc="Meet Alexander, your AI chief of staff. He reads every tool you connect, answers questions with real numbers, plans your week and hands work to the right AI teammate.",
-        h1=("Alexander runs", "your empire."), h1_label="Alexander, the AI chief of staff who runs your empire",
-        lead="Alexander is your AI chief of staff. Ask him anything about the business and get a straight answer with real numbers. He plans your week and makes sure every job lands with the right teammate.",
-        img_alt="Marble statue of Alexander the Emperor, a bearded leader with a kind smile, holding a leather notebook",
-        chips=[("Monday briefing", "sent"), ("Task handed to Midas", "follow up with Dana"), ("Revenue question", "answered"), ("Your week", "5 priorities set")],
-        stall_head='Everything runs <span class="clay">through you.</span>',
-        stall_lead="You're the only one who sees the whole picture. So every question and every decision ends up on your desk at 9 PM.",
-        meter=("Owner load", "30,52,74,94", ["Fine", "Stretched", "Burned out"]),
-        problems=[
-            (I["user"], "Every question lands on you", "Did that client pay? Where are we on the Reyes job? Your phone buzzes all day because nobody else can see it all.", VIZ_YOU),
-            (I["grid"], "Answers hide in ten tabs", "Sales in the CRM, money in Stripe, meetings in the calendar. One simple answer takes twenty minutes of digging.",
-             viz_data(["CRM", "Stripe", "Gmail", "Calendar", "Sheets"], "One answer", BIG["chart"])),
-            (I["cal"], "Mondays start on fire", "The week fills up with whatever is loudest, and the work that grows the business slips again.",
-             viz_week([("Mon", 90), ("Tue", 75), ("Wed", 85), ("Thu", 70), ("Fri", 95)], "Example: hours spent on urgent work.")),
-            (I["chat"], "Tasks fall through the cracks", "You ask for a follow-up in passing. A week later, nobody sent it and the lead went cold.",
-             viz_chat(["Can someone follow up with Dana?", "Did the quote go out?", "Who is posting this week?", "Did we answer that review?"], "4 tasks, no owner")),
-        ],
-        cards_head='What Alexander <span class="clay">does.</span>',
-        cards_lead="One teammate who sees every tool and every teammate. You get answers and a plan without the digging.",
-        cards=[
-            ("Answers with real numbers", "Ask anything about the business. He checks your connected tools and replies with the facts.", ["Revenue", "Pipeline", "Bookings"], I["chart"]),
-            ("Hands off tasks", "Tell him what you need. He picks the right teammate and tracks it until it is done.", ["Midas", "Irene", "Cleo"], I["send"]),
-            ("Plans your week", "Every Monday he lays out what matters most and who does each part.", ["Priorities", "Owners", "Dates"], I["cal"]),
-            ("Weekly report", "A short report on what moved, why it moved and what your team got done.", ["Wins", "Risks", "Next steps"], I["doc"]),
-            ("Spots what slipped", "An unpaid invoice or a lead with no reply? He notices and tells you.", ["Alerts", "Follow-ups"], I["bell"]),
-            ("Read-only by design", "Alexander looks but never touches. He can't send, change or delete anything.", ["Safe", "No sends"], I["shield"]),
-        ],
-        sig_head='Ask him <span class="clay">anything.</span>',
-        sig_lead="Talk to him like your sharpest manager. He answers from your own tools, then gets the right teammate moving.",
-        profile=dict(good="Seeing the whole business at once and keeping the team on track.", tools=["Every tool you connect"],
-                     says="The empire is in order.", fact="Reads every report before breakfast. Has never touched a send button."),
-        chat=[
-            ("you", "How did we do this week?"),
-            ("ag", "Good week. Revenue is $18,400, up 12% from last week. Three quotes are still open, and the oldest is 6 days old."),
-            ("ag", "I asked Midas to follow up with Dana Reyes today. Want me to plan next week?"),
-            ("you", "Yes, plan it."),
-            ("card", "Next week's plan", "1. Close the Reyes quote (Midas)<br>2. Answer 4 open reviews (Irene)<br>3. Post 3 times on Instagram (Leo)", ["Approve", "Edit"]),
-        ],
-        outc_head='What Alexander <span class="clay">is built for.</span>',
-        outcomes=[(1, "chat", "to ask anything about your business"), (7, "teammates", "he can hand work to"), (1, "plan", "for your week, every Monday"), (0, "changes", "made to your tools by him")],
-        outc_note="What Alexander is built to do. He reads your tools and never changes them.",
-        how_head='Hire Alexander in <span class="clay">four steps.</span>',
-        step_names=["Hire", "Connect", "Ask", "Lead"],
-        how_steps=["Start a free trial and say hi to Alexander in chat.", "Connect the tools you already use, like Gmail, Stripe and your CRM.",
-                   "Ask your first question. He answers and suggests who should act.", "Each week he plans with you and keeps the whole team on track."],
-        faq_title="Questions about Alexander",
-        faqs=[
-            ("What is an AI chief of staff?", "An AI teammate that sees across your business tools, answers questions, plans your week and hands work to the right person. Alexander does that for small business owners."),
-            ("Can Alexander send emails or change things?", "No. Alexander is read-only. When something needs doing, he hands it to the teammate for that job, and they ask for your OK before anything goes out."),
-            ("What tools can he see?", "Any tool you connect to Morning Telos, like Gmail, Outlook, Google Calendar, your CRM and Stripe. He only sees what you connect."),
-            ("How is this different from ChatGPT?", "ChatGPT doesn't know your business. Alexander reads your own tools, remembers what you tell him and works with a team that can act on it."),
-            ("Is my data safe?", "Your workspace is private to your business. Other customers can never see your data, and you can disconnect a tool at any time."),
-            ("Do I need the other AI employees?", "No, but Alexander gets more done with them. He hands sales to Midas, support to Irene and scheduling to Cleo."),
-        ],
-        final_line="Ask Alexander one question about your business. You'll wonder how you ran it without him.",
-    ),
-    dict(
-        key="midas", role_long="Sales Rep", service_type="AI sales representative",
-        title="AI Sales Rep for Small Business | Midas | Morning Telos",
-        desc="Meet Midas, your AI sales rep. He replies to new leads, books the call, follows up every quote and keeps your CRM up to date. Nothing goes out until you approve it.",
-        h1=("Midas turns leads", "into gold."), h1_label="Midas, the AI sales rep who turns leads into gold",
-        lead="Midas is your AI sales rep. He answers new leads in minutes, books the call and follows up on every quote, so no deal dies in your inbox. Nothing goes out until you approve it.",
-        img_alt="Marble statue of Midas the Merchant with wavy hair, a short beard and an open green ledger",
-        chips=[("New lead", "reply drafted"), ("Quote follow-up", "day 3, needs you"), ("Call booked", "Thu 10:00 AM"), ("CRM", "updated")],
-        stall_head='Leads go cold <span class="clay">while you work.</span>',
-        stall_lead="You're on a job, with a client or finally at dinner. By the time you reply, the lead has already hired someone else.",
-        meter=("Leads going cold", "22,46,70,92", ["Warm", "Cooling", "Lost"]),
-        problems=[
-            (I["clock"], "The first to reply wins", "Most people hire whoever gets back to them first. A reply tomorrow is often a reply to nobody.",
-             viz_resp("Reply tomorrow", "18 h", "Midas drafts", "minutes", "Fast replies win more jobs.")),
-            (I["money"], "Quotes vanish into silence", "You send a price and hear nothing back. Nobody follows up, so the deal fades away.",
-             viz_chat(["Quote sent: $4,200", "No reply", "Still no reply", "They went with someone else"], "0 follow-ups sent")),
-            (I["list"], "Your CRM is a guess", "Notes live in your head and your inbox. The pipeline never matches what's really going on.",
-             viz_data(["Gmail", "Calls", "Calendar", "Notes", "Forms"], "Your CRM", BIG["crm"])),
-            (I["user"], "You are the whole sales team", "Every reply and follow-up waits until you find a spare minute. Spare minutes are rare.", VIZ_YOU),
-        ],
-        cards_head='What Midas <span class="clay">does.</span>',
-        cards_lead="He works every lead from the first hello to the signed deal, in your voice.",
-        cards=[
-            ("Replies to new leads", "He drafts a reply to every new lead within minutes, with your prices and your tone.", ["Email", "Web forms"], I["mail"]),
-            ("Books the call", "He finds open times in your calendar and sends the invite once you approve.", ["Google Calendar", "Calendly"], I["cal"]),
-            ("Follows up every quote", "Day 3, day 7, day 14. No quote gets forgotten.", ["Follow-ups", "Reminders"], I["send"]),
-            ("Keeps your CRM current", "He adds new leads and logs every email and next step.", ["HubSpot", "Pipedrive", "Salesforce"], I["list"]),
-            ("Tracks every lead", "His Leads tab shows each lead, the next step and the date. No CRM needed.", ["Leads tab", "Next steps"], I["target"]),
-            ("Never makes things up", "He quotes only your real prices and never promises a discount you didn't approve.", ["Your prices", "Your rules"], I["shield"]),
-        ],
-        sig_head='A lead comes in. <span class="clay">Midas is on it.</span>',
-        sig_lead="He writes the reply, you tap approve, and the lead hears back while they're still looking.",
-        profile=dict(good="Fast replies, friendly follow-ups and never letting a quote go cold.", tools=["Gmail", "Outlook", "Calendly", "HubSpot", "Pipedrive"],
-                     says="Every lead is gold.", fact="Flips a coin for luck. Never uses it to set prices."),
-        chat=[
-            ("ag", "New lead from your website. Dana Reyes wants a quote for a kitchen remodel."),
-            ("card", "Reply to Dana Reyes", "Hi Dana, thanks for reaching out! We'd love to help with your kitchen. Are you free Thursday at 10 AM or Friday at 2 PM for a quick call?", ["Approve and send", "Edit", "Skip"]),
-            ("you", "Approve."),
-            ("ag", "Sent. I added Dana to your leads and set a follow-up for Monday if she doesn't reply."),
-        ],
-        outc_head='What Midas <span class="clay">is built for.</span>',
-        outcomes=[(24, "/7", "watching for new leads"), (0, "emails", "sent without your OK"), (3, "follow-ups", "planned for every open quote"), (1, "list", "of every lead and next step")],
-        outc_note="What Midas is built to do. Results depend on your leads and your market.",
-        how_head='Hire Midas in <span class="clay">four steps.</span>',
-        step_names=["Hire", "Connect", "Approve", "Autopilot"],
-        how_steps=["Start a free trial and meet Midas in chat.", "Connect your email, your calendar and your CRM if you have one.",
-                   "Approve his first replies and follow-ups with one tap.", "Once you trust him, let him run on autopilot."],
-        faq_title="Questions about Midas",
-        faqs=[
-            ("What is an AI sales rep?", "An AI teammate that answers new leads, books calls, follows up on quotes and keeps your CRM up to date. Midas does all of that for small businesses."),
-            ("Will Midas send emails without asking me?", "No. Every email waits for your OK. Later, if you want, you can move him to autopilot so he sends on his own."),
-            ("What does he connect to?", "Gmail or Outlook for email, Google Calendar or Calendly for calls, and HubSpot, Pipedrive or Salesforce for your CRM."),
-            ("I don't have a CRM. Is that OK?", "Yes. Midas keeps a Leads tab with every lead, the next step and the date. For many small businesses, that is all the CRM they need."),
-            ("Will he make up prices or promises?", "No. He quotes only prices you gave him or that are in the deal. He never invents a discount, a date or a promise."),
-            ("Will it sound like a robot?", "He writes in your voice, using your past emails and the notes you give him. You can edit any draft before it goes out."),
-        ],
-        final_line="Forward Midas the last lead you didn't get to. See the reply he writes.",
-    ),
-    dict(
-        key="irene", role_long="Customer Support", service_type="AI customer support agent",
-        title="AI Customer Support Agent for Small Business | Irene | Morning Telos",
-        desc="Meet Irene, your AI customer support agent. She answers customers from your own knowledge in Gmail, Outlook, Zendesk or Help Scout, and hands hard cases to you.",
-        h1=("Irene keeps your", "customers happy."), h1_label="Irene, the AI customer support agent who keeps your customers happy",
-        lead="Irene is your AI customer support agent. She answers customer emails from your own policies, kindly and fast, and brings you only the ones that really need you.",
-        img_alt="Smiling marble statue of Irene the Peacemaker wearing a headset, with her hand on her heart",
-        chips=[("Customer email", "answered"), ("Refund request", "sent to you"), ("FAQ", "3 new answers"), ("Inbox", "sorted")],
-        stall_head='Support eats <span class="clay">your whole day.</span>',
-        stall_lead="The same questions show up every morning. Each answer is small. Together they eat the hours you meant for real work.",
-        meter=("Inbox pressure", "28,50,72,93", ["Calm", "Busy", "Drowning"]),
-        problems=[
-            (I["chat"], "The same five questions", "Hours, prices, where's my order. You type the same answers again and again.",
-             viz_chat(["What are your hours?", "Do you take insurance?", "Where is my order?", "What are your hours?"], "12 repeats this week")),
-            (I["clock"], "Customers wait, then vent", "A slow reply turns a simple question into a one-star review.",
-             viz_resp("Reply when free", "9 h", "Irene drafts", "minutes", "Waiting customers leave.")),
-            (I["warn"], "The angry email gets buried", "An upset customer hides between twenty easy ones, and you find it a day too late.",
-             viz_week([("Mon", 30), ("Tue", 55), ("Wed", 40), ("Thu", 70), ("Fri", 85)], "Example: unread emails by day.")),
-            (I["user"], "Only you know the answers", "Your policies live in your head, so nobody can step in when you're busy.", VIZ_YOU),
-        ],
-        cards_head='What Irene <span class="clay">does.</span>',
-        cards_lead="She answers from what you know, kindly and fast, and knows when to call you.",
-        cards=[
-            ("Answers customer emails", "She writes replies from your knowledge, in your voice, ready for your OK.", ["Gmail", "Outlook"], I["mail"]),
-            ("Works your help desk", "She drafts answers to tickets where your team already works.", ["Zendesk", "Help Scout"], I["chat"]),
-            ("Sorts the inbox daily", "Every morning she splits the inbox into what she can answer and what needs you.", ["Sorted", "Flagged"], I["list"]),
-            ("Hands hard cases to you", "Refunds, legal questions and upset customers go straight to you.", ["Refunds", "Complaints"], I["heart"]),
-            ("Builds your FAQ", "Questions she sees again and again become clear answers you can post.", ["FAQ", "Knowledge"], I["doc"]),
-            ("Never guesses", "If your knowledge doesn't have the answer, she asks you instead of making one up.", ["Your policies", "No guessing"], I["shield"]),
-        ],
-        sig_head='Your inbox, <span class="clay">handled with care.</span>',
-        sig_lead="Irene answers the easy ones and brings you the ones that need a human touch.",
-        profile=dict(good="Calm, kind answers and knowing when a customer needs you.", tools=["Gmail", "Outlook", "Zendesk", "Help Scout", "Slack"],
-                     says="Leave it with me.", fact="Remembers every customer's name. Has never lost her temper."),
-        chat=[
-            ("ag", "Four new customer emails this morning. I drafted three answers. One is a refund request, so that one is yours."),
-            ("card", "Reply to Mark Chen", "Hi Mark, we're open 8 to 6 on weekdays and 9 to 1 on Saturday. You can book online any time. See you soon!", ["Approve and send", "Edit"]),
-            ("you", "Send it. What's the refund about?"),
-            ("ag", "Jen says her order arrived damaged. I put her photos and order number in your inbox so you can decide."),
-        ],
-        outc_head='What Irene <span class="clay">is built for.</span>',
-        outcomes=[(24, "/7", "reading new customer emails"), (0, "replies", "sent without your OK"), (1, "inbox", "sorted every morning"), (100, "%", "of answers from your own knowledge")],
-        outc_note="What Irene is built to do. She answers only from what you teach her.",
-        how_head='Hire Irene in <span class="clay">four steps.</span>',
-        step_names=["Hire", "Connect", "Approve", "Autopilot"],
-        how_steps=["Start a free trial and meet Irene in chat.", "Connect your inbox or help desk and add your policies.",
-                   "Approve her first replies and correct anything she gets wrong.", "Let her handle the easy ones on autopilot."],
-        faq_title="Questions about Irene",
-        faqs=[
-            ("What is an AI customer support agent?", "An AI teammate that reads customer messages and writes answers from your own information. Irene does that and sends hard cases to you."),
-            ("Where does Irene get her answers?", "From the Knowledge and Memory you give her, plus what the customer wrote. If the answer isn't there, she asks you."),
-            ("What does she connect to?", "Gmail or Outlook for email, Zendesk or Help Scout for tickets, and Slack for your team."),
-            ("What happens with angry customers or refunds?", "Irene hands refunds, legal questions and upset customers straight to you, with a summary so you can reply fast."),
-            ("Will she reply without my OK?", "No. Every reply waits for your approval until you choose to put her on autopilot."),
-            ("Can she learn our policies?", "Yes. Add your policies, prices and FAQs to Knowledge. She uses them for every answer and gets better as you correct her."),
-        ],
-        final_line="Show Irene the question you answer most. See how she handles it.",
-    ),
-    dict(
-        key="cleo", role_long="Scheduling Assistant", service_type="AI scheduling assistant",
-        title="AI Scheduling Assistant for Small Business | Cleo | Morning Telos",
-        desc="Meet Cleo, your AI scheduling assistant. She finds open times in Google Calendar or Calendly, books meetings and sends invites and reminders after you approve.",
-        h1=("Cleo keeps every", "hour in order."), h1_label="Cleo, the AI scheduling assistant who keeps every hour in order",
-        lead="Cleo is your AI scheduling assistant. She finds open times, books the meeting and sends the reminder, so you can quit the email back-and-forth for good.",
-        img_alt="Marble statue of Cleo the Timekeeper holding a gold pocket watch and a desk calendar",
-        chips=[("Meeting booked", "Fri 3:00 PM"), ("Reminder", "sent"), ("Double booking", "avoided"), ("Your week", "at a glance")],
-        stall_head='Scheduling steals <span class="clay">hours every week.</span>',
-        stall_lead="Five emails to book one call, then a no-show on Tuesday. Small things that add up fast.",
-        meter=("Calendar chaos", "24,48,70,90", ["Calm", "Messy", "Chaos"]),
-        problems=[
-            (I["chat"], "Email tag to find a time", "Does Tuesday work? How about Wednesday? Five emails later, still no meeting.",
-             viz_chat(["Does Tuesday work?", "Tuesday is full. Wednesday?", "Morning or afternoon?", "Can we do next week?"], "5 emails, 0 meetings")),
-            (I["bell"], "No-shows waste your day", "People forget. Without a reminder, the slot sits empty and the hour is gone.",
-             viz_week([("Mon", 40), ("Tue", 65), ("Wed", 35), ("Thu", 80), ("Fri", 55)], "Example: empty slots from no-shows.")),
-            (I["warn"], "Two calendars, one of you", "Work and personal calendars never agree. Something always overlaps.",
-             viz_resp("Booking by hand", "15 min", "Cleo checks", "1 step", "Every offer checked against your calendar.")),
-            (I["user"], "Your week sneaks up on you", "You don't know what's coming until it's already here.", VIZ_YOU),
-        ],
-        cards_head='What Cleo <span class="clay">does.</span>',
-        cards_lead="She runs your calendar like clockwork and never books over another meeting.",
-        cards=[
-            ("Finds open times", "She checks your calendar and offers times that really work, always with the time zone.", ["Google Calendar", "Calendly"], I["cal"]),
-            ("Books meetings", "She sends the invite as soon as you approve it.", ["Invites", "Time zones"], I["send"]),
-            ("Sends reminders", "Reminder emails go out before meetings, so people show up.", ["Reminders", "Fewer no-shows"], I["bell"]),
-            ("Follows up on forms", "When a form reply lands in your inbox, she follows up and offers a time.", ["Forms", "Follow-ups"], I["doc"]),
-            ("Plans your week", "A clear look at your week every Monday, with what to prepare.", ["Your week", "Prep notes"], I["list"]),
-            ("Never double books", "She checks your calendar before every offer and never invents a guest or a place.", ["Checked", "Accurate"], I["shield"]),
-        ],
-        sig_head='Tell her who. <span class="clay">She finds when.</span>',
-        sig_lead="Cleo checks your calendar, offers real open times and sends the invite once you say yes.",
-        profile=dict(good="Finding the perfect time and making sure people show up.", tools=["Google Calendar", "Calendly", "Gmail", "Outlook"],
-                     says="Right on time.", fact="Has never been late. Not once."),
-        chat=[
-            ("you", "Book a 30 minute call with Sam Patel next week."),
-            ("ag", "You're free Tuesday at 10 AM, Wednesday at 2 PM or Friday at 3 PM (Eastern). Should I offer all three?"),
-            ("you", "Yes, offer all three."),
-            ("card", "Invite to Sam Patel", "Hi Sam, would one of these work for a 30 minute call? Tue 10 AM, Wed 2 PM or Fri 3 PM (ET). Just reply with the one you like.", ["Approve and send", "Edit"]),
-        ],
-        outc_head='What Cleo <span class="clay">is built for.</span>',
-        outcomes=[(0, "double bookings", "she checks before every offer"), (0, "invites", "sent without your OK"), (1, "look", "at your whole week, every Monday"), (24, "/7", "answering booking requests")],
-        outc_note="What Cleo is built to do. She works from your real calendar.",
-        how_head='Hire Cleo in <span class="clay">four steps.</span>',
-        step_names=["Hire", "Connect", "Approve", "Autopilot"],
-        how_steps=["Start a free trial and meet Cleo in chat.", "Connect Google Calendar or Calendly, plus your email.",
-                   "Approve her first invites and reminders.", "Let her book and remind on autopilot."],
-        faq_title="Questions about Cleo",
-        faqs=[
-            ("What is an AI scheduling assistant?", "An AI teammate that finds open times, books meetings and sends reminders for you. Cleo does that from your own calendar."),
-            ("What calendars does Cleo work with?", "Google Calendar and Calendly, plus Gmail or Outlook for invites and reminders."),
-            ("Can she double book me?", "No. She checks your calendar before she offers a time and never books over another meeting."),
-            ("Does she handle time zones?", "Yes. Every time she offers comes with its time zone."),
-            ("Will she send invites without asking?", "No. Every invite and reminder waits for your OK until you put her on autopilot."),
-            ("Can she cut down on no-shows?", "She sends reminder emails before meetings, which helps people remember to show up."),
-        ],
-        final_line="Tell Cleo who you need to meet this week. She'll handle the rest.",
-    ),
-    dict(
-        key="cyrus", role_long="Email Marketer", service_type="AI email marketing",
-        title="AI Email Marketing for Small Business | Cyrus | Morning Telos",
-        desc="Meet Cyrus, your AI email marketer. He writes campaigns, welcome emails and win-back emails in your voice and sends them from your own Gmail or Outlook after you approve.",
-        h1=("Cyrus delivers", "every message."), h1_label="Cyrus, the AI email marketer who delivers every message",
-        lead="Cyrus is your AI email marketer. He writes the campaigns you never have time for, in your voice, and sends them from your own inbox after you approve.",
-        img_alt="Marble statue of Cyrus the Messenger in a wide hat, handing over a sealed letter, with a bronze raven on his shoulder",
-        chips=[("Campaign", "written"), ("Test email", "sent to you"), ("Welcome series", "ready"), ("Win-back email", "drafted")],
-        stall_head='Your list is <span class="clay">gathering dust.</span>',
-        stall_lead="You have hundreds of past customers who liked you. Without a note now and then, they forget you and call someone else.",
-        meter=("List going cold", "25,48,72,92", ["Warm", "Fading", "Forgotten"]),
-        problems=[
-            (I["mail"], "No time to write", "A good campaign takes a whole evening. So it never gets written.",
-             viz_resp("Writing it yourself", "3 h", "Cyrus drafts", "minutes", "The campaign you never send earns nothing.")),
-            (I["user"], "Happy customers drift away", "They would gladly buy again. Nobody reminds them you exist.",
-             viz_week([("Jan", 90), ("Mar", 70), ("May", 50), ("Jul", 35), ("Sep", 20)], "Example: repeat customers when nobody emails them.")),
-            (I["chat"], "New signups hear crickets", "Someone joins your list, then hears nothing for months.",
-             viz_chat(["New signup: Ana", "New signup: Priya", "New signup: Tom", "New signup: Jordan"], "0 welcome emails sent")),
-            (I["grid"], "Email tools feel like homework", "Templates, lists and settings. One more app to learn.", VIZ_TOOLS),
-        ],
-        cards_head='What Cyrus <span class="clay">does.</span>',
-        cards_lead="He writes the emails your customers want to open and sends them the right way.",
-        cards=[
-            ("Writes campaigns", "Offers, news and updates written in your voice, ready for your OK.", ["Campaigns", "Your voice"], I["mail"]),
-            ("Welcome series", "New subscribers get a warm hello and a reason to buy.", ["Welcome", "Onboarding"], I["heart"]),
-            ("Win-back emails", "Past customers get a friendly nudge to come back.", ["Win-back", "Repeat sales"], I["up"]),
-            ("Sends from your inbox", "Emails go out from your own Gmail or Outlook, a few at a time.", ["Gmail", "Outlook"], I["send"]),
-            ("Test first", "You get a test email and approve the campaign before it goes to your list.", ["Test send", "Approval"], I["shield"]),
-            ("Clean lists only", "He emails only people who know you or asked to hear from you. Never a bought list.", ["Opt-in", "No spam"], I["list"]),
-        ],
-        sig_head='Tell him the news. <span class="clay">He writes the letter.</span>',
-        sig_lead="Cyrus drafts the campaign, sends you a test, and mails your list once you approve.",
-        profile=dict(good="Emails people actually open, sent the right way from your own inbox.", tools=["Gmail", "Outlook"],
-                     says="Your letters have flown.", fact="His raven has never lost a letter."),
-        chat=[
-            ("you", "Write an email about our fall tune-up special. 15% off until Nov 30."),
-            ("ag", "Here's a draft for your 412 past customers. I'll send you a test first."),
-            ("card", "Campaign: Fall tune-up special", "<b>Subject:</b> Your furnace called. It wants a tune-up.<br><br>Hi Ana, cold weather is coming. Book a tune-up before Nov 30 and save 15%.", ["Send me a test", "Edit"]),
-            ("ag", "Test sent to your inbox. Approve it and I'll send to the list a few at a time."),
-        ],
-        outc_head='What Cyrus <span class="clay">is built for.</span>',
-        outcomes=[(1, "test", "email to you before every campaign"), (0, "campaigns", "sent without your OK"), (0, "bought lists", "ever"), (100, "%", "sent from your own inbox")],
-        outc_note="What Cyrus is built to do. Results depend on your list and your offer.",
-        how_head='Hire Cyrus in <span class="clay">four steps.</span>',
-        step_names=["Hire", "Connect", "Approve", "Send"],
-        how_steps=["Start a free trial and meet Cyrus in chat.", "Connect Gmail or Outlook and pick your list.",
-                   "Read the test email and approve the campaign.", "He sends it from your inbox, a few at a time."],
-        faq_title="Questions about Cyrus",
-        faqs=[
-            ("What is AI email marketing?", "An AI teammate writes your marketing emails and sends them for you. Cyrus writes in your voice and sends from your own inbox."),
-            ("Where do the emails come from?", "Your own Gmail or Outlook. Customers see your name and your address."),
-            ("Can I see the email before it goes out?", "Yes. Cyrus sends you a test email first, and the campaign goes out only after you approve it."),
-            ("Who does he email?", "Only people who know your business or asked to hear from it. He never uses a bought list."),
-            ("Why does he send a few at a time?", "Sending slowly from your own inbox helps keep your emails out of spam folders."),
-            ("Can he write welcome and win-back emails?", "Yes. He writes welcome emails for new subscribers and win-back emails for past customers."),
-        ],
-        final_line="Tell Cyrus what's new. He'll write the email your customers actually open.",
-    ),
-    dict(
-        key="leo", role_long="Social Media Manager", service_type="AI social media manager",
-        title="AI Social Media Manager for Small Business | Leo | Morning Telos",
-        desc="Meet Leo, your AI social media manager. He plans, writes and schedules your posts for Instagram, Facebook, TikTok and more, and reports what works.",
-        h1=("Leo tells your", "story every day."), h1_label="Leo, the AI social media manager who tells your story every day",
-        lead="Leo is your AI social media manager. He plans a full week of posts, writes them in your voice and schedules them for the best times. You just tap approve.",
-        img_alt="Smiling marble statue of Leo the Storyteller juggling Instagram, Facebook and TikTok icons",
-        chips=[("This week", "7 posts planned"), ("Instagram post", "needs you"), ("Best time", "Tue 6:00 PM"), ("Monday report", "sent")],
-        stall_head='Social media <span class="clay">falls off first.</span>',
-        stall_lead="You know you should post. But a customer always comes first, so the feed goes silent for weeks.",
-        meter=("Feed going stale", "22,46,70,92", ["Fresh", "Stale", "Silent"]),
-        problems=[
-            (I["cal"], "Posting when you remember", "A burst of posts, then nothing for a month. Your followers notice.",
-             viz_week([("Wk 1", 90), ("Wk 2", 15), ("Wk 3", 4), ("Wk 4", 60), ("Wk 5", 6)], "Example: posts per week without a plan.")),
-            (I["chat"], "The blank caption stare", "What do I even post? So you skip it again.",
-             viz_chat(["What should I post today?", "Is this photo good?", "What hashtags?", "Maybe tomorrow..."], "0 posts this week")),
-            (I["grid"], "Every app wants something else", "Different sizes, different rules, different apps. It adds up to a part-time job.",
-             viz_data(["Instagram", "Facebook", "TikTok", "LinkedIn", "YouTube"], "One calendar", BIG["cal"])),
-            (I["chart"], "No idea what works", "You post and hope. Nobody tells you which posts brought customers.",
-             viz_resp("Guessing", "never", "Leo's report", "weekly", "Know what to post more of.")),
-        ],
-        cards_head='What Leo <span class="clay">does.</span>',
-        cards_lead="He keeps your feed full and your voice steady, without you living on your phone.",
-        cards=[
-            ("Plans your week", "A full calendar of posts built around your goal.", ["Calendar", "Topics"], I["cal"]),
-            ("Writes every post", "Captions in your voice, sized right for each network.", ["Captions", "Hashtags"], I["doc"]),
-            ("Schedules at the best times", "Posts go out when your audience is most likely to see them.", ["Scheduling", "Best times"], I["clock"]),
-            ("You approve each post", "Approve or skip each post with one tap before it goes live.", ["Approve", "Skip"], I["shield"]),
-            ("Works toward a goal", "Set a goal like 1,000 followers by spring. He plans the posts to get there.", ["Goals", "Progress"], I["target"]),
-            ("Monday report", "What worked, what didn't and what to post next.", ["Results", "Next steps"], I["chart"]),
-        ],
-        sig_head='Pick a goal. <span class="clay">Leo plans the posts.</span>',
-        sig_lead="He sets a target, writes the week, and you approve or skip each post.",
-        profile=dict(good="Turning everyday work into posts people stop scrolling for.", tools=["Instagram", "Facebook", "TikTok"],
-                     says="Gather round. I've got a story.", fact="Can juggle three networks at once. Literally."),
-        chat=[
-            ("you", "I want more followers on Instagram."),
-            ("ag", "Let's aim for 1,000 followers by March. I'll post 3 times a week: tips, before-and-after photos and team stories. Here's Tuesday's post."),
-            ("card", "Instagram · Tue 6:00 PM", "Before and after: this kitchen went from 1985 to 2026 in 9 days. Swipe to see the change. Thinking about your own? Link in bio.", ["Approve", "Edit", "Skip"]),
-            ("ag", "Approved posts go out at the best time. I'll report back Monday."),
-        ],
-        outc_head='What Leo <span class="clay">is built for.</span>',
-        outcomes=[(7, "days", "of posts planned at a time"), (0, "posts", "published without your OK"), (1, "report", "every Monday"), (1, "calendar", "for every network")],
-        outc_note="What Leo is built to do. Growth depends on your goal, your posts and your audience.",
-        how_head='Hire Leo in <span class="clay">four steps.</span>',
-        step_names=["Hire", "Connect", "Approve", "Grow"],
-        how_steps=["Start a free trial and meet Leo in chat.", "Connect your social accounts and pick a goal.",
-                   "Approve or skip each post he writes.", "He schedules them and reports every Monday."],
-        faq_title="Questions about Leo",
-        faqs=[
-            ("What is an AI social media manager?", "An AI teammate that plans, writes and schedules your social posts. Leo does that in your voice and reports what works."),
-            ("Which networks does Leo post to?", "Instagram, Facebook, TikTok and the other networks you connect."),
-            ("Will he post without my OK?", "No. Every post waits for you to approve or skip it, unless you put him on autopilot."),
-            ("How does he learn my voice?", "From your brand notes, your website and the posts you approve. You can edit any post."),
-            ("How often will he post?", "You choose. He suggests a schedule that fits your goal, like three times a week."),
-            ("Does he tell me what's working?", "Yes. Every Monday he sends a short report on your results and what to post next."),
-        ],
-        final_line="Tell Leo your goal for social media. He'll plan your first week of posts.",
-    ),
-    dict(
-        key="theseus", role_long="SEO Specialist", service_type="AI SEO specialist",
-        title="AI SEO Specialist for Small Business | Theseus | Morning Telos",
-        desc="Meet Theseus, your AI SEO specialist. He finds the keywords people search, plans your content, tracks rankings and checks how you show up in AI answers like ChatGPT.",
-        h1=("Theseus gets you", "found."), h1_label="Theseus, the AI SEO specialist who gets you found",
-        lead="Theseus is your AI SEO specialist. He learns what your customers type into Google and ChatGPT, then hands you a clear plan to show up when they do.",
-        img_alt="Smiling marble statue of Theseus the Librarian in round glasses, with his hand on an open atlas",
-        chips=[("Keywords", "42 found"), ("Content plan", "8 pages"), ("ChatGPT", "now names you"), ("Rankings", "tracked weekly")],
-        stall_head='Customers search. <span class="clay">They find someone else.</span>',
-        stall_lead="Every day, people ask Google and ChatGPT for a business like yours. If you're missing from the answer, a competitor gets the call.",
-        meter=("Visibility gap", "26,50,72,92", ["Found", "Hidden", "Invisible"]),
-        problems=[
-            (I["search"], "Guessing at keywords", "You write pages on a hunch, and nobody searches for them.",
-             viz_chat(["plumber near me", "emergency plumber open now", "water heater repair cost", "best plumber in town"], "which ones matter?")),
-            (I["spark"], "AI answers name your rivals", "More people ask ChatGPT for a recommendation. Right now it names someone else.",
-             viz_resp("Your business", "not named", "Competitor", "named 3x", "AI answers are the new first page.")),
-            (I["doc"], "Content happens once a year", "A blog post here and there, with no plan behind it.",
-             viz_week([("Q1", 10), ("Q2", 4), ("Q3", 25), ("Q4", 4), ("Q1", 6)], "Example: pages published without a plan.")),
-            (I["user"], "SEO reports read like a foreign language", "Agencies send charts you can't read. You're never sure what you're paying for.", VIZ_YOU),
-        ],
-        cards_head='What Theseus <span class="clay">does.</span>',
-        cards_lead="He maps how customers search and tells you exactly what to do next.",
-        cards=[
-            ("Finds keywords", "The real searches your customers type, with how many people search each one.", ["Keywords", "Search volume"], I["search"]),
-            ("Plans your content", "A clear list of pages and posts to write, in order of value.", ["Content plan", "Priorities"], I["list"]),
-            ("Checks AI visibility", "He asks AI tools like ChatGPT about your field and tracks if they name you.", ["ChatGPT", "AI answers"], I["spark"]),
-            ("Wins AI prompts", "He finds the questions where AI names your rivals and plans how to win them.", ["Prompts", "Competitors"], I["target"]),
-            ("Tracks rankings", "See where you rank on Google and how it changes week to week.", ["Google", "Trends"], I["up"]),
-            ("Reports in plain English", "No jargon. What changed, why it changed and what to do next.", ["Reports", "Next steps"], I["doc"]),
-        ],
-        sig_head='He knows where <span class="clay">they&rsquo;re looking.</span>',
-        sig_lead="Theseus finds the searches worth winning and turns them into a plan you can act on.",
-        profile=dict(good="Mapping how customers search and finding the shortest path to them.", tools=["Google", "ChatGPT", "Arrowsterr"],
-                     says="I found where they're looking.", fact="Has read every map ever made. Still asks for directions."),
-        chat=[
-            ("you", "How do people find a plumber in Austin?"),
-            ("ag", "I found 42 searches worth going after. The top two are &ldquo;emergency plumber austin&rdquo; (1,900 a month) and &ldquo;water heater repair austin&rdquo; (880 a month)."),
-            ("ag", "I also asked ChatGPT for the best plumber in Austin. It named three businesses, but not you. Here's my plan to fix that."),
-            ("card", "Content plan · 8 pages", "1. Emergency plumber in Austin<br>2. Water heater repair in Austin<br>3. How much does a plumber cost in Austin?", ["Approve plan", "Edit"]),
-        ],
-        outc_head='What Theseus <span class="clay">is built for.</span>',
-        outcomes=[(1, "content plan", "built from real searches"), (2, "places", "tracked: Google and AI answers"), (1, "list", "of AI prompts to win"), (0, "jargon", "in his reports")],
-        outc_note="What Theseus is built to do. SEO takes time, and results depend on your market.",
-        how_head='Hire Theseus in <span class="clay">four steps.</span>',
-        step_names=["Hire", "Brief", "Plan", "Rank"],
-        how_steps=["Start a free trial and meet Theseus in chat.", "Tell him your business, your area and your top services.",
-                   "Review his keyword list and content plan.", "Write the pages from his plan, and he tracks the results."],
-        faq_title="Questions about Theseus",
-        faqs=[
-            ("What is an AI SEO specialist?", "An AI teammate that finds what customers search for, plans your content and tracks where you rank. Theseus also tracks how AI tools like ChatGPT talk about you."),
-            ("What is AI visibility?", "How often AI tools like ChatGPT name your business when people ask for a recommendation. Theseus checks it and helps you show up more."),
-            ("Does Theseus write the pages too?", "He plans them. He gives you the topics, the searches each page should answer and the order to write them in."),
-            ("Do I need to know SEO?", "No. Theseus explains everything in plain English and tells you what to do next."),
-            ("How long until I see results?", "SEO takes time, often a few months. Theseus tracks your progress every week so you can see it move."),
-            ("Can he replace an SEO agency?", "For many small businesses, yes. Theseus does the research and planning an agency would, at any hour."),
-        ],
-        final_line="Tell Theseus your top service and your town. He'll show you exactly what people search.",
-    ),
-    dict(
-        key="archon", role_long="Automation Builder", service_type="AI automation builder",
-        title="AI Automation Builder for Small Business | Archon | Morning Telos",
-        desc="Meet Archon, your AI automation builder. Ask in plain English and he links the apps you already use into automations. He tests each one, and nothing turns on until you approve it.",
-        h1=("Archon connects", "your apps."), h1_label="Archon, the AI automation builder who connects your apps",
-        lead="Archon is your AI automation builder. Tell him in chat what should happen, like &ldquo;when a form comes in, add the lead to the CRM and email me.&rdquo; He builds it, tests it and turns it on after you say OK.",
-        img_alt="Smiling marble statue of Archon the Connector in a leather apron, holding a hammer",
-        chips=[("New automation", "ready to review"), ("Test run", "passed"), ("Apps", "hundreds to pick from"), ("Turned on", "after your OK")],
-        stall_head='Your apps <span class="clay">don&rsquo;t talk.</span>',
-        stall_lead="Your forms, CRM, inbox and spreadsheets each hold part of the picture. You copy data between them by hand, and some of it never makes it across.",
-        meter=("Copy and paste", "24,48,72,92", ["Linked", "Patchy", "Manual"]),
-        problems=[
-            (I["grid"], "Apps that don't share", "A lead fills in your form, and you still have to type it into the CRM.", VIZ_TOOLS),
-            (I["clock"], "The same task every day", "Copy the order, update the sheet, send the email. Then do it again tomorrow.",
-             viz_week([("Mon", 70), ("Tue", 80), ("Wed", 75), ("Thu", 85), ("Fri", 90)], "Example: time spent moving data by hand.")),
-            (I["warn"], "Steps that get missed", "One busy afternoon and a lead never gets a reply or a task never gets made.",
-             viz_chat(["new form entry", "added to CRM?", "email sent?", "task made?"], "did it happen?")),
-            (I["user"], "Automation tools feel too technical", "Triggers, steps and field maps. Most owners never get past the setup screen.", VIZ_YOU),
-        ],
-        cards_head='What Archon <span class="clay">does.</span>',
-        cards_lead="He links the apps you already use, in plain English, and asks before anything turns on.",
-        cards=[
-            ("Builds from a chat", "Describe what should happen in your own words. He turns it into an automation.", ["Plain English", "Chat"], I["chat"]),
-            ("Connects your apps", "Forms, CRM, email, calendar, spreadsheets and hundreds more apps.", ["CRM", "Email", "Sheets"], I["link"]),
-            ("Tests it first", "He runs each automation with sample data so you can see what it will do.", ["Test run", "Preview"], I["target"]),
-            ("You approve first", "Nothing turns on until you say so.", ["Approval", "Your OK"], I["shield"]),
-            ("Shows every run", "See each automation, when it ran and what it did.", ["Runs", "History"], I["list"]),
-            ("Fixes and updates", "Ask for a change in chat and he updates the automation for your OK.", ["Edits", "Updates"], I["up"]),
-        ],
-        sig_head='Say what should happen. <span class="clay">Archon connects it.</span>',
-        sig_lead="He builds the automation, runs a test and waits for your OK before it turns on.",
-        profile=dict(good="Getting your apps to pass work to each other, so you stop copying and pasting.", tools=["Forms", "CRM", "Gmail", "Google Sheets"],
-                     says="Consider it connected.", fact="Builds bridges on weekends. Between apps on weekdays."),
-        chat=[
-            ("you", "When someone fills in the form on our site, add them to the CRM and email me."),
-            ("ag", "Got it. I'll watch your website form, add each new lead to your CRM as a contact and send you an email with their details. I ran a test with a sample lead and it worked."),
-            ("card", "New automation · New form lead", "<b>When</b> a new form entry comes in<br><b>Then</b> add the person to your CRM<br><b>Then</b> email you their name, email and message", ["Approve and turn on", "Edit"]),
-            ("ag", "Once you approve, it runs on its own. You can see every run in your workspace."),
-        ],
-        outc_head='What Archon <span class="clay">is built for.</span>',
-        outcomes=[(0, "automations", "turned on without your OK"), (1, "test run", "before each one goes live"), (1, "chat", "to ask for a new automation"), (1, "list", "of every automation and its runs")],
-        outc_note="What Archon is built to do. He only connects apps you choose to link.",
-        how_head='Hire Archon in <span class="clay">four steps.</span>',
-        step_names=["Hire", "Connect", "Approve", "Run"],
-        how_steps=["Start a free trial and meet Archon in chat.", "Connect the apps you want him to link.",
-                   "Tell him what should happen, then check his test and approve it.", "It runs on its own, and you can see every run."],
-        faq_title="Questions about Archon",
-        faqs=[
-            ("What is an AI automation builder?", "An AI teammate that links your apps so work moves between them on its own. You describe what should happen and Archon builds the automation."),
-            ("Which apps does Archon work with?", "Hundreds of apps, including common forms, CRMs, email, calendars and spreadsheets. Ask him in chat if you don't see yours."),
-            ("Will he turn anything on without asking?", "No. He shows you what the automation will do and runs a test first. Nothing turns on until you approve it."),
-            ("Do I need to know how automation tools work?", "No. You describe the job in plain English, and Archon handles the steps."),
-            ("Can I see what my automations did?", "Yes. You can see each automation and every time it ran."),
-            ("Does Archon build websites?", "No. Archon links the apps you already use. Your website stays wherever it is today."),
-        ],
-        final_line="Tell Archon one task you copy between apps every week. He'll show you an automation for it.",
-    ),
-]
-
-
-CHIPS = {'alexander': '\n  .chip.f1 { left: -4%; top: 74%; } .chip.f3 { left: 2%; top: 88%; }\n', 'midas': '\n  .chip.f1 { left: -4%; top: 84%; } .chip.f4 { right: -2%; top: 10%; }\n', 'cleo': '\n  .chip.f4 { left: -2%; right: auto; top: 86%; }\n', 'cyrus': '\n  .chip.f1 { top: 2%; }\n', 'theseus': '\n  .chip.f3 { left: auto; right: 0; top: 52%; }\n', 'archon': '\n  .chip.f2 { top: 6%; }\n'}
-
-
-def make(a):
-    k = a["key"]
-    n, t, r, slug = next((x[1], x[2], x[3], x[4]) for x in TEAM if x[0] == k)
-    p = dict(a)
-    p.update(
-        slug=slug, section=SECTION, name=f"{n} {t}", title_word=t,
-        crumb='<b>AI employees</b>',
-        second_cta=(f"See {n} work", "demo"), proof="14 days free. You approve everything before it goes out.",
-        img=f"team/{k}.webp", img_h=IMG_H[k], name_full=f"{n}, AI {a['role_long']}",
-        audience="Small business owners", signature=signature(dict(a, name=n, title_word=t)), css=CSS + CHIPS.get(k, ""),
-        before_faq=team_strip(k),
-    )
-    p["name"] = f"{n} {t}"
-    p["step_names"] = [f"<h3>{x}</h3>" for x in a["step_names"]]
-    return p
+def built():
+    """Every teammate's page by its folder in site/ai-employees."""
+    return {next(x[4] for x in TEAM if x[0] == a["key"]): page(a) for a in AGENTS}
 
 
 def sitemap(urls):
@@ -689,13 +470,10 @@ def sitemap(urls):
 
 
 if __name__ == "__main__":
-    urls = []
-    for a in AGENTS:
-        p = make(a)
-        bs.build(p)
-        out = ROOT / SECTION / p["slug"] / "index.html"
-        html = out.read_text().replace('<div class="free">Free · 30 min</div>', '<div class="free">Free trial</div>')
-        html = html.replace("<b>For founders, operators and decision makers.</b>", "<b>Built for owners who wear every hat.</b>")
-        out.write_text(html)
-        urls.append(f"https://morningtelos.com/{SECTION}/{p['slug']}/")
-    sitemap(urls)
+    out = built()
+    for slug, text in out.items():
+        f = ROOT / SECTION / slug / "index.html"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(text)
+    sitemap([f"{U.SITE}/{SECTION}/{s}/" for s in out])
+    print("wrote", len(out), "pages")
