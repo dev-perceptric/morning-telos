@@ -55,6 +55,8 @@ test("every logo gets its own tile, and nothing leaves the scene", () => {
       assert.equal(new Set(s.tiles.map((l) => l.matrix)).size, SPOT_COUNT);
     }
   assert.equal(scene(0, 0, []).tiles.length, 0);
+  // A job that needs no app still moves its tiles, and sends nothing.
+  for (let t = 0; t < 5; t += 0.1) assert.equal(scene(SPOT_COUNT, 0, [], t).parcel.length, 0);
 });
 
 test("the website's script is built from the drawings as they are now", () => {

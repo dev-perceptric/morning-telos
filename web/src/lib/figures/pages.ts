@@ -247,7 +247,8 @@ export function scene(count: number, used: number, lift: readonly number[], t = 
   const v: View = { C, P: proj(C), front: facing(C) };
   const LOOP = 5, now = ((t % LOOP) + LOOP) % LOOP;
   const spots = SPOTS.slice(0, count).map(([i, j]): Vec2 => [i * STEP, j * STEP]);
-  const last = Math.min(used, count) - 1, first = 0;
+  // A job that needs no app has no first or last one, so nothing travels.
+  const last = Math.min(used, count) - 1, first = last < 0 ? -1 : 0;
   // Sending leaves the first app at 0.4 and reaches the teammate at 1.5. It goes on at 2.4 and arrives at 3.5.
   const into = step(now, 0.4, 1.1), on = step(now, 2.4, 1.1);
   const knock = spots.map((_, i) => (i === first ? 5 * hold(now, 0, 0.7, 0.35) : 0) + (i === last ? settle(now, 3.5, 3) : 0));
@@ -262,8 +263,8 @@ export function scene(count: number, used: number, lift: readonly number[], t = 
   };
   const parcel: Shape[] = [];
   const send = (p: Vec3, o: number) => o > 0.02 && parcel.push(...box(v, p[0] - 5, p[1] - 5, p[0] + 5, p[1] + 5, 2, 3, 12, "accent", 2, o));
-  if (spots.length && into > 0 && into < 1) send(at(spots[first], into), Math.min(1, into * 8) * Math.min(1, (1 - into) * 5));
-  if (spots.length && on > 0 && on < 1) send(at(spots[last], 1 - on), Math.min(1, on * 5) * Math.min(1, (1 - on) * 8));
+  if (last >= 0 && into > 0 && into < 1) send(at(spots[first], into), Math.min(1, into * 8) * Math.min(1, (1 - into) * 5));
+  if (last >= 0 && on > 0 && on < 1) send(at(spots[last], 1 - on), Math.min(1, on * 5) * Math.min(1, (1 - on) * 8));
   const tiles = spots.map(([x, y], index): Logo => {
     const z = 2 + (index < used ? 7 : 0) + Math.max(0, knock[index]) + 12 * (lift[index] ?? 0) + Math.sin(t * 1.3 + index * 1.7) * 0.9;
     const o = v.P(x, y, z + 7), a = v.P(x + 1, y, z + 7), b = v.P(x, y + 1, z + 7);
