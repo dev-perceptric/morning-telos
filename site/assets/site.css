@@ -810,3 +810,4 @@ h1, h2, h3, h4, .brand, .telos-word, .telos-def, .big, blockquote { font-feature
 .mnav-in details a.mi:last-child { padding-bottom: 14px; }
 .mnav-in a.mi.all { font-weight: 500; color: var(--orange-ink); }
 @media (max-width: 640px) { .nav-in { display: none; } }
+@media (min-width: 1081px) and (max-width: 1180px) { .nav-links { gap: 20px; } }

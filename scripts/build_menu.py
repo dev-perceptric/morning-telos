@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the website's top menu and writes it into every page with one, so they all stay the same.
+"""Builds the website's top menu and writes it into every page, with the homepage's footer, so they all stay the same.
 The jobs come from scripts/use_cases/, and the industries' icons from the menu already in site/index.html.
 The departments' drawings go to site/img/menu. Run it after adding jobs: the menu says how many
 there are. Usage: python3 scripts/build_menu.py"""
@@ -19,6 +19,8 @@ esc = html.escape
 # The menu in a page, from <header class="nav"> to its end. Rejects <header class="post">.
 # https://regex101.com/?flavor=python&regex=%3Cheader%20class%3D%22nav%22.%2A%3F%3C%2Fheader%3E&flags=s&testString=%3Cheader%20class%3D%22nav%22%20id%3D%22nav%22%3Ehi%3C%2Fheader%3E
 HEADER = re.compile(r'<header class="nav".*?</header>', re.S)
+# The footer. https://regex101.com/?flavor=python&regex=%3Cfooter%3E.%2A%3F%3C%2Ffooter%3E&flags=s&testString=%3Cfooter%3Ehi%3C%2Ffooter%3E
+FOOTER = re.compile(r"<footer>.*?</footer>", re.S)
 
 TEAM = [
     ("Alexander the Emperor", "Chief of staff", "ai-chief-of-staff"), ("Midas the Merchant", "Sales", "ai-sales-rep"),
@@ -93,13 +95,13 @@ def menu():
     nav = (drop("AI team", "split", f'<div><small class="dd-h">Meet the team</small><div class="dd-grid">{team}</div></div>{slack}')
            + drop("Use cases", "split", f'<div><small class="dd-h">By department</small><div class="dd-grid">{depts}</div></div><div class="dd-side"><small class="dd-h">Popular jobs</small>{popular}<a class="dd-browse" href="/use-cases/"><b>Browse all {count} jobs <span class="arr">→</span></b><small>Try any of them free</small></a></div>')
            + drop("Industries", "", f'<div class="dd-grid three">{trades}</div><a class="dd-all" href="/#services">Don\'t see your industry? Let\'s talk →</a>')
-           + '<a href="/blog/">Blog</a><a href="/#how">How it works</a>')
+           + '<a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/#how">How it works</a>')
     fold = lambda label, inside, on="": f'<details{on}><summary>{label}</summary>{inside}</details>'
     mi = lambda url, pic_, name: f'<a class="mi" href="{url}">{pic_}<span>{esc(name)}</span></a>'
     phone = (fold("AI team", "".join(mi(f"/ai-employees/{s}/", face(n, 30), n) for n, _, s in TEAM))
              + fold("Use cases", "".join(mi(f"/use-cases/{k}/", pic(k, 34), U.DEPTS[k]["name"]) for k in DEPTS) + f'<a class="mi all" href="/use-cases/">Browse all {count} jobs →</a>', " open")
              + fold("Industries", "".join(mi(f"/solutions/{s}/", ICONS[s], n) for n, _, s in INDUSTRIES))
-             + f'<a href="/blog/">Blog</a><a href="/#how">How it works</a><a href="{APP}">Log in</a><a class="btn btn-dark" href="{APP}#signup">Start free trial</a>')
+             + f'<a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/#how">How it works</a><a href="{APP}">Log in</a><a class="btn btn-dark" href="{APP}#signup">Start free trial</a>')
     return nav, phone
 
 
@@ -116,12 +118,13 @@ def header(old):
 
 if __name__ == "__main__":
     draw()
-    now = header(HEADER.search((SITE / "index.html").read_text())[0])
+    home = (SITE / "index.html").read_text()
+    now, foot = header(HEADER.search(home)[0]), FOOTER.search(home)[0]
     n = 0
     for f in sorted(SITE.rglob("*.html")):
         text = f.read_text()
         if f.is_relative_to(SITE / "demo") or not HEADER.search(text):
             continue
-        f.write_text(HEADER.sub(lambda _: now, text, count=1))
+        f.write_text(FOOTER.sub(lambda _: foot, HEADER.sub(lambda _: now, text, count=1), count=1))
         n += 1
     print("wrote the menu on", n, "pages")
