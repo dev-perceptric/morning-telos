@@ -1,5 +1,5 @@
 /* Morning Telos shared site script. Every block checks that its section exists,
-   so the same file runs on the homepage and on every service page. */
+   so the same file runs on every page. */
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, r = document) => r.querySelector(s);
@@ -9,11 +9,10 @@
   /* hero intro */
   const hero = $('#hero');
   if (hero) requestAnimationFrame(() => setTimeout(() => hero.classList.add('go'), 80));
-  $$('.chip').forEach((c, i) => setTimeout(() => { c.classList.add('on'); setTimeout(() => c.classList.add('float'), 800); }, reduce ? 0 : 1300 + i * 450));
 
   /* reveal on scroll */
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .18, rootMargin: '0px 0px -6% 0px' });
-  $$('.rv, .giant, .final-card, .draw').forEach(el => io.observe(el));
+  $$('.rv, .giant, .draw').forEach(el => io.observe(el));
 
   function countTo(el, to, suffix = '%') {
     const from = parseInt(el.textContent) || 0, t0 = performance.now();
@@ -21,9 +20,8 @@
   }
 
   /* scroll-driven effects */
-  const bar = $('.progress'), nav = $('#nav'), telos = $('#telos'), telosPin = $('#telosPin');
-  const how = $('#how'), steps = $('#steps'), stepEls = steps ? $$('.step', steps) : [];
-  const forge = $('#forge'), sl = $('#stallList');
+  const bar = $('.progress'), nav = $('#nav');
+  const sl = $('#stallList');
   const strainBox = $('.strain'), strainNum = $('#strainNum');
   let ticking = false;
 
@@ -31,33 +29,6 @@
     const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
     if (bar) bar.style.setProperty('--sp', h > 0 ? y / h : 0);
     if (nav) nav.classList.toggle('scrolled', y > 8);
-
-    if (telos) {
-      const tr = telos.getBoundingClientRect();
-      const tp = clamp(-tr.top / (tr.height - innerHeight));
-      telos.style.setProperty('--p', reduce ? 1 : tp.toFixed(3));
-      if (telosPin) telosPin.classList.toggle('done', tp > .92);
-    }
-
-    if (how && steps && stepEls.length) {
-      const hr = how.getBoundingClientRect();
-      let hp;
-      if (how.firstElementChild && getComputedStyle(how.firstElementChild).position === 'sticky') {
-        hp = clamp(-hr.top / (hr.height - innerHeight) / .82);
-      } else {
-        const sr = steps.getBoundingClientRect();
-        hp = clamp((innerHeight * .75 - sr.top) / (sr.height + innerHeight * .25));
-      }
-      steps.style.setProperty('--hp', hp.toFixed(3));
-      let lit = 0;
-      stepEls.forEach((s, i) => { const on = hp >= i / (stepEls.length - 1) - .02; s.classList.toggle('lit', on); if (on) lit = i + 1; });
-      const sn = $('#stepNow'); if (sn) sn.textContent = String(Math.max(1, lit)).padStart(2, '0');
-    }
-
-    if (forge) {
-      const fr = forge.getBoundingClientRect();
-      forge.style.setProperty('--py', reduce ? '0px' : ((fr.top + fr.height / 2 - innerHeight / 2) * -0.08).toFixed(1) + 'px');
-    }
 
     if (sl) {
       const items = $$('.sitem', sl), mark = innerHeight * .55;
@@ -157,22 +128,6 @@
       b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .18}px, ${(e.clientY - r.top - r.height / 2) * .28}px)`; });
       b.addEventListener('pointerleave', () => { b.style.transform = ''; });
     });
-    const stage = $('#stage');
-    if (hero && stage) hero.addEventListener('pointermove', e => {
-      const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
-      $$('.chip', stage).forEach((c, i) => { c.style.translate = `${x * (10 + i * 6)}px ${y * (8 + i * 5)}px`; });
-      const st = $('.statue', stage); if (st) st.style.translate = `${x * -10}px ${y * -6}px`;
-    });
-  }
-
-  /* rotating word in headline (words come from data-words, comma separated) */
-  const rot = $('#rot');
-  if (rot && !reduce) {
-    const words = (rot.dataset.words || 'founders,business owners,operators,decision makers').split(','); let wi = 0;
-    setInterval(() => {
-      rot.classList.add('out');
-      setTimeout(() => { wi = (wi + 1) % words.length; rot.textContent = words[wi]; rot.classList.remove('out'); rot.classList.add('pre'); void rot.offsetWidth; rot.classList.remove('pre'); }, 420);
-    }, 2600);
   }
 
   /* FAQ accordion */
@@ -182,19 +137,7 @@
     if (open) { q.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
   }));
 
-  /* typed quote */
-  const quote = $('#quote');
-  if (quote) {
-    const full = quote.dataset.text; let typed = false;
-    new IntersectionObserver((es, o) => es.forEach(e => {
-      if (!e.isIntersecting || typed) return; typed = true; o.disconnect();
-      if (reduce) { quote.textContent = full; return; }
-      let i = 0; const cur = '<span class="cur"></span>';
-      (function t() { quote.innerHTML = full.slice(0, i) + cur; if (i++ < full.length) setTimeout(t, full[i - 1] === ',' ? 160 : 26); })();
-    }), { threshold: .5 }).observe(quote);
-  }
-
-  /* AI team demo: tabs that play one job each. It tours on its own until someone picks a tab, presses a button or
+  /* The demo: tabs that play one job each. It tours on its own until someone picks a tab, presses a button or
      edits the text. After that the visitor runs each job. */
   const td = $('#td');
   if (td) {
@@ -284,89 +227,6 @@
     playB.hidden = reduce; replayB.hidden = false; label();
     new IntersectionObserver(es => { seen = es[es.length - 1].isIntersecting; }, { threshold: .15 }).observe(td);
     play(0);
-  }
-
-  /* team wheel (AI employee pages): the statues sit on a ring. Scrolling the page spins it one teammate at a time,
-     with a short pause on each, and the name under the wheel follows the one in front. Buttons, dots and a tap on a
-     side statue spin to that teammate. */
-  const roul = $('.roul');
-  if (roul) {
-    const items = $$('.roul-item', roul), dots = $$('.roul-dot', roul), n = items.length;
-    const stage = $('.roul-stage', roul), info = $('.roul-name', roul), hint = $('.roul-hint', roul);
-    const still = reduce;
-    roul.classList.add('live'); if (still) roul.classList.add('still');
-    const mod = (v, m) => ((v % m) + m) % m;
-    // Linger on each teammate: the wheel moves slowly near a stop and quickly between stops.
-    const detent = x => x - Math.sin(2 * Math.PI * x) / (2 * Math.PI) * .82;
-    let cur = 0, target = 0, shown = -1, raf = 0, moved = false;
-
-    function show(i) {
-      if (i === shown) return;
-      const first = shown < 0; shown = i;
-      const it = items[i];
-      dots.forEach((d, k) => d.classList.toggle('on', k === i));
-      items.forEach((el, k) => { el.tabIndex = k === i ? 0 : -1; el.setAttribute('aria-hidden', k === i ? 'false' : 'true'); });
-      const fill = () => {
-        info.querySelector('b').textContent = it.dataset.name;
-        info.querySelector('small').textContent = it.dataset.role;
-        info.querySelector('p').textContent = it.dataset.line;
-        const a = info.querySelector('a'); a.href = it.getAttribute('href'); a.textContent = `Meet ${it.dataset.first} →`;
-      };
-      if (first || still) { fill(); return; }
-      info.classList.add('swap');
-      setTimeout(() => { fill(); info.classList.remove('swap'); }, 180);
-    }
-
-    function draw() {
-      const w = stage.clientWidth, R = Math.min(w * (w < 700 ? .38 : .36), 520);
-      items.forEach((el, i) => {
-        const off = mod(i - cur + n / 2, n) - n / 2;            // -n/2 .. n/2, 0 is the front
-        const a = off * 2 * Math.PI / n, depth = (Math.cos(a) + 1) / 2;
-        const s = .32 + .68 * Math.pow(depth, 3.2);
-        el.style.transform = `translateX(-50%) translateX(${(Math.sin(a) * R).toFixed(1)}px) scale(${s.toFixed(3)})`;
-        el.style.opacity = (.06 + .94 * Math.pow(depth, 4)).toFixed(3);
-        el.style.zIndex = Math.round(depth * 100);
-        el.style.filter = `grayscale(${((1 - depth) * .9).toFixed(2)})`;
-      });
-      show(mod(Math.round(cur), n));
-    }
-
-    function tick() {
-      const d = target - cur;
-      cur = Math.abs(d) < .0005 ? target : cur + d * (still ? 1 : .14);
-      draw();
-      raf = cur !== target ? requestAnimationFrame(tick) : 0;
-    }
-    const go = () => { if (!raf) raf = requestAnimationFrame(tick); };
-
-    // Page scroll -> wheel position. The section is tall, and the wheel stays pinned while you scroll through it.
-    const span = () => roul.offsetHeight - innerHeight;
-    function fromScroll() {
-      if (still) return;
-      const p = clamp(-roul.getBoundingClientRect().top / Math.max(1, span()));
-      target = detent(p * (n - 1));
-      if (!moved && p > .02) { moved = true; if (hint) hint.style.opacity = 0; }
-      go();
-    }
-    addEventListener('scroll', fromScroll, { passive: true });
-    addEventListener('resize', () => { draw(); fromScroll(); });
-
-    // Spin to teammate k: scroll to its stop, or turn the wheel directly when motion is reduced.
-    function to(k) {
-      if (still) { target = Math.round(cur) + (mod(k - Math.round(cur) + n / 2, n) - n / 2); go(); return; }
-      k = mod(k, n);
-      const top = roul.getBoundingClientRect().top + scrollY;
-      scrollTo({ top: top + span() * k / (n - 1) + 1, behavior: 'smooth' });
-    }
-    $$('.roul-btn', roul).forEach(b => b.addEventListener('click', () => to(mod(Math.round(cur), n) + +b.dataset.step)));
-    dots.forEach((d, k) => d.addEventListener('click', () => to(k)));
-    items.forEach((el, k) => el.addEventListener('click', e => { if (k !== mod(Math.round(cur), n)) { e.preventDefault(); to(k); } }));
-    roul.addEventListener('keydown', e => {
-      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); to(mod(Math.round(cur), n) + (e.key === 'ArrowRight' ? 1 : -1)); }
-    });
-
-    $$('img', roul).forEach(img => { img.loading = 'eager'; });
-    draw(); fromScroll(); cur = target; draw();
   }
 
   /* count-up stats: <b class="countup" data-to="40" data-suffix="%">0%</b> */
