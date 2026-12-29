@@ -119,7 +119,8 @@ test("every link between the use case pages opens a page, and every picture is t
 
 test("each job's link types its whole message into the app", () => {
   const jobs = fromBuilder("[[p['slug'], b.plain_text(p['prompt']), b.try_link(p)] for p in b.PAGES]") as [string, string, string][];
-  assert.equal(jobs.length, 60);
+  // Every folder is a job, apart from the six department pages.
+  assert.equal(jobs.length, slugs.length - 6);
   for (const [slug, message, link] of jobs) {
     assert.ok(message.length <= ASK_MAX, slug);
     const url = new URL(link);

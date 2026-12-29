@@ -41,6 +41,8 @@ CAN_USE = {
     "Cyrus": ["Gmail", "Outlook"],
     "Leo": ["Instagram", "Facebook", "LinkedIn", "TikTok", "Meta Ads", "Google Ads"],
     "Theseus": [],
+    # Archon links apps through automations instead of reading them in chat, so his pages list examples in "sees".
+    "Archon": [],
     # Alexander reads every app and changes none of them.
     "Alexander": [n for n in LOGO if n not in ("Instagram", "LinkedIn", "TikTok")],
 }
@@ -48,7 +50,7 @@ CAN_USE = {
 SEEN = {"ChatGPT": "chatgpt", "Perplexity": "perplexity", "Gemini": "gemini", "Claude": "claude", "Google": "google"}
 TEAM = {
     "Alexander": "AI chief of staff", "Midas": "AI sales rep", "Irene": "AI support rep", "Cleo": "AI scheduler",
-    "Cyrus": "AI email marketer", "Leo": "AI social media manager", "Theseus": "AI SEO specialist",
+    "Cyrus": "AI email marketer", "Leo": "AI social media manager", "Theseus": "AI SEO specialist", "Archon": "AI connector",
 }
 # The drawings (web/src/lib/figures/pages.ts drawAny).
 FIGURES = {
