@@ -13,6 +13,8 @@ import { AGENTS, isAgentKey, type AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { ago } from "@/lib/home";
 import { editedApproval, reviewPosts } from "@/lib/socialWork";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { PostReview } from "./PostReview";
@@ -39,7 +41,8 @@ const quiet = (e: { message: string }) => plainError(e, "We couldn't load approv
 function useApprovals(sb: SupabaseClient, workspaceId: string, open: boolean, limit: number, version: number) {
   // Each list is kept once loaded, so switching between Needs you and Handled shows the last copy at once while it refreshes.
   const key = `${workspaceId}:${open ? "open" : "done"}`;
-  const [lists, setLists] = useState<Record<string, Row[]>>({});
+  const [lists, setLists] = useState<Record<string, Row[]>>(() => recall<Record<string, Row[]>>(`approvals:${workspaceId}`) ?? {});
+  useKept(`approvals:${workspaceId}`, lists);
   const [error, setError] = useState("");
   useEffect(() => {
     let live = true;

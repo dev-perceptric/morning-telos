@@ -96,7 +96,7 @@ export function NetworkChooser({ sb, ws, from, onOpened }: { sb: SupabaseClient;
   return (
     <div className="netchoose">
       {loadError ? <ErrorText>{loadError}</ErrorText> : null}
-      {!mode && !loadError ? <div className="empty">Loading...</div> : null}
+      {!mode && !loadError ? <div className="empty loading">Loading...</div> : null}
       {mode === "link" ? (
         <button type="button" className="btn primary sm" onClick={() => go("")} disabled={Boolean(busy)}>
           {busy ? "Opening..." : "Connect social accounts"}
@@ -270,7 +270,7 @@ export function SocialSettings({ sb, ws, title = "Social accounts", inTeam = fal
             ) : null}
           </div>
         ))}
-        {rows === null && !loadError ? <div className="empty">Loading...</div> : null}
+        {rows === null && !loadError ? <div className="empty loading">Loading...</div> : null}
         {rows?.length === 0 ? <Empty art="plane" title="No social accounts yet">Connect Instagram, Facebook, LinkedIn and more.</Empty> : null}
       </div>
       {admin ? (
@@ -377,7 +377,7 @@ export function SocialReturn({ sb, ws, onPick, onNotice }: { sb: SupabaseClient;
       <div className="sh">
         <h2>{view?.kind === "pick" ? `Pick your ${view.name} pages` : view?.kind === "connected" ? view.title : "Social accounts"}</h2>
       </div>
-      {!view && !error ? <div className="empty">Loading...</div> : null}
+      {!view && !error ? <div className="empty loading">Loading...</div> : null}
       {view?.kind === "connected" ? <Notice>You can close this tab. The chat carries on in the other one.</Notice> : null}
       {view?.kind === "error" ? (
         <div className="card pad">
@@ -399,7 +399,7 @@ export function SocialReturn({ sb, ws, onPick, onNotice }: { sb: SupabaseClient;
       ) : null}
       {view?.kind === "pick" ? (
         <div className="card list">
-          {options === null && !error ? <div className="empty">Loading...</div> : null}
+          {options === null && !error ? <div className="empty loading">Loading...</div> : null}
           {options?.length === 0 ? <Empty title="Nothing to pick">We didn&apos;t find a page or account you can post to.</Empty> : null}
           {(options ?? []).map((o) => (
             <label key={o.id} className="row netpick">

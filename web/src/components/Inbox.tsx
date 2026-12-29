@@ -8,6 +8,8 @@ import { emailInputWith } from "@/lib/cards";
 import { appLogo } from "@/lib/composio/catalog";
 import { ago } from "@/lib/home";
 import { faqOf, inboxSummary, repliesOf, SUPPORT_APPS, type Reply } from "@/lib/inboxWork";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, message } from "./nav";
@@ -19,7 +21,8 @@ const WORD: Record<Reply["status"], string> = { wait: "Waiting for your OK", sen
 
 export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
   const [view, setView] = useState<"wait" | "sent">("wait");
-  const [rows, setRows] = useState<Row[] | null>(null);
+  const [rows, setRows] = useState<Row[] | null>(() => recall<Row[]>(`inbox:${ws.id}`));
+  useKept(`inbox:${ws.id}`, rows);
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<Reply | null>(null);
@@ -129,7 +132,7 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
             <Empty art="plane" title="Nothing sent yet">Replies you approve show up here.</Empty>
           )
         ) : null}
-        {rows === null && !error ? <div className="empty">Loading...</div> : null}
+        {rows === null && !error ? <div className="empty loading">Loading...</div> : null}
       </div>
 
       <Drawer open={open !== null} title={open ? WORD[open.status] : ""} onClose={() => setOpen(null)}>

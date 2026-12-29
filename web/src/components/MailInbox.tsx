@@ -11,6 +11,8 @@ import { ago } from "@/lib/home";
 import { canReply, draftWords, labelName, LABELS, MAIL_APPS, MAIL_COLUMNS, MAIL_MESSAGES, MAILBOX_COLUMNS, type Label, type MailApp, type Mailbox, type MailThread } from "@/lib/mail";
 import { SPACE_COLUMNS, spaceFor, type Space } from "@/lib/spaces";
 import { can } from "@/lib/workspace";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Icon } from "./icons";
 import { callApi, message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
@@ -32,8 +34,10 @@ function backFrom(search: string): { note: string; problem: string } {
 
 export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Workspace; userId: string }) {
   const editor = can(ws.role, "connectInbox");
-  const [box, setBox] = useState<Mailbox | null | undefined>(undefined);
-  const [threads, setThreads] = useState<MailThread[] | null>(null);
+  const [box, setBox] = useState<Mailbox | null | undefined>(() => recall<Mailbox>(`mailbox:${ws.id}`) ?? undefined);
+  useKept(`mailbox:${ws.id}`, box);
+  const [threads, setThreads] = useState<MailThread[] | null>(() => recall<MailThread[]>(`mail:${ws.id}`));
+  useKept(`mail:${ws.id}`, threads);
   const [view, setView] = useState<Label | "all">("reply");
   const [open, setOpen] = useState<string | null>(null);
   const [setup, setSetup] = useState(false);
@@ -109,7 +113,7 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
       </PageHead>
       {note ? <Notice>{note}</Notice> : null}
       {error || problem ? <ErrorText>{error || problem}</ErrorText> : null}
-      {box === undefined && !error ? <div className="empty">Loading...</div> : null}
+      {box === undefined && !error ? <div className="empty loading">Loading...</div> : null}
 
       {box === null ? (
         <div className="card">

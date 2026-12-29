@@ -8,6 +8,8 @@ import { useEffect, useState } from "react";
 import { emailInputWith } from "@/lib/cards";
 import { ago } from "@/lib/home";
 import { cleanLead, followupsByEmail, LEAD_COLUMNS, leadsSummary, type Lead, type Stage } from "@/lib/leads";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Face } from "./Chat";
 import { LeadMeetings } from "./MeetingNotes";
 import { Icon } from "./icons";
@@ -23,8 +25,10 @@ const dayText = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString("en-
 
 export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
   const [view, setView] = useState<Stage>("open");
-  const [leads, setLeads] = useState<Lead[] | null>(null);
-  const [follow, setFollow] = useState<Map<string, Followup[]>>(new Map());
+  const [leads, setLeads] = useState<Lead[] | null>(() => recall<Lead[]>(`leads:${ws.id}`));
+  useKept(`leads:${ws.id}`, leads);
+  const [follow, setFollow] = useState<Map<string, Followup[]>>(() => recall<Map<string, Followup[]>>(`leadMail:${ws.id}`) ?? new Map());
+  useKept(`leadMail:${ws.id}`, follow);
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<{ lead: Lead | null } | null>(null);
@@ -127,7 +131,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
             <Empty art="sprout" title={view === "won" ? "No wins yet" : "Nothing lost"}>{view === "won" ? "Deals you win show up here." : "Deals that didn't happen show up here."}</Empty>
           )
         ) : null}
-        {leads === null && !error ? <div className="empty">Loading...</div> : null}
+        {leads === null && !error ? <div className="empty loading">Loading...</div> : null}
       </div>
 
       <Drawer open={open !== null} title={open?.lead ? `${open.lead.name}${open.lead.company ? `, ${open.lead.company}` : ""}` : "Add lead"} onClose={() => setOpen(null)}>

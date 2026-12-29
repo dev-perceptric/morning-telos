@@ -69,7 +69,7 @@ kbd{font:500 11px var(--mono);color:var(--ink-4);border:1px solid var(--line);bo
 .mainw{min-width:0;display:flex;flex-direction:column}
 .mtop{display:none}
 .mainp{flex:1;padding:28px 40px 96px}
-.view{display:none;margin:0 auto;max-width:1080px;animation:in .3s var(--ease)}
+.view{display:none;margin:0 auto;max-width:1080px}
 .view.on{display:block}
 .view.narrow{max-width:720px}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -213,7 +213,7 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .th-h{display:flex;align-items:center;gap:10px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:18px}
 .th-h h1{font:400 22px/1.2 var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .msgs{flex:1;display:flex;flex-direction:column;gap:18px;padding-bottom:20px}
-.msg{display:flex;gap:10px;align-items:flex-start;animation:in .3s var(--ease)}
+.msg{display:flex;gap:10px;align-items:flex-start}
 .msg .who{font-size:12.5px;font-weight:600;margin-bottom:3px}
 .msg .who span{color:var(--ink-4);font-weight:400}
 .msg .body{font-size:14.5px;color:var(--ink-2);line-height:1.55;min-width:0;flex:1}
@@ -1556,3 +1556,8 @@ div.ks-found{display:grid;gap:6px;align-content:center}
 
 /* The tabs on top of a page sit closer to the top bar on a phone. */
 @media (max-width:900px){.subnav{margin:-8px auto 18px}}
+
+/* A page that loads fast shows no loading words and no empty box first, so switching pages doesn't flash. */
+.card.list:empty{visibility:hidden}
+.loading{animation:late 0s .4s both}
+@keyframes late{from{visibility:hidden}to{visibility:visible}}

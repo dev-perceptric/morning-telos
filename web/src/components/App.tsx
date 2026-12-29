@@ -4,6 +4,7 @@
 // (app/public/index.html): a 252px sidebar with search, new chat, the pages with icons, recent chats and who is
 // signed in; on a phone a top bar and a bottom tab bar with More.
 
+import { keepFor } from "@/lib/kept";
 import { askFromLink, withoutAsk } from "@/lib/emailLinks";
 import type { Session, SupabaseClient } from "@supabase/supabase-js";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
@@ -100,9 +101,12 @@ export function App({ supabase, turnstileSiteKey, google = false }: { supabase: 
         clean();
         if (!data.session && live) setLinkNotice(LINK_NOTICES.confirmed);
       }
-      if (live) setSession(data.session);
+      if (!live) return;
+      keepFor(data.session?.user.id ?? null);
+      setSession(data.session);
     })();
     const { data } = sb.auth.onAuthStateChange((event, s) => {
+      keepFor(s?.user.id ?? null);
       setSession(s);
       if (event === "PASSWORD_RECOVERY") setRecovering(true);
       if (event === "SIGNED_OUT") resetAnalytics();
@@ -133,7 +137,7 @@ export function App({ supabase, turnstileSiteKey, google = false }: { supabase: 
   if (!session) return <AuthScreen sb={sb} invited={Boolean(invite)} signup={signup} turnstileSiteKey={turnstileSiteKey} google={google} notice={linkNotice} />;
   if (invite) return <JoinInvite sb={sb} session={session} token={invite} onDone={clearInvite} />;
   if (connect) return <ConnectApp sb={sb} session={session} search={connect} onDone={clearConnect} />;
-  return <Shell sb={sb} session={session} />;
+  return <Shell key={session.user.id} sb={sb} session={session} />;
 }
 
 function Loading() {

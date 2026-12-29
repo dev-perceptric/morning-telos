@@ -164,7 +164,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
           {data && !questions.length ? (
             <Empty art="lighthouse" title="No questions yet">Theseus asks ChatGPT, Perplexity and Gemini these every day. Your first results show up the day after you add one.</Empty>
           ) : null}
-          {data === null && !error ? <div className="empty">Loading...</div> : null}
+          {data === null && !error ? <div className="empty loading">Loading...</div> : null}
         </div>
       ) : (
         <div className="card list">
@@ -181,7 +181,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
             </button>
           ))}
           {data && !plan.length ? <Empty art="sprout" title="No topics yet">Theseus plans what to write next from the questions people ask.</Empty> : null}
-          {data === null && !error ? <div className="empty">Loading...</div> : null}
+          {data === null && !error ? <div className="empty loading">Loading...</div> : null}
         </div>
       )}
       {editor && view === "q" && data?.ready && data.limit ? (
@@ -295,7 +295,7 @@ function QuestionDrawer({
       ) : (
         <>
           {error ? <ErrorText>{error}</ErrorText> : null}
-          {answers === null && !error ? <div className="empty">Loading...</div> : null}
+          {answers === null && !error ? <div className="empty loading">Loading...</div> : null}
           {answers?.length ? (
             <div className="dsec">
               <h4>What each AI says today</h4>

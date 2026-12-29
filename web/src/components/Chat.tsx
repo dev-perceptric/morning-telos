@@ -6,7 +6,8 @@
 // level security decides what they see. Sending goes through POST /api/chat, which streams NDJSON (src/lib/chat.ts).
 
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { Fragment, useCallback, useEffect, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { keep, recall } from "@/lib/kept";
 import { menuPlace } from "@/lib/menuPlace";
 import type { ChatEvent, StoredMessage } from "@/lib/agentLoop";
 import { ACCEPT, BUCKET, checkFile, FILE_MESSAGES, filesOnMessage, fitFiles, formatSize, pastedName, wordsFor, type FileKind, type StoredFile } from "@/lib/attachments";
@@ -28,6 +29,7 @@ import { attachFile, saveToKnowledge } from "@/lib/uploads";
 import { insertSkill, matchSkills, menuAgent, skillsFor, slashQuery, type SkillRow } from "@/lib/skills";
 import { agentFace, AGENTS, agentByGod, insertMention, isAgentKey, LEAD, mentionMatches, mentionQuery, workingAgents, type AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
+import { useKept } from "./useKept";
 import { ApprovalCard } from "./Approvals";
 import { AnswerCards, CardsProvider, GoalPin, type CardsEnv } from "./Cards";
 import { Icon, type IconName } from "./icons";
@@ -813,7 +815,8 @@ export function Composer({
 
 /** The workspace's own skills, for the / menu. Empty until 014_routines_skills_memory.sql runs. */
 export function useSkillRows(sb: SupabaseClient, workspaceId: string): SkillRow[] {
-  const [rows, setRows] = useState<SkillRow[]>([]);
+  const [rows, setRows] = useState<SkillRow[]>(() => recall<SkillRow[]>(`skills:${workspaceId}`) ?? []);
+  useKept(`skills:${workspaceId}`, rows);
   useEffect(() => {
     let live = true;
     sb.from("skills")
@@ -900,6 +903,9 @@ const NEAR_BOTTOM = 80;
 const atBottom = () => window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - NEAR_BOTTOM;
 
 /** What send() can be told: a routine to start, a teammate to ask, or to answer the last message again. */
+/** Where an opened chat is kept between visits. */
+const chatKey = (ws: string, id: string) => `chat:${ws}:${id}`;
+
 type SendOpts = { routine?: { id: string; title: string }; agent?: AgentKey; again?: boolean; files?: StoredFile[] };
 
 /** One chat. Loads its messages, sends new ones and shows replies as they are written. `start` is the first message of a new chat. */
@@ -923,13 +929,15 @@ export function ThreadPage({
   onThread: (id: string) => void;
 }) {
   const editor = can(ws.role, "chat");
-  const [items, setItems] = useState<Item[]>([]);
+  // A chat opened before shows what it had then, while the page looks for anything newer.
+  const [before] = useState(() => (id ? recall<{ title: string; items: Item[] }>(chatKey(ws.id, id)) : null));
+  const [items, setItems] = useState<Item[]>(before?.items ?? []);
   // The items as of the last render, for send() to read without waiting for a render.
   const itemsRef = useRef<Item[]>(items);
   useEffect(() => {
     itemsRef.current = items;
   }, [items]);
-  const [title, setTitle] = useState("");
+  const [title, setTitle] = useState(before?.title ?? "");
   const [renaming, setRenaming] = useState(false);
   const [pinnedHere, setPinnedHere] = useState(false);
   const [pinTick, setPinTick] = useState(0);
@@ -940,12 +948,15 @@ export function ThreadPage({
   const [busy, setBusy] = useState(false);
   const [draft, setDraft] = useState("");
   const [error, setError] = useState("");
-  const [loading, setLoading] = useState(Boolean(id));
+  const [loading, setLoading] = useState(Boolean(id) && !before);
   const [jump, setJump] = useState(false);
   // The thread this page is showing. A new chat learns its id from the stream, and the address changes without a reload.
   const thread = useRef<string | null>(id);
   // The same, for drawing: the goal pinned at the top and the cards read it.
   const [threadId, setThreadId] = useState<string | null>(id);
+  // Showing the copy from last time, so the messages still have to be read again.
+  const stale = useRef(Boolean(before));
+  const sent = useRef(false);
   const stopper = useRef<AbortController | null>(null);
   const running = useRef<Promise<void> | null>(null);
   // Stay at the newest message while a reply is written, unless the person scrolls up to read.
@@ -1038,9 +1049,12 @@ export function ThreadPage({
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  useEffect(() => {
-    if (pinned.current) window.scrollTo({ top: document.documentElement.scrollHeight, behavior: busy ? "auto" : "smooth" });
+  // Opening a chat lands on the newest message at once, before it is drawn. After that, new messages scroll into view.
+  const landed = useRef(false);
+  useLayoutEffect(() => {
+    if (pinned.current) window.scrollTo({ top: document.documentElement.scrollHeight, behavior: busy || !landed.current ? "auto" : "smooth" });
     else setJump(true);
+    if (items.length) landed.current = true;
   }, [items, live, busy]);
 
   const toLatest = () => {
@@ -1049,9 +1063,13 @@ export function ThreadPage({
     window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" });
   };
 
+  useEffect(() => {
+    if (threadId && !busy && items.length) keep(chatKey(ws.id, threadId), { title, items });
+  }, [ws.id, threadId, busy, title, items]);
+
   // Load a thread opened from a link. Not one this page just started: its messages are already on screen.
   useEffect(() => {
-    if (!id || (thread.current === id && items.length)) return;
+    if (!id || (thread.current === id && items.length && !stale.current)) return;
     thread.current = id;
     let live = true;
     Promise.all([
@@ -1061,9 +1079,18 @@ export function ThreadPage({
       if (!live) return;
       setLoading(false);
       if (t.error || m.error) return setError((t.error ?? m.error)!.message);
-      if (!t.data) return setError("That chat was not found.");
-      setTitle((t.data as { title: string }).title);
-      setItems(((m.data ?? []) as MessageRow[]).flatMap(toItems));
+      if (!t.data) {
+        setItems([]);
+        return setError("That chat was not found.");
+      }
+      stale.current = false;
+      const name = (t.data as { title: string }).title;
+      const list = ((m.data ?? []) as MessageRow[]).flatMap(toItems);
+      keep(chatKey(ws.id, id), { title: name, items: list });
+      setTitle(name);
+      // A message sent while this was loading is already on screen, and this list doesn't have it.
+      if (!sent.current) setItems(list);
+      else if (!before) setItems((now) => [...list, ...now]);
     });
     return () => {
       live = false;
@@ -1079,6 +1106,7 @@ export function ThreadPage({
       const fresh = !thread.current && !routine;
       const ctrl = new AbortController();
       stopper.current = ctrl;
+      sent.current = true;
       setBusy(true);
       setError("");
       pinned.current = true;
@@ -1235,7 +1263,7 @@ export function ThreadPage({
       <GoalPin sb={sb} ws={ws.id} threadId={threadId} tick={goalTick + items.length} style={theme.vars as React.CSSProperties} />
       <CardsProvider value={cardsEnv}>
       <div className="msgs" aria-live="polite" aria-busy={busy} style={theme.vars as React.CSSProperties}>
-        {loading ? <div className="step">Opening the chat...</div> : null}
+        {loading ? <div className="step loading">Opening the chat...</div> : null}
         {!loading && !items.length && !busy && !error ? (
           <Empty art="bubbles" title="Start the conversation">
             Ask anything, or type @ to bring in a teammate.

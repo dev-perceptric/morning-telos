@@ -10,6 +10,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ago } from "@/lib/home";
 import { agentName, cleanDoc, DOC_AGENTS, SOURCE_LABEL, UPLOAD_TYPES, type KnowledgeDoc } from "@/lib/knowledge";
 import { can } from "@/lib/workspace";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Icon } from "./icons";
 import { message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
@@ -21,7 +23,8 @@ type Hit = { id: string; title: string; snippet: string; rank: number };
 
 export function KnowledgePage({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
   const editor = can(ws.role, "editKnowledge");
-  const [docs, setDocs] = useState<KnowledgeDoc[] | null>(null);
+  const [docs, setDocs] = useState<KnowledgeDoc[] | null>(() => recall<KnowledgeDoc[]>(`docs:${ws.id}`));
+  useKept(`docs:${ws.id}`, docs);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   // The doc open on the right: "new", a doc id, or nothing (a new doc for editors on a computer).

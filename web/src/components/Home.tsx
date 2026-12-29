@@ -31,6 +31,8 @@ import {
   caseAppName,
 } from "@/lib/useCases";
 import { can } from "@/lib/workspace";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Composer, Face, useSkillRows } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, message, navigate, readLocal, writeLocal } from "./nav";
@@ -46,10 +48,14 @@ type AppsList = {
 
 /** What Home needs to know about the workspace: its apps (owners and admins), its social accounts and its kind of business. */
 function useHomeState(sb: SupabaseClient, ws: Workspace, admin: boolean) {
-  const [apps, setApps] = useState<AppsList | null>(null);
-  const [social, setSocial] = useState<number | null>(null);
-  const [about, setAbout] = useState("");
-  const [taught, setTaught] = useState<boolean | null>(null);
+  const [apps, setApps] = useState<AppsList | null>(() => recall<AppsList>(`homeApps:${ws.id}`));
+  useKept(`homeApps:${ws.id}`, apps);
+  const [social, setSocial] = useState<number | null>(() => recall<number>(`homeSocial:${ws.id}`));
+  useKept(`homeSocial:${ws.id}`, social);
+  const [about, setAbout] = useState(() => recall<string>(`about:${ws.id}`) ?? "");
+  useKept(`about:${ws.id}`, about);
+  const [taught, setTaught] = useState<boolean | null>(() => recall<boolean>(`taught:${ws.id}`));
+  useKept(`taught:${ws.id}`, taught);
   const [n, setN] = useState(0);
   useEffect(() => {
     let live = true;

@@ -11,6 +11,8 @@ import type { Meeting } from "@/lib/meetingNotes";
 import { cleanSpace, ITEM_COLUMNS, newTodos, sortTodos, SPACE_COLUMNS, spaceTimeline, type Space, type SpaceItem } from "@/lib/spaces";
 import type { AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
+import { recall } from "@/lib/kept";
+import { useKept } from "./useKept";
 import { Icon } from "./icons";
 import { MeetingDetail } from "./MeetingNotes";
 import { navigate } from "./nav";
@@ -30,7 +32,8 @@ export function SpacesPage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Work
 
 function SpaceList({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
   const editor = can(ws.role, "editSpaces");
-  const [rows, setRows] = useState<Space[] | null>(null);
+  const [rows, setRows] = useState<Space[] | null>(() => recall<Space[]>(`spaces:${ws.id}`));
+  useKept(`spaces:${ws.id}`, rows);
   const [error, setError] = useState("");
   const [adding, setAdding] = useState(false);
   useEffect(() => {
@@ -83,7 +86,7 @@ function SpaceList({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
             Make one for each client, so anyone who picks up the phone can see the whole story. Your meetings and leads with them show up on their own.
           </Empty>
         ) : null}
-        {!rows && !error ? <div className="empty">Loading...</div> : null}
+        {!rows && !error ? <div className="empty loading">Loading...</div> : null}
       </div>
       <Drawer open={adding} title="New Space" onClose={() => setAdding(false)}>
         {adding ? <SpaceForm onSave={add} /> : null}
@@ -221,7 +224,7 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
     return (
       <>
         {back}
-        {error ? <ErrorText>{error}</ErrorText> : <div className="empty">Loading...</div>}
+        {error ? <ErrorText>{error}</ErrorText> : <div className="empty loading">Loading...</div>}
       </>
     );
   }
