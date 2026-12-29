@@ -8,6 +8,7 @@ import { askFromLink, ASK_MAX } from "../src/lib/emailLinks.ts";
 import { figureSeconds, TURN, type FigureName, type Shape } from "../src/lib/figures/figures.ts";
 import { coins, drawAny, hourglass, isDrawing, PAGE_FIGURES, scene, SCENE, SPOT_COUNT } from "../src/lib/figures/pages.ts";
 import { AGENTS } from "../src/lib/team.ts";
+import { PLANS, TRIAL_DAYS } from "../src/lib/plans.ts";
 
 const ROOT = new URL("../../", import.meta.url);
 const read = (p: string) => readFileSync(new URL(p, ROOT), "utf8");
@@ -106,6 +107,13 @@ test("every page has the same top menu, the one the builder makes, and its links
   // Matches href="/blog/", nothing in href="/#how" or href="https://x.com/".
   // https://regex101.com/?regex=href%3D%22%5C%2F%28%5B%5E%22%23%5D%2B%29%22&flags=g&testString=href%3D%22%2Fblog%2F%22
   for (const [, to] of now.matchAll(/href="\/([^"#]+)"/g)) assert.ok(existsSync(new URL(`site/${to}index.html`, ROOT)), to);
+});
+
+test("the pricing page is the one the builder makes, and the homepage gives the same prices", () => {
+  const made = JSON.parse(execFileSync("python3", ["-c", "import sys, json; sys.path.insert(0, 'scripts'); import build_pricing as b; print(json.dumps(b.page()))"], { cwd: ROOT, encoding: "utf8" })) as string;
+  assert.ok(read("site/pricing/index.html") === made, "run python3 scripts/build_pricing.py");
+  assert.ok(read("site/index.html").includes(`free for ${TRIAL_DAYS} days, and you don&rsquo;t need a card. After that, Starter is $${PLANS.starter.price} a month and Pro is $${PLANS.pro.price} a month.`));
+  assert.ok(read("site/sitemap.xml").includes("https://morningtelos.com/pricing/"));
 });
 
 test("every use case page has its own title, description and heading, and is in the sitemap", () => {
