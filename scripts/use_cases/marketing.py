@@ -458,7 +458,7 @@ JOBS = [
         runs="Once in the morning is enough for most Pages. On a day when a post takes off, ask him again after lunch.",
         ok="You do the posting, so every reply goes through your hands.",
         calc=("Time you spend on comments", [("Comments that need an answer each week", 1, 200, 1, 20, ""), ("Minutes to think of a reply", 1, 15, 1, 3, " min")], 52 / 60, "hourglass", 300, " hours", "Spent finding the right words each year", "Pasting still takes a moment. The slow part is usually deciding what to say."),
-        more=["turn-a-review-into-a-post", "report-on-social-results", "sort-the-inbox-every-morning"],
+        more=["reply-to-reviews", "report-on-social-results", "sort-the-inbox-every-morning"],
         faq_title="Questions about answering comments",
         faqs=[
             ("Can he answer Instagram or TikTok comments?", "He can't read those yet. If you copy one into the chat, he'll write you a reply for it."),
@@ -530,7 +530,7 @@ JOBS = [
         runs="A review post every two weeks or so feels friendly. Much more than that starts to sound like bragging.",
         ok="The post and the quote in it. Read the quote against the original before you say yes.",
         calc=("Posts hiding in your reviews", [("Good reviews you have", 1, 300, 1, 35, ""), ("Share with a real story in them", 5, 100, 5, 30, "%"), ("Ways to tell each one", 1, 3, 1, 2, "")], 1, "coins", 200, " posts", "You could write from them", "\"Great service, thanks!\" is nice to get and hard to post. Look for the reviews that mention a detail."),
-        more=["send-a-customer-survey", "write-a-case-study", "plan-a-week-of-posts"],
+        more=["reply-to-reviews", "write-a-case-study", "plan-a-week-of-posts"],
         faq_title="Questions about posting reviews",
         faqs=[
             ("Do I need to ask the customer?", "It's kind to ask, and wise if you'd like to use their name or a photo of their home. A short message is enough: \"Could we share what you wrote?\""),
@@ -557,13 +557,13 @@ JOBS = [
         prompt="Write [five] {TikTok} scripts I can film alone on my phone this week. I'm [a locksmith], and people often ask me about [stiff keys, prices and getting locked out]. Keep each under [30 seconds]. For each one, tell me what to film, what to say and the words on screen. Make the first line something that makes people stay. Use only true stories I tell you. Check which of my past videos did well, if you can see any.",
         steps=[
             ("bubbles", "Starts from real questions", "Leo asks what customers want to know, because that's what other people will watch.", []),
-            ("search", "Looks at past videos", "If your account is connected, he checks which ones people liked.", ["TikTok"]),
+            ("search", "Looks at past videos", "If your account is connected, he checks the results he can see for the ones people liked.", ["TikTok"]),
             ("clock", "Cuts it to length", "He writes about two and a half words for each second, so you won't have to rush.", []),
             ("drawer", "Leaves a shot list", "Prop your phone up, film the pieces in order, and put them together in the app.", []),
         ],
         apps=["TikTok"],
         world="These scripts suit Instagram and Facebook videos too. Film once, and you can use the same clip in all three places.",
-        apps_note="Nothing, if you only want scripts. Connect TikTok so Leo can learn from the videos you've already made.",
+        apps_note="Nothing, if you only want scripts. Connect TikTok so Leo can learn from the results he's able to see there. A newly connected account may not show much at first.",
         runs="Sunday evening is handy, since you can keep the scripts in your pocket and film when a good moment comes up.",
         ok="Nothing here, because a script is only words until you film it. Once you have the video, a post with it waits for your approval.",
         calc=("How many videos that adds up to", [("Scripts you'd film each week", 1, 7, 1, 2, ""), ("Weeks you'll keep it up", 4, 52, 1, 26, "")], 1, "coins", 200, " videos", "By the time you're done", "Your tenth video will be better than your first. Give it a couple of months before you decide if TikTok is for you."),
