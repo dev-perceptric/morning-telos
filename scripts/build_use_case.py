@@ -221,6 +221,7 @@ CSS = '''
   .uc-jump a { border: 1px solid var(--line-2); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 500; background: var(--white); }
   .uc-jump a:hover, .uc-jump [aria-current] { border-color: var(--clay); background: var(--clay-bg); }
   .uc-dept { padding: 44px 0; }
+  .uc-dept:not(.finding) .uc-card.more { display: none; }
   .uc-dept-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
   .uc-dept-h h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 10px; }
   .uc-dept-h a { color: var(--orange-ink); font-weight: 500; }
@@ -384,10 +385,10 @@ def mini(names):
     return f'<div class="uc-mini">{"".join(logo(n, 26) for n in names)}</div>' if names else ""
 
 
-def card(p, tag="h3", art=None):
+def card(p, tag="h3", art=None, more=False):
     """A job as a card that opens its page."""
     words = " ".join([p["name"], p["line"], p["who"], *p["apps"], *p["or"]]).lower()
-    return f'<a class="uc-card" href="/use-cases/{p["slug"]}/" data-words="{esc(words)}">{figure(art or p["art"])}<{tag}>{esc(p["name"])}</{tag}><p>{esc(p["line"])}</p><div class="uc-foot"><span>{face(p["who"], 26)}{p["who"]}</span>{mini(p["apps"] + p["sees"][:3])}</div></a>'
+    return f'<a class="uc-card{" more" if more else ""}" href="/use-cases/{p["slug"]}/" data-words="{esc(words)}">{figure(art or p["art"])}<{tag}>{esc(p["name"])}</{tag}><p>{esc(p["line"])}</p><div class="uc-foot"><span>{face(p["who"], 26)}{p["who"]}</span>{mini(p["apps"] + p["sees"][:3])}</div></a>'
 
 
 def page(p):
@@ -507,6 +508,8 @@ def index_page(title, desc, path, trail, hero, body, faqs=()):
     let any = false;
     document.querySelectorAll(".uc-dept").forEach((d) => {
       let shown = 0;
+      // A search looks through every job, also the ones a department keeps for its own page.
+      d.classList.toggle("finding", words.length > 0);
       d.querySelectorAll(".uc-card").forEach((c) => { const on = words.every((w) => c.dataset.words.includes(w)); c.hidden = !on; c.style.display = on ? "" : "none"; if (on) shown++; });
       d.hidden = !shown;
       any = any || shown > 0;
@@ -528,13 +531,17 @@ def jump(now=""):
     return '<nav class="uc-jump" aria-label="Departments">' + "".join(f'<a href="/use-cases/{k}/"{here(k)}>{esc(d["name"])}</a>' for k, d in DEPTS.items()) + "</nav>"
 
 
+# How many jobs the library shows for each department. Its own page has the rest.
+FIRST = 6
+
+
 def library():
     hero = (f'<h1>Pick a job. <span class="clay">See it done.</span></h1><p class="lead">{len(PAGES)} jobs your AI team can take on, sorted by department. Open one, change the words to fit your business, and try it.</p>'
             f'<input class="uc-find" type="search" placeholder="Search, like invoices or HubSpot" aria-label="Search the jobs">{jump()}</div><div>{figure("table")}')
     body = '<p class="uc-none wrap" role="status" hidden>No job matches that. Try one word, like email.</p>'
     for i, (k, d) in enumerate(DEPTS.items()):
         jobs = [p for p in PAGES if p["dept"] == k]
-        body += f'<section class="uc-dept{" uc-tint" if i % 2 else ""}" id="{k}"><div class="wrap"><div class="uc-dept-h"><h2 class="big">{esc(d["name"])}</h2><a href="/use-cases/{k}/">More on {esc(d["name"].lower())} →</a></div><p class="lead">{esc(d["short"])}</p><div class="uc-more">{"".join(card(p) for p in jobs)}</div></div></section>'
+        body += f'<section class="uc-dept{" uc-tint" if i % 2 else ""}" id="{k}"><div class="wrap"><div class="uc-dept-h"><h2 class="big">{esc(d["name"])}</h2><a href="/use-cases/{k}/">See all {len(jobs)} {esc(d["name"].lower())} jobs →</a></div><p class="lead">{esc(d["short"])}</p><div class="uc-more">{"".join(card(p, more=i >= FIRST) for i, p in enumerate(jobs))}</div></div></section>'
     return index_page(f"{len(PAGES)} Jobs Your AI Team Can Do | Morning Telos", "Browse jobs an AI team can do for a small business, from chasing invoices to planning posts. Try any of them free for 14 days.", "/use-cases/", [("Home", "/"), ("Use cases", "/use-cases/")], hero, body)
 
 
