@@ -1237,7 +1237,7 @@ export function ThreadPage({
       <div className="msgs" aria-live="polite" aria-busy={busy} style={theme.vars as React.CSSProperties}>
         {loading ? <div className="step">Opening the chat...</div> : null}
         {!loading && !items.length && !busy && !error ? (
-          <Empty icon="message" title="Start the conversation">
+          <Empty art="bubbles" title="Start the conversation">
             Ask anything, or type @ to bring in a teammate.
           </Empty>
         ) : null}

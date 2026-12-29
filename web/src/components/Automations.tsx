@@ -116,7 +116,7 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
       {data && !data.on ? <p className="hint-s">Automations aren&apos;t set up on this server yet. Check back soon.</p> : null}
 
       <div className="card list">
-        {data && !data.flows.length ? <Empty title="No automations yet">Ask Archon, like: when a form comes in, add the lead to my CRM and email me.</Empty> : null}
+        {data && !data.flows.length ? <Empty art="dominoes" title="No automations yet">Ask Archon, like: when a form comes in, add the lead to my CRM and email me.</Empty> : null}
         {(data?.flows ?? []).map((f) => (
             <div key={f.id} className="row rt-row">
               <span className="main">

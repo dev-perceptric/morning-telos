@@ -271,7 +271,7 @@ export function SocialSettings({ sb, ws, title = "Social accounts", inTeam = fal
           </div>
         ))}
         {rows === null && !loadError ? <div className="empty">Loading...</div> : null}
-        {rows?.length === 0 ? <Empty title="No social accounts yet">Connect Instagram, Facebook, LinkedIn and more.</Empty> : null}
+        {rows?.length === 0 ? <Empty art="plane" title="No social accounts yet">Connect Instagram, Facebook, LinkedIn and more.</Empty> : null}
       </div>
       {admin ? (
         <section className="mt-5">

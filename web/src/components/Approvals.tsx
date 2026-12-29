@@ -384,7 +384,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
       {list.rows !== null && !rows.length && !picked && !finding ? (
         // Nothing in the list: one empty card across the page, not an empty list beside an empty review pane.
         <div className="card">
-          <Empty icon={tab === "open" ? "inbox" : "tick"} title={tab === "open" ? "All caught up" : "Nothing here yet"}>
+          <Empty art="stamp" title={tab === "open" ? "All caught up" : "Nothing here yet"}>
             {tab === "open" ? "When your team prepares a change, it shows up here." : "Approved and denied changes show up here."}
           </Empty>
         </div>

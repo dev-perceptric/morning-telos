@@ -4,6 +4,8 @@
 // app/public/app.css): buttons, inputs, cards, page heads, empty states, the drawer, the dropdown and the switch.
 
 import { useEffect, useRef, useState } from "react";
+import type { FigureName } from "@/lib/figures/figures";
+import { Figure } from "./Figure";
 import { Icon, Mark, type IconName } from "./icons";
 import { plainError } from "@/lib/plainError";
 
@@ -81,11 +83,13 @@ export function Section({ title, num, more, className = "", children }: { title:
   );
 }
 
-/** An empty screen: an optional icon, a short title and one line. */
-export function Empty({ title, icon, children }: { title: string; icon?: IconName; children?: React.ReactNode }) {
+/** An empty screen: an animated drawing or an icon if there is one, a short title and one line. */
+export function Empty({ title, icon, art, children }: { title: string; icon?: IconName; art?: FigureName; children?: React.ReactNode }) {
   return (
     <div className="empty">
-      {icon ? (
+      {art ? (
+        <Figure name={art} />
+      ) : icon ? (
         <span className="empty-ic">
           <Icon name={icon} />
         </span>

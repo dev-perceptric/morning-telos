@@ -79,7 +79,7 @@ function SpaceList({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
           </button>
         ))}
         {rows && !rows.length ? (
-          <Empty title="No Spaces yet" icon="building">
+          <Empty art="sprout" title="No Spaces yet">
             Make one for each client, so anyone who picks up the phone can see the whole story. Your meetings and leads with them show up on their own.
           </Empty>
         ) : null}

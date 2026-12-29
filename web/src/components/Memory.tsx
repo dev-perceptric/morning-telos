@@ -94,7 +94,7 @@ export function MemoryPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
             );
           })
         ) : (
-          <Empty title="Nothing saved yet">When you tell your team something they should keep, like your hours or how you like posts to sound, they save it here.</Empty>
+          <Empty art="keepsake" title="Nothing saved yet">When you tell your team something they should keep, like your hours or how you like posts to sound, they save it here.</Empty>
         )}
       </div>
     </>

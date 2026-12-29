@@ -153,11 +153,11 @@ export function IrisCampaigns({ sb, ws, editor, onAsk, onSettings }: { sb: Supab
         ))}
         {list && !shown.length ? (
           view === "draft" ? (
-            <Empty title="No drafts">Ask Cyrus to write a campaign, or write one yourself.</Empty>
+            <Empty art="plane" title="No drafts">Ask Cyrus to write a campaign, or write one yourself.</Empty>
           ) : view === "out" ? (
-            <Empty title="Nothing going out">Campaigns you approve go out from your inbox a few at a time.</Empty>
+            <Empty art="plane" title="Nothing going out">Campaigns you approve go out from your inbox a few at a time.</Empty>
           ) : (
-            <Empty title="Nothing sent yet">Sent campaigns show up here.</Empty>
+            <Empty art="plane" title="Nothing sent yet">Sent campaigns show up here.</Empty>
           )
         ) : null}
         {list === null && !error ? <div className="empty">Loading...</div> : null}

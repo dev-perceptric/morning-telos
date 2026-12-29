@@ -110,9 +110,9 @@ export function ChatsPage({
       {rows && !lists.recent.length && !lists.pinned.length ? (
         <div className="card list">
           {query ? (
-            <Empty title="No chats found">Try another word from the chat&apos;s name.</Empty>
+            <Empty art="lighthouse" title="No chats found">Try another word from the chat&apos;s name.</Empty>
           ) : (
-            <Empty title={view.who === "mine" ? "None of your chats yet" : "No chats yet"} icon="message">
+            <Empty title={view.who === "mine" ? "None of your chats yet" : "No chats yet"} art="bubbles">
               Ask your team for something, and the chat shows up here.
             </Empty>
           )}

@@ -124,9 +124,9 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
         ))}
         {rows && !list.length ? (
           view === "wait" ? (
-            <Empty title="All caught up">Irene writes replies from your Knowledge and waits for your OK before anything goes to a customer.</Empty>
+            <Empty art="mailbox" title="All caught up">Irene writes replies from your Knowledge and waits for your OK before anything goes to a customer.</Empty>
           ) : (
-            <Empty title="Nothing sent yet">Replies you approve show up here.</Empty>
+            <Empty art="plane" title="Nothing sent yet">Replies you approve show up here.</Empty>
           )
         ) : null}
         {rows === null && !error ? <div className="empty">Loading...</div> : null}

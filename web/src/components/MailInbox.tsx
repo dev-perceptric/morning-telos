@@ -113,7 +113,7 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
 
       {box === null ? (
         <div className="card">
-          <Empty title="Connect your inbox" icon="mail">
+          <Empty art="mailbox" title="Connect your inbox">
             {editor
               ? "We sort new email with labels and write reply drafts that sound like you. Every draft waits in your inbox, so nothing goes out until you send it. Your teammates can't see your email."
               : MAIL_MESSAGES.adminsOnly}
@@ -174,7 +174,7 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
               </button>
             ))}
             {threads && !list.length ? (
-              <Empty title={view === "reply" && box.synced_at ? "Nobody is waiting on you" : "Nothing here yet"} icon="mail">
+              <Empty title={view === "reply" && box.synced_at ? "Nobody is waiting on you" : "Nothing here yet"} art="mailbox">
                 {box.synced_at ? "New email is sorted about every five minutes." : "We're reading your last few days of email. It usually takes a few minutes."}
               </Empty>
             ) : null}
