@@ -1,9 +1,10 @@
 // The drawings and app logos on the website's use case pages (src/lib/figures/pages.ts, scripts/build_use_case.py).
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { APP_ACCESS, APPS } from "../src/lib/composio/catalog.ts";
+import { askFromLink, ASK_MAX } from "../src/lib/emailLinks.ts";
 import { figureSeconds, TURN, type FigureName, type Shape } from "../src/lib/figures/figures.ts";
 import { coins, drawAny, hourglass, isDrawing, PAGE_FIGURES, scene, SCENE, SPOT_COUNT } from "../src/lib/figures/pages.ts";
 import { AGENTS } from "../src/lib/team.ts";
@@ -62,14 +63,82 @@ test("the website's script is built from the drawings as they are now", () => {
   assert.equal(read("site/assets/figures.js"), before, "run: node scripts/build_figures.mjs");
 });
 
+/** A value from scripts/build_use_case.py. */
+const fromBuilder = (what: string): unknown =>
+  JSON.parse(execFileSync("python3", ["-c", `import sys, json; sys.path.insert(0, 'scripts'); import build_use_case as b; print(json.dumps(${what}))`], { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }));
+
 test("the use case pages only show apps people can connect, and give each teammate the right ones", () => {
-  const py = execFileSync("python3", ["-c", "import sys, json; sys.path.insert(0, 'scripts'); import build_use_case as b; print(json.dumps([b.LOGO, b.CAN_USE]))"], { cwd: ROOT, encoding: "utf8" });
-  const [logo, canUse] = JSON.parse(py) as [Record<string, string>, Record<string, string[]>];
+  const [logo, seen, canUse] = fromBuilder("[b.LOGO, b.SEEN, b.CAN_USE]") as [Record<string, string>, Record<string, string>, Record<string, string[]>];
   const social = ["Instagram", "LinkedIn", "TikTok"];
   assert.deepEqual(Object.keys(logo).filter((n) => !social.includes(n)).sort(), APPS.filter((a) => a.managed).map((a) => a.name).sort());
-  for (const slug of Object.values(logo)) assert.ok(existsSync(new URL(`site/img/apps/${slug}.svg`, ROOT)), slug);
+  for (const slug of [...Object.values(logo), ...Object.values(seen)]) assert.ok(existsSync(new URL(`site/img/apps/${slug}.svg`, ROOT)), slug);
   for (const [who, names] of Object.entries(canUse)) {
     const key = (Object.keys(AGENTS) as (keyof typeof AGENTS)[]).find((k) => AGENTS[k].god === who)!;
-    assert.deepEqual(names.map((n) => logo[n]).sort(), [...(APP_ACCESS[key]?.toolkits ?? [])].sort(), who);
+    const all = APPS.filter((a) => a.managed).map((a) => a.toolkit);
+    const may = APP_ACCESS[key]?.toolkits ?? [];
+    // Leo posts to his social channels through his own tools, so they aren't in APP_ACCESS.
+    const mine = names.filter((n) => !social.includes(n)).map((n) => logo[n]);
+    assert.deepEqual(mine.sort(), (may.includes("*") ? all : all.filter((t) => may.includes(t))).sort(), who);
+    assert.equal(names.some((n) => social.includes(n)), who === "Leo", who);
   }
+});
+
+const PAGES_DIR = new URL("site/use-cases/", ROOT);
+const slugs = readdirSync(PAGES_DIR, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
+const pageOf = (slug: string) => readFileSync(new URL(slug ? `${slug}/index.html` : "index.html", PAGES_DIR), "utf8");
+
+test("the use case pages on the site are the ones the builder makes now", () => {
+  const made = fromBuilder("b.built()") as Record<string, string>;
+  assert.deepEqual(Object.keys(made).filter(Boolean).sort(), [...slugs].sort());
+  for (const [slug, html] of Object.entries(made)) assert.ok(pageOf(slug) === html, `${slug}: run python3 scripts/build_use_case.py`);
+});
+
+test("every use case page has its own title, description and heading, and is in the sitemap", () => {
+  const map = read("site/sitemap.xml");
+  // A tag's text or content. Matches "<title>Hi</title>", nothing in "<title></title>".
+  // https://regex101.com/?regex=%3Ctitle%3E%28.%2B%3F%29%3C%5C%2Ftitle%3E&testString=%3Ctitle%3EHi%3C%2Ftitle%3E
+  for (const tag of [/<title>(.+?)<\/title>/, /<meta name="description" content="(.+?)">/, /<h1>(.+?)<\/h1>/]) {
+    const all = ["", ...slugs].map((s) => pageOf(s).match(tag)?.[1]);
+    assert.ok(all.every(Boolean), String(tag));
+    assert.equal(new Set(all).size, all.length, String(tag));
+  }
+  for (const s of slugs) assert.ok(map.includes(`<loc>https://morningtelos.com/use-cases/${s}/</loc>`), s);
+});
+
+test("every link between the use case pages opens a page, and every picture is there", () => {
+  for (const s of ["", ...slugs]) {
+    const html = pageOf(s);
+    // Matches href="/use-cases/sales/", nothing in href="https://x.com/use-cases/".
+    // https://regex101.com/?regex=href%3D%22%5C%2Fuse-cases%5C%2F%28%5B%5E%22%5D*%29%22&flags=g&testString=href%3D%22%2Fuse-cases%2Fsales%2F%22
+    for (const [, to] of html.matchAll(/href="\/use-cases\/([^"]*)"/g)) assert.ok(to === "" || slugs.includes(to.replace("/", "")), `${s} links to ${to}`);
+    // Matches src="/img/apps/gmail.svg", nothing in src="https://x.com/a.svg".
+    // https://regex101.com/?regex=%28%3F%3Asrc%7Chref%29%3D%22%28%5C%2Fimg%5C%2F%5B%5E%22%5D%2B%29%22&flags=g&testString=src%3D%22%2Fimg%2Fapps%2Fgmail.svg%22
+    for (const [, img] of html.matchAll(/(?:src|href)="(\/img\/[^"]+)"/g)) assert.ok(existsSync(new URL(`site${img}`, ROOT)), `${s}: ${img}`);
+  }
+});
+
+test("each job's link types its whole message into the app", () => {
+  const jobs = fromBuilder("[[p['slug'], b.plain_text(p['prompt']), b.try_link(p)] for p in b.PAGES]") as [string, string, string][];
+  assert.equal(jobs.length, 60);
+  for (const [slug, message, link] of jobs) {
+    assert.ok(message.length <= ASK_MAX, slug);
+    const url = new URL(link);
+    assert.equal(askFromLink(url.search), message, slug);
+    assert.equal(url.searchParams.get("from"), slug);
+  }
+});
+
+test("no two jobs share a long run of words, so each page is worth reading on its own", () => {
+  const RUN = 14;
+  const jobs = fromBuilder("[[p['slug'], [p['line'], p['lead'], p['answer'], p['world'], p['apps_note'], p['runs'].replace(b.REPEAT, ''), p['ok'], p['calc']['note'], p['prompt'], *[r['draft'] for r in p['rows']], *[s[2] for s in p['steps']], *[a for _, a in p['faqs'][:-1]]]] for p in b.PAGES]") as [string, string[]][];
+  const seen = new Map<string, string>();
+  for (const [slug, texts] of jobs)
+    for (const text of texts) {
+      const words = text.toLowerCase().split(/\s+/);
+      for (let i = 0; i + RUN <= words.length; i++) {
+        const run = words.slice(i, i + RUN).join(" ");
+        assert.ok(!seen.has(run) || seen.get(run) === slug, `${slug} and ${seen.get(run)}: ${run}`);
+        seen.set(run, slug);
+      }
+    }
 });

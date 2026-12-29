@@ -219,7 +219,7 @@ JOBS = [
     dict(
         name="Write ad copy that fits", who="Leo", freq="ask",
         line="Writes several versions of an ad with different angles, each inside the length limits.",
-        h1=("Ad copy with a point,", "in five versions."),
+        h1=("Ad copy with a point,", "in three versions."),
         lead="Staring at an empty headline box is no fun. Tell Leo what you sell and who it's for, and he'll write a few honest angles you can test against each other.",
         when="Thursday, 3:40 PM", asked="Write ads for our dog grooming van.",
         answer="Here are three angles. Each one speaks to a different worry.",

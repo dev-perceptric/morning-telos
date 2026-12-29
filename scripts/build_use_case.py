@@ -189,7 +189,7 @@ CSS = '''
   .uc-sum .fig .fig-accent, .uc-sum .fig .fig-accentLine { stroke: var(--clay); }
   .uc-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
   .uc-more > .uc-card { border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: var(--white); }
-  .uc-more h3 { font-weight: 600; font-size: 18px; margin-bottom: 6px; }
+  .uc-more h2, .uc-more h3 { font-weight: 600; font-size: 18px; margin-bottom: 6px; }
   .uc-more p { color: var(--ink-3); font-size: 15px; }
   .uc-card { display: flex; flex-direction: column; transition: border-color .2s, transform .2s; }
   .uc-card:hover, .uc-card:focus-visible { border-color: var(--clay); transform: translateY(-3px); }
@@ -209,6 +209,7 @@ CSS = '''
   .uc-jump a:hover, .uc-jump [aria-current] { border-color: var(--clay); background: var(--clay-bg); }
   .uc-dept { padding: 44px 0; }
   .uc-dept-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
+  .uc-dept-h h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 10px; }
   .uc-dept-h a { color: var(--orange-ink); font-weight: 500; }
   .uc-start { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
   .uc-start b { display: block; font-weight: 600; font-size: 18px; margin-bottom: 6px; }
@@ -229,10 +230,12 @@ JS = '''
     all(".uc-rows button").forEach((b, i) => b.setAttribute("aria-pressed", String(i === at)));
     $("#uc-to").textContent = d.label + d.rows[at].to;
     $("#uc-text").textContent = d.rows[at].draft;
+    if (d.rows[at].from) $("#uc-logo img").src = "/img/apps/" + d.rows[at].from + ".svg";
     if (!$("#uc-ask")) return;
-    $("#uc-ask").hidden = Boolean(state[at]);
-    $("#uc-done").hidden = !state[at];
-    $("#uc-done").textContent = state[at];
+    const said = state[at] || (d.rows[at].quiet ? "Just for you. Nothing to approve." : "");
+    $("#uc-ask").hidden = Boolean(said);
+    $("#uc-done").hidden = !said;
+    $("#uc-done").textContent = said;
   };
   all(".uc-rows button").forEach((b, i) => b.addEventListener("click", () => { at = i; draw(); }));
   if ($("#uc-ask")) {
@@ -316,10 +319,10 @@ def mini(names):
     return f'<div class="uc-mini">{"".join(logo(n, 26) for n in names)}</div>' if names else ""
 
 
-def card(p, tag="h3"):
+def card(p, tag="h3", art=None):
     """A job as a card that opens its page."""
     words = " ".join([p["name"], p["line"], p["who"], *p["apps"], *p["or"]]).lower()
-    return f'<a class="uc-card" href="/use-cases/{p["slug"]}/" data-words="{esc(words)}">{figure(p["steps"][0][0])}<{tag}>{esc(p["name"])}</{tag}><p>{esc(p["line"])}</p><div class="uc-foot"><span>{face(p["who"], 26)}{p["who"]}</span>{mini(p["apps"] + p["sees"][:3])}</div></a>'
+    return f'<a class="uc-card" href="/use-cases/{p["slug"]}/" data-words="{esc(words)}">{figure(art or p["art"])}<{tag}>{esc(p["name"])}</{tag}><p>{esc(p["line"])}</p><div class="uc-foot"><span>{face(p["who"], 26)}{p["who"]}</span>{mini(p["apps"] + p["sees"][:3])}</div></a>'
 
 
 def page(p):
@@ -340,7 +343,11 @@ def page(p):
     names = list(LOGO)
     belt = lambda some, cls: f'<div class="uc-belt {cls}">{"".join(f"<span{hide}>{logo(n, 34)}{esc(n)}</span>" for hide in ("", ' aria-hidden="true"') for n in some)}</div>'
     sliders = "".join(f'<label><span>{esc(n)} <output></output></span><input type="range" min="{lo}" max="{hi}" step="{st}" value="{v}" data-unit="{u}"></label>' for n, lo, hi, st, v, u in p["calc"]["sliders"])
-    more = "".join(card(BY_SLUG[m]) for m in p["more"])
+    more, drawn = "", set()
+    for m in (BY_SLUG[m] for m in p["more"]):
+        art = next(f for f in [m["art"], *(st[0] for st in m["steps"])] if f not in drawn)
+        drawn.add(art)
+        more += card(m, art=art)
     works = f'Works with <div class="uc-apps">{chips(p["apps"])}</div>' if p["apps"] else f'Checks <div class="uc-apps">{chips(p["sees"])}</div>' if p["sees"] else "Nothing to connect first"
     acts = '''<span id="uc-ask"><button type="button" class="yes" id="uc-yes">Approve</button> <button type="button" id="uc-no">Skip</button></span><span class="ok" id="uc-done" hidden></span>''' if p["sent"] else esc(p["foot"])
     chip_row = "".join(f'<span class="on">{logo(n, 24)}{esc(n)}</span>' for n in p["apps"] + p["sees"]) + "".join(f"<span>{logo(n, 24)}{esc(n)}</span>" for n in others)
@@ -365,7 +372,7 @@ def page(p):
             <div class="uc-me">{esc(p["asked"])}</div>
             <div class="uc-say">{img}<div><b class="who">{who}</b>{esc(p["answer"])}
               <ul class="uc-rows{"" if p["rows"][0]["app"] else " bare"}">{rows}</ul>
-              <div class="uc-draft"><small class="uc-from">{logo(p["sends"], 18) if p["sends"] else ""}<span id="uc-to"></span></small><p id="uc-text"></p>
+              <div class="uc-draft"><small class="uc-from">{f'<i id="uc-logo">{logo(p["sends"], 18)}</i>' if p["sends"] else ""}<span id="uc-to"></span></small><p id="uc-text"></p>
                 <div class="uc-acts" aria-live="polite">{acts}</div>
               </div></div></div>
           </div>
@@ -501,6 +508,10 @@ def fill(p):
     p.setdefault("world_head", (f"{p['who']} works in", "the apps you have."))
     first = (p["apps"] + p["sees"] + [None])[0]
     p["rows"] = [dict(zip(("name", "value", "why", "to", "draft", "app"), (*r, first)[:6] if len(r) == 5 else r)) for r in p["rows"]]
+    for r in p["rows"]:
+        # A job that writes to more than one app shows each row's own. A private note has nothing to approve.
+        r["from"] = LOGO[r["app"]] if p.get("mixed") else None
+        r["quiet"] = r["to"] == "Only you see this"
     p["runs"] = (REPEAT if p["freq"] != "ask" else "Whenever you ask in chat.") + " " + p["runs"]
     c = p["calc"]
     p["calc"] = {**dict(zip(("head", "sliders", "times", "shows", "full", "unit", "label", "note"), c)), "lead": "Move the sliders to match your business. It's a rough guess to help you decide if this is worth your time."}
@@ -530,11 +541,21 @@ SITE = "https://morningtelos.com"
 BY_SLUG = {re.sub(r"[^a-z0-9]+", "-", p["name"].lower()).strip("-"): p for p in PAGES}
 for job in PAGES:
     fill(job)
+    # Each card shows one of the job's four drawings, the one its department has used least.
+    used = [p["art"] for p in PAGES if p["dept"] == job["dept"] and "art" in p]
+    job["art"] = min((st[0] for st in job["steps"]), key=used.count)
 assert len(BY_SLUG) == len(PAGES) and not set(BY_SLUG) & set(DEPTS), "two pages share an address"
+
+
+
+def built():
+    """Every page's HTML by its folder in site/use-cases. "" is the library."""
+    return {"": library(), **{k: dept_page(k) for k in DEPTS}, **{p["slug"]: page(p) for p in PAGES}}
+
 
 if __name__ == "__main__":
     import build_agent
-    out = {"": library(), **{k: dept_page(k) for k in DEPTS}, **{p["slug"]: page(p) for p in PAGES}}
+    out = built()
     for slug, text in out.items():
         f = B.ROOT / "use-cases" / slug / "index.html"
         f.parent.mkdir(parents=True, exist_ok=True)

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chase Overdue Invoices Automatically | Morning Telos</title>
-<meta name="description" content="Midas finds late invoices in QuickBooks, drafts a polite reminder for each one, and waits for your OK. Try the sample, then use it free for 14 days.">
+<meta name="description" content="Finds late invoices in QuickBooks and drafts a polite reminder for each one. Try the sample, then use it free for 14 days.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20'%3E%3Cg fill='%23D97757'%3E%3Crect x='8' y='0' width='12' height='4'/%3E%3Crect x='4' y='4' width='20' height='4'/%3E%3Crect x='0' y='8' width='28' height='4'/%3E%3Crect x='0' y='16' width='28' height='4'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="canonical" href="https://morningtelos.com/use-cases/chase-overdue-invoices/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will this upset my customers?", "acceptedAnswer": {"@type": "Answer", "text": "It shouldn't. The first reminder assumes they forgot, which is usually true, and you read every note before it goes. If a customer is having a hard time, skip them or call them yourself."}}, {"@type": "Question", "name": "When should I send the first reminder?", "acceptedAnswer": {"@type": "Answer", "text": "Around three days after the due date works well for most businesses. It leaves time for a bank transfer to arrive, and the job is still fresh in their mind."}}, {"@type": "Question", "name": "Can Midas take the payment?", "acceptedAnswer": {"@type": "Answer", "text": "No. He writes the reminder, and your customer pays the way they do now, such as the link on your QuickBooks invoice."}}, {"@type": "Question", "name": "Does it work with Xero or FreshBooks?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. Today it reads invoices from QuickBooks."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Use cases"}, {"@type": "ListItem", "position": 2, "name": "Finance"}, {"@type": "ListItem", "position": 3, "name": "Chase overdue invoices"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://morningtelos.com/"}, {"@type": "ListItem", "position": 2, "name": "Use cases", "item": "https://morningtelos.com/use-cases/"}, {"@type": "ListItem", "position": 3, "name": "Finance", "item": "https://morningtelos.com/use-cases/finance/"}, {"@type": "ListItem", "position": 4, "name": "Chase overdue invoices", "item": "https://morningtelos.com/use-cases/chase-overdue-invoices/"}]}</script>
 <style>
   .uc-hero { padding: 48px 0 40px; }
   .uc-hero .wrap { display: grid; grid-template-columns: 1fr 1.02fr; gap: 56px; align-items: center; }
@@ -72,7 +72,7 @@
   .fig .fig-wideAccent { stroke: var(--clay); stroke-width: 4.8; }
   .fig .fig-fill { stroke: none; }
   .uc-tint { --surface: var(--ivory-2); }
-  .uc-fact, .uc-more > div { --surface: var(--white); }
+  .uc-fact, .uc-more > .uc-card { --surface: var(--white); }
   .app-logo { border-radius: 22%; object-fit: contain; flex: none; }
   .uc-apps { display: flex; flex-wrap: wrap; gap: 8px; }
   .uc-apps span { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 14px 6px 8px; font-size: 14px; font-weight: 500; background: var(--white); }
@@ -121,9 +121,34 @@
   .uc-sum .fig .fig-inner { stroke: rgba(255,255,255,.35); }
   .uc-sum .fig .fig-accent, .uc-sum .fig .fig-accentLine { stroke: var(--clay); }
   .uc-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
-  .uc-more > div { border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: var(--white); }
-  .uc-more h3 { font-weight: 600; font-size: 18px; margin-bottom: 6px; }
+  .uc-more > .uc-card { border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: var(--white); }
+  .uc-more h2, .uc-more h3 { font-weight: 600; font-size: 18px; margin-bottom: 6px; }
   .uc-more p { color: var(--ink-3); font-size: 15px; }
+  .uc-card { display: flex; flex-direction: column; transition: border-color .2s, transform .2s; }
+  .uc-card:hover, .uc-card:focus-visible { border-color: var(--clay); transform: translateY(-3px); }
+  .uc-card .uc-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 14px; min-height: 40px; font-size: 14px; color: var(--ink-3); }
+  .uc-card .uc-mini { margin: 0 !important; }
+  .uc-card .uc-foot > span { display: inline-flex; align-items: center; gap: 8px; }
+  .uc-card .uc-foot > span img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; background: var(--ivory-3); }
+  .uc-rows.bare button { grid-template-columns: 1fr auto; }
+  .uc-lib { padding: 56px 0 8px; }
+  .uc-lib .wrap { display: grid; grid-template-columns: 1.3fr .7fr; gap: 40px; align-items: center; }
+  .uc-lib h1 { font-weight: 500; font-size: clamp(38px, 5vw, 66px); line-height: 1.06; letter-spacing: -.025em; margin: 18px 0 20px; }
+  .uc-lib .fig { max-width: 340px; margin: 0 auto; }
+  .uc-find { width: 100%; max-width: 460px; margin-top: 24px; padding: 14px 18px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--white); font: inherit; }
+  .uc-find:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .uc-jump a { border: 1px solid var(--line-2); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 500; background: var(--white); }
+  .uc-jump a:hover, .uc-jump [aria-current] { border-color: var(--clay); background: var(--clay-bg); }
+  .uc-dept { padding: 44px 0; }
+  .uc-dept-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
+  .uc-dept-h h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 10px; }
+  .uc-dept-h a { color: var(--orange-ink); font-weight: 500; }
+  .uc-start { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
+  .uc-start b { display: block; font-weight: 600; font-size: 18px; margin-bottom: 6px; }
+  .uc-start p { color: var(--ink-3); font-size: 16px; }
+  .uc-start .fig { max-width: 170px; margin-bottom: 8px; }
+  @media (max-width: 1000px) { .uc-lib .wrap, .uc-start { grid-template-columns: minmax(0, 1fr); } .uc-lib .fig { display: none; } } @media (min-width: 640px) and (max-width: 1000px) { .uc-more { grid-template-columns: 1fr 1fr !important; } }
   @media (max-width: 1000px) { .uc-hero .wrap, .uc-try, .uc-calc { grid-template-columns: minmax(0, 1fr); gap: 32px; } .uc-steps { grid-template-columns: 1fr 1fr; } .uc-facts, .uc-more { grid-template-columns: 1fr; } }
   @media (max-width: 560px) { .uc-steps li { display: grid; grid-template-columns: 112px 1fr; column-gap: 16px; align-content: start; } .uc-steps .fig { grid-row: 1 / span 4; } .uc-steps .uc-mini { margin-top: 10px; } .uc-try .fig { display: none; } .uc-sum { grid-template-columns: 1fr; padding: 26px; } .uc-scene { width: 106%; margin-left: -3%; } .uc-world { padding: 56px 0 48px; } .uc-belt span { font-size: 16px; padding: 12px 18px 12px 14px; } .uc-steps { grid-template-columns: 1fr; } .uc-sec { padding: 52px 0; } .uc-chat { padding: 16px 14px; } .uc-prompt { font-size: 17px; padding: 18px; } }
 </style>
@@ -154,22 +179,22 @@
   <section class="uc-hero">
     <div class="wrap">
       <div>
-        <div class="crumb"><a href="/">Home</a> / Use cases / Finance</div>
+        <div class="crumb"><a href="/">Home</a> / <a href="/use-cases/">Use cases</a> / <a href="/use-cases/finance/">Finance</a> / Chase overdue invoices</div>
         <h1>Get paid on time <span class="clay">without the awkward emails.</span></h1>
-        <p class="lead">Asking for money is nobody&#x27;s favorite job. Midas watches QuickBooks for late invoices and drafts a polite reminder that fits how late each one is.</p>
-        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Every%20Monday%20at%209%20AM%2C%20check%20QuickBooks%20for%20invoices%20more%20than%203%20days%20late.%20Draft%20a%20polite%20reminder%20for%20each%20one%20from%20my%20Gmail%2C%20a%20little%20firmer%20the%20later%20it%20is.%20Offer%20a%20payment%20plan%20after%2030%20days.%20Show%20me%20every%20draft%20first%2C%20and%20don%27t%20send%20anything%20until%20I%20say%20yes.#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
+        <p class="lead">Asking for money is nobody&#x27;s favorite job. Midas checks QuickBooks for late invoices and drafts a polite reminder that fits how late each one is.</p>
+        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Check%20QuickBooks%20for%20invoices%20more%20than%203%20days%20late.%20Draft%20a%20polite%20reminder%20for%20each%20one%20from%20my%20Gmail%2C%20a%20little%20firmer%20the%20later%20it%20is.%20Offer%20a%20payment%20plan%20after%2030%20days.%20Show%20me%20every%20draft%20first%2C%20and%20don%27t%20send%20anything%20until%20I%20say%20yes.&amp;from=chase-overdue-invoices#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
         <p class="uc-small">Free for 14 days. No card needed.</p>
         <div class="uc-with">Works with <div class="uc-apps"><span><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy">QuickBooks</span><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span></div></div>
-        <div class="uc-by"><img src="/img/team/midas-face.webp" alt="" width="34" height="34"><span><b>Midas</b>, your AI sales rep, does this one</span></div>
+        <div class="uc-by"><img src="/img/team/midas-face.webp" alt="" width="34" height="34" loading="lazy"><span><b>Midas</b>, your AI sales rep, does this one</span></div>
       </div>
       <div>
         <div class="uc-demo" role="group" aria-label="A sample result you can try">
           <div class="uc-bar"><span><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="18" height="18" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="18" height="18" loading="lazy">Monday, 9:00 AM</span><span>Sample</span></div>
           <div class="uc-chat">
-            <div class="uc-me">Who owes us money?</div>
-            <div class="uc-say"><img src="/img/team/midas-face.webp" alt="" width="34" height="34"><div><b class="who">Midas</b>Three invoices are late, $4,720 in total. I matched the tone to how late each one is.
+            <div class="uc-me">Which invoices are late?</div>
+            <div class="uc-say"><img src="/img/team/midas-face.webp" alt="" width="34" height="34" loading="lazy"><div><b class="who">Midas</b>Three invoices are late, $4,720 in total. I matched the tone to how late each one is.
               <ul class="uc-rows"><li><button type="button" aria-pressed="true"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"><span>Bloom Bakery, invoice 1042</span><em>$620</em><small>3 days late, usually pays on time</small></button></li><li><button type="button" aria-pressed="false"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"><span>Harbor Gym, invoice 1031</span><em>$1,800</em><small>16 days late, second reminder</small></button></li><li><button type="button" aria-pressed="false"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"><span>Lane &amp; Co, invoice 1017</span><em>$2,300</em><small>41 days late, no reply twice</small></button></li></ul>
-              <div class="uc-draft"><small class="uc-from"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="18" height="18" loading="lazy"><span id="uc-to"></span></small><p id="uc-text"></p>
+              <div class="uc-draft"><small class="uc-from"><i id="uc-logo"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="18" height="18" loading="lazy"></i><span id="uc-to"></span></small><p id="uc-text"></p>
                 <div class="uc-acts" aria-live="polite"><span id="uc-ask"><button type="button" class="yes" id="uc-yes">Approve</button> <button type="button" id="uc-no">Skip</button></span><span class="ok" id="uc-done" hidden></span></div>
               </div></div></div>
           </div>
@@ -181,15 +206,15 @@
 
   <section class="uc-sec uc-tint" id="try">
     <div class="wrap uc-try">
-      <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. Then one click takes you to Midas with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
-      <div class="uc-prompt"><div class="uc-words"><span>Every </span><input value="Monday" aria-label="Monday, change this" size="7"><span> at </span><input value="9 AM" aria-label="9 AM, change this" size="5"><span>, check </span><span class="uc-pick"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="quickbooks">QuickBooks</option></select></span><span> for invoices more than </span><input value="3 days" aria-label="3 days, change this" size="7"><span> late. Draft a polite reminder for each one from my </span><span class="uc-pick"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="gmail">Gmail</option><option data-logo="outlook">Outlook</option></select></span><span>, a little firmer the later it is. Offer a payment plan after </span><input value="30 days" aria-label="30 days, change this" size="8"><span>. Show me every draft first, and don&#x27;t send anything until I say yes.</span></div>
-        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Every%20Monday%20at%209%20AM%2C%20check%20QuickBooks%20for%20invoices%20more%20than%203%20days%20late.%20Draft%20a%20polite%20reminder%20for%20each%20one%20from%20my%20Gmail%2C%20a%20little%20firmer%20the%20later%20it%20is.%20Offer%20a%20payment%20plan%20after%2030%20days.%20Show%20me%20every%20draft%20first%2C%20and%20don%27t%20send%20anything%20until%20I%20say%20yes.#signup">Ask Midas this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
+      <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Midas with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Check </span><span class="uc-pick"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="quickbooks">QuickBooks</option></select></span><span> for invoices more than </span><input value="3 days" aria-label="3 days, change this" size="7"><span> late. Draft a polite reminder for each one from my </span><span class="uc-pick"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="gmail">Gmail</option><option data-logo="outlook">Outlook</option></select></span><span>, a little firmer the later it is. Offer a payment plan after </span><input value="30 days" aria-label="30 days, change this" size="8"><span>. Show me every draft first, and don&#x27;t send anything until I say yes.</span></div>
+        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Check%20QuickBooks%20for%20invoices%20more%20than%203%20days%20late.%20Draft%20a%20polite%20reminder%20for%20each%20one%20from%20my%20Gmail%2C%20a%20little%20firmer%20the%20later%20it%20is.%20Offer%20a%20payment%20plan%20after%2030%20days.%20Show%20me%20every%20draft%20first%2C%20and%20don%27t%20send%20anything%20until%20I%20say%20yes.&amp;from=chase-overdue-invoices#signup">Ask Midas this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
 
   <section class="uc-world"><div class="wrap">
     <h2 class="big">Midas works in <span class="clay">the apps you have.</span></h2>
-    <p class="lead">For this job he reads your invoices in QuickBooks and writes from your Gmail. He can use the others too, once you connect them.</p>
+    <p class="lead">QuickBooks tells him who&#x27;s late. Your own inbox is where the reminder comes from, so customers see a name they know.</p>
     <svg class="uc-scene fig-ink" data-scene="2" viewBox="0 0 760 450" role="img" aria-label="Midas with QuickBooks, Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Google Sheets">
       <g class="s-back"></g><g class="s-far"><g class="logo"><title>QuickBooks</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/quickbooks.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Gmail</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/gmail.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Outlook</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/outlook.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Google Calendar</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/googlecalendar.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Calendly</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/calendly.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>HubSpot</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/hubspot.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Pipedrive</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/pipedrive.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Salesforce</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/salesforce.svg" x="-50" y="-50" width="100" height="100"/></g></g><g class="logo"><title>Google Sheets</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/googlesheets.svg" x="-50" y="-50" width="100" height="100"/></g></g></g><g class="s-rim"></g><image class="s-statue" href="/img/team/midas.webp" width="247" height="262"/><g class="s-socket"></g><g class="s-near"></g><g class="s-parcel"></g></svg>
     <div class="uc-apps"><span class="on"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="24" height="24" loading="lazy">QuickBooks</span><span class="on"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="24" height="24" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="24" height="24" loading="lazy">Outlook</span><span><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="24" height="24" loading="lazy">Google Calendar</span><span><img class="app-logo" src="/img/apps/calendly.svg" alt="" width="24" height="24" loading="lazy">Calendly</span><span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="24" height="24" loading="lazy">HubSpot</span><span><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="24" height="24" loading="lazy">Pipedrive</span><span><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="24" height="24" loading="lazy">Salesforce</span><span><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="24" height="24" loading="lazy">Google Sheets</span></div>
@@ -200,20 +225,20 @@
     <ol class="uc-steps"><li><svg class="fig " data-fig="calendar" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Checks QuickBooks</b><p>Midas lists every unpaid invoice past its due date and how late it is.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Looks for a reason</b><p>He checks your recent emails, in case the customer already asked a question.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="faders" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Matches the tone</b><p>A few days late gets a light reminder. A month late gets a clear date and a way to split it.</p></li><li><svg class="fig " data-fig="stamp" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Waits for you</b><p>Approve, change or skip each one, so a good customer never gets the wrong note.</p></li></ol>
     <div class="uc-facts">
       <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy">QuickBooks</span><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="20" height="20" loading="lazy">Outlook</span></div><p>You need QuickBooks and one email app. You sign in once, and there&#x27;s nothing to install.</p></div>
-      <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>Once a week on the day you pick. You can also ask any time in chat.</p></div>
+      <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>It runs once when you send the message. To repeat it, save the same words on the Routines page and pick the days and time. Once a week suits most businesses, on a day when you have time to read the drafts.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="gate" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What needs your OK</h3><p>Every reminder. Midas can&#x27;t email a customer until you approve it, unless you turn on autopilot for him.</p></div>
     </div>
   </div></section>
 
   <section class="uc-sec"><div class="wrap">
     <h2 class="big">How much time you could get back</h2>
-    <p class="lead">Move the sliders to match a normal month. It&#x27;s a rough guess to help you decide if this is worth your time.</p>
+    <p class="lead">Move the sliders to match your business. It&#x27;s a rough guess to help you decide if this is worth your time.</p>
     <div class="uc-calc"><div><label><span>Late invoices each month <output></output></span><input type="range" min="1" max="60" step="1" value="12" data-unit=""></label><label><span>Reminders for each one <output></output></span><input type="range" min="1" max="5" step="1" value="2" data-unit=""></label><label><span>Minutes to check and write one <output></output></span><input type="range" min="2" max="30" step="1" value="10" data-unit=" min"></label></div><div class="uc-sum" aria-live="polite"><div>Time spent chasing each year<b id="uc-total"></b><p>You&#x27;ll still spend a moment reading each draft, so you won&#x27;t get every minute back.</p></div><svg class="fig" data-level="hourglass" data-value="0" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div></div>
   </div></section>
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">What to try next</h2>
-    <div class="uc-more"><div><svg class="fig " data-fig="steps" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Weekly cash summary</h3><p>Shows money in, money out and what&#x27;s still owed.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"></div></div><div><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Remind before an invoice is due</h3><p>Sends a friendly note three days ahead.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div><div><svg class="fig " data-fig="search" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Follow up on quiet quotes</h3><p>Finds quotes with no answer and drafts a friendly nudge for each one.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></div>
+    <div class="uc-more"><a class="uc-card" href="/use-cases/list-who-owes-you-money/" data-words="list who owes you money lists every unpaid invoice by customer and age, so you know who to talk to first. midas quickbooks"><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>List who owes you money</h3><p>Lists every unpaid invoice by customer and age, so you know who to talk to first.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/remind-before-an-invoice-is-due/" data-words="remind before an invoice is due writes a friendly heads-up a few days before each invoice is due, for you to approve. midas quickbooks gmail outlook"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Remind before an invoice is due</h3><p>Writes a friendly heads-up a few days before each invoice is due, for you to approve.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/follow-up-on-quiet-quotes/" data-words="follow up on quiet quotes finds the quotes nobody answered and drafts a friendly follow-up for each one. midas pipedrive gmail hubspot salesforce outlook"><svg class="fig " data-fig="search" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Follow up on quiet quotes</h3><p>Finds the quotes nobody answered and drafts a friendly follow-up for each one.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
   </div></section>
 
   <section class="uc-all">
@@ -259,7 +284,7 @@
       
       <div class="col"><h5>Solutions</h5><a href="/solutions/clinics/">Dental &amp; medical clinics</a><a href="/solutions/home-services/">Home services</a><a href="/solutions/real-estate/">Real estate</a><a href="/solutions/law-firms/">Law firms</a><a href="/solutions/ecommerce/">E-commerce</a><a href="/solutions/accounting/">Accounting firms</a><a href="/solutions/fitness/">Fitness studios</a><a href="/solutions/logistics/">Logistics</a><a href="/solutions/agencies/">Marketing agencies</a><a href="/solutions/saas/">SaaS</a><a href="/solutions/insurance/">Insurance agencies</a><a href="/solutions/recruiting/">Recruiting</a></div>
       <div class="col"><h5>Company</h5><a href="/#telos">Our telos</a><a href="/#how">How it works</a><a href="https://chat.morningtelos.com/#signup">Start free trial</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></div>
-      <div class="col"><h5>Resources</h5><a href="/blog/">Blog</a><a href="/#faq">FAQ</a><a href="/#demo">Demo</a><a href="mailto:meet@morningtelos.com">Contact</a></div>
+      <div class="col"><h5>Resources</h5><a href="/use-cases/">Use cases</a><a href="/blog/">Blog</a><a href="/#faq">FAQ</a><a href="/#demo">Demo</a><a href="mailto:meet@morningtelos.com">Contact</a></div>
       <div class="col"><h5>Connect</h5><a href="/#">LinkedIn</a><a href="/#">X / Twitter</a><a href="/#">YouTube</a><a href="mailto:meet@morningtelos.com">Email</a></div>
     </div>
     <div class="giant" id="giant" aria-hidden="true">Morning Telos</div>
@@ -268,7 +293,7 @@
 </footer>
 
 <script src="/assets/site.js" defer></script>
-<script type="application/json" id="uc-data">{"rows": [{"name": "Bloom Bakery, invoice 1042", "value": "$620", "why": "3 days late, usually pays on time", "to": "Bloom Bakery", "draft": "Hi Ana,\n\nA quick note that invoice 1042 for $620 was due on Friday. It may have slipped past in a busy week.\n\nYou can pay with the link on the invoice. Thank you!"}, {"name": "Harbor Gym, invoice 1031", "value": "$1,800", "why": "16 days late, second reminder", "to": "Harbor Gym", "draft": "Hi Chris,\n\nInvoice 1031 for $1,800 is now 16 days past due. Could you tell me which day we can expect it?\n\nIf something looks wrong on the invoice, let me know and I'll fix it today."}, {"name": "Lane & Co, invoice 1017", "value": "$2,300", "why": "41 days late, no reply twice", "to": "Lane & Co", "draft": "Hi Jordan,\n\nInvoice 1017 for $2,300 is 41 days late, and I haven't heard back from you yet.\n\nIf paying it all at once is hard, we can split it into two payments. Please reply by Friday so we can agree on a plan."}], "sent": "In the real app, the reminder goes out from your own inbox.", "app": "https://chat.morningtelos.com/", "max": 500, "times": 0.2, "unit": " hours", "full": 400}</script>
+<script type="application/json" id="uc-data">{"slug": "chase-overdue-invoices", "label": "Draft to ", "rows": [{"name": "Bloom Bakery, invoice 1042", "value": "$620", "why": "3 days late, usually pays on time", "to": "Bloom Bakery", "draft": "Hi Ana,\n\nA quick note that invoice 1042 for $620 was due on Friday. It may have slipped past in a busy week.\n\nYou can pay with the link on the invoice. Thank you!", "app": "QuickBooks", "from": null, "quiet": false}, {"name": "Harbor Gym, invoice 1031", "value": "$1,800", "why": "16 days late, second reminder", "to": "Harbor Gym", "draft": "Hi Chris,\n\nInvoice 1031 for $1,800 is now 16 days past due. Could you tell me which day we can expect it?\n\nIf something looks wrong on the invoice, let me know and I'll fix it today.", "app": "QuickBooks", "from": null, "quiet": false}, {"name": "Lane & Co, invoice 1017", "value": "$2,300", "why": "41 days late, no reply twice", "to": "Lane & Co", "draft": "Hi Jordan,\n\nInvoice 1017 for $2,300 is 41 days late, and I haven't heard back from you yet.\n\nIf paying it all at once is hard, we can split it into two payments. Please reply by Friday so we can agree on a plan.", "app": "QuickBooks", "from": null, "quiet": false}], "sent": "In the real app, the reminder goes out from your own inbox.", "skip": "Skipped. Nothing was sent.", "app": "https://chat.morningtelos.com/", "max": 500, "times": 0.2, "unit": " hours", "full": 400}</script>
 <script>
 (() => {
   const d = JSON.parse(document.getElementById("uc-data").textContent);
@@ -277,22 +302,27 @@
   let at = 0;
   const draw = () => {
     all(".uc-rows button").forEach((b, i) => b.setAttribute("aria-pressed", String(i === at)));
-    $("#uc-to").textContent = "Draft to " + d.rows[at].to;
+    $("#uc-to").textContent = d.label + d.rows[at].to;
     $("#uc-text").textContent = d.rows[at].draft;
-    $("#uc-ask").hidden = Boolean(state[at]);
-    $("#uc-done").hidden = !state[at];
-    $("#uc-done").textContent = state[at];
+    if (d.rows[at].from) $("#uc-logo img").src = "/img/apps/" + d.rows[at].from + ".svg";
+    if (!$("#uc-ask")) return;
+    const said = state[at] || (d.rows[at].quiet ? "Just for you. Nothing to approve." : "");
+    $("#uc-ask").hidden = Boolean(said);
+    $("#uc-done").hidden = !said;
+    $("#uc-done").textContent = said;
   };
   all(".uc-rows button").forEach((b, i) => b.addEventListener("click", () => { at = i; draw(); }));
-  $("#uc-yes").addEventListener("click", () => { state[at] = "Approved. " + d.sent; draw(); });
-  $("#uc-no").addEventListener("click", () => { state[at] = "Skipped. Nothing was sent."; draw(); });
+  if ($("#uc-ask")) {
+    $("#uc-yes").addEventListener("click", () => { state[at] = "Approved. " + d.sent; draw(); });
+    $("#uc-no").addEventListener("click", () => { state[at] = d.skip; draw(); });
+  }
   draw();
 
   const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
   const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
-    all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "#signup"; });
+    all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
   picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));

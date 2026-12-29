@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Follow Up on Quiet Quotes Automatically | Morning Telos</title>
-<meta name="description" content="Midas finds the quotes nobody answered, drafts a friendly follow-up for each one, and waits for your OK. Try the sample, then use it free for 14 days.">
+<meta name="description" content="Finds the quotes nobody answered and drafts a friendly follow-up for each one. Try the sample, then use it free for 14 days.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20'%3E%3Cg fill='%23D97757'%3E%3Crect x='8' y='0' width='12' height='4'/%3E%3Crect x='4' y='4' width='20' height='4'/%3E%3Crect x='0' y='8' width='28' height='4'/%3E%3Crect x='0' y='16' width='28' height='4'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="canonical" href="https://morningtelos.com/use-cases/follow-up-on-quiet-quotes/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will Midas email my customers without asking me?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each follow-up waits in your approvals until you say yes. If you come to trust him with it, you can turn on autopilot, and you can turn it off again at any time."}}, {"@type": "Question", "name": "How long should I wait before following up on a quote?", "acceptedAnswer": {"@type": "Answer", "text": "Three working days is a good place to start for most small jobs. People often need longer for big ones, so you might pick a week if your quotes are over $10,000."}}, {"@type": "Question", "name": "What if someone already replied?", "acceptedAnswer": {"@type": "Answer", "text": "Midas checks your inbox before he drafts, and he leaves out people who answered. It still helps to glance at the list, because he can't see a phone call you didn't write down."}}, {"@type": "Question", "name": "Do I need a CRM?", "acceptedAnswer": {"@type": "Answer", "text": "It helps, but you can start without one. Tell Midas to look for quotes in your sent email instead, and he'll work from there."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Use cases"}, {"@type": "ListItem", "position": 2, "name": "Sales"}, {"@type": "ListItem", "position": 3, "name": "Follow up on quiet quotes"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://morningtelos.com/"}, {"@type": "ListItem", "position": 2, "name": "Use cases", "item": "https://morningtelos.com/use-cases/"}, {"@type": "ListItem", "position": 3, "name": "Sales", "item": "https://morningtelos.com/use-cases/sales/"}, {"@type": "ListItem", "position": 4, "name": "Follow up on quiet quotes", "item": "https://morningtelos.com/use-cases/follow-up-on-quiet-quotes/"}]}</script>
 <style>
   .uc-hero { padding: 48px 0 40px; }
   .uc-hero .wrap { display: grid; grid-template-columns: 1fr 1.02fr; gap: 56px; align-items: center; }
@@ -72,7 +72,7 @@
   .fig .fig-wideAccent { stroke: var(--clay); stroke-width: 4.8; }
   .fig .fig-fill { stroke: none; }
   .uc-tint { --surface: var(--ivory-2); }
-  .uc-fact, .uc-more > div { --surface: var(--white); }
+  .uc-fact, .uc-more > .uc-card { --surface: var(--white); }
   .app-logo { border-radius: 22%; object-fit: contain; flex: none; }
   .uc-apps { display: flex; flex-wrap: wrap; gap: 8px; }
   .uc-apps span { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 14px 6px 8px; font-size: 14px; font-weight: 500; background: var(--white); }
@@ -121,9 +121,34 @@
   .uc-sum .fig .fig-inner { stroke: rgba(255,255,255,.35); }
   .uc-sum .fig .fig-accent, .uc-sum .fig .fig-accentLine { stroke: var(--clay); }
   .uc-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
-  .uc-more > div { border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: var(--white); }
-  .uc-more h3 { font-weight: 600; font-size: 18px; margin-bottom: 6px; }
+  .uc-more > .uc-card { border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: var(--white); }
+  .uc-more h2, .uc-more h3 { font-weight: 600; font-size: 18px; margin-bottom: 6px; }
   .uc-more p { color: var(--ink-3); font-size: 15px; }
+  .uc-card { display: flex; flex-direction: column; transition: border-color .2s, transform .2s; }
+  .uc-card:hover, .uc-card:focus-visible { border-color: var(--clay); transform: translateY(-3px); }
+  .uc-card .uc-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 14px; min-height: 40px; font-size: 14px; color: var(--ink-3); }
+  .uc-card .uc-mini { margin: 0 !important; }
+  .uc-card .uc-foot > span { display: inline-flex; align-items: center; gap: 8px; }
+  .uc-card .uc-foot > span img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; background: var(--ivory-3); }
+  .uc-rows.bare button { grid-template-columns: 1fr auto; }
+  .uc-lib { padding: 56px 0 8px; }
+  .uc-lib .wrap { display: grid; grid-template-columns: 1.3fr .7fr; gap: 40px; align-items: center; }
+  .uc-lib h1 { font-weight: 500; font-size: clamp(38px, 5vw, 66px); line-height: 1.06; letter-spacing: -.025em; margin: 18px 0 20px; }
+  .uc-lib .fig { max-width: 340px; margin: 0 auto; }
+  .uc-find { width: 100%; max-width: 460px; margin-top: 24px; padding: 14px 18px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--white); font: inherit; }
+  .uc-find:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .uc-jump a { border: 1px solid var(--line-2); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 500; background: var(--white); }
+  .uc-jump a:hover, .uc-jump [aria-current] { border-color: var(--clay); background: var(--clay-bg); }
+  .uc-dept { padding: 44px 0; }
+  .uc-dept-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
+  .uc-dept-h h2.big { font-size: clamp(30px, 3.4vw, 44px); margin-bottom: 10px; }
+  .uc-dept-h a { color: var(--orange-ink); font-weight: 500; }
+  .uc-start { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
+  .uc-start b { display: block; font-weight: 600; font-size: 18px; margin-bottom: 6px; }
+  .uc-start p { color: var(--ink-3); font-size: 16px; }
+  .uc-start .fig { max-width: 170px; margin-bottom: 8px; }
+  @media (max-width: 1000px) { .uc-lib .wrap, .uc-start { grid-template-columns: minmax(0, 1fr); } .uc-lib .fig { display: none; } } @media (min-width: 640px) and (max-width: 1000px) { .uc-more { grid-template-columns: 1fr 1fr !important; } }
   @media (max-width: 1000px) { .uc-hero .wrap, .uc-try, .uc-calc { grid-template-columns: minmax(0, 1fr); gap: 32px; } .uc-steps { grid-template-columns: 1fr 1fr; } .uc-facts, .uc-more { grid-template-columns: 1fr; } }
   @media (max-width: 560px) { .uc-steps li { display: grid; grid-template-columns: 112px 1fr; column-gap: 16px; align-content: start; } .uc-steps .fig { grid-row: 1 / span 4; } .uc-steps .uc-mini { margin-top: 10px; } .uc-try .fig { display: none; } .uc-sum { grid-template-columns: 1fr; padding: 26px; } .uc-scene { width: 106%; margin-left: -3%; } .uc-world { padding: 56px 0 48px; } .uc-belt span { font-size: 16px; padding: 12px 18px 12px 14px; } .uc-steps { grid-template-columns: 1fr; } .uc-sec { padding: 52px 0; } .uc-chat { padding: 16px 14px; } .uc-prompt { font-size: 17px; padding: 18px; } }
 </style>
@@ -154,22 +179,22 @@
   <section class="uc-hero">
     <div class="wrap">
       <div>
-        <div class="crumb"><a href="/">Home</a> / Use cases / Sales</div>
+        <div class="crumb"><a href="/">Home</a> / <a href="/use-cases/">Use cases</a> / <a href="/use-cases/sales/">Sales</a> / Follow up on quiet quotes</div>
         <h1>Follow up on every quote <span class="clay">that went quiet.</span></h1>
-        <p class="lead">You sent the price, and then nothing. Midas checks for quiet quotes each morning and drafts a kind nudge for each one, so good jobs don&#x27;t slip away while you&#x27;re busy.</p>
-        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Every%20weekday%20at%208%20AM%2C%20find%20quotes%20in%20Pipedrive%20with%20no%20reply%20after%203%20days.%20Draft%20a%20short%2C%20friendly%20follow-up%20for%20each%20one%20from%20my%20Gmail.%20Mention%20what%20they%20asked%20about.%20Show%20me%20every%20draft%20first%2C%20and%20don%27t%20send%20anything%20until%20I%20say%20yes.#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
+        <p class="lead">You sent the price, and then nothing. Midas checks for quiet quotes and drafts a kind nudge for each one, so good jobs don&#x27;t slip away while you&#x27;re busy.</p>
+        <div class="hero-ctas"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Find%20quotes%20in%20Pipedrive%20with%20no%20reply%20after%203%20days.%20Draft%20a%20short%2C%20friendly%20follow-up%20for%20each%20one%20from%20my%20Gmail.%20Mention%20what%20they%20asked%20about.%20Show%20me%20every%20draft%20first%2C%20and%20don%27t%20send%20anything%20until%20I%20say%20yes.&amp;from=follow-up-on-quiet-quotes#signup">Try it free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
         <p class="uc-small">Free for 14 days. No card needed.</p>
         <div class="uc-with">Works with <div class="uc-apps"><span><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="20" height="20" loading="lazy">Pipedrive</span><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span></div></div>
-        <div class="uc-by"><img src="/img/team/midas-face.webp" alt="" width="34" height="34"><span><b>Midas</b>, your AI sales rep, does this one</span></div>
+        <div class="uc-by"><img src="/img/team/midas-face.webp" alt="" width="34" height="34" loading="lazy"><span><b>Midas</b>, your AI sales rep, does this one</span></div>
       </div>
       <div>
         <div class="uc-demo" role="group" aria-label="A sample result you can try">
           <div class="uc-bar"><span><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="18" height="18" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="18" height="18" loading="lazy">Tuesday, 8:00 AM</span><span>Sample</span></div>
           <div class="uc-chat">
             <div class="uc-me">Which quotes went quiet?</div>
-            <div class="uc-say"><img src="/img/team/midas-face.webp" alt="" width="34" height="34"><div><b class="who">Midas</b>Three quotes have had no answer for 3 days or more. I drafted a note for each one.
+            <div class="uc-say"><img src="/img/team/midas-face.webp" alt="" width="34" height="34" loading="lazy"><div><b class="who">Midas</b>Three quotes have had no answer for 3 days or more. I drafted a note for each one.
               <ul class="uc-rows"><li><button type="button" aria-pressed="true"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="26" height="26" loading="lazy"><span>Maria Ortiz, kitchen remodel</span><em>$8,400</em><small>Sent 5 days ago, asked about finish dates</small></button></li><li><button type="button" aria-pressed="false"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="26" height="26" loading="lazy"><span>Glen Park Dental, new lighting</span><em>$3,150</em><small>Sent 4 days ago, no reply yet</small></button></li><li><button type="button" aria-pressed="false"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="26" height="26" loading="lazy"><span>Tom Becker, deck repair</span><em>$1,900</em><small>Sent 9 days ago, asked about price</small></button></li></ul>
-              <div class="uc-draft"><small class="uc-from"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="18" height="18" loading="lazy"><span id="uc-to"></span></small><p id="uc-text"></p>
+              <div class="uc-draft"><small class="uc-from"><i id="uc-logo"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="18" height="18" loading="lazy"></i><span id="uc-to"></span></small><p id="uc-text"></p>
                 <div class="uc-acts" aria-live="polite"><span id="uc-ask"><button type="button" class="yes" id="uc-yes">Approve</button> <button type="button" id="uc-no">Skip</button></span><span class="ok" id="uc-done" hidden></span></div>
               </div></div></div>
           </div>
@@ -181,9 +206,9 @@
 
   <section class="uc-sec uc-tint" id="try">
     <div class="wrap uc-try">
-      <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. Then one click takes you to Midas with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
-      <div class="uc-prompt"><div class="uc-words"><span>Every weekday at </span><input value="8 AM" aria-label="8 AM, change this" size="5"><span>, find quotes in </span><span class="uc-pick"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="pipedrive">Pipedrive</option><option data-logo="hubspot">HubSpot</option><option data-logo="salesforce">Salesforce</option></select></span><span> with no reply after </span><input value="3 days" aria-label="3 days, change this" size="7"><span>. Draft a short, friendly follow-up for each one from my </span><span class="uc-pick"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="gmail">Gmail</option><option data-logo="outlook">Outlook</option></select></span><span>. Mention what they asked about. Show me every draft first, and don&#x27;t send anything until I say yes.</span></div>
-        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Every%20weekday%20at%208%20AM%2C%20find%20quotes%20in%20Pipedrive%20with%20no%20reply%20after%203%20days.%20Draft%20a%20short%2C%20friendly%20follow-up%20for%20each%20one%20from%20my%20Gmail.%20Mention%20what%20they%20asked%20about.%20Show%20me%20every%20draft%20first%2C%20and%20don%27t%20send%20anything%20until%20I%20say%20yes.#signup">Ask Midas this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
+      <div><h2 class="big">Make it yours</h2><p class="lead">Change the orange words and pick your own apps. One click takes you to Midas with your message typed in and ready to send.</p><svg class="fig " data-fig="plane" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
+      <div class="uc-prompt"><div class="uc-words"><span>Find quotes in </span><span class="uc-pick"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="pipedrive">Pipedrive</option><option data-logo="hubspot">HubSpot</option><option data-logo="salesforce">Salesforce</option></select></span><span> with no reply after </span><input value="3 days" aria-label="3 days, change this" size="7"><span>. Draft a short, friendly follow-up for each one from my </span><span class="uc-pick"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><select aria-label="Pick the app" autocomplete="off"><option data-logo="gmail">Gmail</option><option data-logo="outlook">Outlook</option></select></span><span>. Mention what they asked about. Show me every draft first, and don&#x27;t send anything until I say yes.</span></div>
+        <div class="row"><a class="btn btn-dark btn-lg" data-try href="https://chat.morningtelos.com/?ask=Find%20quotes%20in%20Pipedrive%20with%20no%20reply%20after%203%20days.%20Draft%20a%20short%2C%20friendly%20follow-up%20for%20each%20one%20from%20my%20Gmail.%20Mention%20what%20they%20asked%20about.%20Show%20me%20every%20draft%20first%2C%20and%20don%27t%20send%20anything%20until%20I%20say%20yes.&amp;from=follow-up-on-quiet-quotes#signup">Ask Midas this <span class="arr">→</span></a><button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
 
@@ -197,23 +222,23 @@
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">How it works</h2>
-    <ol class="uc-steps"><li><svg class="fig " data-fig="search" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Finds the quiet ones</b><p>Midas looks through your open deals for quotes with no reply after the number of days you picked.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Reads the history</b><p>He checks your last emails with that person, so the note mentions what they really asked.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="pen" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Drafts each note</b><p>You get a short email for each quote, written the way you talk to customers.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="stamp" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Waits for you</b><p>Approve, change or skip each one. Tomorrow he checks again.</p></li></ol>
+    <ol class="uc-steps"><li><svg class="fig " data-fig="search" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Finds the quiet ones</b><p>Midas looks through your open deals for quotes with no reply after the number of days you picked.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="drawer" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Reads the history</b><p>He checks your last emails with that person, so the note mentions what they really asked.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="pen" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Drafts each note</b><p>You get a short email for each quote, written the way you talk to customers.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></li><li><svg class="fig " data-fig="stamp" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>Waits for you</b><p>Approve, change or skip each one before anything leaves your inbox.</p></li></ol>
     <div class="uc-facts">
       <div class="uc-fact"><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What you connect</h3><div class="uc-apps"><span><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="20" height="20" loading="lazy">Pipedrive</span><span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy">Gmail</span><span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy">HubSpot</span><span><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="20" height="20" loading="lazy">Salesforce</span><span><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="20" height="20" loading="lazy">Outlook</span></div><p>You need one place for your quotes and one for your email. You sign in once, and there&#x27;s nothing to install.</p></div>
-      <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>Every weekday morning at the time you pick. You can also ask any time in chat.</p></div>
+      <div class="uc-fact"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>When it runs</h3><p>It runs once when you send the message. To repeat it, save the same words on the Routines page and pick the days and time. Weekday mornings work well, because your note lands while people are at their desks.</p></div>
       <div class="uc-fact"><svg class="fig " data-fig="gate" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>What needs your OK</h3><p>Every email. Midas can&#x27;t send a follow-up until you approve it, unless you turn on autopilot for him.</p></div>
     </div>
   </div></section>
 
   <section class="uc-sec"><div class="wrap">
     <h2 class="big">What quiet quotes could be worth</h2>
-    <p class="lead">Move the sliders to match a normal month. It&#x27;s a rough guess to help you decide if this is worth your time.</p>
+    <p class="lead">Move the sliders to match your business. It&#x27;s a rough guess to help you decide if this is worth your time.</p>
     <div class="uc-calc"><div><label><span>Quotes that go quiet each month <output></output></span><input type="range" min="1" max="40" step="1" value="10" data-unit=""></label><label><span>Average quote <output></output></span><input type="range" min="100" max="10000" step="100" value="1500" data-unit="$"></label><label><span>Quiet quotes a follow-up wins back <output></output></span><input type="range" min="1" max="30" step="1" value="10" data-unit="%"></label></div><div class="uc-sum" aria-live="polite"><div>Extra work won each month<b id="uc-total"></b><p>This is your own estimate, not a promise. The share you win back is the biggest guess, so start low.</p></div><svg class="fig" data-level="coins" data-value="0" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div></div>
   </div></section>
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">What to try next</h2>
-    <div class="uc-more"><div><svg class="fig " data-fig="mailbox" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Reply to new leads in minutes</h3><p>Drafts a first reply to every new inquiry, with times to talk.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/calendly.svg" alt="" width="26" height="26" loading="lazy"></div></div><div><svg class="fig " data-fig="dominoes" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Wake up stalled deals</h3><p>Lists deals with no activity in 14 days and drafts the next message.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div><div><svg class="fig " data-fig="calendar" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Chase overdue invoices</h3><p>Finds late invoices and drafts a polite reminder for each one.</p><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></div>
+    <div class="uc-more"><a class="uc-card" href="/use-cases/wake-up-stalled-deals/" data-words="wake up stalled deals lists the deals where nothing has happened lately and drafts the next message for each one. midas hubspot gmail pipedrive salesforce outlook"><svg class="fig " data-fig="clock" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Wake up stalled deals</h3><p>Lists the deals where nothing has happened lately and drafts the next message for each one.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/chase-overdue-invoices/" data-words="chase overdue invoices finds late invoices in quickbooks and drafts a polite reminder for each one. midas quickbooks gmail outlook"><svg class="fig " data-fig="calendar" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Chase overdue invoices</h3><p>Finds late invoices in QuickBooks and drafts a polite reminder for each one.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="26" height="26" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="26" height="26" loading="lazy"></div></div></a><a class="uc-card" href="/use-cases/monday-call-list/" data-words="monday call list picks the people worth calling this week, puts them in order and gives you a line to open with. midas pipedrive hubspot salesforce"><svg class="fig " data-fig="dominoes" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Monday call list</h3><p>Picks the people worth calling this week, puts them in order and gives you a line to open with.</p><div class="uc-foot"><span><img src="/img/team/midas-face.webp" alt="" width="26" height="26" loading="lazy">Midas</span><div class="uc-mini"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="26" height="26" loading="lazy"></div></div></a></div>
   </div></section>
 
   <section class="uc-all">
@@ -259,7 +284,7 @@
       
       <div class="col"><h5>Solutions</h5><a href="/solutions/clinics/">Dental &amp; medical clinics</a><a href="/solutions/home-services/">Home services</a><a href="/solutions/real-estate/">Real estate</a><a href="/solutions/law-firms/">Law firms</a><a href="/solutions/ecommerce/">E-commerce</a><a href="/solutions/accounting/">Accounting firms</a><a href="/solutions/fitness/">Fitness studios</a><a href="/solutions/logistics/">Logistics</a><a href="/solutions/agencies/">Marketing agencies</a><a href="/solutions/saas/">SaaS</a><a href="/solutions/insurance/">Insurance agencies</a><a href="/solutions/recruiting/">Recruiting</a></div>
       <div class="col"><h5>Company</h5><a href="/#telos">Our telos</a><a href="/#how">How it works</a><a href="https://chat.morningtelos.com/#signup">Start free trial</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></div>
-      <div class="col"><h5>Resources</h5><a href="/blog/">Blog</a><a href="/#faq">FAQ</a><a href="/#demo">Demo</a><a href="mailto:meet@morningtelos.com">Contact</a></div>
+      <div class="col"><h5>Resources</h5><a href="/use-cases/">Use cases</a><a href="/blog/">Blog</a><a href="/#faq">FAQ</a><a href="/#demo">Demo</a><a href="mailto:meet@morningtelos.com">Contact</a></div>
       <div class="col"><h5>Connect</h5><a href="/#">LinkedIn</a><a href="/#">X / Twitter</a><a href="/#">YouTube</a><a href="mailto:meet@morningtelos.com">Email</a></div>
     </div>
     <div class="giant" id="giant" aria-hidden="true">Morning Telos</div>
@@ -268,7 +293,7 @@
 </footer>
 
 <script src="/assets/site.js" defer></script>
-<script type="application/json" id="uc-data">{"rows": [{"name": "Maria Ortiz, kitchen remodel", "value": "$8,400", "why": "Sent 5 days ago, asked about finish dates", "to": "Maria", "draft": "Hi Maria,\n\nI wanted to check in on the kitchen quote. You asked about finishing before your family visits in March, and we can still make that work if we start by February 9.\n\nWould a quick call on Thursday help?"}, {"name": "Glen Park Dental, new lighting", "value": "$3,150", "why": "Sent 4 days ago, no reply yet", "to": "Glen Park Dental", "draft": "Hi Dr. Shah,\n\nJust making sure the lighting quote reached you. We can do the work on a Saturday, so you won't need to close.\n\nDo you have any questions I can answer?"}, {"name": "Tom Becker, deck repair", "value": "$1,900", "why": "Sent 9 days ago, asked about price", "to": "Tom", "draft": "Hi Tom,\n\nYou mentioned the deck quote was a little over budget. If we keep the current railings, it comes down to $1,450 and the rest of the work stays the same.\n\nWant me to send that version?"}], "sent": "In the real app, the email goes out from your own inbox.", "app": "https://chat.morningtelos.com/", "max": 500, "times": 1, "unit": "$", "full": 20000}</script>
+<script type="application/json" id="uc-data">{"slug": "follow-up-on-quiet-quotes", "label": "Draft to ", "rows": [{"name": "Maria Ortiz, kitchen remodel", "value": "$8,400", "why": "Sent 5 days ago, asked about finish dates", "to": "Maria", "draft": "Hi Maria,\n\nI wanted to check in on the kitchen quote. You asked about finishing before your family visits in March, and we can still make that work if we start by February 9.\n\nWould a quick call on Thursday help?", "app": "Pipedrive", "from": null, "quiet": false}, {"name": "Glen Park Dental, new lighting", "value": "$3,150", "why": "Sent 4 days ago, no reply yet", "to": "Glen Park Dental", "draft": "Hi Dr. Shah,\n\nJust making sure the lighting quote reached you. We can do the work on a Saturday, so you won't need to close.\n\nDo you have any questions I can answer?", "app": "Pipedrive", "from": null, "quiet": false}, {"name": "Tom Becker, deck repair", "value": "$1,900", "why": "Sent 9 days ago, asked about price", "to": "Tom", "draft": "Hi Tom,\n\nYou mentioned the deck quote was a little over budget. If we keep the current railings, it comes down to $1,450 and the rest of the work stays the same.\n\nWant me to send that version?", "app": "Pipedrive", "from": null, "quiet": false}], "sent": "In the real app, the email goes out from your own inbox.", "skip": "Skipped. Nothing was sent.", "app": "https://chat.morningtelos.com/", "max": 500, "times": 1, "unit": "$", "full": 20000}</script>
 <script>
 (() => {
   const d = JSON.parse(document.getElementById("uc-data").textContent);
@@ -277,22 +302,27 @@
   let at = 0;
   const draw = () => {
     all(".uc-rows button").forEach((b, i) => b.setAttribute("aria-pressed", String(i === at)));
-    $("#uc-to").textContent = "Draft to " + d.rows[at].to;
+    $("#uc-to").textContent = d.label + d.rows[at].to;
     $("#uc-text").textContent = d.rows[at].draft;
-    $("#uc-ask").hidden = Boolean(state[at]);
-    $("#uc-done").hidden = !state[at];
-    $("#uc-done").textContent = state[at];
+    if (d.rows[at].from) $("#uc-logo img").src = "/img/apps/" + d.rows[at].from + ".svg";
+    if (!$("#uc-ask")) return;
+    const said = state[at] || (d.rows[at].quiet ? "Just for you. Nothing to approve." : "");
+    $("#uc-ask").hidden = Boolean(said);
+    $("#uc-done").hidden = !said;
+    $("#uc-done").textContent = said;
   };
   all(".uc-rows button").forEach((b, i) => b.addEventListener("click", () => { at = i; draw(); }));
-  $("#uc-yes").addEventListener("click", () => { state[at] = "Approved. " + d.sent; draw(); });
-  $("#uc-no").addEventListener("click", () => { state[at] = "Skipped. Nothing was sent."; draw(); });
+  if ($("#uc-ask")) {
+    $("#uc-yes").addEventListener("click", () => { state[at] = "Approved. " + d.sent; draw(); });
+    $("#uc-no").addEventListener("click", () => { state[at] = d.skip; draw(); });
+  }
   draw();
 
   const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
   const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
-    all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "#signup"; });
+    all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
   picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));
