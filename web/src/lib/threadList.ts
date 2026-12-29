@@ -13,6 +13,8 @@ export const VIEW_KEY = "mt.threadView";
 /** Chats the sidebar loads, and how many show under Recent. */
 export const THREADS_LOADED = 30;
 export const RECENT_SHOWN = 6;
+/** Chats the Chats page shows at first, and how many more each time. */
+export const CHATS_PAGE = 50;
 /** Pinned chats shown on top. */
 export const PINS_SHOWN = 10;
 
@@ -49,6 +51,9 @@ const END_SLASHES = /\/+$/;
 // Any run of spaces, tabs or line breaks: matches "  \n " in "a  \n b", nothing in "ab".
 // https://regex101.com/?regex=%5Cs%2B&flags=g&testString=a%20%20%0A%20b
 const SPACES = /\s+/g;
+
+/** The Chats page's search as a SQL "like" pattern: the words anywhere in the name, with %, _ and \\ meaning themselves. */
+export const nameLike = (q: string) => `%${[...q].map((c) => ("%_\\".includes(c) ? `\\${c}` : c)).join("")}%`;
 
 /** A link to the chat that works for anyone in the workspace. */
 export const threadLink = (origin: string, id: string) => `${origin.replace(END_SLASHES, "")}/chat/${encodeURIComponent(id)}`;

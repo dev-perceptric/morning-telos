@@ -1,7 +1,7 @@
 // The sidebar's chat list (src/lib/threadList.ts) and a chat's credits (src/lib/threadUsage.ts).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { arrangeThreads, DEFAULT_VIEW, parseView, renamed, RENAME_MAX, SORT_COLUMN, tabTitle, TAB_TITLE_MAX, threadLink, TITLE_CHECKS_MS, type ThreadRow } from "../src/lib/threadList.ts";
+import { arrangeThreads, DEFAULT_VIEW, nameLike, parseView, renamed, RENAME_MAX, SORT_COLUMN, tabTitle, TAB_TITLE_MAX, threadLink, TITLE_CHECKS_MS, type ThreadRow } from "../src/lib/threadList.ts";
 import { BEHIND_SCENES, creditsText, threadUsage } from "../src/lib/threadUsage.ts";
 
 test("the saved view: mine or everyone, by activity or creation; anything else is the default", () => {
@@ -56,4 +56,10 @@ test("a chat's credits by teammate, biggest first, with the small calls behind t
   assert.equal(creditsText(0, 0.0004), "Less than 1");
   assert.equal(creditsText(0, 0), "0");
   assert.equal(creditsText(1234, 6.17), "1,234");
+});
+
+test("the Chats page's search looks for the words as typed, anywhere in the name", () => {
+  assert.equal(nameLike("quote"), "%quote%");
+  assert.equal(nameLike("50% off_now"), "%50\\% off\\_now%");
+  assert.equal(nameLike("a\\b"), "%a\\\\b%");
 });

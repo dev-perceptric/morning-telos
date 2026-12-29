@@ -141,7 +141,7 @@ export function KnowledgePage({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
                   </button>
                 ))
               ) : (
-                <Empty title="Nothing yet">{editor ? "Start with your services, prices, service area and brand voice." : "Editors can add what the team should know about the business."}</Empty>
+                <Empty art="book" title="Nothing yet">{editor ? "Start with your services, prices, service area and brand voice." : "Editors can add what the team should know about the business."}</Empty>
               )}
             </div>
           </Search>
@@ -267,7 +267,7 @@ function Search({ sb, workspaceId, onOpen, children }: { sb: SupabaseClient; wor
               </span>
             </button>
           ))}
-          {hits.length === 0 ? <Empty title="No matches">No docs match that.</Empty> : null}
+          {hits.length === 0 ? <Empty art="lighthouse" title="No matches">No docs match that.</Empty> : null}
         </div>
       ) : (
         children

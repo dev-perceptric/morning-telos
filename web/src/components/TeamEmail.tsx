@@ -84,7 +84,7 @@ export function TeamEmailSettings({ sb, ws, userId }: { sb: SupabaseClient; ws: 
       <>
         <Flow address="you@team.morningtelos.com" />
         <section className="card">
-          <Empty icon="mail" title="Not available yet">
+          <Empty art="mailbox" title="Not available yet">
             Team email isn&apos;t turned on for Morning Telos yet. You&apos;ll find your team&apos;s address here once it is.
           </Empty>
         </section>

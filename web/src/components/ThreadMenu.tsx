@@ -305,7 +305,7 @@ function ChatRow({ sb, ws, t, on, pinned, editor }: { sb: SupabaseClient; ws: st
 }
 
 /** The filter menu on the Recent heading: whose chats show, and in what order. */
-function ViewMenu({ view, onView }: { view: ThreadView; onView: (v: ThreadView) => void }) {
+export function ViewMenu({ view, onView }: { view: ThreadView; onView: (v: ThreadView) => void }) {
   const { place, open, box, toggle, close } = useMenu();
   const option = (checked: boolean, text: string, pick: () => void) => (
     <button

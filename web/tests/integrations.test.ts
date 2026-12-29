@@ -10,7 +10,7 @@ import { cardsNote, CARD_KINDS, readCard, SHOW_KINDS } from "../src/lib/cards.ts
 import { APPS, isToolkit, TOOLKITS } from "../src/lib/composio/catalog.ts";
 import { andList, connectedNote, filterTiles, hasConnection, integrationLines, OWN_TILES, POPULAR, TILE_GROUPS, tileOf, TILES, tileSections, tileState, usersOf, type IntegrationState } from "../src/lib/integrations.ts";
 import { integrationState, integrationToolSource, integrationTools, LIST_INTEGRATIONS, accessOf, type IntegrationToolDeps } from "../src/lib/integrationTools.ts";
-import { parseRoute } from "../src/lib/routes.ts";
+import { parseRoute, settingsPath } from "../src/lib/routes.ts";
 import { AGENTS, CONNECT_HELP, ORDER, type AgentKey } from "../src/lib/team.ts";
 import { withSoon } from "./soon.ts";
 
@@ -216,9 +216,9 @@ test("Alexander checks list_integrations and suggests 1 to 3 apps in a connect_a
   for (const line of CONNECT_HELP) assert.ok(!line.includes("\u2014"));
 });
 
-test("the Integrations page is in the main sidebar and /settings/apps opens it", () => {
-  const app = readFileSync(new URL("../src/components/App.tsx", import.meta.url), "utf8");
-  assert.match(app, /\{ page: "integrations", label: "Integrations", path: "\/integrations"/);
+test("the Integrations page is a Settings section and /settings/apps opens it", () => {
+  assert.equal(settingsPath("apps"), "/integrations");
+  assert.deepEqual(parseRoute(settingsPath("apps")), { page: "integrations" });
   assert.deepEqual(parseRoute("/settings/apps"), { page: "integrations" });
   const home = readFileSync(new URL("../src/components/Home.tsx", import.meta.url), "utf8");
   assert.match(home, /See all integrations/);

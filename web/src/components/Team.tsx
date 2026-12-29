@@ -743,7 +743,7 @@ export function AgentPage({
                 </button>
               ))
             ) : (
-              <Empty title="No chats yet">
+              <Empty art="bubbles" title="No chats yet">
                 {a.soon
                   ? `${a.god} is coming soon.`
                   : `Tag @${a.god} in a chat to get started.`}

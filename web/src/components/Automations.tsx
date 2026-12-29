@@ -103,7 +103,7 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
 
   return (
     <>
-      <PageHead title="Automations" sub="Archon links your apps so work happens on its own. Ask him in chat what you want done, and he builds it. Nothing turns on until you say so.">
+      <PageHead title="Automations" sub="Work that starts when something happens in your apps, like a new form or email. Ask Archon what you want done, and he builds it. Nothing turns on until you say so.">
         {onAsk ? (
           <button type="button" className="btn" onClick={() => onAsk("web", AUTOMATION_ASK)}>
             <Icon name="message" small />
@@ -116,7 +116,7 @@ export function AutomationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wor
       {data && !data.on ? <p className="hint-s">Automations aren&apos;t set up on this server yet. Check back soon.</p> : null}
 
       <div className="card list">
-        {data && !data.flows.length ? <Empty title="No automations yet">Ask Archon, like: when a form comes in, add the lead to my CRM and email me.</Empty> : null}
+        {data && !data.flows.length ? <Empty art="dominoes" title="No automations yet">Ask Archon, like: when a form comes in, add the lead to my CRM and email me.</Empty> : null}
         {(data?.flows ?? []).map((f) => (
             <div key={f.id} className="row rt-row">
               <span className="main">

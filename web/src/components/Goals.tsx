@@ -128,9 +128,9 @@ export function AthenaGoals({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
         })}
         {items && !list.length ? (
           view === "active" ? (
-            <Empty title="No goals yet">Tell Alexander what you want to reach, like 20 new leads by the end of the month. He splits it into steps for the team.</Empty>
+            <Empty art="steps" title="No goals yet">Tell Alexander what you want to reach, like 20 new leads by the end of the month. He splits it into steps for the team.</Empty>
           ) : (
-            <Empty title="Nothing done yet">Finished and stopped goals show up here.</Empty>
+            <Empty art="steps" title="Nothing done yet">Finished and stopped goals show up here.</Empty>
           )
         ) : null}
         {items === null && !error ? <div className="empty">Loading...</div> : null}

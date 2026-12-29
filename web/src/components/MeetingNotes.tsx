@@ -99,7 +99,7 @@ export function MeetingNotesPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace
           ))
         ) : null}
         {rows && !rows.length ? (
-          <Empty title="No meeting notes yet" icon="mic">
+          <Empty art="table" title="No meeting notes yet">
             Connect Google Meet or Zoom in Settings, Apps, and notes appear after each recorded call. Or email your notetaker&apos;s summary to your team address, or add a transcript here.
           </Empty>
         ) : null}

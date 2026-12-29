@@ -14,6 +14,7 @@ import { IntegrationsPage } from "./Integrations";
 import { settingsGroups, settingsItem, settingsPath, type SettingsTab } from "@/lib/routes";
 import { BillingPage } from "./Billing";
 import { Icon, type IconName } from "./icons";
+import type { AgentKey } from "@/lib/team";
 import { ASSIGNABLE, can, cleanSettings, deleteConfirmMatches, inviteLink, memberActions, roleLabel, ROLES, type MemberRow, type Role } from "@/lib/workspace";
 import { initial } from "@/lib/home";
 import { callApi, message, navigate } from "./nav";
@@ -40,6 +41,7 @@ export function SettingsPage({
   email,
   name,
   onLogout,
+  onAsk,
 }: {
   sb: SupabaseClient;
   ws: Workspace;
@@ -52,6 +54,8 @@ export function SettingsPage({
   email: string;
   name: string;
   onLogout: () => void;
+  /** Starts a message to a teammate, for the button on Integrations. */
+  onAsk?: (agent: AgentKey, text?: string) => void;
 }) {
   const groups = settingsGroups(ws.role);
   // A section this person can't open (an old link, a role change) shows General.
@@ -81,11 +85,14 @@ export function SettingsPage({
           </div>
         ))}
       </nav>
-      <div className="set-panel">
-        <div className="set-head">
-          <h2>{item.label}</h2>
-          <p>{item.sub}</p>
-        </div>
+      <div className={`set-panel${open === "apps" ? " wide" : ""}`}>
+        {/* Integrations brings its own title. */}
+        {open === "apps" ? null : (
+          <div className="set-head">
+            <h2>{item.label}</h2>
+            <p>{item.sub}</p>
+          </div>
+        )}
         {open === "account" ? (
           <Account email={email} name={name} role={ws.role} onLogout={onLogout} />
         ) : open === "notifications" ? (
@@ -111,7 +118,7 @@ export function SettingsPage({
         ) : open === "billing" ? (
           <BillingPage sb={sb} ws={ws} onChanged={onChanged} embedded />
         ) : open === "apps" ? (
-          <IntegrationsPage key={`apps-${ws.id}`} sb={sb} ws={ws} />
+          <IntegrationsPage key={`apps-${ws.id}`} sb={sb} ws={ws} onAsk={onAsk} />
         ) : open === "email" ? (
           <TeamEmailSettings key={`team-email-${ws.id}`} sb={sb} ws={ws} userId={userId} />
         ) : open === "text" ? (

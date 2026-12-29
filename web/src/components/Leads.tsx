@@ -122,9 +122,9 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
         })}
         {leads && !list.length ? (
           view === "open" ? (
-            <Empty title="No open leads">Midas adds every new lead he finds in your inbox. You can add one too.</Empty>
+            <Empty art="sprout" title="No open leads">Midas adds every new lead he finds in your inbox. You can add one too.</Empty>
           ) : (
-            <Empty title={view === "won" ? "No wins yet" : "Nothing lost"}>{view === "won" ? "Deals you win show up here." : "Deals that didn't happen show up here."}</Empty>
+            <Empty art="sprout" title={view === "won" ? "No wins yet" : "Nothing lost"}>{view === "won" ? "Deals you win show up here." : "Deals that didn't happen show up here."}</Empty>
           )
         ) : null}
         {leads === null && !error ? <div className="empty">Loading...</div> : null}

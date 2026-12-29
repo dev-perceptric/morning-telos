@@ -11,6 +11,7 @@ import type { StoredFile } from "@/lib/attachments";
 import { identify, inWorkspace, isRecent, pageView, resetAnalytics, trackOnce } from "@/lib/analytics";
 import { initial, paletteMatch, type PaletteItem } from "@/lib/home";
 import type { ModelChoice } from "@/lib/models";
+import { menuAt, menuFor, phoneMenu, STAFF_FIRST, type MenuItem } from "@/lib/menu";
 import { routePath, wantsSignup, withoutSignup, type Route } from "@/lib/routes";
 import { getSupabase, signOutNow, type SupaConfig } from "@/lib/supa";
 import { cleanLink, LINK_NOTICES, readLink } from "@/lib/authLinks";
@@ -21,6 +22,7 @@ import { effectivePlan, PLANS } from "@/lib/plans";
 import { CONNECT_KEY, connectQuery } from "@/lib/mcpConnect";
 import { arrangeThreads, parseView, PINS_SHOWN, RECENT_SHOWN, SORT_COLUMN, THREADS_LOADED, VIEW_KEY, type ThreadRow, type ThreadView } from "@/lib/threadList";
 import { ApprovalsPage } from "./Approvals";
+import { ChatsPage } from "./Chats";
 import { ConnectApp } from "./ConnectApp";
 import { GoalsNav } from "./Cards";
 import { AuthScreen, NewPassword } from "./AuthScreen";
@@ -35,7 +37,6 @@ import { MemoryPage } from "./Memory";
 import { message, navigate, readLocal, useRoute, writeLocal } from "./nav";
 import { RoutinesPage } from "./Routines";
 import { AutomationsPage } from "./Automations";
-import { IntegrationsPage } from "./Integrations";
 import { SettingsPage, type Workspace } from "./Settings";
 import { SpacesPage } from "./Spaces";
 import { ChatLists, useThreadsChanged } from "./ThreadMenu";
@@ -286,36 +287,6 @@ function useChrome(sb: SupabaseClient, workspaceId: string, key: string, userId:
   return { ...c, reload };
 }
 
-type NavItem = { page: string; label: string; path: string; icon: IconName; count?: boolean };
-const MAIN_NAV: NavItem[] = [
-  { page: "home", label: "Home", path: "/", icon: "home" },
-  { page: "useCases", label: "Use cases", path: "/use-cases", icon: "idea" },
-  { page: "approvals", label: "Approvals", path: "/approvals", icon: "inbox", count: true },
-  { page: "inbox", label: "Inbox", path: "/inbox", icon: "mail" },
-  { page: "spaces", label: "Spaces", path: "/spaces", icon: "building" },
-  { page: "team", label: "Team", path: "/team", icon: "team" },
-  { page: "routines", label: "Routines", path: "/routines", icon: "clock" },
-  { page: "automations", label: "Automations", path: "/automations", icon: "refresh" },
-  { page: "integrations", label: "Integrations", path: "/integrations", icon: "puzzle" },
-  { page: "meetings", label: "Meetings", path: "/meetings", icon: "mic" },
-];
-const SETUP_NAV: NavItem[] = [
-  { page: "knowledge", label: "Knowledge", path: "/knowledge", icon: "book" },
-  { page: "memory", label: "Memory", path: "/memory", icon: "memory" },
-  { page: "settings", label: "Settings", path: "/settings", icon: "gear" },
-];
-// The phone's bottom bar, like the current app: four pages and More.
-const navItem = (page: string) => [...MAIN_NAV, ...SETUP_NAV].find((n) => n.page === page)!;
-const TAB_NAV = ["home", "approvals", "team", "knowledge"].map(navItem);
-const MORE_NAV = ["inbox", "spaces", "useCases", "routines", "automations", "integrations", "meetings", "memory", "settings"].map(navItem);
-// Only for Morning Telos staff (STAFF_EMAILS on the server). Everyone else never sees it.
-const STAFF_NAV: NavItem = { page: "staff", label: "Staff", path: "/staff", icon: "shield" };
-// Pages only staff see while we try them on real inboxes. POST /api/mailbox checks the same list on the server.
-const STAFF_FIRST = new Set(["/inbox", "/spaces"]);
-
-/** Which nav item a page lights up: a chat is Home's, a teammate is Team's. */
-const navPage = (page: string) => (page === "thread" ? "home" : page === "agent" ? "team" : page === "knowledgeStart" ? "knowledge" : page === "socialReturn" || page === "billing" ? "settings" : page);
-
 function go(e: React.MouseEvent, path: string) {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
   e.preventDefault();
@@ -353,9 +324,8 @@ function Frame2({
   }, []);
   const chrome = useChrome(sb, ws.id, path, session.user.id, view);
   const staff = useIsStaff(sb);
-  const setupNav = staff ? [...SETUP_NAV, STAFF_NAV] : SETUP_NAV;
-  const mainNav = staff ? MAIN_NAV : MAIN_NAV.filter((n) => !STAFF_FIRST.has(n.path));
-  const moreNav = staff ? [...MORE_NAV, STAFF_NAV] : MORE_NAV.filter((n) => !STAFF_FIRST.has(n.path));
+  const menu = menuFor(staff);
+  const phone = phoneMenu(menu);
   const name = String(session.user.user_metadata?.name ?? "").trim();
   const email = session.user.email ?? "";
   const [palette, setPalette] = useState(false);
@@ -435,15 +405,10 @@ function Frame2({
     if (route.page !== "thread") document.title = `${pageTitle(route)} · Morning Telos`;
   }, [path, route]);
 
-  const active = navPage(route.page);
+  const at = menuAt(menu, route.page);
   const narrow = route.page === "home" || route.page === "thread";
-  const navLink = (n: NavItem) => (
-    <a key={n.page} className={`nl${active === n.page ? " on" : ""}`} href={n.path} aria-current={active === n.page ? "page" : undefined} onClick={(e) => go(e, n.path)}>
-      <Icon name={n.icon} />
-      {n.label}
-      {n.count && chrome.pending ? <span className="count">{chrome.pending}</span> : null}
-    </a>
-  );
+  const waiting = (n: MenuItem) => (chrome.pending && n.tabs.some((t) => t.count) ? <span className="count" aria-label={`${chrome.pending} waiting for your OK`}>{chrome.pending}</span> : null);
+  const current = (n: MenuItem) => (at.place === n.id ? "page" : undefined);
 
   return (
     <div className="shell">
@@ -457,11 +422,13 @@ function Frame2({
           </button>
         </div>
         <nav className="grp" aria-label="Main">
-          {mainNav.map(navLink)}
-          <div className="grp">
-            <h6>Setup</h6>
-            {setupNav.map(navLink)}
-          </div>
+          {menu.map((n) => (
+            <a key={n.id} className={`nl${at.place === n.id ? " on" : ""}`} href={n.path} aria-current={current(n)} onClick={(e) => go(e, n.path)}>
+              <Icon name={n.icon as IconName} />
+              {n.label}
+              {waiting(n)}
+            </a>
+          ))}
         </nav>
         <GoalsNav sb={sb} ws={ws.id} reloadKey={`${path}:${chrome.threads[0]?.updated_at ?? ""}`} current={route.page === "thread" ? (route.id ?? null) : null} />
         <ChatLists
@@ -502,6 +469,16 @@ function Frame2({
           </a>
         </header>
         <main className="mainp">
+          {at.tabs.length ? (
+            <nav className="tabs subnav" aria-label="Pages here">
+              {at.tabs.map((t) => (
+                <a key={t.page} href={t.path} aria-current={at.tab === t.page ? "page" : undefined} onClick={(e) => go(e, t.path)}>
+                  {t.label}
+                  {t.count && chrome.pending ? <span className="count">{chrome.pending}</span> : null}
+                </a>
+              ))}
+            </nav>
+          ) : null}
           <div className={`view on${narrow ? " narrow" : ""}`} key={STAY.has(route.page) ? route.page : path}>
             {notice ? (
               <div className="note-box mb-4 flex items-start justify-between gap-3" role="status">
@@ -515,6 +492,8 @@ function Frame2({
               <SocialReturn sb={sb} ws={ws} onPick={onPick} onNotice={onNotice} />
             ) : route.page === "settings" ? (
               <SettingsPage sb={sb} ws={ws} userId={session.user.id} tab={route.tab} onChanged={onChanged} onGone={onGone} email={email} name={name} onLogout={logout} />
+            ) : route.page === "chats" ? (
+              <ChatsPage key={ws.id} sb={sb} ws={ws} userId={session.user.id} pinned={chrome.pinned} view={view} onView={pickView} onNew={newChat} />
             ) : route.page === "thread" ? (
               <ThreadPage
                 key={`${ws.id}:${route.id && route.id !== ownThread ? route.id : "new"}`}
@@ -539,7 +518,7 @@ function Frame2({
             ) : route.page === "automations" ? (
               <AutomationsPage key={ws.id} sb={sb} ws={ws} onAsk={ask} />
             ) : route.page === "integrations" ? (
-              <IntegrationsPage key={ws.id} sb={sb} ws={ws} onAsk={ask} />
+              <SettingsPage sb={sb} ws={ws} userId={session.user.id} tab="apps" onChanged={onChanged} onGone={onGone} email={email} name={name} onLogout={logout} onAsk={ask} />
             ) : route.page === "memory" ? (
               <MemoryPage sb={sb} ws={ws} />
             ) : route.page === "meetings" ? (
@@ -565,14 +544,14 @@ function Frame2({
       </div>
 
       <nav className="tabbar" aria-label="Main">
-        {TAB_NAV.map((n) => (
-          <a key={n.page} className={active === n.page ? "on" : ""} href={n.path} aria-current={active === n.page ? "page" : undefined} onClick={(e) => go(e, n.path)}>
-            <Icon name={n.icon} />
+        {phone.bar.map((n) => (
+          <a key={n.id} className={at.place === n.id ? "on" : ""} href={n.path} aria-current={current(n)} onClick={(e) => go(e, n.path)}>
+            <Icon name={n.icon as IconName} />
             {n.label}
-            {n.count && chrome.pending ? <span className="count">{chrome.pending}</span> : null}
+            {waiting(n)}
           </a>
         ))}
-        <button type="button" className={moreNav.some((n) => n.page === active) ? "on" : ""} onClick={() => setMore(true)}>
+        <button type="button" className={phone.more.some((n) => n.id === at.place) ? "on" : ""} onClick={() => setMore(true)}>
           <Icon name="more" />
           More
         </button>
@@ -580,9 +559,9 @@ function Frame2({
 
       <Drawer open={more} title="More" onClose={() => setMore(false)}>
         <div className="card list">
-          {moreNav.map((n) => (
+          {phone.more.map((n) => (
             <a
-              key={n.page}
+              key={n.id}
               className="row"
               href={n.path}
               onClick={(e) => {
@@ -590,7 +569,7 @@ function Frame2({
                 go(e, n.path);
               }}
             >
-              <Icon name={n.icon} />
+              <Icon name={n.icon as IconName} />
               <span className="main">
                 <b>{n.label}</b>
               </span>
@@ -626,7 +605,7 @@ function Frame2({
 /** Pages that stay on screen when only the id in the address changes, so picking another item doesn't reload the page. */
 const STAY = new Set(["thread", "staff", "approvals"]);
 
-const TITLES: Record<string, string> = { home: "Home", useCases: "Use cases", thread: "Chat", team: "Team", inbox: "Inbox", spaces: "Spaces", knowledge: "Knowledge", routines: "Routines", automations: "Automations", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
+const TITLES: Record<string, string> = { home: "Home", useCases: "Use cases", chats: "Chats", thread: "Chat", team: "Team", inbox: "Inbox", spaces: "Spaces", knowledge: "Knowledge", routines: "Routines", automations: "Automations", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
 const pageTitle = (r: Route) => (r.page === "agent" ? AGENTS[r.key].god : TITLES[r.page]);
 
 /** Put the cursor in Home's message box once Home is on screen. */
@@ -748,9 +727,10 @@ const PAGES: PaletteItem[] = [
   { label: "Home", group: "Pages", path: "/" },
   { label: "Use cases", group: "Pages", path: "/use-cases", keywords: "ideas results start" },
   { label: "Approvals", group: "Pages", path: "/approvals" },
-  { label: "Team", group: "Pages", path: "/team" },
-  { label: "Routines", group: "Pages", path: "/routines", keywords: "schedule" },
-  { label: "Automations", group: "Pages", path: "/automations", keywords: "archon connect apps zapier flows workflows" },
+  { label: "Chats", group: "Pages", path: "/chats", keywords: "history conversations messages" },
+  { label: "Team", group: "Pages", path: "/team", keywords: "teammates" },
+  { label: "Routines", group: "Pages", path: "/routines", keywords: "jobs schedule" },
+  { label: "Automations", group: "Pages", path: "/automations", keywords: "jobs archon connect apps zapier flows workflows" },
   { label: "Knowledge", group: "Pages", path: "/knowledge", keywords: "docs" },
   { label: "Memory", group: "Pages", path: "/memory", keywords: "facts" },
   { label: "Meetings", group: "Pages", path: "/meetings", keywords: "calls notes transcript recording zoom meet follow-up" },
