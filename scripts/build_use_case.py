@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Builds the use case pages at site/use-cases/<slug>/: one job the AI team does, with a sample result people can try.
-Every page is one entry in PAGES. Uses the shared parts in build_service.py, the app logos in site/img/apps and the
+Also builds the library at site/use-cases/ and a page per department. Every job is one entry in scripts/use_cases/.
+Uses the shared parts in build_service.py, the app logos in site/img/apps and the
 drawings in site/assets/figures.js (scripts/build_figures.mjs). Usage: python3 scripts/build_use_case.py"""
 import html
 import json
@@ -11,6 +12,7 @@ import urllib.parse
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_service as B  # noqa: E402
+from use_cases import DEPTS, PAGES  # noqa: E402
 
 APP = "https://chat.morningtelos.com/"
 # The app types in at most this much of a link's message (ASK_MAX in web/src/lib/emailLinks.ts).
@@ -34,12 +36,30 @@ LOGO = {
 # The apps each teammate can use: the same list as APP_ACCESS in web/src/lib/composio/catalog.ts.
 CAN_USE = {
     "Midas": ["Gmail", "Outlook", "Google Calendar", "Calendly", "HubSpot", "Pipedrive", "Salesforce", "Google Sheets", "QuickBooks"],
+    "Irene": ["Gmail", "Outlook", "Slack", "Zendesk", "Notion", "Google Drive"],
+    "Cleo": ["Google Calendar", "Calendly", "Gmail", "Outlook", "Zoom", "Asana", "Trello", "Linear"],
+    "Cyrus": ["Gmail", "Outlook"],
+    "Leo": ["Instagram", "Facebook", "LinkedIn", "TikTok", "Meta Ads", "Google Ads"],
+    "Theseus": [],
+    # Alexander reads every app and changes none of them.
+    "Alexander": [n for n in LOGO if n not in ("Instagram", "LinkedIn", "TikTok")],
+}
+# Where Theseus looks. Nobody connects these, so they aren't in LOGO.
+SEEN = {"ChatGPT": "chatgpt", "Perplexity": "perplexity", "Gemini": "gemini", "Claude": "claude", "Google": "google"}
+TEAM = {
+    "Alexander": "AI chief of staff", "Midas": "AI sales rep", "Irene": "AI support rep", "Cleo": "AI scheduler",
+    "Cyrus": "AI email marketer", "Leo": "AI social media manager", "Theseus": "AI SEO specialist",
+}
+# The drawings (web/src/lib/figures/pages.ts drawAny).
+FIGURES = {
+    "search", "drawer", "pen", "faders", "calendar", "plug", "gate", "stamp", "bubbles", "clock", "dominoes", "book",
+    "keepsake", "table", "mailbox", "steps", "lighthouse", "plane", "sprout",
 }
 
 
 def logo(name, size=20):
     """An app's logo. The words beside it name the app, so screen readers skip the picture."""
-    return f'<img class="app-logo" src="/img/apps/{LOGO[name]}.svg" alt="" width="{size}" height="{size}" loading="lazy">'
+    return f'<img class="app-logo" src="/img/apps/{(LOGO | SEEN)[name]}.svg" alt="" width="{size}" height="{size}" loading="lazy">'
 
 
 def chips(names):
@@ -52,11 +72,13 @@ def figure(name, cls=""):
 
 def scene(p):
     """The teammate's statue with their apps on tiles around it. The apps this job needs come first."""
-    who, _, face = p["who"]
-    names = p["apps"] + [n for n in CAN_USE[who] if n not in p["apps"]]
-    tiles = "".join(f'<g class="logo"><title>{esc(n)}</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/{LOGO[n]}.svg" x="-50" y="-50" width="100" height="100"/></g></g>' for n in names[:9])
-    return f'''<svg class="uc-scene fig-ink" data-scene="{len(p["apps"])}" viewBox="0 0 760 450" role="img" aria-label="{who} with {esc(", ".join(names[:9]))}">
-      <g class="s-back"></g><g class="s-far">{tiles}</g><g class="s-rim"></g><image class="s-statue" href="/img/team/{face}.webp" width="247" height="262"/><g class="s-socket"></g><g class="s-near"></g><g class="s-parcel"></g></svg>'''
+    who = p["who"]
+    mine = p["apps"] + p["sees"]
+    names = (mine + [n for n in CAN_USE[who] if n not in mine])[:9]
+    tiles = "".join(f'<g class="logo"><title>{esc(n)}</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/{(LOGO | SEEN)[n]}.svg" x="-50" y="-50" width="100" height="100"/></g></g>' for n in names)
+    return f'''<svg class="uc-scene fig-ink" data-scene="{len(mine)}" viewBox="0 0 760 450" role="img" aria-label="{who} with {esc(", ".join(names))}">
+      <g class="s-back"></g><g class="s-far">{tiles}</g><g class="s-rim"></g><image class="s-statue" href="/img/team/{who.lower()}.webp" width="247" height="262"/><g class="s-socket"></g><g class="s-near"></g><g class="s-parcel"></g></svg>'''
+
 
 CSS = '''
   .uc-hero { padding: 48px 0 40px; }
@@ -117,7 +139,7 @@ CSS = '''
   .fig .fig-wideAccent { stroke: var(--clay); stroke-width: 4.8; }
   .fig .fig-fill { stroke: none; }
   .uc-tint { --surface: var(--ivory-2); }
-  .uc-fact, .uc-more > div { --surface: var(--white); }
+  .uc-fact, .uc-more > .uc-card { --surface: var(--white); }
   .app-logo { border-radius: 22%; object-fit: contain; flex: none; }
   .uc-apps { display: flex; flex-wrap: wrap; gap: 8px; }
   .uc-apps span { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 14px 6px 8px; font-size: 14px; font-weight: 500; background: var(--white); }
@@ -166,9 +188,33 @@ CSS = '''
   .uc-sum .fig .fig-inner { stroke: rgba(255,255,255,.35); }
   .uc-sum .fig .fig-accent, .uc-sum .fig .fig-accentLine { stroke: var(--clay); }
   .uc-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
-  .uc-more > div { border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: var(--white); }
+  .uc-more > .uc-card { border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: var(--white); }
   .uc-more h3 { font-weight: 600; font-size: 18px; margin-bottom: 6px; }
   .uc-more p { color: var(--ink-3); font-size: 15px; }
+  .uc-card { display: flex; flex-direction: column; transition: border-color .2s, transform .2s; }
+  .uc-card:hover, .uc-card:focus-visible { border-color: var(--clay); transform: translateY(-3px); }
+  .uc-card .uc-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 14px; min-height: 40px; font-size: 14px; color: var(--ink-3); }
+  .uc-card .uc-mini { margin: 0 !important; }
+  .uc-card .uc-foot > span { display: inline-flex; align-items: center; gap: 8px; }
+  .uc-card .uc-foot > span img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; background: var(--ivory-3); }
+  .uc-rows.bare button { grid-template-columns: 1fr auto; }
+  .uc-lib { padding: 56px 0 8px; }
+  .uc-lib .wrap { display: grid; grid-template-columns: 1.3fr .7fr; gap: 40px; align-items: center; }
+  .uc-lib h1 { font-weight: 500; font-size: clamp(38px, 5vw, 66px); line-height: 1.06; letter-spacing: -.025em; margin: 18px 0 20px; }
+  .uc-lib .fig { max-width: 340px; margin: 0 auto; }
+  .uc-find { width: 100%; max-width: 460px; margin-top: 24px; padding: 14px 18px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--white); font: inherit; }
+  .uc-find:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
+  .uc-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .uc-jump a { border: 1px solid var(--line-2); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 500; background: var(--white); }
+  .uc-jump a:hover, .uc-jump [aria-current] { border-color: var(--clay); background: var(--clay-bg); }
+  .uc-dept { padding: 44px 0; }
+  .uc-dept-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
+  .uc-dept-h a { color: var(--orange-ink); font-weight: 500; }
+  .uc-start { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 28px; }
+  .uc-start b { display: block; font-weight: 600; font-size: 18px; margin-bottom: 6px; }
+  .uc-start p { color: var(--ink-3); font-size: 16px; }
+  .uc-start .fig { max-width: 170px; margin-bottom: 8px; }
+  @media (max-width: 1000px) { .uc-lib .wrap, .uc-start { grid-template-columns: minmax(0, 1fr); } .uc-lib .fig { display: none; } } @media (min-width: 640px) and (max-width: 1000px) { .uc-more { grid-template-columns: 1fr 1fr !important; } }
   @media (max-width: 1000px) { .uc-hero .wrap, .uc-try, .uc-calc { grid-template-columns: minmax(0, 1fr); gap: 32px; } .uc-steps { grid-template-columns: 1fr 1fr; } .uc-facts, .uc-more { grid-template-columns: 1fr; } }
   @media (max-width: 560px) { .uc-steps li { display: grid; grid-template-columns: 112px 1fr; column-gap: 16px; align-content: start; } .uc-steps .fig { grid-row: 1 / span 4; } .uc-steps .uc-mini { margin-top: 10px; } .uc-try .fig { display: none; } .uc-sum { grid-template-columns: 1fr; padding: 26px; } .uc-scene { width: 106%; margin-left: -3%; } .uc-world { padding: 56px 0 48px; } .uc-belt span { font-size: 16px; padding: 12px 18px 12px 14px; } .uc-steps { grid-template-columns: 1fr; } .uc-sec { padding: 52px 0; } .uc-chat { padding: 16px 14px; } .uc-prompt { font-size: 17px; padding: 18px; } }
 '''
@@ -181,22 +227,25 @@ JS = '''
   let at = 0;
   const draw = () => {
     all(".uc-rows button").forEach((b, i) => b.setAttribute("aria-pressed", String(i === at)));
-    $("#uc-to").textContent = "Draft to " + d.rows[at].to;
+    $("#uc-to").textContent = d.label + d.rows[at].to;
     $("#uc-text").textContent = d.rows[at].draft;
+    if (!$("#uc-ask")) return;
     $("#uc-ask").hidden = Boolean(state[at]);
     $("#uc-done").hidden = !state[at];
     $("#uc-done").textContent = state[at];
   };
   all(".uc-rows button").forEach((b, i) => b.addEventListener("click", () => { at = i; draw(); }));
-  $("#uc-yes").addEventListener("click", () => { state[at] = "Approved. " + d.sent; draw(); });
-  $("#uc-no").addEventListener("click", () => { state[at] = "Skipped. Nothing was sent."; draw(); });
+  if ($("#uc-ask")) {
+    $("#uc-yes").addEventListener("click", () => { state[at] = "Approved. " + d.sent; draw(); });
+    $("#uc-no").addEventListener("click", () => { state[at] = d.skip; draw(); });
+  }
   draw();
 
   const fills = all(".uc-prompt input"), picks = all(".uc-pick select");
   const text = () => all(".uc-words > *").map((e) => (e.tagName === "INPUT" ? e.value.trim() || e.defaultValue : e.classList.contains("uc-pick") ? e.querySelector("select").value : e.textContent)).join("");
   const link = () => {
     fills.forEach((f) => { f.style.width = Math.max(4, f.value.length + 2) + "ch"; });
-    all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "#signup"; });
+    all("a[data-try]").forEach((a) => { a.href = d.app + "?ask=" + encodeURIComponent(text().slice(0, d.max)) + "&from=" + d.slug + "#signup"; });
   };
   fills.forEach((f) => f.addEventListener("input", link));
   picks.forEach((s) => s.addEventListener("change", () => { s.previousElementSibling.src = "/img/apps/" + s.selectedOptions[0].dataset.logo + ".svg"; link(); }));
@@ -224,8 +273,8 @@ def plain_text(prompt):
     return PICK.sub(lambda m: m[1].split("|")[0], FILL.sub(r"\1", prompt))
 
 
-def try_link(prompt):
-    return f"{APP}?ask={urllib.parse.quote(plain_text(prompt))}#signup"
+def try_link(p):
+    return f"{APP}?ask={urllib.parse.quote(plain_text(p['prompt']))}&from={p['slug']}#signup"
 
 
 def with_picks(text):
@@ -241,59 +290,87 @@ def with_picks(text):
     return out
 
 
-def page(p):
-    plain = plain_text(p["prompt"])
-    assert len(plain) <= ASK_MAX, f"{p['slug']}: the prompt is {len(plain)} characters, over {ASK_MAX}"
-    url = f"https://morningtelos.com/use-cases/{p['slug']}/"
-    schema = [
-        {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in p["faqs"]]},
-        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n} for i, n in enumerate(["Use cases", p["dept"], p["name"]])]},
-    ]
-    head = re.sub(r"<title>.*?</title>", lambda _: f"<title>{esc(p['title'])}</title>", B.HEAD)
-    head = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{esc(p["desc"])}">', head)
-    extra = f'<link rel="canonical" href="{url}">\n' + "".join(f'<script type="application/ld+json">{json.dumps(s)}</script>\n' for s in schema) + f"<style>{CSS}</style>\n"
-    head = head.replace('<link rel="stylesheet" href="/assets/site.css">', '<link rel="stylesheet" href="/assets/site.css">\n' + extra)
+def crumbs(trail):
+    """The links above a heading, and the same trail for search engines. The last one is this page."""
+    links = " / ".join(f'<a href="{u}">{esc(n)}</a>' for n, u in trail[:-1])
+    schema = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(trail)]}
+    return f'<div class="crumb">{links} / {esc(trail[-1][0])}</div>', schema
 
-    who, role, face = p["who"]
-    img = f'<img src="/img/team/{face}-face.webp" alt="" width="34" height="34">'
-    go = lambda label, cls: f'<a class="btn {cls} btn-lg" data-try href="{esc(try_link(p["prompt"]))}">{label} <span class="arr">→</span></a>'
-    rows = "".join(f'<li><button type="button" aria-pressed="{"true" if i == 0 else "false"}">{logo(p["apps"][0], 26)}<span>{esc(r["name"])}</span><em>{esc(r["value"])}</em><small>{esc(r["why"])}</small></button></li>' for i, r in enumerate(p["rows"]))
+
+def faq_schema(faqs):
+    return {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs]}
+
+
+def head_for(title, desc, path, schema):
+    head = re.sub(r"<title>.*?</title>", lambda _: f"<title>{esc(title)}</title>", B.HEAD)
+    head = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{esc(desc)}">', head)
+    extra = f'<link rel="canonical" href="{SITE}{path}">\n' + "".join(f'<script type="application/ld+json">{json.dumps(s)}</script>\n' for s in schema) + f"<style>{CSS}</style>\n"
+    return head.replace('<link rel="stylesheet" href="/assets/site.css">', '<link rel="stylesheet" href="/assets/site.css">\n' + extra)
+
+
+def face(who, size=34):
+    return f'<img src="/img/team/{who.lower()}-face.webp" alt="" width="{size}" height="{size}" loading="lazy">'
+
+
+def mini(names):
+    return f'<div class="uc-mini">{"".join(logo(n, 26) for n in names)}</div>' if names else ""
+
+
+def card(p, tag="h3"):
+    """A job as a card that opens its page."""
+    words = " ".join([p["name"], p["line"], p["who"], *p["apps"], *p["or"]]).lower()
+    return f'<a class="uc-card" href="/use-cases/{p["slug"]}/" data-words="{esc(words)}">{figure(p["steps"][0][0])}<{tag}>{esc(p["name"])}</{tag}><p>{esc(p["line"])}</p><div class="uc-foot"><span>{face(p["who"], 26)}{p["who"]}</span>{mini(p["apps"] + p["sees"][:3])}</div></a>'
+
+
+def page(p):
+    dept = DEPTS[p["dept"]]
+    path = f"/use-cases/{p['slug']}/"
+    crumb, trail = crumbs([("Home", "/"), ("Use cases", "/use-cases/"), (dept["name"], f"/use-cases/{p['dept']}/"), (p["name"], path)])
+    head = head_for(p["title"], p["desc"], path, [faq_schema(p["faqs"]), trail])
+
+    who, role = p["who"], TEAM[p["who"]]
+    img = face(who)
+    mark = lambda r: logo(r["app"], 26) if r["app"] else ""
+    go = lambda label, cls: f'<a class="btn {cls} btn-lg" data-try href="{esc(try_link(p))}">{label} <span class="arr">→</span></a>'
+    rows = "".join(f'<li><button type="button" aria-pressed="{"true" if i == 0 else "false"}">{mark(r)}<span>{esc(r["name"])}</span><em>{esc(r["value"])}</em><small>{esc(r["why"])}</small></button></li>' for i, r in enumerate(p["rows"]))
     # Odd pieces are the words to fill in.
     words = "".join(f'<input value="{esc(w)}" aria-label="{esc(w)}, change this" size="{len(w) + 1}">' if i % 2 else with_picks(w) for i, w in enumerate(FILL.split(p["prompt"])))
-    mini = lambda names: f'<div class="uc-mini">{"".join(logo(n, 26) for n in names)}</div>' if names else ""
     steps = "".join(f"<li>{figure(f)}<b>{esc(a)}</b><p>{esc(b)}</p>{mini(apps)}</li>" for f, a, b, apps in p["steps"])
     others = [n for n in CAN_USE[who] if n not in p["apps"]]
     names = list(LOGO)
     belt = lambda some, cls: f'<div class="uc-belt {cls}">{"".join(f"<span{hide}>{logo(n, 34)}{esc(n)}</span>" for hide in ("", ' aria-hidden="true"') for n in some)}</div>'
     sliders = "".join(f'<label><span>{esc(n)} <output></output></span><input type="range" min="{lo}" max="{hi}" step="{st}" value="{v}" data-unit="{u}"></label>' for n, lo, hi, st, v, u in p["calc"]["sliders"])
-    more = "".join(f"<div>{figure(f)}<h3>{esc(a)}</h3><p>{esc(b)}</p>{mini(apps)}</div>" for f, a, b, apps in p["more"])
-    data = json.dumps({"rows": p["rows"], "sent": p["sent"], "app": APP, "max": ASK_MAX, "times": p["calc"]["times"], "unit": p["calc"]["unit"], "full": p["calc"]["full"]}).replace("<", "\\u003c")
+    more = "".join(card(BY_SLUG[m]) for m in p["more"])
+    works = f'Works with <div class="uc-apps">{chips(p["apps"])}</div>' if p["apps"] else f'Checks <div class="uc-apps">{chips(p["sees"])}</div>' if p["sees"] else "Nothing to connect first"
+    acts = '''<span id="uc-ask"><button type="button" class="yes" id="uc-yes">Approve</button> <button type="button" id="uc-no">Skip</button></span><span class="ok" id="uc-done" hidden></span>''' if p["sent"] else esc(p["foot"])
+    chip_row = "".join(f'<span class="on">{logo(n, 24)}{esc(n)}</span>' for n in p["apps"] + p["sees"]) + "".join(f"<span>{logo(n, 24)}{esc(n)}</span>" for n in others)
+    data = json.dumps({"slug": p["slug"], "label": p["label"], "rows": p["rows"], "sent": p["sent"], "skip": p["skip"], "app": APP, "max": ASK_MAX, "times": p["calc"]["times"], "unit": p["calc"]["unit"], "full": p["calc"]["full"]}).replace("<", "\\u003c")
 
     body = f'''<main id="top">
   <section class="uc-hero">
     <div class="wrap">
       <div>
-        <div class="crumb"><a href="/">Home</a> / Use cases / {esc(p["dept"])}</div>
+        {crumb}
         <h1>{esc(p["h1"][0])} <span class="clay">{esc(p["h1"][1])}</span></h1>
         <p class="lead">{esc(p["lead"])}</p>
         <div class="hero-ctas">{go("Try it free", "btn-dark")}<a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
         <p class="uc-small">Free for 14 days. No card needed.</p>
-        <div class="uc-with">Works with <div class="uc-apps">{chips(p["apps"])}</div></div>
+        <div class="uc-with">{works}</div>
         <div class="uc-by">{img}<span><b>{who}</b>, your {role}, does this one</span></div>
       </div>
       <div>
         <div class="uc-demo" role="group" aria-label="A sample result you can try">
-          <div class="uc-bar"><span>{"".join(logo(n, 18) for n in p["apps"])}{esc(p["when"])}</span><span>Sample</span></div>
+          <div class="uc-bar"><span>{"".join(logo(n, 18) for n in p["apps"] + p["sees"])}{esc(p["when"])}</span><span>Sample</span></div>
           <div class="uc-chat">
             <div class="uc-me">{esc(p["asked"])}</div>
             <div class="uc-say">{img}<div><b class="who">{who}</b>{esc(p["answer"])}
-              <ul class="uc-rows">{rows}</ul>
-              <div class="uc-draft"><small class="uc-from">{logo(p["sends"], 18)}<span id="uc-to"></span></small><p id="uc-text"></p>
-                <div class="uc-acts" aria-live="polite"><span id="uc-ask"><button type="button" class="yes" id="uc-yes">Approve</button> <button type="button" id="uc-no">Skip</button></span><span class="ok" id="uc-done" hidden></span></div>
+              <ul class="uc-rows{"" if p["rows"][0]["app"] else " bare"}">{rows}</ul>
+              <div class="uc-draft"><small class="uc-from">{logo(p["sends"], 18) if p["sends"] else ""}<span id="uc-to"></span></small><p id="uc-text"></p>
+                <div class="uc-acts" aria-live="polite">{acts}</div>
               </div></div></div>
           </div>
         </div>
-        <p class="uc-note">Go ahead, press the buttons. The names and numbers are made up.</p>
+        <p class="uc-note">{"Go ahead, press the buttons." if p["sent"] else "Tap a line to read it."} The names and numbers are made up.</p>
       </div>
     </div>
   </section>
@@ -307,17 +384,17 @@ def page(p):
   </section>
 
   <section class="uc-world"><div class="wrap">
-    <h2 class="big">{who} works in <span class="clay">the apps you have.</span></h2>
+    <h2 class="big">{esc(p["world_head"][0])} <span class="clay">{esc(p["world_head"][1])}</span></h2>
     <p class="lead">{esc(p["world"])}</p>
     {scene(p)}
-    <div class="uc-apps">{"".join(f'<span class="on">{logo(n, 24)}{esc(n)}</span>' for n in p["apps"])}{"".join(f"<span>{logo(n, 24)}{esc(n)}</span>" for n in others)}</div>
+    <div class="uc-apps">{chip_row}</div>
   </div></section>
 
   <section class="uc-sec uc-tint"><div class="wrap">
     <h2 class="big">How it works</h2>
     <ol class="uc-steps">{steps}</ol>
     <div class="uc-facts">
-      <div class="uc-fact">{figure("plug")}<h3>What you connect</h3><div class="uc-apps">{chips(p["apps"] + p["or"])}</div><p>{esc(p["apps_note"])}</p></div>
+      <div class="uc-fact">{figure("plug")}<h3>What you {"connect" if p["apps"] else "need"}</h3>{f'<div class="uc-apps">{chips(p["apps"] + p["or"])}</div>' if p["apps"] else ""}<p>{esc(p["apps_note"])}</p></div>
       <div class="uc-fact">{figure("clock")}<h3>When it runs</h3><p>{esc(p["runs"])}</p></div>
       <div class="uc-fact">{figure("gate")}<h3>What needs your OK</h3><p>{esc(p["ok"])}</p></div>
     </div>
@@ -346,122 +423,121 @@ def page(p):
     return head + body + faq + final + B.FOOTER.replace("</body>", tail + "</body>")
 
 
-PAGES = [
-    {
-        "slug": "follow-up-on-quiet-quotes",
-        "dept": "Sales",
-        "name": "Follow up on quiet quotes",
-        "title": "Follow Up on Quiet Quotes Automatically | Morning Telos",
-        "desc": "Midas finds the quotes nobody answered, drafts a friendly follow-up for each one, and waits for your OK. Try the sample, then use it free for 14 days.",
-        "h1": ("Follow up on every quote", "that went quiet."),
-        "lead": "You sent the price, and then nothing. Midas checks for quiet quotes each morning and drafts a kind nudge for each one, so good jobs don't slip away while you're busy.",
-        "who": ("Midas", "AI sales rep", "midas"),
-        "when": "Tuesday, 8:00 AM",
-        "asked": "Which quotes went quiet?",
-        "answer": "Three quotes have had no answer for 3 days or more. I drafted a note for each one.",
-        "rows": [
-            {"name": "Maria Ortiz, kitchen remodel", "value": "$8,400", "why": "Sent 5 days ago, asked about finish dates", "to": "Maria", "draft": "Hi Maria,\n\nI wanted to check in on the kitchen quote. You asked about finishing before your family visits in March, and we can still make that work if we start by February 9.\n\nWould a quick call on Thursday help?"},
-            {"name": "Glen Park Dental, new lighting", "value": "$3,150", "why": "Sent 4 days ago, no reply yet", "to": "Glen Park Dental", "draft": "Hi Dr. Shah,\n\nJust making sure the lighting quote reached you. We can do the work on a Saturday, so you won't need to close.\n\nDo you have any questions I can answer?"},
-            {"name": "Tom Becker, deck repair", "value": "$1,900", "why": "Sent 9 days ago, asked about price", "to": "Tom", "draft": "Hi Tom,\n\nYou mentioned the deck quote was a little over budget. If we keep the current railings, it comes down to $1,450 and the rest of the work stays the same.\n\nWant me to send that version?"},
-        ],
-        "sent": "In the real app, the email goes out from your own inbox.",
-        "prompt": "Every weekday at [8 AM], find quotes in {Pipedrive|HubSpot|Salesforce} with no reply after [3 days]. Draft a short, friendly follow-up for each one from my {Gmail|Outlook}. Mention what they asked about. Show me every draft first, and don't send anything until I say yes.",
-        "try_lead": "Change the orange words and pick your own apps. Then one click takes you to Midas with your message typed in and ready to send.",
-        "steps": [
-            ("search", "Finds the quiet ones", "Midas looks through your open deals for quotes with no reply after the number of days you picked.", ["Pipedrive"]),
-            ("drawer", "Reads the history", "He checks your last emails with that person, so the note mentions what they really asked.", ["Gmail"]),
-            ("pen", "Drafts each note", "You get a short email for each quote, written the way you talk to customers.", ["Gmail"]),
-            ("stamp", "Waits for you", "Approve, change or skip each one. Tomorrow he checks again.", []),
-        ],
-        "apps": ["Pipedrive", "Gmail"],
-        "or": ["HubSpot", "Salesforce", "Outlook"],
-        "sends": "Gmail",
-        "world": "For this job he reads your quotes in Pipedrive and writes from your Gmail. He can use the others too, once you connect them.",
-        "apps_note": "You need one place for your quotes and one for your email. You sign in once, and there's nothing to install.",
-        "runs": "Every weekday morning at the time you pick. You can also ask any time in chat.",
-        "ok": "Every email. Midas can't send a follow-up until you approve it, unless you turn on autopilot for him.",
-        "calc": {
-            "head": "What quiet quotes could be worth",
-            "lead": "Move the sliders to match a normal month. It's a rough guess to help you decide if this is worth your time.",
-            "sliders": [("Quotes that go quiet each month", 1, 40, 1, 10, ""), ("Average quote", 100, 10000, 100, 1500, "$"), ("Quiet quotes a follow-up wins back", 1, 30, 1, 10, "%")],
-            "times": 1,
-            "shows": "coins",
-            "full": 20000,
-            "unit": "$",
-            "label": "Extra work won each month",
-            "note": "This is your own estimate, not a promise. The share you win back is the biggest guess, so start low.",
-        },
-        "more": [("mailbox", "Reply to new leads in minutes", "Drafts a first reply to every new inquiry, with times to talk.", ["Gmail", "Calendly"]), ("dominoes", "Wake up stalled deals", "Lists deals with no activity in 14 days and drafts the next message.", ["HubSpot", "Gmail"]), ("calendar", "Chase overdue invoices", "Finds late invoices and drafts a polite reminder for each one.", ["QuickBooks", "Gmail"])],
-        "faq_title": "Questions about quote follow-up",
-        "faqs": [
-            ("Will Midas email my customers without asking me?", "No. Each follow-up waits in your approvals until you say yes. If you come to trust him with it, you can turn on autopilot, and you can turn it off again at any time."),
-            ("How long should I wait before following up on a quote?", "Three working days is a good place to start for most small jobs. People often need longer for big ones, so you might pick a week if your quotes are over $10,000."),
-            ("What if someone already replied?", "Midas checks your inbox before he drafts, and he leaves out people who answered. It still helps to glance at the list, because he can't see a phone call you didn't write down."),
-            ("Do I need a CRM?", "It helps, but you can start without one. Tell Midas to look for quotes in your sent email instead, and he'll work from there."),
-            ("What does it cost?", "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month."),
-        ],
-        "final": "Hand Midas your quiet quotes and see the first drafts today.",
-    },
-    {
-        "slug": "chase-overdue-invoices",
-        "dept": "Finance",
-        "name": "Chase overdue invoices",
-        "title": "Chase Overdue Invoices Automatically | Morning Telos",
-        "desc": "Midas finds late invoices in QuickBooks, drafts a polite reminder for each one, and waits for your OK. Try the sample, then use it free for 14 days.",
-        "h1": ("Get paid on time", "without the awkward emails."),
-        "lead": "Asking for money is nobody's favorite job. Midas watches QuickBooks for late invoices and drafts a polite reminder that fits how late each one is.",
-        "who": ("Midas", "AI sales rep", "midas"),
-        "when": "Monday, 9:00 AM",
-        "asked": "Who owes us money?",
-        "answer": "Three invoices are late, $4,720 in total. I matched the tone to how late each one is.",
-        "rows": [
-            {"name": "Bloom Bakery, invoice 1042", "value": "$620", "why": "3 days late, usually pays on time", "to": "Bloom Bakery", "draft": "Hi Ana,\n\nA quick note that invoice 1042 for $620 was due on Friday. It may have slipped past in a busy week.\n\nYou can pay with the link on the invoice. Thank you!"},
-            {"name": "Harbor Gym, invoice 1031", "value": "$1,800", "why": "16 days late, second reminder", "to": "Harbor Gym", "draft": "Hi Chris,\n\nInvoice 1031 for $1,800 is now 16 days past due. Could you tell me which day we can expect it?\n\nIf something looks wrong on the invoice, let me know and I'll fix it today."},
-            {"name": "Lane & Co, invoice 1017", "value": "$2,300", "why": "41 days late, no reply twice", "to": "Lane & Co", "draft": "Hi Jordan,\n\nInvoice 1017 for $2,300 is 41 days late, and I haven't heard back from you yet.\n\nIf paying it all at once is hard, we can split it into two payments. Please reply by Friday so we can agree on a plan."},
-        ],
-        "sent": "In the real app, the reminder goes out from your own inbox.",
-        "prompt": "Every [Monday] at [9 AM], check {QuickBooks} for invoices more than [3 days] late. Draft a polite reminder for each one from my {Gmail|Outlook}, a little firmer the later it is. Offer a payment plan after [30 days]. Show me every draft first, and don't send anything until I say yes.",
-        "try_lead": "Change the orange words and pick your own apps. Then one click takes you to Midas with your message typed in and ready to send.",
-        "steps": [
-            ("calendar", "Checks QuickBooks", "Midas lists every unpaid invoice past its due date and how late it is.", ["QuickBooks"]),
-            ("drawer", "Looks for a reason", "He checks your recent emails, in case the customer already asked a question.", ["Gmail"]),
-            ("faders", "Matches the tone", "A few days late gets a light reminder. A month late gets a clear date and a way to split it.", []),
-            ("stamp", "Waits for you", "Approve, change or skip each one, so a good customer never gets the wrong note.", []),
-        ],
-        "apps": ["QuickBooks", "Gmail"],
-        "or": ["Outlook"],
-        "sends": "Gmail",
-        "world": "For this job he reads your invoices in QuickBooks and writes from your Gmail. He can use the others too, once you connect them.",
-        "apps_note": "You need QuickBooks and one email app. You sign in once, and there's nothing to install.",
-        "runs": "Once a week on the day you pick. You can also ask any time in chat.",
-        "ok": "Every reminder. Midas can't email a customer until you approve it, unless you turn on autopilot for him.",
-        "calc": {
-            "head": "How much time you could get back",
-            "lead": "Move the sliders to match a normal month. It's a rough guess to help you decide if this is worth your time.",
-            "sliders": [("Late invoices each month", 1, 60, 1, 12, ""), ("Reminders for each one", 1, 5, 1, 2, ""), ("Minutes to check and write one", 2, 30, 1, 10, " min")],
-            "times": 12 / 60,
-            "shows": "hourglass",
-            "full": 400,
-            "unit": " hours",
-            "label": "Time spent chasing each year",
-            "note": "You'll still spend a moment reading each draft, so you won't get every minute back.",
-        },
-        "more": [("steps", "Weekly cash summary", "Shows money in, money out and what's still owed.", ["QuickBooks"]), ("plane", "Remind before an invoice is due", "Sends a friendly note three days ahead.", ["QuickBooks", "Gmail"]), ("search", "Follow up on quiet quotes", "Finds quotes with no answer and drafts a friendly nudge for each one.", ["Pipedrive", "Gmail"])],
-        "faq_title": "Questions about late invoices",
-        "faqs": [
-            ("Will this upset my customers?", "It shouldn't. The first reminder assumes they forgot, which is usually true, and you read every note before it goes. If a customer is having a hard time, skip them or call them yourself."),
-            ("When should I send the first reminder?", "Around three days after the due date works well for most businesses. It leaves time for a bank transfer to arrive, and the job is still fresh in their mind."),
-            ("Can Midas take the payment?", "No. He writes the reminder, and your customer pays the way they do now, such as the link on your QuickBooks invoice."),
-            ("Does it work with Xero or FreshBooks?", "Not yet. Today it reads invoices from QuickBooks."),
-            ("What does it cost?", "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month."),
-        ],
-        "final": "Let Midas find the late ones and see the first drafts today.",
-    },
-]
+def index_page(title, desc, path, trail, hero, body, faqs=()):
+    """The library and the department pages: cards that open the jobs."""
+    crumb, schema = crumbs(trail)
+    find = """<script>
+(() => {
+  const box = document.querySelector(".uc-find");
+  if (!box) return;
+  box.addEventListener("input", () => {
+    const words = box.value.toLowerCase().split(" ").filter(Boolean);
+    let any = false;
+    document.querySelectorAll(".uc-dept").forEach((d) => {
+      let shown = 0;
+      d.querySelectorAll(".uc-card").forEach((c) => { const on = words.every((w) => c.dataset.words.includes(w)); c.hidden = !on; c.style.display = on ? "" : "none"; if (on) shown++; });
+      d.hidden = !shown;
+      any = any || shown > 0;
+    });
+    document.querySelector(".uc-none").hidden = any;
+  });
+})();
+</script>
+"""
+    faq = B.faq_block("Good to know", [(esc(a), esc(b)) for a, b in faqs]) if faqs else ""
+    final = re.sub(r"<p>Tell us where your business.*?</p>", "<p>Pick one job, change a few words, and see what comes back.</p>", B.FINAL)
+    tail = find + '<script src="/assets/figures.js" defer></script>\n'
+    return (head_for(title, desc, path, [schema] + ([faq_schema(faqs)] if faqs else []))
+            + f'<main id="top">\n<section class="uc-lib"><div class="wrap"><div>{crumb}{hero}</div></div></section>\n{body}\n' + faq + final + B.FOOTER.replace("</body>", tail + "</body>"))
+
+
+def jump(now=""):
+    here = lambda k: ' aria-current="page"' if k == now else ""
+    return '<nav class="uc-jump" aria-label="Departments">' + "".join(f'<a href="/use-cases/{k}/"{here(k)}>{esc(d["name"])}</a>' for k, d in DEPTS.items()) + "</nav>"
+
+
+def library():
+    hero = (f'<h1>Pick a job. <span class="clay">See it done.</span></h1><p class="lead">{len(PAGES)} jobs your AI team can take on, sorted by department. Open one, change the words to fit your business, and try it.</p>'
+            f'<input class="uc-find" type="search" placeholder="Search, like invoices or HubSpot" aria-label="Search the jobs">{jump()}</div><div>{figure("table")}')
+    body = '<p class="uc-none wrap" role="status" hidden>No job matches that. Try one word, like email.</p>'
+    for i, (k, d) in enumerate(DEPTS.items()):
+        jobs = [p for p in PAGES if p["dept"] == k]
+        body += f'<section class="uc-dept{" uc-tint" if i % 2 else ""}" id="{k}"><div class="wrap"><div class="uc-dept-h"><h2 class="big">{esc(d["name"])}</h2><a href="/use-cases/{k}/">More on {esc(d["name"].lower())} →</a></div><p class="lead">{esc(d["short"])}</p><div class="uc-more">{"".join(card(p) for p in jobs)}</div></div></section>'
+    return index_page(f"{len(PAGES)} Jobs Your AI Team Can Do | Morning Telos", "Browse jobs an AI team can do for a small business, from chasing invoices to planning posts. Try any of them free for 14 days.", "/use-cases/", [("Home", "/"), ("Use cases", "/use-cases/")], hero, body)
+
+
+def dept_page(k):
+    d = DEPTS[k]
+    jobs = [p for p in PAGES if p["dept"] == k]
+    path = f"/use-cases/{k}/"
+    hero = f'<h1>{esc(d["h1"][0])} <span class="clay">{esc(d["h1"][1])}</span></h1><p class="lead">{esc(d["lead"])}</p>{jump(k)}</div><div>{figure(d["figure"])}'
+    start = "".join(f"<div>{figure(f)}<b>{esc(a)}</b><p>{esc(b)}</p></div>" for f, a, b in d["start"])
+    body = (f'<section class="uc-dept"><div class="wrap"><div class="uc-more">{"".join(card(p, "h2") for p in jobs)}</div></div></section>'
+            f'<section class="uc-sec uc-tint"><div class="wrap"><h2 class="big">Where to start</h2><div class="uc-start">{start}</div></div></section>')
+    return index_page(d["title"], d["desc"], path, [("Home", "/"), ("Use cases", "/use-cases/"), (d["name"], path)], hero, body, d["faqs"])
+
+
+COST = ("What does it cost?", "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month.")
+REPEAT = "It runs once when you send the message. To repeat it, save the same words on the Routines page and pick the days and time."
+SMALL = {"a", "an", "and", "are", "before", "by", "for", "from", "in", "into", "is", "of", "on", "or", "that", "the", "to", "who", "with", "your"}
+
+
+def title_case(name):
+    return " ".join(w if i and w in SMALL else w[0].upper() + w[1:] for i, w in enumerate(name.split()))
+
+
+def fill(p):
+    """The parts of a job that follow from the others, then the checks every page has to pass."""
+    p["slug"] = re.sub(r"[^a-z0-9]+", "-", p["name"].lower()).strip("-")
+    for k, v in {"apps": [], "or": [], "sees": [], "sends": None, "sent": None, "skip": "Skipped. Nothing was sent.", "foot": "This one only reads. Nothing was changed."}.items():
+        p.setdefault(k, v)
+    mail = p["sends"] in ("Gmail", "Outlook")
+    p.setdefault("label", "Draft to " if mail else "")
+    if mail and not p["sent"]:
+        p["sent"] = "In the real app, the email goes out from your own inbox."
+    p.setdefault("title", f"{title_case(p['name'])} with AI | Morning Telos")
+    p.setdefault("desc", f"{p['line']} Try the sample, then use it free for 14 days.")
+    p.setdefault("try_lead", "Change the orange words" + (" and pick your own apps" if PICK.search(p["prompt"]) else "") + f". One click takes you to {p['who']} with your message typed in and ready to send.")
+    p.setdefault("world_head", (f"{p['who']} works in", "the apps you have."))
+    first = (p["apps"] + p["sees"] + [None])[0]
+    p["rows"] = [dict(zip(("name", "value", "why", "to", "draft", "app"), (*r, first)[:6] if len(r) == 5 else r)) for r in p["rows"]]
+    p["runs"] = (REPEAT if p["freq"] != "ask" else "Whenever you ask in chat.") + " " + p["runs"]
+    c = p["calc"]
+    p["calc"] = {**dict(zip(("head", "sliders", "times", "shows", "full", "unit", "label", "note"), c)), "lead": "Move the sliders to match your business. It's a rough guess to help you decide if this is worth your time."}
+    p["faqs"] = [*p["faqs"], COST]
+    check(p)
+
+
+def check(p):
+    s = p["slug"]
+    ok = lambda yes, why: yes or sys.exit(f"{s}: {why}")
+    n = len(plain_text(p["prompt"]))
+    ok(n <= ASK_MAX, f"the message is {n} characters, over {ASK_MAX}")
+    ok(p["dept"] in DEPTS and p["freq"] in ("daily", "weekly", "ask"), "dept or freq")
+    ok(len(p["title"]) <= 70, f"the title is {len(p['title'])} characters")
+    ok(70 <= len(p["desc"]) <= 165, f"the description is {len(p['desc'])} characters")
+    ok(len(p["rows"]) == 3 and len(p["steps"]) == 4 and len(p["faqs"]) == 5 and len(p["more"]) == 3, "needs 3 rows, 4 steps, 4 questions and 3 related jobs")
+    ok(s not in p["more"] and all(m in BY_SLUG for m in p["more"]), "a related job doesn't exist")
+    ok({f for f, *_ in p["steps"]} <= FIGURES and len({f for f, *_ in p["steps"]}) == 4, "the steps' drawings")
+    picks = [n for w in PICK.findall(p["prompt"]) for n in w.split("|")]
+    used = {*p["apps"], *p["or"], *picks, *(n for st in p["steps"] for n in st[3])} | ({p["sends"]} if p["sends"] else set())
+    ok(used <= {*CAN_USE[p["who"]], *p["sees"]}, f"{p['who']} can't use {used - set(CAN_USE[p['who']])}")
+    ok({*picks} <= {*p["apps"], *p["or"]}, "a pick isn't in apps or or")
+    ok("\u2014" not in json.dumps(p, ensure_ascii=False), "has a long dash")
+
+
+SITE = "https://morningtelos.com"
+BY_SLUG = {re.sub(r"[^a-z0-9]+", "-", p["name"].lower()).strip("-"): p for p in PAGES}
+for job in PAGES:
+    fill(job)
+assert len(BY_SLUG) == len(PAGES) and not set(BY_SLUG) & set(DEPTS), "two pages share an address"
 
 if __name__ == "__main__":
-    for p in PAGES:
-        out = B.ROOT / "use-cases" / p["slug"] / "index.html"
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(page(p))
-        print("wrote", out.relative_to(B.ROOT.parent))
+    import build_agent
+    out = {"": library(), **{k: dept_page(k) for k in DEPTS}, **{p["slug"]: page(p) for p in PAGES}}
+    for slug, text in out.items():
+        f = B.ROOT / "use-cases" / slug / "index.html"
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(text)
+    build_agent.sitemap([f"{SITE}/use-cases/{s}/" if s else f"{SITE}/use-cases/" for s in out])
+    print("wrote", len(out), "pages")
