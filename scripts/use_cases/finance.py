@@ -2,12 +2,12 @@
 
 JOBS = [
     dict(
-        name="Chase overdue invoices", who="sales", freq="weekly",
-        title="Chase Overdue Invoices Automatically | Morning Telos",
-        line="Finds late invoices in QuickBooks and drafts a polite reminder for each one.",
-        h1=("Get paid on time", "without the awkward emails."),
-        lead="Asking for money is nobody's favorite job. Telos checks QuickBooks for late invoices and drafts a polite reminder that fits how late each one is.",
-        when="Monday, 9:00 AM", asked="Which invoices are late?",
+        name="Send friendly invoice reminders", slug="chase-overdue-invoices", who="sales", freq="weekly",
+        title="Overdue Invoice Reminders, Written for You | Morning Telos",
+        line="Finds open invoices in QuickBooks and drafts a polite reminder for each one.",
+        h1=("Get paid on time,", "and keep it friendly."),
+        lead="Most people pay after a kind reminder. Telos checks QuickBooks for invoices past their date and drafts a polite note that fits how long each one has been open.",
+        when="Monday, 9:00 AM", asked="Which invoices need a reminder?",
         answer="Three invoices are late, $4,720 in total. I matched the tone to how late each one is.",
         rows=[
             ("Bloom Bakery, invoice 1042", "$620", "3 days late, usually pays on time", "Bloom Bakery", "Hi Ana,\n\nA quick note that invoice 1042 for $620 was due on Friday. It may have slipped past in a busy week.\n\nYou can pay with the link on the invoice. Thank you!"),
@@ -27,16 +27,16 @@ JOBS = [
         apps_note="You need your invoices in QuickBooks or a Google Sheet, and one email app. There's nothing to install.",
         runs="Once a week suits most businesses, on a day when you have time to read the drafts.",
         ok="Every reminder. Telos can't email a customer until you approve it, unless you turn on autopilot for it.",
-        calc=("How much time you could get back", [("Late invoices each month", 1, 60, 1, 12, ""), ("Reminders for each one", 1, 5, 1, 2, ""), ("Minutes to check and write one", 2, 30, 1, 10, " min")], 12 / 60, "hourglass", 400, " hours", "Time spent chasing each year", "You'll still spend a moment reading each draft, so you won't get every minute back."),
+        calc=("How much time you could get back", [("Late invoices each month", 1, 60, 1, 12, ""), ("Reminders for each one", 1, 5, 1, 2, ""), ("Minutes to check and write one", 2, 30, 1, 10, " min")], 12 / 60, "hourglass", 400, " hours", "Time spent on reminders each year", "You'll still spend a moment reading each draft, so you won't get every minute back."),
         more=["list-who-owes-you-money", "remind-before-an-invoice-is-due", "follow-up-on-quiet-quotes"],
-        faq_title="Questions about late invoices",
+        faq_title="Questions about invoice reminders",
         faqs=[
             ("Will this upset my customers?", "It shouldn't. The first reminder assumes they forgot, which is usually true, and you read every note before it goes. If a customer is having a hard time, skip them or call them yourself."),
             ("When should I send the first reminder?", "Around three days after the due date works well for most businesses. It leaves time for a bank transfer to arrive, and the job is still fresh in their mind."),
             ("Can Telos take the payment?", "No. It writes the reminder, and your customer pays the way they do now, such as the link on your QuickBooks invoice."),
             ("Does it work with Xero or FreshBooks?", "Not yet. Today it reads invoices from QuickBooks."),
         ],
-        final="Let Telos find the late ones and see the first drafts today.",
+        final="Let Telos find your open invoices and see the first drafts today.",
     ),
     dict(
         name="Weekly cash summary", who="sales", freq="weekly",
@@ -74,10 +74,10 @@ JOBS = [
         final="Ask Telos about your week and read the answer in a minute.",
     ),
     dict(
-        name="List who owes you money", who="sales", freq="weekly",
-        line="Lists every unpaid invoice by customer and age, so you know who to talk to first.",
-        h1=("See who owes you,", "how much and since when."),
-        lead="You know some money is out there. You may not know that half of it sits with one customer. Telos groups your unpaid invoices by person and puts the ones that matter on top.",
+        name="See the money coming in", slug="list-who-owes-you-money", who="sales", freq="weekly",
+        line="Lists every open invoice by customer and age, so you know who to talk to first.",
+        h1=("See the money coming in,", "customer by customer."),
+        lead="Know who to call first and how much it's worth. Telos groups your open invoices by person and puts the ones that matter on top.",
         when="Wednesday, 10:00 AM", asked="Who owes us money right now?",
         answer="Eleven customers owe you $23,150 in total. Three of them make up most of it.",
         rows=[
@@ -97,7 +97,7 @@ JOBS = [
         apps_note="QuickBooks or a Google Sheet, with payments marked as received. Otherwise people who paid will look like they owe you.",
         runs="Look at it weekly, and again before you take on more work for a slow payer.",
         ok="Nothing, since this is a list for your eyes only.",
-        calc=("What late money is costing you", [("Owed to you right now", 500, 200000, 500, 15000, "$"), ("Share that's late", 5, 90, 5, 40, "%"), ("Share of late money you may never see", 1, 40, 1, 8, "%")], 1, "coins", 10000, "$", "At risk today", "Older debts are the riskiest, so start your calls with those."),
+        calc=("What a few calls could bring in", [("Owed to you right now", 500, 200000, 500, 15000, "$"), ("Share that's late", 5, 90, 5, 40, "%"), ("Share of late money you may never see", 1, 40, 1, 8, "%")], 1, "coins", 10000, "$", "Worth calling about today", "Older debts are the riskiest, so start your calls with those."),
         more=["chase-overdue-invoices", "look-ahead-at-cash", "remind-before-an-invoice-is-due"],
         faq_title="Questions about money you're owed",
         faqs=[
@@ -106,13 +106,13 @@ JOBS = [
             ("Can I see one customer's full history?", "Yes. Ask about them by name and Telos will list their invoices and payments."),
             ("Should I stop working for someone who's late?", "That's your call, and it often helps to talk first. You could finish the current job and ask for a deposit on the next one."),
         ],
-        final="Find out who owes you what, sorted by who to call first.",
+        final="See your open invoices, sorted by who to call first.",
     ),
     dict(
         name="Remind before an invoice is due", who="sales", freq="daily",
         line="Writes a friendly heads-up a few days before each invoice is due, for you to approve.",
-        h1=("A friendly nudge,", "before it's ever late."),
-        lead="Most late payments start with someone forgetting. A short note a few days early feels helpful rather than pushy, and it saves you both the awkward one later.",
+        h1=("A friendly nudge,", "right on time."),
+        lead="A short note a few days early feels helpful, and it makes paying on time easy. Telos finds the invoices coming up and drafts one for each customer.",
         when="Tuesday, 8:45 AM", asked="What's due soon?",
         answer="Three invoices are due by Friday. I wrote a short heads-up for each one.",
         rows=[
@@ -132,7 +132,7 @@ JOBS = [
         apps_note="QuickBooks or a Google Sheet with a due date on each invoice, plus the email your customers know.",
         runs="Every weekday is best, since something can come due on any of them.",
         ok="Each note, before it's sent. Autopilot is there if you'd rather not check these, and it's off unless you turn it on.",
-        calc=("What paying on time is worth", [("Invoices each month", 5, 300, 5, 30, ""), ("Share that end up late today", 5, 80, 5, 30, "%"), ("Minutes you spend on a late one", 5, 60, 5, 20, " min")], 12 / 60, "hourglass", 400, " hours", "Spent on late payers each year", "A reminder won't fix every late payer. It mostly helps the ones who simply forgot."),
+        calc=("What paying on time is worth", [("Invoices each month", 5, 300, 5, 30, ""), ("Share that end up late today", 5, 80, 5, 30, "%"), ("Minutes you spend on a late one", 5, 60, 5, 20, " min")], 12 / 60, "hourglass", 400, " hours", "Hours you could get back each year", "A reminder won't fix every late payer. It mostly helps the ones who simply forgot."),
         more=["chase-overdue-invoices", "thank-people-when-they-pay", "turn-estimates-into-invoices"],
         faq_title="Questions about early reminders",
         faqs=[
@@ -147,7 +147,7 @@ JOBS = [
         name="Thank people when they pay", who="sales", freq="daily",
         line="Notices new payments in QuickBooks and drafts a short, personal thank-you for each one.",
         h1=("Say thanks", "the day they pay."),
-        lead="Everyone hears from you when they're late. Hardly anyone hears from you when they pay. Telos spots new payments and drafts a warm line or two that people remember.",
+        lead="A thank-you after a payment is a lovely surprise. Telos spots new payments and drafts a warm line or two that people remember.",
         when="Thursday, 4:30 PM", asked="Who paid us today?",
         answer="Three payments came in. I drafted a thank-you for each one.",
         rows=[
@@ -203,7 +203,7 @@ JOBS = [
         apps_note="QuickBooks or a Google Sheet for the numbers, and Slack for the note. Pick a channel that only the right people can see.",
         runs="Ten minutes before your first meeting is a good moment.",
         ok="The Slack post, every time. Reading your books doesn't need approval.",
-        calc=("Time lost to \"did they pay yet?\"", [("People who ask about money", 1, 20, 1, 4, ""), ("Times each of them asks a week", 1, 10, 1, 3, ""), ("Minutes to find the answer", 1, 20, 1, 5, " min")], 50 / 60, "hourglass", 300, " hours", "Spent answering each year", "The note only helps if your books are updated most days."),
+        calc=("Time spent on \"did they pay yet?\"", [("People who ask about money", 1, 20, 1, 4, ""), ("Times each of them asks a week", 1, 10, 1, 3, ""), ("Minutes to find the answer", 1, 20, 1, 5, " min")], 50 / 60, "hourglass", 300, " hours", "Spent answering each year", "The note only helps if your books are updated most days."),
         more=["weekly-cash-summary", "morning-brief", "post-a-daily-team-update"],
         faq_title="Questions about the money note",
         faqs=[
@@ -216,7 +216,7 @@ JOBS = [
     ),
     dict(
         name="Look ahead at cash", who="sales", freq="weekly",
-        line="Uses your unpaid invoices and regular costs to sketch the next few weeks of cash.",
+        line="Uses your open invoices and regular costs to sketch the next few weeks of cash.",
         h1=("See a tight week", "before you're in it."),
         lead="A business can be busy and still run short on a Thursday. Telos lines up who's due to pay with the costs you know about, and shows you which week looks thin.",
         when="Sunday, 6:00 PM", asked="Will we be OK this month?",
@@ -251,9 +251,9 @@ JOBS = [
     ),
     dict(
         name="Turn estimates into invoices", who="sales", freq="weekly",
-        line="Finds accepted estimates that were never billed and prepares the invoice for each one.",
+        line="Finds accepted estimates that are ready to bill and prepares the invoice for each one.",
         h1=("Did the work?", "Send the bill."),
-        lead="The job is finished, everyone's happy, and the invoice never went out. Telos compares your estimates with your invoices and finds the ones you forgot to bill.",
+        lead="The job is finished and everyone's happy, so let's get you paid. Telos compares your estimates with your invoices and finds the ones that are ready to bill.",
         when="Friday, 2:30 PM", asked="Did we forget to bill anyone?",
         answer="Three accepted estimates have no invoice yet. That's $7,365.",
         rows=[
@@ -274,7 +274,7 @@ JOBS = [
         apps_note="QuickBooks, if you make your estimates there and mark the accepted ones.",
         runs="Weekly is right for most trades. The sooner a bill goes out after a job, the sooner it tends to be paid.",
         ok="Each invoice. Telos uses only prices from your estimate, and it can't send an invoice from QuickBooks itself.",
-        calc=("What forgotten bills could cost", [("Jobs each month", 2, 200, 2, 20, ""), ("Jobs you forget to bill", 1, 20, 1, 3, "%"), ("Average job", 50, 10000, 50, 900, "$")], 12, "coins", 20000, "$", "Unbilled work each year", "Maybe yours is zero. It only takes one look to find out."),
+        calc=("What billing every job could bring", [("Jobs each month", 2, 200, 2, 20, ""), ("Jobs you forget to bill", 1, 20, 1, 3, "%"), ("Average job", 50, 10000, 50, 900, "$")], 12, "coins", 20000, "$", "Ready to bill each year", "Maybe yours is zero. It only takes one look to find out."),
         more=["remind-before-an-invoice-is-due", "follow-up-on-quiet-quotes", "chase-overdue-invoices"],
         faq_title="Questions about unbilled estimates",
         faqs=[
@@ -283,7 +283,7 @@ JOBS = [
             ("How does it know the job is finished?", "Usually it doesn't, so it asks. If you email customers when a job is done, it can look for that message."),
             ("What about a deposit they already paid?", "It checks QuickBooks for it and tells you what it found. Make sure the deposit is on the invoice before you send it."),
         ],
-        final="Check the last 60 days for work you never billed.",
+        final="Check the last 60 days for work that's ready to bill.",
     ),
     dict(
         name="Collect receipts from email", who="sales", freq="weekly",
@@ -325,7 +325,7 @@ JOBS = [
         name="Watch for price increases", who="sales", freq="daily",
         line="Finds emails about higher prices and renewals, and tells you what changes and by when.",
         h1=("Catch the price rise", "before the bill does."),
-        lead="\"We're making some changes to your plan\" is an email nobody opens. Telos reads those for you and says, in one line, what will cost more and how long you have to act.",
+        lead="Stay a step ahead of your bills. Telos reads those \"changes to your plan\" emails for you and says, in one line, what will cost more and how long you have to choose.",
         when="Tuesday, 8:20 AM", asked="Is anything getting more expensive?",
         answer="Three suppliers wrote about higher prices this week. One has a deadline.",
         rows=[
@@ -345,7 +345,7 @@ JOBS = [
         apps_note="The inbox your suppliers write to. If bills go to a shared address, connect that one.",
         runs="Every weekday morning is cheap insurance, because some offers last only a few days.",
         ok="Nothing for the watch. If you want Telos to write to a supplier, you'll see that email first.",
-        calc=("What quiet increases add up to", [("Suppliers and subscriptions you pay", 1, 60, 1, 15, ""), ("Average cost each month", 5, 2000, 5, 90, "$"), ("Usual increase", 1, 30, 1, 8, "%")], 12, "coins", 5000, "$", "Added to your costs each year", "You won't avoid all of it. Even one saved renewal can cover the time."),
+        calc=("What price changes add up to", [("Suppliers and subscriptions you pay", 1, 60, 1, 15, ""), ("Average cost each month", 5, 2000, 5, 90, "$"), ("Usual increase", 1, 30, 1, 8, "%")], 12, "coins", 5000, "$", "Added to your costs each year", "You won't avoid all of it. Even one saved renewal can cover the time."),
         more=["collect-receipts-from-email", "look-ahead-at-cash", "sort-the-inbox-every-morning"],
         faq_title="Questions about price increases",
         faqs=[
@@ -358,9 +358,9 @@ JOBS = [
     ),
     dict(
         name="Set up a payment plan email", who="sales", freq="ask",
-        line="Drafts a fair plan for a customer who can't pay at once, with every date and amount.",
-        h1=("They can't pay it all.", "Offer a plan they can keep."),
-        lead="A good customer calls, embarrassed, and says money is tight. Telos looks up what they owe and writes a kind email with clear payments, so you both know what happens next.",
+        line="Drafts a fair plan for a customer who'd like to pay in parts, with every date and amount.",
+        h1=("Help a good customer", "pay in easy steps."),
+        lead="A little flexibility keeps a good customer for years. Telos looks up the balance and writes a kind email with clear payments, so you both know what happens next.",
         when="Wednesday, 1:20 PM", asked="Dale can't pay the $3,600 at once. Can we split it?",
         answer="Yes, it splits evenly. I wrote three emails, depending on how much room you want to give Telos.",
         rows=[
@@ -389,13 +389,13 @@ JOBS = [
             ("Is a \"yes\" by email enough?", "It gives you a clear record of what you both agreed. For a large amount, ask a lawyer whether you need a signed agreement."),
             ("What if they miss a payment?", "Ask Telos to compare the plan with the payments in your books, then draft a short check-in. It's worth asking what happened before you get firm."),
         ],
-        final="Tell Telos who's stuck and how much they owe, and read the offer.",
+        final="Tell Telos who it's for and the balance, and read the offer.",
     ),
     dict(
-        name="Check for missed billing", who="sales", freq="weekly",
+        name="Bill for all your work", slug="check-for-missed-billing", who="sales", freq="weekly",
         line="Compares the jobs you finished with the invoices you sent, and shows you the gaps.",
         h1=("Every finished job", "should have a bill."),
-        lead="The extra visit, the part you grabbed from the van, the quick fix on the way home. Small work is easy to forget, so Telos checks your job list against your invoices, line by line.",
+        lead="The extra visit, the part from the van, the quick fix on the way home. It all counts, so Telos checks your job list against your invoices, line by line.",
         when="Monday, 11:30 AM", asked="Did every job from the last two weeks get billed?",
         answer="Almost. You finished 46 jobs and 43 match an invoice. Two were never billed, for $545 in all, and one has no price.",
         rows=[
@@ -416,22 +416,22 @@ JOBS = [
         apps_note="A list of finished jobs with a customer and a date, in a Google Sheet or your calendar, and your invoices in QuickBooks.",
         runs="Pick the day after your crew fills in the sheet. Looking back two weeks catches jobs that were written down late.",
         ok="Each new invoice. Comparing the two lists doesn't change either of them.",
-        calc=("What small gaps add up to", [("Jobs you finish each week", 1, 200, 1, 23, ""), ("Extras that never get billed", 1, 25, 1, 4, "%"), ("Price of a typical extra", 10, 1000, 10, 120, "$")], 52, "coins", 15000, "$", "Not billed each year", "If the first check finds nothing, that's a good sign your paperwork is in order."),
+        calc=("What small gaps add up to", [("Jobs you finish each week", 1, 200, 1, 23, ""), ("Extras that never get billed", 1, 25, 1, 4, "%"), ("Price of a typical extra", 10, 1000, 10, 120, "$")], 52, "coins", 15000, "$", "More to bill each year", "If the first check finds nothing, that's a good sign your paperwork is in order."),
         more=["turn-estimates-into-invoices", "track-unpaid-work-by-project", "find-odd-numbers"],
-        faq_title="Questions about missed billing",
+        faq_title="Questions about billing for all your work",
         faqs=[
             ("How is this different from checking estimates?", "That job starts from quotes your customer accepted. This one starts from work your crew did, so it also finds extras that were never quoted."),
             ("What if my job list is messy?", "It can work with nicknames and short notes, and it asks when two jobs look alike. A customer name and a date on every row help the most."),
             ("Can I bill for something from two months ago?", "Often you can, though an old bill may surprise people. Send a short note with it, and check your agreement if the amount is large."),
             ("Can it fix an invoice that's already there?", "No, it can only make new ones. It'll tell you what's wrong with the old invoice, and you can edit it in QuickBooks."),
         ],
-        final="Check your last two weeks of jobs for work you never charged for.",
+        final="Check your last two weeks of jobs for work you can still bill.",
     ),
     dict(
         name="Write a final notice", who="sales", freq="ask",
         line="Drafts a firm but fair last reminder for old invoices, using the dates in your books.",
         h1=("One last letter,", "firm and fair."),
-        lead="You've been patient for two months, and now you're angry. That's a hard mood to write in. Telos sticks to the dates and the amount, and gives the customer one clear way to settle it.",
+        lead="Close out an old invoice calmly and kindly. Telos sticks to the dates and the amount, and gives the customer one clear way to settle it.",
         when="Tuesday, 10:15 AM", asked="Who needs a final notice?",
         answer="Two do. I'd hold the third one, because they asked you a question in May and nobody answered.",
         rows=[
@@ -451,7 +451,7 @@ JOBS = [
         apps_note="Your invoices in QuickBooks or a sheet, and the inbox you used for the earlier reminders.",
         runs="Most owners go through the old ones about once a month, after the normal reminders have had their chance.",
         ok="Every notice, one at a time. Autopilot covers everything Telos sends, so we'd keep it off while you work on these.",
-        calc=("The work already behind those bills", [("Invoices over 60 days late", 1, 40, 1, 5, ""), ("Hours you worked for each one", 1, 100, 1, 9, " hours")], 1, "hourglass", 300, " hours", "Worked and still not paid for", "It's a sobering number. Start with the customers you'd most like to keep."),
+        calc=("The work already behind those bills", [("Invoices over 60 days late", 1, 40, 1, 5, ""), ("Hours you worked for each one", 1, 100, 1, 9, " hours")], 1, "hourglass", 300, " hours", "Hours worth collecting on", "It's a sobering number. Start with the customers you'd most like to keep."),
         more=["set-up-a-payment-plan-email", "say-sorry-the-right-way", "list-who-owes-you-money"],
         faq_title="Questions about final notices",
         faqs=[
@@ -460,13 +460,13 @@ JOBS = [
             ("Should the letter mention court?", "Talk to a lawyer before you do. The rules on collecting money vary, especially when you're writing to a person at home, and a threat you don't mean can hurt you."),
             ("What if they still don't pay?", "You choose between a phone call, a payment plan, a collection agency, small claims court or letting it go. A lawyer can tell you which of those makes sense for the amount."),
         ],
-        final="See which old invoices are ready for a last letter, and which aren't.",
+        final="See which old invoices are ready for a last letter.",
     ),
     dict(
         name="Prepare a loan request", who="planning", freq="ask",
-        line="Gathers the reports a bank usually asks for, lists what's missing and drafts a one-page summary.",
+        line="Gathers the reports a bank usually asks for, lists what to add and drafts a one-page summary.",
         h1=("Go to the bank", "with your papers in order."),
-        lead="The lender sends a long list, and half of it is in a folder you can't remember. Telos pulls the numbers, finds the files and tells you what you still have to get.",
+        lead="Walk into the bank with everything in order. Telos pulls the numbers, finds the files and tells you what's left to gather.",
         when="Thursday, 9:40 AM", asked="Can you get our papers ready for a $60,000 loan?",
         answer="You're about two thirds of the way there. I found six of the nine things and wrote a one-page summary.",
         rows=[
@@ -522,7 +522,7 @@ JOBS = [
         apps_note="Bookings with the customer's name on them, and deposits recorded in QuickBooks or a sheet. If the price isn't in either place, tell Telos.",
         runs="Mornings work well in a busy season. If you book a few jobs a month, twice a week is plenty.",
         ok="Each note to a customer. It won't cancel a booking or give a date away because a deposit is late.",
-        calc=("How much of your calendar isn't secured", [("Jobs booked for the next month", 1, 100, 1, 14, ""), ("Average price", 50, 10000, 50, 1200, "$"), ("Share with no deposit yet", 5, 100, 5, 30, "%")], 1, "coins", 20000, "$", "Booked, with nothing paid", "Many of these people will pay on time. You just can't tell which ones yet."),
+        calc=("How much a deposit reminder could secure", [("Jobs booked for the next month", 1, 100, 1, 14, ""), ("Average price", 50, 10000, 50, 1200, "$"), ("Share with no deposit yet", 5, 100, 5, 30, "%")], 1, "coins", 20000, "$", "Deposits still to come", "Many of these people will pay on time. You just can't tell which ones yet."),
         more=["cut-down-on-no-shows", "remind-before-an-invoice-is-due", "check-for-missed-billing"],
         faq_title="Questions about deposits",
         faqs=[
@@ -537,7 +537,7 @@ JOBS = [
         name="Update prices for next year", who="sales", freq="ask",
         line="Shows what a 5% rise would do to your sales and drafts the letter to your customers.",
         h1=("Raise your prices", "with a clear head and a kind letter."),
-        lead="You've put off this decision since spring because you don't know what it would change. Telos works out the numbers from last year's invoices, then helps you say it nicely.",
+        lead="See what a new price would mean before you choose it. Telos works out the numbers from last year's invoices, then helps you share the news nicely.",
         when="Monday, 2:00 PM", asked="What if we raise prices 5% in January?",
         answer="On last year's work, 5% adds $5,150. Here's where it comes from, and a letter you can change.",
         rows=[
@@ -606,10 +606,10 @@ JOBS = [
         final="Name the thing you want to buy and see how low your cash would go.",
     ),
     dict(
-        name="Track unpaid work by project", who="sales", freq="weekly",
-        line="Reads your time sheet and shows the hours or jobs that are done and not billed yet.",
-        h1=("Hours you worked", "and haven't billed."),
-        lead="Project work piles up between invoices. A little design here, two calls there, and by the end of the month nobody remembers. Telos adds it up for each project while it's still fresh.",
+        name="Track work ready to bill", slug="track-unpaid-work-by-project", who="sales", freq="weekly",
+        line="Reads your time sheet and shows the hours or jobs that are done and ready to bill.",
+        h1=("See the hours", "you're ready to bill."),
+        lead="A little design here and two calls there add up to real money. Telos adds it up for each project while it's still fresh.",
         when="Friday, 3:30 PM", asked="How much work haven't we billed yet?",
         answer="There's $3,345 waiting across three projects. The library one needs a closer look.",
         rows=[
@@ -629,7 +629,7 @@ JOBS = [
         apps_note="A Google Sheet with a date, a project, the hours and a column that says if it's billed. Jobs work too, if you charge by the job.",
         runs="End of the week is best, right after everyone fills in their hours.",
         ok="Reading and adding up needs no approval. If you ask Telos to mark rows as billed, it'll show you the change first.",
-        calc=("How much is waiting right now", [("People who log time", 1, 50, 1, 3, ""), ("Unbilled hours for each", 1, 80, 1, 9, " hours"), ("What you charge an hour", 20, 400, 5, 90, "$")], 1, "coins", 20000, "$", "Done and not billed", "Some of these hours may be yours to swallow. It still helps to know how many."),
+        calc=("How much you can bill right now", [("People who log time", 1, 50, 1, 3, ""), ("Unbilled hours for each", 1, 80, 1, 9, " hours"), ("What you charge an hour", 20, 400, 5, 90, "$")], 1, "coins", 20000, "$", "Done and ready to bill", "Some of these hours may be yours to swallow. It still helps to know how many."),
         more=["check-for-missed-billing", "turn-estimates-into-invoices", "list-who-owes-you-money"],
         faq_title="Questions about unbilled work",
         faqs=[
@@ -643,7 +643,7 @@ JOBS = [
     dict(
         name="Find odd numbers", who="sales", freq="weekly",
         line="Points out amounts in your books that look unusual, so you can check them early.",
-        h1=("Spot the number", "that doesn't look right."),
+        h1=("Spot the number", "that needs a second look."),
         lead="An extra zero is easy to type and hard to notice. Telos compares this month with your usual pattern and gives you a short list of things worth opening.",
         when="Tuesday, 9:20 AM", asked="Does anything in the books look off?",
         answer="Three things are worth a look. They may all be fine, so I've added what I'd check.",
@@ -664,7 +664,7 @@ JOBS = [
         apps_note="QuickBooks with at least three months in it, or a sheet of income and costs. The more history there is, the better it knows your normal.",
         runs="A quick look early in the week leaves you time to fix things while people still remember them.",
         ok="Looking needs no approval. Corrections are made by you or your bookkeeper, since it can't edit what's already in QuickBooks.",
-        calc=("What typing slips could cost", [("Invoices and payments each month", 5, 1000, 5, 80, ""), ("Share with a slip in them", 1, 10, 1, 1, "%"), ("Size of a typical slip", 10, 2000, 10, 140, "$")], 12, "coins", 10000, "$", "In mistakes each year", "Some slips are in your favor and many get caught anyway. The ones that hurt are those nobody sees until year end."),
+        calc=("What a second look is worth", [("Invoices and payments each month", 5, 1000, 5, 80, ""), ("Share with a slip in them", 1, 10, 1, 1, "%"), ("Size of a typical slip", 10, 2000, 10, 140, "$")], 12, "coins", 10000, "$", "Worth checking each year", "Some slips are in your favor and many get caught anyway. The ones that hurt are those nobody sees until year end."),
         more=["weekly-cash-summary", "check-for-missed-billing", "watch-for-price-increases"],
         faq_title="Questions about odd numbers",
         faqs=[
@@ -717,14 +717,14 @@ DEPT = {
     "name": "Finance",
     "short": "Invoices, cash and receipts, explained in plain words.",
     "title": "AI for Small Business Finance: 20 Jobs | Morning Telos",
-    "desc": "Twenty money jobs Telos can do for a small business, from late invoices to cash summaries. You approve every email. Try one free for 14 days.",
-    "h1": ("Get paid sooner.", "Worry less."),
-    "lead": "You didn't start a business to read aging reports. Telos checks your books, tells you what matters in normal words, and drafts the emails that bring the money in.",
+    "desc": "Twenty money jobs Telos can do for a small business, from invoice reminders to cash summaries. You approve every email. Try one free for 14 days.",
+    "h1": ("Get paid sooner.", "Plan with ease."),
+    "lead": "Spend less time on the books and more on the business. Telos checks your books, tells you what matters in normal words, and drafts the emails that bring the money in.",
     "figure": "table",
     "start": [
-        ("calendar", "If people pay you late", "Chase the overdue invoices first. You've done that work already, so it's the fastest money to bring in."),
-        ("steps", "If you worry at night", "Look ahead four weeks. A thin week feels very different when you know about it early."),
-        ("mailbox", "If tax time hurts", "Collect receipts from email every week. It turns a lost weekend into a minute on Fridays."),
+        ("calendar", "To get paid sooner", "Send the invoice reminders first. You've done that work already, so it's the fastest money to bring in."),
+        ("steps", "To plan with confidence", "Look ahead four weeks. It's much easier to plan for a thin week when you see it early."),
+        ("mailbox", "For an easy tax time", "Collect receipts from email every week. It takes about a minute on Fridays."),
     ],
     "faqs": [
         ("Can the AI move my money?", "No. It can't make a payment, a refund or a bank transfer. In QuickBooks it reads your numbers, and it can add a customer, a quote or an invoice after you approve."),

@@ -5,7 +5,7 @@ JOBS = [
         name="Weekly engineering update", who="scheduling", freq="weekly",
         line="Turns a week of Linear issues into an update that anyone in the company can follow.",
         h1=("A weekly update", "the whole company understands."),
-        lead="Your team shipped a lot this week, and nobody outside it knows. Telos reads the finished issues in Linear and explains them in words that make sense to sales and support.",
+        lead="Your team shipped a lot this week, and everyone should know. Telos reads the finished issues in Linear and explains them in words that make sense to sales and support.",
         when="Friday, 2:00 PM", asked="Write this week's engineering update.",
         answer="The team finished 17 issues. Here's how I'd tell everyone else.",
         rows=[
@@ -38,7 +38,7 @@ JOBS = [
     ),
     dict(
         name="Find duplicate issues", who="scheduling", freq="weekly",
-        line="Finds issues that describe the same problem and suggests which one to keep.",
+        line="Finds issues that describe the same thing and suggests which one to keep.",
         h1=("One bug,", "one issue."),
         lead="The same bug gets reported by support, by sales and by the founder at midnight. Telos spots the copies, even when they use different words, and shows you which to keep.",
         when="Tuesday, 10:00 AM", asked="Do we have any duplicates?",
@@ -61,7 +61,7 @@ JOBS = [
         apps_note="Linear, Asana or Trello, and the name of the team to check.",
         runs="A weekly look is enough for most teams. Do it right before you plan a sprint.",
         ok="Every comment it adds. Closing a copy is always left to your team.",
-        calc=("Work done twice", [("New issues each month", 5, 500, 5, 60, ""), ("Share that are copies", 1, 40, 1, 10, "%"), ("Minutes lost on each copy", 5, 240, 5, 40, " min")], 12 / 60, "hourglass", 300, " hours", "Lost to copies each year", "The worst case is two people fixing the same bug. That can cost a whole day."),
+        calc=("Work you could do just once", [("New issues each month", 5, 500, 5, 60, ""), ("Share that are copies", 1, 40, 1, 10, "%"), ("Minutes lost on each copy", 5, 240, 5, 40, " min")], 12 / 60, "hourglass", 300, " hours", "Time you could get back each year", "The worst case is two people fixing the same bug. That can cost a whole day."),
         more=["sort-new-issues", "plan-the-next-sprint", "weekly-support-report"],
         faq_title="Questions about duplicate issues",
         faqs=[
@@ -74,7 +74,7 @@ JOBS = [
     ),
     dict(
         name="Prepare the standup", who="scheduling", freq="daily",
-        line="Reads what moved in Linear since yesterday, so the standup can be about what's stuck.",
+        line="Reads what moved in Linear since yesterday, so the standup can be about helping each other.",
         h1=("A standup", "that takes ten minutes."),
         lead="Half of most standups is people reading their tickets out loud. Telos reads them first and gives you a page, so the team can spend its time on what's blocked.",
         when="Wednesday, 9:20 AM", asked="What moved since yesterday?",
@@ -111,7 +111,7 @@ JOBS = [
         name="Write release notes", who="scheduling", freq="ask",
         line="Turns finished issues into release notes your customers will understand and maybe even enjoy.",
         h1=("Release notes", "people can actually use."),
-        lead="\"Bug fixes and improvements\" tells your customers nothing. Telos reads what you finished and writes notes about what people can do now that they couldn't do last week.",
+        lead="Give your customers something to be excited about. Telos reads what you finished and writes notes about what people can do now that's new.",
         when="Thursday, 4:00 PM", asked="Write notes for version 2.8.",
         answer="I read 23 issues, and five are worth telling customers about.",
         rows=[
@@ -144,7 +144,7 @@ JOBS = [
     ),
     dict(
         name="Sort new issues", who="scheduling", freq="daily",
-        line="Reads new issues, asks for missing details, and suggests a priority and an owner.",
+        line="Reads new issues, asks for any extra details, and suggests a priority and an owner.",
         h1=("New issues,", "sorted before lunch."),
         lead="A pile of untouched issues makes everyone nervous, because one of them might be serious. Telos reads each new one, works out how urgent it is and suggests who should take it.",
         when="Monday, 9:40 AM", asked="Sort what came in over the weekend.",
@@ -179,10 +179,10 @@ JOBS = [
         final="Let Telos go through your newest issues.",
     ),
     dict(
-        name="Flag stuck issues", who="scheduling", freq="daily",
-        line="Finds issues that haven't moved in days and works out what each one is waiting for.",
-        h1=("Find what's stuck,", "and why."),
-        lead="An issue that says \"in progress\" for two weeks isn't in progress. Telos finds the ones that stopped, reads the comments and tells you what would get each one moving.",
+        name="Get issues moving again", slug="flag-stuck-issues", who="scheduling", freq="daily",
+        line="Finds issues that could use a push and works out what each one is waiting for.",
+        h1=("Get every issue", "moving again."),
+        lead="Most issues need one small thing to get going. Telos finds the ones that paused, reads the comments and tells you what would get each one moving.",
         when="Thursday, 10:00 AM", asked="What's stuck?",
         answer="Four issues haven't moved in five days or more. Three of them only need an answer.",
         rows=[
@@ -205,7 +205,7 @@ JOBS = [
         ok="Every comment, because the tone matters when you're asking a teammate.",
         calc=("What waiting costs", [("Issues stuck at any time", 1, 50, 1, 5, ""), ("Days each one waits", 1, 30, 1, 6, "")], 12, "coins", 2000, " days", "Of waiting each year", "Some waiting is normal. Look for the ones where a single answer would do it."),
         more=["prepare-the-standup", "chase-late-tasks", "plan-the-next-sprint"],
-        faq_title="Questions about stuck issues",
+        faq_title="Questions about moving issues along",
         faqs=[
             ("How many days counts as stuck?", "Five working days is a fair start. If your issues usually take a day, use three."),
             ("Won't my developers hate the reminders?", "They'd hate a robot that says \"any update?\". Each comment names the real blocker and offers help, and you read it first."),
@@ -216,9 +216,9 @@ JOBS = [
     ),
     dict(
         name="Write a product spec", who="support", freq="ask",
-        line="Turns a rough idea into a clear spec with the problem, the rules and the open questions.",
+        line="Turns a rough idea into a clear spec with the goal, the rules and the open questions.",
         h1=("From \"what if we...\"", "to a real spec."),
-        lead="A good spec saves a week of building the wrong thing. Tell Telos your idea the way you'd say it out loud, and it turns it into a page your team can argue with.",
+        lead="A good spec helps your team build the right thing the first time. Tell Telos your idea the way you'd say it out loud, and it turns it into a page you can all discuss.",
         when="Tuesday, 1:00 PM", asked="Write a spec for letting customers pause their plan.",
         answer="Here's a first draft. There are four questions only you can answer.",
         rows=[
@@ -239,7 +239,7 @@ JOBS = [
         apps_note="Notion or Google Drive if you want the page saved there. You can also write the whole thing in chat.",
         runs="Do it before anyone starts building, while it's cheap to change your mind.",
         ok="Adding the page to Notion. It can't change or delete pages you already have.",
-        calc=("What building the wrong thing costs", [("Projects each year", 1, 50, 1, 8, ""), ("Share that need big changes halfway", 5, 80, 5, 25, "%"), ("Days lost each time", 1, 60, 1, 8, "")], 1, "coins", 200, " days", "Lost each year", "A spec won't catch every surprise. It catches the ones a good question would have found."),
+        calc=("What getting it right first time is worth", [("Projects each year", 1, 50, 1, 8, ""), ("Share that need big changes halfway", 5, 80, 5, 25, "%"), ("Days lost each time", 1, 60, 1, 8, "")], 1, "coins", 200, " days", "Days you could get back each year", "A spec won't catch every surprise. It catches the ones a good question would have found."),
         more=["log-technical-decisions", "plan-the-next-sprint", "write-a-process-guide"],
         faq_title="Questions about writing specs",
         faqs=[
@@ -254,7 +254,7 @@ JOBS = [
         name="Plan the next sprint", who="scheduling", freq="weekly",
         line="Suggests a realistic list of work for the next sprint, based on what your team really finishes.",
         h1=("Plan what fits,", "and skip the wishful part."),
-        lead="Most sprints are planned for a perfect week that never comes. Telos looks at how much your team usually finishes and suggests a list that fits, with a reason for each pick.",
+        lead="Plan a sprint your team can feel good about finishing. Telos looks at how much you usually get done and suggests a list that fits, with a reason for each pick.",
         when="Friday, 11:00 AM", asked="What should we take on next?",
         answer="Your team finishes about 14 issues in two weeks. I'd plan for 12, and here's why.",
         rows=[
@@ -360,8 +360,8 @@ JOBS = [
     dict(
         name="Write a status update", who="support", freq="ask",
         line="Drafts a calm, honest note for customers while your service is down, and replies to those who wrote in.",
-        h1=("Something broke.", "Here's what to say."),
-        lead="When your service goes down, your best people are busy fixing it and your customers are refreshing the page. Give Telos the facts you have, and it'll write a note that keeps people informed without guessing at the cause.",
+        h1=("Keep customers informed,", "every step of the way."),
+        lead="Clear updates build trust while your team works on a fix. Give Telos the facts you have, and it'll write a calm note that tells people what's happening and when they'll hear more.",
         when="Tuesday, 11:05 AM", asked="Online booking is down since 10:40. What do we tell people?",
         answer="Six customers have already written in. Four want to know what's going on, and two need their own reply.",
         rows=[
@@ -395,8 +395,8 @@ JOBS = [
     dict(
         name="Write an incident review", who="support", freq="ask",
         line="Turns your notes and the Slack channel into a timeline, a cause and a list of fixes.",
-        h1=("What happened,", "and how to stop it next time."),
-        lead="The day after an outage, everyone's tired and nobody wants to write it up. Telos collects the times and messages while they're fresh, and gives you a review that looks at the system instead of hunting for someone to blame.",
+        h1=("Learn from what happened", "and come back stronger."),
+        lead="A good review makes the whole team better. Telos collects the times and messages while they're fresh, and gives you a page that looks at the system and what to improve.",
         when="Friday, 1:15 PM", asked="Write up yesterday's photo upload problem.",
         answer="I read 86 messages in #incidents and your notes. One gap needs your memory: what happened from 2:20 to 3:05?",
         rows=[
@@ -426,13 +426,13 @@ JOBS = [
             ("Should names be in it?", "Names are useful for who did what and who owns a fix. It writes \"the cleanup stopped\" where a tired person might write \"Theo forgot\"."),
             ("Can the fixes become tasks?", "Yes. Ask Telos to add them in Linear, Asana or Trello. It shows you each one before it's created."),
         ],
-        final="Hand Telos your notes from the last thing that broke.",
+        final="Hand Telos your notes from the last incident.",
     ),
     dict(
         name="Answer questions from the docs", who="support", freq="ask",
         line="Finds the page in Notion that answers a teammate's question, and tells you if it looks out of date.",
         h1=("It's in the docs.", "Telos knows where."),
-        lead="Somebody wrote the answer down last spring, under a title no one would think to search for. Ask in your own words, and Telos reads the likely pages and comes back with the answer and the page it came from.",
+        lead="Your team's answers are already in your docs. Ask in your own words, and Telos reads the likely pages and comes back with the answer and the page it came from.",
         when="Wednesday, 2:35 PM", asked="How do I get a safe copy of the live database for testing?",
         answer="Your docs cover it, on a page called \"Local data\". An older page says something different, so read both notes.",
         rows=[
@@ -452,7 +452,7 @@ JOBS = [
         apps_note="Notion or Google Drive, with your team's pages shared when you connect it.",
         runs="It's handy in someone's first month, when every question feels too small to ask.",
         ok="Nothing, because it only looks things up. If it writes a missing page, that one waits for you.",
-        calc=("Interruptions you could spare", [("Questions your team asks each week", 1, 100, 1, 15, ""), ("Share the docs could answer", 5, 100, 5, 40, "%"), ("Minutes lost for the two people", 2, 60, 1, 20, " min")], 52 / 60, "hourglass", 400, " hours", "Lost to those questions each year", "Some questions are really a reason to talk. Keep those."),
+        calc=("More focus time for your team", [("Questions your team asks each week", 1, 100, 1, 15, ""), ("Share the docs could answer", 5, 100, 5, 40, "%"), ("Minutes lost for the two people", 2, 60, 1, 20, " min")], 52 / 60, "hourglass", 400, " hours", "Time you could get back each year", "Some questions are really a reason to talk. Keep those."),
         more=["write-setup-instructions", "log-technical-decisions", "write-a-process-guide"],
         faq_title="Questions about searching your docs",
         faqs=[
@@ -467,7 +467,7 @@ JOBS = [
         name="Write setup instructions", who="support", freq="ask",
         line="Turns your rough notes into numbered steps that a new hire can follow on their first day.",
         h1=("Setup steps that work", "on someone else's laptop."),
-        lead="You've set up this project so often that you skip steps without noticing. Telos turns your notes into a full list, and it asks about every spot where a new person would stop and wonder.",
+        lead="Give new people a smooth first day. Telos turns your notes into a full list, and it asks about every spot where someone new would want a bit more detail.",
         when="Monday, 3:20 PM", asked="Here are my notes for running our app on a new laptop. Make them readable.",
         answer="Your notes had 5 lines, and the guide has 9 steps. I marked two places where I need an answer from you.",
         rows=[
@@ -488,7 +488,7 @@ JOBS = [
         apps_note="Notion or Google Drive to keep the guide in. For the writing itself, your notes are enough.",
         runs="The best time is right after you've set up a laptop yourself, while you remember what went wrong.",
         ok="Adding the page. It can't try the steps on a computer, so have a real person follow them once.",
-        calc=("Time lost to a rocky setup", [("New laptops or people each year", 1, 60, 1, 6, ""), ("Hours the new person is stuck", 1, 24, 1, 6, " hours"), ("People involved, with the helper", 1, 5, 1, 2, "")], 1, "hourglass", 200, " hours", "Lost to setup each year", "Ask each new hire to note where they got stuck. Two rounds of that fixes most guides."),
+        calc=("What a smooth setup is worth", [("New laptops or people each year", 1, 60, 1, 6, ""), ("Hours the new person is stuck", 1, 24, 1, 6, " hours"), ("People involved, with the helper", 1, 5, 1, 2, "")], 1, "hourglass", 200, " hours", "Spent on setup each year", "Ask each new hire to note where they got stuck. Two rounds of that fixes most guides."),
         more=["plan-a-new-hire-s-first-week", "answer-questions-from-the-docs", "write-a-process-guide"],
         faq_title="Questions about setup guides",
         faqs=[
@@ -537,7 +537,7 @@ JOBS = [
     ),
     dict(
         name="Summarize a long issue", who="scheduling", freq="ask",
-        line="Reads a long issue in Linear and tells you the problem, what's been tried and what's left to decide.",
+        line="Reads a long issue in Linear and tells you what it's about, what's been tried and what's next to decide.",
         h1=("64 comments", "in one minute."),
         lead="You've been pulled into an issue that started in January, and everyone assumes you've read all of it. Telos goes through every comment and tells you where things stand.",
         when="Thursday, 11:50 AM", asked="Catch me up on SHOP-144 before my 12:00 call.",
@@ -572,7 +572,7 @@ JOBS = [
     ),
     dict(
         name="Track promises to customers", who="planning", freq="weekly",
-        line="Checks the fixes you promised by a date against the work in Linear, and warns you which may slip.",
+        line="Checks the fixes you promised by a date against the work in Linear, and tells you which need a push.",
         h1=("You said Friday.", "Will it be Friday?"),
         lead="Sales promises a fix by the 15th, and engineering hears about it on the 14th. Keep your promises in one sheet, and Telos compares each date with what's really happening in Linear.",
         when="Monday, 8:40 AM", asked="Which promises are in trouble?",
@@ -595,7 +595,7 @@ JOBS = [
         apps_note="A Google Sheet with four columns, and Linear, Asana or Trello. If you don't have the sheet yet, Telos can start one for you.",
         runs="Monday gives you the whole week to fix a date or make a call.",
         ok="Any change to the sheet. If you want one, ask for it in the chat, and you'll see it before it's made.",
-        calc=("What's riding on your promises", [("Open promises to customers", 1, 100, 1, 10, ""), ("Share that slip today", 1, 80, 1, 20, "%"), ("What a customer pays you in a year", 100, 50000, 100, 3000, "$")], 1, "coins", 30000, "$", "Paid by customers with a late promise", "One late fix rarely loses a customer. Hearing nothing about it is what makes them look around."),
+        calc=("What's riding on your promises", [("Open promises to customers", 1, 100, 1, 10, ""), ("Share that slip today", 1, 80, 1, 20, "%"), ("What a customer pays you in a year", 100, 50000, 100, 3000, "$")], 1, "coins", 30000, "$", "Paid by customers waiting on a fix", "One late fix rarely loses a customer. Hearing nothing about it is what makes them look around."),
         more=["remind-owners-of-due-dates", "update-the-roadmap-page", "tell-customers-about-a-delay"],
         faq_title="Questions about customer promises",
         faqs=[
@@ -609,7 +609,7 @@ JOBS = [
     dict(
         name="Prepare a demo script", who="scheduling", freq="weekly",
         line="Turns finished work into a five-minute demo, with what to click, what to say and who should say it.",
-        h1=("Five minutes,", "and nobody's lost."),
+        h1=("Five clear minutes", "that people remember."),
         lead="Most team demos start with \"let me just find it\" and end with a story about the database. Telos picks the work worth showing and writes a script with a customer in it, so the rest of the company sees why it matters.",
         when="Thursday, 3:30 PM", asked="Write the script for tomorrow's demo.",
         answer="You finished 13 issues, and three make a good story together. It's about a landlord named Ruth with a broken boiler.",
@@ -645,7 +645,7 @@ JOBS = [
         name="Remind owners of due dates", who="scheduling", freq="daily",
         line="Finds issues due in two days and drafts a short comment to each owner while there's still time.",
         h1=("A nudge on Tuesday", "for Thursday's deadline."),
-        lead="A reminder on the due date is too late to be useful. Telos looks two days ahead, checks how far along each issue is, and writes to the owners who may need help or a new date.",
+        lead="A reminder two days ahead gives people time to act. Telos checks how far along each issue is, and writes to the owners who may want help or a new date.",
         when="Tuesday, 9:10 AM", asked="What's due on Thursday?",
         answer="Five issues are due on Thursday. Two are already in review, so I left those alone. These three could use a word.",
         rows=[
@@ -666,7 +666,7 @@ JOBS = [
         apps_note="Linear, Asana or Trello, with a due date on the issues that have one. If nothing has a date, there's nothing to remind people about.",
         runs="Pick weekday mornings. For Monday and Tuesday deadlines, run it on Thursday and Friday and change \"2 days\" to \"4 days\".",
         ok="Every comment. Once you trust the tone, going through them takes a minute.",
-        calc=("Late work you could catch early", [("Issues with a due date each month", 1, 200, 1, 30, ""), ("Share that run late", 1, 80, 1, 30, "%"), ("Share that a nudge might save", 5, 100, 5, 40, "%")], 12, "coins", 200, " issues", "Caught in time each year", "The last slider is a guess. Try it for a month and count."),
+        calc=("Work you could finish on time", [("Issues with a due date each month", 1, 200, 1, 30, ""), ("Share that run late", 1, 80, 1, 30, "%"), ("Share that a nudge might save", 5, 100, 5, 40, "%")], 12, "coins", 200, " issues", "More finished on time each year", "The last slider is a guess. Try it for a month and count."),
         more=["chase-late-tasks", "flag-stuck-issues", "track-promises-to-customers"],
         faq_title="Questions about due date reminders",
         faqs=[
@@ -715,8 +715,8 @@ JOBS = [
     dict(
         name="Track software renewals", who="sales", freq="daily",
         line="Watches your list of tools and warns you before one renews, with time to cancel or cut seats.",
-        h1=("Know before it renews,", "while you can still say no."),
-        lead="It's easy to keep paying for a tool that one person tried two years ago. Telos checks your list and your inbox for renewal dates, and tells you while there's still time to drop some seats or leave.",
+        h1=("Choose your renewals,", "with time to think."),
+        lead="Pay for the tools you love and use. Telos checks your list and your inbox for renewal dates, and tells you while there's still time to change your seats or your plan.",
         when="Thursday, 8:50 AM", asked="Which tools renew soon?",
         answer="Two renew in the next 45 days, and I found a third in your email that isn't on your list.",
         rows=[
@@ -737,7 +737,7 @@ JOBS = [
         apps_note="A sheet with each tool's renewal date, cost, seats and notice period. No sheet yet? Ask Telos to start one from your email.",
         runs="A check each weekday means a short notice period won't slip past you.",
         ok="Each email and each row. It can't log in to a tool, so canceling inside an account is up to you.",
-        calc=("Seats you pay for and don't use", [("Tools paid by the seat", 1, 60, 1, 10, ""), ("Empty seats in each", 1, 50, 1, 3, ""), ("Cost of a seat each month", 1, 200, 1, 15, "$")], 12, "coins", 20000, "$", "Spent on empty seats each year", "Check with people before you cut. A quiet seat may belong to someone who only needs it in December."),
+        calc=("Seats you could save on", [("Tools paid by the seat", 1, 60, 1, 10, ""), ("Empty seats in each", 1, 50, 1, 3, ""), ("Cost of a seat each month", 1, 200, 1, 15, "$")], 12, "coins", 20000, "$", "To save on seats each year", "Check with people before you cut. A quiet seat may belong to someone who only needs it in December."),
         more=["compare-two-tools", "watch-for-price-increases", "collect-receipts-from-email"],
         faq_title="Questions about software renewals",
         faqs=[
@@ -752,16 +752,16 @@ JOBS = [
 
 DEPT = {
     "name": "Engineering",
-    "short": "Issues, updates and specs, without the busywork. Telos keeps Linear tidy and writes the docs.",
+    "short": "Issues, updates and specs, looked after. Telos keeps Linear tidy and writes the docs.",
     "title": "AI for Engineering Teams: 21 Jobs | Morning Telos",
     "desc": "21 jobs around the code that Telos can do, from sorting issues to release notes. It works with Linear and Notion. Try one free for 14 days.",
-    "h1": ("Less ticket work.", "More building."),
+    "h1": ("Lighter ticket work.", "More building."),
     "lead": "Developers want to write code, and somebody still has to sort the bugs and tell everyone what shipped. Telos keeps Linear tidy and writes things down, so your team keeps its afternoons.",
     "figure": "steps",
     "start": [
-        ("clock", "If work gets stuck", "Flag stuck issues first. Most of them wait for one answer from one person."),
-        ("mailbox", "If bugs pile up", "Sort new issues each morning, then look for duplicates. Your backlog may be smaller than you think."),
-        ("bubbles", "If nobody knows what you do", "Send a weekly update. It takes a minute to approve, and other teams stop asking."),
+        ("clock", "To get work moving", "Get issues moving again first. Most of them wait for one answer from one person."),
+        ("mailbox", "For a tidy backlog", "Sort new issues each morning, then look for duplicates. Your backlog may be smaller than you think."),
+        ("bubbles", "To share your wins", "Send a weekly update. It takes a minute to approve, and it keeps other teams in the loop."),
     ],
     "faqs": [
         ("Does it read or write code?", "No. It works with your issues and your docs. It has no access to your code."),

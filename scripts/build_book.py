@@ -53,9 +53,9 @@ page = head + f'''<main id="top">
         <h1>Book your free <span class="clay">Telos Session.</span></h1>
         <p class="lead">Thirty minutes with a person from Morning Telos. Tell us which jobs eat your week, and we'll help you pick the first one to hand over.</p>
         <ol class="bk-steps">
-          <li><span class="n">01</span><div><b>Tell us about your business</b><span>Your name, your company and the job you'd love to stop doing.</span></div></li>
+          <li><span class="n">01</span><div><b>Tell us about your business</b><span>Your name, your company and the job you'd love to hand over.</span></div></li>
           <li><span class="n">02</span><div><b>Pick a time that suits you</b><span>Choose a 30-minute slot on the calendar.</span></div></li>
-          <li><span class="n">03</span><div><b>Leave with a first job picked</b><span>We set it up together or write down the steps. No slides, no pressure.</span></div></li>
+          <li><span class="n">03</span><div><b>Leave with a first job picked</b><span>We set it up together or write down the steps. It's a relaxed, friendly chat.</span></div></li>
         </ol>
         <p class="hero-note">Free, 30 minutes, on video.</p>
         <p class="bk-mail">Prefer email? Write to <a href="mailto:meet@morningtelos.com">meet@morningtelos.com</a>.</p>

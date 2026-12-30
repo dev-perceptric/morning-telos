@@ -3,7 +3,7 @@
 JOBS = [
     dict(
         name="Morning brief", who="planning", freq="daily",
-        line="Reads your calendar and inbox and tells you what today looks like and what can't wait.",
+        line="Reads your calendar and inbox and tells you what today looks like and what to do first.",
         h1=("Start the day", "knowing what matters."),
         lead="You could open five apps before breakfast, or read one page. Telos goes through your calendar and your email and tells you what's on, what's urgent and what can wait.",
         when="Tuesday, 7:00 AM", asked="What does today look like?",
@@ -107,11 +107,11 @@ JOBS = [
         final="Ask Telos how last week went.",
     ),
     dict(
-        name="Cut down on no-shows", who="scheduling", freq="daily",
-        line="Finds the appointments most likely to be missed and offers each person an easy way to confirm.",
-        h1=("Fewer empty chairs,", "without the phone calls."),
-        lead="Every missed appointment is an hour you can't sell again. Telos looks for the bookings that seem shaky and writes to those people first, with an easy way to say yes or pick another day.",
-        when="Wednesday, 1:00 PM", asked="Who might not turn up this week?",
+        name="Help more people show up", slug="cut-down-on-no-shows", who="scheduling", freq="daily",
+        line="Finds the appointments that would benefit from a reminder and offers each person an easy way to confirm.",
+        h1=("A fuller calendar,", "one kind reminder at a time."),
+        lead="A friendly reminder helps people keep their plans. Telos picks the bookings to check on first and writes to those people, with an easy way to say yes or pick another day.",
+        when="Wednesday, 1:00 PM", asked="Who needs a reminder this week?",
         answer="You have 26 bookings before Saturday. These three look shaky.",
         rows=[
             ("Derek Hall, Thursday 9:00 AM", "Missed 2", "Missed his last two visits", "Derek", "Hi Derek,\n\nYou're booked for tomorrow at 9:00 AM, and I know mornings have been hard lately. Would Friday at 4:00 PM suit you better?\n\nReply \"tomorrow\" or \"Friday\" and I'll set it. If I don't hear by 6 tonight, I'll offer the spot to someone else."),
@@ -130,9 +130,9 @@ JOBS = [
         apps_note="A calendar where you note missed visits. Even \"no-show\" in the title is enough for Telos to find them.",
         runs="Midday works well, because people can answer the same afternoon.",
         ok="Each email, and any change to a booking. It won't give away someone's slot by itself.",
-        calc=("What empty slots cost", [("Appointments each month", 10, 1000, 10, 120, ""), ("Who don't show up", 1, 50, 1, 12, "%"), ("What each visit is worth", 10, 1000, 10, 90, "$")], 12, "coins", 40000, "$", "Lost to no-shows each year", "You won't get to zero. Even one more visit kept each week adds up."),
+        calc=("What a fuller calendar is worth", [("Appointments each month", 10, 1000, 10, 120, ""), ("Who don't show up", 1, 50, 1, 12, "%"), ("What each visit is worth", 10, 1000, 10, 90, "$")], 12, "coins", 40000, "$", "More visits to win each year", "You won't get to zero. Even one more visit kept each week adds up."),
         more=["remind-customers-of-appointments", "check-in-after-30-days", "morning-brief"],
-        faq_title="Questions about no-shows",
+        faq_title="Questions about reminders",
         faqs=[
             ("How does it know who might not come?", "From simple signs: a missed visit before, a booking made long ago, or no reply. It's a sensible guess, and you can add people it missed."),
             ("Should I charge for missed visits?", "A small fee or a deposit works for many businesses. Tell people when they book, and forgive the first one."),
@@ -142,11 +142,11 @@ JOBS = [
         final="See which of this week's bookings look shaky.",
     ),
     dict(
-        name="Chase late tasks", who="scheduling", freq="daily",
+        name="Keep tasks moving", slug="chase-late-tasks", who="scheduling", freq="daily",
         line="Finds tasks past their due date and drafts a friendly comment for whoever owns each one.",
-        h1=("Follow up on late work", "without being the bad guy."),
-        lead="Nobody likes asking \"is this done yet?\" for the third time. Telos finds what's late, looks for a reason in the task, and writes the comment so you don't have to.",
-        when="Thursday, 9:00 AM", asked="What's late in Asana?",
+        h1=("Keep every task moving", "with a kind word."),
+        lead="A friendly check-in is often all a task needs. Telos finds what's past its date, looks for a reason in the task, and writes the comment for you.",
+        when="Thursday, 9:00 AM", asked="What needs a push in Asana?",
         answer="Five tasks are late. Two are holding up other people.",
         rows=[
             ("Order the new signs", "4 days late", "The opening on the 20th needs it", "Comment for Miguel", "Hi Miguel, the signs were due on Sunday, and the shop needs five days to print them. To be ready for the 20th, they'd have to be ordered today.\n\nIs anything missing? If it's the final logo, Kay has it."),
@@ -166,22 +166,22 @@ JOBS = [
         apps_note="Asana, Trello or Linear, with a due date and an owner on each task.",
         runs="Weekday mornings are best, while there's still time to act that day.",
         ok="Every comment and every new date. It never marks a task as done or deletes one.",
-        calc=("Time spent chasing people", [("Late tasks each week", 1, 100, 1, 10, ""), ("Minutes to check and ask about one", 1, 30, 1, 7, " min")], 52 / 60, "hourglass", 300, " hours", "Spent chasing each year", "If the same person is late every week, the comment isn't the fix. Have a talk about their workload."),
+        calc=("Time you could get back", [("Late tasks each week", 1, 100, 1, 10, ""), ("Minutes to check and ask about one", 1, 30, 1, 7, " min")], 52 / 60, "hourglass", 300, " hours", "Spent on check-ins each year", "If the same person is late every week, the comment isn't the fix. Have a talk about their workload."),
         more=["post-a-daily-team-update", "flag-stuck-issues", "onboard-a-new-hire"],
-        faq_title="Questions about chasing tasks",
+        faq_title="Questions about task check-ins",
         faqs=[
             ("Will the comments come from me?", "Yes, they're posted with the Asana account you connect. That's why you read each one first."),
             ("What about tasks with no due date?", "It can list those too. A task with no date is rarely late and rarely finished."),
             ("Can it email people instead?", "Yes, if you connect Gmail or Outlook. A comment on the task is usually better, because the history stays in one place."),
             ("Does it notice if someone's overloaded?", "Ask Telos to count open tasks for each person. If one name has most of the late ones, you've found the real problem."),
         ],
-        final="Find out what's late, and what it's holding up.",
+        final="See which tasks could use a hand today.",
     ),
     dict(
         name="Prepare a meeting agenda", who="planning", freq="ask",
         line="Builds a short agenda from the invite, your notes and what was left open last time.",
         h1=("Meetings with a point,", "and an end."),
-        lead="A meeting without an agenda is a chat with a calendar invite. Telos looks at what the meeting is for, what was left open last time, and writes a plan with times.",
+        lead="A good agenda gives everyone a better meeting. Telos looks at what it's for and what you left open last time, and writes a plan with times.",
         when="Monday, 4:45 PM", asked="Write an agenda for tomorrow's shop meeting.",
         answer="Here's a 45-minute plan. It has two decisions in it, and the rest is short.",
         rows=[
@@ -201,7 +201,7 @@ JOBS = [
         apps_note="Your calendar is enough to begin. Notes from past meetings make the agenda much better.",
         runs="The day before is best, so people can bring what they need.",
         ok="Saving the agenda to Notion or emailing it to people. Writing it in your chat doesn't need an OK.",
-        calc=("What your meetings cost", [("Meetings each week", 1, 40, 1, 6, ""), ("People in each one", 2, 20, 1, 5, ""), ("Minutes that go to waste", 5, 60, 5, 15, " min")], 50 / 60, "hourglass", 1000, " hours", "Wasted each year, for everyone", "The cheapest meeting is the one you turn into an email."),
+        calc=("What your meetings cost", [("Meetings each week", 1, 40, 1, 6, ""), ("People in each one", 2, 20, 1, 5, ""), ("Minutes that go to waste", 5, 60, 5, 15, " min")], 50 / 60, "hourglass", 1000, " hours", "Time to win back each year, for everyone", "The cheapest meeting is the one you turn into an email."),
         more=["plan-my-week", "brief-me-before-every-call", "write-a-process-guide"],
         faq_title="Questions about meeting agendas",
         faqs=[
@@ -216,7 +216,7 @@ JOBS = [
         name="Write a process guide", who="support", freq="ask",
         line="Turns the way you explain a job out loud into a step-by-step guide anyone can follow.",
         h1=("Get it out of your head", "and onto a page."),
-        lead="As long as only you know how it's done, you can't take a real vacation. Explain the job to Telos like you'd explain it to a new person, and it writes the guide.",
+        lead="Share what you know, and take that vacation. Explain the job to Telos like you'd explain it to a new person, and it writes the guide.",
         when="Wednesday, 2:20 PM", asked="Write a guide for closing the shop at night.",
         answer="I turned your notes into nine steps. Three spots need an answer from you.",
         rows=[
@@ -252,7 +252,7 @@ JOBS = [
         name="Onboard a new hire", who="scheduling", freq="ask",
         line="Plans a new person's first two weeks: tasks, meetings and a warm welcome email.",
         h1=("A first week", "they'll tell friends about."),
-        lead="People decide early if they made the right choice. Telos sets up the tasks, books the hellos and writes the welcome, so your new hire isn't left alone with a laptop.",
+        lead="A warm first week makes people glad they joined. Telos sets up the tasks, books the hellos and writes the welcome, so your new hire feels at home.",
         when="Thursday, 11:00 AM", asked="Lena starts Monday as shop manager. Get us ready.",
         answer="I have a plan for her first two weeks. Approve each part and I'll set it up.",
         rows=[
@@ -287,7 +287,7 @@ JOBS = [
     dict(
         name="Post a daily team update", who="planning", freq="daily",
         line="Sums up yesterday's progress in Asana and prepares a short post for your team's Slack.",
-        h1=("Everyone knows what's going on,", "with no extra meeting."),
+        h1=("Everyone knows what's going on,", "in one short note."),
         lead="People ask what's happening because it's hard to see. Telos reads the day's tasks and writes a short post, so your whole team starts from the same page.",
         when="Friday, 8:30 AM", asked="Write today's update for the team.",
         answer="Here's the post for #team. Telos will share it after your OK.",
@@ -322,7 +322,7 @@ JOBS = [
     ),
     dict(
         name="Track supplier orders", who="sales", freq="weekly",
-        line="Matches your order sheet with supplier emails and tells you what's late, short or missing.",
+        line="Matches your order sheet with supplier emails and tells you what's arrived, what's coming and what to ask about.",
         h1=("Know where your orders are", "before you run out."),
         lead="Orders go out, confirmations come back, and the dates end up in five different emails. Telos reads those emails and keeps your order sheet up to date.",
         when="Tuesday, 9:10 AM", asked="Where are our orders?",
@@ -345,7 +345,7 @@ JOBS = [
         apps_note="A Google Sheet with a row for each order, and the inbox your suppliers write to.",
         runs="Twice a week suits most small shops. Go daily when a big job depends on one delivery.",
         ok="Each change to your sheet and each email to a supplier. It doesn't place orders.",
-        calc=("What running out costs", [("Times you run out each month", 1, 30, 1, 2, ""), ("Work you lose or delay each time", 50, 10000, 50, 400, "$")], 12, "coins", 20000, "$", "Lost or delayed each year", "Some of it is only delayed. Late work still costs you phone calls and goodwill."),
+        calc=("What full shelves are worth", [("Times you run out each month", 1, 30, 1, 2, ""), ("Work you lose or delay each time", 50, 10000, 50, 400, "$")], 12, "coins", 20000, "$", "Work kept on track each year", "Some of it is only delayed. Late work still costs you phone calls and goodwill."),
         more=["tell-customers-about-a-delay", "watch-for-price-increases", "collect-receipts-from-email"],
         faq_title="Questions about tracking orders",
         faqs=[
@@ -381,12 +381,12 @@ JOBS = [
         apps_note="A Trello board where cards have a due date and a person on them. Asana and Linear work the same way.",
         runs="Early on workdays is best. Save a second one for Fridays that looks four days ahead, or Monday's cards will surprise you.",
         ok="Each reminder, before Telos posts it. The private notes to you don't go anywhere.",
-        calc=("What missed dates cost you", [("Deadlines missed each month", 1, 30, 1, 3, ""), ("Hours to put one right", 1, 40, 1, 4, " hours")], 12, "hourglass", 500, " hours", "Spent on repairs each year", "Think of the rush fees and apologies too. Those are harder to put on a slider."),
+        calc=("What hitting your dates is worth", [("Deadlines missed each month", 1, 30, 1, 3, ""), ("Hours to put one right", 1, 40, 1, 4, " hours")], 12, "hourglass", 500, " hours", "Hours you could get back each year", "Think of the rush fees and apologies too. Those are harder to put on a slider."),
         more=["chase-late-tasks", "post-a-daily-team-update", "make-a-project-plan"],
         faq_title="Questions about deadline reminders",
         faqs=[
             ("Doesn't Trello send reminders already?", "It can remind the people on a card. This one adds what's left to do and what changed, and it tells you when a card has nobody on it."),
-            ("What about cards that are already late?", "That's a separate job. Chase late tasks looks at what's past its date and who it's holding up."),
+            ("What about cards that are already late?", "That's a separate job. Keep tasks moving looks at what's past its date and who it's holding up."),
             ("Can the reminder go to one person instead of a channel?", "Yes. Ask Telos for a direct message in Slack, or an email if that's where they'll see it. You approve it first either way."),
             ("Will the same card come up twice?", "It can, because it stays inside the two days until it's done. Skip the second one, or ask for cards due in exactly two days."),
         ],
@@ -462,14 +462,14 @@ JOBS = [
             ("Can I add these people to my newsletter?", "Ask them first. Someone who emailed you about one job hasn't asked for your news."),
             ("Can it look up details that are missing?", "It can look up a company in a lead database if you give Telos its web address. For one missing phone number, a friendly question is often quicker."),
         ],
-        final="Find out who you met last week and forgot to write down.",
+        final="Add everyone you met last week to your list.",
     ),
     dict(
         name="Reschedule a busy day", who="scheduling", freq="ask",
         line="Works out what can move when plans change, finds open times and writes the note to each person.",
-        h1=("When the day falls apart,", "ask Telos to rebuild it."),
+        h1=("When plans change,", "Telos rebuilds your day."),
         lead="Your child wakes up with a fever and you have a full morning of appointments. Tell Telos which hours you need, and it'll suggest what moves, what can be a call and what to keep.",
-        when="Wednesday, 8:40 PM", asked="My son is sick. I need tomorrow free until noon.",
+        when="Wednesday, 8:40 PM", asked="My son has a school play. I need tomorrow free until noon.",
         answer="Sorry to hear that. You have three things before noon, and only one is hard to move.",
         rows=[
             ("Carla Winters, 9:00 AM", "Move", "Friday at 10:30 AM is open", "Email to Carla", "Hi Carla,\n\nI'm sorry for the late note. My son is ill, so I can't come and see the garden tomorrow at 9:00.\n\nCould we do Friday at 10:30 AM instead? If that doesn't suit you, tell me two times next week and I'll make one of them work.", "Gmail"),
@@ -489,7 +489,7 @@ JOBS = [
         apps_note="Your calendar and your email. If guests' addresses are on the events, Telos won't have to ask you for them.",
         runs="The evening before is kinder to everyone, but six in the morning works too.",
         ok="Every email, and every event it moves. It can't cancel an event, so you'd delete that one yourself.",
-        calc=("Time lost when plans change", [("Days that go wrong each month", 1, 15, 1, 2, ""), ("Meetings to sort out each time", 1, 15, 1, 4, ""), ("Minutes for each one", 2, 30, 1, 9, " min")], 12 / 60, "hourglass", 120, " hours", "Spent moving things around each year", "On a bad day it's an hour you don't have. That's when it counts most."),
+        calc=("Time to win back when plans change", [("Days that go wrong each month", 1, 15, 1, 2, ""), ("Meetings to sort out each time", 1, 15, 1, 4, ""), ("Minutes for each one", 2, 30, 1, 9, " min")], 12 / 60, "hourglass", 120, " hours", "Spent moving things around each year", "On a bad day it's an hour you don't have. That's when it counts most."),
         more=["plan-my-week", "hand-off-work-before-time-off", "remind-customers-of-appointments"],
         faq_title="Questions about moving your day",
         faqs=[
@@ -504,7 +504,7 @@ JOBS = [
         name="Plan staff shifts", who="sales", freq="weekly",
         line="Drafts next week's schedule from who's free, who's away and how many people you need.",
         h1=("Next week's shifts,", "drafted before you've sat down."),
-        lead="One person can't do Tuesdays, another wants more hours, and somebody's sister is getting married. Telos puts it all together and shows you a schedule with the gaps marked.",
+        lead="Make a schedule that works for everyone's life. Telos puts all the requests together and shows you a plan, with the open shifts marked.",
         when="Thursday, 2:00 PM", asked="Draft next week's shifts.",
         answer="Weekdays are covered. Saturday is one person short, and there's one swap I'd make.",
         rows=[
@@ -561,7 +561,7 @@ JOBS = [
         apps_note="A Trello board, or a project in Asana or Linear. Make the empty board first, because it can add cards but can't create a board.",
         runs="The day you decide to do it is best. A plan made two weeks before the date can only tell you what you've missed.",
         ok="The tasks before they go on your board. You can change a name or a date while it's still a draft.",
-        calc=("What finishing late costs", [("Projects each year", 1, 40, 1, 5, ""), ("Weeks each one runs over", 1, 20, 1, 2, ""), ("What a late week costs you", 50, 10000, 50, 600, "$")], 1, "coins", 30000, "$", "Lost to late projects each year", "Two rents at once is a good example of a late week. Use your own."),
+        calc=("What finishing on time is worth", [("Projects each year", 1, 40, 1, 5, ""), ("Weeks each one runs over", 1, 20, 1, 2, ""), ("What a late week costs you", 50, 10000, 50, 600, "$")], 1, "coins", 30000, "$", "Worth saving each year", "Two rents at once is a good example of a late week. Use your own."),
         more=["weekly-project-report", "remind-the-team-of-deadlines", "plan-an-event"],
         faq_title="Questions about project plans",
         faqs=[
@@ -574,8 +574,8 @@ JOBS = [
     ),
     dict(
         name="Weekly project report", who="scheduling", freq="weekly",
-        line="Reads your open projects in Asana and tells you which are on track, late or about to slip.",
-        h1=("See which project will slip", "a week before it does."),
+        line="Reads your open projects in Asana and tells you which are on track and which need a hand.",
+        h1=("See how every project is doing,", "a week ahead."),
         lead="Every project looks fine until the week it's due. Telos goes through your open projects, checks what's been finished and tells you which one needs you now.",
         when="Friday, 1:15 PM", asked="How are our projects doing?",
         answer="You have five open kitchens. Three are on track, one is late, and one looks fine but isn't.",
@@ -605,7 +605,7 @@ JOBS = [
             ("What if our dates are never right?", "Then start with one project. Fix its dates, run the report for three weeks, and add the next one."),
             ("Does it see how much we've spent?", "Not in Asana. Telos can read QuickBooks, so ask it if you want the money next to the progress."),
         ],
-        final="Find the project that looks fine and isn't.",
+        final="Find out which project would love your help this week.",
     ),
     dict(
         name="Compare vendor quotes", who="support", freq="ask",
@@ -646,8 +646,8 @@ JOBS = [
     dict(
         name="Track licenses and renewals", who="sales", freq="daily",
         line="Watches the end dates in your sheet and warns you 30 days before a license or contract runs out.",
-        h1=("Hear about it 30 days early,", "and never on the last day."),
-        lead="A permit on the wall is easy to stop seeing. Telos checks the end dates in your sheet, finds the renewal letter in your inbox and drafts the email that gets things going.",
+        h1=("Hear about it 30 days early,", "with plenty of time."),
+        lead="Keep every permit and license up to date. Telos checks the end dates in your sheet, finds the renewal letter in your inbox and drafts the email that gets things going.",
         when="Monday, 8:00 AM", asked="Is anything about to run out?",
         answer="Three things end in the next 30 days. The van insurance needs a decision from you this week.",
         rows=[
@@ -668,7 +668,7 @@ JOBS = [
         apps_note="A sheet with a name, an end date, a cost and an owner for each license. An hour with your folder of papers will fill it.",
         runs="A daily look costs you nothing, since most mornings the answer is \"nothing this month\".",
         ok="Each email, and any new date it puts in the sheet after you've renewed.",
-        calc=("What one lapse could cost", [("Days you'd have to stop work", 1, 60, 1, 3, ""), ("Sales on a normal day", 50, 20000, 50, 850, "$")], 1, "coins", 20000, "$", "Lost while you wait", "Leave out things you can work without. A lapsed magazine subscription isn't in the same class."),
+        calc=("What renewing on time is worth", [("Days you'd have to stop work", 1, 60, 1, 3, ""), ("Sales on a normal day", 50, 20000, 50, 850, "$")], 1, "coins", 20000, "$", "Sales you'd keep", "Leave out things you can work without. A lapsed magazine subscription isn't in the same class."),
         more=["compare-vendor-quotes", "remind-before-an-invoice-is-due", "watch-for-price-increases"],
         faq_title="Questions about renewals",
         faqs=[
@@ -683,7 +683,7 @@ JOBS = [
         name="Sum up a long document", who="support", freq="ask",
         line="Reads a long document and gives you the main points, the dates that matter and what to do next.",
         h1=("38 pages,", "down to the part about you."),
-        lead="The city's plan for your street is 38 pages long, and somewhere in it is the week your customers can't park. Telos reads the whole thing and tells you which pages to care about.",
+        lead="Get the important parts of a 38-page plan in a few minutes. Telos reads the whole thing and tells you which pages to care about.",
         when="Thursday, 9:50 AM", asked="What does the road plan mean for the bakery?",
         answer="Mill Street closes for six weeks, and there's a meeting you'll want to go to before it does.",
         rows=[
@@ -719,7 +719,7 @@ JOBS = [
         name="Collect weekly updates", who="support", freq="weekly",
         line="Asks your team three questions in Slack, then puts everyone's answers on one page.",
         h1=("Three questions on Thursday,", "one page on Friday."),
-        lead="You want to know how the week went without calling six people into a room. Telos posts the questions, reads the replies and gives you a page with the problems at the top.",
+        lead="Hear how everyone's week went, all in one page. Telos posts the questions, reads the replies and puts the things that need you at the top.",
         when="Friday, 3:00 PM", asked="Are this week's updates in?",
         answer="Four of five people answered. Two of them are stuck on the same thing.",
         rows=[
@@ -754,8 +754,8 @@ JOBS = [
     dict(
         name="Clear the inbox on Friday", who="support", freq="weekly",
         line="Finds the loose ends in your inbox before the weekend and drafts the short replies.",
-        h1=("Close the laptop on Friday", "with nothing nagging at you."),
-        lead="It's Saturday, you're at the park, and you remember the coach who needed an answer. Telos looks through the week for people you still owe something, while there's time to write back.",
+        h1=("Close the laptop on Friday", "with a clear head."),
+        lead="Enjoy your Saturday at the park. Telos looks through the week for people who'd like an answer, while there's time to write back.",
         when="Friday, 3:30 PM", asked="What did I leave open this week?",
         answer="Nine emails are still open. I drafted six short replies, and three need more thought.",
         rows=[
@@ -785,7 +785,7 @@ JOBS = [
             ("Is Friday afternoon a bad time to email people?", "A short answer is welcome on any day. If a note can wait, approve it on Monday morning instead."),
             ("What if there are 200 open emails?", "Start with the last five days and leave the old ones. After a few Fridays, take another look at what's left."),
         ],
-        final="Find out what you still owe people this week.",
+        final="See who'd love a reply before the weekend.",
     ),
     dict(
         name="Set quarterly goals", who="planning", freq="ask",
@@ -848,7 +848,7 @@ JOBS = [
         apps_note="The place your sales are kept: a CRM or a sheet. Each goal needs a number that's really in there.",
         runs="Take the same morning each time. Monday works, because you can act on it right away.",
         ok="Nothing, since it can only look. If it suggests writing to old quotes, Telos does the drafting and you approve it.",
-        calc=("What a late look can cost", [("Sales you're short each week", 1, 50, 1, 1, ""), ("What one is worth", 50, 20000, 50, 500, "$"), ("Weeks before you notice", 1, 26, 1, 8, "")], 1, "coins", 40000, "$", "Slipped away before you noticed", "With a weekly look, the last slider goes down to one."),
+        calc=("What a weekly look is worth", [("Sales you're short each week", 1, 50, 1, 1, ""), ("What one is worth", 50, 20000, 50, 500, "$"), ("Weeks before you notice", 1, 26, 1, 8, "")], 1, "coins", 40000, "$", "What you could catch early", "With a weekly look, the last slider goes down to one."),
         more=["set-quarterly-goals", "weekly-business-report", "weekly-pipeline-report"],
         faq_title="Questions about checking goals",
         faqs=[
@@ -861,7 +861,7 @@ JOBS = [
     ),
     dict(
         name="Prepare for travel", who="scheduling", freq="ask",
-        line="Collects your bookings, times and addresses in one note, and tells you what's still missing.",
+        line="Collects your bookings, times and addresses in one note, and tells you what's left to add.",
         h1=("The whole trip in one note,", "in the order you'll need it."),
         lead="The hotel is in one email, the flight is in another, and the door code came by text. Telos pulls the trip together from your inbox and calendar, and finds the gap before you're standing in it.",
         when="Monday, 4:30 PM", asked="Get me ready for Portland.",
@@ -899,7 +899,7 @@ JOBS = [
         name="Write a policy", who="support", freq="ask",
         line="Drafts a clear one-page policy from how you do things now, and lists what an expert should check.",
         h1=("A policy people will read,", "because it's one page."),
-        lead="Someone took the van to the beach, and it turns out there was never a rule. Telos turns what you'd say out loud into a fair page, and tells you which lines need an expert.",
+        lead="Clear rules make work easier for everyone. Telos turns what you'd say out loud into a fair page, and tells you which lines to check with an expert.",
         when="Monday, 10:40 AM", asked="Write a policy for using the company van.",
         answer="Here's one page in plain words. Three points need a professional, and I have two questions.",
         rows=[
@@ -934,7 +934,7 @@ JOBS = [
     dict(
         name="Hand off work before time off", who="scheduling", freq="ask",
         line="Lists your open work before a vacation, suggests who covers each item and writes the handoff notes.",
-        h1=("Go on vacation", "without taking work along."),
+        h1=("Go on vacation", "and enjoy every minute."),
         lead="The last day before a trip often goes on writing down what's in your head. Telos lists what's open, sorts out what can wait, and writes notes your teammates can work from.",
         when="Wednesday, 10:15 AM", asked="I'm off from Monday for ten days. What needs covering?",
         answer="You have 16 open tasks. Finish four, hand over seven, and leave five until you're back.",
@@ -956,7 +956,7 @@ JOBS = [
         apps_note="Asana, Trello or Linear for tasks, and your inbox. Tell Telos who's around that week, too.",
         runs="Ask three working days before you leave. On the last afternoon, there's no time left for anyone's questions.",
         ok="Every new owner, every comment and every email. Talk to the person before you give them seven tasks.",
-        calc=("Time off that isn't really off", [("People on your team", 1, 60, 1, 5, ""), ("Days off each takes a year", 1, 40, 1, 15, ""), ("Minutes of work on each day off", 5, 180, 5, 30, " min")], 1 / 60, "hourglass", 300, " hours", "Of vacation spent on work each year", "Ask your team what they'd put on the last slider. You may be surprised."),
+        calc=("More real time off for your team", [("People on your team", 1, 60, 1, 5, ""), ("Days off each takes a year", 1, 40, 1, 15, ""), ("Minutes of work on each day off", 5, 180, 5, 30, " min")], 1 / 60, "hourglass", 300, " hours", "Vacation to win back each year", "Ask your team what they'd put on the last slider. You may be surprised."),
         more=["reschedule-a-busy-day", "chase-late-tasks", "prepare-for-travel"],
         faq_title="Questions about handing off work",
         faqs=[
@@ -965,7 +965,7 @@ JOBS = [
             ("What happens when I get back?", "Ask Telos what changed on those tasks since you left. You'll get the story in a few minutes and can take back the ones you want."),
             ("Does this work when someone leaves for good?", "It's a good start for the open work. For a leaver, also write down how they do their regular jobs, while they're still there to ask."),
         ],
-        final="Tell Telos when you're leaving and who's staying.",
+        final="Tell Telos when you're away and who's covering.",
     ),
     dict(
         name="Log site visits", who="sales", freq="ask",
@@ -1007,7 +1007,7 @@ JOBS = [
         name="Order supplies on time", who="sales", freq="weekly",
         line="Finds what's running low in your supply sheet and drafts one order email for each supplier.",
         h1=("Order the shampoo", "while there's still some left."),
-        lead="You notice the towels are gone when you reach for one. Telos looks at your supply sheet, works out what won't last until the next delivery and gets the order emails ready.",
+        lead="Keep the shelves stocked all week. Telos looks at your supply sheet, works out what you'll need before the next delivery and gets the order emails ready.",
         when="Monday, 9:30 AM", asked="What do we need to order?",
         answer="Five things won't last until next Friday. That's two orders, and one count I don't believe.",
         rows=[
@@ -1037,13 +1037,13 @@ JOBS = [
             ("How do I choose a reorder level?", "Take what you use in a week, multiply by the weeks a delivery takes, and add a week to be safe. Telos can work it out with you."),
             ("Will it check that the order arrives?", "That's its own job. Track supplier orders reads the confirmations and tells you what's late."),
         ],
-        final="See what won't last until next Friday.",
+        final="See what to order before next Friday.",
     ),
     dict(
         name="Check your automations weekly", who="automations", freq="weekly", sees=["Google Sheets", "HubSpot", "Gmail", "Slack"],
         line="Shows which automations ran, which failed and why, and roughly how much time they saved.",
-        h1=("Your automations won't complain.", "Telos will tell you."),
-        lead="When an automation stops, nothing happens, and that's exactly why no one notices. Telos looks at each one, reads the runs that failed and tells you which lead or order got lost.",
+        h1=("Your automations,", "looked after every week."),
+        lead="Enjoy your automations knowing someone's checking on them. Telos looks at each one, reads how its runs went and tells you if a lead or an order needs your attention.",
         when="Monday, 9:00 AM", asked="How did my automations do last week?",
         answer="You have three turned on. One worked every time, one needs you today, and one hasn't run.",
         rows=[
@@ -1077,7 +1077,7 @@ JOBS = [
     ),
     dict(
         name="Connect two apps", who="automations", freq="ask", sees=["Google Sheets", "HubSpot", "Gmail", "Pipedrive", "Salesforce", "Outlook"],
-        line="Builds an automation that moves details from one app to another, so nobody types them twice.",
+        line="Builds an automation that moves details from one app to another, so you type them once.",
         h1=("Type it once.", "Let your apps pass it on."),
         lead="A form fills a sheet, and then someone copies the sheet into the CRM. Tell Telos what should happen, and it builds the link, tries it out and switches it on when you agree.",
         when="Tuesday, 2:45 PM", asked="Put new rows from my inquiry sheet into HubSpot and email me.",
@@ -1190,13 +1190,13 @@ DEPT = {
     "short": "Briefs, plans and follow-ups that keep the week on track.",
     "title": "AI for Operations: 33 Jobs to Hand Over | Morning Telos",
     "desc": "33 everyday jobs Telos can do for a small business, from a morning brief to onboarding someone new. Try one free for 14 days.",
-    "h1": ("Run the week", "before it runs you."),
-    "lead": "Keeping a business going is a hundred small things nobody thanks you for. Telos keeps an eye on all of it, looks after the calendar and the tasks, and you get your evenings back.",
+    "h1": ("Run the week", "with time to spare."),
+    "lead": "Keeping a business going takes a hundred small things, done well. Telos keeps an eye on all of it, looks after the calendar and the tasks, and you get your evenings back.",
     "figure": "drawer",
     "start": [
-        ("book", "If mornings feel rushed", "Ask for a morning brief. It needs two apps, takes two minutes to read, and shows you how the team works."),
-        ("clock", "If things slip", "Chase late tasks each morning. You'll see which ones hold other people up, and which don't matter."),
-        ("steps", "If it all depends on you", "Write one process guide this week. Start with the job people ask you about the most."),
+        ("book", "For calmer mornings", "Ask for a morning brief. It needs two apps, takes two minutes to read, and shows you how the team works."),
+        ("clock", "To keep things on track", "Keep tasks moving each morning. You'll see which ones help the most people."),
+        ("steps", "To share the load", "Write one process guide this week. Start with the job people ask you about the most."),
     ],
     "faqs": [
         ("What can Telos see?", "The apps you connect, and nothing else. When something has to be sent or changed, Telos shows you first and waits for your OK."),

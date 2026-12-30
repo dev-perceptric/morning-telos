@@ -23,16 +23,16 @@ DAYS = DATA["days"]
 num = "{:,}".format
 
 TITLE = f"Pricing: Your AI Assistant From ${STARTER['price']} a Month | Morning Telos"
-DESC = f"Try Telos free for {DAYS} days, no card needed. Then pick Starter at ${STARTER['price']} a month or Pro at ${PRO['price']}. Cancel anytime."
+DESC = f"Try Telos free for {DAYS} days with only an email address. Then pick Starter at ${STARTER['price']} a month or Pro at ${PRO['price']}. Cancel anytime."
 
 FAQS = [
     ("What&rsquo;s a credit?", "Credits pay for the thinking Telos does. A quick question uses a few, and a long job with lots to read uses more. Automations use them too. The menu on each chat shows how many credits that chat has used."),
-    ("What happens when my credits run out?", "Telos pauses until your credits reset. If you don&rsquo;t want to wait, you can buy more credits or move up to Pro. We never buy more for you, so there&rsquo;s no surprise bill."),
-    ("Do unused credits roll over?", "Your plan&rsquo;s monthly credits start fresh each month, so what&rsquo;s left doesn&rsquo;t carry over. Credits you buy on top never expire, and Telos only touches them once the monthly ones are gone."),
-    ("Do I pay for each person?", "No. The price covers your whole workspace. Invite the people you work with, and everyone shares the same credits."),
-    ("Do I need a card to try it?", f"No. You get {DAYS} days and {num(TRIAL['credits'])} credits with just your email. If you pick a plan during the trial, you still keep your free days, and your card is charged after they end."),
+    ("What happens when my credits run out?", "Telos pauses until your credits reset. You can also buy more credits or move up to Pro right away. That&rsquo;s always your choice, so your bill stays what you expect."),
+    ("Do unused credits roll over?", "Your plan&rsquo;s monthly credits start fresh each month, and any left over end with the month. Credits you buy on top are yours to keep, and Telos only touches them once the monthly ones are gone."),
+    ("Does one plan cover my whole team?", "Yes. The price covers your whole workspace. Invite the people you work with, and everyone shares the same credits."),
+    ("What do I need to try it?", f"Just your email. You get {DAYS} days and {num(TRIAL['credits'])} credits, and you can add a card later. If you pick a plan during the trial, you still keep your free days, and your card is charged after they end."),
     ("Can I cancel or switch plans?", "Yes, anytime, from Billing in the app. If you cancel, your plan keeps working until the end of the month you paid for. If you switch, we charge or credit the difference right away."),
-    ("What happens if I don&rsquo;t pick a plan?", "Telos stops working when the trial ends. Your chats, knowledge and settings stay saved. After 30 days we delete the SEO work and the social media posts and channels, so pick a plan before then if you want to keep those."),
+    ("What happens after the trial?", "Pick a plan and Telos keeps going. Without one, it pauses when the trial ends. Your chats, knowledge and settings stay saved. After 30 days we delete the SEO work and the social media posts and channels, so pick a plan before then if you want to keep those."),
 ]
 
 CSS = '''
@@ -94,7 +94,7 @@ CSS = '''
 '''
 
 
-FINAL = B.final(f"Hand over one job today and see what comes back. It&rsquo;s free for {DAYS} days, and you don&rsquo;t need a card.")
+FINAL = B.final(f"Hand over one job today and see what comes back. It&rsquo;s free for {DAYS} days, and all you need is an email address.")
 
 
 def card(p, art, line, credits, cta, points, main=False):
@@ -121,7 +121,7 @@ def page():
 
     cards = "".join([
         card(TRIAL, "sprout", "Give Telos a few jobs and see.", f"<b>{num(TRIAL['credits'])} credits</b> to try it with", "Start free",
-             ["Telos, with nothing held back", "Every app we connect to", "No card and no sales call", "It asks before it sends, unless you tell it not to"]),
+             ["Telos, with every feature included", "Every app we connect to", "Sign up yourself in minutes", "It asks for your OK before it sends, until you choose autopilot"]),
         card(STARTER, "table", "For owners handing off the daily work.", f"<b>{num(STARTER['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
              ["Everything in the trial, every month", f"{STARTER['meetingNotes']} meetings a month with notes written for you", f"{STARTER['leadSearches']} searches a day for new leads", "Buy more credits when you need them"], True),
         card(PRO, "dominoes", "For busy teams with more to hand off.", f"<b>{num(PRO['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
@@ -155,7 +155,7 @@ def page():
     <div class="pr-more">
       <div class="copy">
         <h2 class="big">Busy month? Add credits.</h2>
-        <p class="lead">Buy a pack when a big job comes up. These credits never expire, and Telos uses your monthly ones first. You&rsquo;ll need Starter or Pro to buy them.</p>
+        <p class="lead">Buy a pack when a big job comes up. These credits are yours to keep, and Telos uses your monthly ones first. You&rsquo;ll need Starter or Pro to buy them.</p>
       </div>
       <div class="pr-packs">{packs}</div>
     </div>

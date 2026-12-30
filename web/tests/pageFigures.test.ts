@@ -114,7 +114,7 @@ test("every page has the same top menu, the one the builder makes, and its links
 test("the pricing page is the one the builder makes, and the homepage gives the same prices", () => {
   const made = JSON.parse(execFileSync("python3", ["-c", "import sys, json; sys.path.insert(0, 'scripts'); import build_pricing as b; print(json.dumps(b.page()))"], { cwd: ROOT, encoding: "utf8" })) as string;
   assert.ok(read("site/pricing/index.html") === made, "run python3 scripts/build_pricing.py");
-  assert.ok(read("site/index.html").includes(`free for ${TRIAL_DAYS} days, and you don&rsquo;t need a card. After that, Starter is $${PLANS.starter.price} a month and Pro is $${PLANS.pro.price} a month.`));
+  assert.ok(read("site/index.html").includes(`free for ${TRIAL_DAYS} days, and all you need is an email address. After that, Starter is $${PLANS.starter.price} a month and Pro is $${PLANS.pro.price} a month.`));
   assert.ok(read("site/sitemap.xml").includes("https://morningtelos.com/pricing/"));
 });
 

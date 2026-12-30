@@ -5,7 +5,7 @@ JOBS = [
         name="Sort the inbox every morning", who="support", freq="daily",
         line="Goes through new email, answers the easy ones as drafts, and tells you which need you.",
         h1=("Open your inbox", "to three emails instead of thirty."),
-        lead="Most of what arrives overnight is routine, but you have to read it all to find the part that isn't. Telos reads it first, drafts the simple replies and puts the rest in order.",
+        lead="Start the day with your inbox already sorted. Telos reads what arrived overnight, drafts the simple replies and puts the rest in order.",
         when="Monday, 8:00 AM", asked="What came in over the weekend?",
         answer="You got 31 emails. I drafted 9 replies, and three need you.",
         rows=[
@@ -40,7 +40,7 @@ JOBS = [
         name="Check in after 30 days", who="sales", freq="daily",
         line="Finds customers who bought about a month ago and drafts a personal note to see how it's going.",
         h1=("Ask how it's going", "a month after the sale."),
-        lead="A month in, the excitement has faded and small problems have shown up. A short, honest note at that moment catches trouble early, and often leads to the next job.",
+        lead="A month in is a lovely time to say hello. A short, honest note shows you care, gives people an easy way to ask for help, and often leads to the next job.",
         when="Wednesday, 9:15 AM", asked="Who should we check in with?",
         answer="Three customers bought about 30 days ago. I wrote a note for each one.",
         rows=[
@@ -72,10 +72,10 @@ JOBS = [
         final="See who bought from you a month ago.",
     ),
     dict(
-        name="Spot customers who may leave", who="planning", freq="weekly",
-        line="Compares support tickets with your CRM to find customers who are going quiet or getting unhappy.",
-        h1=("Notice the quiet ones", "before they cancel."),
-        lead="Customers rarely announce that they're leaving. They complain a little, then they stop writing. Telos looks at your tickets and your deals together, which is where the signs show up.",
+        name="Keep your customers close", slug="spot-customers-who-may-leave", who="planning", freq="weekly",
+        line="Compares support tickets with your CRM to find the customers who'd welcome a call.",
+        h1=("Know who would love", "to hear from you."),
+        lead="A call at the right time can keep a customer for years. Telos looks at your tickets and your deals together, and shows you who to check in with first.",
         when="Monday, 10:30 AM", asked="Is anyone about to leave us?",
         answer="Three customers worry me. I put the most urgent one first.",
         rows=[
@@ -95,22 +95,22 @@ JOBS = [
         apps_note="Zendesk or your support inbox for messages, and your CRM or a Google Sheet for contracts. Renewal dates in the CRM make the list much sharper.",
         runs="Once a week leaves enough time to act before a renewal date.",
         ok="Nothing goes to them from this job. If you'd like a note sent, ask Telos for one, and it waits for your OK.",
-        calc=("What losing customers costs", [("Customers you have", 5, 1000, 5, 80, ""), ("Who leave each year", 1, 60, 1, 15, "%"), ("What one pays each year", 50, 20000, 50, 1200, "$")], 1, "coins", 60000, "$", "Lost each year", "You can't keep everybody. Saving one in five would already show."),
+        calc=("What keeping customers is worth", [("Customers you have", 5, 1000, 5, 80, ""), ("Who leave each year", 1, 60, 1, 15, "%"), ("What one pays each year", 50, 20000, 50, 1200, "$")], 1, "coins", 60000, "$", "Worth keeping each year", "You can't keep everybody. Saving one in five would already show."),
         more=["prepare-an-account-review", "check-in-after-30-days", "say-sorry-the-right-way"],
-        faq_title="Questions about customers at risk",
+        faq_title="Questions about keeping customers close",
         faqs=[
             ("Is this a prediction?", "It's closer to a careful read. It points at signs a person could spot with enough time, and shows you where it saw them."),
             ("How many customers do I need?", "It helps once you can't remember everyone, which for many owners is around 30. Below that, you probably already know."),
             ("What should I say to someone on the list?", "Ask an open question, like \"what's been frustrating lately?\", and then listen. A discount before you know the problem can make things worse."),
             ("We don't use Zendesk. Does it still work?", "Yes. Pick Gmail or Outlook in the message, and tell Telos which address customers write to. You'll get more from tickets, because they show what was solved."),
         ],
-        final="Ask Telos who's gone quiet lately.",
+        final="Ask Telos which customers to call this week.",
     ),
     dict(
         name="Prepare an account review", who="planning", freq="ask",
         line="Gathers a customer's history, tickets and value into a one-page review you can talk through.",
         h1=("Walk into the review", "with the whole story."),
-        lead="A yearly review goes well when you remember what happened in March. Telos collects the deals, the problems and the promises, and lays them out on a page.",
+        lead="Show a customer how far you've come together. Telos collects the deals, the questions and the promises from the year, and lays them out on a page.",
         when="Thursday, 1:30 PM", asked="Get me ready for the Summit Clinics review.",
         answer="Here's their year on one page, with two things I'd bring up yourself.",
         rows=[
@@ -145,7 +145,7 @@ JOBS = [
         name="Weekly support report", who="support", freq="weekly",
         line="Sums up what customers asked about this week, what's still open, and what to fix at the source.",
         h1=("What customers asked", "and what to do about it."),
-        lead="Ticket counts tell you how busy you were. Telos reads the tickets themselves and tells you which questions keep coming back, so you can stop some of them for good.",
+        lead="Learn what your customers want to know. Telos reads the tickets and tells you which questions come up most, so you can answer them once for everyone.",
         when="Friday, 3:30 PM", asked="How was support this week?",
         answer="You had 64 tickets, 9 more than last week. One new problem explains most of that.",
         rows=[
@@ -179,8 +179,8 @@ JOBS = [
     dict(
         name="Say sorry the right way", who="support", freq="ask",
         line="Writes an honest apology that says what happened, what you're doing, and what comes next.",
-        h1=("A real apology,", "without the excuses."),
-        lead="When something goes wrong, it's hard to write calmly. Telos helps you say what happened and what you'll do, in words that sound like a person who means it.",
+        h1=("An apology", "that brings people closer."),
+        lead="A sincere apology can make a customer even more loyal. Telos helps you say what happened and what you'll do, in words that sound like a person who means it.",
         when="Tuesday, 5:50 PM", asked="We missed a delivery and she's furious. Help.",
         answer="Here are three ways to say it. I'd send the first one tonight.",
         rows=[
@@ -209,13 +209,13 @@ JOBS = [
             ("Will it sound like AI wrote it?", "Give it real details and it won't. Read it out loud, and change any line you wouldn't say to the person's face."),
             ("What about a bad public review?", "It can write that reply too. Keep it to two sentences and move the rest to a phone call. You'd post it yourself."),
         ],
-        final="Tell Telos what went wrong and get a first draft now.",
+        final="Tell Telos what happened and get a first draft now.",
     ),
     dict(
         name="Send a customer survey", who="email", freq="ask",
         line="Writes a one-minute survey email, sends it from your inbox after you approve it, and keeps it short.",
         h1=("Ask your customers", "one good question."),
-        lead="Long surveys get ignored, and the people who finish them are often just the angry ones. Telos writes a short email with a question people can answer by hitting reply.",
+        lead="One good question gets you more answers than twenty. Telos writes a short email that people can answer by hitting reply.",
         when="Thursday, 11:30 AM", asked="Ask our customers what to fix first.",
         answer="I wrote three versions. The first asks the least, so I'd try that one.",
         rows=[
@@ -286,7 +286,7 @@ JOBS = [
         name="Follow up on closed tickets", who="support", freq="daily",
         line="Checks tickets you solved a few days ago and asks customers if the fix really worked.",
         h1=("Solved for you.", "Solved for them?"),
-        lead="A ticket turns green when you're done, which isn't always when the customer is. Telos checks back on the ones that seemed shaky and catches the problem that didn't quite go away.",
+        lead="A quick check-in after you've helped shows you really care. Telos picks the tickets worth a second hello and drafts a note for each one.",
         when="Thursday, 2:00 PM", asked="Which solved tickets need a second look?",
         answer="You solved 22 tickets on Monday. These three are worth a follow-up.",
         rows=[
@@ -307,7 +307,7 @@ JOBS = [
         apps_note="Zendesk is all it needs here.",
         runs="A daily run on tickets from three days ago keeps each batch small.",
         ok="Every reply. Reading solved tickets doesn't need your approval.",
-        calc=("Problems that come back", [("Tickets you solve each week", 5, 1000, 5, 80, ""), ("That weren't really fixed", 1, 40, 1, 10, "%"), ("Minutes when they write again, annoyed", 5, 60, 5, 20, " min")], 52 / 60, "hourglass", 500, " hours", "Spent on repeat problems each year", "Following up takes a little time too. It mostly saves you the angry second ticket."),
+        calc=("What a quick check-in could save", [("Tickets you solve each week", 5, 1000, 5, 80, ""), ("That weren't really fixed", 1, 40, 1, 10, "%"), ("Minutes when they write again, annoyed", 5, 60, 5, 20, " min")], 52 / 60, "hourglass", 500, " hours", "Hours you could get back each year", "Following up takes a little time too. It mostly saves you the angry second ticket."),
         more=["weekly-support-report", "say-sorry-the-right-way", "send-a-customer-survey"],
         faq_title="Questions about ticket follow-up",
         faqs=[
@@ -321,8 +321,8 @@ JOBS = [
     dict(
         name="Tell customers about a delay", who="support", freq="ask",
         line="Writes a clear note about a delay for each customer it affects, with the new date and a choice.",
-        h1=("Tell them it's late", "before they have to ask."),
-        lead="Bad news gets worse the longer you wait. Telos writes a short, straight note for each person who's affected, with the new date and what they can choose to do.",
+        h1=("Keep customers in the loop", "when dates change."),
+        lead="People are kind when they hear from you early. Telos writes a short, straight note for each person, with the new date and what they can choose to do.",
         when="Friday, 10:10 AM", asked="The oak delivery is a week late. Who do we tell?",
         answer="Three customers are waiting on that oak. Each one needs something different.",
         rows=[
@@ -342,22 +342,22 @@ JOBS = [
         apps_note="The inbox you use with customers. You give Telos the names, or tell it how to find them.",
         runs="Do it as soon as you know the new date. If you don't know it yet, say when you will.",
         ok="Each email. It won't promise a date or a discount that you didn't give Telos.",
-        calc=("What silence costs you", [("Late orders each month", 1, 100, 1, 8, ""), ("Times each customer writes to ask", 1, 6, 1, 2, ""), ("Minutes to answer each time", 1, 20, 1, 6, " min")], 12 / 60, "hourglass", 200, " hours", "Spent on \"where is it?\" each year", "Telling people first won't stop every question. It does make them kinder."),
+        calc=("What an early note could save you", [("Late orders each month", 1, 100, 1, 8, ""), ("Times each customer writes to ask", 1, 6, 1, 2, ""), ("Minutes to answer each time", 1, 20, 1, 6, " min")], 12 / 60, "hourglass", 200, " hours", "Spent on \"where is it?\" each year", "Telling people first won't stop every question. It does make them kinder."),
         more=["say-sorry-the-right-way", "track-supplier-orders", "remind-customers-of-appointments"],
-        faq_title="Questions about telling people it's late",
+        faq_title="Questions about sharing a new date",
         faqs=[
             ("Should I explain why it's late?", "In one sentence, yes. More than that starts to sound like an excuse, and most people only care about the new date."),
             ("Should I offer a discount?", "Offer something that solves their problem first, like a loan or another material. Money off is a good last step for a long delay."),
             ("What if I don't have a new date?", "Say that, and give a day when you'll write again. Then write on that day, even if there's no news."),
             ("Can it tell a hundred people at once?", "For a big group with the same news, ask Telos for an email campaign to a list. This job is better when each person needs their own note."),
         ],
-        final="Tell Telos what's late and it'll write to everyone.",
+        final="Tell Telos the new date and it'll write to everyone.",
     ),
     dict(
         name="Summarize a long thread", who="support", freq="ask",
         line="Reads a long email chain and gives you the story so far in five lines, plus what's still open.",
         h1=("Forty emails deep?", "Here's the story in five lines."),
-        lead="Someone adds you to a chain that's been going for three weeks and asks what you think. Telos reads it from the first message, so you can give a useful answer without an hour of scrolling.",
+        lead="Join any long email chain fully up to speed. Telos reads it from the first message, so you can give a useful answer in a few minutes.",
         when="Tuesday, 11:20 AM", asked="What's going on in the Harbor Street kitchen thread?",
         answer="It's 38 emails between five people. They agree on almost everything except the counter.",
         rows=[
@@ -393,8 +393,8 @@ JOBS = [
         name="Find unanswered emails", who="support", freq="daily",
         line="Lists the customers who've waited more than a day for an answer, with a reply drafted for each.",
         h1=("Who's still waiting", "to hear from you?"),
-        lead="You read it on your phone, meant to answer later, and it slid down the page. Telos looks for customer emails that got no reply, including the ones already marked as read.",
-        when="Wednesday, 4:15 PM", asked="Did I forget to answer anyone?",
+        lead="Give every customer a reply. Telos looks for the emails that are still open, including the ones already marked as read, and gets an answer ready.",
+        when="Wednesday, 4:15 PM", asked="Who's still hoping for a reply?",
         answer="Four customers have waited more than a day. The oldest three are here, with a draft for each.",
         rows=[
             ("Tomás Rey, roof leak photos", "3 days", "You read it on Sunday", "Tomás", "Hi Tomás,\n\nThank you for the photos, and I'm sorry you waited three days for this. You wrote that the stain is worst near the chimney, so I'd like to start there.\n\nWhich morning this week could you let me into the attic?"),
@@ -413,9 +413,9 @@ JOBS = [
         apps_note="The inbox your customers write to. If a colleague answers from another address, tell Telos, so those don't show up as missed.",
         runs="Late afternoon works well, because there's still time to answer before people go home.",
         ok="Each reply. The list itself is just for you.",
-        calc=("How many people slip by", [("Customer emails each week", 5, 500, 5, 60, ""), ("That never get an answer", 1, 30, 1, 5, "%")], 52, "coins", 1500, " people", "Left waiting each year", "To find your real share, run this once for the past week and count."),
+        calc=("How many more people you could answer", [("Customer emails each week", 5, 500, 5, 60, ""), ("That never get an answer", 1, 30, 1, 5, "%")], 52, "coins", 1500, " people", "More replies each year", "To find your real share, run this once for the past week and count."),
         more=["answer-weekend-messages", "watch-reply-times", "sort-the-inbox-every-morning"],
-        faq_title="Questions about missed emails",
+        faq_title="Questions about open emails",
         faqs=[
             ("How is this different from sorting my inbox?", "Sorting looks at what's new. This looks backward for the ones that were seen and then lost."),
             ("What if I answered by phone?", "It can't know about the call, so the person will be on the list. Tell Telos you've spoken and it'll take them off."),
@@ -428,7 +428,7 @@ JOBS = [
         name="Celebrate customer milestones", who="sales", freq="daily",
         line="Spots first anniversaries and big wins, then drafts a personal note to each customer.",
         h1=("Remember their big day", "before they mention it."),
-        lead="Most customers hear from you when there's a bill or a problem. A note about their first year with you, or the second shop they just opened, reminds them there's a person on the other end.",
+        lead="Customers love to be remembered. A note about their first year with you, or the second shop they just opened, shows them there's a person on the other end.",
         when="Friday, 9:40 AM", asked="Anyone we should congratulate?",
         answer="Yes, three this week. One of them told you the news in an email on Monday.",
         rows=[
@@ -461,9 +461,9 @@ JOBS = [
     ),
     dict(
         name="Track onboarding progress", who="scheduling", freq="weekly",
-        line="Shows which new customers are stuck on a setup step, for how long, and who has to act next.",
-        h1=("See which new customer", "is stuck, and where."),
-        lead="A new customer is keen on day one. By week three they're waiting for a login, or you're waiting for their logo, and nobody has said a word. Telos checks every card and tells you who's standing still.",
+        line="Shows where each new customer is in setup, for how long, and who has the next step.",
+        h1=("Help every new customer", "get up and running."),
+        lead="A smooth start sets the tone for years. Telos checks every card on your board and tells you who's ready for a hand and what the next step is.",
         when="Tuesday, 9:00 AM", asked="How are our new customers coming along?",
         answer="You have nine customers in setup. Six are moving, and three have stopped.",
         rows=[
@@ -484,7 +484,7 @@ JOBS = [
         apps_note="A board with one card per customer and one list per step. Email is only needed if you'd like Telos to send the nudges.",
         runs="Early in the week is best, so a stuck customer can be moving again by Friday.",
         ok="Every email and every comment. Reading the board needs no approval.",
-        calc=("What stuck customers are worth", [("New customers each month", 1, 100, 1, 10, ""), ("Who stall during setup", 1, 60, 1, 20, "%"), ("What one pays in the first year", 50, 20000, 50, 900, "$")], 12, "coins", 60000, "$", "At risk each year", "Plenty of them will finish without a push. The slider shows how much is riding on the ones who won't."),
+        calc=("What a smooth start is worth", [("New customers each month", 1, 100, 1, 10, ""), ("Who stall during setup", 1, 60, 1, 20, "%"), ("What one pays in the first year", 50, 20000, 50, 900, "$")], 12, "coins", 60000, "$", "Riding on a good start each year", "Plenty of them will finish without a push. The slider shows how much is riding on the ones who won't."),
         more=["invite-customers-to-a-training", "write-a-how-to-guide", "check-in-after-30-days"],
         faq_title="Questions about onboarding progress",
         faqs=[
@@ -493,13 +493,13 @@ JOBS = [
             ("Can it see if a customer logged in?", "Only if somebody notes it on the card. It reads your board and your email, and it has no view into your own product."),
             ("Can it move the cards for me?", "Yes, after your OK. It won't close or delete one."),
         ],
-        final="Point Telos at your board and find out who's stuck.",
+        final="Point Telos at your board and see who's ready for a hand.",
     ),
     dict(
         name="Reply to reviews", who="support", freq="ask",
-        line="Drafts thoughtful answers to good and bad reviews, ready for you to paste where they were posted.",
+        line="Drafts thoughtful answers to all kinds of reviews, ready for you to paste where they were posted.",
         h1=("Answer every review", "like the owner you are."),
-        lead="The person who left the review will read your reply once. Everyone deciding whether to call you may read it for years. Telos writes answers that are short and calm, even when the review wasn't.",
+        lead="A good reply speaks to everyone who reads your reviews for years to come. Telos writes answers that are short, calm and warm, whatever the review said.",
         when="Sunday, 7:30 PM", asked="We got three new reviews. What do I say?",
         answer="Here's a reply for each. Please check the facts in the two-star one before you post it.",
         rows=[
@@ -534,7 +534,7 @@ JOBS = [
     ),
     dict(
         name="Prepare a renewal talk", who="sales", freq="ask",
-        line="Lists what a customer got from you, what could stop them renewing, and what you might offer.",
+        line="Lists what a customer got from you, what matters to them now, and what you might offer.",
         h1=("Go into the renewal talk", "knowing where you stand."),
         lead="\"Do you want to keep going?\" is a weak way to open. It's easier when you can name what they got for their money and you've already thought about what worries them.",
         when="Monday, 2:30 PM", asked="Beacon Fitness renews on the 30th. Help me prepare.",
@@ -557,7 +557,7 @@ JOBS = [
         apps_note="The place where you keep contracts and amounts, along with your email. If the end date isn't written down, put it in your message.",
         runs="Four to six weeks before the end date is a good time to ask.",
         ok="Nothing on this one. If you want a note to set up the call, it'll draft it for you to approve.",
-        calc=("How much is up for renewal", [("Renewals each year", 1, 300, 1, 25, ""), ("What each one is worth", 100, 50000, 100, 3000, "$"), ("Share you aren't sure about", 5, 100, 5, 20, "%")], 1, "coins", 100000, "$", "In doubt each year", "Good notes won't rescue a customer who's had a bad year. They do stop you from being surprised by one."),
+        calc=("How much is up for renewal", [("Renewals each year", 1, 300, 1, 25, ""), ("What each one is worth", 100, 50000, 100, 3000, "$"), ("Share you aren't sure about", 5, 100, 5, 20, "%")], 1, "coins", 100000, "$", "Worth a good talk each year", "Good notes won't rescue a customer who's had a bad year. They do stop you from being surprised by one."),
         more=["prepare-an-account-review", "spot-customers-who-may-leave", "check-a-contract-question"],
         faq_title="Questions about renewal talks",
         faqs=[
@@ -606,9 +606,9 @@ JOBS = [
     ),
     dict(
         name="Write a how-to guide", who="support", freq="ask",
-        line="Turns your own steps into a short guide customers can follow without calling you.",
+        line="Turns your own steps into a short guide customers can follow on their own.",
         h1=("Explain it once,", "in words customers follow."),
-        lead="You know the answer so well that you skip steps when you explain it. Telos writes your instructions for someone who's never done it, standing in their kitchen with the thing in their hands.",
+        lead="Share what you know in a way anyone can follow. Telos writes your instructions for someone who's brand new to it, standing in their kitchen with the thing in their hands.",
         when="Wednesday, 10:05 AM", asked="Write a guide for descaling our espresso machine.",
         answer="Here's the guide, along with a short version for email. I need two answers before it's finished.",
         rows=[
@@ -644,7 +644,7 @@ JOBS = [
         name="Close the loop on ideas", who="support", freq="ask",
         line="Finds the customers who asked for something and tells them when it's ready.",
         h1=("You built what they asked for.", "Let them know."),
-        lead="In February someone asked if you'd ever open on Sundays. Now you do, and they have no idea. Telos searches your old emails for everyone who asked and writes each of them a note.",
+        lead="In February someone asked if you'd ever open on Sundays, and now you do. Telos searches your old emails for everyone who asked and writes each of them a note.",
         when="Thursday, 9:50 AM", asked="We're open Sundays now. Who asked for that?",
         answer="Eleven people asked since January. These three notes are ready, and the others are on the way.",
         rows=[
@@ -714,7 +714,7 @@ JOBS = [
     dict(
         name="Hand a customer to a new manager", who="sales", freq="ask",
         line="Writes a summary for the person taking over a customer, plus the email that introduces them.",
-        h1=("A new face for them,", "and no starting over."),
+        h1=("A new face for them,", "and a warm hello."),
         lead="When a colleague leaves or changes jobs, customers dread explaining everything again. Telos gathers what the last person knew, so the new one can start with \"I heard about the loading dock\".",
         when="Friday, 1:45 PM", asked="Tessa's leaving. Hand Foxglove Hotel to Omar.",
         answer="I have the summary for Omar and an introduction for you to send. Two promises are still open.",
@@ -751,7 +751,7 @@ JOBS = [
         name="Weekly voice of the customer", who="support", freq="weekly",
         line="Picks the three things customers said most this week and shares them with your team, in their words.",
         h1=("Let the whole team hear", "what customers said."),
-        lead="The person at the front desk hears it all day. The person who orders the stock never does. Telos picks three things worth repeating and shares them, so everybody hears the same customers.",
+        lead="Your front desk hears great things all day long. Telos picks three worth repeating and shares them, so everybody hears the same customers.",
         when="Friday, 11:00 AM", asked="What did customers say this week?",
         answer="I read 88 messages. These three came up most, and one of them is a compliment.",
         rows=[
@@ -772,7 +772,7 @@ JOBS = [
         apps_note="The place customers write to and the place your team reads. Notion or Drive will do if you'd like to keep a record.",
         runs="End it with the week, or open Monday's meeting with it.",
         ok="The post, each time. Check that no quote gives away who wrote it.",
-        calc=("How much your team never hears", [("Customer messages each week", 5, 2000, 5, 90, ""), ("Seen only by one person", 10, 100, 5, 80, "%")], 52, "coins", 20000, " messages", "Heard by one person each year", "Nobody should read them all. Three good ones a week is about as much as a team can take in."),
+        calc=("How much your team could learn", [("Customer messages each week", 5, 2000, 5, 90, ""), ("Seen only by one person", 10, 100, 5, 80, "%")], 52, "coins", 20000, " messages", "Heard by one person each year", "Nobody should read them all. Three good ones a week is about as much as a team can take in."),
         more=["weekly-support-report", "close-the-loop-on-ideas", "reply-to-reviews"],
         faq_title="Questions about the voice of the customer",
         faqs=[
@@ -808,7 +808,7 @@ JOBS = [
         apps_note="Your email, or Zendesk if that's where customers write. Your prices and hours in Knowledge help it answer more.",
         runs="Pick Monday, an hour before you start. After a long weekend, change the first date.",
         ok="All the replies. Reading them on your phone takes a few minutes.",
-        calc=("What Monday morning costs you", [("Messages over a weekend", 1, 200, 1, 20, ""), ("Minutes to answer each one", 1, 20, 1, 5, " min")], 52 / 60, "hourglass", 300, " hours", "Of Mondays each year", "You'll still spend time on the tough ones. The easy ones just stop being in the way."),
+        calc=("What an easier Monday is worth", [("Messages over a weekend", 1, 200, 1, 20, ""), ("Minutes to answer each one", 1, 20, 1, 5, " min")], 52 / 60, "hourglass", 300, " hours", "Of Mondays each year", "You'll still spend time on the tough ones. The easy ones just stop being in the way."),
         more=["sort-the-inbox-every-morning", "find-unanswered-emails", "tell-customers-about-a-delay"],
         faq_title="Questions about weekend messages",
         faqs=[
@@ -861,14 +861,14 @@ DEPT = {
     "name": "Customer success",
     "short": "Replies, reminders and check-ins that keep people happy.",
     "title": "AI for Customer Success: 24 Jobs | Morning Telos",
-    "desc": "24 customer jobs Telos can do for a small business, from sorting the inbox to catching unhappy customers. Try one free for 14 days.",
+    "desc": "24 customer jobs Telos can do for a small business, from sorting the inbox to keeping customers close. Try one free for 14 days.",
     "h1": ("Look after customers", "like you have ten people."),
-    "lead": "People stay with a business that answers, remembers and owns its mistakes. Telos drafts the replies, keeps the appointments straight and watches for customers who've gone quiet.",
+    "lead": "People stay with a business that answers, and remembers. Telos drafts the replies, keeps the appointments straight and shows you which customers to say hello to.",
     "figure": "bubbles",
     "start": [
-        ("mailbox", "If email runs your day", "Sort the inbox each morning. You'll see the few that need you before you see everything else."),
-        ("calendar", "If people don't turn up", "Send reminders the day before. It's simple, and you'll notice the difference in the first week."),
-        ("keepsake", "If customers drift away", "Check in after 30 days. A small problem you hear about is one you can still fix."),
+        ("mailbox", "For a lighter inbox", "Sort the inbox each morning. You'll see the few that need you before you see everything else."),
+        ("calendar", "To fill every booking", "Send reminders the day before. It's simple, and you'll notice the difference in the first week."),
+        ("keepsake", "To keep customers for years", "Check in after 30 days. A friendly hello gives people an easy way to ask for help."),
     ],
     "faqs": [
         ("Will customers know they're talking to AI?", "The email comes from you, after you've read and approved it. If someone asks, be honest and tell them you use AI to help you write."),
