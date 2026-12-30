@@ -19,7 +19,7 @@ def cut(a, b):
 
 HEAD = H[:H.index("<main")]
 P = (pathlib.Path(__file__).resolve().parent / "shared_parts.html").read_text()
-LOGOS = cut("  <!-- LOGOS -->", "  <!-- 2. HOW -->")
+LOGOS = cut("  <!-- LOGOS -->", "  <!-- TELOS -->")
 HOW = P[P.index("  <!-- HOW -->"):P.index("<!-- VIZ -->")]
 FOOTER = H[H.index("</main>"):]
 FACE = '<img src="/img/telos.webp" alt="" width="{0}" height="{0}">'

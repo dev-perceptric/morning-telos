@@ -728,3 +728,11 @@ p.more a:not(.btn) { color: var(--orange-ink); }
     .dd.open .dd-panel a { animation: mv-rise .45s var(--ease) backwards; animation-delay: calc(var(--i, 0) * 18ms); }
   }
 }
+
+/* ---------- Pixels ---------- */
+.px { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.px-sun { background: none !important; }
+.px-sun::after { display: none !important; }
+.px-sun > .px { left: -8%; top: -16%; width: 116%; height: 116%; }
+.promise { position: relative; overflow: hidden; } .promise > .wrap { position: relative; z-index: 1; }
+.giant.px-word { --gy: 0; position: relative; color: transparent; font-weight: 500; line-height: 1.1; margin-bottom: 20px; }
