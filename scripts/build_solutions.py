@@ -41,7 +41,8 @@ assert set(U.LOGO) <= set(BY_APP) == set(SHOW), "every page has its sample scree
 assert set(BY_APP) <= {a["name"] for a in ALL if a["chat"]}, "an app with a page works in chat"
 assert set(POPULAR) <= {a["name"] for a in ALL}, set(POPULAR) - {a["name"] for a in ALL}
 assert all(a["group"] in GROUPS for a in APPS)
-FACES = {"Maya": 1, "Tom": 2, "Leo": 3, "Grace": 4, "Sam": 5, "Nina": 6}
+# Stock portraits from Unsplash (free for commercial use), saved by scripts/fetch_faces.py. The names are made up.
+FACES = {n: i + 1 for i, n in enumerate(["Maya", "Tom", "Leo", "Grace", "Sam", "Nina", "Ava", "Ben", "Ruth", "Omar", "Kate", "Finn"])}
 TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
 MICROSOFT = {"Outlook", "Microsoft Teams", "Microsoft Excel", "OneDrive", "SharePoint"}
 BUBBLE = '<svg viewBox="0 0 24 24" role="img" aria-label="Works in chat"><path d="M4 11.5a7.5 7.5 0 0 1 7.5-7.5h1a7.5 7.5 0 0 1 0 15H5.5L4 20.5z"/></svg>'
@@ -305,6 +306,12 @@ def ai_block(name):
 '''
 
 
+def asks_list(tries, first=0):
+    """Questions to try, each asked by a different person."""
+    names = list(FACES)
+    return "".join(f'<li data-at="{200 + i * 350}"><a href="{ASK.format(urllib.parse.quote(q))}">{T.person(names[(first + i) % 12], 36)}<span>{esc(q)}</span>{ARROW}</a></li>' for i, q in enumerate(tries))
+
+
 def guides_block(name, skip=None, title=None):
     got = [p for p in GUIDES.get(name, []) if p["slug"] != skip][:6]
     if not got:
@@ -328,16 +335,6 @@ def near(name, n=6):
 def near_tiles(name):
     line = lambda a: a["line"] or f'{a["group"]}, in automations'
     return "".join(f'<a class="so-tile" href="/integrations/{slug_of(a["name"])}/">{logo(a["name"], 34)}<span><b>{esc(a["name"])}</b><small>{esc(line(a))}</small></span></a>' for a in near(name))
-
-
-def steps_block(title, steps, lead=""):
-    """Numbered steps. A step is (title, text) or (title, text, words to copy)."""
-    li = ""
-    for t, body, *copy in steps:
-        box = f'<div class="hw-copy"><code>{esc(copy[0])}</code><button type="button" class="btn btn-ghost" data-copy>Copy</button></div>' if copy and copy[0] else ""
-        li += f"<li><div><h3>{esc(t)}</h3><p>{body}</p>{box}</div></li>"
-    return f'''  <section class="sec" id="steps"><div class="wrap hw"><h2 class="big">{title}</h2>{f"<p class='lead'>{lead}</p>" if lead else ""}<ol class="hw-steps">{li}</ol></div></section>
-'''
 
 
 COST_APP = "It\u2019s included in every plan. Telos is free for 14 days, and all you need is an email address. After that, Starter is $49 a month and Pro is $149 a month."
@@ -370,7 +367,7 @@ def auto_app(a):
     """The page of an app that works in automations."""
     name, path = a["name"], f"/integrations/{slug_of(a['name'])}/"
     x, when, do, first, second, tries = auto_words(name)
-    n = sum(v["n"] for v in x.values() if isinstance(v, dict))
+    n = sum(v["n"] for v in x.values() if isinstance(v, dict) and "n" in v)
     can = (f"It can start an automation on {quoted(when[:3])}. " if when else "") + (f"It can run steps like {quoted(do[:3])}." if do else "")
     lead = f"Telos is your {name} AI employee. " + (f"Tell it what should happen when {name} reports \u201c{when[0]}\u201d, and it builds the automation for you." if when else f"Tell it when to run \u201c{do[0]}\u201d, and it builds the automation for you." if do else "Describe a job in your own words, and it builds the automation for you.")
     desc = f"Telos is an AI employee for {name}. " + (f"It works with {n} {name} triggers and actions, and builds automations from a chat message." if n > 1 else "Describe a job in chat, and it builds the automation for you.")
@@ -384,13 +381,12 @@ def auto_app(a):
     if n < 4:
         # Too little of its own to say for a search result. People reach it from the directory.
         h = h.replace("</title>", '</title>\n<meta name="robots" content="noindex, follow">', 1)
-    asks = "".join(f'<li data-at="{200 + i * 350}"><a href="{ASK.format(urllib.parse.quote(q))}">{esc(q)}{ARROW}</a></li>' for i, q in enumerate(tries))
+    asks = asks_list(tries, len(name))
     rows = [(app, app, step, "Step " + str(i + 1)) for i, (app, step) in enumerate(first[2])]
-    who = list(FACES)[len(name) % 6]
+    who = list(FACES)[len(name) % 12]
     answer = "Here it is, in three steps. Try it once, then turn it on."
-    steps = [("Tell Telos the job", f"Say when it should run and what should happen. Everyday words are fine, and you can change them later.", tries[0]),
-             (f"Connect {name}", f"Telos asks for your {esc(name)} sign-in when it needs it. Some apps use a key from their settings, and Telos tells you where to look."),
-             ("Try it, then turn it on", "You see each step before anything runs. When the test looks right, turn it on and get back to your day.")]
+    lead_in = f"Telos builds it from one message. You connect {esc(name)}, look it over, test it and turn it on."
+    need = ["A Telos account. It\u2019s free for 14 days, and you don\u2019t need a card.", f"{an(name).capitalize()} {esc(name)} account" + (" that lets you create a key." if (x.get("auth") or {}).get("by") == "key" else "."), "An owner or admin role in your Telos workspace, for the connect step."]
     return h + f'''<main id="top" class="so">
   <section class="so-app"><div class="wrap"><div>{crumb}<p class="so-mark" aria-hidden="true">{logo(name, 44)}</p><h1>{esc(name)} <span class="clay">AI employee</span></h1><p class="lead">{esc(lead)}</p>{ctas(("See all apps", "/integrations/"))}<p class="hero-note">Free for 14 days. Included in every plan.</p></div>
     <div class="scene" role="img" aria-label="{html.escape(f"Sample chat. {who} asks: {tries[0]} Telos answers: {answer}")}">{chat("", who, tries[0], answer, rows, "Turn it on", True)}{CURSOR}</div></div></section>
@@ -398,7 +394,7 @@ def auto_app(a):
     <article class="b1"><h3>{"It starts when something happens." if when else "It runs on your schedule."}</h3>{flow(first)}</article>
     <article class="b2"><h3>{"It does the next step for you." if do else "It keeps your team posted."}</h3>{flow(second)}</article>
     <article class="b3 asks"><h3>Try asking</h3><ul class="scene">{asks}</ul></article></div></div></section>
-{actions_block(name)}{steps_block(f"How to automate {esc(name)}", steps)}{faq(f"Questions about {esc(name)}", faqs)}
+{actions_block(name)}{T.block(f"How to automate {esc(name)}", T.automate(name, who, tries[0], first, (x.get("auth") or {}).get("fields", [])), lead_in, need)}{faq(f"Questions about {esc(name)}", faqs)}
   <section class="sec"><div class="wrap"><h2 class="big mid">More {esc(a["group"].lower() if a["group"] != "AI tools" else "AI tools")} apps</h2><div class="tiles">{near_tiles(name)}</div><p class="more mid"><a href="/integrations/">See all {len(ALL)} apps</a></p></div></section>
 {B.final(f"Tell Telos one job you\u2019d like {esc(name)} to do. You\u2019ll see the automation before it runs.")}{SCRIPTS}''' + B.FOOTER
 
@@ -444,8 +440,14 @@ def integration(a):
         desc += " Ask in chat, approve the work and move on. Free for 14 days."
     h, crumb = head(f"{title} | Morning Telos" if len(title) < 46 else title, desc if len(desc) <= 165 else desc[:desc.rindex(".", 0, 165) + 1], path, [("Home", "/"), ("Integrations", "/integrations/"), (name, path)], faqs)
     telos = '<img class="face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy">'
-    asks = "".join(f'<li data-at="{200 + i * 350}"><a href="{ASK.format(urllib.parse.quote(q))}">{esc(q)}{ARROW}</a></li>' for i, q in enumerate(tries))
+    asks = asks_list(tries, len(name))
     chips = lambda items: "".join(f"<li>{TICK}{esc(i)}</li>" for i in items)
+    boss = list(FACES)[(FACES[who] + 2) % 12]
+    steps = T.start(name, [] if social else x["read"]["names"][:1], [] if social else [n for n in x["write"]["names"] if re.search(MAKE, n, re.I)][:1]) + [
+        T.ask_step("Ask your first question", who, ask, f"Start with something you already know the answer to. It\u2019s the quickest way to see how well Telos reads {esc(name)}.", f"Telos answers in the chat, with the {name} records it used listed under it.", "If the answer looks thin, add a date, a name or a number. \u201cThis week\u201d gets a better answer than \u201clately\u201d."),
+        T.approve_step(name if writes else "Gmail", boss, change[0], change[1]),
+        T.repeat_step(name, auto[0], auto[1][0].lower() + auto[1][1:])]
+    need = ["A Telos account. It\u2019s free for 14 days, and you don\u2019t need a card.", f"{an(name).capitalize()} {esc(name)} account you can sign in to.", "An owner or admin role in your Telos workspace, for the first two steps."]
     # Social accounts have no action list, so what Telos does with them is said here.
     does = f'<article class="b5 can"><div><h3>It can read</h3><ul>{chips(["Your posts", "How each one did", "The ideas you share"])}</ul></div><div><h3>It can do</h3><ul>{chips(["Write posts in your voice", "Plan the whole week", "Schedule what you approve"])}</ul></div></article>' if social else ""
     return h + f'''<main id="top" class="so">
@@ -455,7 +457,7 @@ def integration(a):
     <article class="b1"><h3>{"It writes the update." if writes else "It writes the next step."} You say yes.</h3>{approve(name, change, logo(name, 28) if writes else telos)}</article>
     <article class="b2"><h3>It runs while you do other work.</h3>{flow(auto)}</article>
     <article class="b3 asks"><h3>Try asking</h3><ul class="scene">{asks}</ul></article>{does}</div></div></section>
-{actions_block(name)}{guides_block(name)}{"" if social else ai_block(name)}{jobs(f"Good first jobs for {esc(name)}", a["jobs"] if full else GROUP_JOBS.get(a["group"], OTHER_JOBS), app=name if full else None)}{CONTROL}{faq(f"Questions about {esc(name)}", faqs)}
+{T.block(f"How to set up your {esc(name)} AI employee", steps, "Five steps, from an empty account to a job that runs by itself. The first two happen once.", need)}{actions_block(name)}{guides_block(name)}{"" if social else ai_block(name)}{jobs(f"Good first jobs for {esc(name)}", a["jobs"] if full else GROUP_JOBS.get(a["group"], OTHER_JOBS), app=name if full else None)}{CONTROL}{faq(f"Questions about {esc(name)}", faqs)}
   <section class="sec"><div class="wrap"><h2 class="big mid">Works well with</h2><div class="tiles">{near_tiles(name)}</div><p class="more mid"><a href="/integrations/">See all {len(ALL)} apps</a></p></div></section>
 {B.final(f"Connect {esc(name)} and ask one question. You&rsquo;ll see what it can do right away.")}{SCRIPTS}''' + B.FOOTER
 
@@ -472,6 +474,8 @@ def built():
     assert len(pages) == len(ALL), "two apps share an address"
     return out | pages
 
+
+import steps as T  # noqa: E402  (it draws with the helpers above)
 
 if __name__ == "__main__":
     out = built()
