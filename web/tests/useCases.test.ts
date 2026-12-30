@@ -1,13 +1,12 @@
-// Use cases (src/lib/useCases.ts): the catalog's shape, that every teammate can do its use cases with tools and apps
+// Use cases (src/lib/useCases.ts): the catalog's shape, that Telos can do every use case with the tools and apps
 // it has, the starter messages "Try in chat" sends, the starter packs Home suggests, and the /use-cases route.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { mayAutomate } from "../src/lib/automations/tools.ts";
-import { appsFor } from "../src/lib/composio/catalog.ts";
+import { access } from "../src/lib/composio/appAction.ts";
 import { productsFor } from "../src/lib/productTools.ts";
 import { parseRoute, routePath } from "../src/lib/routes.ts";
 import { pickedSkill, skillsFor } from "../src/lib/skills.ts";
-import { AGENTS, isAgentKey, parseMentions } from "../src/lib/team.ts";
+import { isAgentKey, LEAD } from "../src/lib/team.ts";
 import {
   DEFAULT_PACK,
   industryOf,
@@ -52,25 +51,23 @@ test("catalog: the rows asked for, in their groups", () => {
   assert.deepEqual(titles("marketing"), ["Social media manager", "Content repurposer", "Social analyst", "Email newsletter", "Welcome and win-back emails", "Promotions planner", "Competitor watch", "Brand mentions", "Ad copy writer"]);
   assert.deepEqual(titles("sales"), ["Speed-to-lead", "Quote follow-up", "Outreach drafts", "Pipeline clean-up", "Meeting prep", "Call follow-up", "Pitch research"]);
   assert.deepEqual(titles("service"), ["Inbox answers", "Help desk", "FAQ builder", "Upset customer alert", "Review requests"]);
-  assert.deepEqual(titles("operations"), ["Booking assistant", "Reminders and no-shows", "My week", "Form follow-up", "Morning brief", "Weekly business report", "Hand-off desk", "Automation builder", "Automation fixer"]);
+  assert.deepEqual(titles("operations"), ["Booking assistant", "Reminders and no-shows", "My week", "Form follow-up", "Morning brief", "Weekly business report", "Automate a job", "Automation builder", "Automation fixer"]);
   assert.deepEqual(titles("website"), ["AI visibility tracker", "SEO specialist", "Competitor traffic check", "Content plan"]);
-  // Left out until the team has the tools for them.
+  // Left out until Telos has the tools for them.
   for (const t of [/lead research/i, /review repl/i, /\bads?\b manager/i, /invoice/i, /social inbox/i, /order question/i, /meeting notes/i, /starter website/i, /page writer/i, /page fixer/i, /website checkup/i])
     assert.ok(!USE_CASES.some((u) => t.test(u.title)), String(t));
 });
 
-test("catalog: every teammate exists, takes work, and has a tool or app for each of its use cases", () => {
+test("catalog: every use case has a kind of work, and Telos can use each of its apps", () => {
+  const products = productsFor(LEAD);
+  const { toolkits, reads } = access();
+  assert.equal(reads, false);
   for (const u of USE_CASES) {
     assert.ok(isAgentKey(u.agent), u.id);
-    assert.ok(!AGENTS[u.agent].soon, u.id);
-    const products = productsFor(u.agent);
-    const toolkits = appsFor(u.agent, false).toolkits;
-    // Archon's tools are the automation tools (src/lib/automations/tools.ts), not a product or an app.
-    assert.ok(products.length + toolkits.length > 0 || mayAutomate(u.agent), `${u.id}: ${u.agent} has no tools`);
     for (const a of u.apps) {
       assert.ok(isUseCaseApp(a), `${u.id}: unknown app ${a}`);
       const can = (SOCIAL_APPS as readonly string[]).includes(a) ? products.includes("capybaroar") : toolkits.includes(a);
-      assert.ok(can, `${u.id}: ${AGENTS[u.agent].god} can't use ${a}`);
+      assert.ok(can, `${u.id}: Telos can't use ${a}`);
       assert.ok(caseAppName(a).trim(), a);
     }
     assert.equal(new Set(u.apps).size, u.apps.length, u.id);
@@ -79,7 +76,7 @@ test("catalog: every teammate exists, takes work, and has a tool or app for each
 
 test("catalog: plain words, no dashes, no internal product names", () => {
   for (const u of USE_CASES) {
-    const text = [u.title, u.line, u.ask, ...u.outcomes, ...u.apps.map(caseAppName), AGENTS[u.agent].god, AGENTS[u.agent].name, starterMessage(u)].join("\n");
+    const text = [u.title, u.line, u.ask, ...u.outcomes, ...u.apps.map(caseAppName), starterMessage(u)].join("\n");
     assert.doesNotMatch(text, INTERNAL, u.id);
     assert.doesNotMatch(text, /[–—]/, u.id);
     // Short lines a 9th grader reads at a glance.
@@ -89,30 +86,28 @@ test("catalog: plain words, no dashes, no internal product names", () => {
   for (const g of USE_CASE_GROUPS) assert.doesNotMatch(g.label, INTERNAL);
 });
 
-test("starterMessage: tags the teammate, then the use case and the ask", () => {
+test("starterMessage: the use case and the ask, with no one tagged", () => {
   const u = findUseCase("social-manager")!;
-  assert.equal(starterMessage(u), "@Leo /plan-weekly-posts Start: Social media manager. Keep my channels full, on brand and on schedule.");
+  assert.equal(starterMessage(u), "/plan-weekly-posts Start: Social media manager. Keep my channels full, on brand and on schedule.");
   const plain = findUseCase("pitch-research")!;
   assert.equal(plain.skill, undefined);
-  assert.equal(starterMessage(plain), "@Alexander Start: Pitch research. Look into a business I want to pitch and tell me how to open.");
+  assert.equal(starterMessage(plain), "Start: Pitch research. Look into a business I want to pitch and tell me how to open.");
   for (const x of USE_CASES) {
-    const m = starterMessage(x);
-    // The chat sends it to the right teammate.
-    assert.deepEqual(parseMentions(m).slice(0, 1), [x.agent], x.id);
-    assert.ok(m.includes(`Start: ${x.title}.`), x.id);
+    assert.doesNotMatch(starterMessage(x), /@/, x.id);
+    assert.ok(starterMessage(x).includes(`Start: ${x.title}.`), x.id);
   }
 });
 
-test("starterMessage: a use case's skill is one of its teammate's System skills, and the chat picks it", () => {
+test("starterMessage: a use case's skill is one of the System skills, and the chat picks it", () => {
   const withSkill = USE_CASES.filter((u) => u.skill);
   assert.ok(withSkill.length >= 15);
   for (const u of withSkill) {
-    const list = skillsFor(u.agent, []);
-    assert.ok(list.some((s) => s.scope === "system" && s.name === u.skill), `${u.id}: ${u.agent} has no skill ${u.skill}`);
+    const list = skillsFor([]);
+    assert.ok(list.some((s) => s.scope === "system" && s.name === u.skill), `${u.id}: no skill ${u.skill}`);
     // The same check the server makes on the message (src/lib/brainServer.ts).
     assert.equal(pickedSkill(starterMessage(u), list)?.name, u.skill, u.id);
   }
-  for (const u of USE_CASES.filter((x) => !x.skill)) assert.equal(pickedSkill(starterMessage(u), skillsFor(u.agent, [])), null, u.id);
+  for (const u of USE_CASES.filter((x) => !x.skill)) assert.equal(pickedSkill(starterMessage(u), skillsFor([])), null, u.id);
 });
 
 test("starter packs: three real use cases for each kind of business, and the default", () => {

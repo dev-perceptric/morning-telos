@@ -5,7 +5,7 @@ import { adminClient, roleGate } from "@/lib/serverAuth";
 import { decideDeps } from "@/lib/teamTools";
 import { NEEDS } from "@/lib/workspace";
 
-// Approve or deny one change the AI team prepared (editors and up). Body: { workspaceId, action: "approve" | "deny",
+// Approve or deny one change Telos prepared (editors and up). Body: { workspaceId, action: "approve" | "deny",
 // input? }. `input` replaces the saved details when the person edited them. Approving runs the change right away with
 // the workspace's brand key (or in the customer's own app through Composio), saves the result, and posts a short note back in the chat it came from.
 // Approvals are read by the screens straight from Supabase (row level security: members read, supabase/013_approvals.sql).

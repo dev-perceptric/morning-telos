@@ -9,7 +9,7 @@ const mono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"], wei
 
 export const metadata: Metadata = {
   title: "Morning Telos",
-  description: "Your AI team for running a small business.",
+  description: "Telos is the AI assistant for small business owners. It handles the busywork and automates what keeps coming back.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

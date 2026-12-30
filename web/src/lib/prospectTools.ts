@@ -1,8 +1,8 @@
-// Midas finds new leads: find_people and find_companies search MoltSets (moltsets.ts), a B2B database, for people
-// and businesses outside the owner's list. A search only reads, so it needs no approval; Midas saves the good ones
+// Telos finds new leads: find_people and find_companies search MoltSets (moltsets.ts), a B2B database, for people
+// and businesses outside the owner's list. A search only reads, so it needs no approval; Telos saves the good ones
 // with save_lead, and every email to them still waits for the owner's OK. Each plan has a daily cap on searches
 // (plans.ts leadSearches, 042_lead_search.sql). Copied from Omniscient's src/lib/scout/askLeads.ts, but the search
-// runs at once and the list comes back to Midas instead of a plan card. Pure: deps come in (teamTools.ts wires them).
+// runs at once and the list comes back to Telos instead of a plan card. Pure: deps come in (teamTools.ts wires them).
 import type { ToolDef } from "./agentLoop.ts";
 import { DEPARTMENTS, EMPLOYEE_RANGES, INDUSTRIES, plainMoltSetsError, REVENUE_RANGES, SENIORITIES, type CompanyHit, type Filters, type MoltSets, type PersonHit } from "./moltsets.ts";
 import type { ToolSource } from "./toolRegistry.ts";
@@ -19,7 +19,7 @@ export type ProspectDeps = {
 
 /** What the agent is told when lead search isn't turned on. */
 export const NOT_SET_UP = "Finding new leads (Morning Telos hasn't turned on lead search yet)";
-/** Rows Midas sees per search. */
+/** Rows Telos sees per search. */
 export const ROWS_DEFAULT = 10;
 const ROWS_MAX = 25;
 const VALUES_MAX = 20;
@@ -155,11 +155,8 @@ export function prospectTools(deps: ProspectDeps): ToolDef[] {
   return [people, companies];
 }
 
-/** find_people and find_companies for Midas only. Without a key Midas is told lead search isn't on yet. */
+/** find_people and find_companies. Without a key Telos is told lead search isn't on yet. */
 export function prospectToolSource(deps: ProspectDeps): ToolSource {
   const tools = prospectTools(deps);
-  return async (ctx) => {
-    if (ctx.agent !== "sales") return { tools: [], missing: [] };
-    return deps.client ? { tools, missing: [] } : { tools: [], missing: [NOT_SET_UP] };
-  };
+  return async () => (deps.client ? { tools, missing: [] } : { tools: [], missing: [NOT_SET_UP] });
 }

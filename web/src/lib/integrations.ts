@@ -1,10 +1,10 @@
-// The Integrations page (src/components/Integrations.tsx) and Alexander's connect_apps card: every tool the business
+// The Integrations page (src/components/Integrations.tsx) and Telos's connect_apps card: every tool the business
 // can connect, as tiles. The apps through Composio (composio/catalog.ts APPS) and Morning Telos's own ways in (social accounts, team email, texting, the Chrome extension and
 // connected AI apps), which link to their own setup screens. Also what list_integrations tells the team.
 // Pure and shared with the browser: the page and the tool pass in what the server said.
 
 import { APPS, GROUPS, type AppGroup } from "./composio/catalog.ts";
-import { AGENTS, ORDER, type AgentKey } from "./team.ts";
+import { AGENTS, LEAD, type AgentKey } from "./team.ts";
 
 /** Morning Telos's own connections. Each opens its own screen in Settings. */
 export type OwnId = "social" | "team_email" | "text" | "extension" | "mcp";
@@ -28,14 +28,14 @@ export type Tile = {
 };
 
 /** The page's filter: every group, in the page's order. */
-export const TILE_GROUPS: { id: TileGroup; label: string }[] = [...GROUPS.map((g) => ({ id: g.id as TileGroup, label: g.label })), { id: "social", label: "Social media" }, { id: "reach", label: "Reach your team" }];
+export const TILE_GROUPS: { id: TileGroup; label: string }[] = [...GROUPS.map((g) => ({ id: g.id as TileGroup, label: g.label })), { id: "social", label: "Social media" }, { id: "reach", label: "Reach Telos" }];
 
 export const OWN_TILES: (Tile & { id: OwnId })[] = [
-  { id: "social", name: "Social accounts", blurb: "Instagram, Facebook, LinkedIn and more, so Leo can post for you.", group: "social", kind: "own", agents: ["social"], path: "/settings/social", icon: "team" },
-  { id: "team_email", name: "Team email", blurb: "An address that sends email straight to your team.", group: "reach", kind: "own", agents: [], path: "/settings/email", icon: "mail" },
-  { id: "text", name: "Text and Telegram", blurb: "Text your team from your phone, and hear back when something needs you.", group: "reach", kind: "own", agents: [], path: "/settings/text", icon: "message" },
-  { id: "extension", name: "Chrome extension", blurb: "Send any web page to your team in one click.", group: "reach", kind: "own", agents: [], path: "/settings/extension", icon: "puzzle" },
-  { id: "mcp", name: "Claude and ChatGPT", blurb: "Reach your team from the AI apps you already use.", group: "reach", kind: "own", agents: [], path: "/settings/connected", icon: "shield" },
+  { id: "social", name: "Social accounts", blurb: "Instagram, Facebook, LinkedIn and more, so Telos can post for you.", group: "social", kind: "own", agents: ["social"], path: "/settings/social", icon: "team" },
+  { id: "team_email", name: "Email Telos", blurb: "An address that sends email straight to Telos.", group: "reach", kind: "own", agents: [], path: "/settings/email", icon: "mail" },
+  { id: "text", name: "Text and Telegram", blurb: "Text Telos from your phone, and hear back when something needs you.", group: "reach", kind: "own", agents: [], path: "/settings/text", icon: "message" },
+  { id: "extension", name: "Chrome extension", blurb: "Send any web page to Telos in one click.", group: "reach", kind: "own", agents: [], path: "/settings/extension", icon: "puzzle" },
+  { id: "mcp", name: "Claude and ChatGPT", blurb: "Reach Telos from the AI apps you already use.", group: "reach", kind: "own", agents: [], path: "/settings/connected", icon: "shield" },
 ];
 
 /** Every tile, in catalog order, then our own ways in. */
@@ -103,20 +103,12 @@ export function andList(names: readonly string[]): string {
   return `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
 }
 
-/** The teammates who use any of these apps, in the team's order. */
-export function usersOf(ids: readonly string[]): AgentKey[] {
-  const want = new Set(ids.flatMap((id) => tileOf(id)?.agents ?? []));
-  return ORDER.filter((k) => want.has(k));
-}
-
-/** The short note once apps are connected: "Gmail is connected. Midas, Irene, Cleo and Cyrus can use it now." */
+/** The short note once apps are connected: "Gmail is connected. Telos can use it now." */
 export function connectedNote(ids: readonly string[]): string {
   const names = ids.map((id) => tileOf(id)?.name ?? id);
   if (!names.length) return "";
   const many = names.length > 1;
-  const who = usersOf(ids).map((k) => AGENTS[k].god);
-  const use = who.length ? `${andList(who)} can use ${many ? "them" : "it"} now.` : `Your team can use ${many ? "them" : "it"} now.`;
-  return `${andList(names)} ${many ? "are" : "is"} connected. ${use}`;
+  return `${andList(names)} ${many ? "are" : "is"} connected. ${AGENTS[LEAD].god} can use ${many ? "them" : "it"} now.`;
 }
 
 // ─────────────── what list_integrations says ───────────────
@@ -124,7 +116,7 @@ export function connectedNote(ids: readonly string[]): string {
 /** What one teammate may do in an app: read it, read and change it, or nothing. */
 export type Use = "read" | "read and change" | "none";
 
-export type IntegrationLine = { app: string; name: string; group: string; status: string; used_by: string[]; you_can: Use };
+export type IntegrationLine = { app: string; name: string; group: string; status: string; you_can: Use };
 
 const STATUS_WORDS: Record<Exclude<TileState, "open">, string> = {
   connected: "connected",
@@ -142,6 +134,6 @@ export function integrationLines(s: IntegrationState, use: (app: string) => Use)
     const st = tileState(t, s);
     const status = st === "open" ? "not connected" : STATUS_WORDS[st];
     const group = TILE_GROUPS.find((g) => g.id === t.group)?.label ?? t.group;
-    return { app: t.id, name: t.name, group, status, used_by: t.agents.map((k) => AGENTS[k].god), you_can: use(t.id) };
+    return { app: t.id, name: t.name, group, status, you_can: use(t.id) };
   });
 }

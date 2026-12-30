@@ -12,12 +12,11 @@ import type { StoredFile } from "@/lib/attachments";
 import { identify, inWorkspace, isRecent, pageView, resetAnalytics, track, trackOnce } from "@/lib/analytics";
 import { initial, paletteMatch, type PaletteItem } from "@/lib/home";
 import type { ModelChoice } from "@/lib/models";
-import { menuAt, menuFor, phoneMenu, STAFF_FIRST, type MenuItem } from "@/lib/menu";
-import { routePath, wantsSignup, withoutSignup, type Route } from "@/lib/routes";
+import { menuAt, menuFor, phoneMenu, type MenuItem } from "@/lib/menu";
+import { routePath, wantsSignup, withoutSignup, WORK, type Route } from "@/lib/routes";
 import { getSupabase, signOutNow, type SupaConfig } from "@/lib/supa";
 import { cleanLink, LINK_NOTICES, readLink } from "@/lib/authLinks";
 import { cleanWebsite } from "@/lib/signup";
-import { agentFace, AGENTS, ORDER, type AgentKey } from "@/lib/team";
 import { can, inviteTokenFromPath, roleLabel } from "@/lib/workspace";
 import { effectivePlan, PLANS } from "@/lib/plans";
 import { CONNECT_KEY, connectQuery } from "@/lib/mcpConnect";
@@ -30,20 +29,17 @@ import { AuthScreen, NewPassword } from "./AuthScreen";
 import { ThreadPage, type StartChat } from "./Chat";
 import { Home } from "./Home";
 import { Icon, Mark, type IconName } from "./icons";
-import { KnowledgePage } from "./Knowledge";
 import { KnowledgeDoor } from "./KnowledgeStart";
 import { MailInboxPage } from "./MailInbox";
 import { MeetingNotesPage } from "./MeetingNotes";
-import { MemoryPage } from "./Memory";
 import { message, navigate, readLocal, useRoute, writeLocal } from "./nav";
-import { RoutinesPage } from "./Routines";
 import { AutomationsPage } from "./Automations";
 import { SettingsPage, type Workspace } from "./Settings";
 import { SpacesPage } from "./Spaces";
 import { ChatLists, useThreadsChanged } from "./ThreadMenu";
 import { StaffPage, useIsStaff } from "./Staff";
 import { ConnectSocialCard, SocialReturn } from "./Social";
-import { AgentPage, TeamPage } from "./Team";
+import { WorkPage } from "./Work";
 import { UseCasesPage } from "./UseCases";
 import { btnPrimary, btnSecondary, Drawer, ErrorText, Frame, input, label, Notice, to } from "./ui";
 
@@ -364,7 +360,7 @@ function Frame2({
     setStart({ text, files });
     navigate("/chat");
   }, [firstChat, wsId]);
-  // Run now on the Routines page: a new chat that streams the routine.
+  // Run it now on a schedule: a new chat that streams the routine.
   const runRoutine = useCallback((r: { id: string; title: string; instruction: string }) => {
     setOwnThread(null);
     setStart({ text: r.instruction, routineId: r.id, title: r.title });
@@ -378,8 +374,8 @@ function Frame2({
     },
     [reload],
   );
-  const ask = useCallback((k: AgentKey, text = "") => {
-    setDraft(`@${AGENTS[k].god} ${text}`);
+  const ask = useCallback((text = "") => {
+    setDraft(text);
     navigate("/");
     focusComposer();
   }, []);
@@ -517,28 +513,23 @@ function Frame2({
                 model={model}
                 onStarted={started}
                 onThread={threadMade}
+                onRun={runRoutine}
               />
             ) : route.page === "useCases" ? (
               <UseCasesPage ws={ws} onTry={startChat} />
-            ) : route.page === "team" ? (
-              <TeamPage sb={sb} ws={ws} onAsk={ask} />
-            ) : route.page === "agent" ? (
-              <AgentPage key={route.key} sb={sb} ws={ws} agent={route.key} onAsk={ask} />
-            ) : route.page === "knowledge" || route.page === "knowledgeStart" ? (
-              <KnowledgePage sb={sb} ws={ws} />
-            ) : route.page === "routines" ? (
-              <RoutinesPage sb={sb} ws={ws} onRun={runRoutine} />
+            ) : route.page === "work" ? (
+              <WorkPage key={`${ws.id}:${route.work}`} sb={sb} ws={ws} work={route.work} onAsk={ask} />
+            ) : route.page === "knowledge" || route.page === "knowledgeStart" || route.page === "memory" ? (
+              <SettingsPage sb={sb} ws={ws} userId={session.user.id} tab={route.page === "memory" ? "memory" : "knowledge"} onChanged={onChanged} onGone={onGone} email={email} name={name} onLogout={logout} />
             ) : route.page === "automations" ? (
-              <AutomationsPage key={ws.id} sb={sb} ws={ws} onAsk={ask} />
+              <AutomationsPage key={ws.id} sb={sb} ws={ws} onStart={startChat} onRun={runRoutine} />
             ) : route.page === "integrations" ? (
               <SettingsPage sb={sb} ws={ws} userId={session.user.id} tab="apps" onChanged={onChanged} onGone={onGone} email={email} name={name} onLogout={logout} onAsk={ask} />
-            ) : route.page === "memory" ? (
-              <MemoryPage sb={sb} ws={ws} />
             ) : route.page === "meetings" ? (
               <MeetingNotesPage sb={sb} ws={ws} />
-            ) : route.page === "inbox" && staff ? (
+            ) : route.page === "inbox" ? (
               <MailInboxPage sb={sb} ws={ws} userId={session.user.id} />
-            ) : route.page === "spaces" && staff ? (
+            ) : route.page === "spaces" ? (
               <SpacesPage sb={sb} ws={ws} id={route.id} onAsk={ask} />
             ) : route.page === "billing" ? (
               <SettingsPage sb={sb} ws={ws} userId={session.user.id} tab="billing" onChanged={onChanged} onGone={onGone} email={email} name={name} onLogout={logout} />
@@ -618,8 +609,8 @@ function Frame2({
 /** Pages that stay on screen when only the id in the address changes, so picking another item doesn't reload the page. */
 const STAY = new Set(["thread", "staff", "approvals"]);
 
-const TITLES: Record<string, string> = { home: "Home", useCases: "Use cases", chats: "Chats", thread: "Chat", team: "Team", inbox: "Inbox", spaces: "Spaces", knowledge: "Knowledge", routines: "Routines", automations: "Automations", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
-const pageTitle = (r: Route) => (r.page === "agent" ? AGENTS[r.key].god : TITLES[r.page]);
+const TITLES: Record<string, string> = { home: "New chat", useCases: "Ideas", chats: "Chats", thread: "Chat", inbox: "Inbox", spaces: "Spaces", knowledge: "Knowledge", automations: "Automations", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
+const pageTitle = (r: Route) => (r.page === "work" ? WORK[r.work].title : TITLES[r.page]);
 
 /** Put the cursor in Home's message box once Home is on screen. */
 function focusComposer() {
@@ -737,13 +728,11 @@ function planLabel(ws: Workspace) {
 }
 
 const PAGES: PaletteItem[] = [
-  { label: "Home", group: "Pages", path: "/" },
-  { label: "Use cases", group: "Pages", path: "/use-cases", keywords: "ideas results start" },
-  { label: "Approvals", group: "Pages", path: "/approvals" },
+  { label: "Ideas", group: "Pages", path: "/use-cases", keywords: "ideas results start" },
+  { label: "Needs your OK", group: "Pages", path: "/approvals", keywords: "approvals waiting" },
   { label: "Chats", group: "Pages", path: "/chats", keywords: "history conversations messages" },
-  { label: "Team", group: "Pages", path: "/team", keywords: "teammates" },
-  { label: "Routines", group: "Pages", path: "/routines", keywords: "jobs schedule" },
-  { label: "Automations", group: "Pages", path: "/automations", keywords: "jobs archon connect apps zapier flows workflows" },
+  { label: "How Telos works", group: "Pages", path: "/settings/telos", keywords: "trust autopilot pause booking settings" },
+  { label: "Automations", group: "Pages", path: "/automations", keywords: "jobs routines schedules connect apps zapier flows workflows" },
   { label: "Knowledge", group: "Pages", path: "/knowledge", keywords: "docs" },
   { label: "Memory", group: "Pages", path: "/memory", keywords: "facts" },
   { label: "Meetings", group: "Pages", path: "/meetings", keywords: "calls notes transcript recording zoom meet follow-up" },
@@ -759,15 +748,15 @@ const PAGES: PaletteItem[] = [
   { label: "Skills", group: "Pages", path: "/settings/skills", keywords: "settings" },
 ];
 
-/** Search or jump to: pages, teammates and chats, like the current app's palette. Arrows move, Enter opens. */
+/** Search or jump to: pages and chats, like the current app's palette. Arrows move, Enter opens. */
 function Palette({ ws, staff, threads, onClose, onNew }: { ws: Workspace; staff: boolean; threads: Chrome["threads"]; onClose: () => void; onNew: () => void }) {
   const [q, setQ] = useState("");
   const [sel, setSel] = useState(0);
   const items: PaletteItem[] = [
     ...(can(ws.role, "chat") ? [{ label: "New chat", group: "Actions" as const, path: "/" }] : []),
-    ...(staff ? PAGES : PAGES.filter((p) => !STAFF_FIRST.has(p.path))),
+    ...PAGES,
     ...(staff ? [{ label: "Staff", group: "Pages" as const, path: "/staff", keywords: "admin workspaces customers" }] : []),
-    ...ORDER.map((k) => ({ label: `${AGENTS[k].god} · ${AGENTS[k].name}`, group: "Teammates" as const, path: `/team/${k}` })),
+    ...Object.entries(WORK).map(([k, w]) => ({ label: w.title, group: "Pages" as const, path: `/work/${k}`, keywords: w.sub })),
     ...threads.map((t) => ({ label: t.title || "Chat", group: "Chats" as const, path: `/chat/${t.id}` })),
   ];
   const found = paletteMatch(items, q);
@@ -791,7 +780,7 @@ function Palette({ ws, staff, threads, onClose, onNew }: { ws: Workspace; staff:
           <Icon name="search" />
           <input
             autoFocus
-            placeholder="Search pages, teammates and chats"
+            placeholder="Search pages and chats"
             aria-label="Search"
             value={q}
             onChange={(e) => {
@@ -815,17 +804,11 @@ function Palette({ ws, staff, threads, onClose, onNew }: { ws: Workspace; staff:
             found.map((it, i) => {
               const head = it.group !== last ? <h5>{it.group}</h5> : null;
               last = it.group;
-              const k = it.group === "Teammates" ? (it.path.split("/")[2] as AgentKey) : null;
               return (
                 <Fragment key={`${it.group}:${it.path}`}>
                   {head}
                   <button type="button" className={i === pick ? "on" : ""} onMouseEnter={() => setSel(i)} onClick={() => run(it)}>
-                    {k ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={agentFace(k)} alt="" />
-                    ) : (
-                      <span className="pi">{it.group === "Actions" ? "+" : it.group === "Chats" ? "#" : "›"}</span>
-                    )}
+                    <span className="pi">{it.group === "Actions" ? "+" : it.group === "Chats" ? "#" : "›"}</span>
                     <span className="min-w-0 wrap">{it.label}</span>
                   </button>
                 </Fragment>
@@ -867,7 +850,7 @@ function SetUpBusiness({ sb, name, notice, onDone }: { sb: SupabaseClient; name:
       {notice ? <Notice>{notice}</Notice> : null}
       <div>
         <h1 className="font-serif text-[26px] leading-tight">{name ? `Welcome, ${name.split(" ")[0]}` : "Welcome"}</h1>
-        <p className="mt-1 text-[15px] text-ink-3">Tell us about your business so your team can get to work.</p>
+        <p className="mt-1 text-[15px] text-ink-3">Tell us about your business so Telos can get to work.</p>
       </div>
       <form onSubmit={submit} className="flex flex-col gap-4">
         <div>
@@ -881,7 +864,7 @@ function SetUpBusiness({ sb, name, notice, onDone }: { sb: SupabaseClient; name:
             Website <span className="font-normal text-ink-4">(optional)</span>
           </label>
           <input id="site" inputMode="url" autoCapitalize="none" spellCheck={false} placeholder="yourbusiness.com" value={website} onChange={(e) => setWebsite(e.target.value)} className={input} />
-          <p className="hint-s mt-1">Your team reads it to learn your business.</p>
+          <p className="hint-s mt-1">Telos reads it to learn your business.</p>
         </div>
         {error ? <ErrorText>{error}</ErrorText> : null}
         <button type="submit" className={btnPrimary} disabled={busy}>

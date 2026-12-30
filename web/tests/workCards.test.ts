@@ -1,9 +1,9 @@
-// The work cards (src/lib/cards.ts WORK_KINDS): each teammate shows their own work in the chat. The strict schema and
+// The work cards (src/lib/cards.ts WORK_KINDS): Telos shows its work in the chat. The strict schema and
 // its limits, URLs and links, what the buttons send, reading quotes and docs from their approvals, show_card's checks
 // that every approval is real and of the right kind, the tools that show a card on their own (app_action for quotes and
 // docs, save_campaign), the screens and the prompts. Fakes only: nothing reaches Supabase or any app.
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { systemPrompt, type TeamWorkspace, type ToolContext } from "../src/lib/agentLoop.ts";
 import { campaignTools, previewText, type CampaignToolDeps } from "../src/lib/campaignTools.ts";
@@ -27,7 +27,7 @@ import {
   writeToText,
   type Card,
 } from "../src/lib/cards.ts";
-import { AGENTS, ORDER, WORK_CARDS, type AgentKey } from "../src/lib/team.ts";
+import { JOBS, type AgentKey } from "../src/lib/team.ts";
 
 const WS: TeamWorkspace = { id: "11111111-2222-4333-8444-555555555555", name: "Ana's Bakery", website: "anasbakery.com", plan: "trial", status: "trialing", trial_ends_at: null, period_start: null };
 const THREAD = "aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee";
@@ -149,6 +149,7 @@ test("work card buttons send plain messages, and only to our own routes and page
   for (const t of [bookText("a", "b"), writeToText({ name: "a", company: null }), followUpText("a")]) assert.doesNotMatch(t, /—/);
   assert.deepEqual(campaignRequest("ws-1", CAMPAIGN, "test"), { path: "/api/work/email", body: { workspaceId: "ws-1", action: "test", campaignId: CAMPAIGN } });
   assert.deepEqual(campaignRequest("ws-1", CAMPAIGN, "schedule").body.action, "schedule");
+  assert.ok(existsSync(new URL(`../src/app${campaignRequest("ws-1", CAMPAIGN, "test").path}/route.ts`, import.meta.url)), "the buttons call a route that exists");
   for (const path of Object.values(CARD_LINKS)) assert.match(path, /^\/[a-z/]+$/, "links are our own pages");
 });
 
@@ -326,13 +327,14 @@ test("the work card screens: plain text, no frames, and buttons only through our
   assert.match(parts, /<img src=\{appLogo\(app\)\} alt="" aria-hidden/, "logos are decoration: the words name the app");
 });
 
-test("every teammate's prompt says how to show their work, naming their card", () => {
-  const kind: Record<AgentKey, string> = { chief: "summary card", sales: "lead_list", support: "doc_preview", forms: "times card", email: "campaign_preview", social: "ad_results", seo: "visibility card", web: "table card" };
-  for (const k of ORDER) {
-    assert.ok(WORK_CARDS[k].includes(kind[k]), `${AGENTS[k].god}: ${kind[k]}`);
-    assert.doesNotMatch(WORK_CARDS[k], /[—–]/);
-    const p = systemPrompt({ name: "Ana's Bakery", website: null }, k, { tools: true, missing: [], teammates: [] });
-    assert.ok(p.includes(WORK_CARDS[k]), AGENTS[k].god);
+test("the prompt says how to show each kind of work, naming its card", () => {
+  const p = systemPrompt({ name: "Ana's Bakery", website: null }, { tools: true, missing: [] });
+  const card: Record<AgentKey, string> = { chief: "summary card", sales: "lead_list", support: "doc_preview", forms: "times card", email: "campaign_preview", social: "ad_results", seo: "visibility card", web: "table card" };
+  for (const [k, name] of Object.entries(card) as [AgentKey, string][]) {
+    const rules = JOBS[k].rules.join(" ");
+    assert.ok(rules.includes(name), `${JOBS[k].title}: ${name}`);
+    assert.doesNotMatch(rules, /[\u2013\u2014]/);
   }
-  assert.match(WORK_CARDS.chief + WORK_CARDS.forms, /meeting_notes/);
+  // Every kind of work card is in the prompt, so each one gets used.
+  for (const k of WORK_KINDS) assert.ok(p.includes(k), k);
 });

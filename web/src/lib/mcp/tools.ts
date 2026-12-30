@@ -9,17 +9,15 @@ import { meetingTools } from "../meetingTools.ts";
 import { daysText, timeText } from "../routines.ts";
 import { loadRoutine } from "../routinesServer.ts";
 import { morningText } from "../sms.ts";
-import { AGENTS, agentByGod, isAgentKey, ORDER, type AgentKey } from "../team.ts";
+import { AGENTS, isAgentKey, JOBS, LEAD, ORDER, type AgentKey } from "../team.ts";
 import { decideDeps, leadDeps, meetingDeps } from "../teamTools.ts";
-import { agentStatus, agentToolkits, PRODUCT_BADGE } from "../teamView.ts";
 import { can, NEEDS, type Action } from "../workspace.ts";
 import type { McpCtx } from "./auth.ts";
 import { textResult, ToolError, type Schema, type ToolResult } from "./protocol.ts";
-import { askTeammate, runRoutineNow, type TurnAnswer } from "./turn.ts";
+import { askTelos, runRoutineNow, type TurnAnswer } from "./turn.ts";
 
 // The tools Morning Telos's MCP server offers, shaped like Omniscient's src/lib/mcp/tools.ts. Each one reuses the code
-// the app runs for the same job: the chat turn, the Approvals page's decide(), Midas's find_leads, the team's
-// find_meetings, the morning summary and Run now on the Routines page. Every query names the token's workspace, and
+// the app runs for the same job: the chat turn, the Approvals page's decide(), find_leads, find_meetings, the morning summary and Run now on the Routines page. Every query names the token's workspace, and
 // each tool needs the same role as the same job in the app (`need`, checked on every call in server.ts).
 
 export type Tool = {
@@ -46,15 +44,6 @@ const AUTOPILOT = 2;
 const str = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 const log = (message: string) => console.error(message);
 
-/** Who `name` is: a teammate's name ("Alexander", "midas") or key ("chief"). Teammates who can't take work don't count. */
-export function teammateOf(name: unknown): AgentKey {
-  const raw = str(name);
-  const n = raw.startsWith("@") ? raw.slice(1) : raw;
-  const key = isAgentKey(n.toLowerCase()) ? (n.toLowerCase() as AgentKey) : agentByGod(n);
-  if (!key || AGENTS[key].soon) throw new ToolError(`Pick one of the team: ${ORDER.filter((k) => !AGENTS[k].soon).map((k) => AGENTS[k].god).join(", ")}.`);
-  return key;
-}
-
 /** A ToolContext for the team's own tools, so find_leads and find_meetings run here exactly as in the chat. */
 const toolCtx = (ctx: McpCtx, agent: AgentKey): ToolContext => ({ workspace: { id: ctx.ws } as TeamWorkspace, agent, threadId: "", trust: 0, emit: () => {} });
 
@@ -71,7 +60,7 @@ function turnResult(ctx: McpCtx, a: TurnAnswer): ToolResult {
   const who = a.agent ? AGENTS[a.agent].god : null;
   const waits = a.approvals ? ` ${a.approvals === 1 ? "One change waits" : `${a.approvals} changes wait`} in Approvals for an OK. Nothing was sent or changed outside Morning Telos yet.` : "";
   const data = { answered_by: who, answer: a.text, approvals_waiting: a.approvals, chat_url: chatUrl(ctx, a.threadId) };
-  return textResult(data, `${who ?? "The team"} said:\n\n${a.text || "(no answer)"}${waits ? `\n\n${waits.trim()}` : ""}`);
+  return textResult(data, `${who ?? AGENTS[LEAD].god} said:\n\n${a.text || "(no answer)"}${waits ? `\n\n${waits.trim()}` : ""}`);
 }
 
 const one = async <T>(q: PromiseLike<{ data: unknown; error: { message: string } | null }>, what: string): Promise<T> => {
@@ -80,67 +69,58 @@ const one = async <T>(q: PromiseLike<{ data: unknown; error: { message: string }
   return data as T;
 };
 
-// ─────────────── the team ───────────────
+// ─────────────── Telos ───────────────
 
-const listTeam: Tool = {
-  name: "list_team",
-  title: "List the AI team",
+const telosStatus: Tool = {
+  name: "telos_status",
+  title: "See what Telos can do",
   need: "readChats",
-  description: "The 8 AI employees: each one's name, job, whether they are working or paused, and which of the business's apps they can use. Call this to pick who to ask.",
+  description: "What Telos, the business's AI assistant, does, whether it is working or paused, and which of the business's apps it can use now.",
   inputSchema: { type: "object", properties: {}, additionalProperties: false },
   annotations: READ,
   async run(ctx) {
-    const [prefs, services, conns] = await Promise.all([
-      one<{ agent: string; enabled: boolean; trust: number }[]>(ctx.db.from("agent_prefs").select("agent, enabled, trust").eq("workspace_id", ctx.ws), "Team wasn't read"),
-      one<{ product: string; status: string }[]>(ctx.db.from("services").select("product, status").eq("workspace_id", ctx.ws), "Services weren't read"),
+    const [prefs, conns] = await Promise.all([
+      one<{ enabled: boolean; trust: number }[]>(ctx.db.from("agent_prefs").select("enabled, trust").eq("workspace_id", ctx.ws).eq("agent", LEAD), "Telos wasn't read"),
       connectionsOf(ctx.db, ctx.ws),
     ]);
-    const pref = (k: AgentKey) => (prefs ?? []).find((p) => p.agent === k);
-    const ready = Object.fromEntries((services ?? []).map((s) => [s.product, s.status]));
-    const connected = conns.filter((c) => c.status === "active").map((c) => c.toolkit);
+    const pref = prefs?.[0];
     const nameOf = (t: string) => APPS.find((a) => a.toolkit === t)?.name ?? t;
-    const team = ORDER.map((k) => {
-      const a = AGENTS[k];
-      const paused = pref(k)?.enabled === false;
-      const apps = a.apps.includes("*") ? connected : agentToolkits(k);
-      return {
-        name: a.god,
-        job_title: a.name,
-        job: a.job,
-        status: agentStatus(k, { paused, services: ready, connected }).label,
-        autopilot: (pref(k)?.trust ?? 0) >= AUTOPILOT,
-        built_in: a.apps.filter((p) => p !== "*").map((p) => PRODUCT_BADGE[p]?.name ?? p),
-        apps: apps.map((t) => ({ name: nameOf(t), connected: connected.includes(t) })),
-      };
-    });
-    return textResult({ team }, "Changes from an AI app always wait in Approvals, even for teammates on autopilot.");
+    return textResult(
+      {
+        name: AGENTS[LEAD].god,
+        does: ORDER.map((k) => JOBS[k].title),
+        status: pref?.enabled === false ? "Paused" : "Working",
+        autopilot: (pref?.trust ?? 0) >= AUTOPILOT,
+        apps: conns.filter((c) => c.status === "active").map((c) => nameOf(c.toolkit)),
+      },
+      "Changes from an AI app always wait in Approvals, even on autopilot.",
+    );
   },
 };
 
-const askEmployee: Tool = {
-  name: "ask_employee",
-  title: "Ask an AI employee",
+const askTelosTool: Tool = {
+  name: "ask_telos",
+  title: "Ask Telos",
   need: "chat",
   description:
-    "Send a message to one AI employee, the same as typing it in the Morning Telos chat, and get their answer. They use the business's own apps and knowledge. Anything that would send, post, book or change something outside Morning Telos waits in Approvals for the owner's OK. It can take a minute.",
+    "Send a message to Telos, the business's AI assistant, the same as typing it in the Morning Telos chat, and get the answer. Telos uses the business's own apps and knowledge. Anything that would send, post, book or change something outside Morning Telos waits in Approvals for the owner's OK. It can take a minute.",
   inputSchema: {
     type: "object",
-    properties: {
-      employee: { type: "string", description: "Who to ask: Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus or Archon. See list_team." },
-      message: { type: "string", description: "What to say to them, in the person's own words." },
-    },
-    required: ["employee", "message"],
+    properties: { message: { type: "string", description: "What to say to Telos, in the person's own words." } },
+    required: ["message"],
     additionalProperties: false,
   },
   annotations: { readOnlyHint: false, destructiveHint: false, openWorldHint: true },
   async run(ctx, args) {
-    const agent = teammateOf(args.employee);
     const message = str(args.message);
     if (!message) throw new ToolError("Write a message.");
     if (message.length > MAX_MESSAGE) throw new ToolError(`Keep the message under ${MAX_MESSAGE.toLocaleString("en-US")} letters.`);
-    return turnResult(ctx, await askTeammate(ctx, agent, message));
+    return turnResult(ctx, await askTelos(ctx, message));
   },
 };
+
+/** The names these tools had when there were eight teammates. AI apps that connected then may still call them. */
+export const OLD_TOOL_NAMES: Record<string, string> = { list_team: "telos_status", ask_employee: "ask_telos" };
 
 // ─────────────── approvals ───────────────
 
@@ -164,7 +144,7 @@ const listApprovals: Tool = {
   name: "list_approvals",
   title: "List approvals",
   need: "readChats",
-  description: "The changes the AI team prepared that wait for an OK, with their exact details. Show these to the person before you approve or skip any of them.",
+  description: "The changes Telos prepared that wait for an OK, with their exact details. Show these to the person before you approve or skip any of them.",
   inputSchema: { type: "object", properties: { include_done: { type: "boolean", description: "Also list the last ones already approved, skipped or done." } }, additionalProperties: false },
   annotations: READ,
   async run(ctx, args) {
@@ -233,7 +213,7 @@ const morningSummary: Tool = {
   name: "get_morning_summary",
   title: "Get the morning summary",
   need: "readChats",
-  description: "What the team did in the last 24 hours, how many changes wait for an OK, and which meetings got new notes. The same summary members can get by text each morning.",
+  description: "What Telos did in the last 24 hours, how many changes wait for an OK, and which meetings got new notes. The same summary members can get by text each morning.",
   inputSchema: { type: "object", properties: {}, additionalProperties: false },
   annotations: READ,
   async run(ctx) {
@@ -249,13 +229,13 @@ const morningSummary: Tool = {
         "Activity wasn't read",
       ),
     ]);
-    const summary = morningText({ ...counts, approvals: waiting.total }, ctx.origin) ?? "A quiet day. The team did nothing new since yesterday, and nothing waits for an OK.";
+    const summary = morningText({ ...counts, approvals: waiting.total }, ctx.origin) ?? "A quiet day. Telos did nothing new since yesterday, and nothing waits for an OK.";
     return textResult(
       {
         done: counts.done,
         approvals_waiting: waiting.total,
         meetings_with_new_notes: notes.map((n) => ({ title: n.title, todos: n.todos })),
-        recent_work: (activity ?? []).map((a) => ({ who: isAgentKey(a.agent) ? AGENTS[a.agent].god : "The team", did: a.text, at: a.created_at })),
+        recent_work: (activity ?? []).map((a) => ({ who: isAgentKey(a.agent) ? AGENTS[a.agent].god : AGENTS[LEAD].god, did: a.text, at: a.created_at })),
       },
       summary,
     );
@@ -270,7 +250,7 @@ const listRoutines: Tool = {
   name: "list_routines",
   title: "List routines",
   need: "readChats",
-  description: "The jobs the team does on a schedule, like \"every Monday at 8am, Leo plans the week's posts\", with when each runs and last ran.",
+  description: "The jobs Telos does on a schedule, like \"every Monday at 8am, plan the week's posts\", with when each runs and last ran.",
   inputSchema: { type: "object", properties: {}, additionalProperties: false },
   annotations: READ,
   async run(ctx) {
@@ -281,7 +261,7 @@ const listRoutines: Tool = {
     const routines = (rows ?? [])
       .filter((r) => r.workspace_id === ctx.ws && isAgentKey(r.agent))
       .map((r) => ({ id: r.id, who: AGENTS[r.agent as AgentKey].god, title: r.title, does: r.instruction, when: `${daysText(r.days)} at ${timeText(r.at_time)}`, on: r.enabled, last_run_at: r.last_run_at, note: r.last_note }));
-    return textResult({ routines }, routines.length ? undefined : "No routines yet. Add them on the Routines page.");
+    return textResult({ routines }, routines.length ? undefined : "No routines yet. Ask Telos to make one.");
   },
 };
 
@@ -289,18 +269,17 @@ const runRoutine: Tool = {
   name: "run_routine",
   title: "Run a routine now",
   need: "chat",
-  description: "Run one routine from list_routines now, like Run now on the Routines page. Its teammate does the job in a new chat and you get the answer. Changes wait in Approvals. It can take a minute.",
+  description: "Run one routine from list_routines now, like Run now on the Automations page. Telos does the job in a new chat and you get the answer. Changes wait in Approvals. It can take a minute.",
   inputSchema: { type: "object", properties: { id: { type: "string", description: "The routine's id, from list_routines." } }, required: ["id"], additionalProperties: false },
   annotations: { readOnlyHint: false, destructiveHint: false, openWorldHint: true },
   async run(ctx, args) {
     const r = await loadRoutine(ctx.db, ctx.ws, str(args.id));
     if (!r) throw new ToolError("That routine was not found. Call list_routines for the ids.");
-    if (AGENTS[r.agent].soon) throw new ToolError(`${AGENTS[r.agent].god} can't take work yet.`);
     return turnResult(ctx, await runRoutineNow(ctx, r));
   },
 };
 
-export const TOOLS: Tool[] = [listTeam, askEmployee, listApprovals, decideTool("approve", { action: "approve", input: null }), decideTool("skip", { action: "deny" }), findLeads, findMeetings, morningSummary, listRoutines, runRoutine];
+export const TOOLS: Tool[] = [telosStatus, askTelosTool, listApprovals, decideTool("approve", { action: "approve", input: null }), decideTool("skip", { action: "deny" }), findLeads, findMeetings, morningSummary, listRoutines, runRoutine];
 
 /** The tools this person's role may use now. */
 export const toolsFor = (ctx: Pick<McpCtx, "role">): Tool[] => TOOLS.filter((t) => can(ctx.role, t.need));

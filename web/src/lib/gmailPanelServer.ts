@@ -37,7 +37,6 @@ import { MODELS } from "./models.ts";
 import type { AskClaude } from "./siteScan.ts";
 import { spaceFor } from "./spaces.ts";
 import { spaceText } from "./spaceTools.ts";
-import { isStaff } from "./staff.ts";
 import { spaceDeps } from "./teamTools.ts";
 import { can, type Role } from "./workspace.ts";
 
@@ -49,7 +48,7 @@ const MAX_ITEM = 8000;
 const HOME_READ = 100;
 const ASK_TOKENS = 1000;
 
-export type PanelOpts = { db: SupabaseClient; project: string; links: PanelLinks; staff: string | undefined; log: (m: string) => void; fetch?: typeof fetch; claude?: AskClaude };
+export type PanelOpts = { db: SupabaseClient; project: string; links: PanelLinks; log: (m: string) => void; fetch?: typeof fetch; claude?: AskClaude };
 
 const must = <T>(r: { data: T; error: { message: string } | null }, what: string): T => {
   if (r.error) throw new Error(`${what}: ${r.error.message}`);
@@ -76,7 +75,6 @@ async function whoIs(email: string, o: PanelOpts): Promise<Who | { note: string;
   if (!rows.length) return { note: SAY.connect, button: { label: "Open Inbox", path: "/inbox" } };
   if (new Set(rows.map((r) => r.user_id)).size > 1) return { note: SAY.shared, button: null };
   const [{ workspace_id: ws, user_id: user }] = rows;
-  if (!isStaff((await o.db.auth.admin.getUserById(user)).data?.user, o.staff)) return { note: SAY.soon, button: null };
   const [box, member] = await Promise.all([boxOf(o.db, ws, user), o.db.from("workspace_members").select("role").eq("workspace_id", ws).eq("user_id", user).maybeSingle()]);
   const role = (must(member, "Role wasn't read") as { role: Role } | null)?.role;
   return box && role ? { box, role } : { note: SAY.connect, button: { label: "Open Inbox", path: "/inbox" } };

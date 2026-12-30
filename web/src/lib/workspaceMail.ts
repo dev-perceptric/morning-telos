@@ -19,19 +19,19 @@ export function inviteMail(p: { workspace: string; inviter: string | null; role:
   const who = p.inviter ? `${p.inviter} invited you` : "You were invited";
   const lines = [
     `${who} to join ${p.workspace} on Morning Telos as ${/^[AEIOU]/.test(roleLabel(p.role)) ? "an" : "a"} ${roleLabel(p.role).toLowerCase()}.`,
-    "Morning Telos gives a small business an AI team that does real work. Open the link to join. Use this email address to sign up or log in.",
+    "Morning Telos gives a small business an AI assistant that does real work. Open the link to join. Use this email address to sign up or log in.",
     "The link works for 7 days.",
   ];
   return {
     subject: `Join ${p.workspace} on Morning Telos`,
-    html: page(lines, { label: "Join the team", href: p.link }),
+    html: page(lines, { label: "Join the workspace", href: p.link }),
     text: `${lines.join("\n\n")}\n\n${p.link}\n`,
   };
 }
 
 export function goodbyeMail(p: { workspace: string }): Mail {
   const lines = [
-    `Your workspace ${p.workspace} is deleted. We removed its members, invites and everything your team made.`,
+    `Your workspace ${p.workspace} is deleted. We removed its members, invites and everything Telos made.`,
     "Thank you for trying Morning Telos. If you want to come back, you can start again any time.",
     "If you did not ask for this, reply to this email right away.",
   ];

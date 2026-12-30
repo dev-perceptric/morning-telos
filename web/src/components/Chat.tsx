@@ -1,15 +1,14 @@
 "use client";
 
-// Talking to the team: the message box, a chat thread that streams replies, and how a reply looks.
-// Ported from the old app's chat (app/public/app.js runChat, renderStored, the @ menu and the model picker), with its
+// Talking to Telos: the message box, a chat thread that streams replies, and how a reply looks.
+// Ported from the old app's chat (app/public/app.js runChat, renderStored and the model picker), with its
 // classes (.composer, .msgs, .msg, .dock). Chats are read straight from Supabase as the signed-in person, so row
 // level security decides what they see. Sending goes through POST /api/chat, which streams NDJSON (src/lib/chat.ts).
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { keep, recall } from "@/lib/kept";
-import { menuPlace } from "@/lib/menuPlace";
-import type { ChatEvent, StoredMessage } from "@/lib/agentLoop";
+import type { ChatEvent } from "@/lib/agentLoop";
 import { ACCEPT, BUCKET, checkFile, FILE_MESSAGES, filesOnMessage, fitFiles, formatSize, pastedName, wordsFor, type FileKind, type StoredFile } from "@/lib/attachments";
 import { readLines } from "@/lib/chat";
 import { IDLE, LIVE_WORDS, started as startLive, step, type Live } from "@/lib/liveReply";
@@ -21,16 +20,16 @@ import { parseMarkdown, partialMarkdown, type Block, type Inline, type List, typ
 import { MODEL_CHOICES, type ModelChoice } from "@/lib/models";
 import { canBuyCredits, effectivePlan, PLANS, type PaidPlan } from "@/lib/plans";
 import { usedNote } from "@/lib/progress";
-import { quickRoute } from "@/lib/router";
 import { tabTitle, TITLE_CHECKS_MS } from "@/lib/threadList";
 import { checkUpload, UPLOAD_TYPES } from "@/lib/knowledge";
 import { micError, MIC_WORDS, speechLang, speechRecognition, spokenText, withSpoken, type Recognition } from "@/lib/speech";
 import { attachFile, saveToKnowledge } from "@/lib/uploads";
-import { insertSkill, matchSkills, menuAgent, skillsFor, slashQuery, type SkillRow } from "@/lib/skills";
-import { agentFace, AGENTS, agentByGod, insertMention, isAgentKey, LEAD, mentionMatches, mentionQuery, workingAgents, type AgentKey } from "@/lib/team";
+import { insertSkill, matchSkills, skillsFor, slashQuery, type SkillRow } from "@/lib/skills";
+import { agentFace, AGENTS, agentByGod, isAgentKey, LEAD, type AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { useKept } from "./useKept";
 import { ApprovalCard } from "./Approvals";
+import { AutomationPanel, type AutomationRef } from "./AutomationPanel";
 import { AnswerCards, CardsProvider, GoalPin, type CardsEnv } from "./Cards";
 import { Icon, type IconName } from "./icons";
 import { callApi, message, navigate } from "./nav";
@@ -53,13 +52,13 @@ type Item =
 
 type MessageRow = { id: number; role: "user" | "agent" | "note"; agent: string | null; content: string; meta: Record<string, unknown> | null };
 
-/** A teammate's round face. */
-export function Face({ agent, size = 32, className = "" }: { agent: AgentKey; size?: number; className?: string }) {
+/** Telos's round face. */
+export function Face({ size = 32, className = "" }: { size?: number; className?: string }) {
   // eslint-disable-next-line @next/next/no-img-element
-  return <img src={agentFace(agent)} alt="" width={size} height={size} className={`av ${className}`} style={{ width: size, height: size }} />;
+  return <img src={agentFace()} alt="" width={size} height={size} className={`av ${className}`} style={{ width: size, height: size }} />;
 }
 
-/** The person's words, with tagged teammates marked. */
+/** The person's words, with @Telos marked. Older chats tagged teammates by name, and those read as Telos too. */
 export function WithTags({ text }: { text: string }) {
   return (
     <>
@@ -397,9 +396,9 @@ function PendingFiles({ files, onRemove }: { files: Pending[]; onRemove: (key: s
 }
 
 /**
- * A message box like the current app's: one rounded box, + (attach files or save one to Knowledge), @ Tag (and the
- * model on Home) at the bottom left, and the mic and a round send button at the right. Typing @ opens a menu of
- * teammates, and / a menu of the tagged teammate's skills (Alexander's, or `agent`'s, when nobody is tagged). Enter
+ * A message box like the current app's: one rounded box, + (attach files or save one to Knowledge) and the
+ * model (on Home) at the bottom left, and the mic and a round send button at the right. Typing / opens a menu of
+ * Telos's skills. Enter
  * sends and Shift+Enter starts a new line. Files can also be dropped on the box or pasted (images). The mic types
  * what the person says (src/lib/speech.ts) and stands where Send is while the box is empty, like Lindy.
  */
@@ -413,7 +412,6 @@ export function Composer({
   placeholder,
   autoFocus,
   skills = [],
-  agent = LEAD,
   down,
   rows = 1,
   model,
@@ -432,8 +430,6 @@ export function Composer({
   autoFocus?: boolean;
   /** The workspace's own skills. The System skills are always there. */
   skills?: SkillRow[];
-  /** Whose skills / shows when the message tags nobody. */
-  agent?: AgentKey;
   /** Menus open below the box (Home), not above it. */
   down?: boolean;
   rows?: number;
@@ -447,7 +443,7 @@ export function Composer({
   const ref = useRef<HTMLTextAreaElement>(null);
   const pickRef = useRef<HTMLInputElement>(null);
   const knowRef = useRef<HTMLInputElement>(null);
-  const [query, setQuery] = useState<{ kind: "mention" | "skill"; q: string } | null>(null);
+  const [query, setQuery] = useState<string | null>(null);
   const [pick, setPick] = useState(0);
   const [pending, setPendingState] = useState<Pending[]>([]);
   // The files as of the last change, for uploads that finish later.
@@ -459,11 +455,8 @@ export function Composer({
   const [Recognizer] = useState(() => (typeof window === "undefined" ? null : speechRecognition(window)));
   const listener = useRef<Recognition | null>(null);
   const [listening, setListening] = useState(false);
-  const skillAgent = menuAgent(value, agent);
-  const people = query?.kind === "mention" ? mentionMatches(query.q) : [];
-  const found = query?.kind === "skill" ? matchSkills(skillsFor(skillAgent, skills), query.q).slice(0, 8) : [];
-  const count = people.length || found.length;
-  const open = count > 0;
+  const found = query === null ? [] : matchSkills(skillsFor(skills), query).slice(0, 8);
+  const open = found.length > 0;
   const uploading = pending.filter((p) => !p.file).length;
   const canAttach = Boolean(attach) && !disabled;
 
@@ -490,10 +483,7 @@ export function Composer({
   );
 
   const look = (ta: HTMLTextAreaElement) => {
-    const before = ta.value.slice(0, ta.selectionStart);
-    const m = mentionQuery(before);
-    const k = m === null ? slashQuery(before) : null;
-    setQuery(m !== null ? { kind: "mention", q: m } : k !== null ? { kind: "skill", q: k } : null);
+    setQuery(slashQuery(ta.value.slice(0, ta.selectionStart)));
     setPick(0);
   };
   const place = (next: { text: string; cursor: number }) => {
@@ -505,17 +495,12 @@ export function Composer({
       ta?.setSelectionRange(next.cursor, next.cursor);
     });
   };
-  const choose = (k: AgentKey) => {
-    const ta = ref.current;
-    if (ta) place(insertMention(ta.value, ta.selectionStart, k));
-  };
   const chooseSkill = (name: string) => {
     const ta = ref.current;
     if (ta) place(insertSkill(ta.value, ta.selectionStart, name));
   };
   const chooseAt = (i: number) => {
-    if (people.length) choose(people[Math.min(i, people.length - 1)]);
-    else if (found.length) chooseSkill(found[Math.min(i, found.length - 1)].name);
+    if (found.length) chooseSkill(found[Math.min(i, found.length - 1)].name);
   };
 
   const token = async () => (attach ? ((await attach.sb.auth.getSession()).data.session?.access_token ?? null) : null);
@@ -607,16 +592,6 @@ export function Composer({
     setLine(null);
     setQuery(null);
   };
-  const tag = () => {
-    const v = value && !value.endsWith(" ") ? `${value} @` : `${value}@`;
-    onChange(v);
-    setQuery({ kind: "mention", q: "" });
-    requestAnimationFrame(() => {
-      ref.current?.focus();
-      ref.current?.setSelectionRange(v.length, v.length);
-    });
-  };
-
   const empty = !value.trim() && !pending.length;
   const mic = Boolean(Recognizer) && !disabled;
   // With nothing to send, the mic stands where Send is.
@@ -646,36 +621,9 @@ export function Composer({
         addFiles([...e.dataTransfer.files]);
       }}
     >
-      {open && people.length ? (
-        <div role="listbox" aria-label="AI team" className="mpop on">
-          <h5>AI team</h5>
-          {people.map((k, i) => (
-            <button
-              key={k}
-              type="button"
-              role="option"
-              aria-selected={i === pick}
-              className={i === pick ? "on" : ""}
-              onMouseDown={(e) => {
-                e.preventDefault();
-                choose(k);
-              }}
-            >
-              <Face agent={k} size={28} />
-              <span>
-                <b>{AGENTS[k].god}</b>
-                <small>
-                  {AGENTS[k].name}
-                  {AGENTS[k].soon ? ". Coming soon" : ""}
-                </small>
-              </span>
-            </button>
-          ))}
-        </div>
-      ) : null}
       {open && found.length ? (
-        <div role="listbox" aria-label={`${AGENTS[skillAgent].god}'s skills`} className="mpop on wide">
-          <h5>{AGENTS[skillAgent].god}&apos;s skills</h5>
+        <div role="listbox" aria-label="Skills" className="mpop on wide">
+          <h5>Skills</h5>
           {found.map((x, i) => (
             <button
               key={x.key}
@@ -698,7 +646,7 @@ export function Composer({
       ) : null}
       {pending.length ? <PendingFiles files={pending} onRemove={remove} /> : null}
       <label className="sr" htmlFor={id}>
-        Message your team
+        Message Telos
       </label>
       <textarea
         id={id}
@@ -726,7 +674,7 @@ export function Composer({
           if (open) {
             if (e.key === "ArrowDown" || e.key === "ArrowUp") {
               e.preventDefault();
-              setPick((p) => (p + (e.key === "ArrowDown" ? 1 : count - 1)) % count);
+              setPick((p) => (p + (e.key === "ArrowDown" ? 1 : found.length - 1)) % found.length);
               return;
             }
             if (e.key === "Enter" || e.key === "Tab") {
@@ -776,9 +724,6 @@ export function Composer({
             />
           </>
         ) : null}
-        <button type="button" className="tool-b" onClick={tag} disabled={disabled}>
-          <span className="at">@</span>Tag
-        </button>
         {model && onModel ? <ModelPicker value={model} onChange={onModel} /> : null}
         <span className="c-end">
           {mic ? (
@@ -893,20 +838,15 @@ async function streamChat(sb: SupabaseClient, body: Record<string, unknown>, onE
 }
 
 /** The thread on screen as the router reads it, for the line shown before the server answers. */
-const asHistory = (items: Item[]): StoredMessage[] =>
-  items.flatMap((x): StoredMessage[] =>
-    x.kind === "user" ? [{ role: "user", agent: null, content: x.text }] : x.kind === "agent" ? [{ role: "agent", agent: x.agent, content: x.text, meta: x.error || x.blocked ? { error: true } : null }] : [],
-  );
-
 /** Close enough to the bottom to count as reading the newest message. */
 const NEAR_BOTTOM = 80;
 const atBottom = () => window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - NEAR_BOTTOM;
 
-/** What send() can be told: a routine to start, a teammate to ask, or to answer the last message again. */
+/** What send() can be told: a schedule to run now, or to answer the last message again. */
 /** Where an opened chat is kept between visits. */
 const chatKey = (ws: string, id: string) => `chat:${ws}:${id}`;
 
-type SendOpts = { routine?: { id: string; title: string }; agent?: AgentKey; again?: boolean; files?: StoredFile[] };
+type SendOpts = { routine?: { id: string; title: string }; again?: boolean; files?: StoredFile[] };
 
 /** One chat. Loads its messages, sends new ones and shows replies as they are written. `start` is the first message of a new chat. */
 export function ThreadPage({
@@ -917,6 +857,7 @@ export function ThreadPage({
   model,
   onStarted,
   onThread,
+  onRun,
 }: {
   sb: SupabaseClient;
   ws: Workspace;
@@ -927,6 +868,8 @@ export function ThreadPage({
   onStarted: () => void;
   /** Tells the app which thread this page started, so the address can change to it without a new page. */
   onThread: (id: string) => void;
+  /** Runs a schedule now, in a new chat. */
+  onRun: (r: { id: string; title: string; instruction: string }) => void;
 }) {
   const editor = can(ws.role, "chat");
   // A chat opened before shows what it had then, while the page looks for anything newer.
@@ -965,10 +908,12 @@ export function ThreadPage({
   const theme = useAnswerTheme(sb, ws.id);
   // Answer cards that came on the stream for the reply being written, steps moved live, and goal changes.
   const [liveCards, setLiveCards] = useState<Card[]>([]);
+  // The automation on the screen beside the chat, and how often it was opened, so a change Telos makes loads again.
+  const [screen, setScreen] = useState<(AutomationRef & { n: number }) | null>(null);
+  const openScreen = useCallback((a: AutomationRef) => setScreen((x) => ({ ...a, n: (x?.n ?? 0) + 1 })), []);
+  const closeScreen = useCallback(() => setScreen(null), []);
   const [stepMoves, setStepMoves] = useState<CardsEnv["steps"]>({});
   const [goalTick, setGoalTick] = useState(0);
-  // The / menu shows the skills of whoever answered last, when the reply tags nobody.
-  const lastAgent = [...items].reverse().find((x): x is Extract<Item, { kind: "agent" }> => x.kind === "agent")?.agent ?? LEAD;
   const lastUserItem = [...items].reverse().find((x): x is Extract<Item, { kind: "user" }> => x.kind === "user");
   const lastUser = lastUserItem?.text ?? "";
 
@@ -1101,7 +1046,7 @@ export function ThreadPage({
 
   const send = useCallback(
     async (text: string, opts: SendOpts = {}) => {
-      const { routine, agent, again } = opts;
+      const { routine, again } = opts;
       const files = again || routine ? [] : (opts.files ?? []);
       const fresh = !thread.current && !routine;
       const ctrl = new AbortController();
@@ -1115,8 +1060,8 @@ export function ThreadPage({
         setItems((xs) => [...xs, { kind: "user", text, files }]);
       }
       if (!thread.current) setTitle(routine ? `Routine: ${routine.title}` : isGreeting(text) ? GREETING_TITLE : wordsFor(text, files).replace(/\s+/g, " ").trim());
-      // The first feedback comes at once: who answers, when the screen can tell, or "Finding the right teammate".
-      show(startLive(routine ? null : quickRoute(text, asHistory(itemsRef.current), workingAgents(), agent)), true);
+      // The first feedback comes at once.
+      show(startLive(), true);
       // Approval cards wait for the reply that prepared them, so they show under it, as they do after a reload.
       let waiting: Item[] = [];
       // Answer cards show under the reply being written, then move to the finished reply.
@@ -1128,7 +1073,6 @@ export function ThreadPage({
         text,
         ...(model && model !== "auto" ? { model } : {}),
         ...(routine ? { routineId: routine.id } : {}),
-        ...(agent ? { agent } : {}),
         ...(again ? { again: true } : {}),
         ...(files.length ? { files: files.map((f) => f.path) } : {}),
       };
@@ -1150,11 +1094,12 @@ export function ThreadPage({
               if (e.type === "approval") return void waiting.push({ kind: "approval", id: e.id, title: e.title });
               if (e.type === "card") {
                 cardsNow = [...cardsNow, e.card];
+                // An automation Telos just built or changed opens its screen beside the chat.
+                if (e.card.kind === "automation") openScreen({ ref: e.card.ref, id: e.card.item });
                 return setLiveCards(cardsNow);
               }
               if (e.type === "step") return setStepMoves((m) => ({ ...m, [e.plan]: { ...m[e.plan], [e.position]: e.status } }));
               if (e.type === "goal") return setGoalTick((n) => n + 1);
-              if (e.type === "handoff") setItems((xs) => [...xs, { kind: "note", agent: e.from, text: `${AGENTS[e.from].god} handed this to ${AGENTS[e.to].god}: ${e.note}` }]);
               if (e.type === "message") {
                 const used = e.used ?? liveRef.current.used;
                 const cards = waiting;
@@ -1166,7 +1111,7 @@ export function ThreadPage({
               }
               const next = step(liveRef.current, e);
               // A finished reply leaves the screen in the same frame its message arrives, so nothing shows twice.
-              show(next, e.type === "message" || e.type === "handoff" || e.type === "route");
+              show(next, e.type === "message");
             },
             ctrl.signal,
           );
@@ -1188,17 +1133,17 @@ export function ThreadPage({
       await work;
       if (thread.current && (fresh || unnamed.current === thread.current)) void watchTitle(thread.current);
     },
-    [sb, ws.id, onThread, model, show, watchTitle],
+    [sb, ws.id, onThread, model, show, watchTitle, openScreen],
   );
 
   const stop = useCallback(() => stopper.current?.abort(), []);
-  /** Ask a teammate to answer the last message again: Retry (the same one) or Ask someone else. */
+  /** Answer the last message again. */
   const askAgain = useCallback(
-    async (k: AgentKey) => {
+    async () => {
       if (!lastUserItem) return;
       stopper.current?.abort();
       await running.current;
-      send(lastUser, { agent: k, again: true });
+      send(lastUser, { again: true });
     },
     [lastUserItem, lastUser, send],
   );
@@ -1219,12 +1164,12 @@ export function ThreadPage({
     const next = items.slice(i + 1).find((x): x is Extract<Item, { kind: "user" }> => x.kind === "user");
     return next ? next.text : null;
   });
-  const reply = useCallback((text: string, agent: AgentKey) => void send(text, { agent }), [send]);
+  const reply = useCallback((text: string) => void send(text), [send]);
   const onGoal = useCallback(() => setGoalTick((n) => n + 1), []);
-  const cardsEnv: CardsEnv = { sb, ws, threadId, reply, busy, steps: stepMoves, goalTick, onGoal };
+  const cardsEnv: CardsEnv = { sb, ws, threadId, reply, busy, steps: stepMoves, goalTick, onGoal, openAutomation: openScreen };
 
   return (
-    <div className="thread">
+    <div className={`thread${screen ? " with-screen" : ""}`}>
       <div className="th-h">
         <a
           className="icon-btn"
@@ -1266,7 +1211,7 @@ export function ThreadPage({
         {loading ? <div className="step loading">Opening the chat...</div> : null}
         {!loading && !items.length && !busy && !error ? (
           <Empty art="bubbles" title="Start the conversation">
-            Ask anything, or type @ to bring in a teammate.
+            Ask for anything, or describe a job you want automated.
           </Empty>
         ) : null}
         {items.map((it, i) => (
@@ -1274,10 +1219,10 @@ export function ThreadPage({
         ))}
         {live.answering && (live.text || liveCards.length) ? (
           <div className="msg">
-            <Face agent={live.answering} />
+            <Face />
             <div className="body">
               <div className="who">
-                {AGENTS[live.answering].god} <span>· {AGENTS[live.answering].name}</span>
+                {AGENTS[LEAD].god}
               </div>
               {live.text ? <Markdown text={partialMarkdown(hideNames(live.text))} writing /> : null}
               <AnswerCards cards={liveCards} answer={null} />
@@ -1288,7 +1233,6 @@ export function ThreadPage({
           <div className="step live-line" role="status">
             <span className="spin" />
             <span className="wrap">{live.line}</span>
-            {live.answering && canAgain ? <AskElse current={live.answering} onPick={askAgain} /> : null}
           </div>
         ) : null}
         {error ? <ErrorText>{error}</ErrorText> : null}
@@ -1309,71 +1253,12 @@ export function ThreadPage({
           attach={editor ? { sb, workspaceId: ws.id } : undefined}
           busy={busy}
           disabled={!editor}
-          placeholder={editor ? "Reply, or type @ to pull in a teammate, / for a skill" : "Viewers can read chats but can't send messages."}
+          placeholder={editor ? "Reply to Telos, or type / for a skill" : "Viewers can read chats but can't send messages."}
           skills={skills}
-          agent={lastAgent}
         />
       </div>
+      {screen ? <AutomationPanel key={`${screen.ref}:${screen.id}`} sb={sb} ws={ws} item={screen} version={screen.n} busy={busy} onRun={onRun} onClose={closeScreen} onAsk={editor ? (text) => void send(text) : undefined} /> : null}
     </div>
-  );
-}
-
-/** A small menu of the other teammates who can take work. Picking one asks them the same message. */
-function AskElse({ current, onPick }: { current: AgentKey; onPick: (k: AgentKey) => void }) {
-  const [place, setPlace] = useState<React.CSSProperties | null>(null);
-  const open = place !== null;
-  const box = useRef<HTMLSpanElement>(null);
-  useEffect(() => {
-    if (!open) return;
-    const close = () => setPlace(null);
-    const away = (e: MouseEvent) => !box.current?.contains(e.target as Node) && close();
-    const esc = (e: KeyboardEvent) => e.key === "Escape" && close();
-    document.addEventListener("mousedown", away);
-    document.addEventListener("keydown", esc);
-    // The menu sits on the page, not in the chat, so it closes when the chat scrolls or the window changes size.
-    window.addEventListener("scroll", close, true);
-    window.addEventListener("resize", close);
-    return () => {
-      document.removeEventListener("mousedown", away);
-      document.removeEventListener("keydown", esc);
-      window.removeEventListener("scroll", close, true);
-      window.removeEventListener("resize", close);
-    };
-  }, [open]);
-  function toggle(e: React.MouseEvent<HTMLButtonElement>) {
-    if (open) return setPlace(null);
-    setPlace(menuPlace(e.currentTarget.getBoundingClientRect(), window.innerWidth, window.innerHeight));
-  }
-  return (
-    <span ref={box} className="ask-else">
-      <button type="button" className="act" aria-haspopup="menu" aria-expanded={open} onClick={toggle}>
-        {LIVE_WORDS.askElse}
-        <Icon name="down" small />
-      </button>
-      {place ? (
-        <div className="ask-menu" role="menu" aria-label={LIVE_WORDS.askElse} style={place}>
-          {workingAgents()
-            .filter((k) => k !== current)
-            .map((k) => (
-              <button
-                key={k}
-                type="button"
-                role="menuitem"
-                onClick={() => {
-                  setPlace(null);
-                  onPick(k);
-                }}
-              >
-                <Face agent={k} size={22} />
-                <span>
-                  <b>{AGENTS[k].god}</b>
-                  <small>{AGENTS[k].name}</small>
-                </span>
-              </button>
-            ))}
-        </div>
-      ) : null}
-    </span>
   );
 }
 
@@ -1463,7 +1348,7 @@ function SentFiles({ sb, files }: { sb: SupabaseClient; files: StoredFile[] }) {
   );
 }
 
-function ItemView({ item, sb, ws, last, canAgain, onAgain, answer = null }: { item: Item; sb: SupabaseClient; ws: Workspace; last?: boolean; canAgain?: boolean; onAgain?: (k: AgentKey) => void; answer?: string | null }) {
+function ItemView({ item, sb, ws, last, canAgain, onAgain, answer = null }: { item: Item; sb: SupabaseClient; ws: Workspace; last?: boolean; canAgain?: boolean; onAgain?: () => void; answer?: string | null }) {
   if (item.kind === "approval") return <ApprovalCard sb={sb} ws={ws} id={item.id} title={item.title} />;
   if (item.kind === "user")
     return (
@@ -1485,7 +1370,7 @@ function ItemView({ item, sb, ws, last, canAgain, onAgain, answer = null }: { it
   if (item.kind === "note" && !item.full)
     return (
       <div className="handoff">
-        <Face agent={item.agent} size={18} />
+        <Face size={18} />
         <span>{item.text.split(":")[0]}</span>
       </div>
     );
@@ -1496,14 +1381,13 @@ function ItemView({ item, sb, ws, last, canAgain, onAgain, answer = null }: { it
         <span className="wrap">{item.text}</span>
       </div>
     );
-  const a = AGENTS[item.agent];
   const used = usedNote(item.used ?? []);
   return (
     <div className={`msg${item.error ? " err" : ""}`}>
-      <Face agent={item.agent} />
+      <Face />
       <div className="body">
         <div className="who">
-          {a.god} <span>· {a.name}</span>
+          {AGENTS[LEAD].god}
         </div>
         {item.text ? <Markdown text={item.text} /> : null}
         {item.cards?.length ? <AnswerCards cards={item.cards} answer={answer} /> : null}
@@ -1519,17 +1403,16 @@ function ItemView({ item, sb, ws, last, canAgain, onAgain, answer = null }: { it
             <CopyButton text={item.text} />
             {last && canAgain && onAgain ? (
               <>
-                <button type="button" className="act" aria-label={LIVE_WORDS.retry} title={LIVE_WORDS.retry} onClick={() => onAgain(item.agent)}>
+                <button type="button" className="act" aria-label={LIVE_WORDS.retry} title={LIVE_WORDS.retry} onClick={onAgain}>
                   <Icon name="refresh" small />
                 </button>
-                <AskElse current={item.agent} onPick={onAgain} />
               </>
             ) : null}
           </div>
         ) : null}
         {item.error && last && canAgain && onAgain ? (
           <div className="acts">
-            <button type="button" className="act" onClick={() => onAgain(item.agent)}>
+            <button type="button" className="act" onClick={onAgain}>
               <Icon name="refresh" small />
               {LIVE_WORDS.retry}
             </button>

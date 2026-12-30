@@ -151,7 +151,7 @@ ${e.blocks.map(blockHtml).join("\n")}
 ${btn}${link}${(e.after ?? []).map(blockHtml).join("\n")}${paste}
 <tr><td style="padding:28px 0 0;font-size:0;line-height:0">&nbsp;</td></tr>
 <tr><td style="font-family:${SANS};font-size:12px;line-height:18px;color:${C.faint};padding:20px 0 0;border-top:1px solid ${C.line}">${esc(e.footer.text)}${footLinks}</td></tr>
-<tr><td style="font-family:${SANS};font-size:12px;line-height:18px;color:${C.faint};padding:8px 0 0">Morning Telos, an AI team for small businesses.&nbsp; <a href="https://morningtelos.com/privacy" style="color:${C.faint};text-decoration:underline">Privacy</a></td></tr>
+<tr><td style="font-family:${SANS};font-size:12px;line-height:18px;color:${C.faint};padding:8px 0 0">Morning Telos, an AI assistant for small businesses.&nbsp; <a href="https://morningtelos.com/privacy" style="color:${C.faint};text-decoration:underline">Privacy</a></td></tr>
 </table></td></tr></table></body></html>`;
 
   const lines = [

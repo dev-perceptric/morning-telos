@@ -83,7 +83,7 @@ async function build(ws: StoredWorkspace, due: DueEmail, owner: Owner, d: Lifecy
       return { mail: paymentFailedEmail(o) };
     case "trial_day7": {
       const from = new Date(ends.getTime() - TRIAL_DAYS * 864e5).toISOString();
-      return { mail: trialDay7Email(o, await d.store.stats(ws.id, from, new Date(now).toISOString()), usage?.agents ?? []) };
+      return { mail: trialDay7Email(o, await d.store.stats(ws.id, from, new Date(now).toISOString())) };
     }
     case "trial_day12":
       return { mail: trialDay12Email(o, ends) };

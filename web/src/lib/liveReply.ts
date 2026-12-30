@@ -1,9 +1,9 @@
-// The reply being written, as the chat screen follows the NDJSON stream (src/components/Chat.tsx): who is answering,
-// the text so far, the one quiet line ("Leo is answering", "Theseus is checking katalon.com") and the tools
+// The reply being written, as the chat screen follows the NDJSON stream (src/components/Chat.tsx): the text
+// so far, the one quiet line ("Telos is thinking", "Telos is checking katalon.com") and the tools
 // used. Pure, so the screen and the tests share it.
 
 import type { ChatEvent } from "./agentLoop.ts";
-import { AGENTS, type AgentKey } from "./team.ts";
+import { AGENTS, LEAD, type AgentKey } from "./team.ts";
 
 export type Live = {
   /** Who is answering now, or null before anyone is known. */
@@ -19,9 +19,7 @@ export type Live = {
 export const IDLE: Live = { answering: null, text: "", line: null, used: [] };
 
 export const LIVE_WORDS = {
-  finding: "Finding the right teammate",
-  answering: (k: AgentKey) => `${AGENTS[k].god} is answering`,
-  askElse: "Ask someone else",
+  answering: `${AGENTS[LEAD].god} is thinking`,
   jump: "Jump to latest",
   copy: "Copy",
   copied: "Copied",
@@ -30,28 +28,22 @@ export const LIVE_WORDS = {
   stopped: "Stopped",
 };
 
-/** The state right after Send: the teammate when the screen can tell (quickRoute), else "Finding the right teammate". */
-export function started(agent: AgentKey | null): Live {
-  return { ...IDLE, answering: agent, line: agent ? LIVE_WORDS.answering(agent) : LIVE_WORDS.finding };
-}
+/** The state right after Send. */
+export const started = (): Live => ({ ...IDLE, answering: LEAD, line: LIVE_WORDS.answering });
 
 /** The next state after one event. A `message` event ends the reply: the screen keeps it as an answer. */
 export function step(s: Live, e: ChatEvent): Live {
   switch (e.type) {
-    case "route":
-      return { ...s, answering: e.agent, line: s.text ? null : LIVE_WORDS.answering(e.agent) };
     case "status":
-      // Between steps the last tool line stays, so the line doesn't flick back to "is answering".
+      // Between steps the last tool line stays, so the line doesn't flick back to "is thinking".
       if (s.answering === e.agent && (s.text || s.line)) return s;
-      return { ...s, answering: e.agent, text: "", line: LIVE_WORDS.answering(e.agent) };
+      return { ...s, answering: e.agent, text: "", line: LIVE_WORDS.answering };
     case "delta": {
       const fresh = e.start || s.answering !== e.agent;
       return { ...s, answering: e.agent, text: fresh ? e.text : s.text + e.text, line: null };
     }
     case "tool":
       return { ...s, answering: e.agent, line: e.line ?? e.text, used: e.used && !s.used.includes(e.used) ? [...s.used, e.used] : s.used };
-    case "handoff":
-      return { ...IDLE, answering: e.to, line: LIVE_WORDS.answering(e.to) };
     case "message":
       return IDLE;
     default:

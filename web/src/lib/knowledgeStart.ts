@@ -10,7 +10,7 @@ export type Answers = Record<AnswerKey, string>;
 export const QUESTIONS: { key: AnswerKey; label: string; example: string; heading: string; site: AboutKey[] }[] = [
   { key: "offer", label: "What do you sell, and what does it cost?", example: "Custom cakes from $80. Delivery is $15 in town.", heading: "What we sell and what it costs", site: ["prices", "sell"] },
   { key: "place", label: "Where and when do you work?", example: "Austin and nearby towns. Tuesday to Saturday, 8 to 5.", heading: "Where and when we work", site: ["contact", "area"] },
-  { key: "rules", label: "What should your team always or never say?", example: "Always ask about allergies. Never promise same-day orders.", heading: "What to always or never say", site: [] },
+  { key: "rules", label: "What should Telos always or never say?", example: "Always ask about allergies. Never promise same-day orders.", heading: "What to always or never say", site: [] },
 ];
 export const NO_ANSWERS: Answers = { offer: "", place: "", rules: "" };
 /** Most letters in one answer. */
@@ -26,7 +26,7 @@ export const mayOffer = (o: { role: Role; createdAt: string | undefined; seen: b
 export const canTeach = (role: Role) => can(role, "editKnowledge");
 
 /** The doc made from the answers, or null when every answer is empty. */
-export function basicsDoc(business: string, answers: Answers): { title: string; body: string; agent: string | null } | null {
+export function basicsDoc(business: string, answers: Answers): { title: string; body: string } | null {
   const parts = QUESTIONS.flatMap((q) => {
     const text = answers[q.key].trim().slice(0, MAX_ANSWER);
     return text ? [`${q.heading}:\n${text}`] : [];

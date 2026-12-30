@@ -12,9 +12,9 @@ export type Plan = {
   name: string;
   price: number; // US dollars a month. 0 for the trial.
   aiAllowance: number; // US dollars of Claude a month, the most one workspace can spend on AI
-  // AI questions Theseus tracks in Arrowsterr. Each one is asked of every AI tool daily, about $0.27 a month (Arrowsterr's cost_ledger).
+  // AI questions Telos tracks in Arrowsterr. Each one is asked of every AI tool daily, about $0.27 a month (Arrowsterr's cost_ledger).
   aiQuestions: number;
-  /** Most new-lead searches Midas may run a day on MoltSets (042_lead_search.sql). Each one returns up to 25 people. */
+  /** Most new-lead searches Telos may run a day on MoltSets (042_lead_search.sql). Each one returns up to 25 people. */
   leadSearches: number;
   /** Most meetings the team writes AI notes for in a month (048_meeting_notes.sql). Each one is one Claude call. */
   meetingNotes: number;
@@ -168,5 +168,5 @@ export const meetingNoteLimit = (plan: EffectivePlan) => (plan === "expired" ? 0
 /** Most text segments a day on this plan. None once the plan has ended. */
 export const textSegmentLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].textSegments);
 
-/** How many AI questions Theseus may track for a workspace on this plan. None once the plan has ended. */
+/** How many AI questions Telos may track for a workspace on this plan. None once the plan has ended. */
 export const questionLimit = (plan: EffectivePlan) => (plan === "expired" ? 0 : PLANS[plan].aiQuestions);

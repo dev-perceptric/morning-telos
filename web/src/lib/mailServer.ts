@@ -1,6 +1,7 @@
 // A person's own inbox on the server: src/lib/mailSync.ts over Supabase (service role), Composio and Claude, the
-// worker's mailbox_sync and mailbox_drop jobs, and the Inbox page's "Write a draft". Every query names the mailbox,
-// and the mailbox names its workspace and person.
+// worker's mailbox_sync and mailbox_drop jobs, and the Inbox page's check, open thread and "Write a draft". Nothing
+// here can send: that's src/app/api/mailbox/send alone. Every query names the mailbox, and the mailbox names its
+// workspace and person.
 import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -10,8 +11,8 @@ import { composioOn, mailboxUser } from "./composio/composio.ts";
 import { dropAccount } from "./composio/connect.ts";
 import type { Handler } from "./jobs.ts";
 import { knowledgeForPrompt } from "./knowledgeServer.ts";
-import { MAIL_MESSAGES, type MailApp } from "./mail.ts";
-import { MAIL_ACTIONS, MailPause, nextSyncAt, syncMailbox, writeDraft, type Box, type Known, type MailDeps } from "./mailSync.ts";
+import { canCheck, MAIL_MESSAGES, openThread, type MailApp } from "./mail.ts";
+import { MAIL_ACTIONS, MailPause, nextSyncAt, readThread, syncMailbox, writeDraft, type Box, type Known, type MailDeps } from "./mailSync.ts";
 import { notesUsage } from "./meetingNotes.ts";
 import { aiBlock, spendWindowStart, type MeterWorkspace } from "./meter.ts";
 import type { AskClaude } from "./siteScan.ts";
@@ -25,8 +26,8 @@ const must = <T>(r: { data: T; error: { message: string } | null }, what: string
   return r.data;
 };
 
-const BOX_COLUMNS = "id, workspace_id, user_id, toolkit, composio_account, address, status, organize, drafts, voice, voice_at, labels, synced_to, failures";
-export type BoxRow = Box & { composio_account: string; status: "active" | "reconnect"; failures: number };
+const BOX_COLUMNS = "id, workspace_id, user_id, toolkit, composio_account, address, status, organize, drafts, voice, voice_at, labels, synced_to, failures, synced_at, next_sync_at, updated_at, last_error";
+export type BoxRow = Box & { composio_account: string; status: "active" | "reconnect"; failures: number; synced_at: string | null; next_sync_at: string; updated_at: string; last_error: string | null };
 
 const CLAUDE_TIMEOUT_MS = 90_000;
 /** About 2,000 tokens of the business's notes with each draft, so one draft stays near a cent. */
@@ -91,8 +92,7 @@ export function mailDeps(db: SupabaseClient, box: BoxRow, o: MailServerOpts): Ma
       const [w, u, knowledge] = await Promise.all([
         db.from("workspaces").select("name").eq("id", box.workspace_id).maybeSingle(),
         db.auth.admin.getUserById(box.user_id),
-        // Irene answers the business's email, so a draft reads the same notes she does.
-        knowledgeForPrompt(box.workspace_id, "support", KNOWLEDGE_CHARS, db),
+        knowledgeForPrompt(box.workspace_id, KNOWLEDGE_CHARS, db),
       ]);
       return { writer: String(u.data?.user?.user_metadata?.name ?? "").trim(), business: String((w.data as { name?: string } | null)?.name ?? ""), knowledge };
     },
@@ -107,29 +107,34 @@ const boxById = async (db: SupabaseClient, id: string) => must(await db.from("ma
 export const boxOf = async (db: SupabaseClient, ws: string, userId: string) =>
   must(await db.from("mailboxes").select(BOX_COLUMNS).eq("workspace_id", ws).eq("user_id", userId).maybeSingle(), "Mailbox wasn't read") as BoxRow | null;
 
+/** Reads one mailbox and saves how it went. Never throws for a problem with the inbox itself. */
+async function readBox(db: SupabaseClient, box: BoxRow, o: MailServerOpts): Promise<void> {
+  const save = async (patch: Record<string, unknown>) => {
+    must(await db.from("mailboxes").update({ ...patch, updated_at: new Date().toISOString() }).eq("id", box.id), "Mailbox wasn't saved");
+  };
+  try {
+    const out = await syncMailbox(box, mailDeps(db, box, o));
+    await save({ synced_to: out.syncedTo, synced_at: new Date().toISOString(), failures: 0, last_error: null });
+    // Sorted email is kept 90 days. The email itself stays in the person's inbox.
+    must(await db.from("mail_threads").delete().eq("mailbox_id", box.id).lt("last_at", new Date(Date.now() - KEEP_MS).toISOString()), "Old email wasn't cleared");
+  } catch (e) {
+    if (e instanceof MailPause) await save({ last_error: e.message.slice(0, MAX_ERROR), next_sync_at: new Date(Date.now() + PAUSE_MS).toISOString() });
+    else if (needsReconnect(e)) await save({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect });
+    else {
+      const failures = box.failures + 1;
+      await save({ failures, last_error: MAIL_MESSAGES.busy, next_sync_at: nextSyncAt(failures, Date.now()) });
+      o.log(`Mailbox ${box.id} wasn't read: ${e instanceof Error ? e.message : String(e)}`);
+    }
+  }
+}
+
 export function mailJobHandlers(db: SupabaseClient, o: MailServerOpts): Record<string, Handler> {
   return {
     mailbox_sync: async (job) => {
       const box = await boxById(db, String(job.payload.mailbox));
       // Disconnected, or signed out, since the job was queued.
       if (!box || box.status !== "active" || box.workspace_id !== job.workspace_id || !composioOn(o.env)) return { status: "done" };
-      const save = async (patch: Record<string, unknown>) => {
-        must(await db.from("mailboxes").update({ ...patch, updated_at: new Date().toISOString() }).eq("id", box.id), "Mailbox wasn't saved");
-      };
-      try {
-        const out = await syncMailbox(box, mailDeps(db, box, o));
-        await save({ synced_to: out.syncedTo, synced_at: new Date().toISOString(), failures: 0, last_error: null });
-        // Sorted email is kept 90 days. The email itself stays in the person's inbox.
-        must(await db.from("mail_threads").delete().eq("mailbox_id", box.id).lt("last_at", new Date(Date.now() - KEEP_MS).toISOString()), "Old email wasn't cleared");
-      } catch (e) {
-        if (e instanceof MailPause) await save({ last_error: e.message.slice(0, MAX_ERROR), next_sync_at: new Date(Date.now() + PAUSE_MS).toISOString() });
-        else if (needsReconnect(e)) await save({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect });
-        else {
-          const failures = box.failures + 1;
-          await save({ failures, last_error: MAIL_MESSAGES.busy, next_sync_at: nextSyncAt(failures, Date.now()) });
-          o.log(`Mailbox ${box.id} wasn't read: ${e instanceof Error ? e.message : String(e)}`);
-        }
-      }
+      await readBox(db, box, o);
       return { status: "done" };
     },
     // A mailbox that's gone here is signed out at Composio too (the mailboxes_drop trigger queues it).
@@ -157,23 +162,64 @@ export async function saveMailbox(db: SupabaseClient, o: { ws: string; userId: s
   return { old: null };
 }
 
-/** The Inbox page's "Write a draft", for one of the person's own threads. */
-export async function draftNow(db: SupabaseClient, q: { ws: string; userId: string; threadId: string }, o: MailServerOpts): Promise<{ status: number; body: Record<string, unknown> }> {
+type Answer = { status: number; body: Record<string, unknown> };
+type Ask = { ws: string; userId: string; threadId: string };
+
+/** The Inbox page's check for new email. `checked` is false when the inbox was read moments ago or is being read now. */
+export async function checkNow(db: SupabaseClient, q: { ws: string; userId: string }, o: MailServerOpts): Promise<Answer> {
+  const box = await boxOf(db, q.ws, q.userId);
+  if (!box) return { status: 404, body: { error: MAIL_MESSAGES.gone } };
+  if (box.status !== "active") return { status: 400, body: { error: MAIL_MESSAGES.reconnect } };
+  const now = Date.now();
+  if (!canCheck(box, now)) return { status: 200, body: { ok: true, checked: false } };
+  // Only one of two checks at once (or a check and the worker) still finds the old next_sync_at.
+  const next = { next_sync_at: new Date(now + 300_000).toISOString(), last_error: null };
+  const mine = must(await db.from("mailboxes").update(next).eq("id", box.id).eq("next_sync_at", box.next_sync_at).select("id"), "Mailbox wasn't saved") as { id: string }[] | null;
+  if (!mine?.length) return { status: 200, body: { ok: true, checked: false } };
+  await readBox(db, { ...box, ...next }, o);
+  return { status: 200, body: { ok: true, checked: true } };
+}
+
+/** One of the person's own threads and the mailbox it's in, or the answer that says why not. */
+export async function ownThread(db: SupabaseClient, q: Ask): Promise<{ box: BoxRow; thread: string } | { no: Answer }> {
   const box = await boxOf(db, q.ws, q.userId);
   const row = box ? (must(await db.from("mail_threads").select("external_id").eq("id", q.threadId).eq("mailbox_id", box.id).maybeSingle(), "Email wasn't read") as { external_id: string } | null) : null;
-  if (!box || !row) return { status: 404, body: { error: MAIL_MESSAGES.gone } };
-  if (box.status !== "active") return { status: 400, body: { error: MAIL_MESSAGES.reconnect } };
+  if (!box || !row) return { no: { status: 404, body: { error: MAIL_MESSAGES.gone } } };
+  if (box.status !== "active") return { no: { status: 400, body: { error: MAIL_MESSAGES.reconnect } } };
+  return { box, thread: row.external_id };
+}
+
+/** Marks a mailbox signed out, and the answer that says so. */
+export async function signedOut(db: SupabaseClient, box: BoxRow): Promise<Answer> {
+  must(await db.from("mailboxes").update({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect }).eq("id", box.id), "Mailbox wasn't saved");
+  return { status: 400, body: { error: MAIL_MESSAGES.reconnect } };
+}
+
+/** The whole conversation for the Inbox page, read from the person's inbox now. Its text is never saved. */
+export async function threadNow(db: SupabaseClient, q: Ask, o: MailServerOpts): Promise<Answer> {
+  const own = await ownThread(db, q);
+  if ("no" in own) return own.no;
   try {
-    const out = await writeDraft(box, row.external_id, mailDeps(db, box, o));
+    const open = openThread(await readThread(own.box, own.thread, mailDeps(db, own.box, o).run));
+    return open.messages.length ? { status: 200, body: { thread: open } } : { status: 404, body: { error: MAIL_MESSAGES.gone } };
+  } catch (e) {
+    if (needsReconnect(e)) return signedOut(db, own.box);
+    throw e;
+  }
+}
+
+/** The Inbox page's "Write a draft", for one of the person's own threads. */
+export async function draftNow(db: SupabaseClient, q: Ask, o: MailServerOpts): Promise<Answer> {
+  const own = await ownThread(db, q);
+  if ("no" in own) return own.no;
+  try {
+    const out = await writeDraft(own.box, own.thread, mailDeps(db, own.box, o));
     if (out.state === "failed") return { status: 502, body: { error: MAIL_MESSAGES.failed } };
     if (out.state === "none") return { status: 400, body: { error: MAIL_MESSAGES.noReply } };
     return { status: 200, body: { ok: true, state: out.state, draft: out.draft } };
   } catch (e) {
     if (e instanceof MailPause) return { status: 402, body: { error: e.message } };
-    if (needsReconnect(e)) {
-      must(await db.from("mailboxes").update({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect }).eq("id", box.id), "Mailbox wasn't saved");
-      return { status: 400, body: { error: MAIL_MESSAGES.reconnect } };
-    }
+    if (needsReconnect(e)) return signedOut(db, own.box);
     throw e;
   }
 }

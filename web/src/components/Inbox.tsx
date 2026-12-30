@@ -1,6 +1,6 @@
 "use client";
 
-// Irene's Inbox tab: the replies she wrote to customers, waiting or sent, and one drawer to edit, send, turn down or
+// Telos's Inbox tab: the replies she wrote to customers, waiting or sent, and one drawer to edit, send, turn down or
 // save one to Knowledge. The rules are in src/lib/inboxWork.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
@@ -34,13 +34,12 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
     sb.from("approvals")
       .select("id, product, tool, title, input, status, result, created_at, finished_at")
       .eq("workspace_id", ws.id)
-      .eq("agent", "support")
       .in("product", [...SUPPORT_APPS])
       .order("id", { ascending: false })
       .limit(100)
       .then(({ data, error: e }) => {
         if (!live) return;
-        if (e) return setError("We couldn't load Irene's replies. Try again.");
+        if (e) return setError("We couldn't load Telos's replies. Try again.");
         setError("");
         setRows((data ?? []) as Row[]);
       });
@@ -74,7 +73,7 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
     <>
       {summary ? (
         <p className="po-sum">
-          <Face agent="support" size={26} />
+          <Face size={26} />
           <span>{summary}</span>
         </p>
       ) : null}
@@ -127,7 +126,7 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
         ))}
         {rows && !list.length ? (
           view === "wait" ? (
-            <Empty art="mailbox" title="All caught up">Irene writes replies from your Knowledge and waits for your OK before anything goes to a customer.</Empty>
+            <Empty art="mailbox" title="All caught up">Telos writes replies from your Knowledge and waits for your OK before anything goes to a customer.</Empty>
           ) : (
             <Empty art="plane" title="Nothing sent yet">Replies you approve show up here.</Empty>
           )
@@ -146,7 +145,7 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
             onAsk={() => onAsk(`About the reply "${open.subject}": `)}
             onSend={(input) => run(() => decide(open.approvalId, "approve", input), "Sent.")}
             onDeny={() => run(() => decide(open.approvalId, "deny"), "Turned down. Nothing was sent.")}
-            onFaq={() => run(() => callApi(sb, "/api/knowledge", { workspaceId: ws.id, agent: "support", ...faqOf(open) }), "Saved to Knowledge. Irene uses it from now on.")}
+            onFaq={() => run(() => callApi(sb, "/api/knowledge", { workspaceId: ws.id, ...faqOf(open) }), "Saved to Knowledge. Telos uses it from now on.")}
           />
         ) : null}
       </Drawer>
@@ -199,7 +198,7 @@ function ReplyDrawer({
           <label htmlFor="r-subj">Subject</label>
           <input id="r-subj" type="text" value={subject} onChange={(e) => setSubject(e.target.value)} />
           <label htmlFor="r-body" className="mt-3">
-            Irene&apos;s reply
+            Telos&apos;s reply
           </label>
           <textarea id="r-body" value={body} style={{ minHeight: 180 }} onChange={(e) => setBody(e.target.value)} />
         </div>
@@ -227,7 +226,7 @@ function ReplyDrawer({
         ) : null}
         <button type="button" className="btn" onClick={onAsk}>
           <Icon name="message" small />
-          Ask Irene
+          Ask Telos
         </button>
       </div>
     </>

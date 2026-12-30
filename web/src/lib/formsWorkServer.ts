@@ -1,4 +1,4 @@
-// The connections and Composio calls behind Cleo's Calendar tab (src/lib/formsWork.ts). Server only.
+// The connections and Composio calls behind Telos's Calendar tab (src/lib/formsWork.ts). Server only.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import * as Sentry from "@sentry/nextjs";
 import { AppSetupError, needsReconnect, runTool } from "./composio/actions.ts";
@@ -36,7 +36,7 @@ export function formsData(db: SupabaseClient, ws: string) {
       }
     },
     approvals: async () =>
-      must(await db.from("approvals").select("id, product, tool, input, status").eq("workspace_id", ws).eq("agent", "forms").eq("status", "pending").order("id").limit(100)) as {
+      must(await db.from("approvals").select("id, product, tool, input, status").eq("workspace_id", ws).eq("tool", "GOOGLECALENDAR_CREATE_EVENT").eq("status", "pending").order("id").limit(100)) as {
         id: number;
         product: string;
         tool: string;

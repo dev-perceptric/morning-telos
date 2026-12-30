@@ -1,6 +1,6 @@
 "use client";
 
-// Settings > Text your team > Telegram: tap Connect Telegram, then Start in our bot, then message the team there and
+// Settings > Text Telos > Telegram: tap Connect Telegram, then Start in our bot, then message the team there and
 // pick which alerts come by Telegram (src/lib/telegram.ts, POST /api/telegram/link, supabase/051_telegram.sql). Each
 // member manages only their own chat. Before the server has TELEGRAM_* it says Telegram is not set up yet.
 

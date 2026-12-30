@@ -28,17 +28,17 @@ STYLE = """<style>
 </style>"""
 
 TERMS = """
-<p class="note">Plain-English summary: you own your business data, your AI team only acts inside your workspace, changes wait for your approval unless you turn on Autopilot, and you can cancel or delete your workspace anytime.</p>
+<p class="note">Plain-English summary: you own your business data, Telos only acts inside your workspace, changes wait for your approval unless you turn on Autopilot, and you can cancel or delete your workspace anytime.</p>
 <h2>1. Who we are</h2>
 <p>Morning Telos ("we", "us") runs the Morning Telos app at chat.morningtelos.com and the website at morningtelos.com. You can reach us at <a href="mailto:meet@morningtelos.com">meet@morningtelos.com</a>.</p>
 <h2>2. Your account</h2>
-<ul><li>You must give a real email address and keep your password safe.</li><li>You must be at least 18 and able to make agreements for your business.</li><li>The person who creates a workspace is its owner. The owner can add and remove teammates, change the plan and delete the workspace.</li><li>You are responsible for what happens in your workspace, including what your teammates do.</li></ul>
+<ul><li>You must give a real email address and keep your password safe.</li><li>You must be at least 18 and able to make agreements for your business.</li><li>The person who creates a workspace is its owner. The owner can add and remove people, change the plan and delete the workspace.</li><li>You are responsible for what happens in your workspace, including what the people you invite do.</li></ul>
 <h2>3. Free trial and paid plans</h2>
-<ul><li>New workspaces get a 14-day free trial. No card is needed.</li><li>Paid plans renew every month until you cancel. Payments are handled by Stripe.</li><li>Each plan includes an AI allowance for each billing period. When it runs out, your team pauses until the next period or until you upgrade.</li><li>You can cancel anytime in Billing. Your plan stays active until the end of the period you paid for. We don't give refunds for partial months unless the law requires it.</li><li>We may change prices with at least 30 days' notice by email.</li></ul>
-<h2>4. How the AI team works</h2>
-<ul><li>Your AI employees use AI models to read, write and take actions in the services we run for your business, such as SEO and social media.</li><li>By default, anything that changes something (publishing, scheduling, sending, deleting) waits for your approval. If you turn on Autopilot for a teammate, it can make changes without asking.</li><li>AI can make mistakes. Check important work before you approve it. You are responsible for content you approve or publish.</li><li>Don't use the app to break the law, send spam, mislead people, infringe others' rights or harm anyone.</li></ul>
+<ul><li>New workspaces get a 14-day free trial. No card is needed.</li><li>Paid plans renew every month until you cancel. Payments are handled by Stripe.</li><li>Each plan includes an AI allowance for each billing period. When it runs out, Telos pauses until the next period or until you upgrade.</li><li>You can cancel anytime in Billing. Your plan stays active until the end of the period you paid for. We don't give refunds for partial months unless the law requires it.</li><li>We may change prices with at least 30 days' notice by email.</li></ul>
+<h2>4. How Telos works</h2>
+<ul><li>Telos, your AI assistant, uses AI models to read, write and take actions in the services we run for your business, such as SEO and social media.</li><li>By default, anything that changes something (publishing, scheduling, sending, deleting) waits for your approval. If you turn on Autopilot, it can make changes without asking.</li><li>AI can make mistakes. Check important work before you approve it. You are responsible for content you approve or publish.</li><li>Don't use the app to break the law, send spam, mislead people, infringe others' rights or harm anyone.</li></ul>
 <h2>5. Your content</h2>
-<p>You own the information you add and the content your team creates for you. You give us permission to store and process it only to run the service for you. We don't sell your data, and we don't use it to train AI models.</p>
+<p>You own the information you add and the content Telos creates for you. You give us permission to store and process it only to run the service for you. We don't sell your data, and we don't use it to train AI models.</p>
 <h2>6. Availability</h2>
 <p>We work to keep the app running and back up data every night, but we can't promise it will never go down. We may update the app over time.</p>
 <h2>7. Ending your account</h2>
@@ -50,16 +50,16 @@ TERMS = """
 """
 
 PRIVACY = """
-<p class="note">Plain-English summary: we collect only what we need to run your AI team, we never sell your data, we don't train AI on it, and you can delete it anytime.</p>
+<p class="note">Plain-English summary: we collect only what we need to run your AI assistant, we never sell your data, we don't train AI on it, and you can delete it anytime.</p>
 <h2>What we collect</h2>
 <ul><li><b>Account details:</b> your name, email, business name, website and time zone.</li><li><b>What you put in the app:</b> chats, knowledge docs, routines and approvals.</li><li><b>Usage:</b> how much AI your workspace uses, so we can show your allowance and bill correctly.</li><li><b>Billing:</b> handled by Stripe. We see your plan and payment status, not your full card number.</li><li><b>Security logs:</b> sign-in attempts and errors, to keep the app safe.</li></ul>
 <h2>How we use it</h2>
-<ul><li>To run your AI team and the services we operate for your business.</li><li>To send account emails, like email verification, password resets and billing notices.</li><li>To keep the app secure and fix problems.</li></ul>
+<ul><li>To run your AI assistant and the services we operate for your business.</li><li>To send account emails, like email verification, password resets and billing notices.</li><li>To keep the app secure and fix problems.</li></ul>
 <p>We don't sell your data, we don't use it for ads, and we don't use it to train AI models.</p>
 <h2>Who helps us run the service</h2>
-<ul><li><b>Anthropic</b> (Claude): the AI models your team uses.</li><li><b>Stripe:</b> payments.</li><li><b>OVHcloud:</b> our servers.</li><li><b>Amazon Web Services and Resend:</b> account and team emails.</li><li><b>Cloudflare:</b> encrypted backups.</li><li><b>Arrowsterr and Capybaroar:</b> SEO, AI visibility and social media tools we run for your business.</li><li><b>Google Fonts:</b> fonts on our pages.</li></ul>
+<ul><li><b>Anthropic</b> (Claude): the AI models Telos uses.</li><li><b>Stripe:</b> payments.</li><li><b>OVHcloud:</b> our servers.</li><li><b>Amazon Web Services and Resend:</b> account and team emails.</li><li><b>Cloudflare:</b> encrypted backups.</li><li><b>Arrowsterr and Capybaroar:</b> SEO, AI visibility and social media tools we run for your business.</li><li><b>Google Fonts:</b> fonts on our pages.</li></ul>
 <h2>How we protect it</h2>
-<ul><li>Passwords are hashed. Service keys are encrypted.</li><li>Each business's data is kept separate, and your AI team can only reach your own brand in the services we run.</li><li>Backups are encrypted and kept for 30 days.</li></ul>
+<ul><li>Passwords are hashed. Service keys are encrypted.</li><li>Each business's data is kept separate, and Telos can only reach your own brand in the services we run.</li><li>Backups are encrypted and kept for 30 days.</li></ul>
 <h2>How long we keep it</h2>
 <p>As long as your workspace exists. If your trial or plan ends and you don't pick a new one, we delete your SEO work and your social media posts and channels 30 days later, and we keep your chats, knowledge and settings. When you delete it, we delete your data from live systems right away and from backups within 30 days. Billing records may be kept longer where the law requires.</p>
 <h2>Your choices</h2>
@@ -67,7 +67,7 @@ PRIVACY = """
 <h2>Cookies</h2>
 <p>The app uses one cookie to keep you logged in. Our website doesn't use tracking cookies.</p>
 <h2 id="chrome-extension">The Chrome extension</h2>
-<ul><li><b>Only on your click:</b> it reads a web page only when you click a button or a right-click item in it, never in the background.</li><li><b>What it sends:</b> what you chose to share (the page's address, title and words, text you selected, a screenshot if you asked for one, or the open email in Gmail) goes to your own workspace, where your AI team uses it to answer you.</li><li><b>What we keep:</b> page text is saved with your chat, like any message, and is deleted with it. Screenshots are used for that one answer and are not stored.</li><li><b>What it never reads:</b> pages with a password box, bank and payment pages, password managers and Chrome's own pages.</li><li><b>What it never does:</b> it never clicks, submits or sends anything on a page. You send every email yourself.</li><li><b>Sign-in:</b> you sign in on chat.morningtelos.com. The extension keeps its sign-in in its own storage, and Sign out removes it.</li></ul>
+<ul><li><b>Only on your click:</b> it reads a web page only when you click a button or a right-click item in it, never in the background.</li><li><b>What it sends:</b> what you chose to share (the page's address, title and words, text you selected, a screenshot if you asked for one, or the open email in Gmail) goes to your own workspace, where Telos uses it to answer you.</li><li><b>What we keep:</b> page text is saved with your chat, like any message, and is deleted with it. Screenshots are used for that one answer and are not stored.</li><li><b>What it never reads:</b> pages with a password box, bank and payment pages, password managers and Chrome's own pages.</li><li><b>What it never does:</b> it never clicks, submits or sends anything on a page. You send every email yourself.</li><li><b>Sign-in:</b> you sign in on chat.morningtelos.com. The extension keeps its sign-in in its own storage, and Sign out removes it.</li></ul>
 """
 
 
@@ -82,5 +82,5 @@ def page(slug, title, desc, h1, body):
     print("built", out.relative_to(ROOT))
 
 
-page("terms", "Terms of Service | Morning Telos", "The terms for using Morning Telos, the AI team for small businesses.", "Terms of Service", TERMS)
+page("terms", "Terms of Service | Morning Telos", "The terms for using Morning Telos, the AI assistant for small businesses.", "Terms of Service", TERMS)
 page("privacy", "Privacy Policy | Morning Telos", "What Morning Telos collects, how we use it, and how you control it.", "Privacy Policy", PRIVACY)

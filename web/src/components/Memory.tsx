@@ -1,7 +1,7 @@
 "use client";
 
-// Memory: facts the team learned about the business in chats and keeps (supabase/014_routines_skills_memory.sql).
-// Teammates save them with the remember tool. Everyone in the workspace sees each fact, the chat it came from and
+// Memory: facts Telos learned about the business in chats and keeps (supabase/014_routines_skills_memory.sql).
+// Telos saves them with the remember tool. Everyone in the workspace sees each fact, the chat it came from and
 // when, and can delete one that's wrong. The list runs as the signed-in person, so row level security decides.
 // The current app has no Memory page, so this one is built from its list rows (.card.list, .row).
 
@@ -9,7 +9,6 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useState } from "react";
 import { ago } from "@/lib/home";
 import { MAX_MEMORIES, type Memory } from "@/lib/memory";
-import { AGENTS, isAgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
@@ -48,7 +47,7 @@ export function MemoryPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
 
   return (
     <>
-      <PageHead title="Memory" sub={`Facts your team learned about ${ws.name} in chats. Every teammate reads them. Delete any that are wrong or out of date.`}>
+      <PageHead title="Memory" sub={`Facts Telos learned about ${ws.name} in chats. It uses them in every chat. Delete any that are wrong or out of date.`}>
         {rows?.length ? (
           <span className="meta-pill">
             {rows.length} of {MAX_MEMORIES} facts
@@ -59,14 +58,13 @@ export function MemoryPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
       <div className="card list">
         {rows === null ? null : rows.length ? (
           rows.map((m) => {
-            const k = isAgentKey(m.agent) ? m.agent : "chief";
             return (
               <div key={m.id} className="row items-start">
-                <Face agent={k} />
+                <Face />
                 <span className="main">
                   <span className="fact">{m.fact}</span>
                   <small className="wrap">
-                    {isAgentKey(m.agent) ? `For ${AGENTS[m.agent].god} · ` : "For everyone · "}saved {ago(m.created_at)}
+                    Saved {ago(m.created_at)}
                     {m.thread_id ? (
                       <>
                         {" · "}
@@ -97,7 +95,7 @@ export function MemoryPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
             );
           })
         ) : (
-          <Empty art="keepsake" title="Nothing saved yet">When you tell your team something they should keep, like your hours or how you like posts to sound, they save it here.</Empty>
+          <Empty art="keepsake" title="Nothing saved yet">When you tell Telos something to remember, like your hours or how you like posts to sound, it saves it here.</Empty>
         )}
       </div>
     </>

@@ -1,5 +1,5 @@
-// Midas's lead search (src/lib/prospectTools.ts) with a fake MoltSets: only Midas gets it, filters are cleaned, the
-// plan's daily cap holds, errors are plain, and the list tells Midas to save and ask before writing.
+// The lead search (src/lib/prospectTools.ts) with a fake MoltSets: Telos gets it, filters are cleaned, the
+// plan's daily cap holds, errors are plain, and the list tells Telos to save and ask before writing.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import type { ToolContext } from "../src/lib/agentLoop.ts";
@@ -14,7 +14,7 @@ const FAIR_USE = 429;
 const MANY = 30;
 const MOST = 25;
 
-const ctx = (agent: ToolContext["agent"] = "sales") => ({ workspace: { id: WS }, agent }) as unknown as ToolContext;
+const ctx = (agent: ToolContext["agent"] = "chief") => ({ workspace: { id: WS }, agent }) as unknown as ToolContext;
 
 const PERSON: PersonHit = {
   key: "p1",
@@ -51,13 +51,11 @@ function setup(o: { cap?: number; fail?: unknown; people?: PersonHit[] } = {}) {
   return { asked, used, deps, people: people!, companies: companies! };
 }
 
-test("only Midas gets lead search, and without a key he's told it isn't on yet", async () => {
+test("Telos gets lead search, and without a key it's told it isn't on yet", async () => {
   const { deps } = setup();
   const names = async (d: ProspectDeps, agent: ToolContext["agent"]) => (await prospectToolSource(d)(ctx(agent))).tools.map((t) => t.definition.name);
-  assert.deepEqual(await names(deps, "sales"), ["find_people", "find_companies"]);
-  assert.deepEqual(await names(deps, "support"), []);
-  assert.deepEqual(await prospectToolSource({ ...deps, client: null })(ctx("sales")), { tools: [], missing: [NOT_SET_UP] });
-  assert.deepEqual(await prospectToolSource({ ...deps, client: null })(ctx("seo")), { tools: [], missing: [] });
+  assert.deepEqual(await names(deps, "chief"), ["find_people", "find_companies"]);
+  assert.deepEqual(await prospectToolSource({ ...deps, client: null })(ctx("chief")), { tools: [], missing: [NOT_SET_UP] });
 });
 
 test("filters are cleaned: only known keys, trimmed, deduped, empty lists left out", () => {
@@ -66,7 +64,7 @@ test("filters are cleaned: only known keys, trimmed, deduped, empty lists left o
   assert.ok(cleanFilters({ title: many }, ["title"]).title!.length < MANY);
 });
 
-test("find_people lists the people, says how many matched, and tells Midas to save and ask first", async () => {
+test("find_people lists the people, says how many matched, and tells Telos to save and ask first", async () => {
   const { people, asked } = setup();
   const r = await people.run({ list_name: "Office managers in Austin", title: ["Office Manager"], city: ["Austin"] }, ctx());
   assert.equal(r.isError, undefined);

@@ -9,7 +9,6 @@ import { ago } from "@/lib/home";
 import type { Lead } from "@/lib/leads";
 import type { Meeting } from "@/lib/meetingNotes";
 import { cleanSpace, ITEM_COLUMNS, newTodos, sortTodos, SPACE_COLUMNS, spaceTimeline, type Space, type SpaceItem } from "@/lib/spaces";
-import type { AgentKey } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
@@ -24,7 +23,7 @@ const ITEM_LIMIT = 500;
 const SAVE_FAILED = "That didn't save. Try again.";
 const reach = (s: Space) => [s.domain, ...s.emails].filter(Boolean).join(", ");
 
-type Ask = (k: AgentKey, text?: string) => void;
+type Ask = (text?: string) => void;
 
 export function SpacesPage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; id: string | null; onAsk: Ask }) {
   return id ? <SpacePage key={id} sb={sb} ws={ws} id={id} onAsk={onAsk} /> : <SpaceList sb={sb} ws={ws} />;
@@ -119,7 +118,7 @@ function SpaceForm({ space, onSave, onDelete }: { space?: Space; onSave: (v: Spa
         <label htmlFor="sp-name">Client name</label>
         <input id="sp-name" type="text" value={f.name} maxLength={120} onChange={set("name")} />
         <label htmlFor="sp-about" className="mt-3">
-          What should the team know?
+          What should Telos know?
         </label>
         <textarea id="sp-about" value={f.about} style={{ minHeight: 110 }} onChange={set("about")} />
         <label htmlFor="sp-site" className="mt-3">
@@ -237,9 +236,9 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
     <>
       {back}
       <PageHead title={space.name} sub={reach(space) || undefined}>
-        <button type="button" className="btn" onClick={() => onAsk("chief", `Catch me up on ${space.name}. `)}>
+        <button type="button" className="btn" onClick={() => onAsk(`Catch me up on ${space.name}. `)}>
           <Icon name="message" small />
-          Ask Alexander
+          Ask Telos
         </button>
         {editor ? (
           <button type="button" className="btn" onClick={() => setEditing(true)}>
@@ -289,7 +288,7 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
         <Section title="Leads" num={leads.length}>
           <div className="card list">
             {leads.map((l) => (
-              <button key={l.id} type="button" className="row" onClick={() => navigate("/team/sales")}>
+              <button key={l.id} type="button" className="row" onClick={() => navigate("/work/leads")}>
                 <span className="main">
                   <b>{l.name}</b>
                   <small>{l.next_step || l.email}</small>
@@ -310,7 +309,7 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
               if (note.trim() && (await add([{ kind: "note", body: note.trim() }]))) setNote("");
             }}
           >
-            <textarea aria-label="New note" placeholder="Write a note for the team" value={note} maxLength={8000} style={{ minHeight: 74 }} onChange={(e) => setNote(e.target.value)} />
+            <textarea aria-label="New note" placeholder="Write a note" value={note} maxLength={8000} style={{ minHeight: 74 }} onChange={(e) => setNote(e.target.value)} />
             <button type="submit" className="btn sm mt-2" disabled={busy || !note.trim()}>
               Add note
             </button>

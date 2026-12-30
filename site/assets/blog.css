@@ -5,7 +5,7 @@
 .crumbs a { color: var(--ink-2); }
 .crumbs .tag { padding: 3px 10px; border: 1px solid var(--line-2); border-radius: 99px; background: var(--ivory); }
 .crumbs .tag:hover { border-color: var(--clay); color: var(--clay); }
-.post-hero h1, .bi-hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 4.6vw, 62px); line-height: 1.06; letter-spacing: -.02em; text-wrap: balance; }
+.post-hero h1, .bi-hero h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(38px, 4.6vw, 62px); line-height: 1.06; letter-spacing: -.045em; text-wrap: balance; }
 .dek { margin-top: 24px; font-size: 19px; line-height: 1.55; color: var(--ink-3); max-width: 58ch; text-wrap: pretty; }
 .byline { display: flex; align-items: center; gap: 12px; margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--line-2); }
 .byline .av { width: 42px; height: 42px; border-radius: 50%; background: var(--ink); display: grid; place-items: center; flex: none; }
@@ -118,7 +118,7 @@
 .pcard.big b { font-size: clamp(28px, 3vw, 38px); }
 
 @media (max-width: 1080px) {
-  .post-grid { grid-template-columns: 1fr; gap: 0; }
+  .post-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .post-side { position: static; margin-top: 40px; }
   .toc { display: none; }
 }
@@ -181,3 +181,14 @@
 .prose .promo p { margin: 0; font-size: 16.5px; color: var(--ink-2); }
 
 .side-cta .side-alt { display:block; margin-top:10px; font-size:13px; color:#c2c0b6; text-align:center; text-decoration:underline; text-underline-offset:3px; }
+
+/* the ruled look from site.css */
+.post-hero, .bi-hero { background: var(--dots); } 
+@media (min-width: 641px) { .post-hero { padding: 72px 0; } }
+.post-art { box-shadow: none; }
+.prose h2 { font-weight: 400; letter-spacing: -.03em; }
+.post-cta { background: url(/img/plus.svg) 0 calc(100% + 60px) / 507px repeat-x, var(--ivory-2); padding-bottom: 110px; border-radius: 0; }
+.post-cta h2, .pcard b { font-weight: 400; letter-spacing: -.03em; }
+.pcard { border-radius: 14px; } .pcard:hover { box-shadow: none; transform: none; }
+
+.blog-post .istrip, .blog-post .more { padding-top: 72px; padding-bottom: 96px; }

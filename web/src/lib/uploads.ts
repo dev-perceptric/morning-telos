@@ -25,7 +25,7 @@ export async function attachFile(token: string | null, workspaceId: string, file
 }
 
 /** The one line the chat shows after a file is saved to Knowledge. */
-export const savedLine = (title: string, note?: string | null) => `Saved "${title}" to Knowledge. Your team will use it from now on.${note ? ` ${note}` : ""}`;
+export const savedLine = (title: string, note?: string | null) => `Saved "${title}" to Knowledge. Telos will use it from now on.${note ? ` ${note}` : ""}`;
 
 /** Saves a file to Knowledge for everyone on the team. Returns the line to show. */
 export async function saveToKnowledge(token: string | null, workspaceId: string, file: File, f: Fetch = fetch): Promise<string> {

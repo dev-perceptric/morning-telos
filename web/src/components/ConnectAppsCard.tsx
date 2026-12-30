@@ -1,9 +1,9 @@
 "use client";
 
-// Alexander's connect_apps card (src/lib/cards.ts): a short list of apps to connect, each with why it helps. The person
+// Telos's connect_apps card (src/lib/cards.ts): a short list of apps to connect, each with why it helps. The person
 // ticks the ones they want and taps Continue, which opens each one's sign-in in a new tab, one at a time, the same
 // way the Integrations page does. The card waits for each app, and once the ticked ones are in, it sends one short
-// note as the person ("Gmail is connected. Midas and Cyrus can use it now."), so the teammate carries on. Add another
+// note as the person ("Gmail is connected. Telos can use it now."), so the teammate carries on. Add another
 // asks for one more. Connecting is the owner's own click: the teammate never connects anything.
 
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -11,7 +11,6 @@ import type { ConnectAppsCard } from "@/lib/cards";
 import { connectName } from "@/lib/cardTools";
 import { appLogo } from "@/lib/composio/catalog";
 import { connectedNote, tileOf, tileState, type TileState } from "@/lib/integrations";
-import { AGENTS, agentFace } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { Done, Shell, useEnv } from "./cardParts";
 import { openConnectTab, stateOf, useAppsList } from "./connectOpen";
@@ -25,8 +24,6 @@ const LOOK_MS = 4000;
 const WAIT_MINUTES = 15;
 const MINUTE_MS = 60_000;
 const WAIT_MS = WAIT_MINUTES * MINUTE_MS;
-/** Teammate faces shown on a row. */
-const MAX_FACES = 3;
 /** What Add another sends. */
 export const ADD_ANOTHER = "Help me connect another app.";
 
@@ -61,9 +58,9 @@ export function ConnectApps({ card, answered }: { card: ConnectAppsCard; answere
     (apps: string[]) => {
       if (sent || !apps.length) return;
       setSent(true);
-      reply(`${connectedNote(apps)} Please carry on.`, card.agent);
+      reply(`${connectedNote(apps)} Please carry on.`);
     },
-    [sent, reply, card.agent],
+    [sent, reply],
   );
 
   // While a sign-in is open in another tab: look every few seconds, and as soon as this tab is back in view.
@@ -116,7 +113,6 @@ export function ConnectApps({ card, answered }: { card: ConnectAppsCard; answere
           const st = done.includes(a.app) ? "connected" : stateFor(a.app);
           const pill = PILL[st];
           const canAct = open(a.app) && !answered && !done.includes(a.app);
-          const users = tileOf(a.app)?.agents ?? [];
           return (
             <li key={a.app} className={`capp${waiting === a.app ? " on" : ""}`}>
               <input type="checkbox" aria-label={`Connect ${connectName(a.app)}`} checked={canAct && !unticked.includes(a.app)} disabled={!canAct || !!waiting} onChange={(e) => setUnticked((u) => (e.target.checked ? u.filter((x) => x !== a.app) : [...u, a.app]))} />
@@ -131,12 +127,6 @@ export function ConnectApps({ card, answered }: { card: ConnectAppsCard; answere
               <span className="capp-m">
                 <b>{connectName(a.app)}</b>
                 <small className="wrap">{a.why}</small>
-              </span>
-              <span className="faces" aria-label={users.length ? `Used by ${users.map((k) => AGENTS[k].god).join(", ")}` : undefined}>
-                {users.slice(0, MAX_FACES).map((k) => (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img key={k} src={agentFace(k)} alt="" width={20} height={20} title={AGENTS[k].god} />
-                ))}
               </span>
               {pill ? <span className={`pillst ${pill.tone}`}>{pill.text}</span> : null}
               {canAct && !pill ? (
@@ -156,7 +146,7 @@ export function ConnectApps({ card, answered }: { card: ConnectAppsCard; answere
               {done.length ? `Next: ${connectName(next)}` : "Continue"}
             </button>
           ) : null}
-          <button type="button" className="btn sm ghost" disabled={!!waiting} onClick={() => reply(ADD_ANOTHER, card.agent)}>
+          <button type="button" className="btn sm ghost" disabled={!!waiting} onClick={() => reply(ADD_ANOTHER)}>
             Add another
           </button>
           {done.length && next ? (

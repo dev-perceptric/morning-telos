@@ -1,6 +1,6 @@
 "use client";
 
-// Midas's Leads tab: the business's leads and open quotes (028_leads.sql), his follow-ups waiting for the person's
+// Telos's Leads tab: the business's leads and open quotes (028_leads.sql), his follow-ups waiting for the person's
 // OK, and one drawer to change, close, delete or follow up on a lead. Editors change leads straight in the database
 // under its policies. The rules are in src/lib/leads.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -39,10 +39,10 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
     let live = true;
     Promise.all([
       sb.from("leads").select(LEAD_COLUMNS).eq("workspace_id", ws.id).order("next_date", { ascending: true, nullsFirst: false }).order("updated_at", { ascending: false }).limit(500),
-      sb.from("approvals").select("id, product, input, status").eq("workspace_id", ws.id).eq("agent", "sales").eq("status", "pending").in("product", ["gmail", "outlook"]).limit(200),
+      sb.from("approvals").select("id, product, input, status").eq("workspace_id", ws.id).eq("status", "pending").in("product", ["gmail", "outlook"]).limit(200),
     ]).then(([l, a]) => {
       if (!live) return;
-      if (l.error) return setError("We couldn't load Midas's leads. Try again.");
+      if (l.error) return setError("We couldn't load Telos's leads. Try again.");
       setError("");
       setLeads(((l.data ?? []) as Lead[]).map((x) => ({ ...x, value: x.value === null ? null : Number(x.value) })));
       setFollow(followupsByEmail((a.data ?? []) as Parameters<typeof followupsByEmail>[0]));
@@ -79,7 +79,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
     <>
       {summary ? (
         <p className="po-sum">
-          <Face agent="sales" size={26} />
+          <Face size={26} />
           <span>{summary}</span>
         </p>
       ) : null}
@@ -126,7 +126,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
         })}
         {leads && !list.length ? (
           view === "open" ? (
-            <Empty art="sprout" title="No open leads">Midas adds every new lead he finds in your inbox. You can add one too.</Empty>
+            <Empty art="sprout" title="No open leads">Telos adds every new lead it finds in your inbox. You can add one too.</Empty>
           ) : (
             <Empty art="sprout" title={view === "won" ? "No wins yet" : "Nothing lost"}>{view === "won" ? "Deals you win show up here." : "Deals that didn't happen show up here."}</Empty>
           )
@@ -149,7 +149,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
                   open.lead
                     ? sb.from("leads").update({ ...f, updated_at: new Date().toISOString() }).eq("workspace_id", ws.id).eq("id", open.lead.id)
                     : sb.from("leads").insert({ ...f, workspace_id: ws.id, source: "person" }),
-                open.lead ? "Saved." : "Lead added. Midas will follow up.",
+                open.lead ? "Saved." : "Lead added. Telos will follow up.",
               )
             }
             onStage={(stage) => open.lead && run(() => sb.from("leads").update({ stage, updated_at: new Date().toISOString() }).eq("workspace_id", ws.id).eq("id", open.lead!.id), stage === "won" ? "Marked won." : stage === "lost" ? "Marked lost." : "Opened again.")}
@@ -209,7 +209,7 @@ function LeadDrawer({
     <>
       {first ? (
         <div className="dsec">
-          <h4>Midas&apos;s follow-up, waiting for your OK</h4>
+          <h4>Telos&apos;s follow-up, waiting for your OK</h4>
           <div className="po-f">
             {first.subject ? <p className="hint-s">Subject: {first.subject}</p> : null}
             <textarea aria-label="Follow-up email" value={draft} style={{ minHeight: 140 }} disabled={!editor} onChange={(e) => setDraft(e.target.value)} />
@@ -303,7 +303,7 @@ function LeadDrawer({
         {lead ? (
           <button type="button" className="btn" onClick={onAsk}>
             <Icon name="message" small />
-            Ask Midas
+            Ask Telos
           </button>
         ) : null}
         <span className="sp" />

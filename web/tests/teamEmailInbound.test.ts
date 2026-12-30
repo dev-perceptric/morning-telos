@@ -254,7 +254,7 @@ test("a new email starts a chat titled from the subject, saves the trimmed words
   assert.equal(w.sent.length, 1);
   const s = w.sent[0];
   assert.equal(s.to, "ana@bakery.com");
-  assert.equal(s.o.from, "Leo at Morning Telos <acme@team.morningtelos.com>");
+  assert.equal(s.o.from, "Telos at Morning Telos <acme@team.morningtelos.com>");
   assert.equal(s.o.replyTo, `acme+t${t.token}@team.morningtelos.com`);
   assert.equal(s.o.headers["In-Reply-To"], "<in1@mail.gmail.com>");
   assert.equal(s.o.headers.References, "<in1@mail.gmail.com>");
@@ -364,16 +364,15 @@ test("approvals: each one in the email with an Approve link for the member who e
   assert.equal(x.db.threads[0].created_by, null);
 });
 
-test("the answer is sent by the teammate who wrote the last reply; one failed send is tried again, two fail the job", async () => {
+test("the answer is the last reply, sent by Telos; one failed send is tried again, two fail the job", async () => {
   const events: ChatEvent[] = [
-    { type: "message", agent: "chief", text: "Midas can take this." },
-    { type: "handoff", from: "chief", to: "sales", note: "Quote" },
-    { type: "message", agent: "sales", text: "Here is the quote." },
+    { type: "message", agent: "chief", text: "Let me look." },
+    { type: "message", agent: "chief", text: "Here is the quote." },
   ];
   const w = world({ events, sendFails: 1 });
   w.emails.set("e1", email());
   assert.deepEqual(await processTeamEmail(w.job("e1"), w.d), { status: "done" });
-  assert.equal(w.sent[0].o.from, "Midas at Morning Telos <acme@team.morningtelos.com>");
+  assert.equal(w.sent[0].o.from, "Telos at Morning Telos <acme@team.morningtelos.com>");
   assert.match(w.sent[0].mail.text, /Here is the quote\./);
 
   const f = world({ sendFails: 2 });
@@ -383,7 +382,7 @@ test("the answer is sent by the teammate who wrote the last reply; one failed se
   assert.equal(f.db.saved.length, 1, "the chat still has the email");
 });
 
-test("a forward keeps the forwarded email, and a tag in the subject picks the teammate", async () => {
+test("a forward keeps the forwarded email, and an old tag in the subject stays in the words", async () => {
   const w = world();
   w.emails.set("e1", email({ subject: "Fwd: @Irene customer question", text: "Can you answer?\n\n---------- Forwarded message ---------\nFrom: Bo <bo@c.com>\n\nWhere is my order?" }));
   await processTeamEmail(w.job("e1"), w.d);
@@ -402,7 +401,7 @@ test("attachments: images and PDFs become chat files on the message; other files
   assert.deepEqual((m.meta.files as { name: string }[]).map((f) => f.name), ["photo.jpg"]);
   assert.deepEqual((m.meta.email as { attachments: string[] }).attachments, ["notes.docx"]);
   assert.equal(w.turns[0].text, "Files: photo.jpg");
-  assert.equal(w.db.threads[0].title, "Email to your team");
+  assert.equal(w.db.threads[0].title, "Email to Telos");
 
   // A failure keeping the files still answers the words, and names the files.
   const f = world();

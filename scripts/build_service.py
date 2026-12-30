@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""The shared page builder behind the industry pages (build_solution.py) and the AI team pages (build_agent.py).
+"""The shared page builder behind the industry pages (build_solution.py), and the parts the other builders use.
 
-It has no pages of its own: those scripts call build(). The homepage is the source for the head, nav and footer,
-and scripts/shared_parts.html holds the logo strip, steps, ribbons and final call to action.
+It has no pages of its own: those scripts call build(). The homepage is the source for the head, nav, footer, logo strip
+and last call to action, and scripts/shared_parts.html holds the steps.
 """
 import json
 import pathlib
@@ -18,21 +18,19 @@ def cut(a, b):
 
 
 HEAD = H[:H.index("<main")]
-# Tool logos, steps, lead demo, ribbons and final call to action come from scripts/shared_parts.html, so homepage copy changes don't change these pages.
 P = (pathlib.Path(__file__).resolve().parent / "shared_parts.html").read_text()
-
-
-def part(a, b):
-    i = P.index(a)
-    return P[i:P.index(b, i)] if b else P[i:]
-
-
-LOGOS = part("  <!-- LOGOS -->", "  <!-- 5. HOW -->")
-HOW = part("  <!-- 5. HOW -->", "  <!-- 6. DEMO -->")
-RIBBONS = part("  <!-- RIBBONS -->", "  <!-- 9. FINAL -->")
-FINAL = part("  <!-- 9. FINAL -->", "<!-- VIZ -->")
+LOGOS = cut("  <!-- LOGOS -->", "  <!-- 2. JOBS -->")
+HOW = P[P.index("  <!-- HOW -->"):P.index("<!-- VIZ -->")]
 FOOTER = H[H.index("</main>"):]
-AVS = re.search(r'<div class="avs".*?</div>', H, re.S).group(0)
+FACE = '<img src="/img/telos.webp" alt="" width="{0}" height="{0}">'
+
+
+def final(line):
+    """The last call to action from the homepage, with this page's own line in it."""
+    part = cut("  <!-- 10. FINAL -->", '  <script src="/assets/figures.js"')
+    return re.sub(r'<p class="lead">.*?</p>', lambda _: f'<p class="lead">{line}</p>', part, count=1, flags=re.S)
+
+
 VIZ_YOU = re.search(r'<div class="viz viz-you".*?</svg>\s*</div>', P, re.S).group(0)
 VIZ_TOOLS = re.search(r'<div class="viz viz-tools".*?Nothing connects</span></div>', P, re.S).group(0)
 CK = '<span class="ck"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg></span>'
@@ -85,39 +83,22 @@ def build(p):
     head = head.replace('<link rel="stylesheet" href="/assets/site.css">', '<link rel="stylesheet" href="/assets/site.css">\n' + extra)
 
     l1, l2 = p["h1"]
-    words = [(w, False) for w in l1.split()] + [None] + [(w, True) for w in l2.split()]
-    h1, d = "", .05
-    for w in words:
-        if w is None:
-            h1 += "<br>\n          "
-            continue
-        cls = ' class="clay"' if w[1] else ''
-        h1 += f'<span class="w"><span style="--d:{d:.2f}s"{cls}>{w[0]}</span></span> '
-        d += .08
-    chips = ''.join(f'<div class="chip f{k+1}" style="--fd:{[0,1.2,.6,1.8][k]}s">{CK}<span><b>{a}</b><small>{b}</small></span></div>' for k, (a, b) in enumerate(p["chips"]))
-    glow = f'<div class="gear-glow" style="--gx:{p["glow"][0]};--gy:{p["glow"][1]}" aria-hidden="true"></div>' if p.get("glow") else ''
+    done = "".join(f"<li>{CK}<span><b>{a}</b><small>{b}</small></span></li>" for a, b in p["done"])
     hero = f'''<main id="top">
   <section class="hero svc" id="hero">
-    <div class="wrap">
+    <div class="wrap two">
       <div>
-        <div class="crumb rv"><a href="/">Home</a> / {p["crumb"]} / {p["name"]}</div>
-        <h1 aria-label="{p["h1_label"]}">
-          {h1.strip()}
-        </h1>
-        <p class="lead rv" style="--d:.55s">{p["lead"]}</p>
-        <div class="hero-ctas rv" style="--d:.7s">
-          <a class="btn btn-dark btn-lg mag" href="https://chat.morningtelos.com/#signup">Start free trial <span class="arr">→</span></a>
+        <div class="crumb"><a href="/">Home</a> / {p["crumb"]} / {p["name"]}</div>
+        <h1>{l1} <span class="clay">{l2}</span></h1>
+        <p class="lead">{p["lead"]}</p>
+        <div class="hero-ctas">
+          <a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Start free for 14 days</a>
           <a class="btn btn-ghost btn-lg" href="#{p["second_cta"][1]}">{p["second_cta"][0]}</a>
         </div>
-        <div class="hero-proof rv" style="--d:.85s">{AVS}<p><b>For founders, operators and decision makers.</b><br>{p["proof"]}</p></div>
+        <p class="hero-note">{p["proof"]}</p>
       </div>
-      <div class="stage" id="stage">
-        <div class="sun"></div>
-        <div class="sun-rays"></div>
-        <img class="statue" src="/img/{p["img"]}" alt="{p["img_alt"]}" width="900" height="{p.get("img_h", 1125)}">
-        {glow}
-        {chips}
-      </div>
+      <div class="askwin" role="img" aria-label="A sample chat with Telos"><div class="win-h">{FACE.format(28)}<b>Telos</b><span>Sample</span></div>
+        <div class="ask-in"><p class="td-me">What did you get done this morning?</p><p>Four things so far. Here&rsquo;s the list.</p><ul>{done}</ul><p class="ask-ok">Anything new waits for your OK.</p></div></div>
     </div>
   </section>
 
@@ -170,17 +151,10 @@ def build(p):
   </section>
 
 '''
-    how = HOW.replace('We start with <span class="clay">the end.</span>', p["how_head"])
-    for old, new in zip(["Define where the business is headed and what is holding it back.",
-                         "Map your operations, data, and decisions. Rank the moves with the most leverage.",
-                         "Ship software and AI systems into real work, alongside your team.",
-                         "Measure, refine, and expand what works, month after month."], p["how_steps"]):
-        how = how.replace(old, new)
-    if p.get("step_names"):
-        for old, new in zip(["<h3>Telos Session</h3>", "<h3>Telos Audit</h3>", "<h3>Build</h3>", "<h3>Compound</h3>"], p["step_names"]):
-            how = how.replace(old, new)
-    final = FINAL.replace("<p>Tell us where your business is headed and where it is stuck. We'll map your highest-leverage first move.</p>", f"<p>{p['final_line']}</p>")
-    page = head + hero + LOGOS + stall + p.get("after_stall", "") + auto + p["signature"] + outc + how + p.get("before_faq", "") + RIBBONS + faq_block(p["faq_title"], p["faqs"]) + final + FOOTER
+    how = HOW.replace("{how_head}", p["how_head"])
+    for k, line in enumerate(p["how_steps"]):
+        how = how.replace("{%d}" % k, line)
+    page = head + hero + LOGOS + stall + p.get("after_stall", "") + auto + p["signature"] + outc + how + p.get("before_faq", "") + faq_block(p["faq_title"], p["faqs"]) + final(p["final_line"]) + '  <script src="/assets/figures.js" defer></script>\n' + FOOTER
     out = ROOT / section / p["slug"] / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page)
@@ -188,7 +162,7 @@ def build(p):
 
 
 SIG_CSS = '''
-  .sig { padding: 40px 0 120px; }
+  .sig { padding: 112px 0; }
   .sig .head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; margin-bottom: 40px; }
   .dash-body { display: grid; grid-template-columns: 180px 1fr; min-height: 420px; }
   .dash-nav { border-right: 1px solid var(--line); padding: 20px 14px; display: grid; align-content: start; gap: 4px; background: var(--ivory); }
@@ -235,6 +209,6 @@ SIG_CSS = '''
   .rep-list b { display: block; font-weight: 600; font-size: 15px; }
   .rep-list em { font-style: normal; font-size: 13px; color: var(--ink-3); }
   @media (max-width: 1000px) { .sig .head { grid-template-columns: 1fr; gap: 18px; } .dash-body, .rep-body { grid-template-columns: 1fr; } .dash-nav { display: none; } .rep-chart { border-right: 0; border-bottom: 1px solid var(--line); } .dash-row { grid-template-columns: 1fr; } }
-  @media (max-width: 640px) { .kpis { grid-template-columns: 1fr; } .sig { padding-bottom: 80px; } }
+  @media (max-width: 640px) { .kpis { grid-template-columns: 1fr; } .sig { padding: 72px 0; } }
 '''
 

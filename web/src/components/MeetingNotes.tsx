@@ -1,7 +1,7 @@
 "use client";
 
 // Meetings: notes from the business's calls (supabase/048_meeting_notes.sql, src/lib/meetingNotes.ts). Each has a
-// short summary, the to-dos with who does them, the notes and Cleo's follow-up email. Notes come from Google Meet and
+// short summary, the to-dos with who does them, the notes and Telos's follow-up email. Notes come from Google Meet and
 // Zoom transcripts on their own (Settings, Apps), from a notetaker's summary emailed to the team address, or from
 // "Add notes" here: a pasted transcript, a .txt, .vtt or .srt file, or a recording. The list runs as the signed-in
 // person, so row level security decides who sees what.
@@ -103,7 +103,7 @@ export function MeetingNotesPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace
         ) : null}
         {rows && !rows.length ? (
           <Empty art="table" title="No meeting notes yet">
-            Connect Google Meet or Zoom in Settings, Apps, and notes appear after each recorded call. Or email your notetaker&apos;s summary to your team address, or add a transcript here.
+            Connect Google Meet or Zoom in Settings, Apps, and notes appear after each recorded call. Or email your notetaker&apos;s summary to Telos&apos;s address, or add a transcript here.
           </Empty>
         ) : null}
       </div>
@@ -201,7 +201,7 @@ export function MeetingDetail({ m, status, editor, onDelete }: { m: Meeting; sta
   );
 }
 
-/** The meeting notes for one lead, for the lead's drawer on Midas's Leads tab. Nothing when there are none. */
+/** The meeting notes for one lead, for the lead's drawer on Telos's Leads tab. Nothing when there are none. */
 export function LeadMeetings({ sb, wsId, leadId }: { sb: SupabaseClient; wsId: string; leadId: string }) {
   const { rows, status } = useMeetings(sb, wsId, leadId);
   const [open, setOpen] = useState<string | null>(null);
@@ -234,7 +234,7 @@ function AddNotes({ sb, wsId, onDone }: { sb: SupabaseClient; wsId: string; onDo
   const audioRef = useRef<HTMLInputElement>(null);
 
   const finished = (out: { title?: string; todos?: number; followUpApproval?: number | null }) =>
-    onDone(`Notes for "${out.title ?? "your call"}" are ready, with ${out.todos ?? 0} to-dos.${out.followUpApproval ? " Cleo's follow-up email is waiting for your OK." : ""}`);
+    onDone(`Notes for "${out.title ?? "your call"}" are ready, with ${out.todos ?? 0} to-dos.${out.followUpApproval ? " Telos's follow-up email is waiting for your OK." : ""}`);
 
   async function fromText() {
     setBusy(true);

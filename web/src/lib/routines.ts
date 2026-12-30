@@ -1,9 +1,9 @@
-// Routines: a teammate does the same job on a schedule, like "every Monday at 8am, Leo plans the week's posts".
+// Routines: a teammate does the same job on a schedule, like "every Monday at 8am, Telos plans the week's posts".
 // Pure, so the Routines page, the server and the tests share one set of rules. Ported from the old app's routines
 // routes and scheduler (app/server.js runRoutine and tick()), with the table in supabase/014_routines_skills_memory.sql.
 // Which minute is due is decided in SQL (due_routines), in each workspace's own time zone.
 
-import { AGENTS, isAgentKey, workingAgents, type AgentKey } from "./team.ts";
+import { LEAD, type AgentKey } from "./team.ts";
 
 export const MAX_ROUTINES = 25;
 export const MAX_TITLE = 120;
@@ -31,19 +31,18 @@ export type RoutineInput = { agent: AgentKey; title: string; instruction: string
 const TIME = /^([01][0-9]|2[0-3]):[0-5][0-9]$/;
 
 /** Check a routine from the form. Returns what to save, or a message to show. */
-export function cleanRoutine(input: { agent?: unknown; title?: unknown; instruction?: unknown; days?: unknown; at_time?: unknown }): { ok: true; value: RoutineInput } | { ok: false; error: string } {
-  if (!isAgentKey(input.agent) || !workingAgents().includes(input.agent)) return { ok: false, error: "Pick a teammate." };
+export function cleanRoutine(input: { title?: unknown; instruction?: unknown; days?: unknown; at_time?: unknown }): { ok: true; value: RoutineInput } | { ok: false; error: string } {
   const title = String(input.title ?? "").replace(/\s+/g, " ").trim();
   const instruction = String(input.instruction ?? "").replace(/\r\n?/g, "\n").trim();
-  if (!title) return { ok: false, error: "Give the routine a name." };
+  if (!title) return { ok: false, error: "Give the schedule a name." };
   if (title.length > MAX_TITLE) return { ok: false, error: `The name can be up to ${MAX_TITLE} letters.` };
-  if (!instruction) return { ok: false, error: "Say what the teammate should do." };
+  if (!instruction) return { ok: false, error: "Say what Telos should do." };
   if (instruction.length > MAX_INSTRUCTION) return { ok: false, error: `Keep what to do under ${MAX_INSTRUCTION.toLocaleString("en-US")} letters.` };
   const days = [...new Set((Array.isArray(input.days) ? input.days : []).map(Number).filter((d) => Number.isInteger(d) && d >= 0 && d <= 6))].sort();
   if (!days.length) return { ok: false, error: "Pick at least one day." };
   const at = String(input.at_time ?? "").trim();
   if (!TIME.test(at)) return { ok: false, error: "Pick a time." };
-  return { ok: true, value: { agent: input.agent, title, instruction, days, at_time: at } };
+  return { ok: true, value: { agent: LEAD, title, instruction, days, at_time: at } };
 }
 
 /** "Every day", "Weekdays", "Weekends" or "Mon, Wed, Fri". */
@@ -67,9 +66,8 @@ export const routineThreadTitle = (title: string) => `Routine: ${title}`.slice(0
 
 /** Why a scheduled run was skipped. Saved on the routine and shown on the Routines page. */
 export const SKIP_NOTES = {
-  paused: (k: AgentKey) => `Skipped: ${AGENTS[k].god} is paused. Turn them back on in Team.`,
-  soon: (k: AgentKey) => `Skipped: ${AGENTS[k].god} can't take work yet.`,
-  starting: "Skipped: your AI team was starting up.",
+  paused: "Skipped: Telos is paused. Turn it back on in Settings, Telos.",
+  starting: "Skipped: Telos was starting up.",
   /** The plan ended or this period's AI allowance is used up (the meter's own words, from aiBlock). */
   blocked: (text: string) => `Skipped. ${text}`,
 } as const;

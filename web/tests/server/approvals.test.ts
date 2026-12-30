@@ -192,7 +192,7 @@ test("the database's own check: someone the server thinks is an editor but who i
 
 // ─────────────── the chat route with product tools ───────────────
 
-test("chat: Leo gets Capybaroar's tools through the brand key, and a change is saved for approval, not run", async () => {
+test("chat: Telos gets both products' tools through the brand keys, and a change is saved for approval, not run", async () => {
   const requests: { tools?: { name: string }[]; system: { text: string }[] }[] = [];
   let step = 0;
   claude.client = {
@@ -220,12 +220,16 @@ test("chat: Leo gets Capybaroar's tools through the brand key, and a change is s
     .map((l) => JSON.parse(l));
   assert.deepEqual(
     requests[0].tools!.map((t) => t.name),
-    ["capybaroar__create_posts", "capybaroar__generate_media", "capybaroar__list_channels", "list_integrations", "log_progress", "remember", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"],
+    [
+      ...["arrowsterr__add_to_content_plan", "arrowsterr__get_ai_visibility", "arrowsterr__list_brands", "arrowsterr__remove_from_content_plan"],
+      ...["capybaroar__create_posts", "capybaroar__generate_media", "capybaroar__list_channels"],
+      ...["find_leads", "find_meetings", "list_integrations", "list_schedules", "log_progress", "mailing_lists", "remember", "save_campaign", "save_lead", "save_schedule", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill"],
+    ],
   );
   const saved = db.tables.approvals.find((a) => a.id !== 1 && a.id !== 2)!;
-  assert.deepEqual([saved.workspace_id, saved.thread_id, saved.agent, saved.product, saved.tool, saved.title], [WS, THREAD, "social", "capybaroar", "create_posts", "Create posts (Social media)"]);
+  assert.deepEqual([saved.workspace_id, saved.thread_id, saved.agent, saved.product, saved.tool, saved.title], [WS, THREAD, "chief", "capybaroar", "create_posts", "Create posts (Social media)"]);
   assert.deepEqual(saved.input, { posts: [{ text: "Hi", channel_ids: ["c1"] }] });
-  assert.ok(events.some((e) => e.type === "approval" && e.id === saved.id && e.agent === "social"));
+  assert.ok(events.some((e) => e.type === "approval" && e.id === saved.id && e.agent === "chief"));
   assert.deepEqual(productCalls().map((c) => c.params.name), ["list_channels"], "the change didn't run");
   const reply = db.tables.messages.at(-1)!;
   assert.deepEqual((reply.meta as { approvals: unknown }).approvals, [{ id: saved.id, title: "Create posts (Social media)" }]);
@@ -236,7 +240,7 @@ test("chat: Leo gets Capybaroar's tools through the brand key, and a change is s
 });
 
 test("chat: on autopilot the change runs right away and is logged", async () => {
-  db.tables.agent_prefs = [{ workspace_id: WS, agent: "social", enabled: true, trust: 2, model: "auto" }];
+  db.tables.agent_prefs = [{ workspace_id: WS, agent: "chief", enabled: true, trust: 2, model: "auto" }];
   let step = 0;
   claude.client = {
     beta: {
@@ -254,4 +258,24 @@ test("chat: on autopilot the change runs right away and is logged", async () => 
   assert.deepEqual(productCalls().map((c) => c.params.name), ["create_posts"]);
   assert.equal(db.tables.approvals.length, 2, "no approval saved");
   assert.deepEqual(db.tables.activity.map((a) => a.text), ['ran "Create posts (Social media)" on autopilot']);
+});
+
+test("chat: an old teammate's autopilot never becomes Telos's, so the change still waits", async () => {
+  db.tables.agent_prefs = [{ workspace_id: WS, agent: "social", enabled: true, trust: 2, model: "auto" }];
+  let step = 0;
+  claude.client = {
+    beta: {
+      messages: {
+        create: async (p: { model: string }) => {
+          step++;
+          const content = step === 1 ? [{ type: "tool_use", id: "1", name: "capybaroar__create_posts", input: { posts: [] } }] : [{ type: "text", text: "Saved." }];
+          return { id: "m", type: "message", role: "assistant", model: p.model, content, stop_reason: step === 1 ? "tool_use" : "end_turn", usage: { input_tokens: 1, output_tokens: 1 } };
+        },
+      },
+    },
+  };
+  const res = await chat.POST(new Request("https://app.test/api/chat", { method: "POST", headers: { Authorization: "Bearer editor1" }, body: JSON.stringify({ workspaceId: WS, threadId: THREAD, text: "@Leo post it" }) }));
+  await res.text();
+  assert.equal(productCalls().length, 0);
+  assert.equal(db.tables.approvals.length, 3, "saved for approval");
 });

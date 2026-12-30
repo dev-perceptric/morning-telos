@@ -8,7 +8,7 @@
 
 import type Anthropic from "@anthropic-ai/sdk";
 import { SKILL_FILES } from "../skills/index.ts";
-import { isAgentKey, parseMentions, workingAgents, type AgentKey } from "./team.ts";
+import { isAgentKey, type AgentKey } from "./team.ts";
 
 export type Scope = "system" | "workspace";
 
@@ -34,8 +34,8 @@ export const MAX_NAME = 64;
 export const MAX_DESCRIPTION = 1000;
 export const MAX_BODY = 20_000;
 export const MAX_SKILLS = 100;
-/** Most skills listed in one teammate's prompt. */
-export const CATALOG_MAX = 40;
+/** Most skills listed in Telos's prompt. */
+export const CATALOG_MAX = 80;
 
 const NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
@@ -98,7 +98,7 @@ export function skillProblems(md: string): string[] {
 }
 
 /** The System skills, from src/skills (keys "<agent>/<name>"). A file in a folder that isn't a working teammate is left out. */
-/** Site skills nobody uses now that Archon builds automations. Their files go in a separate change. */
+/** Site skills nobody uses now that Telos builds automations. Their files go in a separate change. */
 export const RETIRED_SKILLS: ReadonlySet<string> = new Set(
   [...["build-on-framer", "build-on-our-site", "design-a-page", "improve-a-page", "match-the-brand", "plan-the-site", "publish-to-wordpress", "review-the-design", "write-a-page"].map((n) => `web/${n}`), "seo/weekly-site-page"],
 );
@@ -120,17 +120,11 @@ export function skillFromRow(r: SkillRow): Skill {
   return { key: r.id, scope: "workspace", agent: isAgentKey(r.agent) ? r.agent : null, name: r.name, title: h1 || titleOf(r.name), description: r.description, tools: [], body: r.body };
 }
 
-/**
- * The skills one teammate can use: the workspace's own (for this teammate or for everyone) first, then the System
- * skills for this teammate. A Workspace skill with the same name as a System one takes its place.
- */
-export function skillsFor(agent: AgentKey, rows: SkillRow[], system: Skill[] = SYSTEM_SKILLS): Skill[] {
-  const own = rows.map(skillFromRow).filter((s) => s.agent === null || s.agent === agent);
-  // A skill for this teammate wins over one for everyone with the same name.
-  own.sort((a, b) => Number(b.agent === agent) - Number(a.agent === agent));
+/** Every skill Telos can use: the workspace's own first, then the System skills. A Workspace skill with the same name as a System one takes its place. */
+export function skillsFor(rows: SkillRow[], system: Skill[] = SYSTEM_SKILLS): Skill[] {
   const seen = new Set<string>();
   const out: Skill[] = [];
-  for (const s of [...own, ...system.filter((x) => x.agent === agent)]) {
+  for (const s of [...rows.map(skillFromRow), ...system]) {
     if (seen.has(s.name)) continue;
     seen.add(s.name);
     out.push(s);
@@ -139,18 +133,16 @@ export function skillsFor(agent: AgentKey, rows: SkillRow[], system: Skill[] = S
 }
 
 /** Check a Workspace skill from the form. Returns what to save, or a message to show. */
-export function cleanSkill(input: { agent?: unknown; name?: unknown; description?: unknown; body?: unknown }): { ok: true; value: { agent: AgentKey | null; name: string; description: string; body: string } } | { ok: false; error: string } {
-  const agent = input.agent === undefined || input.agent === null || input.agent === "" ? null : input.agent;
-  if (agent !== null && !(isAgentKey(agent) && workingAgents().includes(agent))) return { ok: false, error: "Pick who uses this skill." };
+export function cleanSkill(input: { name?: unknown; description?: unknown; body?: unknown }): { ok: true; value: { name: string; description: string; body: string } } | { ok: false; error: string } {
   const name = slugOf(String(input.name ?? ""));
   if (!name) return { ok: false, error: "Give the skill a name." };
   const description = String(input.description ?? "").replace(/\s+/g, " ").trim();
-  if (!description) return { ok: false, error: "Say when the team should use it." };
+  if (!description) return { ok: false, error: "Say when Telos should use it." };
   if (description.length > MAX_DESCRIPTION) return { ok: false, error: `Keep the description under ${MAX_DESCRIPTION.toLocaleString("en-US")} letters.` };
   const body = String(input.body ?? "").replace(/\r\n?/g, "\n").trim();
-  if (!body) return { ok: false, error: "Write the steps the teammate should follow." };
+  if (!body) return { ok: false, error: "Write the steps Telos should follow." };
   if (body.length > MAX_BODY) return { ok: false, error: `Keep the steps under ${MAX_BODY.toLocaleString("en-US")} letters.` };
-  return { ok: true, value: { agent, name, description, body } };
+  return { ok: true, value: { name, description, body } };
 }
 
 // ─────────────── the prompt ───────────────
@@ -169,7 +161,7 @@ const FOLLOW =
 export function skillCatalog(list: Skill[]): string {
   const usable = list.filter((s) => s.description.trim()).slice(0, CATALOG_MAX);
   if (!usable.length) return "";
-  return `Skills are your team's ways of doing a job.
+  return `Skills are this business's ways of doing a job.
 - When a request clearly matches one, call use_skill with its name before anything else, then follow what it returns.
 - Use at most one skill a request. Skip skills for quick questions and small talk.
 - Never say a skill exists unless it's in this list.
@@ -207,11 +199,6 @@ export function skillResult(list: Skill[], name: unknown): { ok: true; skill: Sk
 export function slashQuery(before: string): string | null {
   const m = before.match(/(?:^|\s)\/([a-z0-9-]*)$/i);
   return m ? m[1].toLowerCase() : null;
-}
-
-/** Whose skills the / menu shows: the first teammate tagged in the message who can take work, else `fallback`. */
-export function menuAgent(text: string, fallback: AgentKey): AgentKey {
-  return parseMentions(text).find((k) => workingAgents().includes(k)) ?? fallback;
 }
 
 /** Skills that match what's typed after /, best first: name start, then a word start, then anywhere, then the description. */

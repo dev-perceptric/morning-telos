@@ -1,6 +1,6 @@
 "use client";
 
-// The ways to reach the team from outside the app (Settings > Text your team): one card each for Slack, texts and
+// The ways to reach the team from outside the app (Settings > Text Telos): one card each for Slack, texts and
 // Telegram, all with the same top line. One that isn't set up yet is a quiet line under the ones that work.
 
 import type { ReactNode } from "react";

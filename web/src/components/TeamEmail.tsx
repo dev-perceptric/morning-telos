@@ -1,6 +1,6 @@
 "use client";
 
-// Settings > General: "Email your team". The workspace's address with Copy, a one-time change of the address, the
+// Settings > General: "Email Telos". The workspace's address with Copy, a one-time change of the address, the
 // on/off switch and "Also accept email from" (src/lib/teamEmail.ts, supabase/023_team_email.sql). Hidden until the
 // server has TEAM_EMAIL_DOMAIN (POST /api/email/team), so nothing shows before receiving is set up.
 // Members read it; only the owner changes it. Row level security and the SQL functions check that again.
@@ -10,7 +10,7 @@ import { useEffect, useState } from "react";
 import { checkSlug, cleanSender, teamAddress, TEAM_EMAIL_MESSAGES as M } from "@/lib/teamEmail";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
-import { ArtChat, ArtEmail, ArtHandoff, HowItWorks } from "./HowItWorks";
+import { ArtChat, ArtEmail, ArtTelos, HowItWorks } from "./HowItWorks";
 import { Icon } from "./icons";
 import { Empty, ErrorText, input, label, Switch } from "./ui";
 
@@ -19,11 +19,11 @@ function Flow({ address }: { address: string }) {
   return (
     <HowItWorks
       steps={[
-        { title: "Email or forward it", text: "Send anything to your team's address, like a customer question or a quote request.", art: <ArtEmail to={address} subject="Fwd: Quote for a kitchen" /> },
+        { title: "Email or forward it", text: "Send anything to Telos's address, like a customer question or a quote request.", art: <ArtEmail to={address} subject="Fwd: Quote for a kitchen" /> },
         {
-          title: "The right teammate picks it up",
-          text: "Your team reads it and hands it to whoever fits the job best.",
-          art: <ArtHandoff from="chief" to="sales" label="Alexander passes it to Midas" />,
+          title: "Telos picks it up",
+          text: "It reads the message and gets to work, just like in a chat.",
+          art: <ArtTelos label="Reading your email" />,
         },
         {
           title: "The reply lands in your inbox",
@@ -31,7 +31,7 @@ function Flow({ address }: { address: string }) {
           art: (
             <ArtChat
               lines={[
-                { agent: "sales", text: "I drafted the quote. Want me to send it?" },
+                { telos: true, text: "I drafted the quote. Want me to send it?" },
                 { me: true, text: "Yes, send it" },
               ]}
             />
@@ -85,7 +85,7 @@ export function TeamEmailSettings({ sb, ws, userId }: { sb: SupabaseClient; ws: 
         <Flow address="you@team.morningtelos.com" />
         <section className="card">
           <Empty art="mailbox" title="Not available yet">
-            Team email isn&apos;t turned on for Morning Telos yet. You&apos;ll find your team&apos;s address here once it is.
+            Team email isn&apos;t turned on for Morning Telos yet. You&apos;ll find Telos&apos;s address here once it is.
           </Empty>
         </section>
       </>

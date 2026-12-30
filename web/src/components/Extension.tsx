@@ -77,13 +77,13 @@ export function ExtensionSettings({ sb }: { sb: SupabaseClient }) {
           },
           {
             title: "Chat from any page",
-            text: "Open the side panel and attach the page you're on, so your team sees what you see.",
-            art: <ArtSidePanel agents={["chief", "sales", "support"]} />,
+            text: "Open the side panel and attach the page you're on, so Telos sees what you see.",
+            art: <ArtSidePanel />,
           },
           {
             title: "Approve without switching tabs",
-            text: "Say yes or no to your team's work right from the panel.",
-            art: <ArtAsk ask="Help me answer this review" agent="support" result="Reply ready" />,
+            text: "Say yes or no to Telos's work right from the panel.",
+            art: <ArtAsk ask="Help me answer this review" result="Reply ready" />,
           },
         ]}
       />
@@ -111,7 +111,7 @@ export function ExtensionSettings({ sb }: { sb: SupabaseClient }) {
         <p className="hint-s mt-3">It reads a page only when you click, and it never sends anything on its own.</p>
         {done ? (
           <div className="mt-3">
-            <Notice>All set. Your team is one click away on any page.</Notice>
+            <Notice>All set. Telos is one click away on any page.</Notice>
           </div>
         ) : null}
         {error ? <ErrorText>{error}</ErrorText> : null}

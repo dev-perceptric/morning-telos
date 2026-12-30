@@ -1,12 +1,12 @@
-// Use cases: results a business can ask for, each run by one teammate with the business's own apps. The Use cases page
+// Use cases: results a business can ask for, each run by Telos with the business's own apps. The Use cases page
 // lists them in groups, Home suggests three by the business's industry, and "Try in chat" starts a chat with the
-// use case's starter message (tagging the teammate, and picking its skill the way the composer's / menu does).
+// use case's starter message (picking its skill the way the composer's / menu does).
 // Pure, so the screens and the tests read one list. Every app here is one the app can connect (src/lib/composio/
-// catalog.ts) or a social network Leo posts to; tests/useCases.test.ts checks each teammate can use its apps.
+// catalog.ts) or a social network Telos posts to; tests/useCases.test.ts checks each teammate can use its apps.
 
 import { appName, isAppId } from "./composio/catalog.ts";
 import { networkName } from "./socialChannels.ts";
-import { AGENTS, type AgentKey } from "./team.ts";
+import { type AgentKey } from "./team.ts";
 
 export type UseCaseGroup = "marketing" | "sales" | "service" | "operations" | "website";
 
@@ -19,7 +19,7 @@ export const USE_CASE_GROUPS: { id: UseCaseGroup; label: string }[] = [
   { id: "website", label: "Website and search" },
 ];
 
-/** The social networks Leo posts to, shown as logos on social use cases. */
+/** The social networks Telos posts to, shown as logos on social use cases. */
 export const SOCIAL_APPS = ["instagram", "facebook", "linkedin", "tiktok"] as const;
 const isSocialApp = (id: string) => (SOCIAL_APPS as readonly string[]).includes(id);
 
@@ -27,7 +27,7 @@ export type UseCase = {
   id: string;
   group: UseCaseGroup;
   title: string;
-  /** The teammate who runs it. */
+  /** The area of work it belongs to. */
   agent: AgentKey;
   /** Logos on the card: apps the teammate works in for this result. Empty when it needs none. */
   apps: string[];
@@ -225,7 +225,7 @@ export const USE_CASES: UseCase[] = [
     title: "Inbox answers",
     agent: "support",
     apps: MAIL,
-    line: "Answers customer emails from what your team knows, after you approve.",
+    line: "Answers customer emails from what Telos knows, after you approve.",
     outcomes: ["Replies in your voice", "Hard ones sent to you", "Nothing sent without your OK"],
     ask: "Answer the customer emails in my inbox.",
     skill: "answer-an-email",
@@ -341,12 +341,12 @@ export const USE_CASES: UseCase[] = [
   {
     id: "hand-off-desk",
     group: "operations",
-    title: "Hand-off desk",
+    title: "Automate a job",
     agent: "chief",
     apps: [],
-    line: "Tell Alexander the job, and he hands it to the right teammate.",
-    outcomes: ["One place to ask", "The right teammate on it", "You see who does what"],
-    ask: "I have a few jobs for the team. Hand each one to the right teammate.",
+    line: "Tell Telos what you keep repeating, and it builds the automation.",
+    outcomes: ["Built from one message", "A test before it goes live", "You turn it on, and off again anytime"],
+    ask: "I have a job I keep repeating. Ask me about it, then build an automation for it.",
   },
   {
     id: "automation-builder",
@@ -420,7 +420,7 @@ export const USE_CASES: UseCase[] = [
 const BY_ID: Readonly<Record<string, UseCase>> = Object.fromEntries(USE_CASES.map((u) => [u.id, u]));
 export const findUseCase = (id: string): UseCase | undefined => (Object.hasOwn(BY_ID, id) ? BY_ID[id] : undefined);
 
-/** An app the use case cards can show: one the app connects, or a social network Leo posts to. */
+/** An app the use case cards can show: one the app connects, or a social network Telos posts to. */
 export const isUseCaseApp = (id: string) => isAppId(id) || isSocialApp(id);
 /** The app's name, for the logo's label. */
 export const caseAppName = (id: string) => (isSocialApp(id) ? networkName(id) : appName(id));
@@ -432,12 +432,12 @@ export function casesIn(group: UseCaseGroup | null): UseCase[] {
 
 /**
  * The first message of the chat "Try in chat" starts: the teammate tagged, their skill picked the way the composer's
- * / menu writes it, then the result asked for. Like "@Leo /plan-weekly-posts Start: Social media manager. Keep
+ * / menu writes it, then the result asked for. Like "@Telos /plan-weekly-posts Start: Social media manager. Keep
  * my channels full, on brand and on schedule."
  */
 export function starterMessage(u: UseCase): string {
-  const skill = u.skill ? ` /${u.skill}` : "";
-  return `@${AGENTS[u.agent].god}${skill} Start: ${u.title}. ${u.ask}`;
+  const skill = u.skill ? `/${u.skill} ` : "";
+  return `${skill}Start: ${u.title}. ${u.ask}`;
 }
 
 // ─────────────── Suggested for you ───────────────

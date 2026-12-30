@@ -1,6 +1,6 @@
 "use client";
 
-// Theseus's Visibility tab: the AI questions he tracks and the content plan, from Arrowsterr, with one drawer for
+// Telos's Visibility tab: the AI questions he tracks and the content plan, from Arrowsterr, with one drawer for
 // any question or topic. The data and the rules are in src/lib/seoWork.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
@@ -99,11 +99,11 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
     <div className="vis">
       {data?.summary ? (
         <p className="po-sum">
-          <Face agent="seo" size={26} />
+          <Face size={26} />
           <span>{data.summary}</span>
         </p>
       ) : null}
-      {data && !data.ready ? <Notice>Theseus&apos;s SEO tools are still setting up. Check back in a few minutes.</Notice> : null}
+      {data && !data.ready ? <Notice>Telos&apos;s SEO tools are still setting up. Check back in a few minutes.</Notice> : null}
       {error || data?.error ? <ErrorText>{error || data?.error}</ErrorText> : null}
       {note ? <Notice>{note}</Notice> : null}
 
@@ -148,7 +148,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
               </span>
               <span className="main">
                 <b>{q.prompt}</b>
-                <small>{q.wait ? "Theseus wants to track this" : q.position !== null ? `You show up at #${Math.round(q.position)} when you're named` : "No AI names you yet"}</small>
+                <small>{q.wait ? "Telos wants to track this" : q.position !== null ? `You show up at #${Math.round(q.position)} when you're named` : "No AI names you yet"}</small>
               </span>
               {q.wait ? (
                 <span className="tag clay wt">Waiting for your OK</span>
@@ -162,7 +162,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
             </button>
           ))}
           {data && !questions.length ? (
-            <Empty art="lighthouse" title="No questions yet">Theseus asks ChatGPT, Perplexity and Gemini these every day. Your first results show up the day after you add one.</Empty>
+            <Empty art="lighthouse" title="No questions yet">Telos asks ChatGPT, Perplexity and Gemini these every day. Your first results show up the day after you add one.</Empty>
           ) : null}
           {data === null && !error ? <div className="empty loading">Loading...</div> : null}
         </div>
@@ -180,7 +180,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
               {t.wait ? <span className="tag clay wt">Waiting for your OK</span> : <span className={`tag ${STATUS_TONE[t.status] ?? ""}`}>{STATUS_WORD[t.status] ?? t.status}</span>}
             </button>
           ))}
-          {data && !plan.length ? <Empty art="sprout" title="No topics yet">Theseus plans what to write next from the questions people ask.</Empty> : null}
+          {data && !plan.length ? <Empty art="sprout" title="No topics yet">Telos plans what to write next from the questions people ask.</Empty> : null}
           {data === null && !error ? <div className="empty loading">Loading...</div> : null}
         </div>
       )}
@@ -204,7 +204,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
             editor={editor}
             busy={busy}
             onAsk={onAsk}
-            onTrack={(question) => run(() => act({ action: "track", question }), "Theseus starts asking it tomorrow.")}
+            onTrack={(question) => run(() => act({ action: "track", question }), "Telos starts asking it tomorrow.")}
             onDecide={(action) => open.item?.wait && run(() => decide(open.item!.wait!.approvalId, action), action === "approve" ? "Approved." : "Turned down.")}
           />
         ) : open?.kind === "t" ? (
@@ -218,8 +218,8 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
             onWrite={(t) =>
               run(async () => {
                 if (t.id) await act({ action: "status", id: t.id, status: "writing" });
-                onAskWeb(`Write a page for "${t.keyword}"${t.notes ? `. Notes from Theseus: ${t.notes}` : ""}`);
-              }, "Archon is on it.")
+                onAskWeb(`Write a page for "${t.keyword}"${t.notes ? `. Notes from Telos: ${t.notes}` : ""}`);
+              }, "Telos is on it.")
             }
             onRemove={(t) => t.id && run(() => act({ action: "remove_topic", id: t.id }), "Removed from the content plan.")}
             onDecide={(action) => open.item?.wait && run(() => decide(open.item!.wait!.approvalId, action), action === "approve" ? "Approved." : "Turned down.")}
@@ -273,7 +273,7 @@ function QuestionDrawer({
           <input id="q-text" type="text" value={text} maxLength={300} placeholder="Best bakery near downtown Austin" onChange={(e) => setText(e.target.value)} />
         </div>
         <p className="po-take">
-          <Face agent="seo" size={24} />
+          <Face size={24} />
           <span>I&apos;ll ask ChatGPT, Perplexity and Gemini every day and show you who they name.</span>
         </p>
         <div className="po-foot">
@@ -289,8 +289,8 @@ function QuestionDrawer({
       <p className="dq">{item.prompt}</p>
       {item.wait ? (
         <p className="po-take">
-          <Face agent="seo" size={24} />
-          <span>Theseus wants to track this question. It counts toward your plan once you approve it.</span>
+          <Face size={24} />
+          <span>Telos wants to track this question. It counts toward your plan once you approve it.</span>
         </p>
       ) : (
         <>
@@ -323,7 +323,7 @@ function QuestionDrawer({
               </div>
             </div>
           ) : answers ? (
-            <Empty title="No answers yet">Theseus asks this tomorrow.</Empty>
+            <Empty title="No answers yet">Telos asks this tomorrow.</Empty>
           ) : null}
           {item.mostNamed.length ? (
             <div className="dsec">
@@ -352,7 +352,7 @@ function QuestionDrawer({
         ) : null}
         <button type="button" className="btn" onClick={onAsk}>
           <Icon name="message" small />
-          Ask Theseus
+          Ask Telos
         </button>
       </div>
     </>
@@ -418,7 +418,7 @@ function TopicDrawer({
       </div>
       {item.notes ? (
         <p className="po-take">
-          <Face agent="seo" size={24} />
+          <Face size={24} />
           <span>{item.notes}</span>
         </p>
       ) : null}
@@ -446,7 +446,7 @@ function TopicDrawer({
         ) : null}
         <button type="button" className="btn" onClick={onAsk}>
           <Icon name="message" small />
-          Ask Theseus
+          Ask Telos
         </button>
         <span className="sp" />
         {editor && item.id && !item.wait ? (

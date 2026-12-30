@@ -23,5 +23,5 @@ export async function POST(request: Request) {
   const app = appOrigin(request);
   const key = process.env.ANTHROPIC_API_KEY?.trim();
   const claude = key ? askWith(new Anthropic({ apiKey: key, maxRetries: 0, timeout: CLAUDE_TIMEOUT_MS })) : undefined;
-  return gmailPanel(request, { db, project: GMAIL_PROJECT, links: { app, panel: `${app}/api/gmail-panel` }, staff: process.env.STAFF_EMAILS, log, claude });
+  return gmailPanel(request, { db, project: GMAIL_PROJECT, links: { app, panel: `${app}/api/gmail-panel` }, log, claude });
 }

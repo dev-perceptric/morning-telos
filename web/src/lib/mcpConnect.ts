@@ -21,8 +21,8 @@ export type { AuthorizeRequest };
 
 /** What the app can do as this person, in plain words, by their role in the picked workspace. */
 export function connectCan(role: Role): string[] {
-  const out = ["See your AI team, leads, meeting notes, routines and morning summary"];
-  if (can(role, "chat")) out.push("Message your AI team for you, the same as you would in the chat", "Run your routines");
+  const out = ["See your leads, meeting notes, routines and morning summary"];
+  if (can(role, "chat")) out.push("Message Telos for you, the same as you would in the chat", "Run your routines");
   if (can(role, "approve")) out.push("Approve or skip changes that wait for your OK, when you tell it to");
   return out;
 }
@@ -31,7 +31,7 @@ export function connectCan(role: Role): string[] {
 export const CONNECT_WORDS = {
   title: (app: string) => `Connect ${app} to Morning Telos`,
   acts: (app: string, ws: string) => `${app} will act as you in ${ws}. It can:`,
-  never: "Your team still sends, posts and changes nothing outside Morning Telos without an OK in Approvals.",
+  never: "Telos still sends, posts and changes nothing outside Morning Telos without an OK in Approvals.",
   remove: "You can remove it at any time in Settings, Connected apps.",
   back: (host: string) => `After you choose, you go back to ${host}.`,
   pick: "Which workspace?",

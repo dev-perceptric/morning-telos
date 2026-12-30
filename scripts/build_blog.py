@@ -70,16 +70,17 @@ CATEGORIES = {
     "comparisons": ("Comparisons", "Two tools side by side, and which one to pick."),
     "reviews": ("Reviews & pricing", "What each tool does well, who it fits and what it costs."),
 }
-# Teammates a post can point to (frontmatter "team: [midas, cleo]"), linked to their pages.
+# Jobs a post can point to (frontmatter "team: [midas, cleo]"), linked to their pages. The keys are names from before
+# Telos was one assistant, and the posts still use them.
 TEAM = {
-    "alexander": ("Alexander the Emperor", "AI Chief of Staff", "ai-chief-of-staff"),
-    "midas": ("Midas the Merchant", "AI Sales Rep", "ai-sales-rep"),
-    "irene": ("Irene the Peacemaker", "AI Customer Support", "ai-customer-support"),
-    "cleo": ("Cleo the Timekeeper", "AI Scheduling Assistant", "ai-scheduling-assistant"),
-    "cyrus": ("Cyrus the Messenger", "AI Email Marketer", "ai-email-marketing"),
-    "leo": ("Leo the Storyteller", "AI Social Media Manager", "ai-social-media-manager"),
-    "theseus": ("Theseus the Librarian", "AI SEO Specialist", "ai-seo-specialist"),
-    "archon": ("Archon the Connector", "AI Automation Builder", "ai-automation-builder"),
+    "alexander": ("Plans your day", "Planning", "ai-chief-of-staff"),
+    "midas": ("Follows up with leads", "Sales", "ai-sales-rep"),
+    "irene": ("Answers customer email", "Customer email", "ai-customer-support"),
+    "cleo": ("Books your meetings", "Scheduling", "ai-scheduling-assistant"),
+    "cyrus": ("Sends email campaigns", "Campaigns", "ai-email-marketing"),
+    "leo": ("Plans your posts", "Social media", "ai-social-media-manager"),
+    "theseus": ("Gets you found", "SEO", "ai-seo-specialist"),
+    "archon": ("Builds automations", "Automations", "ai-automation-builder"),
 }
 
 HOME = (SITE / "index.html").read_text()
@@ -255,8 +256,8 @@ def share_bar(url, title):
 def side_cta(p):
     o = p.get("offer")
     if o:
-        return f'<div class="side-cta"><b>{esc(o.get("side_title", o["title"]))}</b><p>{esc(o.get("side_text", "Your AI team can do this for you. Try it free for 14 days."))}</p><a class="btn" href="https://chat.morningtelos.com/#signup">Start free trial →</a></div>'
-    return '<div class="side-cta"><b>Want work that gets done while you sleep?</b><p>Hire your AI team. Free for 14 days, no card needed.</p><a class="btn" href="https://chat.morningtelos.com/#signup">Start free trial →</a></div>'
+        return f'<div class="side-cta"><b>{esc(o.get("side_title", o["title"]))}</b><p>{esc(o.get("side_text", "Telos can do this for you. Try it free for 14 days."))}</p><a class="btn" href="https://chat.morningtelos.com/#signup">Start free →</a></div>'
+    return '<div class="side-cta"><b>Rather have it done for you?</b><p>Ask Telos. It&rsquo;s free for 14 days, and you don&rsquo;t need a card.</p><a class="btn" href="https://chat.morningtelos.com/#signup">Start free →</a></div>'
 
 
 def build_post(p, posts):
@@ -346,8 +347,8 @@ def build_post(p, posts):
       {side_cta(p)}
     </aside>
   </div>
-  <section class="post-cta wrap"><div><h2>Want work that gets done <span class="clay">while you sleep?</span></h2><p>Morning Telos gives you a team of AI employees who handle the busywork.</p></div><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Start free trial <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="/#team">Meet the team</a></span></section>
-  {f'<section class="istrip wrap"><h2 class="big">Meet the teammates <span class="clay">for this.</span></h2><div class="igrid">{related_team}</div></section>' if related_team else ''}
+  <section class="post-cta wrap"><div><h2>Stop doing it all yourself. <span class="clay">Just ask Telos.</span></h2><p>Telos is one AI assistant for your email, leads, meetings and posts. Nothing goes out until you say yes.</p></div><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Start free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="/ai-employees/">See what it does</a></span></section>
+  {f'<section class="istrip wrap"><h2 class="big">How Telos <span class="clay">helps with this.</span></h2><div class="igrid">{related_team}</div></section>' if related_team else ''}
   {f'<section class="more wrap"><h2 class="big">More from <span class="clay">the blog.</span></h2><div class="pgrid">{related_posts}</div></section>' if related_posts else ''}
 </main>
 ''' + FOOTER

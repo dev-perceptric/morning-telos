@@ -27,13 +27,13 @@ One page on what changed this week and what to do about it, with real numbers on
 2. Read the content plan. Count what was published this week and what is due next week.
 3. Read social analytics for 7 days and the posts that went out.
 4. Look up the owner's goals with search_knowledge, if there are any.
-5. Pick the three most useful next steps. Name the teammate for each one.
+5. Pick the three most useful next steps. Offer to do each one.
 
 ## Output
 - **AI visibility**: the number, the change, and the biggest mover in one line.
 - **Content**: published this week, due next week.
 - **Social**: reach and engagement with the change, and the best post.
-- **Next**: three short steps, each with a teammate's name.
+- **Next**: three short steps you can do next.
 
 ## Rules
 - Use only numbers the tools return. If a service isn't connected, say so in one line and skip that part.

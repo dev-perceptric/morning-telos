@@ -22,13 +22,12 @@ test("basicsDoc: the answers that were given, under their headings, or nothing",
   assert.equal(doc?.title, "The basics of Ana's Bakery");
   assert.match(doc!.body, /What we sell and what it costs:\nCakes from \$80\.\n\nWhat to always or never say:\nNever promise/);
   assert.doesNotMatch(doc!.body, /Where and when/);
-  assert.equal(doc!.agent, null, "everyone on the team reads it");
   assert.ok(basicsDoc("x".repeat(400), { ...NO_ANSWERS, offer: "a" })!.title.length <= 200);
 });
 
-test("the answers reach every teammate's prompt, and win over the website", () => {
+test("the answers reach the prompt, and win over the website", () => {
   const doc = basicsDoc("Ana's Bakery", { ...NO_ANSWERS, offer: "Cakes from $80." })!;
-  const prompt = buildKnowledgePrompt([{ ...doc, source: "manual", updated_at: "2026-12-26T12:00:00Z" }], "support", 8000);
+  const prompt = buildKnowledgePrompt([{ ...doc, source: "manual", updated_at: "2026-12-26T12:00:00Z" }], 8000);
   assert.match(prompt, /Cakes from \$80\./);
   assert.match(prompt, /If the website says something else, trust this/);
 });

@@ -12,13 +12,12 @@ import { nameThreadLater } from "@/lib/chatTitleServer";
 import { teamClient, titleClient } from "@/lib/claude";
 import { loadRoutine, startRoutineThread } from "@/lib/routinesServer";
 import { adminClient, roleGate } from "@/lib/serverAuth";
-import { claudeRouter } from "@/lib/router";
 import { lastUserText, loadWorkspace, teamStore, threadInWorkspace, threadTitle } from "@/lib/teamStore";
 import { teamTools } from "@/lib/teamTools";
-import { LEAD, type AgentKey } from "@/lib/team";
+import { LEAD } from "@/lib/team";
 import { NEEDS } from "@/lib/workspace";
 
-// Chat with the AI team (editors and up). Saves the person's message, then streams the turn as NDJSON, one event
+// Chat with Telos (editors and up). Saves the person's message, then streams the turn as NDJSON, one event
 // per line: {type:"thread"} first, then route (who answers), status, delta (the reply as it is written), tool,
 // card (an answer card, src/lib/cards.ts), step and goal (a plan or goal changed), handoff and message events, then
 // {type:"done"}. An untagged message goes to the teammate the router picks
@@ -68,7 +67,7 @@ async function chat(request: Request) {
   const ws = workspaceId as string;
   const read = readChat(body);
   if (!read.ok) return fail(read.error, 400);
-  const { agent, model, routineId, again } = read.value;
+  const { model, routineId, again } = read.value;
   const page = readPage(body.page);
   if (!page.ok) return fail(page.error, 400);
   const shot = readScreenshot(body.screenshot);
@@ -79,7 +78,6 @@ async function chat(request: Request) {
   const refs = readFileRefs(routineId || again ? null : body.files, ws);
   if (!refs.ok) return fail(refs.error, 400);
   let text = read.value.text;
-  let forced: AgentKey | null = agent;
   const db = adminClient();
   if (!db) return fail("Add SUPABASE_SECRET_KEY to the server's settings.", 500);
 
@@ -102,7 +100,6 @@ async function chat(request: Request) {
       text = last;
     } else if (routine) {
       text = routine.instruction;
-      forced = routine.agent;
       threadId = await startRoutineThread(db, routine, { userId: who.userId, email: who.email ?? who.userId, now: true });
     } else {
       let files: StoredFile[] = [];
@@ -151,10 +148,8 @@ async function chat(request: Request) {
       try {
         // A cancelled request stops the reply. What was written so far is still saved.
         const client = teamClient();
-        await runTurn({ workspace: team, threadId: thread, text: words, forced, model, shot: again ? null : screenshot }, {
+        await runTurn({ workspace: team, threadId: thread, text: words, model, shot: again ? null : screenshot }, {
           client,
-          // Picks who answers an untagged message: Claude Haiku 5.5, cut off after 1.5 seconds (then Alexander).
-          router: client ? claudeRouter(client) : null,
           signal: stopped.signal,
           // Files on the thread's newest messages, read from storage once for the whole turn.
           files: fileReader(db, ws, ready, log),

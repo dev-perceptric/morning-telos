@@ -13,7 +13,7 @@ The money side of the business in a few lines, with real numbers only. Read only
 
 ## When not to use
 - They want online results: AI visibility, content and social. Use weekly-report.
-- They want an invoice made or a customer chased. Hand it to Midas.
+- They want an invoice made or a customer chased. Do that instead.
 
 ## What you have
 - app_search_actions: shows the connected apps and their actions. Start here.
@@ -27,14 +27,14 @@ The money side of the business in a few lines, with real numbers only. Read only
 4. Read the cash flow for this month.
 5. If Meta Ads or Google Ads is connected, read last week's spend and results.
 6. Look up the owner's goals with search_knowledge and compare.
-7. Pick up to three next steps. Name the teammate for each one, like Midas to follow up on late invoices.
+7. Pick up to three next steps. Offer to do each one, like following up on late invoices.
 
 ## Output
 - **Sales and profit**: this month so far, against last month.
 - **Owed to you**: the total, and the late invoices by customer.
 - **Cash**: in, out and the change this month.
 - **Ads**: spend and results last week, if connected.
-- **Next**: up to three short steps, each with a teammate's name.
+- **Next**: up to three short steps you can do next.
 
 ## Rules
 - Read only. Never make, change or send anything in QuickBooks or the ad apps.

@@ -43,7 +43,7 @@ import {
   type ChoicesCard,
 } from "../src/lib/cards.ts";
 import { SKILL_FILES as SKILLS } from "../src/skills/index.ts";
-import { AGENTS, ORDER, SOCIAL_FLOW, workingAgents } from "../src/lib/team.ts";
+import { SOCIAL_FLOW } from "../src/lib/team.ts";
 
 const ok = (input: unknown, agent: "social" | "chief" = "social"): Card => {
   const r = readCard(input, agent);
@@ -112,10 +112,30 @@ test("every kind reads: choices, quick replies, table, chart, connect, post and 
   const g = ok({ kind: "goal", metric: "followers", lead: "Grow LinkedIn by", target: 150, unit: "followers", due: "2027-01-31" }) as Extract<Card, { kind: "goal" }>;
   assert.equal(g.step, 25);
   const p = ok({ kind: "plan", steps: [{ title: "Find 4 topics", owner: "Theseus" }, { title: "Write 3 posts", note: "you approve each" }] }) as Extract<Card, { kind: "plan" }>;
-  assert.deepEqual(p.steps.map((s) => s.agent), ["seo", "social"], "a step without an owner is the teammate's own");
+  assert.deepEqual(p.steps.map((s) => s.agent), ["chief", "social"], "an old teammate's name is Telos; a step without an owner is the shower's own");
   assert.equal(p.go, "Go");
   const pr = ok({ kind: "progress", goal_id: "g1", lead: "Grow LinkedIn by", target: 150, unit: "followers", due: "2027-01-31", start: "2026-11-20", current: 12, points: [{ at: "2026-11-27", value: 12 }], status: "on_track" });
   assert.equal(pr.kind, "progress");
+});
+
+test("automation: points at a flow or a schedule by its id; anything else is refused; its note carries the id", () => {
+  const flow = ok({ kind: "automation", ref: "flow", item: "AbCd_12-xyz", title: "New leads to Sheets" }, "chief") as Extract<Card, { kind: "automation" }>;
+  assert.deepEqual([flow.ref, flow.item, flow.title, flow.agent], ["flow", "AbCd_12-xyz", "New leads to Sheets", "chief"]);
+  const uuid = "0b8e5c3a-1f2d-4e5f-8a9b-0c1d2e3f4a5b";
+  const schedule = ok({ kind: "automation", ref: "schedule", item: uuid }, "chief") as Extract<Card, { kind: "automation" }>;
+  assert.deepEqual([schedule.ref, schedule.item, schedule.title], ["schedule", uuid, null]);
+  assert.deepEqual(storedCards({ cards: [flow, schedule] }), [flow, schedule], "the same after a reload");
+
+  no({ kind: "automation", ref: "zap", item: "AbCd1234" }, /ref: must be one of flow, schedule/);
+  no({ kind: "automation", item: "AbCd1234" }, /ref: must be/);
+  no({ kind: "automation", ref: "flow" }, /item: /);
+  for (const item of ["short", "x".repeat(65), "../../settings", "a b c d e f", "https://evil.example"]) no({ kind: "automation", ref: "flow", item }, /item: /);
+  no({ kind: "automation", ref: "flow", item: "AbCd1234", url: "https://evil.example" }, /unknown field url/);
+  // The model can't show one by hand: build_flow and save_schedule make it, so it always points at a real one.
+  assert.ok(!(SHOW_KINDS as readonly string[]).includes("automation"));
+
+  assert.equal(cardsNote([flow]), '[Card: automation "New leads to Sheets" (flow_id AbCd_12-xyz). Its screen shows whether it is on.]');
+  assert.equal(cardsNote([schedule]), `[Card: schedule "Untitled" (schedule_id ${uuid}). Its screen shows whether it is on.]`);
 });
 
 test("a card id is kept when it is a card id, and made otherwise", () => {
@@ -154,7 +174,7 @@ test("bad cards are refused with the reason: kind, unknown fields, shapes, limit
   no({ kind: "goal", lead: "Grow by", target: 0, unit: "followers", due: "2027-01-31" }, /at least 0.01/);
   no({ kind: "goal", lead: "Grow by", target: 10, unit: "followers", due: "2027-02-30" }, /date like/);
   no({ kind: "goal", metric: "revenue", lead: "Grow by", target: 10, unit: "x", due: "2027-01-31" }, /followers, reach, ai_visibility, other/);
-  no({ kind: "plan", steps: [{ title: "A", owner: "Zeus" }] }, /teammate's name/);
+  no({ kind: "plan", steps: [{ title: "A", owner: "Zeus" }] }, /must be left out, or be Telos/);
   no({ kind: "plan", steps: Array(9).fill({ title: "A" }) }, /at most 8/);
   // show_card only makes the display kinds; goals, plans and progress come from their own tools.
   const r = readCard({ kind: "goal", lead: "Grow by", target: 10, unit: "x", due: "2027-01-31" }, "social", { kinds: SHOW_KINDS });
@@ -217,28 +237,23 @@ test("internal product names are swapped in card text and replies", () => {
   for (const n of INTERNAL_NAMES) assert.ok(!text.toLowerCase().includes(n.toLowerCase()), n);
 });
 
-test("prompts never name the services behind the team: every teammate's prompt and every System skill", () => {
-  for (const k of ORDER) {
-    const p = systemPrompt({ name: "Ana's Bakery", website: "anasbakery.com", tone: "warm" }, k, { tools: true, writes: "ask", missing: ["Social media (still being set up for this business)"], teammates: workingAgents().filter((x) => x !== k) });
-    for (const n of INTERNAL_NAMES) assert.ok(!p.toLowerCase().includes(n.toLowerCase()), `${AGENTS[k].god}'s prompt names ${n}`);
-  }
+test("prompts never name the services behind Telos: the system prompt and every System skill", () => {
+  const p = systemPrompt({ name: "Ana's Bakery", website: "anasbakery.com", tone: "warm" }, { tools: true, writes: "ask", missing: ["Social media (still being set up for this business)"] });
+  for (const n of INTERNAL_NAMES) assert.ok(!p.toLowerCase().includes(n.toLowerCase()), `the prompt names ${n}`);
   for (const [name, body] of Object.entries(SKILLS)) for (const n of INTERNAL_NAMES) assert.ok(!body.toLowerCase().includes(n.toLowerCase()), `skill ${name} names ${n}`);
 });
 
 // ─────────────── prompt guidance ───────────────
 
-test("every teammate's prompt teaches cards: choices for options, quick replies, tables and charts, connect cards, previews, goals then plans", () => {
+test("the prompt teaches cards: choices for options, quick replies, tables and charts, connect cards, previews, goals then plans", () => {
   const joined = CARD_GUIDE.join(" ");
   for (const w of ["choices card", "quick_replies", "table card", "chart card", "connect card", "post_preview", "email_preview", "set_goal", "set_plan", "update_step", "log_progress"]) assert.ok(joined.includes(w), w);
   assert.match(joined, /instead of saying you can't/);
   assert.match(FORMAT_GUIDE.join(" "), /small Markdown table/, "the Markdown table stays for small tables");
-  for (const k of ORDER) {
-    const p = systemPrompt({ name: "Ana's Bakery", website: null }, k, { tools: true, missing: [], teammates: [] });
-    for (const line of CARD_GUIDE) assert.ok(p.includes(line), `${AGENTS[k].god} is missing: ${line}`);
-    assert.doesNotMatch(p, /—/, "no em dashes");
-  }
-  const aph = systemPrompt({ name: "Ana's Bakery", website: null }, "social", { tools: true, missing: [], teammates: [] });
-  for (const line of SOCIAL_FLOW) assert.ok(aph.includes(line), line);
+  const p = systemPrompt({ name: "Ana's Bakery", website: null }, { tools: true, missing: [] });
+  for (const line of CARD_GUIDE) assert.ok(p.includes(line), `missing: ${line}`);
+  assert.doesNotMatch(p, /\u2014/, "no em dashes");
+  for (const line of SOCIAL_FLOW) assert.ok(p.includes(line), line);
   assert.match(SOCIAL_FLOW.join(" "), /set_goal[\s\S]*choices card[\s\S]*set_plan[\s\S]*connect card[\s\S]*post_preview[\s\S]*log_progress/, "goal, choices, plan, connect, previews, progress, in that order");
 });
 
@@ -258,9 +273,9 @@ test("choices: the picks go back as the person's message, and a reloaded card fi
   assert.deepEqual(togglePick({ multi: true }, ["LinkedIn", "Instagram"], "LinkedIn"), ["Instagram"]);
 });
 
-test("goal and plan answers name what the person started", () => {
+test("goal and plan answers say what the person started", () => {
   assert.equal(goalStartText({ lead: "Grow LinkedIn by", target: 150, unit: "followers", due: "2027-01-31" }, Date.parse("2026-11-20")), "Start the goal: Grow LinkedIn by 150 followers by Jan 31.");
-  assert.equal(planGoText([{ title: "Find 4 topics.", agent: "seo" }, { title: "Write 3 posts", agent: "social" }]), "Go. Run the plan: 1. Find 4 topics (Theseus). 2. Write 3 posts (Leo).");
+  assert.equal(planGoText([{ title: "Find 4 topics.", agent: "seo" }, { title: "Write 3 posts", agent: "social" }]), "Go. Run the plan: 1. Find 4 topics. 2. Write 3 posts.");
 });
 
 test("editing a preview changes the approval's own details: the post's words, or the email's to, subject and body", () => {
@@ -311,7 +326,7 @@ test("charts: the range starts at 0, points spread across the box, and a summary
   assert.equal(chartSummary({ title: "Visits", labels: ["Jun", "Nov"], values: [12710, 2493], unit: "visits" }), "Visits: from 12,710 visits in Jun to 2,493 visits in Nov.");
 });
 
-test("cards in words, for the teammate's own history", () => {
+test("cards in words, for Telos's own history", () => {
   const note = cardsNote([ok(CHOICES), ok({ kind: "post_preview", posts: [{ approval_id: 9, network: "linkedin", text: "x" }] })]);
   assert.match(note, /\[Card: choices\. Where should we post\? \(LinkedIn, Instagram, Facebook\)/);
   assert.match(note, /LinkedIn post \(approval #9\)/);

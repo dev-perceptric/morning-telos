@@ -113,7 +113,7 @@ export function BrandSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
         <div className="flex items-start justify-between gap-3">
           <span className="min-w-0">
             <b className="block text-[14px]">Use my brand in answers</b>
-            <small className="block text-[12.5px] text-ink-4">Your colors and fonts in chat, and your tone in what the team writes.</small>
+            <small className="block text-[12.5px] text-ink-4">Your colors and fonts in chat, and your tone in what Telos writes.</small>
           </span>
           <Switch on={row?.use_brand !== false && Boolean(row)} label="Use my brand in answers" disabled={!loaded || busy || !row} onChange={(on) => send({ use_brand: on })} />
         </div>

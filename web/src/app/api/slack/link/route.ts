@@ -6,7 +6,7 @@ import { linkDeps } from "@/lib/slackServer";
 import { isStaff } from "@/lib/staff";
 import { LINK_MINUTES } from "@/lib/telegramApi";
 
-// Settings > Text your team > Slack (src/lib/slackRoutes.ts): POST { workspaceId, action }.
+// Settings > Text Telos > Slack (src/lib/slackRoutes.ts): POST { workspaceId, action }.
 // Only Morning Telos staff (STAFF_EMAILS) for now, while we try it in our own Slack.
 export const dynamic = "force-dynamic";
 

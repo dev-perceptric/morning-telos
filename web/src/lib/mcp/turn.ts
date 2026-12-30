@@ -5,9 +5,8 @@ import { brainTools, teamContext } from "../brainServer.ts";
 import { channelTurn } from "../channelTurn.ts";
 import { rateLimiter } from "../chat.ts";
 import { teamClient } from "../claude.ts";
-import { claudeRouter } from "../router.ts";
 import { startRoutineThread, type RoutineRow } from "../routinesServer.ts";
-import { AGENTS, parseMentions, type AgentKey } from "../team.ts";
+import type { AgentKey } from "../team.ts";
 import { capTrust } from "../teamEmail.ts";
 import { loadWorkspace, teamStore } from "../teamStore.ts";
 import { teamTools } from "../teamTools.ts";
@@ -29,17 +28,16 @@ export type TurnAnswer = { threadId: string; agent: AgentKey | null; text: strin
 const log = (message: string) => console.error(message);
 
 /** Runs the team on a chat that already holds the person's message, and collects the last answer. */
-async function answer(ctx: McpCtx, threadId: string, text: string, forced: AgentKey, emit: (e: ChatEvent) => void) {
+async function answer(ctx: McpCtx, threadId: string, text: string, emit: (e: ChatEvent) => void) {
   const workspace = await loadWorkspace(ctx.db, ctx.ws);
   if (!workspace) throw new ToolError("This workspace is gone.");
   const client = teamClient();
   const base = teamStore(ctx.db, ctx.ws);
   const store: TeamStore = { ...base, prefs: async () => capTrust(await base.prefs()) };
   await runTurn(
-    { workspace, threadId, text, forced },
+    { workspace, threadId, text },
     {
       client,
-      router: client ? claudeRouter(client as Parameters<typeof claudeRouter>[0]) : null,
       store,
       emit,
       log,
@@ -53,17 +51,11 @@ function checkLimit(ctx: McpCtx) {
   if (limited(ctx.ws)) throw new ToolError("That's a lot of messages this hour. Try again soon.");
 }
 
-/** The message as the person would type it in the app: tagged with the teammate's name when it isn't already. */
-export function taggedMessage(agent: AgentKey, message: string): string {
-  return parseMentions(message).includes(agent) ? message : `@${AGENTS[agent].god} ${message}`;
-}
-
-/** Sends `message` to one teammate in this connection's chat (a new chat after 6 quiet hours) and waits for the answer. */
-export async function askTeammate(ctx: McpCtx, agent: AgentKey, message: string): Promise<TurnAnswer> {
+/** Sends `message` to Telos in this connection's chat (a new chat after 6 quiet hours) and waits for the answer. */
+export async function askTelos(ctx: McpCtx, message: string): Promise<TurnAnswer> {
   checkLimit(ctx);
-  const body = taggedMessage(agent, message);
   const out = await channelTurn(
-    { workspaceId: ctx.ws, userId: ctx.userId, body, meta: { user: ctx.email ?? ctx.userId, mcp: ctx.clientName }, thread: ctx.thread, fallbackTitle: `From ${ctx.clientName}`, now: Date.now() },
+    { workspaceId: ctx.ws, userId: ctx.userId, body: message, meta: { user: ctx.email ?? ctx.userId, mcp: ctx.clientName }, thread: ctx.thread, fallbackTitle: `From ${ctx.clientName}`, now: Date.now() },
     {
       startThread: async (w, t) => {
         const { error } = await ctx.db.from("threads").insert({ id: t.id, workspace_id: w, title: t.title, created_by: t.createdBy });
@@ -77,7 +69,7 @@ export async function askTeammate(ctx: McpCtx, agent: AgentKey, message: string)
         const { error } = await ctx.db.from("messages").insert({ thread_id: threadId, workspace_id: w, role: "user", agent: null, content, meta });
         if (error) throw new Error(`Message wasn't saved: ${error.message}`);
       },
-      runTurn: (_w, threadId, text, emit) => answer(ctx, threadId, text, agent, emit),
+      runTurn: (_w, threadId, text, emit) => answer(ctx, threadId, text, emit),
       newId: () => randomUUID(),
     },
   );
@@ -90,7 +82,7 @@ export async function runRoutineNow(ctx: McpCtx, r: RoutineRow): Promise<TurnAns
   const threadId = await startRoutineThread(ctx.db, r, { userId: ctx.userId, email: ctx.email ?? ctx.userId, now: true });
   const last: { agent: AgentKey | null; text: string } = { agent: null, text: "" };
   const approvals = new Set<number>();
-  await answer(ctx, threadId, r.instruction, r.agent, (e) => {
+  await answer(ctx, threadId, r.instruction, (e) => {
     if (e.type === "message" && e.text.trim()) Object.assign(last, { agent: e.agent, text: e.text });
     if (e.type === "approval") approvals.add(e.id);
   });

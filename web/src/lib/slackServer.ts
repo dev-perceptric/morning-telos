@@ -12,7 +12,7 @@ import { knowledgeSection } from "./knowledge.ts";
 import { knowledgeForPrompt, searchKnowledge } from "./knowledgeServer.ts";
 import { knowledgeToolSource } from "./knowledgeTools.ts";
 import { aiBlock, costOf, spendWindowStart, tokensOf } from "./meter.ts";
-import { claudeRouter, ROUTER_MODEL } from "./router.ts";
+import { quickAsk, QUICK_MODEL } from "./quickAsk.ts";
 import { open, seal } from "./sealing.ts";
 import { slackPlace } from "./slack.ts";
 import { slackBot, tradeCode, type CallDeps, type SlackConfig } from "./slackApi.ts";
@@ -70,11 +70,11 @@ async function forTeam(db: SupabaseClient, t: Thread & { chat: string }, line: L
     .filter((m) => m.role !== "note" && slackPlace(m.meta) === "channel")
     .map((m): Line => ({ at: Date.parse(m.created_at), by: m.role === "agent" ? "team" : typeof m.meta?.by === "string" ? m.meta.by : null, text: m.content }));
   return isForTeam({ root: t.root, chat: said, side: asides.read(threadKey(t), Date.now()) }, line, {
-    ask: claudeRouter(client as Parameters<typeof claudeRouter>[0], LISTEN_TIMEOUT_MS),
+    ask: quickAsk(client as Parameters<typeof quickAsk>[0], LISTEN_TIMEOUT_MS),
     log,
     onReply: async (m) => {
       const n = tokensOf(m.usage);
-      const model = m.model || ROUTER_MODEL;
+      const model = m.model || QUICK_MODEL;
       await store.recordUsage({ workspace_id: ws.id, thread_id: t.chat, agent: null, model, input_tokens: n.input, output_tokens: n.output, cache_read_tokens: n.cacheRead, cache_write_tokens: n.cacheWrite, cost_usd: costOf(model, n) });
     },
   });
@@ -157,11 +157,11 @@ export function channelOnly(db: SupabaseClient, base: TeamStore, log: Log) {
     history: async (id) => (await base.history(id)).filter((m) => slackPlace(m.meta) === "channel"),
     addMessage: (m) => base.addMessage({ ...m, meta: { ...m.meta, slack: "channel" } }),
   };
-  const context: PromptContext = async (key, w) => {
+  const context: PromptContext = async (_key, w) => {
     try {
-      return [knowledgeSection(w.name, await knowledgeForPrompt(w.id, key, KNOWLEDGE_BUDGET, db))].filter(Boolean);
+      return [knowledgeSection(w.name, await knowledgeForPrompt(w.id, KNOWLEDGE_BUDGET, db))].filter(Boolean);
     } catch (e) {
-      log(`Knowledge for ${key} in workspace ${w.id} left out: ${String((e as Error)?.message ?? e).slice(0, 300)}`);
+      log(`Knowledge in workspace ${w.id} left out: ${String((e as Error)?.message ?? e).slice(0, 300)}`);
       return [];
     }
   };
@@ -226,7 +226,7 @@ export function slackJobHandlers(db: SupabaseClient, deps: SlackServerDeps, appU
           // Like a text: every change waits for the owner's approval, even on autopilot.
           const base: TeamStore = { ...own, prefs: async () => capTrust(await own.prefs()) };
           const reach = place === "channel" ? channelOnly(db, base, log) : { store: base, context: teamContext(db, { text, log }), tools: teamTools(db, { log, extra: [brainTools(db, w)] }) };
-          await runTurn({ workspace, threadId, text }, { client, router: client ? claudeRouter(client as Parameters<typeof claudeRouter>[0]) : null, emit, log, ...reach });
+          await runTurn({ workspace, threadId, text }, { client, emit, log, ...reach });
         },
         newId: () => randomUUID(),
         log,

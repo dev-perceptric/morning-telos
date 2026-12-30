@@ -11,7 +11,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 import { hideNames } from "./cards.ts";
 import { MODELS } from "./models.ts";
-import { AGENTS, ORDER } from "./team.ts";
+import { AGENTS, LEAD } from "./team.ts";
 
 /** The model that names chats. About $0.0001 a name (tests/chatTitle.test.ts checks the math). */
 export const TITLE_MODEL = MODELS.haiku;
@@ -38,7 +38,7 @@ export function needsTitle(t: TitleState | null): boolean {
   return !String(t.title ?? "").startsWith(ROUTINE_PREFIX);
 }
 
-export const TITLE_SYSTEM = `You name a chat between a small business owner and their AI team, so the owner can find it again in a list.
+export const TITLE_SYSTEM = `You name a chat between a small business owner and Telos, their AI assistant, so the owner can find it again in a list.
 
 Rules:
 - Use 2 to ${TITLE_MAX_WORDS} words in plain English.
@@ -136,10 +136,10 @@ const NOTE_FLAGS = ["error", "blocked", "limit", "soon", "paused"];
 
 /** What a chat is called while the person has only said hello. */
 export const GREETING_TITLE = "New chat";
-// Only a hello, with or without a teammate's name: matches "hey", "Hi there!" and "good morning @Leo", not
+// Only a hello, with or without a teammate's name: matches "hey", "Hi there!" and "good morning @Telos", not
 // "hey, find me leads". https://regex101.com/?flavor=javascript&flags=i&regex=%5E(%3F%3Ahey%2B%7Chi%2B%7Chello%7Cyo%7Csup%7Ctest%7Cgood%20(%3F%3Amorning%7Cafternoon%7Cevening))(%3F%3A%20there%7C%20team%7C%20%40%3F(%3F%3Aalexander%7Cleo))%3F%24&testString=hey%0Ahey%20find%20me%20leads
-const GREETING = new RegExp(`^(?:hey+|hi+|hello+|yo|sup|test|good (?:morning|afternoon|evening))(?: (?:there|team|all|everyone|${ORDER.map((k) => AGENTS[k].god).join("|")}))?$`, "i");
-// Everything but letters and numbers, folded to one space: matches "! @" in "hi! @Leo".
+const GREETING = new RegExp(`^(?:hey+|hi+|hello+|yo|sup|test|good (?:morning|afternoon|evening))(?: (?:there|team|all|everyone|${AGENTS[LEAD].god}))?$`, "i");
+// Everything but letters and numbers, folded to one space: matches "! @" in "hi! @Telos".
 // https://regex101.com/?flavor=javascript&flags=gu&regex=%5B%5E%5Cp%7BL%7D%5Cp%7BN%7D%5D%2B&testString=hi!%20%40Leo
 const NOT_WORDS = /[^\p{L}\p{N}]+/gu;
 /** True when a message is only a hello, which doesn't say what the chat is about. */

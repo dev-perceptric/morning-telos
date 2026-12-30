@@ -1,4 +1,4 @@
-// The side panel: chat with the team, approvals and settings. It reads the open tab only when the person clicks
+// The side panel: chat with Telos, approvals and settings. It reads the open tab only when the person clicks
 // (Use this page, a quick action, Draft a reply, Show Space, Save this page, or a right-click item), never in the background,
 // and never a page on the block list or with a password box (src/guard.js, src/page.js). It never clicks, submits
 // or sends anything on a page: "Put in reply box" only types the draft into Gmail's box for the person to send.
@@ -8,12 +8,12 @@ import { call } from "./api.js";
 import { chatBody, inlineParts, plainReply, readLines, splitBlanks } from "./chat.js";
 import { CONNECT_PATH, LIMITS, PRIVACY_URL, SHOT_MAX } from "./config.js";
 import { h, patchKids } from "./draw.js";
-import { hasReplyBox, insertReply, pickReplyAgent, readEmail, readPeople } from "./gmail.js";
+import { hasReplyBox, insertReply, readEmail, readPeople } from "./gmail.js";
 import { BLOCK_LINES, blockReason } from "./guard.js";
 import { peekPage, readPage } from "./page.js";
-import { domainOf, draftMessage, quickMessage, REWRITE, shownText } from "./quick.js";
+import { domainOf, DRAFT, quickMessage, REWRITE, shownText } from "./quick.js";
 import { emailUrl, spaceFacts } from "./space.js";
-import { AGENTS, byKey, insertMention, mentionMatches, mentionQuery, parseMentions } from "./team.js";
+import { TELOS } from "./team.js";
 
 const NEED_CLICK = "Chrome needs a click first. Press the Morning Telos button in the toolbar while on this page, then try again.";
 const GMAIL = "https://mail.google.com/";
@@ -27,7 +27,7 @@ const S = {
   tab: "chat",
   threadId: null,
   items: [],
-  // What the team is doing right now: { agent, text }, newest last.
+  // What Telos is doing right now: { text }, newest last.
   steps: [],
   busy: false,
   // Buttons at work, by name: "busy" shows a spinner in the button, "done" a tick.
@@ -39,7 +39,6 @@ const S = {
   line: { text: "", tone: "" },
   gmail: { tabId: null, box: false, open: false },
   space: null,
-  mention: { open: false, list: [], at: 0 },
   menu: false,
   draft: "",
 };
@@ -156,19 +155,13 @@ function logo() {
   return h("span", { class: "logo", "aria-hidden": "true" }, s);
 }
 
-/** Text with **bold** and @tags, as text nodes only. */
+/** Text with **bold**, as text nodes only. */
 function richText(text) {
-  const out = [];
-  for (const part of inlineParts(String(text))) {
-    const pieces = part.text.split(/(@(?:Alexander|Midas|Irene|Cleo|Cyrus|Leo|Theseus|Archon)\b)/);
-    const nodes = pieces.map((p, i) => (i % 2 ? h("span", { class: "mention", text: p }) : document.createTextNode(p)));
-    out.push(part.bold ? h("b", {}, nodes) : nodes);
-  }
-  return out.flat();
+  return inlineParts(String(text)).map((part) => (part.bold ? h("b", { text: part.text }) : document.createTextNode(part.text)));
 }
 
-const noFace = new Set();
-const face = (key) => h("img", { class: noFace.has(key) ? "av gone" : "av", alt: "", src: `${S.auth?.app ?? ""}/img/agents/${key}-f.webp`, onerror: () => (noFace.add(key), render()) });
+let noFace = false;
+const face = () => h("img", { class: noFace ? "av gone" : "av", alt: "", src: `${S.auth?.app ?? ""}/img/telos.webp`, onerror: () => ((noFace = true), render()) });
 const appUrl = (path = "") => `${S.auth?.app ?? "https://chat.morningtelos.com"}${path}`;
 
 /** A button that shows its own progress. The three faces share one spot, so its width never changes. */
@@ -217,7 +210,7 @@ function welcomeView() {
     "div",
     { class: "welcome", enter: true },
     logo(),
-    h("h1", { text: "Your AI team, next to every page" }),
+    h("h1", { text: "Telos, next to every page" }),
     h("p", { text: "Sign in on chat.morningtelos.com. If you are already signed in there, it takes one click. The extension never asks for your password." }),
     h("button", { class: "btn primary full", type: "button", onclick: () => chrome.tabs.create({ url: appUrl(CONNECT_PATH) }) }, "Sign in"),
     S.line.text ? h("p", { class: `says ${S.line.tone}`, role: "status", text: S.line.text }) : null,
@@ -247,10 +240,10 @@ function actions() {
     S.gmail.box && { icon: "mail", label: "Draft a reply", short: "Draft a reply", hint: "Written from the open email, for you to send", run: draftReply, main: !S.items.some((it) => it.draftTab) },
     mail && S.me?.staff && !S.space && { icon: "client", label: "Show Space", short: "Show Space", hint: "Notes, to-dos and your last meeting", run: showSpace, main: !S.gmail.box },
     { icon: "lines", label: mail ? "Summarize this email" : "Summarize this page", short: "Summarize", hint: "The main points in a few lines", run: () => quickAction("summary") },
-    { icon: "lead", label: "Save as a lead", short: "Save as a lead", hint: "Midas adds them to your CRM after your OK", run: () => quickAction("lead") },
+    { icon: "lead", label: "Save as a lead", short: "Save as a lead", hint: "Added to your CRM after your OK", run: () => quickAction("lead") },
     !mail && { icon: "search", label: "Check this site", short: "Check this site", hint: "Its Google traffic and best keywords", run: () => quickAction("check") },
     { icon: "clip", label: mail ? "Attach this email" : "Attach this page", short: "Attach", hint: "Then ask your own question about it", run: usePage },
-    { icon: "book", label: "Save to Knowledge", short: "Save", hint: "Your team reads it from now on", run: savePage },
+    { icon: "book", label: "Save to Knowledge", short: "Save", hint: "Telos reads it from now on", run: savePage },
   ];
   return list.filter(Boolean);
 }
@@ -263,9 +256,9 @@ function startView() {
   return h(
     "div",
     { class: "empty", key: "start", enter: true },
-    h("div", { class: "faces" }, AGENTS.slice(0, 5).map((a) => face(a.key))),
-    h("h2", { text: "What can your team do for you?" }),
-    h("p", { text: "Pick one to start, or type @ to ask someone by name." }),
+    h("div", { class: "faces" }, face()),
+    h("h2", { text: "What can I take off your plate?" }),
+    h("p", { text: "Pick one to start, or ask me anything." }),
     h("div", { class: "acts" }, actions().slice(0, START).map(actionRow)),
   );
 }
@@ -305,35 +298,19 @@ function chatView() {
   const box = h("textarea", {
     id: "box",
     rows: "1",
-    placeholder: "Message your team",
+    placeholder: "Message Telos",
     "aria-label": "Message",
     oninput: (e) => {
       S.draft = e.target.value;
-      updateMentions(e.target);
       render();
     },
     onkeydown: onKey,
   });
   box.value = S.draft;
-  const pop = S.mention.open
-    ? h(
-        "div",
-        { class: "mpop", role: "listbox", key: "tag" },
-        S.mention.list.map((k, i) =>
-          h(
-            "button",
-            { type: "button", class: i === S.mention.at ? "on" : "", role: "option", onmousedown: (e) => (e.preventDefault(), pickMention(k)) },
-            face(k),
-            h("span", {}, byKey(k).god, h("small", { text: byKey(k).name })),
-          ),
-        ),
-      )
-    : null;
   const menu = S.menu ? h("div", { class: "mpop", id: "menu", key: "menu", enter: true, exit: "fade" }, actions().map((a) => h("button", { type: "button", onclick: () => ((S.menu = false), a.run()) }, icon(ICONS[a.icon]), h("span", {}, a.label, h("small", { text: a.hint }))))) : null;
   const composer = h(
     "div",
     { class: "composer" },
-    pop,
     menu,
     box,
     h(
@@ -348,13 +325,13 @@ function chatView() {
   return h("div", { class: "view", key: "chat-tab" }, spaceView(), chat, h("div", { class: "dock" }, toasts(), quick, attach, composer));
 }
 
-/** The team at work: what's done with a tick, and what's happening now. */
+/** Telos at work: what's done with a tick, and what's happening now. */
 function stepsView() {
   const now = S.steps.at(-1);
   return h(
     "div",
     { class: "steps", key: "steps", enter: true, role: "status" },
-    h("span", { class: "orb" }, face(now.agent)),
+    h("span", { class: "orb" }, face()),
     h("ol", {}, S.steps.slice(-4).map((st) => h("li", { key: st, enter: true, "aria-current": st === now ? "step" : null }, icon(ICONS.tick), h("span", { text: st.text })))),
   );
 }
@@ -371,20 +348,19 @@ function drawItem(it) {
   if (it.kind === "note") return h("div", { class: "note", text: it.text });
   if (it.kind === "approval")
     return h("div", { class: "card row" }, h("div", { class: "grow" }, h("div", { class: "meta", text: "Waiting for your OK" }), h("b", { text: it.title })), h("button", { type: "button", class: "btn", onclick: () => switchTab("approvals") }, "Review"));
-  const a = byKey(it.agent);
-  if (it.draftTab && !it.error) return draftView(it, a);
-  return h("div", { class: `msg${it.error ? " err" : ""}` }, face(a.key), h("div", { class: "body" }, h("div", { class: "who" }, a.god, h("span", { text: ` ${a.name}` })), richText(it.text)));
+  if (it.draftTab && !it.error) return draftView(it);
+  return h("div", { class: `msg${it.error ? " err" : ""}` }, face(), h("div", { class: "body" }, h("div", { class: "who" }, TELOS.god), richText(it.text)));
 }
 
 /** A reply for Gmail, with any [blank] the person still has to fill in marked. */
-function draftView(it, a) {
+function draftView(it) {
   const parts = splitBlanks(plainReply(it.text));
   const blanks = parts.filter((p) => p.blank);
   const n = S.items.indexOf(it);
   return h(
     "article",
     { class: "reply" },
-    h("div", { class: "hd" }, face(a.key), `${a.god}'s draft`),
+    h("div", { class: "hd" }, face(), `${TELOS.god}'s draft`),
     h("div", { class: "tx" }, parts.map((p) => (p.blank ? h("mark", { class: "blank", text: p.text }) : p.text))),
     h("p", { class: blanks.length ? "warn" : "warn calm", text: blanks.length ? `Fill in ${blanks[0].text}${blanks.length > 1 ? ` and ${blanks.length - 1} more` : ""} before you send.` : "Read it over before you send." }),
     h(
@@ -406,47 +382,10 @@ async function copyDraft(it) {
 }
 
 function onKey(e) {
-  if (S.mention.open) {
-    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-      e.preventDefault();
-      const n = S.mention.list.length;
-      S.mention.at = (S.mention.at + (e.key === "ArrowDown" ? 1 : n - 1)) % n;
-      return render();
-    }
-    if (e.key === "Enter" || e.key === "Tab") {
-      e.preventDefault();
-      return pickMention(S.mention.list[S.mention.at]);
-    }
-    if (e.key === "Escape") {
-      S.mention.open = false;
-      return render();
-    }
-  }
   if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
     e.preventDefault();
     void sendTyped();
   }
-}
-
-function updateMentions(box) {
-  const q = mentionQuery(box.value.slice(0, box.selectionStart));
-  const list = q === null ? [] : mentionMatches(q);
-  const open = list.length > 0;
-  if (open !== S.mention.open || list.join() !== S.mention.list.join()) {
-    S.mention = { open, list, at: 0 };
-    render();
-  }
-}
-
-function pickMention(key) {
-  const box = document.getElementById("box");
-  const out = insertMention(box.value, box.selectionStart, key);
-  S.draft = out.text;
-  S.mention = { open: false, list: [], at: 0 };
-  render();
-  const b = document.getElementById("box");
-  b.focus();
-  b.setSelectionRange(out.cursor, out.cursor);
 }
 
 function newChat() {
@@ -480,7 +419,7 @@ async function loadThread() {
     if (m.role === "user") S.items.push({ kind: "user", text: m.content, page: m.page });
     else if (m.role === "note") S.items.push({ kind: "note", text: m.content.split(":")[0] });
     else {
-      S.items.push({ kind: "agent", agent: AGENTS.some((a) => a.key === m.agent) ? m.agent : "chief", text: m.content, error: m.error });
+      S.items.push({ kind: "agent", text: m.content, error: m.error });
       for (const ap of m.approvals) if (typeof ap?.id === "number") S.items.push({ kind: "approval", id: ap.id, title: String(ap.title ?? "A change") });
     }
   }
@@ -493,7 +432,7 @@ async function sendTyped() {
   await send(text, { page: S.attached });
 }
 
-/** Sends one message, with the attached page when there is one, and shows the team's replies as they arrive. */
+/** Sends one message, with the attached page when there is one, and shows Telos's replies as they arrive. */
 async function send(text, { page = null, draftTab = null } = {}) {
   if (S.busy || !S.ws) return;
   S.busy = true;
@@ -505,10 +444,10 @@ async function send(text, { page = null, draftTab = null } = {}) {
   S.attached = null;
   S.shot = null;
   S.shotWanted = false;
-  const step = (agent, t) => {
-    if (S.steps.at(-1)?.text !== t) S.steps.push({ agent, text: t });
+  const step = (t) => {
+    if (S.steps.at(-1)?.text !== t) S.steps.push({ text: t });
   };
-  S.steps = [{ agent: parseMentions(text)[0] ?? S.items.findLast((it) => it.agent)?.agent ?? "chief", text: "Sending", first: true }];
+  S.steps = [{ text: "Sending", first: true }];
   render();
   let waiting = [];
   try {
@@ -534,12 +473,11 @@ async function send(text, { page = null, draftTab = null } = {}) {
         return;
       }
       if (S.steps[0]?.first && ["status", "tool"].includes(e.type)) S.steps = [];
-      if (e.type === "status") step(e.agent, `${byKey(e.agent).god} is ${String(e.text).toLowerCase()}`);
-      else if (e.type === "tool") step(e.agent, String(e.text));
-      else if (e.type === "handoff") S.items.push({ kind: "note", text: `${byKey(e.from).god} handed this to ${byKey(e.to).god}` });
+      if (e.type === "status") step(`${TELOS.god} is ${String(e.text).toLowerCase()}`);
+      else if (e.type === "tool") step(String(e.text));
       else if (e.type === "approval") waiting.push({ kind: "approval", id: e.id, title: e.title });
       else if (e.type === "message") {
-        S.items.push({ kind: "agent", agent: e.agent, text: e.text, error: Boolean(e.error || e.blocked), draftTab });
+        S.items.push({ kind: "agent", text: e.text, error: Boolean(e.error || e.blocked), draftTab });
         S.items.push(...waiting);
         waiting = [];
         S.steps = [];
@@ -670,7 +608,7 @@ async function saveToKnowledge({ title, body, sourceUrl }) {
   if (!S.ws) return;
   say("Saving to Knowledge", "busy");
   const r = await api("/api/knowledge", { method: "POST", body: { workspaceId: S.ws.id, title, body, sourceUrl } });
-  say(r.ok ? "Saved to Knowledge. Your team reads it from now on." : r.error, r.ok ? "ok" : "bad");
+  say(r.ok ? "Saved to Knowledge. Telos reads it from now on." : r.error, r.ok ? "ok" : "bad");
 }
 
 // ─────────────── Gmail ───────────────
@@ -680,10 +618,9 @@ async function draftReply() {
   if (r.error) return say(r.error, "bad");
   if (r.page.kind !== "email") return say("Open the email in Gmail first.", "bad");
   const typed = S.draft.trim();
-  const agent = pickReplyAgent(r.page, typed);
   S.draft = "";
   const extra = typed ? `\n\n${typed}` : "";
-  await send(`${draftMessage(agent)}${extra}`, { page: r.page, draftTab: r.tab.id });
+  await send(`${DRAFT}${extra}`, { page: r.page, draftTab: r.tab.id });
 }
 
 async function putInReplyBox(it) {
@@ -876,12 +813,11 @@ function approvalsView() {
   const list = h("div", {});
   if (!S.approvals.length) list.append(h("div", { class: "clear", enter: true }, h("span", { class: "big" }, icon(ICONS.tick)), h("h2", { text: "All caught up" }), h("p", { text: "Nothing is waiting for your OK." })));
   for (const ap of S.approvals) {
-    const a = byKey(ap.agent);
     list.append(
       h(
         "div",
         { class: "card", key: `ap${ap.id}`, exit: "fold" },
-        h("div", { class: "msg" }, face(a.key), h("div", { class: "grow" }, h("b", { text: ap.title }), h("div", { class: "meta", text: `From ${a.god}` }))),
+        h("div", { class: "msg" }, face(), h("div", { class: "grow" }, h("b", { text: ap.title }), h("div", { class: "meta", text: `From ${TELOS.god}` }))),
         ap.why ? h("p", { class: "why", text: ap.why }) : null,
         h(
           "div",

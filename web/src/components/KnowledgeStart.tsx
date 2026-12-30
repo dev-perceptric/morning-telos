@@ -152,8 +152,8 @@ function KnowledgeStart({ sb, ws, onDone }: { sb: SupabaseClient; ws: Workspace;
     <div className="auth kstart-p">
       <div className="auth-card kstart">
         <Mark />
-        <h1>Teach your team your business</h1>
-        <p className="sub">They read this before every reply, post and quote. You can change it any time in Knowledge.</p>
+        <h1>Teach Telos your business</h1>
+        <p className="sub">Telos reads this before every reply, post and quote. You can change it any time in Knowledge.</p>
 
         <SiteLine site={site} state={state} busy={busy === "site"} editable={can(ws.role, "editSettings")} onRead={(v) => void run("site", () => read(v))} />
 

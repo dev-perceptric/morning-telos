@@ -9,7 +9,6 @@ import subprocess
 import build_agent
 import build_service as B
 import build_use_case as U
-from build_menu import TEAM
 
 URL = "https://morningtelos.com/pricing/"
 SIGN_UP = "https://chat.morningtelos.com/#signup"
@@ -23,27 +22,23 @@ SMALL, BIG = DATA["packs"]
 DAYS = DATA["days"]
 num = "{:,}".format
 
-TITLE = f"Pricing: Your AI Team From ${STARTER['price']} a Month | Morning Telos"
-DESC = f"Try all eight AI teammates free for {DAYS} days, no card needed. Then pick Starter at ${STARTER['price']} a month or Pro at ${PRO['price']}. Cancel anytime."
+TITLE = f"Pricing: Your AI Assistant From ${STARTER['price']} a Month | Morning Telos"
+DESC = f"Try Telos free for {DAYS} days, no card needed. Then pick Starter at ${STARTER['price']} a month or Pro at ${PRO['price']}. Cancel anytime."
 
 FAQS = [
-    ("What&rsquo;s a credit?", "Credits pay for the thinking your AI team does. A quick question uses a few, and a long job with lots to read uses more. Routines use them too. The menu on each chat shows how many credits that chat has used."),
-    ("What happens when my credits run out?", "Your team pauses until your credits reset. If you don&rsquo;t want to wait, you can buy more credits or move up to Pro. We never buy more for you, so there&rsquo;s no surprise bill."),
-    ("Do unused credits roll over?", "Your plan&rsquo;s monthly credits start fresh each month, so what&rsquo;s left doesn&rsquo;t carry over. Credits you buy on top never expire, and your team only touches them once the monthly ones are gone."),
+    ("What&rsquo;s a credit?", "Credits pay for the thinking Telos does. A quick question uses a few, and a long job with lots to read uses more. Automations use them too. The menu on each chat shows how many credits that chat has used."),
+    ("What happens when my credits run out?", "Telos pauses until your credits reset. If you don&rsquo;t want to wait, you can buy more credits or move up to Pro. We never buy more for you, so there&rsquo;s no surprise bill."),
+    ("Do unused credits roll over?", "Your plan&rsquo;s monthly credits start fresh each month, so what&rsquo;s left doesn&rsquo;t carry over. Credits you buy on top never expire, and Telos only touches them once the monthly ones are gone."),
     ("Do I pay for each person?", "No. The price covers your whole workspace. Invite the people you work with, and everyone shares the same credits."),
     ("Do I need a card to try it?", f"No. You get {DAYS} days and {num(TRIAL['credits'])} credits with just your email. If you pick a plan during the trial, you still keep your free days, and your card is charged after they end."),
     ("Can I cancel or switch plans?", "Yes, anytime, from Billing in the app. If you cancel, your plan keeps working until the end of the month you paid for. If you switch, we charge or credit the difference right away."),
-    ("What happens if I don&rsquo;t pick a plan?", "Your team stops working when the trial ends. Your chats, knowledge and settings stay saved. After 30 days we delete the SEO work and the social media posts and channels, so pick a plan before then if you want to keep those."),
+    ("What happens if I don&rsquo;t pick a plan?", "Telos stops working when the trial ends. Your chats, knowledge and settings stay saved. After 30 days we delete the SEO work and the social media posts and channels, so pick a plan before then if you want to keep those."),
 ]
 
 CSS = '''
   .pr-hero { padding: 72px 0 0; text-align: center; }
   .pr-hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(40px, 5.4vw, 72px); line-height: 1.05; letter-spacing: -.03em; margin: 0 auto 18px; max-width: 15ch; text-wrap: balance; }
   .pr-hero .lead { margin: 0 auto; max-width: 54ch; }
-  .pr-team { display: flex; justify-content: center; margin: 0 0 26px; }
-  .pr-team a { flex: none; }
-  .pr-team img { display: block; max-width: none; width: 52px; height: 52px; border-radius: 50%; object-fit: cover; background: var(--ivory-2); box-shadow: 0 0 0 3px var(--white); margin-left: -9px; transition: transform .3s var(--ease); }
-  .pr-team a:hover img { transform: translateY(-6px); }
   .pr-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 52px; text-align: left; align-items: stretch; }
   .pr-card { position: relative; display: flex; flex-direction: column; padding: 28px; border-radius: 24px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line-2); }
   .pr-card.main { box-shadow: inset 0 0 0 2px var(--clay), 0 30px 60px -40px rgba(138,58,28,.55); }
@@ -85,15 +80,21 @@ CSS = '''
   .pr-talk h2 { font-size: 24px; font-weight: 600; letter-spacing: -.01em; }
   .pr-talk p { margin-top: 5px; color: var(--ink-3); }
   .pr-talk .btn { flex: none; }
-  .pr .faq { padding-top: 110px; }
   @media (max-width: 1000px) { .pr-cards { grid-template-columns: minmax(0, 1fr); gap: 30px; max-width: 520px; margin-left: auto; margin-right: auto; } .pr-more { grid-template-columns: minmax(0, 1fr); gap: 20px; } .pr-more .copy { order: -1; padding: 0; } .pr-more > img { max-width: 300px; } .pr-all { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 640px) { .pr-hero { padding-top: 40px; } .pr-team img { width: 42px; height: 42px; } .pr-sec, .pr .faq { padding-top: 76px; } .pr-table { font-size: 14.5px; } .pr-table th, .pr-table td { padding: 13px 6px; } .pr-table tbody th small { font-size: 13px; } .pr-packs { gap: 10px; } .pr-pack { padding: 12px 14px 16px; } .pr-pack b { font-size: 17px; } .pr-all { gap: 26px 20px; } .pr-talk { flex-direction: column; align-items: flex-start; padding: 24px; } }
+  @media (max-width: 640px) { .pr-hero { padding-top: 40px; } .pr-sec { padding-top: 76px; } .pr-table { font-size: 14.5px; } .pr-table th, .pr-table td { padding: 13px 6px; } .pr-table tbody th small { font-size: 13px; } .pr-packs { gap: 10px; } .pr-pack { padding: 12px 14px 16px; } .pr-pack b { font-size: 17px; } .pr-all { gap: 26px 20px; } .pr-talk { flex-direction: column; align-items: flex-start; padding: 24px; } }
+  .pr-hero { text-align: left; padding: 72px 0 96px; background: var(--dots); }
+  .pr-hero h1 { font-weight: 300; letter-spacing: -.045em; line-height: 1.04; }
+  .pr-hero h1, .pr-hero .lead { margin: 0; max-width: none; }
+  .pr-card { border-radius: 18px; } .pr-card.main { box-shadow: inset 0 0 0 1.5px var(--clay); }
+  .pr-price b { font-weight: 300; }
+  .pr-sec { padding-top: 96px; padding-bottom: 96px; }
+  .pr-more { align-items: center; } .pr-more .copy { padding: 0; }
+  .pr-pack { background: var(--white); box-shadow: var(--ring); }
+  @media (max-width: 760px) { .pr-hero { padding: 40px 0 72px; } .pr-sec { padding-top: 72px; padding-bottom: 72px; } }
 '''
 
 
-OLD_LINE = "<p>Tell us where your business is headed and where it is stuck. We'll map your highest-leverage first move.</p>"
-assert OLD_LINE in B.FINAL
-FINAL = B.FINAL.replace(OLD_LINE, f"<p>Hand over one job today and see what comes back. It&rsquo;s free for {DAYS} days, and you don&rsquo;t need a card.</p>")
+FINAL = B.final(f"Hand over one job today and see what comes back. It&rsquo;s free for {DAYS} days, and you don&rsquo;t need a card.")
 
 
 def card(p, art, line, credits, cta, points, main=False):
@@ -112,17 +113,15 @@ def card(p, art, line, credits, cta, points, main=False):
 def page():
     schema = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Morning Telos", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": URL,
               "offers": [{"@type": "Offer", "name": p["name"], "price": str(p["price"]), "priceCurrency": "USD"} for p in (TRIAL, STARTER, PRO)]}
-    fig_css = "\n".join(x for x in U.CSS.split("\n") if x.strip().startswith(".fig"))
-    extra = f'<link rel="canonical" href="{URL}">\n<script type="application/ld+json">{json.dumps(schema)}</script>\n<style>{CSS}{fig_css}\n</style>\n'
+    extra = f'<link rel="canonical" href="{URL}">\n<script type="application/ld+json">{json.dumps(schema)}</script>\n<style>{CSS}\n</style>\n'
     head = re.sub(r"<title>.*?</title>", f"<title>{TITLE}</title>", B.HEAD, count=1)
     head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{DESC}">', head, count=1)
     sheet = '<link rel="stylesheet" href="/assets/site.css">'
     head = head.replace(sheet, sheet + "\n" + extra, 1)
 
-    team = "".join(f'<a href="/ai-employees/{slug}/" title="{name}"><img src="/img/team/{name.split()[0].lower()}-face.webp" alt="{name}" width="52" height="52"></a>' for name, _, slug in TEAM)
     cards = "".join([
-        card(TRIAL, "sprout", "Meet the team and try a few jobs.", f"<b>{num(TRIAL['credits'])} credits</b> to try it with", "Start free trial",
-             ["All eight AI teammates", "Every app we connect to", "No card and no sales call", "They ask before they send, unless you tell them not to"]),
+        card(TRIAL, "sprout", "Give Telos a few jobs and see.", f"<b>{num(TRIAL['credits'])} credits</b> to try it with", "Start free",
+             ["Telos, with nothing held back", "Every app we connect to", "No card and no sales call", "It asks before it sends, unless you tell it not to"]),
         card(STARTER, "table", "For owners handing off the daily work.", f"<b>{num(STARTER['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
              ["Everything in the trial, every month", f"{STARTER['meetingNotes']} meetings a month with notes written for you", f"{STARTER['leadSearches']} searches a day for new leads", "Buy more credits when you need them"], True),
         card(PRO, "dominoes", "For busy teams with more to hand off.", f"<b>{num(PRO['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
@@ -131,36 +130,34 @@ def page():
     packs = "".join(f'<div class="pr-pack"><svg class="fig" data-level="coins" data-value="{level}" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>{num(k["credits"])} credits</b><span>${k["price"]}, one time</span></div>' for k, level in ((SMALL, .25), (BIG, .95)))
     rows = "".join(f'<tr><th scope="row">{name}<small>{note}</small></th>' + "".join(f"<td>{num(p[key])}</td>" for p in (TRIAL, STARTER, PRO)) + "</tr>" for name, note, key in [
         ("AI credits", "Each month. The trial&rsquo;s last the whole trial.", "credits"),
-        ("Lead searches a day", "Midas finds up to 25 people each time.", "leadSearches"),
+        ("Lead searches a day", "Telos finds up to 25 people each time.", "leadSearches"),
         ("Meetings with notes", "Each month, written up with the next steps.", "meetingNotes"),
-        ("AI search questions", "Theseus checks daily if AI tools mention you.", "aiQuestions"),
+        ("AI search questions", "Telos checks daily if AI tools mention you.", "aiQuestions"),
     ])
     both = "".join(f"<div>{U.figure(art)}<h3>{t}</h3><p>{d}</p></div>" for art, t, d in [
-        ("bubbles", "All eight teammates", "Sales, support, email, social, SEO and more, on every plan."),
+        ("bubbles", "Every kind of job", "Email, leads, meetings, posts, SEO and automations, on every plan."),
         ("plug", "Your apps", "Connect Gmail, Slack, HubSpot, QuickBooks and the others at no extra cost."),
-        ("clock", "Routines", "Jobs that run by themselves every day or every week."),
-        ("stamp", "Your OK first", "They draft and you approve. Turn on autopilot when you trust them."),
-        ("mailbox", "Slack", "Message your team where you already talk."),
-        ("book", "One shared memory", "Teach them your business once, and all eight know it."),
+        ("dominoes", "Automations", "Jobs that run by themselves, on a schedule or when something happens."),
+        ("stamp", "Your OK first", "Telos drafts and you approve. Turn on autopilot if you come to trust it."),
+        ("mailbox", "Slack", "Message Telos where you already talk."),
+        ("book", "A good memory", "Teach Telos your business once, and it remembers in every chat."),
     ])
     return head + f'''<main id="top" class="pr">
   <section class="pr-hero">
     <div class="wrap">
-      <div class="pr-team">{team}</div>
-      <h1>The whole team, for <span class="clay">${STARTER["price"]} a month.</span></h1>
-      <p class="lead">One price covers all eight AI teammates and everyone at your business. Try them free for {DAYS} days first.</p>
+      <div class="split"><h1>One assistant for everything, <span class="clay">${STARTER["price"]} a month.</span></h1>
+      <p class="lead">One price covers every kind of job and everyone at your business. Try it free for {DAYS} days first, so you know what you&rsquo;re paying for.</p></div>
       <div class="pr-cards">{cards}</div>
       <p class="pr-note">Prices are in US dollars. Cancel anytime. Already have an account? <a href="https://chat.morningtelos.com/billing"><u>Pick a plan in Billing</u></a></p>
     </div>
   </section>
   <section class="pr-sec wrap">
     <div class="pr-more">
-      <img src="/img/team/midas-scales.webp" alt="Midas the Merchant holding a small pair of scales" width="900" height="991" loading="lazy">
       <div class="copy">
         <h2 class="big">Busy month? Add credits.</h2>
-        <p class="lead">Buy a pack when a big job comes up. These credits never expire, and your team uses your monthly ones first. You&rsquo;ll need Starter or Pro to buy them.</p>
-        <div class="pr-packs">{packs}</div>
+        <p class="lead">Buy a pack when a big job comes up. These credits never expire, and Telos uses your monthly ones first. You&rsquo;ll need Starter or Pro to buy them.</p>
       </div>
+      <div class="pr-packs">{packs}</div>
     </div>
   </section>
   <section class="pr-sec wrap">

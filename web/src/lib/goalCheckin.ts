@@ -12,7 +12,7 @@ import { applyReading, checkinPrompt, METRIC_SOURCE, type GoalRow } from "./goal
 import type { Handler } from "./jobs.ts";
 import { aiBlock, spendWindowStart } from "./meter.ts";
 import { ROUTINE_MODEL } from "./models.ts";
-import { AGENTS } from "./team.ts";
+import { LEAD } from "./team.ts";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -40,10 +40,10 @@ export function checkinHandler(deps: CheckinDeps): Handler {
     // Done, stopped or deleted since it was queued: nothing to do.
     if (!g || g.status !== "active") return { status: "done" };
     const workspace = await deps.workspace(ws);
-    if (!workspace || AGENTS[g.agent].soon) return { status: "done" };
+    if (!workspace) return { status: "done" };
     const store = deps.store(ws);
     const prefs = await store.prefs();
-    if (prefs[g.agent]?.enabled === false) return { status: "done" };
+    if (prefs[LEAD]?.enabled === false) return { status: "done" };
     const client = deps.client();
     if (!client) return { status: "done" };
     const now = deps.now?.() ?? Date.now();
@@ -62,7 +62,7 @@ export function checkinHandler(deps: CheckinDeps): Handler {
     await store.addMessage({ thread_id: g.thread_id, workspace_id: ws, role: "note", agent: g.agent, content: text, meta: { checkin: g.id, week: job.payload.week ?? null } });
     await (deps.runTurn ?? realRunTurn)(
       // A weekly check-in is a routine too, so it runs on the routine model.
-      { workspace, threadId: g.thread_id, text, forced: g.agent, model: ROUTINE_MODEL },
+      { workspace, threadId: g.thread_id, text, model: ROUTINE_MODEL },
       { client, store, emit: () => {}, log: deps.log, now: deps.now, tools: deps.tools(ws), context: deps.context(text) },
     );
     return { status: "done" };

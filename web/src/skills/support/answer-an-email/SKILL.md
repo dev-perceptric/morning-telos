@@ -18,7 +18,7 @@ One customer, one clear and kind answer, from what the business really offers.
 - search_knowledge: hours, prices, policies, how-tos and the tone.
 - app_search_actions: shows the connected email and help desk apps and their actions.
 - app_action: reads the thread or ticket, and sends the reply after the owner approves.
-- remember: saves a new answer the owner gives you, so the team knows it next time.
+- remember: saves a new answer the owner gives you, so you know it next time.
 
 ## Steps
 1. Read the whole message, or the thread with app_action. Find what the customer wants.

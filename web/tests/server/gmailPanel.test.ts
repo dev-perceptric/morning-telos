@@ -63,17 +63,15 @@ const fetcher = (async (input: RequestInfo | URL, init?: RequestInit) => {
 let asked: { system: string; user: string }[] = [];
 const claude: AskClaude = async (r) => {
   asked.push(r);
-  return { text: r.system.startsWith("You are Irene") ? JSON.stringify({ answer: "I'd send <prices> today." }) : JSON.stringify({ body: "Hi Bo, it's [price]. Ana" }), stopReason: "end_turn", model: r.model, usage: { input_tokens: 10, output_tokens: 10 } };
+  return { text: r.system.startsWith("You are Telos") ? JSON.stringify({ answer: "I'd send <prices> today." }) : JSON.stringify({ body: "Hi Bo, it's [price]. Ana" }), stopReason: "end_turn", model: r.model, usage: { input_tokens: 10, output_tokens: 10 } };
 };
 
 let db: ReturnType<typeof fakeDb>;
-let staff = "ana@telos.test";
 beforeEach(() => {
   thread = [fromBo()];
   posted = [];
   asked = [];
   gmailCalls = 0;
-  staff = "ana@telos.test";
   db = fakeDb({}, { autoId: ["space_items"] });
   const box = (o: Record<string, unknown>) => ({ id: "b1", workspace_id: WS, user_id: ANA, toolkit: "gmail", composio_account: "ca_1", address: "ana@bakery.test", status: "active", organize: true, drafts: true, voice: "Short.", labels: {}, failures: 0, updated_at: "2026-12-26", ...o });
   Object.assign(db.tables, {
@@ -100,7 +98,7 @@ async function call(o: { act?: string; params?: Record<string, string>; forms?: 
     authorizationEventObject: { userOAuthToken: "user-token", userIdToken: o.person ?? token(PERSON) },
     ...(o.home ? {} : { gmail: { messageId: "m1", accessToken: "open-email-token" } }),
   };
-  const res = await gmailPanel(new Request(PANEL, { method: "POST", headers: { Authorization: `Bearer ${o.google ?? token(GOOGLE)}` }, body: JSON.stringify(body) }), { db: client(), project: o.project ?? PROJECT, links: { app: "https://app.test", panel: PANEL }, staff, log: (m) => void logs.push(m), fetch: fetcher, claude });
+  const res = await gmailPanel(new Request(PANEL, { method: "POST", headers: { Authorization: `Bearer ${o.google ?? token(GOOGLE)}` }, body: JSON.stringify(body) }), { db: client(), project: o.project ?? PROJECT, links: { app: "https://app.test", panel: PANEL }, log: (m) => void logs.push(m), fetch: fetcher, claude });
   const out = (await res.json()) as Out;
   return { status: res.status, card: JSON.stringify(out.action?.navigations[0].pushCard ?? out.renderActions?.action.navigations?.[0].updateCard ?? null), notice: out.renderActions?.action.notification?.text ?? "" };
 }
@@ -120,13 +118,10 @@ test("only Google's calls for our own add-on get in", async () => {
   assert.equal(gmailCalls, 0);
 });
 
-test("whose panel it is comes from their Google token, and only a staff person who connected that Gmail sees anything", async () => {
+test("whose panel it is comes from their Google token, and only the person who connected that Gmail sees anything", async () => {
   assert.match((await call({ person: token({ ...PERSON, aud: "999-x.apps.googleusercontent.com" }) })).card, /didn't tell us who you are/);
   assert.match((await call({ person: token(PERSON, stranger.privateKey) })).card, /didn't tell us who you are/);
   assert.match((await call({ person: token({ ...PERSON, email: "eve@evil.test" }) })).card, /Connect this Gmail in Morning Telos first/);
-  staff = "";
-  assert.match((await call()).card, /isn't open to everyone yet/);
-  staff = "ana@telos.test";
   db.tables.mailboxes.push({ ...db.tables.mailboxes[0], id: "b2", workspace_id: OTHER, user_id: "someone-else" });
   assert.match((await call()).card, /More than one person connected this Gmail/);
   assert.equal(gmailCalls, 0);
@@ -141,7 +136,7 @@ test("home lists what this person has to answer, and nobody else's email", async
 
 test("an open email shows its label, its client's Space from this workspace, and a button to write a reply", async () => {
   const { card } = await call();
-  for (const has of ["Bo Diaz", "To reply", "Asks for a price.", "Space: Acme", "Orders pastries.", "Send prices", "Write a reply", "Ask Irene"]) assert.ok(card.includes(has), has);
+  for (const has of ["Bo Diaz", "To reply", "Asks for a price.", "Space: Acme", "Orders pastries.", "Send prices", "Write a reply", "Ask Telos"]) assert.ok(card.includes(has), has);
   assert.doesNotMatch(card, /Not ours/);
   thread.push(message({ id: "d1", from: "ana@bakery.test", to: "bo@acme.com", text: "draft", min: 1, labels: ["DRAFT"] }));
   const drafted = (await call()).card;
@@ -177,7 +172,7 @@ test("save: the same reply becomes a draft, blanks and all", async () => {
   assert.deepEqual([posted[0].path, posted[0].body.message!.threadId], ["drafts", "t1"]);
 });
 
-test("ask: Irene answers from the email and the Space, and her words can't add HTML", async () => {
+test("ask: Telos answers from the email and the Space, and its words can't add HTML", async () => {
   const { card } = await call({ act: "ask", forms: { question: "What should I do?" } });
   assert.match(card, /I'd send &lt;prices&gt; today\./);
   assert.match(asked[0].system, /Space: Acme/);
@@ -198,7 +193,7 @@ test("share and to-dos change only this client's Space, and an email is added on
 
 test("a viewer reads, but can't write, send, ask or change anything", async () => {
   db.tables.workspace_members[0].role = "viewer";
-  assert.doesNotMatch((await call()).card, /Write a reply|Ask Irene|Add to Space/);
+  assert.doesNotMatch((await call()).card, /Write a reply|Ask Telos|Add to Space/);
   for (const act of ["write", "send", "save", "ask", "share", "todo"]) assert.equal((await call({ act, params: { answers: "m1", id: "i1" }, forms: { body: "x", question: "x" } })).notice, PANEL_MESSAGES.viewer, act);
   assert.equal(posted.length + asked.length, 0);
 });

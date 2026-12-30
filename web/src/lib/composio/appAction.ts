@@ -1,10 +1,9 @@
-// The AI team's connected apps, as two tools (plan: "Customer apps", one gated app_action tool):
-//   app_search_actions  reads only: the apps this teammate may use, an app's actions, or one action's inputs.
+// The business's connected apps, as two tools (plan: "Customer apps", one gated app_action tool):
+//   app_search_actions  reads only: the connected apps, an app's actions, or one action's inputs.
 //   app_action          runs one action. Reads (list, get, search) run at once. A change (send an email, add an
-//                       event, update a deal, answer a ticket) is saved for the owner's approval unless the teammate
-//                       is on autopilot, and runApproval checks it again before it runs. Blocked actions never run.
-// Offered only when the server has COMPOSIO_API_KEY, for apps the workspace connected AND the teammate may use
-// (APP_ACCESS in catalog.ts). Every call runs on the workspace's own Composio user and its own connected account.
+//                       event, update a deal, answer a ticket) is saved for the owner's approval unless Telos is
+//                       on autopilot, and runApproval checks it again before it runs. Blocked actions never run.
+// Offered only when the server has COMPOSIO_API_KEY, for apps the workspace connected. Every call runs on the workspace's own Composio user and its own connected account.
 // Shaped like Omniscient's src/lib/composio/appAction.ts (op apps, tools, run) and Morning Telos's productTools.ts
 // (approvals, activity, missing reasons). Pure: the database and Composio come in as deps, so tests use fakes.
 
@@ -13,9 +12,8 @@ import { approvalCard, CARD_RESULTS } from "../cardTools.ts";
 import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } from "../approvals.ts";
 import type { ActivityRow } from "../productTools.ts";
 import type { ToolSource } from "../toolRegistry.ts";
-import { AGENTS, type AgentKey } from "../team.ts";
 import { AppSetupError, needsReconnect, runTool, toolsOf, type ActionOpts, type Conn, type JsonSchema, type Sorted } from "./actions.ts";
-import { appAction, appArgs, appName, appsFor, changeTitle, groupOf, GROUPS, isExtra, isToolkit, TOOLKITS } from "./catalog.ts";
+import { appAction, appArgs, APPS, appName, changeTitle, groupOf, GROUPS, isExtra, isToolkit, TOOLKITS } from "./catalog.ts";
 import { composioUser } from "./composio.ts";
 import type { ConnRow } from "./store.ts";
 
@@ -33,8 +31,8 @@ export type AppToolDeps = {
   markReconnect: (workspaceId: string, toolkit: string, why: string) => Promise<void>;
   /** The network for Composio (tests pass a fake). */
   net?: ActionOpts;
-  /** Who may use which app. Defaults to APP_ACCESS through access(); tests pass their own. */
-  access?: (agent: AgentKey) => { toolkits: string[]; reads: boolean };
+  /** Which apps may be used. Defaults to access(); tests pass their own. */
+  access?: () => { toolkits: string[]; reads: boolean };
   log?: (message: string) => void;
 };
 
@@ -45,13 +43,8 @@ const MAX_DATA = 8000;
 const MAX_LONG_DATA = 14_000;
 const MAX_ARGS = 20_000;
 
-/** The apps a teammate may use, and whether only to read. Reads only for a teammate that never changes anything. */
-export function access(agent: AgentKey): { toolkits: string[]; reads: boolean } {
-  const a = AGENTS[agent];
-  if (!a) return { toolkits: [], reads: true };
-  const got = appsFor(agent, a.soon === true);
-  return { toolkits: got.toolkits, reads: got.reads || a.readOnly === true };
-}
+/** The apps Telos may use: every one in the catalog. Changes wait for approval below autopilot. */
+export const access = (): { toolkits: string[]; reads: boolean } => ({ toolkits: APPS.map((a) => a.toolkit), reads: false });
 
 /** Why a connected app can't be used right now, for the agent's prompt ("Not available right now: ..."). */
 export const missingApp = (toolkit: string) => `${appName(toolkit)} (it needs to be connected again in Settings, Apps)`;
@@ -101,8 +94,7 @@ const fail = (text: string): ToolResult => ({ content: text, isError: true });
 
 /** What the teammate can use now: allowed apps the workspace connected and that still work. */
 async function usable(ctx: ToolContext, deps: AppToolDeps) {
-  const { toolkits, reads } = (deps.access ?? access)(ctx.agent);
-  // Only a teammate that changes things is told what to connect: Alexander just reads whatever is there.
+  const { toolkits, reads } = (deps.access ?? access)();
   const unset = (have: string[]) => (reads ? [] : notConnected(toolkits, have, deps.on));
   if (!deps.on || !toolkits.length) return { conns: [] as Conn[], gone: [] as string[], unset: unset([]), reads };
   const rows = (await deps.connections(ctx.workspace.id)).filter((r) => r.workspace_id === ctx.workspace.id && toolkits.includes(r.toolkit));
@@ -132,7 +124,7 @@ async function search(input: Record<string, unknown>, conns: Conn[], reads: bool
   if (slug) {
     const t = tools.find((x) => x.slug === slug);
     if (!t) return fail(`${appName(toolkit)} has no action ${slug}.`);
-    if (t.kind === "blocked") return fail(t.why ?? "Your team doesn't run that action.");
+    if (t.kind === "blocked") return fail(t.why ?? "Telos doesn't run that action.");
     if (t.kind === "write" && reads) return fail("You can only read from this app.");
     return json({ action: t.slug, name: t.name, about: t.description, runs: t.kind === "read" ? "at once" : "after the owner approves", inputs: inputsOf(t.input) });
   }
@@ -161,7 +153,7 @@ async function act(input: Record<string, unknown>, ctx: ToolContext, conns: Conn
   const slug = String(input.action ?? "").trim().toUpperCase();
   const t = tools.find((x) => x.slug === slug);
   if (!t) return fail(`${name} has no action ${slug || "(none named)"}. app_search_actions lists them.`);
-  if (t.kind === "blocked") return fail(t.why ?? "Your team doesn't run that action.");
+  if (t.kind === "blocked") return fail(t.why ?? "Telos doesn't run that action.");
   if (t.kind === "write" && reads) return fail("You can only read from this app.");
   const args = input.arguments && typeof input.arguments === "object" && !Array.isArray(input.arguments) ? (input.arguments as Record<string, unknown>) : {};
   const missing = (t.input.required ?? []).filter((k) => args[k] === undefined || args[k] === "");
@@ -266,8 +258,8 @@ export async function runApproval(ap: Pick<Approval, "workspace_id" | "agent" | 
   if (!isToolkit(toolkit)) return { ok: false, text: "This kind of change isn't supported." };
   const name = appName(toolkit);
   if (!deps.on) return { ok: false, text: "Apps aren't set up on the server yet." };
-  const { toolkits, reads } = (deps.access ?? access)(ap.agent);
-  if (reads || !toolkits.includes(toolkit)) return { ok: false, text: "This teammate can't make this change any more." };
+  const { toolkits, reads } = (deps.access ?? access)();
+  if (reads || !toolkits.includes(toolkit)) return { ok: false, text: "Telos can't make this change any more." };
   const row = (await deps.connections(ap.workspace_id)).find((r) => r.workspace_id === ap.workspace_id && r.toolkit === toolkit);
   if (!row) return { ok: false, text: `${name} isn't connected any more. Connect it in Settings, Apps, then ask again.` };
   if (row.status !== "active") return { ok: false, text: `Connect ${name} again in Settings, Apps, then ask again.` };

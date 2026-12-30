@@ -1,4 +1,4 @@
-// The AI team's database, bound to one workspace. Used by POST /api/chat with the server's client (adminClient),
+// Telos's database, bound to one workspace. Used by POST /api/chat with the server's client (adminClient),
 // since agent replies and ai_usage are server only. Every read and write names the workspace, so a thread id from
 // another workspace finds nothing (CLAUDE.md: server code checks the workspace too).
 

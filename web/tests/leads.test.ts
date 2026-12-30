@@ -59,41 +59,39 @@ function fake(saved: Lead[] = []) {
   return { deps, calls };
 }
 
-test("only Midas gets save_lead and find_leads", async () => {
-  const src = leadToolSource(fake().deps);
-  assert.deepEqual((await src(ctx("sales"))).tools.map((t) => t.definition.name), ["save_lead", "find_leads"]);
-  assert.deepEqual((await src(ctx("support"))).tools, []);
+test("Telos gets save_lead and find_leads", async () => {
+  assert.deepEqual((await leadToolSource(fake().deps)(ctx("chief"))).tools.map((t) => t.definition.name), ["save_lead", "find_leads"]);
 });
 
 test("save_lead adds a new lead, or changes the one with that email, and marks contact when asked", async () => {
   const empty = fake();
-  const [save] = (await leadToolSource(empty.deps)(ctx("sales"))).tools;
-  const added = await save.run({ name: "Dan Price", email: "dan@price.com", value: 3200, contacted: true }, ctx("sales"));
+  const [save] = (await leadToolSource(empty.deps)(ctx("chief"))).tools;
+  const added = await save.run({ name: "Dan Price", email: "dan@price.com", value: 3200, contacted: true }, ctx("chief"));
   assert.match(String(added.content), /^Added the lead: Dan Price/);
   assert.match(empty.calls[0], /"source":"hermes","last_contact":"2027-01-08T12:00:00.000Z"/);
 
   const one = fake([lead({})]);
-  const [save2] = (await leadToolSource(one.deps)(ctx("sales"))).tools;
-  const changed = await save2.run({ email: "maria@lopez.com", stage: "won" }, ctx("sales"));
+  const [save2] = (await leadToolSource(one.deps)(ctx("chief"))).tools;
+  const changed = await save2.run({ email: "maria@lopez.com", stage: "won" }, ctx("chief"));
   assert.match(String(changed.content), /^Changed the lead: Maria Lopez, Lopez Dental \| maria@lopez\.com \| \$4,800 \| won/);
   assert.match(one.calls[0], /^update w1 11111111-1111-4111-8111-111111111111 \{"email":"maria@lopez.com","stage":"won"\}$/);
 });
 
 test("save_lead refuses bad input and unknown ids without saving", async () => {
   const f = fake();
-  const [save] = (await leadToolSource(f.deps)(ctx("sales"))).tools;
-  assert.deepEqual(await save.run({ email: "a@b.com" }, ctx("sales")), { content: "Give the lead's name.", isError: true });
-  assert.equal((await save.run({ id: "33333333-3333-4333-8333-333333333333", stage: "won" }, ctx("sales"))).isError, true);
+  const [save] = (await leadToolSource(f.deps)(ctx("chief"))).tools;
+  assert.deepEqual(await save.run({ email: "a@b.com" }, ctx("chief")), { content: "Give the lead's name.", isError: true });
+  assert.equal((await save.run({ id: "33333333-3333-4333-8333-333333333333", stage: "won" }, ctx("chief"))).isError, true);
   assert.deepEqual(f.calls, []);
 });
 
 test("find_leads lists what matches, in the agent's own workspace", async () => {
   const f = fake([lead({ next_step: "Call", next_date: "2027-01-10" })]);
-  const [, find] = (await leadToolSource(f.deps)(ctx("sales"))).tools;
-  const out = await find.run({ query: "maria", stage: "open" }, ctx("sales"));
+  const [, find] = (await leadToolSource(f.deps)(ctx("chief"))).tools;
+  const out = await find.run({ query: "maria", stage: "open" }, ctx("chief"));
   assert.match(String(out.content), /^1\. Maria Lopez, Lopez Dental \| maria@lopez\.com \| \$4,800 \| open \| next: Call on 2027-01-10 \| id /);
   assert.deepEqual(f.calls, ["find w1 maria open"]);
   const none = fake();
-  const [, find2] = (await leadToolSource(none.deps)(ctx("sales"))).tools;
-  assert.equal((await find2.run({}, ctx("sales"))).content, "No leads yet.");
+  const [, find2] = (await leadToolSource(none.deps)(ctx("chief"))).tools;
+  assert.equal((await find2.run({}, ctx("chief"))).content, "No leads yet.");
 });

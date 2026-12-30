@@ -25,7 +25,6 @@ const apps = await import("../../src/app/api/apps/[action]/route.ts");
 const back = await import("../../src/app/api/apps/composio/route.ts");
 const approvals = await import("../../src/app/api/approvals/[id]/route.ts");
 const del = await import("../../src/app/api/workspace/delete/route.ts");
-const { APP_ACCESS } = await import("../../src/lib/composio/catalog.ts");
 const { forgetConfigs, signState } = await import("../../src/lib/composio/connect.ts");
 const { forgetTools } = await import("../../src/lib/composio/actions.ts");
 const { envKeyring } = await import("../../src/lib/sealing.ts");
@@ -214,22 +213,15 @@ test("approving an app change runs it on the workspace's account after checking 
   const decide = (id: number) => approvals.POST(new Request(`https://app.test/api/approvals/${id}`, { method: "POST", headers: { Authorization: "Bearer editor1" }, body: JSON.stringify({ workspaceId: WS, action: "approve" }) }), { params: Promise.resolve({ id: String(id) }) });
   const account = composio.addAccount(ME, "gmail");
   db.tables.app_connections.push(conn({ composio_account: account }));
-  // Today no teammate may change apps, so the re-check refuses it and nothing is sent.
-  assert.deepEqual(await (await decide(1)).json(), { status: "failed", result: "This teammate can't make this change any more." });
-  assert.equal(composio.ran.length, 0);
-  // As P4.2 will: a teammate allowed to change Gmail.
-  APP_ACCESS.social = { toolkits: ["gmail"] };
-  try {
-    db.tables.app_connections = [];
-    assert.deepEqual(await (await decide(2)).json(), { status: "failed", result: "Gmail isn't connected any more. Connect it in Settings, Apps, then ask again." });
-    db.tables.approvals.push(pending(3));
-    db.tables.app_connections.push(conn({ composio_account: account }));
-    const ok = await (await decide(3)).json();
-    assert.equal(ok.status, "done");
-    assert.deepEqual(composio.ran, [{ slug: "GMAIL_SEND_EMAIL", account, user: ME, args: { recipient_email: "bob@x.com", body: "Hi" } }]);
-  } finally {
-    delete APP_ACCESS.social;
-  }
+  // Saved by an old teammate, and Telos runs it, on the workspace's own account.
+  assert.equal((await (await decide(1)).json()).status, "done");
+  assert.deepEqual(composio.ran, [{ slug: "GMAIL_SEND_EMAIL", account, user: ME, args: { recipient_email: "bob@x.com", body: "Hi" } }]);
+  db.tables.app_connections = [];
+  assert.deepEqual(await (await decide(2)).json(), { status: "failed", result: "Gmail isn't connected any more. Connect it in Settings, Apps, then ask again." });
+  // An app that isn't one we connect is refused.
+  db.tables.approvals.push({ ...pending(3), product: "myspace", tool: "MYSPACE_POST" });
+  assert.equal((await (await decide(3)).json()).status, "failed");
+  assert.equal(composio.ran.length, 1, "nothing else ran");
 });
 
 // ─────────────── deleting the workspace ───────────────

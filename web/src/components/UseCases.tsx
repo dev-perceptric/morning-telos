@@ -5,14 +5,12 @@
 // case's starter message (src/lib/useCases.ts), the same way Home starts one.
 
 import { useState } from "react";
-import { AGENTS } from "@/lib/team";
 import { starterMessage, USE_CASE_GROUPS, casesIn, type UseCase, type UseCaseGroup } from "@/lib/useCases";
 import { can } from "@/lib/workspace";
 import { Face } from "./Chat";
 import { Logos } from "./Home";
-import { navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { PageHead, to } from "./ui";
+import { PageHead } from "./ui";
 
 export function UseCasesPage({ ws, onTry }: { ws: Workspace; onTry: (text: string) => void }) {
   const [only, setOnly] = useState<UseCaseGroup | null>(null);
@@ -20,7 +18,7 @@ export function UseCasesPage({ ws, onTry }: { ws: Workspace; onTry: (text: strin
   const groups = USE_CASE_GROUPS.filter((g) => !only || g.id === only);
   return (
     <>
-      <PageHead title="Use cases" sub="Pick a result. The right teammate runs it with your own apps." />
+      <PageHead title="Ideas" sub="Pick a result, and Telos gets to work with your own apps." />
       <div className="chips uc-tabs" role="group" aria-label="Show">
         <button type="button" className={`chip${only === null ? " on" : ""}`} aria-pressed={only === null} onClick={() => setOnly(null)}>
           All
@@ -46,15 +44,10 @@ export function UseCasesPage({ ws, onTry }: { ws: Workspace; onTry: (text: strin
 }
 
 function UseCaseCard({ u, editor, onTry }: { u: UseCase; editor: boolean; onTry: (text: string) => void }) {
-  const a = AGENTS[u.agent];
-  const page = `/team/${u.agent}`;
   return (
     <article className="card uc">
-      <div className="uc-apps">{u.apps.length ? <Logos ids={u.apps} /> : <Face agent={u.agent} size={28} />}</div>
+      <div className="uc-apps">{u.apps.length ? <Logos ids={u.apps} /> : <Face size={28} />}</div>
       <h3>{u.title}</h3>
-      <span className="uc-who">
-        {a.god} · {a.name}
-      </span>
       <p>{u.line}</p>
       <ul>
         {u.outcomes.map((o) => (
@@ -62,16 +55,6 @@ function UseCaseCard({ u, editor, onTry }: { u: UseCase; editor: boolean; onTry:
         ))}
       </ul>
       <div className="ft">
-        <a
-          href={to(page)}
-          onClick={(e) => {
-            if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
-            e.preventDefault();
-            navigate(page);
-          }}
-        >
-          See how it works →
-        </a>
         {editor ? (
           <button type="button" className="btn primary sm" onClick={() => onTry(starterMessage(u))}>
             Try in chat

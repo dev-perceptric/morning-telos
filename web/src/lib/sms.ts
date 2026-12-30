@@ -295,7 +295,7 @@ export type SmsAnswer = {
 const plural = (n: number, one: string, many: string) => (n === 1 ? `1 ${one}` : `${n} ${many}`);
 
 /**
- * The text that goes back: "Leo: " and the answer as plain words, cut to 3 segments with a link to the chat when it's
+ * The text that goes back: "Telos: " and the answer as plain words, cut to 3 segments with a link to the chat when it's
  * longer, then a line about changes waiting for approval.
  */
 export function smsAnswer(a: SmsAnswer): string {
@@ -314,8 +314,8 @@ export function smsAnswer(a: SmsAnswer): string {
 export const SMS_DISCLOSURE = "Msg & data rates may apply. Reply STOP to stop.";
 
 export const SMS_MESSAGES = {
-  title: "Text your team",
-  intro: "Text your AI team from your phone and get answers back by text. You can also get a text when something needs you.",
+  title: "Text Telos",
+  intro: "Text Telos from your phone and get answers back by text. You can also get a text when something needs you.",
   notSetUp: "Texting isn't set up yet for Morning Telos. Check back soon.",
   phone: "Your mobile number",
   sendCode: "Send code",
@@ -324,7 +324,7 @@ export const SMS_MESSAGES = {
   verify: "Verify",
   codeSent: "We texted you a code. It works for 10 minutes.",
   linked: "Your phone is linked.",
-  textUs: "Text your team at",
+  textUs: "Text Telos at",
   remove: "Remove phone",
   removed: "Your phone was removed. We won't text it again.",
   workspace: "Texts go to",
@@ -334,7 +334,7 @@ export const SMS_MESSAGES = {
   alertNotes: "Meeting notes are ready",
   alertNotesHint: "When notes from a call are ready to read.",
   alertMorning: "Every morning",
-  alertMorningHint: "A short summary of what your team did, at 8 am.",
+  alertMorningHint: "A short summary of what Telos did, at 8 am.",
   quiet: "We never text from 9 pm to 8 am in your time zone. Alerts wait until morning.",
   stopped: "You replied STOP, so we don't text this number. Text START to turn texts back on.",
   rates: SMS_DISCLOSURE,
@@ -345,9 +345,9 @@ export const SMS_MESSAGES = {
   tooManyCodes: "Too many codes. Wait an hour and try again.",
   taken: "That number is linked to someone else. Use another number.",
   sendFailed: "We couldn't text that number. Check it and try again.",
-  viewers: "Viewers can't text the team. Ask the owner for editor access.",
-  homeTitle: "Text your team anytime",
-  homeText: "Ask your team anything from your phone, and get a text when something needs you.",
+  viewers: "Viewers can't text Telos. Ask the owner for editor access.",
+  homeTitle: "Text Telos anytime",
+  homeText: "Ask Telos anything from your phone, and get a text when something needs you.",
   homeCta: "Set up texting",
 } as const;
 
@@ -356,10 +356,10 @@ export const codeText = (code: string) => `Your Morning Telos code is ${code}. I
 
 /** The first text after a phone is linked. */
 export const welcomeText = (workspace: string, number: string | null) =>
-  `Morning Telos: your phone is linked to ${workspace}. ${number ? `Text ${showPhone(number)}` : "Text this number"} anytime to reach your team. ${SMS_DISCLOSURE}`;
+  `Morning Telos: your phone is linked to ${workspace}. ${number ? `Text ${showPhone(number)}` : "Text this number"} anytime to reach Telos. ${SMS_DISCLOSURE}`;
 
 /** The answer to HELP. */
-export const HELP_TEXT = "Morning Telos: text this number to reach your AI team. Manage texts at chat.morningtelos.com. Reply STOP to stop.";
+export const HELP_TEXT = "Morning Telos: text this number to reach Telos. Manage texts at chat.morningtelos.com. Reply STOP to stop.";
 
 /** Changes waiting for approval. */
 export const approvalsText = (count: number, url: string) => `Morning Telos: ${plural(count, "change waits", "changes wait")} for your OK. ${url}`;
@@ -376,7 +376,7 @@ export function notesText(notes: { title: string; todos: number }[], url: string
 export function morningText(s: { done: number; approvals: number; notes: number }, url: string): string | null {
   if (!s.done && !s.approvals && !s.notes) return null;
   const parts = [
-    s.done ? `Since yesterday your team did ${plural(s.done, "thing", "things")}.` : "",
+    s.done ? `Since yesterday Telos did ${plural(s.done, "thing", "things")}.` : "",
     s.approvals ? `${plural(s.approvals, "change waits", "changes wait")} for your OK.` : "",
     s.notes ? `${plural(s.notes, "meeting has", "meetings have")} new notes.` : "",
   ].filter(Boolean);
@@ -385,7 +385,7 @@ export function morningText(s: { done: number; approvals: number; notes: number 
 
 /** The line every text turn starts with, so the teammate answers short. */
 export const SMS_SAYS =
-  "The person texted the team from their phone, and your answer goes back by text. Answer in 2 or 3 short, plain sentences, under 300 characters. No Markdown, lists, tables or cards. For anything long, say the full answer is in the chat in the app.";
+  "The person texted you from their phone, and your answer goes back by text. Answer in 2 or 3 short, plain sentences, under 300 characters. No Markdown, lists, tables or cards. For anything long, say the full answer is in the chat in the app.";
 
 /** A text's words for Claude, after the line above. */
 export const smsBlock = (text: string) => `${SMS_SAYS}\n\n${text}`;

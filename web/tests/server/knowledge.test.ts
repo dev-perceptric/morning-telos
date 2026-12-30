@@ -72,8 +72,9 @@ test("upload: editors add a text file as a doc, saved as themselves with source 
   assert.equal(body.cut, false);
   assert.equal(body.note, null);
   assert.equal(body.doc.title, "Our prices");
-  assert.deepEqual(db.rows.map(({ workspace_id, title, body, agent, source }) => ({ workspace_id, title, body, agent, source })), [
-    { workspace_id: WS, title: "Our prices", body: "Loaf $8\nRye $9", agent: "social", source: "file" },
+  // Everything in Knowledge is Telos's: an old screen that still sends a teammate changes nothing.
+  assert.deepEqual(db.rows.map(({ workspace_id, title, body, agent, source }) => ({ workspace_id, title, body, agent: agent ?? null, source })), [
+    { workspace_id: WS, title: "Our prices", body: "Loaf $8\nRye $9", agent: null, source: "file" },
   ]);
   assert.equal(res.headers.get("cache-control"), "no-store");
 });
@@ -86,7 +87,7 @@ test("upload: viewers, strangers and signed-out people can't upload", async () =
   assert.deepEqual(db.rows, []);
 });
 
-test("upload: wrong types, empty, too big, binary and unknown agents are turned away with plain messages", async () => {
+test("upload: wrong types, empty, too big and binary files are turned away with plain messages", async () => {
   const cases: [Record<string, string | File>, number, RegExp][] = [
     [{ workspaceId: WS }, 400, /Choose a file/],
     [{ workspaceId: WS, file: file("photo.jpg", "jpg", "image/jpeg") }, 400, /Upload a \.txt, \.md, \.csv or \.pdf file/],
@@ -94,7 +95,6 @@ test("upload: wrong types, empty, too big, binary and unknown agents are turned 
     [{ workspaceId: WS, file: file("big.csv", "a,b\n".repeat(1_400_000)) }, 413, /up to 5 MB/],
     [{ workspaceId: WS, file: file("bin.txt", new Uint8Array([80, 75, 0, 1])) }, 400, /isn't plain text/],
     [{ workspaceId: WS, file: file("fake.pdf", "hello", "application/pdf") }, 400, /isn't a PDF/],
-    [{ workspaceId: WS, file: file("a.txt", "Hello there"), agent: "zeus" }, 400, /Pick who uses this doc/],
   ];
   for (const [fields, status, error] of cases) {
     const res = await post("editor-1", fields);
@@ -129,7 +129,7 @@ test("upload: a long file is cut and the answer says so; the 200-doc limit and o
 
 /** Enough of supabase-js for knowledgeForPrompt and searchKnowledge, recording the filters each call used. */
 function readDb(rows: Row[]) {
-  const calls: { table?: string; eq?: [string, unknown][]; or?: string; rpc?: [string, Record<string, unknown>] }[] = [];
+  const calls: { table?: string; eq?: [string, unknown][]; rpc?: [string, Record<string, unknown>] }[] = [];
   return {
     calls,
     from(table: string) {
@@ -139,12 +139,6 @@ function readDb(rows: Row[]) {
       const q = {
         select: () => q,
         eq: (c: string, v: unknown) => (call.eq!.push([c, v]), (list = list.filter((r) => r[c] === v)), q),
-        or: (f: string) => {
-          call.or = f;
-          const key = f.match(/agent\.eq\.(\w+)/)?.[1];
-          list = list.filter((r) => r.agent === null || r.agent === key);
-          return q;
-        },
         order: () => q,
         limit: () => q,
         then: (ok: (v: unknown) => unknown) => Promise.resolve({ data: list, error: null }).then(ok),
@@ -158,7 +152,7 @@ function readDb(rows: Row[]) {
   };
 }
 
-test("knowledgeForPrompt reads only this workspace's docs for everyone and this agent, within the budget", async () => {
+test("knowledgeForPrompt reads all of this workspace's docs and no other's, whoever they were saved for", async () => {
   const rows: Row[] = [
     { workspace_id: WS, title: "About Ana's", body: "We bake bread.", agent: null, source: "website", updated_at: "2026-11-01T00:00:00Z" },
     { workspace_id: WS, title: "Post ideas", body: "Show the ovens.", agent: "social", updated_at: "2026-11-02T00:00:00Z", source: "manual" },
@@ -166,14 +160,13 @@ test("knowledgeForPrompt reads only this workspace's docs for everyone and this 
     { workspace_id: OTHER, title: "Their secret", body: "Not yours.", agent: null, updated_at: "2026-11-04T00:00:00Z", source: "manual" },
   ];
   const fake = readDb(rows);
-  const text = await knowledgeForPrompt(WS, "social", 5000, fake as never);
-  assert.equal(text, '<doc title="About Ana\'s" source="website">\nWe bake bread.\n</doc>\n<doc title="Post ideas" for="Leo">\nShow the ovens.\n</doc>');
+  const text = await knowledgeForPrompt(WS, 5000, fake as never);
+  for (const part of ['<doc title="About Ana\'s" source="website">\nWe bake bread.\n</doc>', '<doc title="Post ideas">\nShow the ovens.\n</doc>', '<doc title="SEO notes">\nKeywords.\n</doc>']) assert.ok(text.includes(part), part);
+  assert.ok(text.startsWith('<doc title="About Ana\'s"'), "the website doc comes first");
+  assert.doesNotMatch(text, /Their secret|Not yours/);
   assert.deepEqual(fake.calls[0].eq, [["workspace_id", WS]]);
-  assert.equal(fake.calls[0].or, "agent.is.null,agent.eq.social");
-  await assert.rejects(knowledgeForPrompt("not-a-uuid", "social", 5000, fake as never), /Missing workspace/);
-  // An agent key can't change the filter.
-  await knowledgeForPrompt(WS, "social),workspace_id.neq.x", 5000, fake as never);
-  assert.equal(fake.calls.at(-1)!.or, "agent.is.null,agent.eq.socialworkspace_idneqx");
+  await assert.rejects(knowledgeForPrompt("not-a-uuid", 5000, fake as never), /Missing workspace/);
+  assert.equal(fake.calls.length, 1, "a bad id asks nothing");
 });
 
 test("searchKnowledge calls search_knowledge for this workspace with a clean question and a capped limit", async () => {

@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { register } from "node:module";
 import { afterEach, beforeEach, test } from "node:test";
 import { fakeDb } from "./fakeDb.ts";
-import { claude, isRouter, routerReply, titler } from "./stubs/claude.ts";
+import { claude, titler } from "./stubs/claude.ts";
 import { auth } from "./stubs/serverAuth.ts";
 
 register("./tsResolve.mjs", import.meta.url);
@@ -63,10 +63,7 @@ beforeEach(() => {
   claude.client = {
     beta: {
       messages: {
-        create: async (p: { model: string }) =>
-          isRouter(p)
-            ? routerReply("Alexander")
-            : { id: "m", type: "message", role: "assistant", model: p.model, content: [{ type: "text", text: "Here are 10 bakeries that buy wholesale." }], stop_reason: "end_turn", usage: { input_tokens: 100, output_tokens: 20, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } },
+        create: async (p: { model: string }) => ({ id: "m", type: "message", role: "assistant", model: p.model, content: [{ type: "text", text: "Here are 10 bakeries that buy wholesale." }], stop_reason: "end_turn", usage: { input_tokens: 100, output_tokens: 20, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } }),
       },
     },
   };
@@ -161,7 +158,7 @@ test("another workspace's chat is never read or named", async () => {
 const usagePost = (body: Record<string, unknown>, user: string | null = "viewer1") =>
   usage.POST(new Request("https://app.test/api/chat/usage", { method: "POST", headers: user ? { Authorization: `Bearer ${user}` } : {}, body: JSON.stringify({ workspaceId: WS, ...body }) }));
 
-test("usage: any member reads a chat's credits by teammate", async () => {
+test("usage: any member reads a chat's credits, with old teammates' rows on Telos's one line", async () => {
   let args: Record<string, unknown> = {};
   db.rpcs.ai_thread_usage = (a) => {
     args = a;
@@ -176,7 +173,8 @@ test("usage: any member reads a chat's credits by teammate", async () => {
   assert.deepEqual(args, { p_ws: WS, p_thread: THREAD });
   const body = await res.json();
   assert.equal(body.credits, 52);
-  assert.deepEqual(body.parts.map((p: { key: string }) => p.key), ["sales", "chief", "other"]);
+  assert.deepEqual(body.parts.map((p: { key: string }) => p.key), ["chief", "other"]);
+  assert.equal(body.parts[0].credits, 52);
 });
 
 test("usage: strangers, signed-out people and other workspaces' chats get nothing", async () => {

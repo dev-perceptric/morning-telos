@@ -14,18 +14,18 @@ function fakeFetch(status: number, body: unknown) {
   return { f, calls };
 }
 
-test("saveToKnowledge: posts the file to the Knowledge upload route for everyone, and says so in one line", async () => {
+test("saveToKnowledge: posts the file to the Knowledge upload route, and says so in one line", async () => {
   const { f, calls } = fakeFetch(200, { doc: { title: "Price list" }, cut: false, note: null });
   const file = new File(["Bread $4"], "price-list.txt", { type: "text/plain" });
   const line = await saveToKnowledge("tok", WS, file, f);
-  assert.equal(line, 'Saved "Price list" to Knowledge. Your team will use it from now on.');
+  assert.equal(line, 'Saved "Price list" to Knowledge. Telos will use it from now on.');
   assert.equal(calls.length, 1);
   assert.equal(calls[0].url, "/api/knowledge/upload");
   assert.equal(calls[0].init.method, "POST");
   assert.deepEqual(calls[0].init.headers, { Authorization: "Bearer tok" });
   const form = calls[0].init.body as FormData;
   assert.equal(form.get("workspaceId"), WS);
-  assert.equal(form.get("agent"), "", "for the whole team");
+  assert.equal(form.get("agent"), "", "for Telos, whatever the job");
   assert.equal((form.get("file") as File).name, "price-list.txt");
 });
 

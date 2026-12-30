@@ -1,4 +1,4 @@
-// A minimal MCP client over Streamable HTTP (JSON-RPC 2.0), for the AI team's tools in Arrowsterr and Capybaroar.
+// A minimal MCP client over Streamable HTTP (JSON-RPC 2.0), for Telos's tools in Arrowsterr and Capybaroar.
 // Ported from the old app's app/lib/mcp.js: servers that answer with application/json or text/event-stream, the
 // Mcp-Session-Id header, a new session when the server forgets ours (404), and tools/list kept for a few minutes.
 //

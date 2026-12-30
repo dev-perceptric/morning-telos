@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the website's top menu and writes it into every page, with the homepage's footer, so they all stay the same.
 The jobs come from scripts/use_cases/, and the industries' icons from the menu already in site/index.html.
-The departments' drawings go to site/img/menu. Run it after adding jobs: the menu says how many
+The drawings go to site/img/menu. Run it after adding jobs: the menu says how many
 there are. Usage: python3 scripts/build_menu.py"""
 import html
 import pathlib
@@ -11,6 +11,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_use_case as U  # noqa: E402
+from agents import JOBS  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -22,12 +23,6 @@ HEADER = re.compile(r'<header class="nav".*?</header>', re.S)
 # The footer. https://regex101.com/?flavor=python&regex=%3Cfooter%3E.%2A%3F%3C%2Ffooter%3E&flags=s&testString=%3Cfooter%3Ehi%3C%2Ffooter%3E
 FOOTER = re.compile(r"<footer>.*?</footer>", re.S)
 
-TEAM = [
-    ("Alexander the Emperor", "Chief of staff", "ai-chief-of-staff"), ("Midas the Merchant", "Sales", "ai-sales-rep"),
-    ("Irene the Peacemaker", "Customer support", "ai-customer-support"), ("Cleo the Timekeeper", "Scheduling", "ai-scheduling-assistant"),
-    ("Cyrus the Messenger", "Email marketing", "ai-email-marketing"), ("Leo the Storyteller", "Social media", "ai-social-media-manager"),
-    ("Theseus the Librarian", "SEO", "ai-seo-specialist"), ("Archon the Connector", "Automations", "ai-automation-builder"),
-]
 # What each department's line promises is a job on its page.
 DEPTS = {
     "sales": "Every call, already briefed", "marketing": "A week of posts, planned", "finance": "Late invoices chased kindly",
@@ -62,15 +57,11 @@ for (const [key, name] of JSON.parse(process.argv[1])) {
 
 
 def draw():
-    """The departments' drawings, still, from the same code as the moving ones (web/src/lib/figures/pages.ts)."""
+    """The menu's drawings, still, from the same code as the moving ones (web/src/lib/figures/pages.ts)."""
     import json
     (SITE / "img/menu").mkdir(exist_ok=True)
-    wanted = [[k, U.DEPTS[k]["figure"]] for k in DEPTS]
+    wanted = [[k, U.DEPTS[k]["figure"]] for k in DEPTS] + [[f"job-{k}", art] for k, _, _, _, art, _ in JOBS]
     subprocess.run(["node", "--no-warnings", "--input-type=module", "-e", DRAW, json.dumps(wanted)], cwd=ROOT, check=True)
-
-
-def face(name, size):
-    return f'<img class="dd-face" src="/img/team/{name.split()[0].lower()}-face.webp" alt="" width="{size}" height="{size}" loading="lazy">'
 
 
 def item(url, pic, name, line, cls="dd-item"):
@@ -87,21 +78,21 @@ def drop(label, cls, inside):
 
 def menu():
     count = len(U.PAGES)
-    team = "".join(item(f"/ai-employees/{s}/", face(n, 40), n, role) for n, role, s in TEAM)
-    slack = f'''<a class="dd-slack" href="{APP}#signup"><small class="dd-h">Talk to them in Slack</small><span class="sl" aria-hidden="true"><span class="sl-top"><img src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy">Slack</span><span class="sl-me"><i>@Morning Telos</i> who still owes us money?</span><span class="sl-it">{face("Midas", 26)}<span><b>Midas</b>Two people. I drafted a reminder for each one.</span></span><span class="sl-ok">2 waiting for your OK</span></span><span class="dd-go">Put your team in Slack <span class="arr">→</span></span></a>'''
+    jobs = "".join(item(f"/ai-employees/{s}/", pic(f"job-{k}", 44), n, short) for k, n, _, s, _, short in JOBS)
+    slack = f'''<a class="dd-slack" href="{APP}#signup"><small class="dd-h">Works in Slack too</small><span class="sl" aria-hidden="true"><span class="sl-top"><img src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy">Slack</span><span class="sl-me"><i>@Morning Telos</i> who still owes us money?</span><span class="sl-it"><img class="dd-face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy"><span><b>Telos</b>Two people. I drafted a reminder for each one.</span></span><span class="sl-ok">2 waiting for your OK</span></span><span class="dd-go">Try it free <span class="arr">→</span></span></a>'''
     depts = "".join(item(f"/use-cases/{k}/", pic(k, 56), U.DEPTS[k]["name"], line, "dd-item dd-dept") for k, line in DEPTS.items())
     popular = "".join(f'<a class="dd-job" href="/use-cases/{s}/"><span>{esc(U.BY_SLUG[s]["name"])}</span>{U.mini(U.BY_SLUG[s]["apps"][:2]).replace("uc-mini", "dd-apps")}</a>' for s in POPULAR)
     trades = "".join(item(f"/solutions/{s}/", ICONS[s], n, line) for n, line, s in INDUSTRIES)
-    nav = (drop("AI team", "split", f'<div><small class="dd-h">Meet the team</small><div class="dd-grid">{team}</div></div>{slack}')
+    nav = (drop("What Telos does", "split", f'<div><small class="dd-h">One assistant, every job</small><div class="dd-grid">{jobs}</div></div>{slack}')
            + drop("Use cases", "split", f'<div><small class="dd-h">By department</small><div class="dd-grid">{depts}</div></div><div class="dd-side"><small class="dd-h">Popular jobs</small>{popular}<a class="dd-browse" href="/use-cases/"><b>Browse all {count} jobs <span class="arr">→</span></b><small>Try any of them free</small></a></div>')
-           + drop("Industries", "", f'<div class="dd-grid three">{trades}</div><a class="dd-all" href="/#services">Don\'t see your industry? Let\'s talk →</a>')
+           + drop("Industries", "", f'<div class="dd-grid three">{trades}</div><a class="dd-all" href="/#services">Don\'t see your industry? See what Telos does →</a>')
            + '<a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/#how">How it works</a>')
     fold = lambda label, inside, on="": f'<details{on}><summary>{label}</summary>{inside}</details>'
     mi = lambda url, pic_, name: f'<a class="mi" href="{url}">{pic_}<span>{esc(name)}</span></a>'
-    phone = (fold("AI team", "".join(mi(f"/ai-employees/{s}/", face(n, 30), n) for n, _, s in TEAM))
+    phone = (fold("What Telos does", "".join(mi(f"/ai-employees/{s}/", pic(f"job-{k}", 34), n) for k, n, _, s, _, _ in JOBS) + '<a class="mi all" href="/ai-employees/">See it all in one place →</a>')
              + fold("Use cases", "".join(mi(f"/use-cases/{k}/", pic(k, 34), U.DEPTS[k]["name"]) for k in DEPTS) + f'<a class="mi all" href="/use-cases/">Browse all {count} jobs →</a>', " open")
              + fold("Industries", "".join(mi(f"/solutions/{s}/", ICONS[s], n) for n, _, s in INDUSTRIES))
-             + f'<a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/#how">How it works</a><a href="{APP}">Log in</a><a class="btn btn-dark" href="{APP}#signup">Start free trial</a>')
+             + f'<a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/#how">How it works</a><a href="{APP}">Log in</a><a class="btn btn-dark" href="{APP}#signup">Start free</a>')
     return nav, phone
 
 

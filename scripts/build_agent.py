@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Builds one landing page per AI teammate: site/ai-employees/<slug>/. The copy is in agents.py.
+"""Builds one landing page per kind of job Telos does, site/ai-employees/<slug>/, and the page that lists them all,
+site/ai-employees/. The copy is in agents.py. The address is from when each job had its own character, and links point to it.
 
-The sample jobs, their apps and their words come from scripts/use_cases/ through build_use_case.py, so a teammate's page
+The sample jobs, their apps and their words come from scripts/use_cases/ through build_use_case.py, so a job's page
 only shows jobs and apps that have a page of their own. The menu and footer come from the homepage, the prices from
 build_pricing.py, and the moving drawings from site/assets/figures.js. Usage: python3 scripts/build_agent.py"""
 import pathlib
@@ -11,66 +12,25 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_service as bs  # noqa: E402
 import build_use_case as U  # noqa: E402
-from agents import AGENTS  # noqa: E402
+from agents import AGENTS, JOBS  # noqa: E402
 
 ROOT = bs.ROOT
 SECTION = "ai-employees"
 SIGN_UP = "https://chat.morningtelos.com/#signup"
 esc = U.esc
 
-# ---------- the team ----------
-# key, name, title, role, slug, image height, alt text
-TEAM = [
-    ("alexander", "Alexander", "the Emperor", "Chief of Staff", "ai-chief-of-staff"),
-    ("midas", "Midas", "the Merchant", "Sales", "ai-sales-rep"),
-    ("irene", "Irene", "the Peacemaker", "Support", "ai-customer-support"),
-    ("cleo", "Cleo", "the Timekeeper", "Scheduling", "ai-scheduling-assistant"),
-    ("cyrus", "Cyrus", "the Messenger", "Email", "ai-email-marketing"),
-    ("leo", "Leo", "the Storyteller", "Social", "ai-social-media-manager"),
-    ("theseus", "Theseus", "the Librarian", "SEO", "ai-seo-specialist"),
-    ("archon", "Archon", "the Connector", "Automation Builder", "ai-automation-builder"),
-]
-# One short line per teammate, shown under their name in the team wheel.
-LINES = dict(
-    alexander="Sees the whole business at once. He plans your week and hands each job to the right teammate.",
-    midas="Turns leads into gold. He replies in minutes and follows up until the call is on your calendar.",
-    irene="Keeps the peace in your inbox. She answers every customer kindly, in your voice, day or night.",
-    cleo="Master of the hours. She finds a time that works for everyone and books it for you.",
-    cyrus="Carries your news to every inbox. He writes your emails and sends them at the right moment.",
-    leo="Tells your story every day. He plans your posts and writes captions people stop for.",
-    theseus="The diligent librarian. He learns what your customers search for and maps the way to the top of Google and AI answers.",
-    archon="Links the apps you already use. Say what should happen and he builds the automation, ready for your OK.",
-)
-IMG_H = dict(alexander=974, midas=955, irene=926, cleo=924, cyrus=910, leo=890, theseus=912, archon=900)
+
+def job_cells(skip=None):
+    """The kinds of jobs as cells that open their pages."""
+    return "".join(f'<a class="cell" href="/{SECTION}/{s}/">{U.figure(art)}<b>{n}</b><p>{line}</p><span class="go">See how</span></a>' for k, n, line, s, art, _ in JOBS if k != skip)
 
 
-def team_strip(current=None, head='Meet the rest of <span class="clay">the team.</span>'):
-    """The rest of the team as a wheel of full statues. Scrolling spins it, and the name below follows the front one.
-    site/assets/site.js (block "team wheel") drives it. Without JS it is a row you can swipe."""
-    roles = {x["key"]: x["role_long"] for x in AGENTS}
-    # On an agent's page: the other seven, starting after them. On the homepage (current=None): all eight.
-    i0 = next((i for i, x in enumerate(TEAM) if x[0] == current), None)
-    rest = TEAM if i0 is None else TEAM[i0 + 1:] + TEAM[:i0]
-    items = ''.join(
-        f'<a class="roul-item" href="/{SECTION}/{slug}/" data-name="{n} {t}" data-role="The AI {roles[k]}" data-line="{LINES[k]}" data-first="{n}">'
-        f'<img src="/img/team/{k}.webp" alt="{n} {t}, AI {roles[k]}" width="900" height="{IMG_H[k]}" loading="lazy" draggable="false">'
-        f'<span class="roul-cap"><b>{n} {t}</b><small>The AI {roles[k]}</small></span></a>'
-        for k, n, t, r, slug in rest)
-    dots = ''.join(f'<button class="roul-dot" type="button" aria-label="Show {n} {t}"></button>' for k, n, t, r, slug in rest)
-    k, n, t, r, slug = rest[0]
-    return f'''  <section class="roul" id="team" style="--n:{len(rest)}">
-    <div class="roul-pin">
-      <div class="wrap roul-head">
-        <h2 class="big rv">{head}</h2>
-        <p class="roul-hint">Scroll to spin</p>
-      </div>
-      <div class="roul-stage">{items}<i class="roul-floor" aria-hidden="true"></i></div>
-      <div class="wrap roul-info">
-        <button class="roul-btn" type="button" data-step="-1" aria-label="Previous teammate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <div class="roul-name" aria-live="polite"><b>{n} {t}</b><small>The AI {roles[k]}</small><p>{LINES[k]}</p><a href="/{SECTION}/{slug}/">Meet {n} &rarr;</a></div>
-        <button class="roul-btn" type="button" data-step="1" aria-label="Next teammate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-      </div>
-      <div class="roul-dots">{dots}</div>
+def job_strip():
+    """Everything Telos does, for the industry pages."""
+    return f'''  <section class="sec" id="jobs">
+    <div class="wrap">
+      <div class="split"><h2 class="big">One assistant, <span class="clay">every job.</span></h2><p class="lead">You only learn one tool and explain your business once, so handing over the next job takes a minute.</p></div>
+      <div class="cells">{job_cells()}</div>
     </div>
   </section>
 
@@ -82,36 +42,9 @@ CSS = """
   .ag-sec { padding-top: 120px; }
   .ag-sec > .head { max-width: 700px; margin-bottom: 36px; }
   .ag-sec > .head .lead { margin-top: 14px; }
-  .ag-hero { padding: 52px 0 0; text-align: center; }
-  .ag-hero .crumb { margin-bottom: 20px; }
-  .ag-hero h1 { font-weight: 500; font-size: clamp(42px, 6vw, 80px); line-height: 1.03; letter-spacing: -.035em; margin: 0 auto 18px; max-width: 14ch; text-wrap: balance; }
-  .ag-hero .lead { max-width: 56ch; margin: 0 auto 26px; }
-  .ag-go { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
-  .ag-facts { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 24px; margin-top: 20px; font-size: 14.5px; color: var(--ink-3); }
+  .ag-facts { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 20px; font-size: 14.5px; color: var(--ink-3); }
   .ag-facts span { display: inline-flex; align-items: center; gap: 7px; }
   .ag-facts svg { width: 17px; height: 17px; fill: none; stroke: var(--clay-hover); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-  .ag-stage { position: relative; margin-top: 34px; border-radius: 32px; background: var(--ivory-2); text-align: left; --surface: var(--white); }
-  .ag-stage .uc-scene { display: block; width: 80%; max-width: 900px; margin: 0 2% 0 auto; }
-  .ag-badge { position: absolute; left: 34px; top: -22px; width: 212px; transform: rotate(-5deg); transform-origin: 50% 0; border-radius: 18px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line), 0 30px 50px -28px rgba(46,41,38,.5); transition: transform .5s var(--ease); }
-  .ag-badge:hover { transform: rotate(0deg); }
-  .ag-badge .strap { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 9px 0 10px; border-radius: 18px 18px 0 0; background: var(--clay); color: #2e2926; font-size: 13px; font-weight: 600; }
-  .ag-badge .strap::before { content: ""; width: 40px; height: 7px; border-radius: 9px; background: var(--white); }
-  .ag-badge .in { padding: 16px 18px; }
-  .ag-badge img.me { display: block; width: 84px; height: 84px; margin: 0 auto 10px; border-radius: 50%; object-fit: cover; background: var(--ivory-2); }
-  .ag-badge b.n { display: block; text-align: center; font-size: 21px; font-weight: 600; letter-spacing: -.01em; }
-  .ag-badge .r { display: block; text-align: center; color: var(--ink-3); font-size: 14px; margin-bottom: 12px; }
-  .ag-badge dl { display: grid; gap: 9px; font-size: 13.5px; }
-  .ag-badge dt { color: var(--ink-3); font-size: 12.5px; }
-  .ag-badge dd { font-weight: 500; }
-  .ag-badge .app-logo { display: inline-block; width: 20px; height: 20px; margin-right: 6px; vertical-align: middle; }
-  .ag-toast { position: absolute; left: 50%; bottom: -34px; transform: translateX(-50%); width: min(600px, calc(100% - 28px)); display: grid; border-radius: 18px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line), 0 24px 44px -26px rgba(46,41,38,.45); }
-  .ag-toast > a { grid-area: 1 / 1; display: flex; align-items: center; gap: 12px; padding: 13px 16px; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .4s, transform .4s var(--ease), visibility .4s; }
-  .ag-toast > a.on { opacity: 1; visibility: visible; transform: none; }
-  .ag-toast img.me { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; background: var(--ivory-2); flex: none; }
-  .ag-toast span.t { min-width: 0; flex: 1; font-size: 15px; line-height: 1.35; }
-  .ag-toast b { display: block; font-weight: 600; }
-  .ag-toast small { color: var(--ink-3); font-size: 13.5px; }
-  .ag-toast .uc-mini { flex: none; }
   .uc-mini { display: flex; gap: 6px; }
   .uc-mini .app-logo { width: 24px; height: 24px; }
   .app-logo { object-fit: contain; }
@@ -128,7 +61,7 @@ CSS = """
   .ag-list small { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 7px; color: var(--ink-3); font-size: 13px; }
   .ag-list .app-logo { width: 18px; height: 18px; }
   .ag-list button::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2.5px; width: 100%; background: var(--clay); transform: scaleX(0); transform-origin: 0 50%; }
-  .ag-app.auto .ag-list button[aria-selected=true]::after { animation: ag-fill 8s linear forwards; }
+  .ag-app.playing .ag-list button[aria-selected=true]::after { animation: ag-fill 8s linear forwards; }
   .ag-app.held .ag-list button::after { animation-play-state: paused !important; }
   @keyframes ag-fill { to { transform: scaleX(1); } }
   .ag-pane { padding: 26px 30px; display: grid; gap: 14px; align-content: start; min-height: 520px; }
@@ -150,7 +83,7 @@ CSS = """
   .ag-card .h { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 11px 16px; border-bottom: 1px solid var(--line); font-size: 14.5px; font-weight: 600; }
   .ag-pill { font-size: 12.5px; font-weight: 600; padding: 4px 11px; border-radius: 99px; background: var(--clay-bg); color: var(--orange-ink); white-space: nowrap; }
   .ag-pill.read { background: var(--ivory-2); color: var(--ink-3); }
-  .ag-pill.auto { background: #e6f1e6; color: #2f5d33; }
+  .ag-pill.alone { background: #e6f1e6; color: #2f5d33; }
   .ag-card .d { padding: 13px 16px; white-space: pre-line; font-size: 14.5px; color: var(--ink-2); max-height: 172px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
   .ag-card .a { display: flex; align-items: center; gap: 8px; padding: 4px 16px 14px; font-size: 14px; color: var(--ink-3); }
   .ag-card .a button { padding: 8px 15px; border-radius: 99px; font-size: 14px; font-weight: 600; box-shadow: inset 0 0 0 1px var(--line-2); color: var(--ink); }
@@ -220,36 +153,15 @@ CSS = """
   .ag-ctl .pts { list-style: none; display: grid; gap: 12px; margin-top: 24px; }
   .ag-ctl .pts li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; color: var(--ink-2); }
   .ag-ctl .pts svg { width: 18px; height: 18px; margin-top: 4px; fill: none; stroke: var(--clay-hover); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-  .ag-crew { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; padding: 14px 0 10px; }
-  .ag-crew a { border-radius: 16px; background: var(--white); box-shadow: inset 0 0 0 1px var(--line), 0 18px 30px -26px rgba(46,41,38,.6); text-align: center; overflow: hidden; transform: rotate(var(--r)); transition: transform .35s var(--ease); }
-  .ag-crew a:hover { transform: translateY(-8px); }
-  .ag-crew .strap { display: block; height: 26px; background: var(--ivory-3); position: relative; }
-  .ag-crew .strap::after { content: ""; position: absolute; left: 50%; top: 10px; width: 30px; height: 6px; margin-left: -15px; border-radius: 9px; background: var(--white); }
-  .ag-crew a:hover .strap { background: var(--clay); }
-  .ag-crew img { display: block; width: 72px; height: 72px; margin: 16px auto 10px; border-radius: 50%; object-fit: cover; background: var(--ivory-2); }
-  .ag-crew b { display: block; font-weight: 600; } .ag-crew small { display: block; padding: 0 8px 18px; color: var(--ink-3); font-size: 13.5px; }
   .ag-price { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 20px; padding: 20px 26px; border-radius: 18px; background: var(--ivory-2); }
   .ag-price b { font-weight: 600; }
-  .ag .faq { padding: 120px 0 0; }
-  .ag-end { margin: 120px auto 110px; }
-  .ag-end > div { display: grid; grid-template-columns: 1fr 380px; align-items: end; gap: 30px; border-radius: 32px; background: var(--clay-bg); padding: 0 56px; overflow: hidden; }
-  .ag-end .copy { padding: 70px 0; align-self: center; }
-  .ag-end p { margin: 14px 0 26px; font-size: 18px; color: var(--ink-2); max-width: 44ch; }
-  .ag-end .ag-go { justify-content: flex-start; }
-  .ag-end img { display: block; width: 100%; height: auto; margin-top: 36px; }
   @media (max-width: 1080px) {
-    .ag-badge { left: 16px; width: 178px; } .ag-stage .uc-scene { margin-right: 0; width: 80%; }
     .ag-does { grid-template-columns: 1fr 1fr; } .ag-slack, .ag-ctl { grid-template-columns: minmax(0, 1fr); gap: 34px; }
-    .ag-crew { display: flex; overflow-x: auto; margin: 0 -16px; padding: 14px 16px 26px; } .ag-crew a { flex: 0 0 138px; }
     .ag-week .row { grid-template-columns: 220px repeat(5, minmax(0, 1fr)); }
   }
   @media (max-width: 760px) {
-    .ag-sec, .ag .faq { padding-top: 84px; }
-    .ag-stage { border-radius: 24px; padding: 6px 0 44px; } .ag-stage .uc-scene { width: 100%; }
-    .ag-badge { position: static; width: auto; margin: 8px 14px 0; transform: none; display: block; } .ag-badge .strap, .ag-badge dl { display: none; }
-    .ag-badge .in { display: grid; grid-template-columns: 52px 1fr; column-gap: 12px; align-items: center; padding: 12px 14px; }
-    .ag-badge img.me { width: 52px; height: 52px; margin: 0; grid-row: 1 / 3; } .ag-badge b.n { text-align: left; font-size: 18px; align-self: end; } .ag-badge .r { text-align: left; margin: 0; align-self: start; }
-    .ag-toast .uc-mini, .ag-pills a:nth-child(n+9):not(.all) { display: none; }
+    .ag-sec { padding-top: 84px; }
+    .ag-pills a:nth-child(n+9):not(.all) { display: none; }
     .ag-app { grid-template-columns: minmax(0, 1fr); } .ag-list { display: flex; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--line); } .ag-list button { flex: 0 0 210px; }
     .ag-pane { padding: 18px 14px; min-height: 0; } .ag-msg { grid-template-columns: minmax(0, 1fr); } .ag-msg > img { display: none; }
     .ag-does { grid-template-columns: minmax(0, 1fr); gap: 12px; } .ag-do { padding: 16px 20px 20px; } .ag-do .fig { max-width: 124px; }
@@ -257,24 +169,26 @@ CSS = """
     .ag-week .row > * { border-left: 0; padding: 6px 4px 12px; } .ag-week .days > * { padding: 10px 4px; text-align: center; } .ag-slot { padding: 6px 4px; font-size: 11.5px; justify-content: center; text-align: center; } .ag-slot svg { display: none; }
     .sl-win { grid-template-columns: minmax(0, 1fr); } .sl-side { display: none; } .sl-main { padding: 0 16px 6px; min-height: 0; }
     .ag-rules li { grid-template-columns: 24px 1fr; } .ag-rules li .ag-pill { grid-column: 2; justify-self: start; }
-    .ag-end > div { grid-template-columns: minmax(0, 1fr); padding: 0 24px; gap: 0; } .ag-end .copy { padding: 40px 0 0; } .ag-end img { max-width: 260px; margin: 24px auto 0; }
   }
   @media (prefers-reduced-motion: reduce) { .ag-slot { opacity: 1; transform: none; transition: none; } }
+  .ag-sec { padding-top: 112px; padding-bottom: 112px; } .ag-belt { padding-top: 40px; padding-bottom: 40px; }
+  .ag-belt span { box-shadow: var(--ring); background: var(--white); }
+  .ag-does { gap: 0; border: solid var(--line); border-width: 1px 0 0 1px; }
+  .ag-do { border-radius: 0; background: var(--white); box-shadow: none; border: solid var(--line); border-width: 0 1px 1px 0; } .ag-do:hover { box-shadow: none; }
+  .ag-do h3 { font-weight: 500; }
+  .ag-app, .sl-win { box-shadow: 0 0 0 1px var(--line-2); }
+  @media (max-width: 760px) { .ag-sec { padding-top: 72px; padding-bottom: 72px; } }
 """
 
 JS = """(() => {
   const $ = (q, from = document) => from.querySelector(q), all = (q, from = document) => [...from.querySelectorAll(q)];
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  // The news under the statue takes turns.
-  const news = all(".ag-toast > a");
-  let n = 0;
-  if (!still && news.length > 1) setInterval(() => { news[n].classList.remove("on"); n = (n + 1) % news.length; news[n].classList.add("on"); }, 4200);
   // The week fills in when it scrolls into view.
   new IntersectionObserver((seen, io) => seen.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.disconnect(); } }), { threshold: 0.3 }).observe($(".ag-week"));
   // The jobs play by themselves while they are on screen, until someone picks one or presses Pause.
   const app = $(".ag-app"), tabs = all("[role=tab]", app), panes = all(".ag-pane", app), pause = $("#ag-pause");
   const show = (i) => { tabs.forEach((t, k) => { t.setAttribute("aria-selected", String(k === i)); t.tabIndex = k === i ? 0 : -1; panes[k].hidden = k !== i; }); };
-  const auto = (on) => { app.classList.toggle("auto", on); pause.textContent = on ? "Pause" : "Play"; };
+  const auto = (on) => { app.classList.toggle("playing", on); pause.textContent = on ? "Pause" : "Play"; };
   tabs.forEach((t, i) => {
     t.addEventListener("click", () => { auto(false); show(i); });
     t.addEventListener("animationend", () => show((i + 1) % tabs.length));
@@ -284,7 +198,7 @@ JS = """(() => {
       e.preventDefault(); auto(false); const k = (to + tabs.length) % tabs.length; show(k); tabs[k].focus();
     });
   });
-  pause.addEventListener("click", () => auto(!app.classList.contains("auto")));
+  pause.addEventListener("click", () => auto(!app.classList.contains("playing")));
   pause.hidden = still || tabs.length < 2;
   if (!pause.hidden) new IntersectionObserver(([e], io) => { if (e.isIntersecting) { auto(true); io.disconnect(); } }, { threshold: 0.4 }).observe(app);
   const hold = (on) => () => app.classList.toggle("held", on);
@@ -295,7 +209,7 @@ JS = """(() => {
   const sw = all(".ag-sw button");
   sw.forEach((b, i) => b.addEventListener("click", () => {
     sw.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    all(".ag-pill[data-auto]").forEach((p) => { p.classList.toggle("auto", i === 1); p.textContent = i ? p.dataset.auto : p.dataset.ask; });
+    all(".ag-pill[data-auto]").forEach((p) => { p.classList.toggle("alone", i === 1); p.textContent = i ? p.dataset.auto : p.dataset.ask; });
   }));
 })();"""
 
@@ -325,7 +239,7 @@ def mark(a_or_icon):
     return svg(a_or_icon) if a_or_icon in SVG else U.logo(a_or_icon, 22)
 
 
-def pane(p, i, name):
+def pane(p, i):
     """One sample job as a chat: what the owner asked, the answer, the list and the first draft."""
     r = p["rows"]
     rows = "".join(f'<li{"" if x["app"] else " class=\"no\""}>{U.logo(x["app"], 22) if x["app"] else ""}<span><b>{esc(x["name"])}</b><small>{esc(x["why"])}</small></span><em>{esc(x["value"])}</em></li>' for x in r)
@@ -334,7 +248,7 @@ def pane(p, i, name):
     act = f'<div class="a"><button type="button" data-say="Approved. This is only a sample, so nothing was sent.">Approve</button><button type="button" data-say="{esc(p["skip"])}">Skip</button></div>' if sends else ""
     return f'''<div class="ag-pane" role="tabpanel" id="ag-pane-{i}" aria-labelledby="ag-tab-{i}"{" hidden" if i else ""}>
           <div class="ag-you">{esc(p["asked"])}</div>
-          <div class="ag-msg">{U.face(name, 36)}<div><span class="who">{name}</span><p>{esc(p["answer"])}</p>
+          <div class="ag-msg">{U.face(36)}<div><span class="who">Telos</span><p>{esc(p["answer"])}</p>
             <ul class="ag-rows">{rows}</ul>
             <div class="ag-card"><div class="h"><span>{esc((p["label"] if sends else "") + r[0]["to"])}</span>{pill}</div><div class="d">{esc(r[0]["draft"])}</div>{act}</div></div></div>
         </div>'''
@@ -364,33 +278,34 @@ def week(a):
     return f'<div class="ag-week"><div class="row days"><div>{a["week_label"]}</div>{"".join(f"<div>{d}</div>" for d in DAYS)}</div>{out}</div>'
 
 
+def window(rows):
+    """Telos with a few finished jobs, for the top of a page. A row is (what, detail, link or None)."""
+    item = lambda t, s: f'{bs.CK}<span><b>{esc(t)}</b><small>{esc(s)}</small></span>'
+    lis = "".join(f'<li><a href="{u}">{item(t, s)}</a></li>' if u else f"<li>{item(t, s)}</li>" for t, s, u in rows)
+    return f'''<div class="askwin"><div class="win-h">{U.face(28)}<b>Telos</b><span>Sample</span></div>
+        <div class="ask-in"><p class="td-me">What did you finish today?</p><p>Here&rsquo;s what&rsquo;s ready for you.</p><ul>{lis}</ul><p class="ask-ok">Anything new waits for your OK.</p></div></div>'''
+
+
 def page(a):
     from build_pricing import DAYS as FREE_DAYS, STARTER
-    n, title, role, slug = next(x[1:] for x in TEAM if x[0] == a["key"])
-    he, his = a["pronouns"]
-    He = he.capitalize()
+    name, _, slug = next(x[1:4] for x in JOBS if x[0] == a["key"])
     jobs = [U.BY_SLUG[s] for s in a["demo"]]
-    assert all(p["who"] == n for p in jobs), f"a sample job isn't {n}'s"
+    assert all(p["who"] == a["key"] for p in jobs), f"a sample job on the {a['key']} page belongs to another page"
     path = f"/{SECTION}/{slug}/"
-    crumb, trail = U.crumbs([("Home", "/"), ("AI team", "/#team"), (f"{n} {title}", path)])
-    app = {"@context": "https://schema.org", "@type": "Service", "name": f"{n} {title}", "serviceType": a["service_type"], "provider": {"@type": "Organization", "name": "Morning Telos", "url": U.SITE + "/"}, "url": U.SITE + path, "audience": {"@type": "BusinessAudience", "audienceType": "Small business owners"}}
+    crumb, trail = U.crumbs([("Home", "/"), ("What Telos does", f"/{SECTION}/"), (name, path)])
+    app = {"@context": "https://schema.org", "@type": "Service", "name": f"Telos: {name}", "serviceType": a["service_type"], "provider": {"@type": "Organization", "name": "Morning Telos", "url": U.SITE + "/"}, "url": U.SITE + path, "audience": {"@type": "BusinessAudience", "audienceType": "Small business owners"}}
     head = U.head_for(a["title"], a["desc"], path, [U.faq_schema(a["faqs"]), trail, app])
-    fig_css = "\n".join(x for x in U.CSS.split("\n") if re.match(r"\s*(\.fig|\.uc-scene|\.logo|\.tile|\.s-)", x))
-    head = head.replace(f"<style>{U.CSS}</style>", f"<style>{CSS}{fig_css}</style>")
+    head = head.replace(f"<style>{U.CSS}</style>", f"<style>{CSS}</style>")
     l1, l2 = a["h1"]
-    stage = dict(jobs[0], who=n, apps=[x for x in a["stage"] if x in U.LOGO], sees=[x for x in a["stage"] if x not in U.LOGO])
-    # Three tiles are lit, as if in use right now.
-    scene = U.scene(stage).replace(f'data-scene="{len(a["stage"])}"', f'data-scene="{min(3, len(a["stage"]))}"')
     facts = "".join(f"<span>{svg(i)}{t}</span>" for i, t in [("gift", f"Free for {FREE_DAYS} days"), ("card", "No card needed"), ("shield", a["safe"])])
-    news = "".join(f'<a href="/use-cases/{p["slug"]}/"{" class=\"on\"" if i == 0 else ""}><img class="me" src="/img/team/{a["key"]}-face.webp" alt="" width="38" height="38"><span class="t"><b>{esc(t)}</b><small>{esc(s)}</small></span>{U.mini(apps_of(p))}</a>' for i, (p, (t, s)) in enumerate(zip(jobs, a["news"])))
-    badge = f'''<aside class="ag-badge"><div class="strap">Your business</div><div class="in"><img class="me" src="/img/team/{a["key"]}-face.webp" alt="" width="84" height="84"><b class="n">{n}</b><span class="r">AI {a["role_long"]}</span>
-        <dl><div><dt>Reports to</dt><dd>You</dd></div><div><dt>Works in</dt><dd>{"".join(U.logo(x) for x in a["works"][:5])}</dd></div><div><dt>Says</dt><dd>&ldquo;{a["says"]}&rdquo;</dd></div></dl></div></aside>'''
+    done = window([(t, s, f"/use-cases/{p['slug']}/") for p, (t, s) in zip(jobs, a["news"])])
     belt = "".join(f"<span>{U.logo(x, 22)}{esc(x)}</span>" for x in a["works"])
     tabs = "".join(f'<button type="button" role="tab" id="ag-tab-{i}" aria-controls="ag-pane-{i}" aria-selected="{"false" if i else "true"}" tabindex="{-1 if i else 0}"><b>{esc(p["name"])}</b><small>{esc(p["when"])}{U.mini(apps_of(p))}</small></button>' for i, p in enumerate(jobs))
-    panes = "".join(pane(p, i, n) for i, p in enumerate(jobs))
+    panes = "".join(pane(p, i) for i, p in enumerate(jobs))
     does = "".join(f'<div class="ag-do">{U.figure(f)}<h3>{t}</h3><p>{d}</p>{U.mini(apps)}</div>' for f, t, d, apps in a["does"])
-    assert len({x[0] for x in a["does"]}) == 6, f"{n}'s drawings repeat"
-    mine = [p for p in U.PAGES if p["who"] == n]
+    assert len({x[0] for x in a["does"]}) == 6, f"the {a['key']} page's drawings repeat"
+    home = {"support": "customer-success", "scheduling": "operations", "sales": "sales", "planning": "operations"}.get(a["key"])
+    mine = sorted((p for p in U.PAGES if p["who"] == a["key"]), key=lambda p: (p["slug"] not in a["demo"], p["dept"] != home))  # best examples first
     pills = "".join(f'<a href="/use-cases/{p["slug"]}/">{"".join(U.logo(x, 18) for x in apps_of(p)[:2])}{esc(p["name"])}</a>' for p in mine[:14])
     pills += f'<a class="all" href="/use-cases/">Browse all {len(U.PAGES)} jobs →</a>'
     q = U.BY_SLUG[a["slack"]]
@@ -400,65 +315,88 @@ def page(a):
     rules = "".join(f"<li>{mark(i)}<span>{t}</span>{PILL[k]}</li>" for i, t, k in a["rules"])
     switch = '<div class="ag-sw"><button type="button" aria-pressed="true">Ask me first</button><button type="button" aria-pressed="false">Autopilot</button></div>' if any(k == "ask" for *_, k in a["rules"]) else ""
     points = "".join(f"<li>{CHECK}<span>{x}</span></li>" for x in a["points"])
-    i0 = [x[0] for x in TEAM].index(a["key"])
-    crew = "".join(f'<a href="/{SECTION}/{s}/" style="--r:{[-3, 2, -1.5, 1.5, -2, 2.5, -1][i]}deg"><span class="strap"></span><img src="/img/team/{k}-face.webp" alt="" width="72" height="72" loading="lazy"><b>{m}</b><small>{r}</small></a>' for i, (k, m, _, r, s) in enumerate(TEAM[i0 + 1:] + TEAM[:i0]))
-    pose, w, h = a["pose"]
     return head + f"""<main id="top" class="ag">
-  <section class="ag-hero"><div class="wrap">
-    {crumb}
-    <h1>{l1} <span class="clay">{l2}</span></h1>
-    <p class="lead">{a["lead"]}</p>
-    <div class="ag-go"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Hire {n} free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="#work">See {his} work</a></div>
-    <div class="ag-facts">{facts}</div>
-    <div class="ag-stage">{badge}{scene}<div class="ag-toast">{news}</div></div>
+  <section class="hero svc"><div class="wrap two">
+    <div>{crumb}
+      <h1>{l1} <span class="clay">{l2}</span></h1>
+      <p class="lead">{a["lead"]}</p>
+      <div class="hero-ctas"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Start free</a><a class="btn btn-ghost btn-lg" href="#work">See it work</a></div>
+      <div class="ag-facts">{facts}</div></div>
+    {done}
   </div></section>
   <section class="ag-belt wrap"><p>{a["works_line"]}</p><div>{belt}</div></section>
   <section class="ag-sec wrap" id="work">
     <div class="head"><h2 class="big">{a["work_head"]}</h2><p class="lead">{a["work_lead"]}</p></div>
-    <div class="ag-app"><div class="ag-list" role="tablist" aria-label="{n}&rsquo;s sample jobs">{tabs}</div><div>{panes}</div></div>
+    <div class="ag-app"><div class="ag-list" role="tablist" aria-label="Sample jobs">{tabs}</div><div>{panes}</div></div>
     <div class="ag-under"><span>These are samples. The names and numbers are made up.</span><button type="button" id="ag-pause" hidden>Pause</button></div>
   </section>
   <section class="ag-sec wrap">
     <div class="head"><h2 class="big">{a["does_head"]}</h2></div>
     <div class="ag-does">{does}</div>
-    <h3 class="ag-h3">{"Try one of these today" if len(mine) < 14 else f"{len(mine)} jobs {he} can start today"}</h3><div class="ag-pills">{pills}</div>
+    <h3 class="ag-h3">{"Try one of these today" if len(mine) < 14 else f"{len(mine)} jobs you can hand over today"}</h3><div class="ag-pills">{pills}</div>
   </section>
   <section class="ag-sec wrap">
     <div class="head"><h2 class="big">{a["week_head"]}</h2><p class="lead">{a["week_lead"]}</p></div>
     {week(a)}
   </section>
   <section class="ag-sec wrap"><div class="ag-slack">
-    <div><h2 class="big">Ask {a["him"]} from Slack.</h2><p class="lead" style="margin-top:14px">You don&rsquo;t have to open another app. Send a message the way you would to anyone on your team.</p>
+    <div><h2 class="big">Ask Telos from Slack.</h2><p class="lead" style="margin-top:14px">You don&rsquo;t have to open another app. Send a message the way you would to anyone you work with.</p>
       <ul class="ag-ways">
         <li><span class="ic">{U.logo("Slack", 24)}</span><span><b>Slack</b><small>Mention Morning Telos in a channel, or send a direct message.</small></span></li>
-        <li><span class="ic">{mk}</span><span><b>Morning Telos</b><small>Chat with {n} and see every draft waiting for you.</small></span></li>
-        <li><span class="ic two">{U.logo("Claude", 17)}{U.logo("ChatGPT", 17)}</span><span><b>Claude and ChatGPT</b><small>Reach your team from the AI app you already use.</small></span></li>
+        <li><span class="ic">{mk}</span><span><b>Morning Telos</b><small>Chat with Telos and see every draft waiting for you.</small></span></li>
+        <li><span class="ic two">{U.logo("Claude", 17)}{U.logo("ChatGPT", 17)}</span><span><b>Claude and ChatGPT</b><small>Reach Telos from the AI app you already use.</small></span></li>
       </ul></div>
     <div class="sl-win"><div class="sl-side"><b>{U.logo("Slack", 18)}Your shop</b><span># general</span><span class="on"># {a["channel"]}</span><span># random</span></div>
       <div class="sl-main"><div class="top"># {a["channel"]}</div>
         <div class="sl-m"><span class="av">You</span><div><b>You</b><time>{q["when"].split(", ")[1]}</time><br><i class="at">@Morning Telos</i> {esc(q["asked"])}</div></div>
-        <div class="sl-m"><span class="av">{mk}</span><div><b>Morning Telos</b><time>{q["when"].split(", ")[1]}</time><br><b>{n}:</b> {esc(q["answer"])}<ul>{lines}</ul></div></div>
+        <div class="sl-m"><span class="av">{mk}</span><div><b>Morning Telos</b><time>{q["when"].split(", ")[1]}</time><br>{esc(q["answer"])}<ul>{lines}</ul></div></div>
       </div></div>
   </div></section>
   <section class="ag-sec wrap"><div class="ag-ctl">
-    <div class="ag-rules"><div class="h"><span>{U.face(n, 34)}{n}</span>{switch}</div><ul>{rules}</ul></div>
+    <div class="ag-rules"><div class="h"><span>{U.face(34)}What Telos can do alone</span>{switch}</div><ul>{rules}</ul></div>
     <div><h2 class="big">{a["ctl_head"]}</h2><p class="lead" style="margin-top:14px">{a["ctl_lead"]}</p><ul class="pts">{points}</ul></div>
   </div></section>
-  <section class="ag-sec wrap" id="team">
-    <div class="head"><h2 class="big">{n} comes with seven coworkers.</h2></div>
-    <div class="ag-crew">{crew}</div>
-    <div class="ag-price"><span><b>You get all eight for ${STARTER["price"]} a month.</b> Everyone at your business can use them.</span><a class="btn btn-ghost" href="/pricing/">See pricing</a></div>
+  <section class="ag-sec wrap" id="more">
+    <div class="split"><h2 class="big">Other jobs Telos does.</h2><p class="lead">It&rsquo;s the same assistant and the same chat, so you can ask for any of these whenever you&rsquo;re ready.</p></div>
+    <div class="cells">{job_cells(a["key"])}<a class="cell all" href="/{SECTION}/"><b>See it all in one place</b><p>Every kind of job, with examples.</p><span class="go">Open the list</span></a></div>
+    <div class="ag-price"><span><b>Every job is included, from ${STARTER["price"]} a month.</b> Everyone at your business can use it.</span><a class="btn btn-ghost" href="/pricing/">See pricing</a></div>
   </section>
-{bs.faq_block(f"Questions about {n}", a["faqs"])}  <section class="ag-end wrap"><div>
-    <div class="copy"><h2 class="big">Give {n} a first job today.</h2><p>{a["final"]}</p><div class="ag-go"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Hire {n} free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="/book/">Book a call</a></div></div>
-    <img src="/img/team/{pose}.webp" alt="{n} {title}" width="{w}" height="{h}" loading="lazy">
+{bs.faq_block("Common questions", a["faqs"])}{bs.final(a["final"])}""" + bs.FOOTER.replace("</body>", f'<script>{JS}</script>\n<script src="/assets/figures.js" defer></script>\n</body>')
+
+
+HUB_FAQS = [
+    ("Is this one assistant or several?", "One. You talk to Telos in one chat, and it picks the right way to do each job. You explain your business once, and every job uses what it learned."),
+    ("Which job should I start with?", "Try the one you keep putting off. For most owners that&rsquo;s email or follow-ups, because the time you save shows up the same day."),
+    ("Does Telos do things without asking?", "No, unless you tell it to. Drafts wait for your OK, and every new automation starts turned off until you switch it on."),
+    ("Which apps does it work with?", "You can connect Gmail, Outlook, Google Calendar, Slack, HubSpot, QuickBooks and more. Start with one, since most first jobs only need your email."),
+]
+
+
+def hub():
+    """Everything Telos does on one page."""
+    path = f"/{SECTION}/"
+    crumb, trail = U.crumbs([("Home", "/"), ("What Telos does", path)])
+    head = U.head_for("What Telos Does for Your Business | Morning Telos", "Telos answers email, follows up with leads, books meetings, plans posts and builds automations. See each kind of job with examples you can try.", path, [U.faq_schema(HUB_FAQS), trail])
+    rows = "".join(f'''<section class="sec{" tint" if i % 2 else ""}"><div class="wrap duo{" flip" if i % 2 else ""}"><div><h2 class="big">{n}</h2><p class="lead">{line}</p>
+      <ul class="ticks">{"".join(f'<li>{CHECK}<span><a href="/use-cases/{p["slug"]}/">{esc(p["name"])}</a></span></li>' for p in [U.BY_SLUG[x] for x in next(a["demo"] for a in AGENTS if a["key"] == k)])}</ul>
+      <p class="more"><a class="btn btn-ghost" href="/{SECTION}/{s}/">See how it works</a></p></div>{U.figure(art)}</div></section>''' for i, (k, n, line, s, art, _) in enumerate(JOBS))
+    done = window([("6 emails answered", "Drafts ready for you to send", None), ("Demo booked with Dana", "Thursday at 2 PM", None), ("3 late invoices chased", "Reminders waiting for your OK", None), ("New automation built", "Turned off until you say go", None)])
+    return head + f"""<main id="top" class="hub">
+  <section class="hero svc"><div class="wrap two"><div>{crumb}
+      <h1>Everything you&rsquo;d hand off, <span class="clay">in one chat.</span></h1>
+      <p class="lead">Tell Telos what needs doing, and it gets to work in the apps you already use. Here&rsquo;s each kind of job, with examples you can try.</p>
+      <div class="hero-ctas"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Start free</a><a class="btn btn-ghost btn-lg" href="/use-cases/">Browse {len(U.PAGES)} jobs</a></div>
+      <p class="hero-note">No card needed. Nothing goes out until you say yes.</p></div>
+    {done}
   </div></section>
-""" + bs.FOOTER.replace("</body>", f'<script>{JS}</script>\n<script src="/assets/figures.js" defer></script>\n</body>')
+  {rows}
+{bs.faq_block("Good to know", HUB_FAQS)}{bs.final("Pick one job you&rsquo;d love to stop doing and hand it over today. You&rsquo;ll see a draft before anything goes out.")}""" + bs.FOOTER.replace("</body>", '<script src="/assets/figures.js" defer></script>\n</body>')
 
 
 def built():
-    """Every teammate's page by its folder in site/ai-employees."""
-    return {next(x[4] for x in TEAM if x[0] == a["key"]): page(a) for a in AGENTS}
+    """Every page by its folder in site/ai-employees. "" is the page that lists them all."""
+    slugs = {k: s for k, _, _, s, *_ in JOBS}
+    return {"": hub(), **{slugs[a["key"]]: page(a) for a in AGENTS}}
 
 
 def sitemap(urls):
@@ -475,5 +413,5 @@ if __name__ == "__main__":
         f = ROOT / SECTION / slug / "index.html"
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(text)
-    sitemap([f"{U.SITE}/{SECTION}/{s}/" for s in out])
+    sitemap([f"{U.SITE}/{SECTION}/{s}/" if s else f"{U.SITE}/{SECTION}/" for s in out])
     print("wrote", len(out), "pages")

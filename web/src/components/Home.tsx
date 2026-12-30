@@ -23,7 +23,6 @@ import {
 import { SMS_MESSAGES } from "@/lib/sms";
 import type { ModelChoice } from "@/lib/models";
 import { effectivePlan } from "@/lib/plans";
-import { AGENTS } from "@/lib/team";
 import {
   industryOf,
   starterMessage,
@@ -33,7 +32,7 @@ import {
 import { can } from "@/lib/workspace";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
-import { Composer, Face, useSkillRows } from "./Chat";
+import { Composer, useSkillRows } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, message, navigate, readLocal, writeLocal } from "./nav";
 import type { Workspace } from "./Settings";
@@ -247,7 +246,7 @@ export function Home({
             height={28}
             className="lg-img"
           />
-          <span className="main">Connect Slack so your team can post updates there</span>
+          <span className="main">Connect Slack so Telos can post updates there</span>
           <button
             type="button"
             className="btn primary sm"
@@ -270,7 +269,7 @@ export function Home({
 
       <div className="hhero">
         <p className="hhero-hi">{greeting(new Date().getHours(), name)}</p>
-        <h1 className="hhero-q">What can your team do for you?</h1>
+        <h1 className="hhero-q">What can I take off your plate?</h1>
         <div className="hbox">
           <Composer
             value={draft}
@@ -279,7 +278,7 @@ export function Home({
             disabled={!editor}
             placeholder={
               editor
-                ? "Ask anything. Type @ to tag a teammate, or / for a skill"
+                ? "Answer my email, follow up with a lead, or automate a job I keep repeating"
                 : "Viewers can read chats but can't send messages."
             }
             autoFocus={editor}
@@ -292,7 +291,7 @@ export function Home({
           />
           {reach.length ? (
             <div className="reach">
-              <span>Other ways to reach your team</span>
+              <span>Other ways to reach Telos</span>
               <div>
                 {reach.map((c) =>
                   c.id === "slack" ? (
@@ -382,10 +381,6 @@ export function Home({
               disabled={!editor}
               onClick={() => onStart(starterMessage(u), [])}
             >
-              <span className="sug-top">
-                <Face agent={u.agent} size={30} />
-                <small>{AGENTS[u.agent].god}</small>
-              </span>
               <b>{u.title}</b>
               <small>{u.line}</small>
               {u.apps.length ? <Logos ids={u.apps.slice(0, 4)} /> : null}

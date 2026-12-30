@@ -2,9 +2,9 @@
 // mentioning it, and they also talk to each other. A fast, cheap Claude call reads the last few messages and says which
 // it is. Any doubt, error or slow answer means no: the team stays quiet, and mentioning it always works.
 // When one person started the thread by asking the team and nobody else spoke, a reply is for the team without a check.
-// Pure: the call comes in as a function, like the router's (src/lib/router.ts). src/lib/slackServer.ts wires it.
+// Pure: the call comes in as a function, (src/lib/quickAsk.ts). src/lib/slackServer.ts wires it.
 import type Anthropic from "@anthropic-ai/sdk";
-import { ROUTER_MODEL, type RouterAsk, type RouterParams } from "./router.ts";
+import { QUICK_MODEL, type QuickAsk, type QuickParams } from "./quickAsk.ts";
 
 /** One message in the thread. by: the Slack account that wrote it, "team" for the team's answer, null when unknown. */
 export type Line = { at: number; by: string | "team" | null; text: string };
@@ -17,7 +17,7 @@ const CLIP = 400;
 /** After this many messages between people since the team was last in the thread, it stops listening until it's mentioned. */
 export const QUIET_AFTER = 12;
 
-const SYSTEM = `Morning Telos is a business's AI team in Slack. Someone mentioned it in this thread, and it answered. You decide if the newest message is meant for Morning Telos too. You never answer the message yourself.
+const SYSTEM = `Morning Telos is a business's AI assistant in Slack. Someone mentioned it in this thread, and it answered. You decide if the newest message is meant for Morning Telos too. You never answer the message yourself.
 
 for_team is true when the newest message:
 - asks Morning Telos something, or asks it to do or change something, whoever wrote it
@@ -48,7 +48,7 @@ const clip = (s: string, n: number) => {
 };
 
 /** The request. People are Person 1, Person 2: who said what matters here, their names don't. */
-export function listenRequest(before: Line[], newest: Line): RouterParams {
+export function listenRequest(before: Line[], newest: Line): QuickParams {
   const people: string[] = [];
   const who = (by: Line["by"]) => {
     if (by === "team") return "Morning Telos";
@@ -58,7 +58,7 @@ export function listenRequest(before: Line[], newest: Line): RouterParams {
   };
   const thread = before.slice(-LISTEN_LINES).map((l) => `${who(l.by)}: ${clip(l.text, CLIP)}`);
   return {
-    model: ROUTER_MODEL,
+    model: QUICK_MODEL,
     max_tokens: 200,
     system: [{ type: "text", text: SYSTEM, cache_control: { type: "ephemeral" } }],
     messages: [{ role: "user", content: `<thread>\n${thread.join("\n")}\n</thread>\n\n<newest_message>\n${who(newest.by)}: ${clip(newest.text, 2000)}\n</newest_message>` }],
@@ -93,7 +93,7 @@ export function onlyUs(root: string, before: Line[], newest: Line): boolean {
 }
 
 export type ListenDeps = {
-  ask: RouterAsk;
+  ask: QuickAsk;
   /** Called with the reply, so its tokens are metered. */
   onReply: (m: Anthropic.Beta.BetaMessage) => Promise<void>;
   /** Never gets the messages' words. */

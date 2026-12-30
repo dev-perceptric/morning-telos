@@ -1,4 +1,4 @@
-// Settings > Text your team, as a pure route (POST /api/sms/phone). The gate, the database and Telnyx come in as deps,
+// Settings > Text Telos, as a pure route (POST /api/sms/phone). The gate, the database and Telnyx come in as deps,
 // so tests run it without Supabase or Telnyx. One body, one action:
 //   status     where things stand: is texting set up, the number to text, this member's phone, alerts and workspaces
 //   send       texts a 6-digit code to a number (editors and up)

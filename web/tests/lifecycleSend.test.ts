@@ -79,7 +79,7 @@ test("day 7 goes to the owner once, with the trial's stats and an idempotency ke
   assert.equal(m.headers.Authorization, "Bearer re_test");
   assert.equal(m.headers["Idempotency-Key"], `lifecycle/trial_day7/${trial.id}/${OWNER.userId}/2026-11-30`);
   assert.deepEqual(m.body.to, ["ana@example.com"]);
-  assert.equal(m.body.subject, "Your first week with your AI team");
+  assert.equal(m.body.subject, "Your first week with Telos");
   assert.match(String(m.body.text), /3 chats/);
   assert.match(String(m.body.text), /1 approval done/);
   assert.equal(m.body.headers, undefined, "trial emails have no unsubscribe");
@@ -116,7 +116,7 @@ test("the weekly digest carries the unsubscribe link and List-Unsubscribe header
   const link = `https://chat.example.test/api/email/unsubscribe?t=${paid.id}.${OWNER.userId}`;
   assert.deepEqual(m.body.headers, { "List-Unsubscribe": `<${link}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" });
   assert.match(String(m.body.text), new RegExp(`Unsubscribe: ${link.replace(/[.?]/g, "\\$&")}`));
-  assert.equal(m.body.subject, "Your team's week at Bo's Plumbing");
+  assert.equal(m.body.subject, "Telos's week at Bo's Plumbing");
   assert.deepEqual(s.statsAsked, [[paid.id, "2026-11-16T06:00:00.000Z", "2026-11-23T06:00:00.000Z"]]);
 });
 
@@ -138,7 +138,7 @@ test("turning off the digest never stops trial and billing emails", async () => 
   s.at("2026-11-20T15:00:00Z");
   const run = await sendLifecycleEmails(s.deps);
   assert.equal(run.sent, 1);
-  assert.equal(s.sent[0].body.subject, "Your team used 83% of its AI credits");
+  assert.equal(s.sent[0].body.subject, "Telos used 83% of its AI credits");
   assert.match(String(s.sent[0].body.text), /Upgrade your plan for more/);
 });
 
@@ -149,17 +149,17 @@ test("one workspace that fails never stops the rest", async () => {
   assert.match(s.logs[0], /database busy/);
 });
 
-test("a trial tip comes from its teammate with the unsubscribe link and headers", async () => {
+test("a trial tip comes from Telos with the unsubscribe link and headers", async () => {
   const s = setup();
   // Nov 19 is day 3: past the welcome's two days, and no tip has gone yet.
   s.at("2026-11-19T15:00:00Z");
   const run = await sendLifecycleEmails(s.deps);
   assert.deepEqual(run, { sent: 1, skipped: 0, failed: 0 });
   const [m] = s.sent;
-  assert.equal(m.body.subject, "Teach us your business in 5 minutes");
+  assert.equal(m.body.subject, "Teach me your business in 5 minutes");
   assert.equal(m.headers["Idempotency-Key"], `lifecycle/tip_knowledge/${trial.id}/${OWNER.userId}/2026-11-30`);
-  assert.match(String(m.body.text), /From Alexander, Chief of Staff on your team/);
-  assert.match(String(m.body.html), /img\/email\/chief\.png/);
+  assert.match(String(m.body.text), /From Telos, Your assistant/);
+  assert.match(String(m.body.html), /img\/email\/telos\.png/);
   const link = `https://chat.example.test/api/email/unsubscribe?t=${trial.id}.${OWNER.userId}`;
   assert.deepEqual(m.body.headers, { "List-Unsubscribe": `<${link}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" });
 });
@@ -179,15 +179,20 @@ test("a new workspace gets the welcome, even with tips turned off", async () => 
   s.at("2026-11-17T15:30:00Z");
   const run = await sendLifecycleEmails(s.deps);
   assert.equal(run.sent, 1);
-  assert.equal(s.sent[0].body.subject, "Meet your team at Ana's Bakery");
+  assert.equal(s.sent[0].body.subject, "Meet Telos at Ana's Bakery");
   assert.equal(s.sent[0].body.headers, undefined);
 });
 
-test("day 7 leaves out the teammates the owner already used", async () => {
-  const s = setup({ usage: { agents: ["support"] } });
-  await sendLifecycleEmails(s.deps);
-  assert.doesNotMatch(String(s.sent[0].body.text), /- Irene can answer/);
-  assert.match(String(s.sent[0].body.text), /- Cleo can book meetings/);
+test("an area that has done work gets no tip about it", async () => {
+  // Everything before the inbox tip is done too, so the inbox tip is next on day 3.
+  const tip = async (agents: Usage["agents"]) => {
+    const s = setup({ usage: { knowledge: 1, apps: 1, agents } });
+    s.at("2026-11-19T15:00:00Z");
+    await sendLifecycleEmails(s.deps);
+    return String(s.sent[0].body.subject);
+  };
+  assert.equal(await tip([]), "I can take your inbox off your plate");
+  assert.equal(await tip(["support"]), "Your week of posts, ready by Monday");
 });
 
 test("the ended email waits until the trial is closed, so it can say when things are deleted", async () => {

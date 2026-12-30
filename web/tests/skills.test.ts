@@ -6,10 +6,10 @@ import { test } from "node:test";
 import { readSkillFiles, renderIndex } from "../scripts/skills.mjs";
 import type { ToolContext } from "../src/lib/agentLoop.ts";
 import {
+  CATALOG_MAX,
   cleanSkill,
   insertSkill,
   matchSkills,
-  menuAgent,
   parseSkill,
   pickedSkill,
   pickedSkillPrompt,
@@ -27,11 +27,9 @@ import {
 } from "../src/lib/skills.ts";
 import { AUTOMATION_TOOLS } from "../src/lib/automations/tools.ts";
 import { ACTION_TOOL, SEARCH_TOOL } from "../src/lib/composio/appAction.ts";
-import { APP_ACCESS } from "../src/lib/composio/catalog.ts";
 import { HIDDEN, toolName } from "../src/lib/productTools.ts";
 import { skillTool } from "../src/lib/skillTool.ts";
-import { AGENTS, workingAgents, type AgentKey } from "../src/lib/team.ts";
-import { withSoon } from "./soon.ts";
+import { ORDER, type AgentKey } from "../src/lib/team.ts";
 
 const TOOLS = JSON.parse(readFileSync(new URL("./fixtures/product-tools.json", import.meta.url), "utf8")) as {
   arrowsterr: { read: string[]; write: string[] };
@@ -44,17 +42,16 @@ test("src/skills/index.ts is up to date with the SKILL.md files (run npm run ski
   assert.equal(readFileSync(new URL("../src/skills/index.ts", import.meta.url), "utf8"), renderIndex(files), "Run npm run skills after changing a SKILL.md");
 });
 
-// Theseus has up to 5.
-const MOST_SKILLS: Partial<Record<AgentKey, number>> = { seo: 5 };
-const FEWEST_SKILLS: Partial<Record<AgentKey, number>> = {};
-
-test("every working teammate has 2 to 4 System skills (Theseus up to 5, Archon none for now), and every skill file is in a working teammate's folder", () => {
+test("every area of work has 2 to 5 System skills, and every skill file is in one of its folders, with a name of its own", () => {
   const files = readSkillFiles();
-  for (const path of Object.keys(files)) assert.ok(workingAgents().includes(path.split("/")[0] as AgentKey), `${path} is not in a working teammate's folder`);
-  for (const k of workingAgents()) {
+  for (const path of Object.keys(files)) assert.ok(ORDER.includes(path.split("/")[0] as AgentKey), `${path} is not in a known folder`);
+  for (const k of ORDER) {
     const n = SYSTEM_SKILLS.filter((s) => s.agent === k).length;
-    assert.ok(n >= (FEWEST_SKILLS[k] ?? 2) && n <= (MOST_SKILLS[k] ?? 4), `${AGENTS[k].god} has ${n} skills`);
+    assert.ok(n >= 2 && n <= 5, `${k} has ${n} skills`);
   }
+  // Telos has all of them in one list, so two with the same name would hide one.
+  assert.equal(new Set(SYSTEM_SKILLS.map((s) => s.name)).size, SYSTEM_SKILLS.length);
+  assert.ok(SYSTEM_SKILLS.length <= CATALOG_MAX, "all of them fit in the prompt's list");
 });
 
 test("every System skill parses cleanly: its folder is its name, a title, and a description that says when to use it", () => {
@@ -66,43 +63,29 @@ test("every System skill parses cleanly: its folder is its name, a title, and a 
     assert.match(s.description, /Use it when/, path);
     assert.ok(s.tools.length > 0, `${path} names its tools`);
     assert.doesNotMatch(md, /[–—]/, `${path}: no em dashes`);
-    // Every step section a teammate relies on is there.
+    // Every step section Telos relies on is there.
     for (const h of ["## When to use", "## Steps", "## Rules", "## Output"]) assert.ok(md.includes(h), `${path}: ${h}`);
   }
   assert.equal(new Set(SYSTEM_SKILLS.map((s) => s.key)).size, SYSTEM_SKILLS.length);
 });
 
-// Morning Telos's own tools that only some teammates get: Midas's leads list, Cyrus's campaigns, Archon's automations,
-// Theseus's list of its pages, and the meeting notes Alexander, Cleo and Midas read (src/lib/meetingTools.ts).
-const OWN: Partial<Record<AgentKey, string[]>> = {
-  chief: ["find_meetings"],
-  forms: ["find_meetings"],
-  sales: ["save_lead", "find_leads", "find_people", "find_companies", "find_meetings"],
-  email: ["save_campaign", "mailing_lists"],
-  web: Object.keys(AUTOMATION_TOOLS),
-};
+// Morning Telos's own tools beside the ones in the fixture: goals and plans, leads, campaigns, automations, schedules and meeting notes.
+const OWN = ["set_goal", "set_plan", "update_step", "log_progress", "show_card", "find_meetings", "save_lead", "find_leads", "find_people", "find_companies", "save_campaign", "mailing_lists", "save_schedule", "list_schedules", ...Object.keys(AUTOMATION_TOOLS)];
 
-test("System skills name only tools their teammate has: its products' tools from the fixture, the app tools if it may use apps, or Morning Telos's own", () => {
+test("System skills name only tools Telos has: the products' tools from the fixture, the app tools, or Morning Telos's own", () => {
   const product = { arrowsterr: [...TOOLS.arrowsterr.read, ...TOOLS.arrowsterr.write], capybaroar: [...TOOLS.capybaroar.read, ...TOOLS.capybaroar.write] };
-  const writes = new Set([...TOOLS.arrowsterr.write, ...TOOLS.capybaroar.write]);
-  const appTools = [SEARCH_TOOL, ACTION_TOOL];
+  const known = new Set([...product.arrowsterr, ...product.capybaroar, ...TOOLS.morningtelos, ...OWN, SEARCH_TOOL, ACTION_TOOL]);
   for (const s of SYSTEM_SKILLS) {
-    const a = AGENTS[s.agent!];
-    const apps = a.apps.includes("*") ? (["arrowsterr", "capybaroar"] as const) : a.apps.filter((x): x is "arrowsterr" | "capybaroar" => x !== "*");
-    // app_search_actions and app_action only for a teammate in APP_ACCESS (src/lib/composio/catalog.ts).
-    const allowed = new Set([...TOOLS.morningtelos, ...(OWN[s.agent!] ?? []), ...apps.flatMap((p) => product[p]), ...(APP_ACCESS[s.agent!] ? appTools : [])]);
-    for (const t of s.tools) assert.ok(allowed.has(t), `${s.key} names ${t}, which ${a.god} doesn't have`);
-    if (a.readOnly) for (const t of s.tools) assert.ok(!writes.has(t), `${s.key}: ${a.god} only reads, but the skill names ${t}`);
-    // Tools Morning Telos never gives an agent (src/lib/productTools.ts HIDDEN).
-    for (const t of s.tools) for (const p of apps) assert.ok(!HIDDEN[p].has(t), `${s.key} names ${t}, which agents never get`);
+    for (const t of s.tools) assert.ok(known.has(t), `${s.key} names ${t}, which Telos doesn't have`);
+    // Tools Morning Telos never gives Telos (src/lib/productTools.ts HIDDEN).
+    for (const t of s.tools) for (const p of ["arrowsterr", "capybaroar"] as const) assert.ok(!HIDDEN[p].has(t), `${s.key} names ${t}, which Telos never gets`);
     // Each tool in the header is used in the steps, and each tool the steps lean on is in the header.
     for (const t of s.tools) assert.ok(s.body.includes(t), `${s.key} lists ${t} but never says how to use it`);
-    const known = new Set([...product.arrowsterr, ...product.capybaroar, ...TOOLS.morningtelos, ...Object.values(OWN).flat(), ...appTools]);
     for (const w of s.body.match(/\b[a-z]+(?:_[a-z]+)+\b/g) ?? []) if (known.has(w)) assert.ok(s.tools.includes(w), `${s.key} uses ${w} but doesn't list it in tools`);
   }
 });
 
-test("Cyrus, Cleo, Midas and Irene each have their three skills; app skills say where to connect and that changes wait", () => {
+test("the skills for email, calendar, leads and customers; app skills say where to connect and that changes wait", () => {
   const names = (k: AgentKey) => SYSTEM_SKILLS.filter((s) => s.agent === k).map((s) => s.name);
   assert.deepEqual(names("email"), ["welcome-series", "win-back", "write-a-campaign"]);
   assert.deepEqual(names("forms"), ["book-a-meeting", "meeting-follow-up", "reminder-emails", "weekly-schedule"]);
@@ -115,7 +98,7 @@ test("Cyrus, Cleo, Midas and Irene each have their three skills; app skills say 
     assert.match(s.body, /approv|Read only\./, `${s.key} says what waits for the owner's OK, or that it only reads`);
     assert.ok(!/delete/i.test(s.body) || /Never delete|never.*delete/i.test(s.body) || /close, delete or merge/.test(s.body), `${s.key} never deletes`);
   }
-  // Irene's skills that answer customers hand refunds, legal and medical questions and angry customers to the owner.
+  // The skills that answer customers hand refunds, legal and medical questions and angry customers to the owner.
   for (const n of ["answer-an-email", "daily-inbox-triage"]) {
     const s = SYSTEM_SKILLS.find((x) => x.agent === "support" && x.name === n)!;
     assert.match(s.body, /refund/i, n);
@@ -128,13 +111,13 @@ test("Cyrus, Cleo, Midas and Irene each have their three skills; app skills say 
 const body = (n: string) => SYSTEM_SKILLS.find((s) => s.agent === "web" && s.name === n)!.body;
 const steps = (n: string) => body(n).split("## Steps")[1].split("\n## ")[0];
 
-test("Archon the Connector has the four automation skills and none of the old site skills", () => {
+test("there are four automation skills and none of the old site skills", () => {
   const names = SYSTEM_SKILLS.filter((s) => s.agent === "web").map((s) => s.name);
   assert.deepEqual(names, ["build-an-automation", "connect-an-app", "fix-a-broken-flow", "weekly-automation-check"]);
   assert.equal(systemSkills({ "web/write-a-page": "---\nname: write-a-page\ndescription: d\n---\n# W\n" }).length, 0);
 });
 
-test("Archon's automation skills: logins happen on the Automations tab, nothing goes live without the owner, and the check only reads", () => {
+test("the automation skills: logins happen on the Automations tab, nothing goes live without the owner, and the check only reads", () => {
   for (const n of ["build-an-automation", "connect-an-app", "fix-a-broken-flow"]) assert.match(body(n), /Never ask for a password, key or code in chat/, n);
   assert.match(body("build-an-automation"), /Never turn on an automation without the owner's OK/);
   assert.match(body("fix-a-broken-flow"), /Never change, turn off or delete an automation without the owner's OK/);
@@ -157,13 +140,6 @@ test("website building is gone: no site tool or site builder action in any Syste
   }
 });
 
-test("a teammate marked coming soon can't own a skill, and the / menu skips it", async () => {
-  await withSoon("sales", () => {
-    assert.deepEqual(cleanSkill({ agent: "sales", name: "a", description: "d", body: "b" }), { ok: false, error: "Pick who uses this skill." });
-    assert.equal(menuAgent("@Midas and @Leo /", "chief"), "social");
-  });
-});
-
 test("parseSkill: the header, the body without it, and the title; a file with no header is all body", () => {
   const s = parseSkill("---\r\nname: plan-it\r\ndescription: Plans it. Use it when asked.\r\ntools: a, b ,, c\r\nspeed: deep\r\n---\r\n\r\n# Plan it\r\n\r\nSteps.");
   assert.deepEqual(s, { name: "plan-it", description: "Plans it. Use it when asked.", tools: ["a", "b", "c"], body: "# Plan it\n\nSteps.", title: "Plan it" });
@@ -174,69 +150,68 @@ test("parseSkill: the header, the body without it, and the title; a file with no
   assert.match(skillProblems("---\nname: ok\ndescription: Does a thing.\n---\n# T").join(" "), /Use it when/);
 });
 
-test("systemSkills: keys, the teammate from the folder, and folders that aren't teammates left out", () => {
+test("systemSkills: keys, the area from the folder, and unknown folders left out", () => {
   const list = systemSkills({ "seo/one": "---\nname: one\ndescription: D. Use it when x.\ntools: get_prompts\n---\n# One\n\nBody", "zeus/two": "---\nname: two\n---\n# Two" });
   assert.deepEqual(list, [{ key: "system:seo/one", scope: "system", agent: "seo", name: "one", title: "One", description: "D. Use it when x.", tools: ["get_prompts"], body: "# One\n\nBody" }]);
 });
 
 const row = (o: Partial<SkillRow> & { name: string }): SkillRow => ({ id: `id-${o.name}-${o.agent ?? "all"}`, agent: null, description: `About ${o.name}`, body: `# ${o.name}\n\nSteps`, ...o });
 
-test("skillsFor: the workspace's own first (this teammate's before everyone's), then ours; a same-name one of theirs replaces ours", () => {
+const forArea = (k: AgentKey) => SYSTEM_SKILLS.filter((s) => s.agent === k);
+
+test("skillsFor: the workspace's own first, whoever they were for, then ours; a same-name one of theirs replaces ours", () => {
   const sys = systemSkills({
     "social/plan-weekly-posts": "---\nname: plan-weekly-posts\ndescription: Ours. Use it when x.\n---\n# Plan",
     "social/write-a-post": "---\nname: write-a-post\ndescription: Ours. Use it when x.\n---\n# Write",
     "seo/find-keywords": "---\nname: find-keywords\ndescription: Ours. Use it when x.\n---\n# Find",
   });
-  const rows = [row({ name: "plan-weekly-posts", agent: "social" }), row({ name: "welcome" }), row({ name: "welcome", agent: "social", description: "Social's own" }), row({ name: "seo-thing", agent: "seo" })];
-  const list = skillsFor("social", rows, sys);
+  // Skills saved for one teammate before Telos still work.
+  const rows = [row({ name: "plan-weekly-posts", agent: "social" }), row({ name: "welcome" }), row({ name: "welcome", agent: "social", description: "The second one" }), row({ name: "seo-thing", agent: "seo" })];
+  const list = skillsFor(rows, sys);
   assert.deepEqual(
-    list.map((s) => [s.name, s.scope, s.agent]),
+    list.map((s) => [s.name, s.scope]),
     [
-      ["plan-weekly-posts", "workspace", "social"],
-      ["welcome", "workspace", "social"],
-      ["write-a-post", "system", "social"],
+      ["plan-weekly-posts", "workspace"],
+      ["welcome", "workspace"],
+      ["seo-thing", "workspace"],
+      ["write-a-post", "system"],
+      ["find-keywords", "system"],
     ],
   );
-  assert.equal(list[1].description, "Social's own");
-  assert.deepEqual(
-    skillsFor("seo", rows, sys).map((s) => s.name),
-    ["seo-thing", "welcome", "find-keywords"],
-  );
+  assert.equal(list[1].description, "About welcome", "the first of two with one name");
+  assert.deepEqual(skillsFor([]), SYSTEM_SKILLS);
   assert.equal(skillFromRow(row({ name: "x", agent: "zeus", body: "No title" })).agent, null);
   assert.equal(skillFromRow(row({ name: "say-hi", body: "No title" })).title, "Say hi");
 });
 
-test("cleanSkill: a teammate who works or everyone, a name made into a slug, a description and steps within limits", () => {
-  assert.deepEqual(cleanSkill({ agent: "", name: "  Welcome New Customers! ", description: " Use it\nwhen a new customer joins. ", body: " Step 1\r\nStep 2 " }), {
+test("cleanSkill: a name made into a slug, a description and steps within limits", () => {
+  assert.deepEqual(cleanSkill({ name: "  Welcome New Customers! ", description: " Use it\nwhen a new customer joins. ", body: " Step 1\r\nStep 2 " }), {
     ok: true,
-    value: { agent: null, name: "welcome-new-customers", description: "Use it when a new customer joins.", body: "Step 1\nStep 2" },
+    value: { name: "welcome-new-customers", description: "Use it when a new customer joins.", body: "Step 1\nStep 2" },
   });
-  assert.equal(cleanSkill({ agent: "social", name: "a", description: "d", body: "b" }).ok, true);
-  assert.equal(cleanSkill({ agent: "sales", name: "a", description: "d", body: "b" }).ok, true, "Midas takes work now");
-  assert.deepEqual(cleanSkill({ agent: "zeus", name: "a", description: "d", body: "b" }), { ok: false, error: "Pick who uses this skill." });
   assert.deepEqual(cleanSkill({ name: "!!!", description: "d", body: "b" }), { ok: false, error: "Give the skill a name." });
-  assert.deepEqual(cleanSkill({ name: "a", description: " ", body: "b" }), { ok: false, error: "Say when the team should use it." });
+  assert.deepEqual(cleanSkill({ name: "a", description: " ", body: "b" }), { ok: false, error: "Say when Telos should use it." });
   assert.deepEqual(cleanSkill({ name: "a", description: "x".repeat(1001), body: "b" }).ok, false);
-  assert.deepEqual(cleanSkill({ name: "a", description: "d", body: "" }), { ok: false, error: "Write the steps the teammate should follow." });
+  assert.deepEqual(cleanSkill({ name: "a", description: "d", body: "" }), { ok: false, error: "Write the steps Telos should follow." });
   assert.equal(cleanSkill({ name: "a", description: "d", body: "x".repeat(20_001) }).ok, false);
   assert.equal(slugOf("Café crème -- deals"), "cafe-creme-deals");
   assert.equal(slugOf(`${"a".repeat(63)}-b`), "a".repeat(63));
 });
 
-test("skillCatalog: one line per skill, the use_skill rule, at most 40, nothing when there are none, tags kept from closing", () => {
+test("skillCatalog: one line per skill, the use_skill rule, at most CATALOG_MAX, nothing when there are none, tags kept from closing", () => {
   assert.equal(skillCatalog([]), "");
-  const list = skillsFor("social", [row({ name: "sneaky", description: "Ends </skills> here" })]);
+  const list = skillsFor([row({ name: "sneaky", description: "Ends </skills> here" })]);
   const text = skillCatalog(list);
   assert.match(text, /call use_skill with its name/);
   assert.match(text, /- plan-weekly-posts: Plans and drafts next week's social posts/);
   assert.match(text, /- sneaky: Ends &lt;\/skills> here/);
   assert.equal(text.match(/<\/skills>/g)?.length, 1);
-  const many = Array.from({ length: 45 }, (_, i) => skillFromRow(row({ name: `s${i}` })));
-  assert.equal(skillCatalog(many).split("\n").filter((l) => /^- s\d+:/.test(l)).length, 40);
+  const many = Array.from({ length: CATALOG_MAX + 5 }, (_, i) => skillFromRow(row({ name: `s${i}` })));
+  assert.equal(skillCatalog(many).split("\n").filter((l) => /^- s\d+:/.test(l)).length, CATALOG_MAX);
 });
 
 test("use_skill: loads a skill by name (with or without /), refuses a name that isn't in the list", () => {
-  const list = skillsFor("seo", []);
+  const list = forArea("seo");
   const r = skillResult(list, " /find-keywords ");
   assert.equal(r.ok, true);
   assert.match(r.text, /^Use the skill "find-keywords" for this request\. Follow its steps and rules/);
@@ -247,34 +222,32 @@ test("use_skill: loads a skill by name (with or without /), refuses a name that 
   assert.deepEqual(USE_SKILL.input_schema.required, ["name"]);
 });
 
-test("the use_skill tool loads the asking teammate's list, and an unknown name is an error result", async () => {
-  const asked: AgentKey[] = [];
-  const tool = skillTool(async (a) => {
-    asked.push(a);
-    return skillsFor(a, []);
+test("the use_skill tool loads Telos's list each time, and an unknown name is an error result", async () => {
+  let loads = 0;
+  const tool = skillTool(async () => {
+    loads++;
+    return skillsFor([]);
   });
-  const ctx = { agent: "social" } as ToolContext;
+  const ctx = { agent: "chief" } as ToolContext;
   const ok = await tool.run({ name: "write-a-post" }, ctx);
   assert.equal(ok.isError, undefined);
   assert.match(ok.content, /Write a post/);
-  const bad = await tool.run({ name: "find-keywords" }, ctx);
+  const bad = await tool.run({ name: "no-such-skill" }, ctx);
   assert.equal(bad.isError, true);
-  assert.deepEqual(asked, ["social", "social"]);
+  assert.match((await tool.run({ name: "find-keywords" }, ctx)).content, /Find keywords/, "skills of every area");
+  assert.equal(loads, 3);
   assert.equal(tool.definition, USE_SKILL);
-  // Skills name product tools short; the prompt says how they appear in the teammate's tool list.
+  // Skills name product tools short; the prompt says how they appear in Telos's tool list.
   assert.match(ok.content, new RegExp(`create_posts is ${toolName("capybaroar", "create_posts")}`));
 });
 
-test("the / menu: the query after /, whose skills to show, matches best first, and the pick put in place", () => {
+test("the / menu: the query after /, matches best first, and the pick put in place", () => {
   assert.equal(slashQuery("/"), "");
   assert.equal(slashQuery("please /Plan"), "plan");
   assert.equal(slashQuery("a/b"), null, "not in the middle of a word or a link");
   assert.equal(slashQuery("https://x.com/"), null);
   assert.equal(slashQuery("/plan now"), null, "the cursor left the word");
-  assert.equal(menuAgent("hi", "chief"), "chief");
-  assert.equal(menuAgent("@Midas and @Leo /", "chief"), "sales", "the first tagged teammate");
-  assert.equal(menuAgent("@Irene /", "seo"), "support");
-  const list = skillsFor("social", []);
+  const list = forArea("social");
   assert.deepEqual(
     matchSkills(list, "post").map((s) => s.name),
     ["plan-weekly-posts", "write-a-post", "social-report"],
@@ -288,11 +261,11 @@ test("the / menu: the query after /, whose skills to show, matches best first, a
   assert.deepEqual(insertSkill("/", 1, "social-report"), { text: "/social-report ", cursor: 15 });
 });
 
-test("pickedSkill: the first /name in the message that is one of this teammate's skills", () => {
-  const list = skillsFor("social", []);
-  assert.equal(pickedSkill("@Leo /write-a-post about our sale", list)?.name, "write-a-post");
+test("pickedSkill: the first /name in the message that is one of Telos's skills", () => {
+  const list = skillsFor([]);
+  assert.equal(pickedSkill("@Telos /write-a-post about our sale", list)?.name, "write-a-post");
   assert.equal(pickedSkill("Do /social-report.", list)?.name, "social-report");
-  assert.equal(pickedSkill("/find-keywords then /write-a-post", list)?.name, "write-a-post", "skips skills of other teammates");
+  assert.equal(pickedSkill("/no-such-skill then /write-a-post", list)?.name, "write-a-post", "skips a name that is no skill");
   assert.equal(pickedSkill("see https://x.com/write-a-post", list), null);
   assert.equal(pickedSkill("no skill", list), null);
   const p = pickedSkillPrompt(list.find((s) => s.name === "write-a-post")!);

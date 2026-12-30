@@ -98,7 +98,7 @@ beforeEach(() => {
 const post = (user: string, body: Record<string, unknown>) =>
   upload.POST(new Request("https://chat.test/api/meetings/upload", { method: "POST", headers: { authorization: `Bearer ${user}`, "content-type": "application/json" }, body: JSON.stringify(body) }));
 
-test("upload: an editor's transcript becomes notes on the Meetings page, linked to the lead, with Cleo's follow-up waiting for approval", async () => {
+test("upload: an editor's transcript becomes notes on the Meetings page, linked to the lead, with Telos's follow-up waiting for approval", async () => {
   const res = await post("editor1", { workspaceId: WS, text: "Ana: I'll send it Friday.\nBo: Great.", title: "Pricing" });
   assert.equal(res.status, OK);
   const body = await res.json();
@@ -110,12 +110,12 @@ test("upload: an editor's transcript becomes notes on the Meetings page, linked 
   assert.equal(m.created_by, "editor1");
   assert.deepEqual(m.follow_up, { to: ["bo@shop.com"], subject: "Thanks for today", body: "Hi Bo, here are the next steps." });
   const [ap] = db.tables.approvals;
-  assert.equal(ap.agent, "forms");
+  assert.equal(ap.agent, "chief");
   assert.equal(ap.product, "gmail");
   assert.equal(ap.tool, "GMAIL_SEND_EMAIL");
   assert.deepEqual(ap.input, { recipient_email: "bo@shop.com", subject: "Thanks for today", body: "Hi Bo, here are the next steps.", is_html: false });
   assert.equal(m.follow_up_approval, ap.id);
-  assert.deepEqual(db.tables.activity.map((a) => a.agent), ["chief", "forms"]);
+  assert.deepEqual(db.tables.activity.map((a) => a.agent), ["chief", "chief"]);
   assert.equal(db.tables.ai_usage.length, 1);
   assert.equal(counted.length, 1);
   assert.equal(counted[0].p_max, STARTER_CAP);

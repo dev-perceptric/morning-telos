@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the use case pages at site/use-cases/<slug>/: one job the AI team does, with a sample result people can try.
+"""Builds the use case pages at site/use-cases/<slug>/: one job Telos does, with a sample result people can try.
 Also builds the library at site/use-cases/ and a page per department. Every job is one entry in scripts/use_cases/.
 Uses the shared parts in build_service.py, the app logos in site/img/apps and the
 drawings in site/assets/figures.js (scripts/build_figures.mjs). Usage: python3 scripts/build_use_case.py"""
@@ -12,6 +12,7 @@ import urllib.parse
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_service as B  # noqa: E402
+from agents import JOBS  # noqa: E402
 from use_cases import DEPTS, PAGES  # noqa: E402
 
 APP = "https://chat.morningtelos.com/"
@@ -33,25 +34,23 @@ LOGO = {
     "Asana": "asana", "Trello": "trello", "Linear": "linear", "Meta Ads": "metaads", "Google Ads": "googleads",
     "Facebook": "facebook", "Instagram": "instagram", "LinkedIn": "linkedin", "TikTok": "tiktok",
 }
-# The apps each teammate can use: the same list as APP_ACCESS in web/src/lib/composio/catalog.ts.
+# The apps that go with each kind of job (the keys of JOBS in agents.py). A page may only ask for these.
 CAN_USE = {
-    "Midas": ["Gmail", "Outlook", "Google Calendar", "Calendly", "HubSpot", "Pipedrive", "Salesforce", "Google Sheets", "QuickBooks"],
-    "Irene": ["Gmail", "Outlook", "Slack", "Zendesk", "Notion", "Google Drive"],
-    "Cleo": ["Google Calendar", "Calendly", "Gmail", "Outlook", "Zoom", "Asana", "Trello", "Linear"],
-    "Cyrus": ["Gmail", "Outlook"],
-    "Leo": ["Instagram", "Facebook", "LinkedIn", "TikTok", "Meta Ads", "Google Ads"],
-    "Theseus": [],
-    # Archon links apps through automations instead of reading them in chat, so his pages list examples in "sees".
-    "Archon": [],
-    # Alexander reads every app and changes none of them.
-    "Alexander": [n for n in LOGO if n not in ("Instagram", "LinkedIn", "TikTok")],
+    "sales": ["Gmail", "Outlook", "Google Calendar", "Calendly", "HubSpot", "Pipedrive", "Salesforce", "Google Sheets", "QuickBooks"],
+    "support": ["Gmail", "Outlook", "Slack", "Zendesk", "Notion", "Google Drive"],
+    "scheduling": ["Google Calendar", "Calendly", "Gmail", "Outlook", "Zoom", "Asana", "Trello", "Linear"],
+    "email": ["Gmail", "Outlook"],
+    "social": ["Instagram", "Facebook", "LinkedIn", "TikTok", "Meta Ads", "Google Ads"],
+    "seo": [],
+    # An automation can link any of the apps, so its pages list examples in "sees".
+    "automations": [],
+    # Planning reads every app and changes none of them.
+    "planning": [n for n in LOGO if n not in ("Instagram", "LinkedIn", "TikTok")],
 }
-# Where Theseus looks. Nobody connects these, so they aren't in LOGO.
+# Where the SEO jobs look. Nobody connects these, so they aren't in LOGO.
 SEEN = {"ChatGPT": "chatgpt", "Perplexity": "perplexity", "Gemini": "gemini", "Claude": "claude", "Google": "google"}
-TEAM = {
-    "Alexander": "AI chief of staff", "Midas": "AI sales rep", "Irene": "AI support rep", "Cleo": "AI scheduler",
-    "Cyrus": "AI email marketer", "Leo": "AI social media manager", "Theseus": "AI SEO specialist", "Archon": "AI connector",
-}
+# The name of each kind of job, and its page.
+JOB = {k: (name, f"/ai-employees/{slug}/") for k, name, _, slug, *_ in JOBS}
 # The drawings (web/src/lib/figures/pages.ts drawAny).
 FIGURES = {
     "search", "drawer", "pen", "faders", "calendar", "plug", "gate", "stamp", "bubbles", "clock", "dominoes", "book",
@@ -73,13 +72,13 @@ def figure(name, cls=""):
 
 
 def scene(p):
-    """The teammate's statue with their apps on tiles around it. The apps this job needs come first."""
+    """Telos with the apps on tiles around it. The apps this job needs come first."""
     who = p["who"]
     mine = p["apps"] + p["sees"]
     names = (mine + [n for n in CAN_USE[who] if n not in mine])[:9]
     tiles = "".join(f'<g class="logo"><title>{esc(n)}</title><g class="tile"></g><g class="mark-on"><image href="/img/apps/{(LOGO | SEEN)[n]}.svg" x="-50" y="-50" width="100" height="100"/></g></g>' for n in names)
-    return f'''<svg class="uc-scene fig-ink" data-scene="{len(mine)}" viewBox="0 0 760 450" role="img" aria-label="{who} with {esc(", ".join(names))}">
-      <g class="s-back"></g><g class="s-far">{tiles}</g><g class="s-rim"></g><image class="s-statue" href="/img/team/{who.lower()}.webp" width="247" height="262"/><g class="s-socket"></g><g class="s-near"></g><g class="s-parcel"></g></svg>'''
+    return f'''<svg class="uc-scene fig-ink" data-scene="{len(mine)}" viewBox="0 0 760 450" role="img" aria-label="Telos with {esc(", ".join(names))}">
+      <g class="s-back"></g><g class="s-far">{tiles}</g><g class="s-rim"></g><image class="s-statue" href="/img/telos-stand.svg" width="247" height="262"/><g class="s-socket"></g><g class="s-near"></g><g class="s-parcel"></g></svg>'''
 
 
 CSS = '''
@@ -130,17 +129,6 @@ CSS = '''
   .uc-fact { border: 1px solid var(--line); border-radius: 16px; background: var(--white); padding: 20px; }
   .uc-fact h3 { font-weight: 600; font-size: 16px; margin-bottom: 8px; }
   .uc-fact p { color: var(--ink-3); font-size: 15px; }
-  .fig { display: block; width: 100%; max-width: 230px; aspect-ratio: 5/4; overflow: visible; touch-action: pan-y; }
-  .fig path, .fig-ink path { fill: var(--surface, var(--white)); stroke: var(--ink); stroke-width: 2.4; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
-  .fig .fig-accent, .fig-ink .fig-accent { stroke: var(--clay); }
-  .fig .fig-inner, .fig-ink .fig-inner { fill: none; stroke: #cfc8c3; stroke-width: 2; }
-  .fig .fig-line, .fig-ink .fig-line { fill: none; }
-  .fig .fig-accentLine, .fig-ink .fig-accentLine { fill: none; stroke: var(--clay); stroke-width: 2.8; }
-  .fig .fig-trail, .fig-ink .fig-trail { fill: none; stroke: #b9b0aa; stroke-dasharray: 1 7; }
-  .fig .fig-glow { fill: var(--clay-bg); stroke: none; }
-  .fig .fig-wide { stroke-width: 4.8; }
-  .fig .fig-wideAccent { stroke: var(--clay); stroke-width: 4.8; }
-  .fig .fig-fill { stroke: none; }
   .uc-tint { --surface: var(--ivory-2); }
   .uc-fact, .uc-more > .uc-card { --surface: var(--white); }
   .app-logo { border-radius: 22%; object-fit: contain; flex: none; }
@@ -233,6 +221,19 @@ CSS = '''
   @media (max-width: 1000px) { .uc-lib .wrap, .uc-start { grid-template-columns: minmax(0, 1fr); } .uc-lib .fig { display: none; } } @media (min-width: 640px) and (max-width: 1000px) { .uc-more { grid-template-columns: 1fr 1fr !important; } }
   @media (max-width: 1000px) { .uc-hero .wrap, .uc-try, .uc-calc { grid-template-columns: minmax(0, 1fr); gap: 32px; } .uc-steps { grid-template-columns: 1fr 1fr; } .uc-facts, .uc-more { grid-template-columns: 1fr; } }
   @media (max-width: 560px) { .uc-steps li { display: grid; grid-template-columns: 112px 1fr; column-gap: 16px; align-content: start; } .uc-steps .fig { grid-row: 1 / span 4; } .uc-steps .uc-mini { margin-top: 10px; } .uc-try .fig { display: none; } .uc-sum { grid-template-columns: 1fr; padding: 26px; } .uc-scene { width: 106%; margin-left: -3%; } .uc-world { padding: 56px 0 48px; } .uc-belt span { font-size: 16px; padding: 12px 18px 12px 14px; } .uc-steps { grid-template-columns: 1fr; } .uc-sec { padding: 52px 0; } .uc-chat { padding: 16px 14px; } .uc-prompt { font-size: 17px; padding: 18px; } }
+  .uc-hero, .uc-lib { background: url(/img/plus.svg) 0 100% / 507px repeat-x, var(--dots); padding: 64px 0 150px; }
+  .uc-hero h1, .uc-lib h1 { font-weight: 300; letter-spacing: -.045em; line-height: 1.04; }
+  .uc-hero h1 { font-size: clamp(38px, 4.6vw, 64px); } .uc-lib h1 { font-size: clamp(42px, 5.6vw, 78px); }
+  .uc-by b { font-weight: 500; } .uc-by:hover { border-color: var(--clay); }
+  .uc-sec, .uc-dept { padding: 96px 0; } .uc-tint { background: var(--dots), var(--ivory-2); }
+  .uc-steps li { border-top: 1px solid var(--line-2); } .uc-steps b, .uc-start b, .uc-more h2, .uc-more h3 { font-weight: 500; letter-spacing: -.015em; }
+  .uc-more { gap: 0; border: solid var(--line); border-width: 1px 0 0 1px; }
+  .uc-more > .uc-card { border-radius: 0; border-width: 0 1px 1px 0; }
+  .uc-card:hover, .uc-card:focus-visible { transform: none; border-color: var(--line); background: var(--clay-bg); --surface: var(--clay-bg); }
+  .uc-foot > span { font-family: var(--mono); font-size: 12.5px; }
+  .uc-world, .uc-all { overflow: clip visible; padding: 96px 0; }
+  .uc-demo, .uc-prompt { box-shadow: none; } .uc-belt span { box-shadow: none; border-radius: 14px; }
+  @media (max-width: 760px) { .uc-hero, .uc-lib { padding: 36px 0 120px; } .uc-sec, .uc-dept, .uc-world, .uc-all { padding: 64px 0; } }
 '''
 
 JS = '''
@@ -382,8 +383,8 @@ def head_for(title, desc, path, schema):
     return head.replace('<link rel="stylesheet" href="/assets/site.css">', '<link rel="stylesheet" href="/assets/site.css">\n' + extra)
 
 
-def face(who, size=34):
-    return f'<img src="/img/team/{who.lower()}-face.webp" alt="" width="{size}" height="{size}" loading="lazy">'
+def face(size=34):
+    return f'<img src="/img/telos.webp" alt="" width="{size}" height="{size}" loading="lazy">'
 
 
 def mini(names):
@@ -392,8 +393,8 @@ def mini(names):
 
 def card(p, tag="h3", art=None, more=False):
     """A job as a card that opens its page."""
-    words = " ".join([p["name"], p["line"], p["who"], *p["apps"], *p["or"]]).lower()
-    return f'<a class="uc-card{" more" if more else ""}" href="/use-cases/{p["slug"]}/" data-words="{esc(words)}">{figure(art or p["art"])}<{tag}>{esc(p["name"])}</{tag}><p>{esc(p["line"])}</p><div class="uc-foot"><span>{face(p["who"], 26)}{p["who"]}</span>{mini(p["apps"] + p["sees"][:3])}</div></a>'
+    words = " ".join([p["name"], p["line"], JOB[p["who"]][0], *p["apps"], *p["or"]]).lower()
+    return f'<a class="uc-card{" more" if more else ""}" href="/use-cases/{p["slug"]}/" data-words="{esc(words)}">{figure(art or p["art"])}<{tag}>{esc(p["name"])}</{tag}><p>{esc(p["line"])}</p><div class="uc-foot"><span>{JOB[p["who"]][0]}</span>{mini(p["apps"] + p["sees"][:3])}</div></a>'
 
 
 def page(p):
@@ -402,15 +403,15 @@ def page(p):
     crumb, trail = crumbs([("Home", "/"), ("Use cases", "/use-cases/"), (dept["name"], f"/use-cases/{p['dept']}/"), (p["name"], path)])
     head = head_for(p["title"], p["desc"], path, [faq_schema(p["faqs"]), trail])
 
-    who, role = p["who"], TEAM[p["who"]]
-    img = face(who)
+    job, job_page = JOB[p["who"]]
+    img = face()
     mark = lambda r: logo(r["app"], 26) if r["app"] else ""
     go = lambda label, cls: f'<a class="btn {cls} btn-lg" data-try href="{esc(try_link(p))}">{label} <span class="arr">→</span></a>'
     rows = "".join(f'<li><button type="button" aria-pressed="{"true" if i == 0 else "false"}">{mark(r)}<span>{esc(r["name"])}</span><em>{esc(r["value"])}</em><small>{esc(r["why"])}</small></button></li>' for i, r in enumerate(p["rows"]))
     # Odd pieces are the words to fill in.
     words = "".join(f'<span class="uc-fill" role="textbox" contenteditable="plaintext-only" spellcheck="false" data-was="{esc(w)}" aria-label="{esc(w)}, change this">{esc(w)}</span>' if i % 2 else with_picks(w, i) for i, w in enumerate(FILL.split(p["prompt"])))
     steps = "".join(f"<li>{figure(f)}<b>{esc(a)}</b><p>{esc(b)}</p>{mini(apps)}</li>" for f, a, b, apps in p["steps"])
-    others = [n for n in CAN_USE[who] if n not in p["apps"]]
+    others = [n for n in CAN_USE[p["who"]] if n not in p["apps"]]
     names = list(LOGO)
     belt = lambda some, cls: f'<div class="uc-belt {cls}">{"".join(f"<span{hide}>{logo(n, 34)}{esc(n)}</span>" for hide in ("", ' aria-hidden="true"') for n in some)}</div>'
     sliders = "".join(f'<label><span>{esc(n)} <output></output></span><input type="range" min="{lo}" max="{hi}" step="{st}" value="{v}" data-unit="{u}"></label>' for n, lo, hi, st, v, u in p["calc"]["sliders"])
@@ -419,7 +420,7 @@ def page(p):
         art = next(f for f in [m["art"], *(st[0] for st in m["steps"])] if f not in drawn)
         drawn.add(art)
         more += card(m, art=art)
-    works = f'Works with <div class="uc-apps">{chips(p["apps"])}</div>' if p["apps"] else f'{"Links" if who == "Archon" else "Checks"} <div class="uc-apps">{chips(p["sees"])}</div>' if p["sees"] else "Nothing to connect first"
+    works = f'Works with <div class="uc-apps">{chips(p["apps"])}</div>' if p["apps"] else f'{"Links" if p["who"] == "automations" else "Checks"} <div class="uc-apps">{chips(p["sees"])}</div>' if p["sees"] else "Nothing to connect first"
     acts = '''<span id="uc-ask"><button type="button" class="yes" id="uc-yes">Approve</button> <button type="button" id="uc-no">Skip</button></span><span class="ok" id="uc-done" hidden></span>''' if p["sent"] else esc(p["foot"])
     chip_row = "".join(f'<span class="on">{logo(n, 24)}{esc(n)}</span>' for n in p["apps"] + p["sees"]) + "".join(f"<span>{logo(n, 24)}{esc(n)}</span>" for n in others)
     data = json.dumps({"slug": p["slug"], "label": p["label"], "rows": p["rows"], "sent": p["sent"], "skip": p["skip"], "app": APP, "max": ASK_MAX, "times": p["calc"]["times"], "unit": p["calc"]["unit"], "full": p["calc"]["full"]}).replace("<", "\\u003c")
@@ -434,14 +435,14 @@ def page(p):
         <div class="hero-ctas">{go("Try it free", "btn-dark")}<a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
         <p class="uc-small">Free for 14 days. No card needed.</p>
         <div class="uc-with">{works}</div>
-        <div class="uc-by">{img}<span><b>{who}</b>, your {role}, does this one</span></div>
+        <a class="uc-by" href="{job_page}">{img}<span>One of many ways Telos <b>{job[0].lower() + job[1:]}</b></span></a>
       </div>
       <div>
         <div class="uc-demo" role="group" aria-label="A sample result you can try">
           <div class="uc-bar"><span>{"".join(logo(n, 18) for n in p["apps"] + p["sees"])}{esc(p["when"])}</span><span>Sample</span></div>
           <div class="uc-chat">
             <div class="uc-me">{esc(p["asked"])}</div>
-            <div class="uc-say">{img}<div><b class="who">{who}</b>{esc(p["answer"])}
+            <div class="uc-say">{img}<div><b class="who">Telos</b>{esc(p["answer"])}
               <ul class="uc-rows{"" if p["rows"][0]["app"] else " bare"}">{rows}</ul>
               <div class="uc-draft"><small class="uc-from">{f'<i id="uc-logo">{logo(p["sends"], 18)}</i>' if p["sends"] else ""}<span id="uc-to"></span></small><p id="uc-text"></p>
                 <div class="uc-acts" aria-live="polite">{acts}</div>
@@ -457,7 +458,7 @@ def page(p):
     <div class="wrap uc-try">
       <div><h2 class="big">Make it yours</h2><p class="lead">{esc(p["try_lead"])}</p>{figure("plane")}</div>
       <div class="uc-prompt"><div class="uc-words">{words}</div>
-        <div class="row">{go(f"Ask {who} this", "btn-dark")}<button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
+        <div class="row">{go("Ask Telos this", "btn-dark")}<button type="button" class="btn btn-ghost btn-lg" id="uc-copy">Copy the words</button></div></div>
     </div>
   </section>
 
@@ -490,12 +491,12 @@ def page(p):
   </div></section>
 
   <section class="uc-all">
-    <div class="wrap"><h2 class="big">{len(LOGO)} apps, <span class="clay">one team.</span></h2><p class="lead">Your other teammates use these for posts, support, projects and more. Connect only the ones you need.</p></div>
+    <div class="wrap"><h2 class="big">{len(LOGO)} apps, <span class="clay">one assistant.</span></h2><p class="lead">Telos uses these for posts, support, projects and more. Connect only the ones you need.</p></div>
     {belt(names[:12], "")}{belt(names[12:], "back")}
   </section>
 
 '''
-    final = re.sub(r"<p>Tell us where your business.*?</p>", lambda _: f"<p>{esc(p['final'])}</p>", B.FINAL)
+    final = B.final(esc(p["final"]))
     tail = f'<script type="application/json" id="uc-data">{data}</script>\n<script>{JS}</script>\n<script src="/assets/figures.js" defer></script>\n'
     faq = B.faq_block(esc(p["faq_title"]), [(esc(a), esc(b)) for a, b in p["faqs"]]).replace("<span>→</span></a></div>", f"<span>→</span></a>{figure('bubbles')}</div>", 1)
     return head + body + faq + final + B.FOOTER.replace("</body>", tail + "</body>")
@@ -525,7 +526,7 @@ def index_page(title, desc, path, trail, hero, body, faqs=()):
 </script>
 """
     faq = B.faq_block("Good to know", [(esc(a), esc(b)) for a, b in faqs]) if faqs else ""
-    final = re.sub(r"<p>Tell us where your business.*?</p>", "<p>Pick one job, change a few words, and see what comes back.</p>", B.FINAL)
+    final = B.final("Pick one job, change a few words, and see what comes back.")
     tail = find + '<script src="/assets/figures.js" defer></script>\n'
     return (head_for(title, desc, path, [schema] + ([faq_schema(faqs)] if faqs else []))
             + f'<main id="top">\n<section class="uc-lib"><div class="wrap"><div>{crumb}{hero}</div></div></section>\n{body}\n' + faq + final + B.FOOTER.replace("</body>", tail + "</body>"))
@@ -541,13 +542,13 @@ FIRST = 6
 
 
 def library():
-    hero = (f'<h1>Pick a job. <span class="clay">See it done.</span></h1><p class="lead">{len(PAGES)} jobs your AI team can take on, sorted by department. Open one, change the words to fit your business, and try it.</p>'
+    hero = (f'<h1>Pick a job. <span class="clay">See it done.</span></h1><p class="lead">{len(PAGES)} jobs Telos can take on, sorted by department. Open one, change the words to fit your business, and try it.</p>'
             f'<input class="uc-find" type="search" placeholder="Search, like invoices or HubSpot" aria-label="Search the jobs">{jump()}</div><div>{figure("table")}')
     body = '<p class="uc-none wrap" role="status" hidden>No job matches that. Try one word, like email.</p>'
     for i, (k, d) in enumerate(DEPTS.items()):
         jobs = [p for p in PAGES if p["dept"] == k]
         body += f'<section class="uc-dept{" uc-tint" if i % 2 else ""}" id="{k}"><div class="wrap"><div class="uc-dept-h"><h2 class="big">{esc(d["name"])}</h2><a href="/use-cases/{k}/">See all {len(jobs)} {esc(d["name"].lower())} jobs →</a></div><p class="lead">{esc(d["short"])}</p><div class="uc-more">{"".join(card(p, more=i >= FIRST) for i, p in enumerate(jobs))}</div></div></section>'
-    return index_page(f"{len(PAGES)} Jobs Your AI Team Can Do | Morning Telos", "Browse jobs an AI team can do for a small business, from chasing invoices to planning posts. Try any of them free for 14 days.", "/use-cases/", [("Home", "/"), ("Use cases", "/use-cases/")], hero, body)
+    return index_page(f"{len(PAGES)} Jobs Telos Can Do | Morning Telos", "Browse jobs an AI assistant can do for a small business, from chasing invoices to planning posts. Try any of them free for 14 days.", "/use-cases/", [("Home", "/"), ("Use cases", "/use-cases/")], hero, body)
 
 
 def dept_page(k):
@@ -562,7 +563,7 @@ def dept_page(k):
 
 
 COST = ("What does it cost?", "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month.")
-REPEAT = "It runs once when you send the message. To repeat it, save the same words on the Routines page and pick the days and time."
+REPEAT = "It runs once when you send the message. To repeat it, ask Telos to make it an automation, pick the days and the time, and turn it on."
 SMALL = {"a", "an", "and", "are", "before", "by", "for", "from", "in", "into", "is", "of", "on", "or", "that", "the", "to", "who", "with", "your"}
 
 
@@ -581,8 +582,8 @@ def fill(p):
         p["sent"] = "In the real app, the email goes out from your own inbox."
     p.setdefault("title", f"{title_case(p['name'])} with AI | Morning Telos")
     p.setdefault("desc", f"{p['line']} Try the sample, then use it free for 14 days.")
-    p.setdefault("try_lead", "Change the orange words" + (" and pick your own apps" if any("|" in w for w in PICK.findall(p["prompt"])) else "") + f". One click takes you to {p['who']} with your message typed in and ready to send.")
-    p.setdefault("world_head", (f"{p['who']} works in", "the apps you have."))
+    p.setdefault("try_lead", "Change the orange words" + (" and pick your own apps" if any("|" in w for w in PICK.findall(p["prompt"])) else "") + f". One click takes you to Telos with your message typed in and ready to send.")
+    p.setdefault("world_head", ("Telos works in", "the apps you have."))
     first = (p["apps"] + p["sees"] + [None])[0]
     p["rows"] = [dict(zip(("name", "value", "why", "to", "draft", "app"), (*r, first)[:6] if len(r) == 5 else r)) for r in p["rows"]]
     for r in p["rows"]:
@@ -612,7 +613,7 @@ def check(p):
     ok({f for f, *_ in p["steps"]} <= FIGURES and len({f for f, *_ in p["steps"]}) == 4, "the steps' drawings")
     picks = [n for w in PICK.findall(p["prompt"]) for n in w.split("|")]
     used = {*p["apps"], *p["or"], *picks, *(n for st in p["steps"] for n in st[3])} | ({p["sends"]} if p["sends"] else set())
-    ok(used <= {*CAN_USE[p["who"]], *p["sees"]}, f"{p['who']} can't use {used - set(CAN_USE[p['who']])}")
+    ok(used <= {*CAN_USE[p["who"]], *p["sees"]}, f"{p['who']} jobs can't use {used - set(CAN_USE[p['who']])}")
     ok("\u2014" not in json.dumps(p, ensure_ascii=False), "has a long dash")
 
 

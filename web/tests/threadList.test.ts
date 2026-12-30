@@ -35,7 +35,7 @@ test("links, the tab's name and renames", () => {
   assert.ok(TITLE_CHECKS_MS.length >= 2 && TITLE_CHECKS_MS.every((n) => n > 0));
 });
 
-test("a chat's credits by teammate, biggest first, with the small calls behind the scenes", () => {
+test("a chat's credits: Telos on one line, whatever old keys the rows carry, then the small calls behind the scenes", () => {
   const u = threadUsage([
     { agent: null, usd: "0.0004" },
     { agent: "social", usd: 0.2 },
@@ -46,8 +46,7 @@ test("a chat's credits by teammate, biggest first, with the small calls behind t
   assert.deepEqual(
     u.parts.map((p) => [p.label, p.credits]),
     [
-      ["Leo", 40],
-      ["Alexander", 12],
+      ["Telos", 52],
       [BEHIND_SCENES, 0],
     ],
   );

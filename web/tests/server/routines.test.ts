@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { register } from "node:module";
 import { beforeEach, test } from "node:test";
 import { fakeDb } from "./fakeDb.ts";
-import { claude, isRouter, routerReply } from "./stubs/claude.ts";
+import { claude } from "./stubs/claude.ts";
 import { auth } from "./stubs/serverAuth.ts";
 
 register("./tsResolve.mjs", import.meta.url);
@@ -79,8 +79,6 @@ beforeEach(() => {
     beta: {
       messages: {
         create: async (p: Req) => {
-          // An untagged message is routed first. Alexander takes it, as before routing.
-          if (isRouter(p)) return routerReply("Alexander");
           requests.push(structuredClone(p));
           const r = replies.shift() ?? text("Here is the plan.");
           return { id: "m", type: "message", role: "assistant", model: p.model, ...r, usage: { input_tokens: 100, output_tokens: 20, cache_read_input_tokens: 0, cache_creation_input_tokens: 0 } };
@@ -94,6 +92,9 @@ const tick = () => worker.POST(new Request("https://app.test/api/worker", { meth
 const routineJob = (routine = R1, ws = WS) => ({ id: 7, kind: "run_routine", workspace_id: ws, payload: { routine, slot: "2026-11-16T14:00:00Z" }, attempts: 1, max_attempts: 1, locked_until: null });
 const routine = () => db.tables.routines.find((r) => r.id === R1)!;
 
+/** Everything Telos can call with no products, apps, automations or lead search set up on the server. */
+const TELOS_TOOLS = ["find_leads", "find_meetings", "list_integrations", "list_schedules", "log_progress", "mailing_lists", "remember", "save_campaign", "save_lead", "save_schedule", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill"];
+
 test("each worker tick queues due routines first, and a failure there doesn't stop the jobs", async () => {
   db.tables.jobs = [routineJob()];
   const res = await tick();
@@ -105,7 +106,7 @@ test("each worker tick queues due routines first, and a failure there doesn't st
   assert.equal(again.status, 200);
 });
 
-test("run_routine: a new chat called Routine: <title>, the instruction as the message, and the routine's teammate answers", async () => {
+test("run_routine: a new chat called Routine: <title>, the instruction as the message, and Telos answers", async () => {
   db.tables.jobs = [routineJob()];
   await tick();
   assert.equal(db.tables.threads.length, 1);
@@ -115,14 +116,14 @@ test("run_routine: a new chat called Routine: <title>, the instruction as the me
     db.tables.messages.map((m) => [m.thread_id, m.workspace_id, m.role, m.agent, m.content]),
     [
       [t.id, WS, "user", null, "Plan next week's posts with /plan-weekly-posts"],
-      [t.id, WS, "agent", "social", "Here is the plan."],
+      [t.id, WS, "agent", "chief", "Here is the plan."],
     ],
   );
   assert.deepEqual(db.tables.messages[0].meta, { routine: R1 });
   assert.equal(requests.length, 1);
-  // Routines always run on the faster, cheaper Sonnet, even when the agent's setting says Opus.
+  // Routines always run on the faster, cheaper Sonnet, even when the setting says Opus.
   assert.equal(requests[0].model, "claude-sonnet-5-5");
-  assert.match(requests[0].system[0].text, /^You are Leo/);
+  assert.match(requests[0].system[0].text, /^You are Telos,/);
   // Knowledge, Memory, the skills list and the skill the instruction picked.
   const extra = requests[0].system[1].text;
   assert.match(extra, /Open 7 to 3\./);
@@ -131,25 +132,24 @@ test("run_routine: a new chat called Routine: <title>, the instruction as the me
   assert.match(extra, /The person picked the skill "plan-weekly-posts"/);
   assert.deepEqual(
     requests[0].tools?.map((x) => x.name),
-    ["list_integrations", "log_progress", "remember", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"],
+    TELOS_TOOLS,
   );
   assert.equal(routine().last_thread_id, t.id);
   assert.equal(routine().last_note, null);
   assert.equal(db.tables.ai_usage[0].workspace_id, WS);
 });
 
-test("run_routine: an agent set to Opus still runs its routine on Sonnet", async () => {
-  db.tables.agent_prefs = [{ workspace_id: WS, agent: "social", enabled: true, trust: 0, model: "opus", settings: null }];
+test("run_routine: Telos set to Opus still runs a routine on Sonnet", async () => {
+  db.tables.agent_prefs = [{ workspace_id: WS, agent: "chief", enabled: true, trust: 0, model: "opus", settings: null }];
   db.tables.jobs = [routineJob()];
   await tick();
   assert.equal(requests.length, 1);
   assert.equal(requests[0].model, "claude-sonnet-5-5");
 });
 
-test("run_routine: Cyrus, Cleo, Midas and Irene take routines, with their own skills and the line on connecting apps", async () => {
-  const gods = { email: "Cyrus", forms: "Cleo", sales: "Midas", support: "Irene" } as const;
+test("run_routine: routines saved under any old teammate run as Telos, with that work's skill and the line on connecting apps", async () => {
   const skill = { email: "write-a-campaign", forms: "reminder-emails", sales: "follow-up-new-leads", support: "daily-inbox-triage" } as const;
-  for (const agent of Object.keys(gods) as (keyof typeof gods)[]) {
+  for (const agent of Object.keys(skill) as (keyof typeof skill)[]) {
     requests = [];
     db.tables.threads = [];
     db.tables.messages = [];
@@ -157,36 +157,33 @@ test("run_routine: Cyrus, Cleo, Midas and Irene take routines, with their own sk
     db.tables.jobs = [routineJob()];
     await tick();
     assert.equal(requests.length, 1, agent);
-    assert.match(requests[0].system[0].text, new RegExp(`^You are ${gods[agent]},`));
-    // No Composio key in tests: the teammate is told apps aren't ready, so it works in chat.
+    assert.match(requests[0].system[0].text, /^You are Telos,/, agent);
+    // No Composio key in tests: Telos is told apps aren't ready, so it works in chat.
     assert.match(requests[0].system[0].text, /connecting apps isn't ready yet, so do the work here in chat/, agent);
-    assert.match(requests[0].system[0].text, /If the app you need isn't connected, check list_integrations, then show a connect_apps card with that app and why, or hand the owner to Alexander to help connect it\./, agent);
+    assert.match(requests[0].system[0].text, /If the one you need isn't connected, check list_integrations, then show a connect_apps card with that app and why\./, agent);
     assert.match(requests[0].system[1].text, new RegExp(`The person picked the skill "${skill[agent]}"`), agent);
-    assert.deepEqual(
-      requests[0].tools?.map((x) => x.name),
-      // Midas also keeps the leads list (src/lib/leadTools.ts).
-      agent === "sales"
-        ? ["find_leads", "find_meetings", "list_integrations", "log_progress", "remember", "save_lead", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"]
-        : agent === "email"
-          ? // Cyrus also writes campaign drafts (src/lib/campaignTools.ts).
-            ["list_integrations", "log_progress", "mailing_lists", "remember", "save_campaign", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"]
-          : // Cleo also reads meeting notes for follow-ups (src/lib/meetingTools.ts).
-            [...(agent === "forms" ? ["find_meetings"] : []), "list_integrations", "log_progress", "remember", "search_knowledge", "set_goal", "set_plan", "show_card", "update_step", "use_skill", "handoff"],
-      agent,
-    );
+    assert.deepEqual(requests[0].tools?.map((x) => x.name), TELOS_TOOLS, agent);
     assert.equal(routine().last_note, null, agent);
-    assert.deepEqual(db.tables.messages.map((m) => m.agent), [null, agent]);
+    assert.deepEqual(db.tables.messages.map((m) => m.agent), [null, "chief"]);
   }
 });
 
-test("run_routine skips, with a note and no chat or AI, when the teammate is paused", async () => {
-  db.tables.agent_prefs = [{ workspace_id: WS, agent: "social", enabled: false, trust: 0, model: "auto" }];
+test("run_routine skips, with a note and no chat or AI, when Telos is paused", async () => {
+  db.tables.agent_prefs = [{ workspace_id: WS, agent: "chief", enabled: false, trust: 0, model: "auto" }];
   db.tables.jobs = [routineJob()];
   const res = await tick();
   assert.deepEqual(await res.json(), { claimed: 1, done: 1, retry: 0, failed: 0 });
-  assert.equal(routine().last_note, SKIP_NOTES.paused("social"));
+  assert.equal(routine().last_note, SKIP_NOTES.paused);
   assert.equal(db.tables.threads.length, 0);
   assert.equal(requests.length, 0);
+});
+
+test("run_routine: a teammate paused before there was one Telos doesn't hold its routines back", async () => {
+  db.tables.agent_prefs = [{ workspace_id: WS, agent: "social", enabled: false, trust: 0, model: "auto" }];
+  db.tables.jobs = [routineJob()];
+  await tick();
+  assert.equal(requests.length, 1);
+  assert.equal(routine().last_note, null);
 });
 
 test("run_routine skips with a note when the AI allowance is used up or the trial ended", async () => {
@@ -234,16 +231,14 @@ async function lines(res: Response) {
     .map((l) => JSON.parse(l));
 }
 
-test("Run now: a new routine chat streams, with the routine's own words and teammate, and marks it run", async () => {
+test("Run now: a new routine chat streams, with the routine's own words, and marks it run", async () => {
   const ev = await lines(await post("editor1", { text: "ignored", routineId: R1, threadId: "33333333-2222-4333-8444-555555555555" }));
   const id = ev[0].id;
   assert.deepEqual(
     ev.map((e) => e.type),
-    ["thread", "route", "status", "message", "done"],
+    ["thread", "status", "message", "done"],
   );
-  // A routine's teammate is picked by the routine, so the router isn't asked.
-  assert.deepEqual(ev[1], { type: "route", agent: "social", how: "forced", reason: "Picked by you" });
-  assert.deepEqual(ev[3], { type: "message", agent: "social", text: "Here is the plan." });
+  assert.deepEqual(ev[2], { type: "message", agent: "chief", text: "Here is the plan." });
   const t = db.tables.threads.find((x) => x.id === id)!;
   assert.deepEqual([t.title, t.created_by], ["Routine: Plan posts", "editor1"]);
   assert.equal(db.tables.messages[0].content, "Plan next week's posts with /plan-weekly-posts");
@@ -251,7 +246,7 @@ test("Run now: a new routine chat streams, with the routine's own words and team
   assert.equal(routine().last_thread_id, id);
   assert.equal(routine().last_note, null);
   assert.ok(Date.now() - Date.parse(String(routine().last_run_at)) < 5000);
-  assert.match(requests[0].system[0].text, /^You are Leo/);
+  assert.match(requests[0].system[0].text, /^You are Telos,/);
 });
 
 test("Run now: another workspace's routine is not found, viewers can't run one, and nothing is saved", async () => {
@@ -265,10 +260,10 @@ test("Run now: another workspace's routine is not found, viewers can't run one, 
   assert.equal(requests.length, 0);
 });
 
-test("a skill picked with / goes into that turn for the teammate who has it, after the cached parts", async () => {
+test("a skill picked with / goes into that turn, after the cached parts", async () => {
   await lines(await post("editor1", { text: "@Theseus /find-keywords for sourdough" }));
   const sys = requests[0].system;
-  assert.match(sys[0].text, /^You are Theseus/);
+  assert.match(sys[0].text, /^You are Telos,/);
   assert.match(sys[1].text, /Closed on Mondays/);
   assert.ok(sys[1].text.indexOf("<skills>") < sys[1].text.indexOf('picked the skill "find-keywords"'));
   // A workspace skill with the same name takes the place of ours.

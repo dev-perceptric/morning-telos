@@ -9,7 +9,6 @@ import { checkinHandler, type CheckinDeps } from "../src/lib/goalCheckin.ts";
 import { CHECKIN_LABEL, checkinPrompt, goalInsert, goalLine, goalOf, progressCard, startError, stepInserts, type GoalRow, goalPercent, goalsSummary } from "../src/lib/goals.ts";
 import type { Job } from "../src/lib/jobs.ts";
 import type { AgentKey } from "../src/lib/team.ts";
-import { withSoon } from "./soon.ts";
 
 const NOW = Date.parse("2026-11-23T15:00:00Z");
 const WS: TeamWorkspace = { id: "11111111-2222-4333-8444-555555555555", name: "Ana's Bakery", website: "anasbakery.com", plan: "trial", status: "trialing", trial_ends_at: new Date(NOW + 10 * 864e5).toISOString(), period_start: new Date(NOW - 4 * 864e5).toISOString() };
@@ -63,7 +62,7 @@ function setup(o: { goal?: GoalRow | null; prefs?: Partial<Record<AgentKey, Part
   return { deps, notes, turns, saved };
 }
 
-test("check-in: the owner reads today's number, a note goes in the goal's chat, and the owner's turn runs there", async () => {
+test("check-in: Telos reads today's number, a note goes in the goal's chat, and one turn runs there", async () => {
   const s = setup();
   assert.deepEqual(await checkinHandler(s.deps)(job()), { status: "done" });
   assert.equal(s.saved.length, 1);
@@ -72,12 +71,12 @@ test("check-in: the owner reads today's number, a note goes in the goal's chat, 
   const n = s.notes[0];
   assert.deepEqual({ role: n.role, agent: n.agent, thread: n.thread_id, ws: n.workspace_id, meta: n.meta }, { role: "note", agent: "social", thread: THREAD, ws: WS.id, meta: { checkin: GOAL_ID, week: "2026-11-23" } });
   assert.match(n.content, /Weekly check-in for the goal "Grow LinkedIn by 150 followers by Jan 31"\. It stands at 30 of 150 followers\./);
-  assert.match(n.content, /call log_progress first, then say the number, what the team did this week, and the one change for next week/);
+  assert.match(n.content, /call log_progress first, then say the number, what you did this week, and the one change for next week/);
   assert.equal(s.turns.length, 1);
-  assert.deepEqual({ thread: s.turns[0].threadId, forced: s.turns[0].forced, text: s.turns[0].text }, { thread: THREAD, forced: "social", text: n.content });
+  assert.deepEqual({ thread: s.turns[0].threadId, text: s.turns[0].text }, { thread: THREAD, text: n.content });
 });
 
-test("check-in: a goal no product measures skips the reading; skipped when done, stopped, gone, paused, coming soon, no key or over the allowance", async () => {
+test("check-in: a goal no product measures skips the reading; skipped when done, stopped, gone, paused, no key or over the allowance", async () => {
   const other = setup({ goal: goal({ metric: "other", unit: "bookings" }) });
   await checkinHandler(other.deps)(job());
   assert.equal(other.saved.length, 0);
@@ -93,7 +92,7 @@ test("check-in: a goal no product measures skips the reading; skipped when done,
     ["stopped", setup({ goal: goal({ status: "stopped" }) })],
     ["deleted", setup({ goal: null })],
     ["no workspace", setup({ ws: null })],
-    ["paused", setup({ prefs: { social: { enabled: false } } })],
+    ["paused", setup({ prefs: { chief: { enabled: false } } })],
     ["no key", setup({ client: false })],
     ["over the allowance", setup({ spent: 50 })],
   ] as const) {
@@ -101,11 +100,10 @@ test("check-in: a goal no product measures skips the reading; skipped when done,
     assert.equal(s.turns.length, 0, name);
     assert.equal(s.notes.length, 0, name);
   }
-  const soon = setup();
-  await withSoon("social", async () => {
-    await checkinHandler(soon.deps)(job());
-  });
-  assert.equal(soon.turns.length, 0);
+  // An old teammate that was paused doesn't stop Telos.
+  const old = setup({ prefs: { social: { enabled: false } } });
+  await checkinHandler(old.deps)(job());
+  assert.equal(old.turns.length, 1);
   assert.deepEqual(await checkinHandler(setup().deps)(job({ goal: "nope" })), { status: "failed", error: "A goal_checkin job needs a workspace and a goal." });
 });
 

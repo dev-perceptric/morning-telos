@@ -6,7 +6,7 @@
 // connect yet say Needs setup instead of a broken button. Our own ways in (social accounts, team email, texting, the
 // Chrome extension, Claude and ChatGPT) open their own screens in Settings.
 // Owners and admins connect each app in one click: Composio's sign-in page opens, and it comes back here
-// (POST /api/apps/connect, GET /api/apps/composio) with a short note. Ask Alexander starts a chat where he suggests
+// (POST /api/apps/connect, GET /api/apps/composio) with a short note. Ask Telos starts a chat where he suggests
 // what to connect.
 // /settings/apps opens this page too (src/lib/routes.ts).
 
@@ -16,7 +16,7 @@ import { APP_MESSAGES, appLogo, isAppId } from "@/lib/composio/catalog";
 import { TOOLS, TOOLS_PRODUCT } from "@/lib/connectFlow";
 import { connectedNote, filterTiles, TILE_GROUPS, TILES, tileSections, tileState, type Tile, type TileGroup, type TileState } from "@/lib/integrations";
 import type { Connectable } from "@/lib/partner";
-import { AGENTS, agentFace, type AgentKey } from "@/lib/team";
+import { agentFace, JOBS } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { stateOf, useAppsList, type AppsList } from "./connectOpen";
 import { Icon } from "./icons";
@@ -27,12 +27,10 @@ import { Dropdown, ErrorText, input, PageHead, to } from "./ui";
 
 /** How long the note after a connect stays on screen. */
 const TOAST_MS = 6000;
-/** Teammate faces on a tile. */
-const MAX_FACES = 4;
 /** The longest error line the way back may show. */
 const MAX_REASON = 200;
-/** What Ask Alexander starts the chat with. */
-export const ASK_TEXT = "What should I connect so the team can help me more?";
+/** What Ask Telos starts the chat with. */
+export const ASK_TEXT = "What should I connect so you can help me more?";
 
 type Note = { ok: boolean; text: string };
 
@@ -57,7 +55,7 @@ function useReturnNote(): [Note | null, (n: Note | null) => void] {
   return [note, setNote];
 }
 
-export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Workspace; onAsk?: (agent: AgentKey, text?: string) => void }) {
+export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Workspace; onAsk?: (text?: string) => void }) {
   const admin = can(ws.role, "connectApps");
   const { list, error: listError, load } = useAppsList(sb, ws.id);
   const [note, setNote] = useReturnNote();
@@ -99,12 +97,12 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
 
   return (
     <div className="intg">
-      <PageHead title="Integrations" sub={admin ? "Connect the tools your business already uses. Your team reads from them, and any change waits for your OK." : "The tools your team can read and work in. Owners and admins can connect more."}>
+      <PageHead title="Integrations" sub={admin ? "Connect the tools your business already uses. Telos reads from them, and any change waits for your OK." : "The tools Telos can read and work in. Owners and admins can connect more."}>
         {onAsk ? (
-          <button type="button" className="btn" onClick={() => onAsk("chief", ASK_TEXT)}>
+          <button type="button" className="btn" onClick={() => onAsk(ASK_TEXT)}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={agentFace("chief")} alt="" width={20} height={20} className="intg-face" />
-            Ask Alexander what to connect
+            <img src={agentFace()} alt="" width={20} height={20} className="intg-face" />
+            Ask Telos what to connect
           </button>
         ) : null}
       </PageHead>
@@ -132,7 +130,7 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
           {sections.connected.length ? <TileRow title="Connected" n={sections.connected.length}>{sections.connected.map(tile)}</TileRow> : null}
           {sections.popular.length ? <TileRow title="Popular">{sections.popular.map(tile)}</TileRow> : null}
           {sections.rest.length ? <TileRow title={filtering ? "Results" : "All"}>{sections.rest.map(tile)}</TileRow> : null}
-          {!shown.length ? <div className="card empty">No apps match. Try another word, or ask Alexander.</div> : null}
+          {!shown.length ? <div className="card empty">No apps match. Try another word, or ask Telos.</div> : null}
         </>
       ) : null}
       {admin ? <ToolsSection sb={sb} ws={ws} /> : null}
@@ -169,7 +167,8 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
   const sub = conn?.label ? `Connected as ${conn.label}` : t.blurb;
   const connected = st === "connected" || st === "reconnect";
   const canMenu = p.admin && connected && t.kind !== "own";
-  const who = t.agents.length ? t.agents.map((k) => AGENTS[k].god).join(", ") : "Your whole team";
+  const jobs = t.agents.filter((k) => k !== "chief").map((k) => JOBS[k].title);
+  const who = jobs.length ? jobs.join(", ") : "Everything Telos does";
 
   const action = () => {
     if (t.kind === "own")
@@ -254,7 +253,7 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
       <p className="intg-blurb">{sub}</p>
       {asking ? (
         <div className="intg-ask">
-          <span>Disconnect {t.name}? Your team can&apos;t use it after this.</span>
+          <span>Disconnect {t.name}? Telos can&apos;t use it after this.</span>
           <span className="flex gap-2">
             <button type="button" className="btn sm danger" disabled={p.busy} onClick={p.onDisconnect}>
               {p.busy ? "Disconnecting..." : "Yes, disconnect"}
@@ -267,15 +266,7 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
       ) : null}
       {!asking ? (
         <div className="intg-foot">
-          <span className="intg-who" title={`Used by ${who}`}>
-            {t.agents.length ? (
-              <span className="faces" aria-hidden>
-                {t.agents.slice(0, MAX_FACES).map((k) => (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img key={k} src={agentFace(k)} alt="" width={20} height={20} />
-                ))}
-              </span>
-            ) : null}
+          <span className="intg-who" title={`Used for ${who}`}>
             <small>{who}</small>
           </span>
           {action()}
@@ -286,7 +277,7 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
 }
 
 /**
- * SEO tools Theseus reads, like Cloudflare for which AI tools visit the site. Owners and admins sign in on the tool's
+ * SEO tools Telos reads, like Cloudflare for which AI tools visit the site. Owners and admins sign in on the tool's
  * own page, and it comes back through /settings/social/return. Hidden until there is a tool to connect.
  */
 function ToolsSection({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
@@ -325,7 +316,7 @@ function ToolsSection({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
           <p className="intg-blurb">{TOOLS[t.id]?.blurb ?? ""}</p>
           <div className="intg-foot">
             <span className="intg-who">
-              <small>Theseus</small>
+              <small>Telos</small>
             </span>
             <button type="button" className="btn sm" onClick={() => start(t.id, "branded", { to: "settings" }, TOOLS_PRODUCT)} disabled={Boolean(busy)}>
               {busy === t.id ? "Opening..." : "Connect"}

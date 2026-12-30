@@ -1,4 +1,4 @@
-// The card tools every teammate has (src/lib/cardTools.ts), and goal numbers from real data through the products'
+// The card tools Telos has (src/lib/cardTools.ts), and goal numbers from real data through the products'
 // read tools (productRead in src/lib/productTools.ts, pickMetric in src/lib/goals.ts). Fake stores and fake MCP
 // servers only: nothing reaches Supabase, Arrowsterr, Capybaroar or Anthropic.
 import assert from "node:assert/strict";
@@ -14,7 +14,6 @@ import { productRead, type ProductToolDeps, type ServiceRow } from "../src/lib/p
 import { openWith, sealWith, type Keyring } from "../src/lib/sealing.ts";
 import type { AgentKey } from "../src/lib/team.ts";
 import { ARROWSTERR_TOOLS, CAPYBAROAR_TOOLS, fakeMcp } from "./fakeMcp.ts";
-import { withSoon } from "./soon.ts";
 
 const NOW = Date.parse("2026-11-20T12:00:00Z");
 const WS: TeamWorkspace = { id: "11111111-2222-4333-8444-555555555555", name: "Ana's Bakery", website: "anasbakery.com", plan: "trial", status: "trialing", trial_ends_at: new Date(NOW + 10 * 864e5).toISOString(), period_start: new Date(NOW).toISOString() };
@@ -67,14 +66,17 @@ const tool = (deps: CardToolDeps, name: string, agent: AgentKey = "social", even
   return (input: Record<string, unknown>) => t.run(input, ctx(agent, events));
 };
 
-test("every working teammate gets the five card tools; they only shape the answer, so none waits for approval", async () => {
-  const { deps } = fakes();
-  for (const k of ["chief", "social", "seo", "web", "email", "sales", "support", "forms"] as AgentKey[]) {
-    const set = await cardToolSource(deps)(ctx(k));
-    assert.deepEqual(set.tools.map((t) => t.definition.name).sort(), ["log_progress", "set_goal", "set_plan", "show_card", "update_step"], k);
-    assert.ok(set.tools.every((t) => !t.write && t.quiet), "no approvals, no progress line");
-  }
-  await withSoon("email", async () => assert.deepEqual((await cardToolSource(deps)(ctx("email"))).tools, []));
+test("Telos gets the five card tools; they only shape the answer, so none waits for approval", async () => {
+  const set = await cardToolSource(fakes().deps)(ctx("chief"));
+  assert.deepEqual(set.tools.map((t) => t.definition.name).sort(), ["log_progress", "set_goal", "set_plan", "show_card", "update_step"]);
+  assert.ok(set.tools.every((t) => !t.write && t.quiet), "no approvals, no progress line");
+});
+
+test("show_card can't make an automation card: only build_flow and save_schedule open its screen", async () => {
+  const r = await tool(fakes().deps, "show_card")({ kind: "automation", ref: "flow", item: "AbCd1234" });
+  assert.equal(r.isError, true);
+  assert.match(r.content, /kind: must be one of/);
+  assert.equal(r.cards, undefined);
 });
 
 test("show_card: a good card is shown and saved with the reply; a bad one says why; text never names the services", async () => {
@@ -141,7 +143,7 @@ test("show_card: a post preview must point at a social post saved in this chat, 
   assert.match((await show({ kind: "email_preview", approval_id: 12, to: "a@b.co", subject: "S", body: "B" })).content, /isn't an email/);
 });
 
-test("set_goal: a goal card the person starts; a due date in the past, an unknown owner or a second goal in the chat is refused", async () => {
+test("set_goal: a goal card the person starts; a due date in the past or a second goal in the chat is refused", async () => {
   const { deps } = fakes();
   const set = tool(deps, "set_goal");
   const r = await set({ metric: "followers", lead: "Grow LinkedIn by", target: 150, unit: "followers", due: "2027-01-31" });
@@ -149,26 +151,23 @@ test("set_goal: a goal card the person starts; a due date in the past, an unknow
   const card = r.cards![0] as Extract<Card, { kind: "goal" }>;
   assert.deepEqual({ kind: card.kind, metric: card.metric, target: card.target, step: card.step, due: card.due, agent: card.agent, title: card.title }, { kind: "goal", metric: "followers", target: 150, step: 25, due: "2027-01-31", agent: "social", title: "Goal" });
   assert.match(r.content, /wait for Start/);
-  assert.equal((await tool(deps, "set_goal", "chief")({ metric: "other", lead: "Get", target: 20, unit: "bookings", due: "2027-01-31", owner: "Cleo" })).cards![0].agent, "forms");
+  assert.equal((await tool(deps, "set_goal", "chief")({ metric: "other", lead: "Get", target: 20, unit: "bookings", due: "2027-01-31" })).cards![0].agent, "chief");
   assert.match((await set({ metric: "other", lead: "Get", target: 20, unit: "bookings", due: "2026-11-01" })).content, /after today/);
   assert.match((await set({ metric: "other", lead: "Get", target: 20, unit: "bookings", due: "2030-01-01" })).content, /within two years/);
-  assert.match((await set({ metric: "other", lead: "Get", target: 20, unit: "bookings", due: "2027-01-31", owner: "Zeus" })).content, /owner must be a teammate/);
   assert.match((await set({ metric: "sales", lead: "Get", target: 20, unit: "x", due: "2027-01-31" })).content, /metric: must be one of/);
   const busy = fakes({ goal: goalRow() }).deps;
   assert.match((await tool(busy, "set_goal")({ metric: "other", lead: "Get", target: 20, unit: "bookings", due: "2027-01-31" })).content, /already has a goal: Grow LinkedIn by 150 followers by Jan 31/);
 });
 
-test("set_plan: a plan card with who does each step; a teammate who can't take work is refused", async () => {
+test("set_plan: a plan card whose steps are all Telos's; an owner that isn't Telos is refused", async () => {
   const { deps } = fakes();
-  const r = await tool(deps, "set_plan")({ steps: [{ title: "Learn your brand", owner: "Leo" }, { title: "Find 4 topics", owner: "Theseus" }, { title: "Check in every Monday", owner: "Alexander" }] });
+  const r = await tool(deps, "set_plan", "chief")({ steps: [{ title: "Learn your brand" }, { title: "Find 4 topics", owner: "Telos" }, { title: "Check in every Monday", owner: "Theseus" }] });
   assert.equal(r.isError, undefined, r.content);
   const card = r.cards![0] as Extract<Card, { kind: "plan" }>;
-  assert.deepEqual(card.steps.map((s) => s.agent), ["social", "seo", "chief"]);
+  assert.deepEqual(card.steps.map((s) => s.agent), ["chief", "chief", "chief"], "an old teammate's name is Telos too");
   assert.equal(card.note, "3 steps");
   assert.match(r.content, /wait for Go/);
-  await withSoon("seo", async () => {
-    assert.match((await tool(deps, "set_plan")({ steps: [{ title: "Find topics", owner: "Theseus" }] })).content, /can't take work/);
-  });
+  assert.match((await tool(deps, "set_plan", "chief")({ steps: [{ title: "Find topics", owner: "Zeus" }] })).content, /must be left out, or be Telos/);
 });
 
 test("update_step: moves a step of the plan the person started, live on the card", async () => {

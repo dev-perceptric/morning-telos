@@ -133,7 +133,7 @@ export function homeCard(l: PanelLinks, rows: HomeRow[]): Card {
     header: { title: reply.length ? `${reply.length} to reply to` : "You're all caught up", subtitle: waiting ? `Waiting to hear back on ${waiting}` : "Nobody owes you an answer" },
     sections: [
       ...(reply.length ? [{ header: "To reply", widgets: reply.slice(0, HOME_ROWS).map((r) => line({ top: r.person_name || r.person_email, text: r.subject || "(No subject)", bottom: r.draft_state === "ready" ? "Draft ready" : "", url: r.url ?? undefined })) }] : []),
-      { widgets: [words("Open an email to see that client's Space, write a reply or ask Irene."), buttons(link("Open Morning Telos", `${l.app}/inbox`))] },
+      { widgets: [words("Open an email to see that client's Space, write a reply or ask Telos."), buttons(link("Open Morning Telos", `${l.app}/inbox`))] },
     ],
   };
 }
@@ -196,9 +196,9 @@ export function messageCard(l: PanelLinks, m: MessageView): Card {
       ...(m.canEdit
         ? [
             {
-              header: "Ask Irene",
+              header: "Ask Telos",
               widgets: [
-                ...(m.asked ? [{ decoratedText: { startIcon: { iconUrl: `${l.app}/img/email/support.png`, imageType: "CIRCLE", altText: "Irene" }, topLabel: m.asked.question, text: esc(m.asked.answer).replaceAll("\n", "<br>"), wrapText: true } }] : []),
+                ...(m.asked ? [{ decoratedText: { startIcon: { iconUrl: `${l.app}/img/email/support.png`, imageType: "CIRCLE", altText: "Telos" }, topLabel: m.asked.question, text: esc(m.asked.answer).replaceAll("\n", "<br>"), wrapText: true } }] : []),
                 { textInput: { name: "question", label: "Ask about this email", type: "MULTIPLE_LINE" } },
                 buttons(press(l, "Ask", "ask")),
               ],
@@ -226,7 +226,7 @@ export function replyCard(l: PanelLinks, r: { to: { name: string; email: string 
   };
 }
 
-// ─────────────── asking Irene ───────────────
+// ─────────────── asking Telos ───────────────
 
 export const ASK_SCHEMA = { type: "object", additionalProperties: false, required: ["answer"], properties: { answer: { type: "string" } } };
 const MAX_ANSWER = 2000;
@@ -234,7 +234,7 @@ const ASK_MESSAGES = 6;
 const ASK_CHARS = 2000;
 
 export const askSystem = (o: { writer: string; business: string; knowledge: string; space: string }) =>
-  `You are Irene, who does customer support at ${o.business || "a small business"}. ${o.writer || "A teammate"} has an email open and asks you about it. Answer them, not the customer.
+  `You are Telos, the AI assistant of ${o.business || "a small business"}. ${o.writer || "A teammate"} has an email open and asks you about it. Answer them, not the customer.
 - Speak as "I". Two to five short, plain sentences. No markdown, no em dashes.
 - Use only the email, the client's Space and the business notes. When they don't have the answer, say so and say who might know. Never guess a price, a date or a policy.
 - You can't send or change anything from here, so never say you did.
@@ -267,7 +267,6 @@ export function readAnswer(t: string): string {
 export const PANEL_MESSAGES = {
   connect: "Connect this Gmail in Morning Telos first, on the Inbox page. Then open the panel again.",
   shared: "More than one person connected this Gmail to Morning Telos, so the panel can't tell which of you is here.",
-  soon: "The Gmail panel isn't open to everyone yet. You'll get it as soon as it's ready.",
   signIn: "Gmail didn't tell us who you are. Remove the add-on, install it again and allow everything it asks for.",
   viewer: "Viewers can't do this. Ask an admin to make you an editor.",
   failed: "That didn't work. Try again.",
@@ -278,7 +277,7 @@ export const PANEL_MESSAGES = {
   noReply: MAIL_MESSAGES.noReply,
   sent: (to: string) => `Sent to ${to}.`,
   saved: "Saved as a draft in this thread.",
-  ask: "Type a question for Irene first.",
+  ask: "Type a question for Telos first.",
   added: (space: string) => `Added to ${space}.`,
   done: "Marked as done.",
 };

@@ -342,7 +342,7 @@ test("job: saves the text in a new chat, runs the turn and texts the short answe
   assert.deepEqual(w.set, [["t-new", new Date(w.now).toISOString()]]);
   assert.equal(w.texts.length, 1);
   assert.deepEqual(w.texts[0][0], { workspaceId: WS, userId: "u-ana", phone: ANA, welcomed: true });
-  assert.equal(w.texts[0][1], "Midas: Twelve new leads this week.");
+  assert.equal(w.texts[0][1], "Telos: Twelve new leads this week.");
 });
 
 test("job: a text soon after the last one goes on in the same chat; a late one starts a new chat", async () => {
@@ -358,7 +358,7 @@ test("job: a text soon after the last one goes on in the same chat; a late one s
 test("job: approvals the turn saved are named with a link; a capped or failed text is counted or failed", async () => {
   const w = world({ events: [{ type: "approval", id: APPROVAL_ID, title: "Email Bo" } as ChatEvent, { type: "approval", id: APPROVAL_ID, title: "Email Bo" } as ChatEvent, { type: "message", agent: "email", text: "Drafted it." }] });
   await processSms(job(), w.d);
-  assert.equal(w.texts[0][1], "Cyrus: Drafted it.\n1 change waits for your OK: https://app/approvals");
+  assert.equal(w.texts[0][1], "Telos: Drafted it.\n1 change waits for your OK: https://app/approvals");
 
   const capped = world({ delivery: "capped" });
   assert.deepEqual(await processSms(job(), capped.d), { status: "done" });

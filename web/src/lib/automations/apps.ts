@@ -1,7 +1,7 @@
 // The apps the business connected on the Integrations page (Gmail, Google Sheets and the rest, through Composio), as
-// steps in Archon's automations, so nobody connects the same app twice.
+// steps in Telos's automations, so nobody connects the same app twice.
 //
-// Activepieces still runs the automation. A step in a connected app is an HTTP step that Archon can't write himself
+// Activepieces still runs the automation. A step in a connected app is an HTTP step that Telos can't write himself
 // (http is in BLOCKED_APPS): it calls our own /api/automations/step with a sealed pass for one action in one
 // automation, and we run the action on the workspace's connection. An automation that starts from a connected app has a
 // webhook trigger that only we can call: Composio sends the event to /api/automations/event and we pass it on.
@@ -70,7 +70,7 @@ export function kitFor(app: string, link: AppLink | undefined, logins: Connectio
   return kit;
 }
 
-/** The app's name the way Archon writes it: "google-sheets" and "googlesheets" both work, "help_scout" is help-scout. */
+/** The app's name the way Telos writes it: "google-sheets" and "googlesheets" both work, "help_scout" is help-scout. */
 const nameOf = (toolkit: string) => toolkit.split("_").join("-");
 /** Where the owner connects an app for the whole team. */
 export const INTEGRATIONS_PATH = "/integrations";

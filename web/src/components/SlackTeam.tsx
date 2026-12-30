@@ -1,6 +1,6 @@
 "use client";
 
-// Settings > Text your team > Slack: an admin taps Add to Slack, then each member links their own Slack account with a
+// Settings > Text Telos > Slack: an admin taps Add to Slack, then each member links their own Slack account with a
 // one-time code and messages the team there (src/lib/slack.ts, POST /api/slack/link, supabase/060_slack.sql). Only
 // Morning Telos staff see it for now.
 
@@ -232,7 +232,7 @@ function SlackCard({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
             <ArtChat
               lines={[
                 { me: true, text: "Any new leads today?" },
-                { agent: "sales", text: "3 new ones. Replies wait for your OK." },
+                { telos: true, text: "3 new ones. Replies wait for your OK." },
               ]}
             />
           </div>
@@ -245,7 +245,7 @@ function SlackCard({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
               channel="sales"
               lines={[
                 { me: true, text: "@Morning Telos our hours?" },
-                { agent: "chief", text: "Weekdays from 9 to 5." },
+                { telos: true, text: "Weekdays from 9 to 5." },
               ]}
             />
           </div>

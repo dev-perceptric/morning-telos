@@ -8,24 +8,24 @@ import { toolsFor } from "./tools.ts";
 
 type Prompt = { name: string; title: string; description: string; tools: string[]; text: (request: string) => string };
 
-const RULES = "Changes the team prepares wait in Approvals. Show the person each one's details, and call approve only after they say yes to that one.";
+const RULES = "Changes Telos prepares wait in Approvals. Show the person each one's details, and call approve only after they say yes to that one.";
 const REQUEST_MAX = 4000;
 const extra = (request: string) => (request ? `\n\nAlso: ${request.slice(0, REQUEST_MAX)}` : "");
 
 export const PROMPTS: Prompt[] = [
   {
     name: "plan-my-week",
-    title: "Plan my week with Alexander",
-    description: "Alexander looks at what waits for you, your meetings and your leads, and plans the week with you.",
-    tools: ["get_morning_summary", "list_approvals", "ask_employee"],
-    text: (r) => `Help me plan my week with Morning Telos. First call get_morning_summary and list_approvals and tell me what waits for me. Then call ask_employee with employee "Alexander" and ask him to plan my week from my meetings, leads and goals. Show me his plan in short lines. ${RULES}${extra(r)}`,
+    title: "Plan my week with Telos",
+    description: "Telos looks at what waits for you, your meetings and your leads, and plans the week with you.",
+    tools: ["get_morning_summary", "list_approvals", "ask_telos"],
+    text: (r) => `Help me plan my week with Morning Telos. First call get_morning_summary and list_approvals and tell me what waits for me. Then call ask_telos and ask for a plan for my week from my meetings, leads and goals. Show me the plan in short lines. ${RULES}${extra(r)}`,
   },
   {
     name: "follow-up-last-call",
     title: "Follow up on my last call",
-    description: "Reads your last meeting's notes and has Cleo write the follow-up email for your OK.",
-    tools: ["find_meetings", "ask_employee", "list_approvals"],
-    text: (r) => `Follow up on my last call. Call find_meetings with no query and read the newest meeting's summary and to-dos. Show them to me. Then call ask_employee with employee "Cleo" and ask her to write the follow-up email to the people on that call. The email waits in Approvals: call list_approvals and show it to me. Never send it without my yes. ${RULES}${extra(r)}`,
+    description: "Reads your last meeting's notes and has Telos write the follow-up email for your OK.",
+    tools: ["find_meetings", "ask_telos", "list_approvals"],
+    text: (r) => `Follow up on my last call. Call find_meetings with no query and read the newest meeting's summary and to-dos. Show them to me. Then call ask_telos and ask it to write the follow-up email to the people on that call. The email waits in Approvals: call list_approvals and show it to me. Never send it without my yes. ${RULES}${extra(r)}`,
   },
   {
     name: "review-approvals",
@@ -36,10 +36,10 @@ export const PROMPTS: Prompt[] = [
   },
   {
     name: "find-new-leads",
-    title: "Find new leads with Midas",
-    description: "Midas checks your leads list and finds new people who fit your business.",
-    tools: ["find_leads", "ask_employee"],
-    text: (r) => `Help me find new customers. Call find_leads with stage "open" and tell me where my open leads stand. Then call ask_employee with employee "Midas" and ask him to find new leads that fit my business and save the good ones. ${RULES}${extra(r)}`,
+    title: "Find new leads with Telos",
+    description: "Telos checks your leads list and finds new people who fit your business.",
+    tools: ["find_leads", "ask_telos"],
+    text: (r) => `Help me find new customers. Call find_leads with stage "open" and tell me where my open leads stand. Then call ask_telos and ask it to find new leads that fit my business and save the good ones. ${RULES}${extra(r)}`,
   },
 ];
 

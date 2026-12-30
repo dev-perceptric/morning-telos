@@ -1,4 +1,4 @@
-// Settings > Text your team > Slack, and coming back from Slack's own page, as pure routes. The gate, the database and
+// Settings > Text Telos > Slack, and coming back from Slack's own page, as pure routes. The gate, the database and
 // Slack come in as deps, so tests run them without Supabase or Slack.
 //   linkRoute     POST /api/slack/link { workspaceId, action }:
 //     status      is Slack set up, which Slack is connected, and is this member linked

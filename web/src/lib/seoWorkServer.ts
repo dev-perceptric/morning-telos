@@ -1,4 +1,4 @@
-// The database and product calls behind Theseus's Visibility tab (src/lib/seoWork.ts). Server only.
+// The database and product calls behind Telos's Visibility tab (src/lib/seoWork.ts). Server only.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import * as Sentry from "@sentry/nextjs";
 import { effectivePlan, questionLimit, type PlanFields } from "./plans.ts";
@@ -41,7 +41,7 @@ export function seoData(db: SupabaseClient, ws: string) {
     limit,
     serviceStatus: async () => (must(await db.from("services").select("status").eq("workspace_id", ws).eq("product", "arrowsterr").maybeSingle()) as { status: string } | null)?.status ?? null,
     approvals: async () =>
-      must(await db.from("approvals").select("id, tool, input, status").eq("workspace_id", ws).eq("agent", "seo").eq("product", "arrowsterr").eq("status", "pending").order("id").limit(100)) as {
+      must(await db.from("approvals").select("id, tool, input, status").eq("workspace_id", ws).eq("product", "arrowsterr").eq("status", "pending").order("id").limit(100)) as {
         id: number;
         tool: string;
         input: Record<string, unknown> | null;

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { ago, finishSetup, firstName, greeting, homeIdeas, initial, paletteMatch, reachChannels, showSlackBanner, slackBannerKey, textOnHome, trialPill, type PaletteItem, type SetupState } from "../src/lib/home.ts";
+import { ago, finishSetup, firstName, greeting, initial, paletteMatch, reachChannels, showSlackBanner, slackBannerKey, textOnHome, trialPill, type PaletteItem, type SetupState } from "../src/lib/home.ts";
 import { effectivePlan } from "../src/lib/plans.ts";
 
 test("greeting: by the hour, with the first name", () => {
@@ -32,13 +32,6 @@ test("trialPill: trial days, ended trial, nothing on paid or internal plans", ()
   assert.equal(trialPill({ plan: "expired", daysLeft: 0 })?.warn, true);
   assert.equal(trialPill(effectivePlan({ plan: "pro", status: "active", trial_ends_at: null }, now)), null);
   assert.equal(trialPill(effectivePlan({ plan: "internal", status: null, trial_ends_at: null }, now)), null);
-});
-
-test("homeIdeas: SEO and social ideas wait for their product", () => {
-  const ideas = ["@Theseus how is our AI visibility?", "@Leo plan posts", "@Archon outline a page", "@Cyrus write an email", "What can my team do?"];
-  assert.deepEqual(homeIdeas(ideas, { arrowsterr: false, capybaroar: false }), ["@Cyrus write an email", "What can my team do?"]);
-  assert.deepEqual(homeIdeas(ideas, { arrowsterr: true, capybaroar: true }, 3), ideas.slice(0, 3));
-  assert.deepEqual(homeIdeas(ideas, { arrowsterr: false, capybaroar: true }), ["@Leo plan posts", "@Cyrus write an email", "What can my team do?"]);
 });
 
 const ALL_APPS = ["gmail", "outlook", "googlecalendar", "calendly", "slack"];
@@ -88,7 +81,7 @@ test("reachChannels: only the doors this workspace has, in order", () => {
     [
       ["email", "Email", "team@acme.morningtelos.com"],
       ["text", "Text", "+1 555 0100"],
-      ["slack", "Slack", "Message your team in Slack"],
+      ["slack", "Slack", "Message Telos in Slack"],
     ],
   );
   assert.deepEqual(reachChannels({ emailAddress: "team@acme.morningtelos.com" }).map((c) => c.id), ["email"]);
@@ -108,13 +101,13 @@ test("showSlackBanner: owners and admins, Slack ready here, not connected, not d
 
 test("paletteMatch: every typed word must match", () => {
   const items: PaletteItem[] = [
-    { label: "Home", group: "Pages", path: "/" },
-    { label: "Theseus, SEO Specialist", group: "Teammates", path: "/team/seo" },
+    { label: "New chat", group: "Actions", path: "/" },
+    { label: "Visibility, SEO and AI answers", group: "Pages", path: "/work/visibility" },
     { label: "How visible are we", group: "Chats", path: "/chat/1", keywords: "seo" },
   ];
   assert.equal(paletteMatch(items, "").length, 3);
-  assert.deepEqual(paletteMatch(items, "seo").map((i) => i.path), ["/team/seo", "/chat/1"]);
-  assert.deepEqual(paletteMatch(items, "theseus  seo").map((i) => i.path), ["/team/seo"]);
+  assert.deepEqual(paletteMatch(items, "seo").map((i) => i.path), ["/work/visibility", "/chat/1"]);
+  assert.deepEqual(paletteMatch(items, "visibility  seo").map((i) => i.path), ["/work/visibility"]);
   assert.deepEqual(paletteMatch(items, "zzz"), []);
 });
 
@@ -123,7 +116,7 @@ test("textOnHome: the set-up card until this member links a phone, then the numb
   assert.deepEqual(textOnHome(ready, true), { card: true, number: null });
   assert.deepEqual(textOnHome({ ...ready, phone: "+14155550123" }, true), { card: false, number: "+18005550100" });
   assert.deepEqual(textOnHome({ ...ready, ready: false }, true), { card: false, number: null }, "Telnyx isn't set up");
-  assert.deepEqual(textOnHome(ready, false), { card: false, number: null }, "viewers can't text the team");
+  assert.deepEqual(textOnHome(ready, false), { card: false, number: null }, "viewers can't text Telos");
   assert.deepEqual(textOnHome(null, true), { card: false, number: null }, "still loading");
   assert.deepEqual(reachChannels({ textNumber: "+18005550100" }), [{ id: "text", label: "Text", detail: "+18005550100" }]);
 });

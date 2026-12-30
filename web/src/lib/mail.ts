@@ -41,6 +41,8 @@ export type Mail = {
   url: string | null;
   /** Outlook's categories on the message, so ours are added without losing theirs. */
   categories: string[];
+  /** Where the sender asked for answers, when it isn't the address they wrote from. */
+  replyTo?: string;
 };
 
 /** One row of mail_threads, as the page reads it. */
@@ -89,6 +91,9 @@ const isoOf = (v: unknown): string | null => {
   return Number.isFinite(at) && at > 0 ? new Date(at).toISOString() : null;
 };
 
+/** A Reply-To address, only when it differs from the sender's. */
+const replyToOf = (email: string, from: string) => (email.includes("@") && email !== from ? { replyTo: email } : {});
+
 /** The list in an answer: Composio passes the app's own shape through, sometimes inside response_data. */
 const listOf = (d: unknown, key: string): unknown[] => {
   const o = obj(d);
@@ -123,9 +128,17 @@ export function gmailMails(d: unknown, address: string | null): Mail[] {
         draft: labels.includes("DRAFT"),
         url: gmailUrl(thread, address),
         categories: [],
+        ...replyToOf(personOf(gmailHeader(m, "reply-to")).email, from.email),
       },
     ];
   });
+}
+
+/** One of a Gmail message's own headers, when the answer has them. */
+function gmailHeader(m: J, name: string): string {
+  const headers = obj(m.payload).headers;
+  const h = (Array.isArray(headers) ? headers : []).map(obj).find((x) => str(x.name).toLowerCase() === name);
+  return str(h?.value);
 }
 
 // An HTML body in a text field. Accepts "<div>Hi</div>" and "a<br>"; rejects "Ana <ana@x.com>".
@@ -164,6 +177,7 @@ export function outlookMails(d: unknown, mine: (fromEmail: string) => boolean): 
         draft: m.isDraft === true,
         url: link.startsWith("https://") && link.length <= 1000 ? link : null,
         categories: Array.isArray(m.categories) ? m.categories.map(String) : [],
+        ...replyToOf(outlookPerson(Array.isArray(m.replyTo) ? m.replyTo[0] : null).email, from.email),
       },
     ];
   });
@@ -249,6 +263,14 @@ const NOBODY = /^(no-?reply|do-?not-?reply|notifications?|mailer-daemon|bounces?
 /** An email that can take a reply: a person sent it, from an address that's read. */
 export const canReply = (m: Pick<Mail, "mine" | "fromEmail">) => !m.mine && m.fromEmail.includes("@") && !NOBODY.test(m.fromEmail);
 
+/** The email a reply answers: the newest one from someone else, when it can take a reply. */
+export function replyTarget(mails: Mail[]): { mail: Mail; to: string } | null {
+  const last = [...mails].filter((m) => !m.draft && !m.mine).sort((a, b) => b.at.localeCompare(a.at))[0];
+  if (!last) return null;
+  const to = last.replyTo ?? last.fromEmail;
+  return canReply({ mine: false, fromEmail: to }) ? { mail: last, to } : null;
+}
+
 const THREAD_MESSAGES = 8;
 const THREAD_CHARS = 12_000;
 const MAX_DRAFT = 6000;
@@ -290,6 +312,85 @@ export function draftPrompt(mails: Mail[], today: string): string {
 }
 export const readDraft = (text: string) => str(parsed(text).body).trim().slice(0, MAX_DRAFT);
 
+// ─────────────── the open email on the Inbox page ───────────────
+
+/** One message of an open thread. `full` is there when `text` leaves out quoted older emails or a signature. */
+export type OpenMessage = { id: string; name: string; email: string; to: string; at: string; mine: boolean; text: string; full?: string };
+/** What POST /api/mailbox/thread answers. Read from the inbox each time and never saved. */
+export type OpenThread = {
+  messages: OpenMessage[];
+  /** The newest message shown. Sending checks that nothing came in after it. */
+  last: string;
+  /** Who a reply goes to, or null when the thread can't take one. */
+  reply: { name: string; email: string } | null;
+  /** A draft waits in this thread in the person's own mail app. */
+  draftThere: boolean;
+};
+const MAX_FULL = 40_000;
+/** Characters that aren't spaces, so tidier spacing alone never counts as a difference. */
+const ink = (s: string) => s.replace(/\s+/g, "").length;
+
+/** A thread for the page: oldest first, as plain text, without drafts. */
+export function openThread(mails: Mail[]): OpenThread {
+  const said = mails.filter((m) => !m.draft).sort((a, b) => a.at.localeCompare(b.at));
+  const target = replyTarget(mails);
+  return {
+    messages: said.map((m) => {
+      const full = m.text.trim().slice(0, MAX_FULL);
+      const text = trimEmail(m.text) || full;
+      return { id: m.id, name: m.fromName, email: m.fromEmail, to: m.toName || m.toEmail, at: m.at, mine: m.mine, text, ...(ink(full) > ink(text) ? { full } : {}) };
+    }),
+    last: said.at(-1)?.id ?? "",
+    reply: target ? { name: target.to === target.mail.fromEmail ? target.mail.fromName : target.to, email: target.to } : null,
+    draftThere: mails.some((m) => m.draft),
+  };
+}
+
+// A web address in an email's text. Accepts "https://x.com/a?b=1" and stops before a closing bracket or a quote; rejects "javascript:x".
+// https://regex101.com/?flavor=javascript&flags=g&regex=https%3F%3A%5C%2F%5C%2F%5B%5E%5Cs%3C%3E%22')%5C%5D%5D%2B&testString=See%20https%3A%2F%2Fx.com%2Fa%3Fb%3D1.
+const LINK = /https?:\/\/[^\s<>"')\]]+/g;
+/** An email's text split at its web addresses, so the page can show those as links and everything else as text. */
+export function linkParts(text: string): { t: string; href?: string }[] {
+  const out: { t: string; href?: string }[] = [];
+  let at = 0;
+  for (const m of text.matchAll(LINK)) {
+    // The full stop or comma that ends the sentence isn't part of the address.
+    const href = m[0].replace(/[.,;:!?]+$/, "");
+    if (m.index > at) out.push({ t: text.slice(at, m.index) });
+    out.push({ t: href, href });
+    at = m.index + href.length;
+  }
+  if (at < text.length) out.push({ t: text.slice(at) });
+  return out;
+}
+
+/** The [notes] a draft left for the writer to fill in, like "[price]". */
+export const openNotes = (text: string): string[] => text.match(/\[[^\[\]\n]{1,120}\]/g) ?? [];
+
+/** The longest reply that can be sent from the page. */
+export const MAX_REPLY = 20_000;
+
+// ─────────────── when an inbox can be read again ───────────────
+
+/** The worker reads each inbox this often (queue_mailbox_syncs in 058_mailboxes.sql). */
+const EVERY_MS = 300_000;
+/** The shortest wait between two reads the page asks for. */
+export const CHECK_GAP_MS = 30_000;
+/** A read that never said it finished counts as over after this long. */
+const RUN_MS = 180_000;
+
+/**
+ * Whether the page may read this inbox now. Starting a read moves next_sync_at five minutes on, so the last start is
+ * known from it. A read still going is never joined by a second one, which could draft the same reply twice.
+ */
+export function canCheck(box: { synced_at: string | null; next_sync_at: string; updated_at: string; last_error: string | null }, now: number): boolean {
+  // A failed read moves next_sync_at further, so only the time it failed says anything.
+  if (box.last_error) return now - Date.parse(box.updated_at) >= CHECK_GAP_MS;
+  const started = Date.parse(box.next_sync_at) - EVERY_MS;
+  const done = box.synced_at ? Date.parse(box.synced_at) : 0;
+  return done >= started ? now - done >= CHECK_GAP_MS : now - started >= RUN_MS;
+}
+
 // ─────────────── what people read ───────────────
 
 export const MAIL_MESSAGES = {
@@ -297,17 +398,24 @@ export const MAIL_MESSAGES = {
   adminsOnly: "Viewers can't connect an inbox. Ask an admin to make you an editor.",
   reconnect: "Your inbox signed out. Connect it again to keep sorting.",
   busy: "Your inbox didn't answer. We'll try again soon.",
-  connected: "Your inbox is connected. We'll sort your last few days of email in the next few minutes.",
+  connected: "Your inbox is connected. We're reading your last few days of email now.",
   gone: "That email isn't in your list anymore.",
   noReply: "This email can't take a reply.",
-  yours: "You already have a draft in this thread, so we left it alone.",
   failed: "We couldn't write that draft. Try again.",
+  notRead: "We couldn't open that email. Try again in a moment.",
+  empty: "Write your reply first.",
+  tooLong: "That reply is too long to send from here.",
+  newer: "Something new came in on this thread, so we didn't send your reply. Read it first, then send.",
+  sending: "That reply is already on its way.",
+  tooMany: "That's a lot of replies in one hour. Wait a little, then try again.",
+  notSent: "Your reply wasn't sent. Try again.",
+  unsure: "Your mail app didn't confirm that it sent your reply. Look in your Sent folder before you try again.",
 } as const;
 
 /** Where a thread's draft stands, in words. Empty when there's nothing to say. */
 export function draftWords(t: Pick<MailThread, "label" | "draft_state">, app: string): string {
-  if (t.draft_state === "ready") return `Ready in ${app}. Open it to change it and send.`;
-  if (t.draft_state === "yours") return MAIL_MESSAGES.yours;
+  if (t.draft_state === "ready") return "Telos wrote this reply. Change anything you like, then send it.";
+  if (t.draft_state === "yours") return `You already started a draft in ${app}, so Telos left this one to you.`;
   if (t.draft_state === "failed") return MAIL_MESSAGES.failed;
-  return t.label === "reply" ? "No draft yet." : "";
+  return "";
 }

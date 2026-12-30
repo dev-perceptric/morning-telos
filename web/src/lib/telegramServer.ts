@@ -9,7 +9,6 @@ import type { Role } from "./alerts.ts";
 import { workspaceAlertDeps } from "./alertsServer.ts";
 import { brainTools, teamContext } from "./brainServer.ts";
 import type { Handler } from "./jobs.ts";
-import { claudeRouter } from "./router.ts";
 import type { AlertKey, Gate } from "./smsRoutes.ts";
 import { sendTelegram, telegramConfig, type TelegramConfig } from "./telegramApi.ts";
 import { processTelegram, runTelegramAlerts, type AlertChat, type AlertDeps, type ChatRow, type InboundDeps, type JobDeps, type LinkResult } from "./telegramInbound.ts";
@@ -143,7 +142,6 @@ export function telegramJobHandlers(db: SupabaseClient, deps: TelegramServerDeps
             { workspace, threadId, text },
             {
               client,
-              router: client ? claudeRouter(client as Parameters<typeof claudeRouter>[0]) : null,
               store,
               emit,
               log,

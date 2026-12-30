@@ -150,20 +150,20 @@ test("trial emails say when the trial ends in the workspace's time zone and link
   const early = trialLastDayEmail(owner, new Date("2026-11-30T13:00:00Z"), new Date("2026-11-29T15:00:00Z"));
   assert.equal(early.subject, "Your free trial ends tomorrow");
   assert.match(early.text, /ends tomorrow at 7:00 AM\./);
-  assert.equal(trialEndedEmail(owner).subject, "Your AI team is paused");
+  assert.equal(trialEndedEmail(owner).subject, "Telos is paused");
 });
 
-test("day 7 shows the stats, or a nudge when the team has done nothing yet", () => {
+test("day 7 shows the stats, or a nudge when Telos has done nothing yet", () => {
   const [, d7] = life[0];
   assert.match(d7.text, /- 1 chat\n- 2 approvals done\n- 0 routines run/);
-  assert.match(d7.text, /tag a teammate with @/);
-  assert.match(d7.text, /^From Alexander, Chief of Staff on your team$/m);
-  assert.match(life[1][1].text, /still waiting for its first job/);
+  assert.match(d7.text, /Tell me about it in a chat, and I'll turn it into an automation/);
+  assert.match(d7.text, /^From Telos, Your assistant$/m);
+  assert.match(life[1][1].text, /still waiting for my first job/);
   assert.doesNotMatch(life[1][1].text, /0 chats/);
 });
 
 test("the AI credits email rounds the percent and says what happens next", () => {
-  assert.equal(life[5][1].subject, "Your team used 82% of its AI credits");
+  assert.equal(life[5][1].subject, "Telos used 82% of its AI credits");
   assert.match(life[5][1].text, /free trial/);
   assert.doesNotMatch(life[5][1].text, /buy more credits/i);
   assert.match(life[6][1].text, /Upgrade your plan for more/);

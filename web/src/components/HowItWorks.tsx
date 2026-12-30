@@ -5,7 +5,6 @@
 // so they stay sharp and match the app. Each section's own controls sit under its strip.
 
 import type { ReactNode } from "react";
-import type { AgentKey } from "@/lib/team";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 
@@ -86,12 +85,12 @@ export function ArtPicker({ name }: { name: string }) {
 }
 
 /** A request in another app turning into an approval here. */
-export function ArtAsk({ ask, agent, result }: { ask: string; agent: AgentKey; result: string }) {
+export function ArtAsk({ ask, result }: { ask: string; result: string }) {
   return (
     <div className="hw-stack">
       <div className="hw-bub me">{ask}</div>
       <div className="hw-ap">
-        <Face agent={agent} size={18} />
+        <Face size={18} />
         <span>{result}</span>
         <span className="hw-chip clay">Approve</span>
       </div>
@@ -132,7 +131,7 @@ export function ArtButton({ label, hint }: { label: string; hint?: string }) {
 }
 
 /** A web page with the side panel open beside it. */
-export function ArtSidePanel({ agents }: { agents: AgentKey[] }) {
+export function ArtSidePanel() {
   return (
     <div className="hw-browser">
       <div className="hw-split">
@@ -144,9 +143,7 @@ export function ArtSidePanel({ agents }: { agents: AgentKey[] }) {
         </div>
         <div className="hw-panel">
           <div className="hw-faces">
-            {agents.map((a) => (
-              <Face key={a} agent={a} size={16} />
-            ))}
+            <Face size={16} />
           </div>
           <span className="hw-pill">This page</span>
           <span className="hw-bar w80" />
@@ -174,28 +171,24 @@ export function ArtEmail({ to, subject }: { to: string; subject: string }) {
   );
 }
 
-/** The team passing a message to the teammate who fits. */
-export function ArtHandoff({ from, to, label }: { from: AgentKey; to: AgentKey; label: string }) {
+/** Telos, reading what came in. */
+export function ArtTelos({ label }: { label: string }) {
   return (
     <div className="hw-stack center">
-      <div className="hw-hand">
-        <Face agent={from} size={34} />
-        <span className="hw-arrow" />
-        <Face agent={to} size={34} />
-      </div>
+      <Face size={40} />
       <small className="hw-hint">{label}</small>
     </div>
   );
 }
 
 /** A short exchange of messages, on a phone, in an inbox or in a channel. */
-export function ArtChat({ lines, phone, channel }: { lines: { me?: boolean; agent?: AgentKey; text: string }[]; phone?: boolean; channel?: string }) {
+export function ArtChat({ lines, phone, channel }: { lines: { me?: boolean; telos?: boolean; text: string }[]; phone?: boolean; channel?: string }) {
   return (
     <div className={phone ? "hw-phone" : "hw-stack"}>
       {channel ? <small className="hw-hint"># {channel}</small> : null}
       {lines.map((l, i) => (
         <div key={i} className={`hw-msg${l.me ? " me" : ""}`}>
-          {l.agent ? <Face agent={l.agent} size={16} /> : null}
+          {l.telos ? <Face size={16} /> : null}
           <span className={`hw-bub${l.me ? " me" : ""}`}>{l.text}</span>
         </div>
       ))}

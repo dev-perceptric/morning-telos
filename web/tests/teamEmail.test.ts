@@ -164,7 +164,7 @@ test("subjects: Re: and Fwd: come off, titles are cut at a word, answers start w
   assert.equal(isForward("FW: invoice"), true);
   assert.equal(isForward("Re: invoice"), false);
   assert.equal(emailThreadTitle("Re: Can you check our Google ranking?"), "Can you check our Google ranking?");
-  assert.equal(emailThreadTitle(""), "Email to your team");
+  assert.equal(emailThreadTitle(""), "Email to Telos");
   const long = emailThreadTitle("Please look at every single page of our website and tell us what to fix first");
   assert.ok(long.length <= 73 && long.endsWith("..."), long);
   assert.equal(replySubject("Re: Quote"), "Re: Quote");

@@ -1,6 +1,6 @@
 // The apps a customer can connect on Settings, Apps, and which teammate may use each one. Data only: the Apps page,
 // the app tools (src/lib/appTools.ts), the routes and the tests read it. Shared with the browser.
-// Copied from Omniscient's src/lib/composio/catalog.ts and trimmed to the apps the AI team needs. Each toolkit was
+// Copied from Omniscient's src/lib/composio/catalog.ts and trimmed to the apps Telos needs. Each toolkit was
 // checked on its Composio page (composio.dev/toolkits/<slug>.md) on 2026-11-18: slug, auth and whether Composio has
 // its own app for it (managed). Apps that list their actions (`actions`) were checked on Composio's API
 // (GET /api/v3.1/toolkits/<slug> and /api/v3.1/tools?toolkit_slug=<slug>); every other action of theirs is blocked.
@@ -67,7 +67,7 @@ export type AppEntry = ComposioTool & {
   group: AppGroup;
   /** One short line on the Apps page: what the team does with it. */
   blurb: string;
-  /** The teammates this app is for, shown on the Apps page. Not access: see APP_ACCESS (tests/apps.test.ts keeps them the same). */
+  /** The kinds of work this app is for (JOBS in team.ts), so a list can be shown by job. */
   forAgents: AgentKey[];
   /**
    * Only these of the app's actions, by Composio slug. Every other one is blocked. Without it, every action of the app
@@ -342,43 +342,6 @@ function updatesOnly(args: Record<string, unknown>): Record<string, unknown> {
 }
 /** Composio's picture of a toolkit. */
 export const appLogo = (toolkit: string) => `https://logos.composio.dev/api/${encodeURIComponent(toolkit)}`;
-
-// ─────────────── who may use which app ───────────────
-
-/**
- * Which connected apps each teammate may use, in one place. "*" is every app. `reads`: only actions that read.
- * A teammate that is coming soon gets nothing, whatever this says (appsFor).
- * Alexander reads every app. Cyrus, Cleo, Midas and Irene (plan phase 4, step 2) and Leo read and change
- * their own apps; every change waits for the owner's approval below autopilot (src/lib/composio/appAction.ts), and
- * runApproval checks again.
- */
-export const APP_ACCESS: Partial<Record<AgentKey, { toolkits: "*" | readonly string[]; reads?: boolean }>> = {
-  chief: { toolkits: "*", reads: true },
-  // Email campaigns and follow-ups, sent from the owner's own inbox.
-  email: { toolkits: ["gmail", "outlook"] },
-  // Open times, bookings, invites and reminders, notes from finished calls, and the tasks in the owner's project app.
-  forms: { toolkits: ["googlecalendar", "calendly", "gmail", "outlook", "googlemeet", "zoom", "asana", "trello", "linear"] },
-  // Leads and quotes: email, booking the call, the CRM, lead lists in Sheets, and quotes and invoices in QuickBooks.
-  sales: { toolkits: ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "googlesheets", "quickbooks"] },
-  // Customer email and tickets, the team's chat for handing things over, and the docs answers come from.
-  support: { toolkits: ["gmail", "outlook", "slack", "zendesk", "help_scout", "notion", "googledrive"] },
-  // How the ads and the Facebook Page are doing, and the pauses, budgets and posts the owner approves.
-  social: { toolkits: ["metaads", "googleads", "facebook"] },
-};
-
-/** The apps a teammate may use, and whether only to read. Nothing for a teammate that is coming soon. */
-export function appsFor(agent: AgentKey, soon: boolean): { toolkits: string[]; reads: boolean } {
-  const a = APP_ACCESS[agent];
-  if (!a || soon) return { toolkits: [], reads: true };
-  const toolkits = a.toolkits === "*" ? APPS.map((x) => x.toolkit) : a.toolkits.filter(isToolkit);
-  return { toolkits, reads: a.reads === true };
-}
-
-/** True when a teammate may change something in a connected app (it gets the Ask me first or Autopilot setting). */
-export function changesApps(agent: AgentKey, soon = false): boolean {
-  const a = appsFor(agent, soon);
-  return a.toolkits.length > 0 && !a.reads;
-}
 
 // ─────────────── words ───────────────
 
