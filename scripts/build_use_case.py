@@ -420,7 +420,7 @@ def page(p):
         art = next(f for f in [m["art"], *(st[0] for st in m["steps"])] if f not in drawn)
         drawn.add(art)
         more += card(m, art=art)
-    works = f'Works with <div class="uc-apps">{chips(p["apps"])}</div>' if p["apps"] else f'{"Links" if p["who"] == "automations" else "Checks"} <div class="uc-apps">{chips(p["sees"])}</div>' if p["sees"] else "Nothing to connect first"
+    works = f'Works with <div class="uc-apps">{chips(p["apps"])}</div>' if p["apps"] else f'{"Links" if p["who"] == "automations" else "Checks"} <div class="uc-apps">{chips(p["sees"])}</div>' if p["sees"] else "Works right away"
     acts = '''<span id="uc-ask"><button type="button" class="yes" id="uc-yes">Approve</button> <button type="button" id="uc-no">Skip</button></span><span class="ok" id="uc-done" hidden></span>''' if p["sent"] else esc(p["foot"])
     chip_row = "".join(f'<span class="on">{logo(n, 24)}{esc(n)}</span>' for n in p["apps"] + p["sees"]) + "".join(f"<span>{logo(n, 24)}{esc(n)}</span>" for n in others)
     data = json.dumps({"slug": p["slug"], "label": p["label"], "rows": p["rows"], "sent": p["sent"], "skip": p["skip"], "app": APP, "max": ASK_MAX, "times": p["calc"]["times"], "unit": p["calc"]["unit"], "full": p["calc"]["full"]}).replace("<", "\\u003c")
@@ -433,7 +433,7 @@ def page(p):
         <h1>{esc(p["h1"][0])} <span class="clay">{esc(p["h1"][1])}</span></h1>
         <p class="lead">{esc(p["lead"])}</p>
         <div class="hero-ctas">{go("Try it free", "btn-dark")}<a class="btn btn-ghost btn-lg" href="#try">Make it yours</a></div>
-        <p class="uc-small">Free for 14 days. No card needed.</p>
+        <p class="uc-small">Free for 14 days. All you need is an email address.</p>
         <div class="uc-with">{works}</div>
         <a class="uc-by" href="{job_page}">{img}<span>One of many ways Telos <b>{job[0].lower() + job[1:]}</b></span></a>
       </div>
@@ -542,13 +542,13 @@ FIRST = 6
 
 
 def library():
-    hero = (f'<h1>Pick a job. <span class="clay">See it done.</span></h1><p class="lead">{len(PAGES)} jobs Telos can take on, sorted by department. Open one, change the words to fit your business, and try it.</p>'
+    hero = (f'<h1>Work for every team, <span class="clay">ready to hand over.</span></h1><p class="lead">{len(PAGES)} jobs Telos can take on, sorted by department. Open one, change the words to fit your business, and try it.</p>'
             f'<input class="uc-find" type="search" placeholder="Search, like invoices or HubSpot" aria-label="Search the jobs">{jump()}</div><div>{figure("table")}')
     body = '<p class="uc-none wrap" role="status" hidden>No job matches that. Try one word, like email.</p>'
     for i, (k, d) in enumerate(DEPTS.items()):
         jobs = [p for p in PAGES if p["dept"] == k]
         body += f'<section class="uc-dept{" uc-tint" if i % 2 else ""}" id="{k}"><div class="wrap"><div class="uc-dept-h"><h2 class="big">{esc(d["name"])}</h2><a href="/use-cases/{k}/">See all {len(jobs)} {esc(d["name"].lower())} jobs →</a></div><p class="lead">{esc(d["short"])}</p><div class="uc-more">{"".join(card(p, more=i >= FIRST) for i, p in enumerate(jobs))}</div></div></section>'
-    return index_page(f"{len(PAGES)} Jobs Telos Can Do | Morning Telos", "Browse jobs an AI assistant can do for a small business, from chasing invoices to planning posts. Try any of them free for 14 days.", "/use-cases/", [("Home", "/"), ("Use cases", "/use-cases/")], hero, body)
+    return index_page(f"{len(PAGES)} Jobs Telos Can Do | Morning Telos", "Browse jobs one AI assistant can do for every team, from invoice reminders to planning posts. Try any of them free for 14 days.", "/use-cases/", [("Home", "/"), ("Use cases", "/use-cases/")], hero, body)
 
 
 def dept_page(k):
@@ -562,9 +562,13 @@ def dept_page(k):
     return index_page(d["title"], d["desc"], path, [("Home", "/"), ("Use cases", "/use-cases/"), (d["name"], path)], hero, body, d["faqs"])
 
 
-COST = ("What does it cost?", "You can try it free for 14 days without a card. After that, Starter is $49 a month and Pro is $149 a month.")
+COST = ("What does it cost?", "It's free for 14 days, and all you need is an email address. After that, Starter is $49 a month and Pro is $149 a month.")
 REPEAT = "It runs once when you send the message. To repeat it, ask Telos to make it an automation, pick the days and the time, and turn it on."
 SMALL = {"a", "an", "and", "are", "before", "by", "for", "from", "in", "into", "is", "of", "on", "or", "that", "the", "to", "who", "with", "your"}
+
+
+def address(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
 def title_case(name):
@@ -573,8 +577,9 @@ def title_case(name):
 
 def fill(p):
     """The parts of a job that follow from the others, then the checks every page has to pass."""
-    p["slug"] = re.sub(r"[^a-z0-9]+", "-", p["name"].lower()).strip("-")
-    for k, v in {"apps": [], "or": [], "sees": [], "sends": None, "sent": None, "skip": "Skipped. Nothing was sent.", "foot": "This one only reads. Nothing was changed."}.items():
+    # A renamed job keeps its first address in "slug".
+    p.setdefault("slug", address(p["name"]))
+    for k, v in {"apps": [], "or": [], "sees": [], "sends": None, "sent": None, "skip": "Skipped, just as you asked.", "foot": "This one only reads your apps."}.items():
         p.setdefault(k, v)
     mail = p["sends"] in ("Gmail", "Outlook")
     p.setdefault("label", "Draft to " if mail else "")
@@ -594,7 +599,7 @@ def fill(p):
     p["or"] = [n for n in dict.fromkeys([*p["or"], *(n for w in PICK.findall(p["prompt"]) for n in w.split("|"))]) if n not in p["apps"]]
     p["runs"] = (REPEAT if p["freq"] != "ask" else "Whenever you ask in chat.") + " " + p["runs"]
     c = p["calc"]
-    p["calc"] = {**dict(zip(("head", "sliders", "times", "shows", "full", "unit", "label", "note"), c)), "lead": "Move the sliders to match your business. It's a rough guess to help you decide if this is worth your time."}
+    p["calc"] = {**dict(zip(("head", "sliders", "times", "shows", "full", "unit", "label", "note"), c)), "lead": "Move the sliders to match your business. It's a rough guess to help you see how much time you could get back."}
     p["faqs"] = [*p["faqs"], COST]
     check(p)
 
@@ -618,7 +623,7 @@ def check(p):
 
 
 SITE = "https://morningtelos.com"
-BY_SLUG = {re.sub(r"[^a-z0-9]+", "-", p["name"].lower()).strip("-"): p for p in PAGES}
+BY_SLUG = {p.get("slug") or address(p["name"]): p for p in PAGES}
 for job in PAGES:
     fill(job)
     # Each card shows one of the job's four drawings, the one its department has used least.

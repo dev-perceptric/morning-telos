@@ -82,5 +82,5 @@ def page(slug, title, desc, h1, body):
     print("built", out.relative_to(ROOT))
 
 
-page("terms", "Terms of Service | Morning Telos", "The terms for using Morning Telos, the AI assistant for small businesses.", "Terms of Service", TERMS)
+page("terms", "Terms of Service | Morning Telos", "The terms for using Morning Telos, the AI assistant for your whole company.", "Terms of Service", TERMS)
 page("privacy", "Privacy Policy | Morning Telos", "What Morning Telos collects, how we use it, and how you control it.", "Privacy Policy", PRIVACY)

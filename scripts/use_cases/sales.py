@@ -2,12 +2,12 @@
 
 JOBS = [
     dict(
-        name="Follow up on quiet quotes", who="sales", freq="daily",
-        title="Follow Up on Quiet Quotes Automatically | Morning Telos",
-        line="Finds the quotes nobody answered and drafts a friendly follow-up for each one.",
-        h1=("Follow up on every quote", "that went quiet."),
-        lead="You sent the price, and then nothing. Telos checks for quiet quotes and drafts a kind nudge for each one, so good jobs don't slip away while you're busy.",
-        when="Tuesday, 8:00 AM", asked="Which quotes went quiet?",
+        name="Follow up on open quotes", slug="follow-up-on-quiet-quotes", who="sales", freq="daily",
+        title="Follow Up on Open Quotes Automatically | Morning Telos",
+        line="Finds your open quotes and drafts a friendly follow-up for each one.",
+        h1=("Every quote gets", "a friendly follow-up."),
+        lead="A kind note at the right time wins jobs. Telos checks for your open quotes and drafts one for each customer, so you can keep doing the work you love.",
+        when="Tuesday, 8:00 AM", asked="Which quotes are still open?",
         answer="Three quotes have had no answer for 3 days or more. I drafted a note for each one.",
         rows=[
             ("Maria Ortiz, kitchen remodel", "$8,400", "Sent 5 days ago, asked about finish dates", "Maria", "Hi Maria,\n\nI wanted to check in on the kitchen quote. You asked about finishing before your family visits in March, and we can still make that work if we start by February 9.\n\nWould a quick call on Thursday help?"),
@@ -26,7 +26,7 @@ JOBS = [
         apps_note="You need one place for your quotes and one for your email. You sign in once, and there's nothing to install.",
         runs="Weekday mornings work well, because your note lands while people are at their desks.",
         ok="Every email. Telos can't send a follow-up until you approve it, unless you turn on autopilot for it.",
-        calc=("What quiet quotes could be worth", [("Quotes that go quiet each month", 1, 40, 1, 10, ""), ("Average quote", 100, 10000, 100, 1500, "$"), ("Quiet quotes a follow-up wins back", 1, 30, 1, 10, "%")], 1, "coins", 20000, "$", "Extra work won each month", "This is your own estimate, not a promise. The share you win back is the biggest guess, so start low."),
+        calc=("What a follow-up could be worth", [("Quotes that go quiet each month", 1, 40, 1, 10, ""), ("Average quote", 100, 10000, 100, 1500, "$"), ("Quiet quotes a follow-up wins back", 1, 30, 1, 10, "%")], 1, "coins", 20000, "$", "Extra work won each month", "This is your own estimate, not a promise. The share you win back is the biggest guess, so start low."),
         more=["wake-up-stalled-deals", "chase-overdue-invoices", "monday-call-list"],
         faq_title="Questions about quote follow-up",
         faqs=[
@@ -35,7 +35,7 @@ JOBS = [
             ("What if someone already replied?", "Telos checks your inbox before it drafts, and it leaves out people who answered. It still helps to glance at the list, because it can't see a phone call you didn't write down."),
             ("Do I need a CRM?", "It helps, but you can start without one. Tell Telos to look for quotes in your sent email instead, and it'll work from there."),
         ],
-        final="Hand Telos your quiet quotes and see the first drafts today.",
+        final="Hand Telos your open quotes and see the first drafts today.",
     ),
     dict(
         name="Brief me before every call", who="sales", freq="daily",
@@ -77,7 +77,7 @@ JOBS = [
         name="Find new leads that fit", who="sales", freq="ask",
         line="Searches a business database for people who match your best customers and explains each pick.",
         h1=("Find new customers", "who look like your best ones."),
-        lead="Buying a list means paying for hundreds of names you'll never call. Tell Telos who your best customer is, and it looks for a few more like them and says why each one made the cut.",
+        lead="The best leads look a lot like your favorite customers. Tell Telos who that is, and it looks for a few more like them and says why each one made the cut.",
         when="Thursday, 10:15 AM", asked="Find office managers at dental clinics near Austin.",
         answer="I found ten and kept three that fit. Here's why I picked each one.",
         rows=[
@@ -110,10 +110,10 @@ JOBS = [
         final="Describe one great customer and let Telos look for more.",
     ),
     dict(
-        name="Wake up stalled deals", who="sales", freq="weekly",
-        line="Lists the deals where nothing has happened lately and drafts the next message for each one.",
-        h1=("Get stuck deals", "moving again."),
-        lead="A deal rarely says no. It just goes still while newer ones get your attention. Telos finds the ones that stopped, works out where you left off, and drafts the next step.",
+        name="Get deals moving again", slug="wake-up-stalled-deals", who="sales", freq="weekly",
+        line="Lists the deals that are ready for a next step and drafts the message for each one.",
+        h1=("Get your deals", "moving again."),
+        lead="Many deals are one good message away from a yes. Telos finds the ones ready for a nudge, works out where you left off, and drafts the next step.",
         when="Monday, 8:30 AM", asked="Which deals are stuck?",
         answer="Three open deals have had no activity in two weeks or more. They add up to $21,300.",
         rows=[
@@ -133,22 +133,22 @@ JOBS = [
         apps_note="Your CRM shows which deals are open. Your email shows what was said.",
         runs="A Monday run gives you the week to hear back.",
         ok="Every message, and any change to a deal. Telos never marks a deal as lost by itself.",
-        calc=("What's sitting still right now", [("Open deals", 5, 150, 5, 30, ""), ("Share that have gone still", 5, 80, 5, 40, "%"), ("Average deal", 200, 20000, 200, 3000, "$")], 1, "coins", 100000, "$", "Tied up in stalled deals", "You won't win all of this back. It shows how much is worth a second look."),
+        calc=("What your open deals could be worth", [("Open deals", 5, 150, 5, 30, ""), ("Share that have gone still", 5, 80, 5, 40, "%"), ("Average deal", 200, 20000, 200, 3000, "$")], 1, "coins", 100000, "$", "Ready for a next step", "You won't win all of this back. It shows how much is worth a second look."),
         more=["follow-up-on-quiet-quotes", "weekly-pipeline-report", "clean-up-the-pipeline"],
-        faq_title="Questions about stalled deals",
+        faq_title="Questions about moving deals along",
         faqs=[
             ("How is this different from following up on quotes?", "Quote follow-up looks only at people who have a price in hand. This one covers every open deal, even if you never got as far as a quote."),
             ("How many days counts as stalled?", "Think about how long a normal sale takes you. If you usually close in a month, two still weeks is a warning. If it takes six months, try 30 days."),
             ("What if my CRM is out of date?", "Then some live deals will look stuck. Telos checks your email too, which catches many of them. Cleaning up the pipeline first makes the list much better."),
             ("Can it give up on a deal for me?", "It can draft the \"should I close this?\" note, and it can mark the deal lost once you say so."),
         ],
-        final="See which of your deals stopped moving.",
+        final="See which of your deals are ready for a next step.",
     ),
     dict(
         name="Clean up the pipeline", who="sales", freq="weekly",
-        line="Finds deals with old dates, missing details or no next step, and suggests a fix for each one.",
-        h1=("A CRM you can trust,", "without the Friday cleanup."),
-        lead="Nobody updates the CRM when they're busy selling. Telos goes through it for you, spots what's out of date, and lines up the fixes so you only have to say yes.",
+        line="Finds deals that need a new date, a detail or a next step, and suggests an update for each one.",
+        h1=("A CRM you can trust,", "kept tidy for you."),
+        lead="You focus on selling, and Telos looks after the CRM. It goes through your deals, spots what needs an update, and lines up the changes for your yes.",
         when="Friday, 3:00 PM", asked="What needs fixing in HubSpot?",
         answer="I checked 34 open deals. Nine need a fix, and these three matter most.",
         rows=[
@@ -205,7 +205,7 @@ JOBS = [
         apps_note="Only the place where your leads live. A few won deals in there helps Telos compare.",
         runs="If leads come in every day, run it each morning. Speed matters more than a perfect score.",
         ok="Nothing for the list itself. If you'd like the score saved in your CRM, it'll ask before it writes it.",
-        calc=("Hours spent on the wrong leads", [("New leads each week", 2, 100, 2, 20, ""), ("Share that never fit", 10, 90, 5, 50, "%"), ("Minutes you spend on each", 5, 60, 5, 15, " min")], 52 / 60, "hourglass", 600, " hours", "Spent on poor fits each year", "Some low scores will surprise you. Call one now and then to keep the scoring honest."),
+        calc=("More time for your best leads", [("New leads each week", 2, 100, 2, 20, ""), ("Share that never fit", 10, 90, 5, 50, "%"), ("Minutes you spend on each", 5, 60, 5, 15, " min")], 52 / 60, "hourglass", 600, " hours", "Hours you could free up each year", "Some low scores will surprise you. Call one now and then to keep the scoring honest."),
         more=["monday-call-list", "find-new-leads-that-fit", "research-a-prospect"],
         faq_title="Questions about lead scoring",
         faqs=[
@@ -252,10 +252,10 @@ JOBS = [
         final="Give Telos one web address and see what comes back.",
     ),
     dict(
-        name="Write a cold email series", who="sales", freq="ask",
+        name="Write a first-hello email series", slug="write-a-cold-email-series", who="sales", freq="ask",
         line="Writes a short set of first emails and follow-ups that sound like you and respect people's time.",
-        h1=("Cold emails that sound", "like a person wrote them."),
-        lead="Most cold emails talk about the sender. Telos writes a short series about the reader's problem, with polite follow-ups and an easy way to say no.",
+        h1=("First emails that sound", "like a person wrote them."),
+        lead="The best first emails are about the reader. Telos writes a short series around what they care about, with polite follow-ups and an easy way to reply.",
         when="Wednesday, 2:00 PM", asked="Write me three emails for restaurant owners.",
         answer="Here's a series of three, about a week apart. Each one makes a new point.",
         rows=[
@@ -276,9 +276,9 @@ JOBS = [
         apps_note="Email is only needed once you want to send. You can write the whole series first.",
         runs="A fresh series every couple of months keeps it from going stale.",
         ok="Every email. It writes to one person at a time, and only after you approve that message.",
-        calc=("What a cold series could bring", [("People you write to each month", 10, 300, 10, 60, ""), ("Who end up buying", 1, 10, 1, 2, "%"), ("What a sale is worth", 100, 20000, 100, 1500, "$")], 1, "coins", 20000, "$", "New sales each month", "Results depend mostly on who you write to. A small, careful list beats a big one."),
+        calc=("What a good first email could bring", [("People you write to each month", 10, 300, 10, 60, ""), ("Who end up buying", 1, 10, 1, 2, "%"), ("What a sale is worth", 100, 20000, 100, 1500, "$")], 1, "coins", 20000, "$", "New sales each month", "Results depend mostly on who you write to. A small, careful list beats a big one."),
         more=["find-new-leads-that-fit", "research-a-prospect", "write-ad-copy-that-fits"],
-        faq_title="Questions about cold emails",
+        faq_title="Questions about first emails",
         faqs=[
             ("Is cold email legal?", "It depends on the country. In the US, use a true subject line, include your address, and stop when someone asks. Rules in Canada and much of Europe are tighter, and may need permission first."),
             ("Can it send this to 500 people at once?", "No. Sending a big cold list from your normal inbox can land all your email in spam, including the ones to customers. It drafts them one by one."),
@@ -289,9 +289,9 @@ JOBS = [
     ),
     dict(
         name="Weekly pipeline report", who="sales", freq="weekly",
-        line="Sums up what was won, what was lost, what moved and what needs you, in one page every week.",
+        line="Sums up what you won, what closed, what moved and what needs you, in one page every week.",
         h1=("Your whole pipeline", "on one page."),
-        lead="You shouldn't need three filters and a spreadsheet to know how sales is going. Telos reads your CRM and writes a page you can finish before your coffee does.",
+        lead="See how sales is going in one page. Telos reads your CRM and writes a summary you can finish before your coffee does.",
         when="Friday, 4:00 PM", asked="How did sales go this week?",
         answer="A good week: two wins, one loss and $18,400 still likely this month.",
         rows=[
@@ -357,13 +357,13 @@ JOBS = [
             ("Can it keep people off the list?", "Yes. Tell Telos who, like anyone you spoke to in the last week, and it'll leave them out."),
             ("What do I do after a call?", "Tell Telos in a sentence how it went. It'll draft the note and the next step for your CRM, and save them when you approve."),
         ],
-        final="Get your first call list before the coffee is cold.",
+        final="Get your first call list while the coffee is hot.",
     ),
     dict(
         name="Remind people about renewals", who="sales", freq="daily",
         line="Spots contracts that end in the next 60 days and drafts a renewal note for each customer.",
         h1=("Talk about renewal", "while there's still time."),
-        lead="When a contract ends next week, everybody's in a rush. Two months gives you room to fix a complaint or explain a new price before the customer starts calling around. Telos watches the end dates and drafts the note that opens that talk.",
+        lead="Two months gives you plenty of room for a good renewal talk. Telos watches the end dates and drafts the note that opens it, so you have time to listen and explain what's new.",
         when="Monday, 8:20 AM", asked="Whose contract is coming up?",
         answer="Three cleaning contracts end in the next 60 days. Each customer has a draft below.",
         rows=[
@@ -383,7 +383,7 @@ JOBS = [
         apps_note="A list of contracts with end dates in it, and your email. If the dates only live in signed PDFs, you'd need to type them into the sheet first.",
         runs="A daily check means no end date slips by over a holiday week. Most mornings it'll have nothing to show you.",
         ok="Each renewal note. If you'd like Telos to write \"reminded\" beside the customer in your sheet, it asks about that change too.",
-        calc=("What's up for renewal this year", [("Contracts that end each year", 1, 150, 1, 24, ""), ("Average contract", 500, 30000, 500, 6000, "$"), ("Share you lose without a talk", 1, 40, 1, 10, "%")], 1, "coins", 60000, "$", "Lost to missed renewals each year", "Some customers leave whatever you do. An early note only helps with the ones who drift off."),
+        calc=("What's up for renewal this year", [("Contracts that end each year", 1, 150, 1, 24, ""), ("Average contract", 500, 30000, 500, 6000, "$"), ("Share you lose without a talk", 1, 40, 1, 10, "%")], 1, "coins", 60000, "$", "Within reach each year", "Some customers leave whatever you do. An early note only helps with the ones who drift off."),
         more=["check-in-after-30-days", "spot-customers-who-may-leave", "get-ready-for-a-price-talk"],
         faq_title="Questions about renewal reminders",
         faqs=[
@@ -395,8 +395,8 @@ JOBS = [
         final="Show Telos your contract dates and see who's coming up.",
     ),
     dict(
-        name="Fix missing contact details", who="sales", freq="weekly",
-        line="Finds contacts with no phone, company or job title and suggests what to fill in, with the source.",
+        name="Fill in contact details", slug="fix-missing-contact-details", who="sales", freq="weekly",
+        line="Finds contacts that need a phone, company or job title and suggests what to fill in, with the source.",
         h1=("Fill the blanks", "in your contact list."),
         lead="You go to call someone and the phone field is empty, though the number has been sitting at the bottom of their emails for a year. Telos goes looking for details like that and shows you where it found each one.",
         when="Thursday, 2:30 PM", asked="Which contacts are missing something?",
@@ -470,7 +470,7 @@ JOBS = [
         name="Compare us with a competitor", who="sales", freq="ask",
         line="Writes an honest one-page comparison to share with a buyer who's choosing between you and someone else.",
         h1=("Help a buyer choose,", "even when it's close."),
-        lead="Someone's deciding between you and another company, and they'll make a comparison with or without you. Telos writes a fair one, including the parts where the other side does better, because buyers trust a page that admits something.",
+        lead="Buyers love an honest comparison, and yours can be the one they trust. Telos writes a fair one that gives the other side credit for what it does well.",
         when="Tuesday, 3:40 PM", asked="Compare us with a national mover, for an office moving across town.",
         answer="Here's the page, built from the facts you gave me. One claim needs checking before you share it.",
         rows=[
@@ -525,7 +525,7 @@ JOBS = [
         apps_note="What the customer said, your price, and what's included in it. If there's a smaller version you'd be happy to do, mention that too.",
         runs="It helps to ask before you answer, even if you're annoyed. A reply an hour later reads better than one written in the truck.",
         ok="Nothing here, because it writes and you decide. It won't offer a discount you haven't agreed to.",
-        calc=("What price doubts cost you", [("Quotes you send each month", 2, 100, 2, 20, ""), ("Share lost over price", 5, 80, 5, 25, "%"), ("Average job", 100, 20000, 100, 2500, "$")], 1, "coins", 60000, "$", "Lost over price each month", "Some of those people were never going to pay your price, and that's all right. You're after the few who didn't understand it."),
+        calc=("What a clear answer on price could bring", [("Quotes you send each month", 2, 100, 2, 20, ""), ("Share lost over price", 5, 80, 5, 25, "%"), ("Average job", 100, 20000, 100, 2500, "$")], 1, "coins", 60000, "$", "Up for grabs each month", "Some of those people were never going to pay your price, and that's all right. You're after the few who didn't understand it."),
         more=["get-ready-for-a-price-talk", "compare-us-with-a-competitor", "follow-up-on-quiet-quotes"],
         faq_title="Questions about objections",
         faqs=[
@@ -540,7 +540,7 @@ JOBS = [
         name="Track deals closing this month", who="sales", freq="weekly",
         line="Lists every deal due to close this month and the one thing each of them is still waiting for.",
         h1=("See what each deal", "still needs to close."),
-        lead="A close date tells you when you hoped to win. It doesn't tell you that the signature is stuck with someone on vacation. Telos goes through the deals due this month and names what's missing on each.",
+        lead="Know what each deal needs to cross the line. Telos goes through the deals due this month and names the next step for each one.",
         when="Monday, 9:30 AM", asked="What's closing this month, and what's in the way?",
         answer="Seven deals are due by the 31st, worth $88,500. Four look fine. These three need something from you.",
         rows=[
@@ -611,8 +611,8 @@ JOBS = [
     dict(
         name="Follow up after an event", who="sales", freq="ask",
         line="Turns the people you met, and your scribbled notes on them, into a personal first email for each.",
-        h1=("Write to the people you met", "before they forget you."),
-        lead="You came home with a pocket of business cards and a plan to email everyone on Monday. Most of us never get past the third one. Telos takes your list and drafts all of them, each built on what you two talked about.",
+        h1=("Write to the people you met", "while it's fresh."),
+        lead="You came home with a pocket of business cards and some great conversations. Telos takes your list and drafts an email to everyone, each built on what you two talked about.",
         when="Friday, 8:50 AM", asked="Write to the people from last night's chamber dinner.",
         answer="You listed 12 people. I drafted 10 emails, and two had no notes, so tell me what you remember.",
         rows=[
@@ -632,7 +632,7 @@ JOBS = [
         apps_note="A sheet with a name, an email address and a few words on each person. \"Two salons, hates payroll\" is plenty.",
         runs="The morning after works best. People still remember your face, and your own notes still make sense to you.",
         ok="All of them, one at a time. You were in the room and it wasn't, so check that each detail is right.",
-        calc=("People who never hear from you", [("Events you go to each year", 1, 40, 1, 8, ""), ("People you meet at each", 2, 60, 2, 12, ""), ("Share you never write to", 5, 100, 5, 60, "%")], 1, "hourglass", 600, " people", "Lost touch with each year", "You don't need to write to all of them. A handful of the right ones is a good year."),
+        calc=("New friends you could keep", [("Events you go to each year", 1, 40, 1, 8, ""), ("People you meet at each", 2, 60, 2, 12, ""), ("Share you never write to", 5, 100, 5, 60, "%")], 1, "hourglass", 600, " people", "More people to write to each year", "You don't need to write to all of them. A handful of the right ones is a good year."),
         more=["prepare-for-a-trade-show", "reach-out-on-linkedin", "brief-me-before-every-call"],
         faq_title="Questions about event follow-up",
         faqs=[
@@ -644,10 +644,10 @@ JOBS = [
         final="Give Telos last night's names while you still remember them.",
     ),
     dict(
-        name="Warn about deals at risk", who="sales", freq="daily",
+        name="Look after your biggest deals", slug="warn-about-deals-at-risk", who="sales", freq="daily",
         line="Watches your biggest deals and tells you when a buyer who used to answer fast goes silent.",
         h1=("Hear about a shaky deal", "while you can still save it."),
-        lead="Big deals rarely fall apart in one day. The replies get slower, or a meeting moves for the second time. Telos watches for those signs on the deals you can't afford to lose.",
+        lead="Your biggest deals deserve extra care. Telos watches how fast people reply and when meetings move, and tells you which deal would welcome a call.",
         when="Wednesday, 8:10 AM", asked="Are any of the big ones in trouble?",
         answer="I checked your nine deals over $20,000. Two worry me, and one only looks bad.",
         rows=[
@@ -667,7 +667,7 @@ JOBS = [
         apps_note="A place where your deals have amounts, and the inbox where you talk to buyers.",
         runs="For large deals a daily look is worth it. If you only have two or three open at once, weekly is fine.",
         ok="Any note to a buyer. The warnings themselves come only to you, and it leaves the deal's stage alone.",
-        calc=("What one lost deal costs", [("Big deals open now", 1, 40, 1, 6, ""), ("Average size", 5000, 200000, 5000, 30000, "$"), ("Share that go cold", 5, 70, 5, 25, "%")], 1, "coins", 400000, "$", "At risk right now", "A warning can't fix a deal that was never real. It gives you a few more days to find out."),
+        calc=("What looking after a big deal is worth", [("Big deals open now", 1, 40, 1, 6, ""), ("Average size", 5000, 200000, 5000, 30000, "$"), ("Share that go cold", 5, 70, 5, 25, "%")], 1, "coins", 400000, "$", "Worth a call right now", "A warning can't fix a deal that was never real. It gives you a few more days to find out."),
         more=["wake-up-stalled-deals", "track-deals-closing-this-month", "get-ready-for-a-price-talk"],
         faq_title="Questions about deal warnings",
         faqs=[
@@ -682,7 +682,7 @@ JOBS = [
         name="Sales numbers every morning", who="planning", freq="daily",
         line="Counts yesterday's booked calls, won deals and money in, then has the note ready for your team's Slack.",
         h1=("Yesterday's sales,", "in Slack before 8."),
-        lead="Your team would like to know how yesterday went without opening three apps. Telos gathers the numbers into one short note, and posts it in Slack when you say so.",
+        lead="Give your team yesterday's numbers in one place. Telos gathers them into one short note, and posts it in Slack when you say so.",
         when="Thursday, 7:25 AM", asked="How did sales do yesterday?",
         answer="A strong Wednesday. The team note is ready for your OK, and there are two things I'd rather tell only you.",
         rows=[
@@ -810,7 +810,7 @@ JOBS = [
         apps_note="QuickBooks with an expiration date on your estimates, or a sheet that lists them, and the email account your customers write to.",
         runs="Look at it before the crew heads out. On days when no price is about to end, it'll say so in a line.",
         ok="Every email. It can't change the date or the price on an estimate, so make those edits in QuickBooks yourself.",
-        calc=("What runs out without an answer", [("Estimates you send each month", 2, 150, 2, 30, ""), ("Share that expire in silence", 5, 80, 5, 35, "%"), ("Average estimate", 100, 15000, 100, 2200, "$")], 1, "coins", 80000, "$", "Expiring each month", "Look at how many estimates turned into invoices last month. That gives you a better guess than memory does."),
+        calc=("What your open estimates are worth", [("Estimates you send each month", 2, 150, 2, 30, ""), ("Share that expire in silence", 5, 80, 5, 35, "%"), ("Average estimate", 100, 15000, 100, 2200, "$")], 1, "coins", 80000, "$", "Expiring each month", "Look at how many estimates turned into invoices last month. That gives you a better guess than memory does."),
         more=["follow-up-on-quiet-quotes", "turn-estimates-into-invoices", "handle-an-objection"],
         faq_title="Questions about expiring estimates",
         faqs=[
@@ -825,7 +825,7 @@ JOBS = [
         name="Reach out on LinkedIn", who="sales", freq="ask",
         line="Drafts short, personal LinkedIn messages from what you know about each person. You send them.",
         h1=("LinkedIn messages", "people might answer."),
-        lead="You probably delete a few LinkedIn pitches every week yourself, so you know what doesn't work. Tell Telos who you're writing to and what caught your eye. It'll draft something short enough to read in the elevator.",
+        lead="A good LinkedIn message is short and about the other person. Tell Telos who you're writing to and what caught your eye. It'll draft something they can read in the elevator.",
         when="Wednesday, 4:30 PM", asked="Write to three clinic managers about our interpreters.",
         answer="Here's one message for each. I kept the first ones short enough to send with a connection request.",
         rows=[
@@ -898,14 +898,14 @@ DEPT = {
     "name": "Sales",
     "short": "Follow-ups, call prep and new leads. Telos does the digging and you do the talking.",
     "title": "AI for Sales: 25 Jobs to Hand Over | Morning Telos",
-    "desc": "25 sales jobs Telos can take on for a small business, from quiet quotes to call prep. You approve every email. Try one free for 14 days.",
+    "desc": "25 sales jobs Telos can take on for your company, from quote follow-ups to call prep. You approve every email. Try one free for 14 days.",
     "h1": ("Sell more.", "Type less."),
-    "lead": "Selling is mostly remembering: who to call, what they asked, which quote went quiet. Telos keeps track of all that, so your time goes to the conversations.",
+    "lead": "Selling is mostly remembering: who to call, what they asked, which quote needs a follow-up. Telos keeps track of all that, so your time goes to the conversations.",
     "figure": "dominoes",
     "start": [
-        ("search", "If quotes go unanswered", "Begin with quiet quotes. Those people already asked you for a price, so they're the closest to saying yes."),
-        ("table", "If your CRM is a mess", "Clean up the pipeline first. Call lists, scores and reports all read from it, so they get better too."),
-        ("sprout", "If you need more leads", "Find ten new ones, then research the best two. A short list you know well is easier to write to."),
+        ("search", "To win more jobs", "Begin with your open quotes. Those people already asked you for a price, so they're the closest to saying yes."),
+        ("table", "For a CRM you can trust", "Clean up the pipeline first. Call lists, scores and reports all read from it, so they get better too."),
+        ("sprout", "To find more leads", "Find ten new ones, then research the best two. A short list you know well is easier to write to."),
     ],
     "faqs": [
         ("Which sales apps does it work with?", "HubSpot, Pipedrive and Salesforce for deals, Gmail and Outlook for email, and Google Calendar and Calendly for calls. Google Sheets works too, if that's where your leads live."),

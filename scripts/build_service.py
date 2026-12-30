@@ -19,20 +19,20 @@ def cut(a, b):
 
 HEAD = H[:H.index("<main")]
 P = (pathlib.Path(__file__).resolve().parent / "shared_parts.html").read_text()
-LOGOS = cut("  <!-- LOGOS -->", "  <!-- 2. JOBS -->")
+LOGOS = cut("  <!-- LOGOS -->", "  <!-- 2. HOW -->")
 HOW = P[P.index("  <!-- HOW -->"):P.index("<!-- VIZ -->")]
 FOOTER = H[H.index("</main>"):]
 FACE = '<img src="/img/telos.webp" alt="" width="{0}" height="{0}">'
 
 
 def final(line):
-    """The last call to action from the homepage, with this page's own line in it."""
-    part = cut("  <!-- 10. FINAL -->", '  <script src="/assets/figures.js"')
+    """The last call to action, with this page's own line in it."""
+    part = P[P.index("  <!-- FINAL -->"):]
     return re.sub(r'<p class="lead">.*?</p>', lambda _: f'<p class="lead">{line}</p>', part, count=1, flags=re.S)
 
 
 VIZ_YOU = re.search(r'<div class="viz viz-you".*?</svg>\s*</div>', P, re.S).group(0)
-VIZ_TOOLS = re.search(r'<div class="viz viz-tools".*?Nothing connects</span></div>', P, re.S).group(0)
+VIZ_TOOLS = re.search(r'<div class="viz viz-tools".*?All working together</span></div>', P, re.S).group(0)
 CK = '<span class="ck"><svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg></span>'
 CHECK = '<svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg>'
 
@@ -98,7 +98,7 @@ def build(p):
         <p class="hero-note">{p["proof"]}</p>
       </div>
       <div class="askwin" role="img" aria-label="A sample chat with Telos"><div class="win-h">{FACE.format(28)}<b>Telos</b><span>Sample</span></div>
-        <div class="ask-in"><p class="td-me">What did you get done this morning?</p><p>Four things so far. Here&rsquo;s the list.</p><ul>{done}</ul><p class="ask-ok">Anything new waits for your OK.</p></div></div>
+        <div class="ask-in"><p class="td-me">What did you get done this morning?</p><p>Four things so far. Here&rsquo;s the list.</p><ul>{done}</ul><p class="ask-ok">You gave each one your OK.</p></div></div>
     </div>
   </section>
 

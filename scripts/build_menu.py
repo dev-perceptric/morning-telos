@@ -25,15 +25,15 @@ FOOTER = re.compile(r"<footer>.*?</footer>", re.S)
 
 # What each department's line promises is a job on its page.
 DEPTS = {
-    "sales": "Every call, already briefed", "marketing": "A week of posts, planned", "finance": "Late invoices chased kindly",
+    "sales": "Every call, already briefed", "marketing": "A week of posts, planned", "finance": "Kind invoice reminders, ready to send",
     "customer-success": "Replies ready for your OK", "engineering": "The standup page, ready early", "operations": "Your day in one short brief",
 }
-POPULAR = ["chase-overdue-invoices", "sort-the-inbox-every-morning", "brief-me-before-every-call", "plan-a-week-of-posts"]
+POPULAR = ["weekly-business-report", "sort-the-inbox-every-morning", "brief-me-before-every-call", "plan-a-week-of-posts"]
 INDUSTRIES = [
     ("Dental & medical clinics", "Your front desk, with backup", "clinics"), ("Home services", "Every lead answered while you work", "home-services"),
-    ("Real estate", "Never let a buyer go cold", "real-estate"), ("Law firms", "More consultations, less admin", "law-firms"),
-    ("E-commerce", "Support that answers while you ship", "ecommerce"), ("Accounting firms", "Stop chasing documents", "accounting"),
-    ("Fitness studios & gyms", "More members, less front desk", "fitness"), ("Logistics & distribution", "An inbox that keeps up with freight", "logistics"),
+    ("Real estate", "Every buyer hears back fast", "real-estate"), ("Law firms", "More consultations, more billable time", "law-firms"),
+    ("E-commerce", "Support that answers while you ship", "ecommerce"), ("Accounting firms", "Documents in on time", "accounting"),
+    ("Fitness studios & gyms", "More members, more time to coach", "fitness"), ("Logistics & distribution", "An inbox that keeps up with freight", "logistics"),
     ("Marketing agencies", "More clients, same team", "agencies"), ("SaaS & startups", "Run lean, grow like a big team", "saas"),
     ("Insurance agencies", "Quotes out fast, renewals on time", "insurance"), ("Recruiting & staffing", "Fill roles faster, answer everyone", "recruiting"),
 ]
@@ -79,13 +79,13 @@ def drop(label, cls, inside):
 def menu():
     count = len(U.PAGES)
     jobs = "".join(item(f"/ai-employees/{s}/", pic(f"job-{k}", 44), n, short) for k, n, _, s, _, short in JOBS)
-    slack = f'''<a class="dd-slack" href="{APP}#signup"><small class="dd-h">Works in Slack too</small><span class="sl" aria-hidden="true"><span class="sl-top"><img src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy">Slack</span><span class="sl-me"><i>@Morning Telos</i> who still owes us money?</span><span class="sl-it"><img class="dd-face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy"><span><b>Telos</b>Two people. I drafted a reminder for each one.</span></span><span class="sl-ok">2 waiting for your OK</span></span><span class="dd-go">Try it free <span class="arr">→</span></span></a>'''
+    slack = f'''<a class="dd-slack" href="{APP}#signup"><small class="dd-h">Works in Slack too</small><span class="sl" aria-hidden="true"><span class="sl-top"><img src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy">Slack</span><span class="sl-me"><i>@Morning Telos</i> what did we earn this week?</span><span class="sl-it"><img class="dd-face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy"><span><b>Telos</b>Two people. I drafted a reminder for each one.</span></span><span class="sl-ok">2 waiting for your OK</span></span><span class="dd-go">Try it free <span class="arr">→</span></span></a>'''
     depts = "".join(item(f"/use-cases/{k}/", pic(k, 56), U.DEPTS[k]["name"], line, "dd-item dd-dept") for k, line in DEPTS.items())
     popular = "".join(f'<a class="dd-job" href="/use-cases/{s}/"><span>{esc(U.BY_SLUG[s]["name"])}</span>{U.mini(U.BY_SLUG[s]["apps"][:2]).replace("uc-mini", "dd-apps")}</a>' for s in POPULAR)
     trades = "".join(item(f"/solutions/{s}/", ICONS[s], n, line) for n, line, s in INDUSTRIES)
     nav = (drop("What Telos does", "split", f'<div><small class="dd-h">One assistant, every job</small><div class="dd-grid">{jobs}</div></div>{slack}')
            + drop("Use cases", "split", f'<div><small class="dd-h">By department</small><div class="dd-grid">{depts}</div></div><div class="dd-side"><small class="dd-h">Popular jobs</small>{popular}<a class="dd-browse" href="/use-cases/"><b>Browse all {count} jobs <span class="arr">→</span></b><small>Try any of them free</small></a></div>')
-           + drop("Industries", "", f'<div class="dd-grid three">{trades}</div><a class="dd-all" href="/#services">Don\'t see your industry? See what Telos does →</a>')
+           + drop("Industries", "", f'<div class="dd-grid three">{trades}</div><a class="dd-all" href="/#services">Every kind of business is welcome. See what Telos does →</a>')
            + '<a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/#how">How it works</a>')
     fold = lambda label, inside, on="": f'<details{on}><summary>{label}</summary>{inside}</details>'
     mi = lambda url, pic_, name: f'<a class="mi" href="{url}">{pic_}<span>{esc(name)}</span></a>'

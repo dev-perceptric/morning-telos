@@ -37,7 +37,7 @@ img{display:block;max-width:100%}
 .ws{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:10px;width:100%}
 .ws:hover{background:var(--sunk-2)}
 .logo{width:28px;height:28px;border-radius:8px;background:var(--ink);display:grid;place-items:center;flex:none}
-.logo svg{width:17px;height:12px}
+.logo svg{width:19px;height:16px}
 .ws b{font-size:13.5px;font-weight:600;display:block;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ws small{font-size:12px;color:var(--ink-4);display:block;line-height:1.2}
 .ws .ico{margin-left:auto;color:var(--ink-4)}
@@ -501,7 +501,7 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .auth{min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:var(--bg)}
 .auth-card{width:100%;max-width:400px}
 .auth-card .logo{width:40px;height:40px;border-radius:11px;margin-bottom:18px}
-.auth-card .logo svg{width:24px;height:17px}
+.auth-card .logo svg{width:28px;height:23px}
 .auth-card h1{font:400 30px/1.1 var(--serif);letter-spacing:-.015em}
 .auth-card p.sub{color:var(--ink-3);margin:6px 0 20px}
 .fld{display:block;margin-bottom:12px}

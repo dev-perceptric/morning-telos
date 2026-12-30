@@ -41,7 +41,7 @@ JOBS = [
         name="Turn one blog into five posts", who="social", freq="ask",
         line="Takes a blog post you already wrote and turns it into five short posts, each with its own idea.",
         h1=("Write it once.", "Post it five times."),
-        lead="That blog post took you a whole afternoon, and most of your followers never saw it. Telos pulls out the best ideas and gives each one a post of its own.",
+        lead="You put a whole afternoon into that blog post, and it has more to give. Telos pulls out the best ideas and gives each one a post of its own.",
         when="Wednesday, 1:15 PM", asked="Make five posts from my article on winter pipes.",
         answer="I found five ideas worth a post. Here are the first three.",
         rows=[
@@ -98,7 +98,7 @@ JOBS = [
         apps_note="Meta Ads, Google Ads or both. You sign in once with the account that manages your ads.",
         runs="Before 8 AM is a good time, since most ad platforms have settled yesterday's numbers by then.",
         ok="Any change. The check only reads, and a pause or a budget change always waits for you.",
-        calc=("What a slow catch can cost", [("Ad spend each day", 5, 1000, 5, 60, "$"), ("Share that goes to waste on a bad day", 5, 100, 5, 40, "%"), ("Days before you'd notice", 1, 30, 1, 7, "")], 1, "coins", 3000, "$", "Lost before you catch it", "Most days nothing is wrong. This is about the one day that is."),
+        calc=("What checking early can save", [("Ad spend each day", 5, 1000, 5, 60, "$"), ("Share that goes to waste on a bad day", 5, 100, 5, 40, "%"), ("Days before you'd notice", 1, 30, 1, 7, "")], 1, "coins", 3000, "$", "Saved by checking each day", "Most days nothing is wrong. This is about the one day that is."),
         more=["pause-ads-that-waste-money", "weekly-ad-report", "write-ad-copy-that-fits"],
         faq_title="Questions about the morning ad check",
         faqs=[
@@ -110,10 +110,10 @@ JOBS = [
         final="Connect your ads and ask Telos about yesterday.",
     ),
     dict(
-        name="Pause ads that waste money", who="social", freq="daily",
-        line="Finds the Meta ads that spend without bringing results and asks before it pauses them.",
-        h1=("Stop paying for ads", "that don't work."),
-        lead="Some ads quietly spend your budget and bring nobody. Telos finds them using rules you set, shows you the numbers, and pauses the ones you agree on.",
+        name="Put ad money where it works", slug="pause-ads-that-waste-money", who="social", freq="daily",
+        line="Finds the Meta ads that need a rest and asks before it pauses them.",
+        h1=("Put your ad money", "where it works."),
+        lead="Give your budget to the ads that bring people in. Telos checks each ad against rules you set, shows you the numbers, and pauses the ones you agree on.",
         when="Friday, 8:15 AM", asked="Any ads we should stop?",
         answer="Two ads broke your rules, and one is close. I'd pause the first two.",
         rows=[
@@ -134,7 +134,7 @@ JOBS = [
         apps_note="Meta Ads, with your sales or leads tracked there. Without tracking, every ad looks like a waste.",
         runs="Check daily if you spend over $50 a day. Twice a week is fine below that.",
         ok="Each pause, each restart and each budget change, unless you turn on autopilot for Telos.",
-        calc=("What poor ads cost you", [("Ad spend each month", 100, 20000, 100, 1500, "$"), ("Share spent on ads that bring nothing", 5, 60, 5, 20, "%")], 12, "coins", 20000, "$", "Spent on poor ads each year", "Some waste is the price of testing. The aim is to stop paying for it sooner."),
+        calc=("What you could move to better ads", [("Ad spend each month", 100, 20000, 100, 1500, "$"), ("Share spent on ads that bring nothing", 5, 60, 5, 20, "%")], 12, "coins", 20000, "$", "To put to better use each year", "Some waste is the price of testing. The aim is to stop paying for it sooner."),
         more=["check-ad-spend-every-morning", "write-ad-copy-that-fits", "weekly-ad-report"],
         faq_title="Questions about pausing ads",
         faqs=[
@@ -143,13 +143,13 @@ JOBS = [
             ("Does it delete ads?", "No, it can't. A paused ad keeps its history, and you can restart it."),
             ("Does it work for Google Ads?", "Partly. In Google Ads it can pause or restart a whole campaign, but not a single ad inside it."),
         ],
-        final="Set your rules and see which ads break them.",
+        final="Set your rules and see how your ads are doing.",
     ),
     dict(
         name="Weekly ad report", who="social", freq="weekly",
-        line="Puts your Meta and Google results in one short report with what to keep, fix and stop.",
+        line="Puts your Meta and Google results in one short report with what to keep and what to change.",
         h1=("One ad report", "you'll actually read."),
-        lead="Ad dashboards show you sixty numbers and no answer. Telos picks the few that matter, puts both platforms side by side, and says what it'd do next week.",
+        lead="Get a clear answer from your ad numbers. Telos picks the few that matter, puts both platforms side by side, and says what it'd do next week.",
         when="Monday, 8:00 AM", asked="How did our ads do last week?",
         answer="You spent $1,120 and got 74 leads, about $15 each. That's $3 better than the week before.",
         rows=[
@@ -220,7 +220,7 @@ JOBS = [
         name="Write ad copy that fits", who="social", freq="ask",
         line="Writes several versions of an ad with different angles, each inside the length limits.",
         h1=("Ad copy with a point,", "in three versions."),
-        lead="Staring at an empty headline box is no fun. Tell Telos what you sell and who it's for, and it'll write a few honest angles you can test against each other.",
+        lead="Start with a few good ideas already on the page. Tell Telos what you sell and who it's for, and it'll write some honest angles you can test against each other.",
         when="Thursday, 3:40 PM", asked="Write ads for our dog grooming van.",
         answer="Here are three angles. Each one speaks to a different worry.",
         rows=[
@@ -277,7 +277,7 @@ JOBS = [
         apps_note="Your website and a few questions to track. You set both up once.",
         runs="Weekly is often enough, since AI answers drift slowly and daily changes are mostly noise.",
         ok="Nothing, because it only looks. A new page or a change to your content plan waits for you.",
-        calc=("What missing out might cost", [("People asking AI in your area each month", 10, 2000, 10, 100, ""), ("Who'd pick a business it names", 1, 50, 1, 10, "%"), ("What a new customer is worth", 50, 5000, 50, 400, "$")], 1, "coins", 20000, "$", "Up for grabs each month", "Nobody can see the true number of AI searches yet, so treat the first slider as a guess."),
+        calc=("What a mention could be worth", [("People asking AI in your area each month", 10, 2000, 10, 100, ""), ("Who'd pick a business it names", 1, 50, 1, 10, "%"), ("What a new customer is worth", 50, 5000, 50, 400, "$")], 1, "coins", 20000, "$", "Up for grabs each month", "Nobody can see the true number of AI searches yet, so treat the first slider as a guess."),
         more=["see-if-ai-tools-mention-you", "find-keywords-worth-writing-about", "plan-a-week-of-posts"],
         faq_title="Questions about watching competitors",
         faqs=[
@@ -290,9 +290,9 @@ JOBS = [
     ),
     dict(
         name="See if AI tools mention you", who="seo", freq="weekly", sees=["ChatGPT", "Perplexity", "Gemini", "Claude", "Google"],
-        line="Checks how often ChatGPT, Gemini and other AI tools name your business, and which questions you miss.",
+        line="Checks how often ChatGPT, Gemini and other AI tools name your business, and which questions to work on next.",
         h1=("Does ChatGPT", "know you exist?"),
-        lead="Your next customer may never see a list of blue links. Telos checks the answers people get from AI tools and shows you which questions leave you out.",
+        lead="More people now ask AI tools who to hire and what to buy. Telos checks the answers they get, and shows you where you're named and where you could be next.",
         when="Tuesday, 10:00 AM", asked="Do AI tools know about us?",
         answer="Yes, in 6 of the 25 questions we track. You do best in Perplexity.",
         rows=[
@@ -385,7 +385,7 @@ JOBS = [
         apps_note="The social accounts you post from. If you've only just connected one, give it a couple of weeks so there's something to compare.",
         runs="Monday works well, since weekend posts have had time to be seen.",
         ok="Nothing, as long as it's only reading. If you ask Telos to write the posts it suggests, those wait for you as drafts.",
-        calc=("Time that goes into posts nobody sees", [("Posts each week", 1, 21, 1, 6, ""), ("Minutes to make one", 5, 120, 5, 30, " min"), ("Share that falls flat", 5, 90, 5, 40, "%")], 52 / 60, "hourglass", 400, " hours", "Spent on flat posts each year", "Everybody has flat posts, and some are worth making anyway. The report helps you stop repeating the same one."),
+        calc=("More time for posts people love", [("Posts each week", 1, 21, 1, 6, ""), ("Minutes to make one", 5, 120, 5, 30, " min"), ("Share that falls flat", 5, 90, 5, 40, "%")], 52 / 60, "hourglass", 400, " hours", "Time you could put to better use", "Everybody has flat posts, and some are worth making anyway. The report helps you stop repeating the same one."),
         more=["plan-a-week-of-posts", "turn-a-video-into-posts", "weekly-ad-report"],
         faq_title="Questions about the social report",
         faqs=[
@@ -400,7 +400,7 @@ JOBS = [
         name="Promote a seasonal offer", who="email", freq="ask",
         line="Plans one sale from the first email to the last call, and writes the emails and the post to go with it.",
         h1=("One good offer,", "told from start to finish."),
-        lead="Plenty of sales get a single email the morning they begin, and most customers miss it. Telos maps out the whole run, so people hear about it, think it over and get a fair reminder.",
+        lead="A great sale deserves more than one email. Telos maps out the whole run, so people hear about it, think it over and get a friendly reminder.",
         when="Wednesday, 2:20 PM", asked="We do bike tune-ups for $59 in November. Help me fill the workshop.",
         answer="I'd run it for three weeks, with three emails and two posts. Here are the main pieces.",
         rows=[
@@ -581,7 +581,7 @@ JOBS = [
         name="Shift budget to winning ads", who="social", freq="weekly",
         line="Compares your ad campaigns and suggests moving money from the weak ones to the ones bringing work in.",
         h1=("Same ad budget,", "better spent."),
-        lead="Most accounts have one campaign that runs out of money by lunch and another that never earns its keep. Telos spots the gap, suggests a new split, and makes the change once you agree.",
+        lead="Give more money to the campaigns that earn it. Telos compares them, suggests a new split, and makes the change once you agree.",
         when="Wednesday, 9:20 AM", asked="Is our ad money going to the right place?",
         answer="You spend $90 a day on three campaigns. I'd move $15 of that and leave the total alone.",
         rows=[
@@ -602,7 +602,7 @@ JOBS = [
         apps_note="An ad account with at least two campaigns, and calls or sales tracked in it. With one campaign there's nowhere to move money to.",
         runs="Every week or two gives the ads time to settle, since the platforms need a few days to adjust after a change.",
         ok="Every budget change, up or down. Telos shows the old number next to the new one.",
-        calc=("Money in your weaker campaigns", [("Ad budget each day", 5, 1000, 5, 90, "$"), ("Share going to the weaker ones", 5, 80, 5, 35, "%")], 30, "coins", 8000, "$", "Going to weaker ads each month", "You won't want to move all of it. Small steps let you see if the better campaign can really use more."),
+        calc=("Money you could move to your best ads", [("Ad budget each day", 5, 1000, 5, 90, "$"), ("Share going to the weaker ones", 5, 80, 5, 35, "%")], 30, "coins", 8000, "$", "To move to better ads each month", "You won't want to move all of it. Small steps let you see if the better campaign can really use more."),
         more=["pause-ads-that-waste-money", "plan-a-small-ad-test", "check-ad-spend-every-morning"],
         faq_title="Questions about moving ad budget",
         faqs=[
@@ -617,7 +617,7 @@ JOBS = [
         name="Email people about an event", who="email", freq="ask",
         line="Writes the invitation, the reminder and the thank-you for your event, ready to go to your list.",
         h1=("Three emails", "that get people through the door."),
-        lead="You've booked the room and bought the snacks, so it'd be a shame if everyone forgot. Telos writes the emails for before and after, with the time and place where people can find them.",
+        lead="You've booked the room and bought the snacks. Now fill the seats. Telos writes the emails for before and after, with the time and place where people can find them.",
         when="Monday, 1:30 PM", asked="We're hosting an author night at the bookshop. Write the emails.",
         answer="All three are drafted. The reminder is the shortest, because people will read it on their phones.",
         rows=[
@@ -709,7 +709,7 @@ JOBS = [
         apps_note="A list with an email address and at least one other useful fact, like the last order or the service they had.",
         runs="Twice a year keeps the groups fresh, or do it before a big sale.",
         ok="The groups first, then the change to your sheet. No customer hears a thing from this job.",
-        calc=("Emails that miss the mark", [("Customers on your list", 50, 10000, 50, 400, ""), ("Who get news that isn't for them", 5, 90, 5, 45, "%"), ("Emails you send each year", 1, 104, 1, 12, "")], 1, "coins", 10000, " emails", "Sent to the wrong people each year", "Every one of those makes the next email a bit easier to ignore."),
+        calc=("Emails that could fit better", [("Customers on your list", 50, 10000, 50, 400, ""), ("Who get news that isn't for them", 5, 90, 5, 45, "%"), ("Emails you send each year", 1, 104, 1, 12, "")], 1, "coins", 10000, " emails", "To send to the right people each year", "Every one of those makes the next email a bit easier to ignore."),
         more=["promote-a-seasonal-offer", "wake-up-stalled-deals", "improve-email-subject-lines"],
         faq_title="Questions about splitting a list",
         faqs=[
@@ -721,11 +721,11 @@ JOBS = [
         final="Show Telos your customer sheet and see which groups it finds.",
     ),
     dict(
-        name="Tell the team about ad problems", who="planning", freq="daily",
+        name="Keep the team posted on ads", slug="tell-the-team-about-ad-problems", who="planning", freq="daily",
         title="Tell the Team About Ad Problems | Morning Telos",
         line="Checks what a lead cost yesterday and prepares a Slack post for your team if the price jumped.",
         h1=("When ads get expensive,", "the right people hear about it."),
-        lead="The person who sees the ad numbers is often a different person from the one who can fix the problem. Telos watches the cost of a lead, and posts to Slack when it climbs.",
+        lead="Keep everyone who looks after your ads in the loop. Telos watches the cost of a lead, and posts to Slack when it climbs, so your team can act early.",
         when="Tuesday, 8:20 AM", asked="Did anything go wrong with the driving school's ads yesterday?",
         answer="Yes. A lead cost $41 yesterday, and your normal is $18. Here's a post for #marketing, plus two things for you.",
         rows=[
@@ -755,13 +755,13 @@ JOBS = [
             ("Our numbers go up and down a lot. Will it still work?", "With two or three leads a day, one slow afternoon can look like a crisis. Ask Telos to compare the last three days with the month instead."),
             ("Can it go to email instead of Slack?", "Yes. Ask Telos to email your team, and it'll draft the message in Gmail or Outlook for your approval."),
         ],
-        final="Pick a cost that would worry you and have Telos check it.",
+        final="Pick the cost you're happy with and have Telos check it.",
     ),
     dict(
         name="Turn a video into posts", who="social", freq="ask",
         line="Reads the transcript of your video and writes captions, quotes and clip ideas from it.",
         h1=("Twelve minutes of video.", "A month of things to post."),
-        lead="You recorded a talk, posted it once and moved on. Telos reads what you said, finds the parts that stand up alone, and tells you where each clip starts and stops.",
+        lead="One good talk can fill a week of posts. Telos reads what you said, finds the best parts, and tells you where each clip starts and ends.",
         when="Friday, 2:50 PM", asked="Here's the transcript of my talk on small kitchens.",
         answer="You had eight good moments in 12 minutes. These three are the ones I'd use first.",
         rows=[
@@ -797,7 +797,7 @@ JOBS = [
         name="Write a case study", who="support", freq="ask",
         line="Turns your notes and numbers about one happy customer into a short story you can share.",
         h1=("Show how it went", "for someone like them."),
-        lead="A buyer wants to know what happened to the last person who hired you. Telos reads your project notes, puts the story in order, and tells you which facts are still missing.",
+        lead="Buyers love to hear how it went for someone like them. Telos reads your project notes, puts the story in order, and tells you which facts to add.",
         when="Monday, 2:00 PM", asked="Write up the solar job we did for Lantern Brewing.",
         answer="Your notes cover most of it. I've drafted the story, and I need two things from you before it's ready.",
         rows=[
@@ -831,9 +831,9 @@ JOBS = [
     ),
     dict(
         name="Check your brand voice", who="social", freq="ask",
-        line="Reads what you wrote, points out the lines that don't sound like you, and offers a version that does.",
+        line="Reads what you wrote, marks the lines that could sound more like you, and offers a version that does.",
         h1=("Does this sound like you,", "or like everybody?"),
-        lead="Words written late at night, or by three different people, start to sound like a bank. Telos compares your draft with how you really talk and marks the lines that drift.",
+        lead="Sound like yourself every time, even when three people write for you. Telos compares your draft with how you really talk and suggests lines that fit.",
         when="Tuesday, 4:25 PM", asked="Check the About page for our moving company. We're plain and a bit funny.",
         answer="Most of it is good. Two lines sound like someone else wrote them, and there's one I'd fight to keep.",
         rows=[
@@ -904,7 +904,7 @@ JOBS = [
         name="Plan a giveaway", who="social", freq="ask",
         line="Writes clear rules, the posts and the messages for a small contest, from the first day to the winner.",
         h1=("A giveaway people enjoy,", "with rules that hold up."),
-        lead="Giveaways go wrong in small ways, like a missing end date or two people who both think they've won. Telos sorts out the rules first, then writes the fun part.",
+        lead="A great giveaway starts with clear rules. Telos sorts those out first, like the end date and how you pick a winner, then writes the fun part.",
         when="Thursday, 5:15 PM", asked="We want to give away a game night at our board game cafe.",
         answer="Good prize, since only people nearby will want it. Here are the rules, the first post and the message to the winner.",
         rows=[
@@ -939,7 +939,7 @@ JOBS = [
     dict(
         name="Share hiring news", who="social", freq="ask",
         line="Writes job posts for your social channels that tell people the pay, the hours and what the work is like.",
-        h1=("A job post", "you'd stop to read."),
+        h1=("A job post", "people love to share."),
         lead="Good people already have jobs, so they'll only look up for something specific. Telos asks what a normal day is like and writes that, along with the pay and the hours.",
         when="Monday, 12:05 PM", asked="We need a mechanic. Can you write the posts?",
         answer="Yes. No Sundays and a paid tool allowance are your best points, so both go near the top.",
@@ -961,7 +961,7 @@ JOBS = [
         apps_note="The accounts you want to post from. Job boards are separate, but you're free to paste the same words there.",
         runs="Post again after two weeks with a new angle if the job is still open, since a lot of people will have missed the first one.",
         ok="Each post. Check the pay, the hours and the requirements closely, because people will hold you to them.",
-        calc=("What an empty job costs you", [("Weeks it might stay open", 1, 30, 1, 6, ""), ("Hours of work not getting done each week", 5, 60, 5, 40, ""), ("What an hour of that work earns", 10, 300, 5, 90, "$")], 1, "coins", 40000, "$", "Work you'd miss out on", "Your team may cover part of it by staying late. That has a cost as well, even if it never shows up on a bill."),
+        calc=("What filling the job is worth", [("Weeks it might stay open", 1, 30, 1, 6, ""), ("Hours of work not getting done each week", 5, 60, 5, 40, ""), ("What an hour of that work earns", 10, 300, 5, 90, "$")], 1, "coins", 40000, "$", "Work your new hire could bring in", "Your team may cover part of it by staying late. That has a cost as well, even if it never shows up on a bill."),
         more=["onboard-a-new-hire", "plan-a-week-of-posts", "check-your-brand-voice"],
         faq_title="Questions about hiring posts",
         faqs=[
@@ -1047,7 +1047,7 @@ JOBS = [
         name="Track brand mentions", who="seo", freq="weekly", sees=["ChatGPT", "Perplexity", "Gemini", "Claude", "Google"],
         line="Shows which websites AI answers quote when your business comes up, and what they say about you.",
         h1=("Find out who's talking", "about your business."),
-        lead="When an AI tool describes you, it's repeating what it read somewhere. Telos shows you which websites those are and what they say, so you can thank the good ones and correct the wrong ones.",
+        lead="AI tools learn about you from other websites. Telos shows you which ones those are and what they say, so you can thank the good ones and update the rest.",
         when="Monday, 11:30 AM", asked="Who's been mentioning our escape room?",
         answer="AI answers used 14 websites when your name came up this month. Three of them are worth your time.",
         rows=[
@@ -1068,7 +1068,7 @@ JOBS = [
         apps_note="Your website address and a list of questions to track. If you've used the other AI reports, that's already done.",
         runs="A weekly look is plenty, and some weeks will have nothing new in them.",
         ok="Nothing, since it's reading. The notes to other websites are drafts for you to send from your own inbox.",
-        calc=("What a wrong detail could cost", [("People who look you up each month", 10, 5000, 10, 400, ""), ("Who see the wrong detail", 1, 50, 1, 5, "%"), ("Who give up because of it", 5, 100, 5, 30, "%"), ("What a visit is worth", 10, 1000, 5, 120, "$")], 12, "coins", 20000, "$", "Lost visits in a year", "It's hard to know how many people see old hours. Fixing them is free, so you don't need an exact number."),
+        calc=("What the right details are worth", [("People who look you up each month", 10, 5000, 10, 400, ""), ("Who see the wrong detail", 1, 50, 1, 5, "%"), ("Who give up because of it", 5, 100, 5, 30, "%"), ("What a visit is worth", 10, 1000, 5, 120, "$")], 12, "coins", 20000, "$", "Visits to win in a year", "It's hard to know how many people see old hours. Fixing them is free, so you don't need an exact number."),
         more=["see-if-ai-tools-mention-you", "watch-your-competitors", "turn-a-review-into-a-post"],
         faq_title="Questions about brand mentions",
         faqs=[
@@ -1118,8 +1118,8 @@ JOBS = [
     dict(
         name="Check ads before they go live", who="social", freq="ask",
         line="Reads a new ad's words and settings while it's still paused, and lists the mistakes to fix first.",
-        h1=("Catch the wrong price", "before a thousand people see it."),
-        lead="You've looked at that ad so many times that you can't see it any more. Telos reads it fresh, checks it against what you meant to do, and tells you what to fix.",
+        h1=("Send every ad out", "with confidence."),
+        lead="Fresh eyes make every ad better. Telos reads yours, checks the price, the link and the offer against what you meant to do, and suggests what to change.",
         when="Friday, 3:30 PM", asked="Our summer camp ad is paused in Google. Anything wrong with it?",
         answer="Two things would cost you money, and one is a small typo. I'd fix all three before you turn it on.",
         rows=[
@@ -1154,7 +1154,7 @@ JOBS = [
         name="Plan a small ad test", who="social", freq="ask",
         line="Plans a fair test between two ad ideas, with a budget, an end date and a clear way to pick the winner.",
         h1=("Two ideas, one budget,", "and a fair way to choose."),
-        lead="Testing six things at once tells you nothing, and it's easy to do. Telos helps you change one thing, decide what counts as winning before you begin, and stop on the day you said you would.",
+        lead="A small, clear test teaches you a lot. Telos helps you change one thing, decide what counts as winning before you begin, and finish on the day you said you would.",
         when="Tuesday, 1:40 PM", asked="Should our kayak tour ads show sunsets or families?",
         answer="That's a good question for a test. I'd spend $300 over 10 days, with the same words and price in both.",
         rows=[
@@ -1192,14 +1192,14 @@ DEPT = {
     "name": "Marketing",
     "short": "Posts, ads, emails and getting found, all from one chat.",
     "title": "AI for Marketing: 33 Jobs to Hand Over | Morning Telos",
-    "desc": "33 marketing jobs Telos can do for a small business, from weekly posts to ad checks. You approve what goes out. Try one free for 14 days.",
+    "desc": "33 marketing jobs Telos can do for your company, from weekly posts to ad checks. You approve what goes out. Try one free for 14 days.",
     "h1": ("Marketing that happens", "even in a busy week."),
-    "lead": "Marketing is the first thing to slip when customers call. Telos keeps your posts and ads moving, writes your emails, and helps people find you on Google and in AI answers.",
+    "lead": "Your marketing can keep going while you look after customers. Telos keeps your posts and ads moving, writes your emails, and helps people find you on Google and in AI answers.",
     "figure": "lighthouse",
     "start": [
-        ("clock", "If you pay for ads", "Check the spend first. It's the one place where a quiet mistake costs you money every day."),
-        ("calendar", "If your feed went silent", "Plan one week of posts. Keep it to three, so you can stick with it next week too."),
-        ("lighthouse", "If nobody finds you", "See if AI tools mention you, then pick two topics to write about. It's slower, and it keeps paying you back."),
+        ("clock", "If you pay for ads", "Check the spend first. It's the quickest way to get more from the money you spend."),
+        ("calendar", "To keep your feed fresh", "Plan one week of posts. Keep it to three, so you can stick with it next week too."),
+        ("lighthouse", "To get found", "See if AI tools mention you, then pick two topics to write about. It's slower, and it keeps paying you back."),
     ],
     "faqs": [
         ("Can it post to my accounts without asking?", "Posts are saved as drafts and wait for you. Nothing goes live until you approve it."),

@@ -57,7 +57,7 @@ def pace(days, live=frozenset()):
     return out
 
 CATEGORIES = {
-    "how-to-automate": ("How to automate", "Step-by-step guides to automating the jobs that eat your week."),
+    "how-to-automate": ("How to automate", "Step-by-step guides to automating the jobs you do every week."),
     "costs": ("Costs & pricing", "What AI automation, agents and receptionists really cost."),
     "receptionist-voice": ("AI receptionists & voice", "Phone agents, AI receptionists and voice AI for business."),
     "build-vs-buy": ("Build vs buy", "When off-the-shelf software is enough, and when custom wins."),
@@ -347,7 +347,7 @@ def build_post(p, posts):
       {side_cta(p)}
     </aside>
   </div>
-  <section class="post-cta wrap"><div><h2>Stop doing it all yourself. <span class="clay">Just ask Telos.</span></h2><p>Telos is one AI assistant for your email, leads, meetings and posts. Nothing goes out until you say yes.</p></div><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Start free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="/ai-employees/">See what it does</a></span></section>
+  <section class="post-cta wrap"><div><h2>One AI assistant <span class="clay">for your whole company.</span></h2><p>Telos connects to your apps and gets work done for every team. You approve what goes out.</p></div><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Start free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="/ai-employees/">See what it does</a></span></section>
   {f'<section class="istrip wrap"><h2 class="big">How Telos <span class="clay">helps with this.</span></h2><div class="igrid">{related_team}</div></section>' if related_team else ''}
   {f'<section class="more wrap"><h2 class="big">More from <span class="clay">the blog.</span></h2><div class="pgrid">{related_posts}</div></section>' if related_posts else ''}
 </main>
@@ -385,7 +385,7 @@ def build_index(posts, cat=None):
     <div class="chips">{chips}</div>
   </header>
   <section class="wrap">{featured}<div class="pgrid">{grid}</div></section>
-  <section class="post-cta wrap"><div><h2>Get new guides <span class="clay">in your inbox.</span></h2><p>One practical email when we publish. No spam.</p></div><a class="btn btn-dark btn-lg" href="mailto:meet@morningtelos.com?subject=Subscribe%20to%20the%20blog">Subscribe <span class="arr">→</span></a></section>
+  <section class="post-cta wrap"><div><h2>Get new guides <span class="clay">in your inbox.</span></h2><p>One practical email when we publish.</p></div><a class="btn btn-dark btn-lg" href="mailto:meet@morningtelos.com?subject=Subscribe%20to%20the%20blog">Subscribe <span class="arr">→</span></a></section>
 </main>
 ''' + FOOTER
     out = SITE / ("blog/category/" + cat if cat else "blog") / "index.html"
