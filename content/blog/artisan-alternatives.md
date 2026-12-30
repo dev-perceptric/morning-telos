@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its 8 AI employees and their jobs (Example data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Owners who need help following up on leads"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need to follow up on the leads they already get. Midas replies to new leads and follows up on open quotes, and Alexander plans the week. The same team also covers support, booking, email campaigns, and social posts for one flat price. It doesn't send cold outreach to bought lists, so it isn't a replacement for high-volume prospecting.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=artisan-alternatives) for the whole workspace
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=artisan-alternatives) for the whole workspace
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want leads, quotes, customers, and bookings handled by an AI team in their own apps."
 
   - name: "11x"

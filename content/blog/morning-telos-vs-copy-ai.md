@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Copy.ai?"
     a: "It depends on how much of the work you want done for you. Copy.ai is better for a small team that likes to work in a chat window and wants many drafts at a low price. Morning Telos is better for an owner who wants the lead answered, the newsletter sent, and the post scheduled. Copy.ai also handles blog drafts, which Morning Telos doesn't."
   - q: "Which is cheaper, Morning Telos or Copy.ai?"
-    a: "Copy.ai is cheaper. Its Chat plan is $29/month billed monthly, or $24/month billed as $288 for the year, and five people can share it. Morning Telos is $49/month on Starter and $149/month on Pro. Morning Telos costs more because it connects to your inbox, calendar, and social accounts and carries out the work."
+    a: "Copy.ai is cheaper. Its Chat plan is $29/month billed monthly, or $24/month billed as $288 for the year, and five people can share it. Morning Telos is $59/month with 4,000 AI credits. Morning Telos costs more because it connects to your inbox, calendar, and social accounts and carries out the work."
   - q: "Can I switch from Copy.ai to Morning Telos?"
     a: "Yes, you can switch, and you should bring your prompts with you. Look through your chat history for requests you've made three times or more, then give each one to the right AI employee as a recurring job. Copy your brand voice notes and product facts across as well. Do this before your plan ends, so you still have access to everything."
   - q: "Does Morning Telos or Copy.ai have a free plan?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Copy.ai is the better buy if a few of you want a shared AI chat for writing and brainstorming, since five seats cost $29/month in total. Morning Telos is the better buy if you also want the writing sent, with leads answered, campaigns mailed, and posts scheduled. It costs from $49/month, and it doesn't write blog posts or web pages.
+> **Short answer:** Copy.ai is the better buy if a few of you want a shared AI chat for writing and brainstorming, since five seats cost $29/month in total. Morning Telos is the better buy if you also want the writing sent, with leads answered, campaigns mailed, and posts scheduled. It costs from $59/month, and it doesn't write blog posts or web pages.
 
 Morning Telos and Copy.ai both write business messages with AI, but they differ in what happens after the draft. With Copy.ai's Chat plan, you copy the text into your inbox or social account and send it yourself. Morning Telos sends or schedules it from your own accounts.
 
@@ -43,7 +43,7 @@ This guide compares the two for small business owners and small teams. It covers
 | | Morning Telos | Copy.ai |
 |---|---|---|
 | Best for | An owner with little time to write and send | A small team that likes to write in chat |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-copy-ai) | [$29/month for 5 seats](https://www.copy.ai/prices), or $24/month billed yearly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-copy-ai) | [$29/month for 5 seats](https://www.copy.ai/prices), or $24/month billed yearly |
 | Ways to try it | 14-day free trial, no card | Full refund if you cancel within 5 days |
 | Usage | Monthly AI credits, with top-ups if you want them | Unlimited words in Chat |
 | Choice of AI models | Claude models, from a short menu | OpenAI, Anthropic, and Gemini models |
@@ -84,7 +84,7 @@ A request you make every week is a recurring job, so it saves time to set it up 
 
 In Copy.ai, that feature is called Workflows. You connect steps together, so one run could read a sales call, extract the next actions, and write the recap. Workflows are powerful, and large sales teams get a lot from them. They come with Enterprise, so a small team on Chat has to enter the request each time.
 
-In Morning Telos, recurring work becomes a routine for one AI employee on either plan. Leo plans the week's posts each Monday. Cyrus writes a win-back email to people who haven't bought in a while. You describe the job in chat the way you'd explain it to a new assistant, and the draft arrives on schedule.
+In Morning Telos, recurring work becomes a routine for one AI employee. Leo plans the week's posts each Monday. Cyrus writes a win-back email to people who haven't bought in a while. You describe the job in chat the way you'd explain it to a new assistant, and the draft arrives on schedule.
 
 If you're not sure which AI employee should do a job, ask [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/). Paste in your five most common prompts and ask him who should handle each one.
 
@@ -132,12 +132,12 @@ A local service business or a small shop usually doesn't need that many sales fe
 |---|---|---|
 | Copy.ai Chat | [$29/month](https://www.copy.ai/prices), or $288 for the year | 5 seats, unlimited words and projects in Chat |
 | Copy.ai Enterprise | Custom, through sales | Workflows, API, 20+ integrations, and guided setup |
-| Morning Telos Starter | $49/month | 8 AI employees and 2,400 AI credits a month |
-| Morning Telos Pro | $149/month | 8 AI employees and 10,000 AI credits a month |
+| Morning Telos, 4,000 credits | $59/month | 8 AI employees and 4,000 AI credits a month |
+| Morning Telos, 10,000 credits | $149/month | 8 AI employees and 10,000 AI credits a month |
 
 Copy.ai costs less, by $20 a month at the entry level. Morning Telos is worth the extra cost if the time it saves, or one more answered quote, is worth more than that to you. If you have time to send everything yourself, Copy.ai is the better value.
 
-Starter's credits are a monthly allowance, and heavy use can go through them. Optional top-ups start at $10, and Alexander can tell you which work has used the most.
+The credits are a monthly allowance, and heavy use can go through them. Optional top-ups start at $20, and Alexander can tell you which work has used the most.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-copy-ai)**
 

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with this week's finished work and one plan to review (example data)"
     known_for: "SEO planning and rank tracking by AI"
     best_for_short: "Owners with little time for SEO"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need steady SEO work without a marketing department. Theseus, the AI SEO specialist, researches what local buyers search for, lists the pages worth creating, and reports progress in plain English. Irene and Cleo help with the inquiries and bookings that follow. It doesn't write the pages, so you or a writer still do that part.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Owners who run the business all day and want someone else to manage keyword research and rank tracking."
 
   - name: "Arrowsterr"

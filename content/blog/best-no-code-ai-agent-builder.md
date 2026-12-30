@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Owners who don't want to build agents"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of 8 ready-made AI employees for small businesses that want working agents without building them. You adjust how they work with Knowledge, Skills, and Routines instead of code. The team covers leads, support, email, social posts, SEO, and app automations, and all of it comes at one flat monthly price. It isn't a tool for building custom AI agents, so choose a builder below if you need one.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-no-code-ai-agent-builder)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-no-code-ai-agent-builder)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want ready-made AI agents they can adjust without code."
 
   - name: "Lindy"

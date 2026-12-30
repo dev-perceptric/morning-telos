@@ -7,7 +7,7 @@ import type { Usage } from "../src/lib/teamEmails.ts";
 
 const OWNER = { userId: "11111111-1111-4111-8111-111111111111", email: "ana@example.com" };
 const trial: StoredWorkspace = { id: "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa", name: "Ana's Bakery", plan: "trial", status: "trialing", trial_ends_at: "2026-11-30T21:30:00.000Z", timezone: "America/Chicago", created_at: "2026-11-16T21:30:00.000Z" };
-const paid: StoredWorkspace = { id: "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb", name: "Bo's Plumbing", plan: "starter", status: "active", trial_ends_at: "2026-10-01T00:00:00Z", period_start: "2026-11-10T00:00:00.000Z", timezone: "America/Chicago", created_at: "2026-09-01T00:00:00Z" };
+const paid: StoredWorkspace = { id: "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb", name: "Bo's Plumbing", plan: "base", status: "active", trial_ends_at: "2026-10-01T00:00:00Z", period_start: "2026-11-10T00:00:00.000Z", timezone: "America/Chicago", created_at: "2026-09-01T00:00:00Z" };
 
 type Sent = { url: string; headers: Record<string, string>; body: Record<string, unknown> };
 
@@ -134,12 +134,12 @@ test("the digest is skipped for people who turned it off, and when no unsubscrib
 });
 
 test("turning off the digest never stops trial and billing emails", async () => {
-  const s = setup({ list: [paid], digestOn: false, spent: 10 });
+  const s = setup({ list: [paid], digestOn: false, spent: 16.6 });
   s.at("2026-11-20T15:00:00Z");
   const run = await sendLifecycleEmails(s.deps);
   assert.equal(run.sent, 1);
   assert.equal(s.sent[0].body.subject, "Telos used 83% of its AI credits");
-  assert.match(String(s.sent[0].body.text), /Upgrade your plan for more/);
+  assert.match(String(s.sent[0].body.text), /Pick a bigger size/);
 });
 
 test("one workspace that fails never stops the rest", async () => {
@@ -211,7 +211,7 @@ test("the ended email waits until the trial is closed, so it can say when things
 test("someone who picked a plan gets no trial emails, even after canceling it", async () => {
   for (const status of ["trialing", "canceled"]) {
     for (const at of ["2026-11-28T15:00:00Z", "2026-11-30T15:00:00Z", "2026-12-01T15:00:00Z", "2026-12-07T15:00:00Z"]) {
-      const s = setup({ list: [{ ...trial, plan: "starter", status }] });
+      const s = setup({ list: [{ ...trial, plan: "base", status }] });
       s.at(at);
       await sendLifecycleEmails(s.deps);
       assert.deepEqual([...s.claims].filter((c) => /trial_|winback_/.test(c)), [], `${status} at ${at}`);

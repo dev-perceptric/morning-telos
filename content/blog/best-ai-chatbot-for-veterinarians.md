@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus's page in Morning Telos with sent campaigns and a newsletter waiting for review (example data)"
     known_for: "AI employees for client emails and marketing"
     best_for_short: "Emails, posts, and client newsletters"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for vet clinics that need help with client emails and marketing. You give it tasks by chat. Irene drafts replies to emailed questions about vaccine clinics or boarding rules, and Cyrus writes seasonal emails, such as flea season reminders. Leo plans social posts. You review and approve each draft, and questions about a sick pet stay with your medical team. It charges one flat price per workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-veterinarians)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-veterinarians)
+      - 10,000 credits: $149/month
     best_for: "Clinics that want help with email, newsletters, and social posts alongside their existing practice software."
 
   - name: "MagpieReply"

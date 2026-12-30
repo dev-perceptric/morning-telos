@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus's page in Morning Telos, with a December newsletter to review and this week's sends listed (example data)"
     known_for: "AI-written emails from your own inbox"
     best_for_short: "Owners without time to write newsletters"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need newsletters written and sent for them. Cyrus, the AI email marketer, writes monthly newsletters and win-back emails for customers who haven't bought in a year. Emails are sent from your own Gmail or Outlook. Irene, the AI customer support employee, drafts answers to the replies. It sends in small batches and has no website signup forms, so it works best for modest lists.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mailerlite-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mailerlite-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that prefer simple tools and want their newsletters written for them."
 
   - name: "Mailchimp"
@@ -431,7 +431,7 @@ Starting prices usually assume 500 contacts, so check what you'd pay as your lis
 - **Free:** EmailOctopus, Sender, and beehiiv all fit 2,500 people on their free plans. Each one shows its own branding at that price.
 - **Around $20:** EmailOctopus Pro costs $20/month and removes the branding.
 - **Around $30:** Sender Standard is $27/month. MailerLite Comfort and Benchmark Email Pro are both $33/month.
-- **Around $50:** Flodesk is $46/month at any list size. MailerLite Power is $49/month. Morning Telos Starter is also $49/month, with monthly AI credits included, and it covers sales follow-ups and support replies as well as email.
+- **Around $50:** Flodesk is $46/month at any list size. MailerLite Power is $49/month. Morning Telos is $59/month, with monthly AI credits included, and it covers sales follow-ups and support replies as well as email.
 
 If you only need to send emails, you can do it for free or at a low cost. At close to $50 a month, compare how much time each tool saves you too. With a standard email tool, you still write every message. A tool that provides a finished draft may save you an afternoon every month.
 

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with three booking links and a list of upcoming visits (example data)"
     known_for: "Bookings, invites, and reminders handled by AI"
     best_for_short: "Businesses that book by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses whose clients email questions before they book. Cleo reads each reply, checks your calendar, offers a time, and books the meeting. She can use booking links as well. Midas answers new inquiries and follows up on proposals. One flat price covers the whole team, so it costs more than a basic booking page. It suits owners who want the conversation and the booking handled together.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=youcanbookme-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=youcanbookme-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners whose clients email questions first and who want replies and bookings handled together."
 
   - name: "Calendly"

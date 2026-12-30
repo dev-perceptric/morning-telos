@@ -143,7 +143,7 @@ test("trial emails say when the trial ends in the workspace's time zone and link
   const d12 = trialDay12Email(owner, ends);
   assert.equal(d12.subject, "Your free trial ends in 2 days");
   assert.match(d12.text, /ends on Monday, November 30 at 3:30 PM\./);
-  assert.match(d12.text, /Starter: \$49 a month/);
+  assert.match(d12.text, /4,000 credits a month: \$59\n- 10,000 credits a month: \$149\n- 20,000 credits a month: \$295/);
   assert.match(d12.text, /Pick a plan: https:\/\/chat\.example\.test\/billing/);
   assert.equal(trialLastDayEmail(owner, ends, new Date("2026-11-30T15:00:00Z")).subject, "Your free trial ends today");
   // A trial ending at 7 AM gets its last-day email the morning before.
@@ -166,11 +166,11 @@ test("the AI credits email rounds the percent and says what happens next", () =>
   assert.equal(life[5][1].subject, "Telos used 82% of its AI credits");
   assert.match(life[5][1].text, /free trial/);
   assert.doesNotMatch(life[5][1].text, /buy more credits/i);
-  assert.match(life[6][1].text, /Upgrade your plan for more/);
+  assert.match(life[6][1].text, /Pick a bigger size on the Billing page/);
   // Paid plans can buy top-ups, which never expire.
   assert.match(life[6][1].text, /buy more credits at any time\. Those never expire/);
   assert.match(life[6][1].html, /Buy more credits/);
-  assert.doesNotMatch(aiAllowanceEmail(owner, { percent: 85, trial: false, top: true }).text, /Upgrade/);
+  assert.doesNotMatch(aiAllowanceEmail(owner, { percent: 85, trial: false, top: true }).text, /bigger size/);
 });
 
 test("only the digest has an unsubscribe link, and it covers Monday to Sunday", () => {

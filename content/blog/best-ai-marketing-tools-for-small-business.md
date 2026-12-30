@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Social posts, email, and SEO planning"
     best_for_short: "Busy owners on a budget"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for small business owners who want regular marketing without hiring help. Leo writes and schedules social posts, Cyrus sends short email campaigns from your own inbox, and Theseus creates an SEO plan. One flat monthly price covers all 8 AI employees. It doesn't write or publish pages on your site, and there's no free plan after the trial.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-marketing-tools-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-marketing-tools-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Owners with little time who want posts, email, and SEO planning for one flat price."
 
   - name: "Canva"
@@ -382,7 +382,7 @@ faqs:
   - q: "What is the best free AI marketing tool for a small business?"
     a: "Canva Free and ChatGPT's free plan cover most early needs. Canva handles posts and flyers, and ChatGPT writes captions and email drafts. You can add Mailchimp's free plan for a list under 250 contacts and HubSpot's free tools for up to 2 users. This basic setup costs $0."
   - q: "How much should a small business spend on AI marketing tools?"
-    a: "Most small businesses can cover the basics for $0 to $49 a month. A set of free tools costs nothing but takes more of your time. A single team tool like Morning Telos Starter costs $49 a month. A paid SEO tool such as Semrush starts at $117.33 a month billed yearly, so add one only when search matters to your business."
+    a: "Most small businesses can cover the basics for $0 to $59 a month. A set of free tools costs nothing but takes more of your time. A single team tool like Morning Telos costs $59 a month. A paid SEO tool such as Semrush starts at $117.33 a month billed yearly, so add one only when search matters to your business."
   - q: "Do I need technical skills to use AI marketing tools?"
     a: "No. Most of these tools work in a browser and start with a prompt or a template. Setup usually means signing in, adding your logo and brand tone, and connecting your email or social accounts. SEO tools like Semrush take the longest to learn because their reports use search terms."
   - q: "What should a small business look for in an AI marketing tool?"
@@ -394,7 +394,7 @@ offer:
   title: "AI Marketing for One Flat Price"
   text: "Leo plans and schedules your posts, and Cyrus writes and sends your email campaigns, both in your voice."
   points:
-    - "Starter from $49/month"
+    - "From $59/month"
     - "Learns your business in minutes"
     - "All 8 AI employees included"
     - "14-day free trial, no card"
@@ -462,7 +462,7 @@ For a longer list sorted by task, including video and SEO specialists, see the [
 These four example setups use the prices on this page. Choose the one that fits your budget and your available time.
 
 - **The $0 setup:** Canva Free for graphics, ChatGPT Free for captions and email drafts, Mailchimp Free for a list under 250 contacts, and HubSpot's free tools for up to 2 users. It costs nothing, but you do all the posting and sending yourself.
-- **The $49 setup:** Morning Telos Starter at $49 a month, plus Canva Free if you like to design your own graphics. Leo schedules posts and Cyrus sends email, so this setup saves the most hours per dollar.
+- **The $59 setup:** Morning Telos at $59 a month, plus Canva Free if you like to design your own graphics. Leo schedules posts and Cyrus sends email, so this setup saves the most hours per dollar.
 - **The writing setup:** ChatGPT Plus at $20 a month, Grammarly Pro at $12 per member a month billed annually, and Mailchimp Essentials from $13 a month. That is about $45 a month, and you still post and send by hand.
 - **The search setup:** Semrush SEO at $117.33 a month billed yearly, plus a writing tool. This makes sense only if Google already brings you most of your customers. For a smaller search budget, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-marketing-tools-for-small-business), from the team behind Morning Telos, starts at $29 a month and writes the articles too, so you may not need a separate writing tool.
 

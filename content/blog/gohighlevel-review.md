@@ -143,7 +143,7 @@ It's a weaker fit for owners who want to hand off the work itself, or who don't 
 
 Businesses usually look for GoHighLevel alternatives for one of three reasons. Some don't want to build the system themselves. Others want the replies and quote follow-ups written for them, or want invoices, payments, and listings to be central features. These four tools are common choices.
 
-1. **[Morning Telos](/)**: A team of AI employees that does the follow-up for you. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up on quotes from your Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month with a 14-day free trial and no card. It doesn't text or take calls.
+1. **[Morning Telos](/)**: A team of AI employees that does the follow-up for you. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up on quotes from your Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. The plan is $59/month with a 14-day free trial and no card. It doesn't text or take calls.
 2. **[Thryv](https://www.thryv.com/)**: Software for local service businesses, with booking, estimates, invoices, ThryvPay, and listings, plus done-for-you marketing from Thryv staff. Its marketing plans start at [$99/month](https://www.thryv.com/pricing/), so ask sales whether booking and invoicing cost extra.
 3. **[Keap](https://keap.com/)**: A CRM with marketing automation for following up with leads by email and text. It starts at [$299/month billed monthly](https://keap.com/pricing) for 2 users and 1,500 contacts.
 4. **[HubSpot](https://www.hubspot.com/)**: A CRM platform with free tools for up to 2 users and paid hubs for marketing, sales, and service as you grow.
@@ -162,4 +162,4 @@ GoHighLevel is a strong choice for agencies and for owners who want one login fo
 
 Expect to build most of the system yourself, and expect your monthly bill to grow with texts, calls, email, and AI. Use the 14-day trial to set up one real workflow before you commit.
 
-If you want the follow-up written and sent for you instead, consider Morning Telos. Its AI employees reply to leads, follow up on quotes, and plan social posts in the email, calendar, and CRM you already use. Starter is $49/month after a 14-day free trial.
+If you want the follow-up written and sent for you instead, consider Morning Telos. Its AI employees reply to leads, follow up on quotes, and plan social posts in the email, calendar, and CRM you already use. The plan is $59/month after a 14-day free trial.

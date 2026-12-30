@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a customer reply ready for the owner to check (example data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Handymen who work alone"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for handymen who need help answering requests and booking visits. Midas replies to repair requests by email and asks for photos, and Cleo finds an open time in Google Calendar or Calendly. Irene answers questions about your services. It works in the email, calendar, and CRM you already use, but it isn't an invoicing or card payment app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-handyman)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-handyman)
+      - 10,000 credits: $149/month
     best_for: "Solo handymen who want help with email requests and bookings while they work."
 
   - name: "Jobber"

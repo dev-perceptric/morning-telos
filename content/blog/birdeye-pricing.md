@@ -16,13 +16,13 @@ faqs:
   - q: "How can I pay less for Birdeye?"
     a: "Ask for one coworker first and add others later. Get a rate for your real number of locations, plus the rate at your next growth step. Then ask sales to remove or cap the 8% renewal fee in your order form, since the written order can change the standard terms. Bring a competing quote with a published price to the call."
   - q: "What is a good option for small businesses that need more than review tools?"
-    a: "Morning Telos is a good option for a business with one or two locations. Its AI employees handle lead replies, quote follow-ups, and review request emails. Starter is $49/month. If you only need review requests by text, Cloutly starts lower, at $39/month."
+    a: "Morning Telos is a good option for a business with one or two locations. Its AI employees handle lead replies, quote follow-ups, and review request emails. The plan is $59/month. If you only need review requests by text, Cloutly starts lower, at $39/month."
 offer:
   kicker: "Morning Telos"
   title: "AI Follow-Up With Public Pricing"
   text: "Midas replies to new leads and follows up quotes, and Irene answers customer emails. Every plan includes all 8 AI employees."
   points:
-    - "Starter $49/month, Pro $149/month"
+    - "$59/month with 4,000 AI credits"
     - "Billed monthly"
     - "Review request emails written for you"
     - "14-day free trial, no card"
@@ -117,7 +117,7 @@ A few review platforms publish their prices, so you can use them for comparison.
 | Tool | 1 location | 10 locations | Free trial |
 |---|---|---|---|
 | Birdeye | [Custom](https://birdeye.com/pricing/) | Custom | Demo |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=birdeye-pricing) | Best for 1 or 2 locations | 14 days, no card |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=birdeye-pricing) | Best for 1 or 2 locations | 14 days, no card |
 | Reputation | [$80/month](https://reputation.com/pricing) | $800/month | Through sales |
 | GatherUp | [$99/month billed annually](https://gatherup.com/pricing/) | $600/month billed annually | 14 days, no card |
 | Grade.us | [$99/month](https://www.grade.us/home/plans/) | $600/month | 14 days, no card |
@@ -160,7 +160,7 @@ Your Google and Facebook reviews stay on those sites, so you won't lose them if 
 
 Birdeye is aimed at brands with many locations. If you have one office and mainly want more reviews and faster lead follow-up, a smaller tool may fit better.
 
-[Morning Telos](/) is an AI team built for businesses of that size. [Midas](/ai-employees/ai-sales-rep/) replies to new leads by email, books the call, and follows up on every quote. [Irene](/ai-employees/ai-customer-support/) answers customer questions, and the team can write review request emails to people you've just served. Starter is $49/month and Pro is $149/month, with public prices. It doesn't manage listings, send texts, or post replies on review sites, so a brand that needs those jobs done should stay with Birdeye.
+[Morning Telos](/) is an AI team built for businesses of that size. [Midas](/ai-employees/ai-sales-rep/) replies to new leads by email, books the call, and follows up on every quote. [Irene](/ai-employees/ai-customer-support/) answers customer questions, and the team can write review request emails to people you've just served. The plan is $59/month with 4,000 AI credits, with public prices. It doesn't manage listings, send texts, or post replies on review sites, so a brand that needs those jobs done should stay with Birdeye.
 
 ![Morning Telos Approvals page with a quote follow-up waiting for the owner's OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 

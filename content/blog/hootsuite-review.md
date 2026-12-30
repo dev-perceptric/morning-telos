@@ -158,7 +158,7 @@ Hootsuite offers a 14-day free trial on any plan up to Advanced. This schedule c
 
 Businesses often look at other tools when they only use Hootsuite's calendar, or when they need more help writing posts. These four are common choices.
 
-1. **[Morning Telos](/)**: An AI team for small businesses that need help with marketing, sales, and support. [Leo](/ai-employees/ai-social-media-manager/) plans a week of posts around your goal, writes the captions, and sends a report each Monday. Starter is $49/month with a 14-day free trial and no card. It doesn't track brand mentions or run ads.
+1. **[Morning Telos](/)**: An AI team for small businesses that need help with marketing, sales, and support. [Leo](/ai-employees/ai-social-media-manager/) plans a week of posts around your goal, writes the captions, and sends a report each Monday. The plan is $59/month with a 14-day free trial and no card. It doesn't track brand mentions or run ads.
 2. **[Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-review)**: A social media scheduler from the team behind Morning Telos, for people who want to manage posts themselves. It posts to 14 networks, keeps comments in one inbox, and costs from $15/month. Every plan includes a link in bio page.
 3. **[Buffer](https://buffer.com/)**: A simple scheduler with a free plan for 3 channels, then [$6/month per channel](https://buffer.com/pricing). It also posts to Google Business Profile.
 4. **[Sprout Social](https://sproutsocial.com/)**: The closest replacement for a full social team, with detailed reports from [$99/month per seat](https://sproutsocial.com/pricing/).

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with drafts waiting for the owner's OK (example data)"
     known_for: "Lead replies and quote follow-up"
     best_for_short: "Owners who answer every lead themselves"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small pest control companies that need every inquiry answered and every plan quote followed up. Midas, the AI sales rep, replies to email inquiries and follows up on quotes. Cleo, the AI scheduling assistant, sets inspection times, and Irene, the AI customer support rep, drafts replies to customer questions. It fits companies where the owner also handles treatments and sales. It doesn't plan routes, log chemicals, or send invoices, so pair it with a pest control app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-pest-control), with monthly AI credits included
-      - Pro: $149/month, with a larger monthly credit allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-pest-control), with monthly AI credits included
+      - 10,000 credits: $149/month
     best_for: "Owner-operators who want inquiries answered and plan quotes followed up."
 
   - name: "PestPac"

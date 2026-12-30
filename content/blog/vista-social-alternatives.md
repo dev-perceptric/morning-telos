@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Routines page in Morning Telos, with weekly jobs like planning posts and following up quotes (example data)"
     known_for: "AI-written posts and lead replies"
     best_for_short: "Owners without time to post or reply"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need posts written and leads answered. Leo, the social media manager, writes and schedules posts on eight networks, including X at no extra cost. Midas, the sales rep, replies to new leads by email, and Cleo handles scheduling. The team works in your existing email, calendar, and CRM for a flat price per workspace. It doesn't collect reviews or answer social DMs.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=vista-social-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=vista-social-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who want AI agents that handle more than social media."
 
   - name: "Capybaroar"

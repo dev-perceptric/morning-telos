@@ -150,7 +150,7 @@ Morning Telos combines parts of both. Like Sintra, it gives you a team with name
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 
-Morning Telos has limits too. It doesn't answer phones or send texts, so Lindy is the better choice for calls. Its AI employees are ready-made, with no custom agent builder. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card. For a detailed comparison, read [Morning Telos vs Lindy](/blog/morning-telos-vs-lindy/), or see the [Lindy pricing guide](/blog/lindy-pricing/) for every Lindy credit pack.
+Morning Telos has limits too. It doesn't answer phones or send texts, so Lindy is the better choice for calls. Its AI employees are ready-made, with no custom agent builder. The plan is $59/month with 4,000 AI credits, after a 14-day free trial and no card. For a detailed comparison, read [Morning Telos vs Lindy](/blog/morning-telos-vs-lindy/), or see the [Lindy pricing guide](/blog/lindy-pricing/) for every Lindy credit pack.
 
 [[OFFER]]
 

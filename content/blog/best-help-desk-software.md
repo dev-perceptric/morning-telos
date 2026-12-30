@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a customer email written and waiting for the owner's OK (example data)"
     known_for: "Answers written from your own policies"
     best_for_short: "Owners who answer support themselves"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for owners and very small teams that need customer support answers written for them. Irene writes replies from your own policies, sorts the inbox, and flags refunds and upset customers. She can also draft inside Zendesk or Help Scout, and Alexander reports on the whole team each week. One price covers all eight AI employees. It isn't a standalone ticketing system, so larger teams may still need a help desk.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-help-desk-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-help-desk-software)
+      - 10,000 credits: $149/month
     best_for: "Owners and very small teams who need answers written, whether or not they already have a help desk."
 
   - name: "Zendesk"

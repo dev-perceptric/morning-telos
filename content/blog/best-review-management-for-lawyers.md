@@ -15,7 +15,7 @@ entries:
     shot_alt: "Approvals page in Morning Telos with a drafted follow-up waiting for the owner (example data)"
     known_for: "Drafted review requests, replies, and follow-ups"
     best_for_short: "Solo and small firms"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and review tool for solo and small law firms that need requests and replies drafted for a lawyer to check. Its AI employees draft a review request when a matter closes and prepare replies that don't mention the case. Theseus, the SEO employee, plans topics people search for before hiring a lawyer, and Midas, the sales rep, follows up after consultations. One flat monthly price covers the whole firm.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-lawyers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-lawyers)
+      - 10,000 credits: $149/month
     best_for: "Small firms that want requests, replies, and marketing drafted for a lawyer to review."
 
   - name: "Case Status"

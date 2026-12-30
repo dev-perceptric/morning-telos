@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus in Morning Telos showing keyword counts, site visits, and a content plan with a Review button (example data)"
     known_for: "SEO topic plans by practice area"
     best_for_short: "Solo lawyers and small firms"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI SEO and marketing tool for small law firms that need more inquiries without a marketing hire. Theseus, the SEO employee, plans which practice area questions to cover. Leo, the social media employee, drafts posts. Midas, the sales rep, prepares follow-up emails for people who asked about a consultation and didn't book. A lawyer can review each draft before it's sent, which reduces the risk of a statement that breaks advertising rules.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-law-firms)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-law-firms)
+      - 10,000 credits: $149/month
     best_for: "Small firms where a lawyer also handles the marketing."
 
   - name: "Semrush"

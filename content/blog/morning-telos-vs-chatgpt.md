@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than ChatGPT?"
     a: "It depends on the work. ChatGPT is better for open questions, research, images, voice chats, and help inside Excel, Word, and PowerPoint. Morning Telos is better when you want AI employees to reply to leads, answer customers, book meetings, and run your marketing inside your own apps."
   - q: "Which is cheaper, Morning Telos or ChatGPT?"
-    a: "ChatGPT is cheaper to start. Its Free plan costs $0, and Plus costs $20/month billed monthly. Business starts at $20/user/month billed annually, for at least 2 users. Morning Telos is $49/month for Starter and $149/month for Pro. That price covers the whole workspace, and adding staff doesn't raise it."
+    a: "ChatGPT is cheaper to start. Its Free plan costs $0, and Plus costs $20/month billed monthly. Business starts at $20/user/month billed annually, for at least 2 users. Morning Telos is $59/month with 4,000 AI credits. That price covers the whole workspace, and adding staff doesn't raise it."
   - q: "Can I use ChatGPT and Morning Telos together?"
     a: "Yes, you can use both. Keep ChatGPT for brainstorming, research, and one-off writing. Use Morning Telos for the jobs that repeat every week inside Gmail or Outlook, your calendar, your CRM, and your social accounts. Theseus, the Morning Telos SEO specialist, also tracks whether ChatGPT names your business when people ask for your trade."
   - q: "Does Morning Telos or ChatGPT have a free plan?"
-    a: "ChatGPT has a free plan. Text chats with GPT-6 have no cap on it, within OpenAI's abuse guardrails, while uploads, images, voice, and deep research get smaller allowances. Morning Telos has no free plan. There's a 14-day free trial, no card required, then Starter ($49/month) or Pro ($149/month)."
+    a: "ChatGPT has a free plan. Text chats with GPT-6 have no cap on it, within OpenAI's abuse guardrails, while uploads, images, voice, and deep research get smaller allowances. Morning Telos has no free plan. There's a 14-day free trial, no card required, then it's $59/month."
   - q: "Which is best for small businesses that need more than a chat assistant?"
     a: "Morning Telos is the better choice for most small businesses that need more than a chat assistant. Its AI employees cover lead replies, support, scheduling, campaigns, posts, SEO, and app automations. If you mostly need images, voice chats, or help inside Excel, ChatGPT is the better fit."
 offer:
@@ -43,7 +43,7 @@ You'll also find the prices and limits of each tool, and how to use the two toge
 | | Morning Telos | ChatGPT |
 |---|---|---|
 | Best for | Small businesses that want help with leads, customers, bookings, and marketing | Anyone who wants help with questions, writing, research, and images |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-chatgpt) per workspace | Free plan, or [Plus at $20/month](https://chatgpt.com/pricing/) on monthly billing |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-chatgpt) per workspace | Free plan, or [Plus at $20/month](https://chatgpt.com/pricing/) on monthly billing |
 | Free plan or trial | 14-day trial, no card needed | Free plan with no cap on text chats |
 | How you work with it | Tag an AI employee with @ and review the result | Type a prompt and use the answer |
 | Works inside | Gmail, Outlook, calendars, CRMs, help desks, social networks | Excel, Word, PowerPoint, Google Sheets |
@@ -136,8 +136,8 @@ Paid plans come with usage limits. A nonprofit can save up to 75% on Business or
 Morning Telos's plans:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
 
 Both Morning Telos plans include all 8 AI employees and bill monthly.
 

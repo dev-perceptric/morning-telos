@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos with next week's posts waiting for review (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Painters with little time for admin"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for painting contractors that need estimates followed up and marketing kept active. Midas, the sales rep, checks in on open estimates. Cleo books color visits and estimate appointments, and Leo turns photos of finished rooms into social posts. All of its AI employees are included in one flat monthly price. It doesn't answer calls, send texts, or measure rooms.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-painters)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-painters)
+      - 10,000 credits: $149/month
     best_for: "Painting contractors who want an AI team to follow up on estimates and keep the marketing going."
 
   - name: "Capybaroar"

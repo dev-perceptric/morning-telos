@@ -287,7 +287,7 @@ def window(rows):
 
 
 def page(a):
-    from build_pricing import DAYS as FREE_DAYS, STARTER
+    from build_pricing import DAYS as FREE_DAYS, BASE
     name, _, slug = next(x[1:4] for x in JOBS if x[0] == a["key"])
     jobs = [U.BY_SLUG[s] for s in a["demo"]]
     assert all(p["who"] == a["key"] for p in jobs), f"a sample job on the {a['key']} page belongs to another page"
@@ -359,7 +359,7 @@ def page(a):
   <section class="ag-sec wrap" id="more">
     <div class="split"><h2 class="big">Other jobs Telos does.</h2><p class="lead">It&rsquo;s the same assistant and the same chat, so you can ask for any of these whenever you&rsquo;re ready.</p></div>
     <div class="cells">{job_cells(a["key"])}<a class="cell all" href="/{SECTION}/"><b>See it all in one place</b><p>Every kind of job, with examples.</p><span class="go">Open the list</span></a></div>
-    <div class="ag-price"><span><b>Every job is included, from ${STARTER["price"]} a month.</b> Everyone at your business can use it.</span><a class="btn btn-ghost" href="/pricing/">See pricing</a></div>
+    <div class="ag-price"><span><b>Every job is included, for ${BASE["price"]} a month.</b> Everyone at your business can use it.</span><a class="btn btn-ghost" href="/pricing/">See pricing</a></div>
   </section>
 {bs.faq_block("Common questions", a["faqs"])}{bs.final(a["final"])}""" + bs.FOOTER.replace("</body>", f'<script>{JS}</script>\n<script src="/assets/figures.js" defer></script>\n</body>')
 

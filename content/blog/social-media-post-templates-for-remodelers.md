@@ -222,7 +222,7 @@ faqs:
   - q: "Should I put prices in my posts?"
     a: "A price range with an explanation works well for many remodelers. Say what the money was spent on, what changed the total, and what a smaller version might cost. This answers a common question and helps filter out projects that wouldn't fit. If a number belongs to one client, ask them before you share it."
   - q: "Can AI write social posts for my remodeling company?"
-    a: "Yes, AI can write social posts for a remodeling company once you've told it about the project. In Morning Telos, Leo plans a week at a time, writes captions from your notes and photos, and publishes the ones you like. You should still check the facts and decide what's private. It costs $49 a month on Starter after a 14-day free trial."
+    a: "Yes, AI can write social posts for a remodeling company once you've told it about the project. In Morning Telos, Leo plans a week at a time, writes captions from your notes and photos, and publishes the ones you like. You should still check the facts and decide what's private. It costs $59 a month after a 14-day free trial."
 sources:
   - title: "EPA: Lead Renovation, Repair and Painting Program"
     url: "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program"

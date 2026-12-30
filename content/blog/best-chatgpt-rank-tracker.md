@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos SEO specialist page listing this week's finished checks, including which AI answers name the business (example data)"
     known_for: "ChatGPT tracking with a topic plan"
     best_for_short: "Small businesses without an SEO specialist"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need ChatGPT tracking and help acting on it. Theseus, the AI SEO specialist, asks ChatGPT your customers' questions, shows whether it names you or a competitor, and plans topics that could improve your position. Midas, the AI sales rep, then follows up with the leads that arrive. One flat price covers the whole team. You or your writer create the pages.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-chatgpt-rank-tracker), 15 tracked AI questions
-      - Pro: $149/month, 40 tracked AI questions
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-chatgpt-rank-tracker), 15 tracked AI questions
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Owners who want ChatGPT to recommend them and need help acting on the results."
 
   - name: "Arrowsterr"

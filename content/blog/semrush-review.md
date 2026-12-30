@@ -152,7 +152,7 @@ If you don't have time to use it regularly, Semrush is probably not the right ch
 
 ## Semrush Alternatives to Consider
 
-1. **For a content plan without a dashboard:** [Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-review) gives you [Theseus](/ai-employees/ai-seo-specialist/), an AI SEO specialist. He researches the searches that matter to your business, puts pages in order of value, and checks if AI answers name you. He doesn't write or publish the pages, and he doesn't have a link database like Semrush's. Starter is $49/month with monthly AI credits, and it includes seven other AI employees.
+1. **For a content plan without a dashboard:** [Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-review) gives you [Theseus](/ai-employees/ai-seo-specialist/), an AI SEO specialist. He researches the searches that matter to your business, puts pages in order of value, and checks if AI answers name you. He doesn't write or publish the pages, and he doesn't have a link database like Semrush's. The plan is $59/month with monthly AI credits, and it includes seven other AI employees.
 
 2. **For research and writing in one place:** Arrowsterr, from the team behind Morning Telos, tracks six AI search tools, researches keywords, and has an AI writer that can send articles to WordPress, Shopify, or Webflow. [Starter costs $29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-review) with 25 prompts a day and about 6 articles a month.
 

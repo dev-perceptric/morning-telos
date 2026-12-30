@@ -155,9 +155,9 @@ Semrush and SE Ranking give you data, but you still need to decide what matters 
 
 ![Theseus in Morning Telos with a content plan ready to approve (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos has smaller limits than a dedicated SEO platform. Theseus follows 15 AI questions on Starter and 40 on Pro, and he doesn't replace a backlink database. You also write the finished articles yourself. If you'd like help with those, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-vs-se-ranking), from the team behind Morning Telos, writes articles in your voice and publishes them to your site, starting at [$29/month](https://arrowsterr.com/pricing).
+Morning Telos has smaller limits than a dedicated SEO platform. Theseus follows 15 AI questions at $59 a month (up to 80 with more credits), and he doesn't replace a backlink database. You also write the finished articles yourself. If you'd like help with those, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-vs-se-ranking), from the team behind Morning Telos, writes articles in your voice and publishes them to your site, starting at [$29/month](https://arrowsterr.com/pricing).
 
-Morning Telos costs $49/month for Starter or $149/month for Pro, and each price covers the whole workspace. You can try it for 14 days without a card.
+Morning Telos costs $59/month with 4,000 AI credits, and each price covers the whole workspace. You can try it for 14 days without a card.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-vs-se-ranking)**
 

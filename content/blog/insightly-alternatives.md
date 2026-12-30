@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a week of scheduled jobs, including a daily quote follow-up (example data)"
     known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Owners who sell and deliver"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small firms that need faster replies to inquiries and regular follow-up on quotes. Insightly stores an inquiry, while Midas, the AI sales rep, also answers it. He sends quote reminders on day three and day seven, and Cleo books the kickoff call. It isn't project software, so you'd keep your current task board for delivery. One flat monthly price covers all eight AI employees.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=insightly-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=insightly-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who lose work because they don't have time for quick replies and quote reminders."
 
   - name: "HubSpot"

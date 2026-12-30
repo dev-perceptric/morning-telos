@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (sample data)"
     known_for: "AI booking for estimate visits"
     best_for_short: "Booking estimate visits"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for landscapers that need estimate requests answered and walk-throughs booked. Midas, the AI sales rep, replies to the request. Cleo, who handles scheduling, finds an open time in your calendar and sends the invite and reminder. It suits owners who handle their own sales visits and design consults. It isn't a dispatch or route app, so you'd use a separate tool for crew schedules.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-landscapers)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-landscapers)
+      - 10,000 credits: $149/month
     best_for: "Landscapers who want AI to answer estimate requests and book walk-throughs in their own calendar."
 
   - name: "Jobber"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos contacts list with a next step beside each lead (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Movers who reply to leads too slowly"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for moving companies that need faster replies to leads and regular follow-up on estimates. Midas, the AI sales rep, answers email leads and follows up after the estimate. Cleo, the scheduling assistant, books survey calls. Irene, the customer support rep, drafts answers to customer questions. It works alongside HubSpot, Pipedrive, or Salesforce, or keeps its own Leads list. It doesn't dispatch trucks or create bills of lading.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-moving-companies)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-moving-companies)
+      - 10,000 credits: $149/month
     best_for: "Owner-run moving companies that pay for leads and want each one answered quickly."
 
   - name: "SmartMoving"

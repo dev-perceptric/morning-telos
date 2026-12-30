@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
     known_for: "AI sales rep for lead and quote follow-up"
     best_for_short: "Owner-run plumbing shops"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI sales and support team for plumbing businesses that need leads answered and quotes followed up. Midas, the AI sales rep, replies to new leads from your inbox and follows up on every open water heater or repipe quote. Alexander, the chief of staff, answers questions with figures from your connected apps. It suits owners who don't have office staff. It isn't a dispatch or invoicing app, so most shops use it alongside their job software.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-plumbers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-plumbers)
+      - 10,000 credits: $149/month
     best_for: "Plumbers who want an AI sales rep to handle leads and open quotes while they're on jobs."
 
   - name: "ServiceTitan"
@@ -550,7 +550,7 @@ Plumbing CRMs use five main pricing models, so two tools with the same starting 
 - **Users included:** Kickserv's Start plan is $60 a month billed annually for 5 users. Housecall Pro's Essentials team plan is $299 a month with 5 users, then $100 a month for each extra user. Service Fusion includes unlimited users on every plan.
 - **By the job:** ServiceM8 charges by jobs per month. Its free plan covers 30 jobs for one user, and Starter is $29 a month for 50 jobs with unlimited users.
 - **Custom quotes:** ServiceTitan, FieldEdge, Workiz, Service Fusion, FieldPulse, and Zuper share prices only after a demo. Get a written total that includes every add-on, plus the contract length.
-- **Flat plans:** Morning Telos costs $49 a month for Starter or $149 a month for Pro, after a 14-day free trial with no card. Pro adds a larger monthly AI allowance.
+- **Flat plans:** Morning Telos costs $59 a month with 4,000 AI credits, after a 14-day free trial with no card. Bigger credit sizes suit busier teams.
 
 For AI tools beyond the CRM, including marketing and accounting, see the list of [AI tools for plumbers](/blog/best-ai-tools-for-plumbers/).
 

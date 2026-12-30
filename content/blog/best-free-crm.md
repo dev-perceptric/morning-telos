@@ -15,9 +15,9 @@ entries:
     shot_alt: "Morning Telos Team page showing AI employees for marketing, sales, and scheduling (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners short on time for follow-up"
-    price_short: "14 days free, then $49/month"
+    price_short: "14 days free, then $59/month"
     body: |
-      Morning Telos is a team of AI employees for business owners who need help with follow-up as well as record keeping. It isn't a free CRM: it has a 14-day free trial, then costs $49 a month. Midas, the sales rep, drafts replies to new leads, plans the follow-ups, and keeps a list with the next step for each person. The free tools below store your leads but leave most of that writing to you, so the trial lets you compare the two approaches.
+      Morning Telos is a team of AI employees for business owners who need help with follow-up as well as record keeping. It isn't a free CRM: it has a 14-day free trial, then costs $59 a month. Midas, the sales rep, drafts replies to new leads, plans the follow-ups, and keeps a list with the next step for each person. The free tools below store your leads but leave most of that writing to you, so the trial lets you compare the two approaches.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-crm)**
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-crm), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-crm), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Owners who've used a free contact list and still didn't have time to write the follow-ups."
 
   - name: "HubSpot"
@@ -514,7 +514,7 @@ faqs:
   - q: "Is Google Sheets good enough as a free CRM?"
     a: "Google Sheets can work as a free CRM for your first 30 or so contacts. A sheet stores names well, but it won't remind you to call anyone or show the last email you sent. When you can't quickly see who's waiting for a reply, move to a free CRM. Most of them import a sheet in a few minutes."
   - q: "Which CRM should I try if free tools haven't helped?"
-    a: "Try Morning Telos if a free CRM hasn't solved your follow-up problem. Its AI employees draft replies to leads for one flat monthly price. It's free for 14 days and $49 a month after that. If you'd rather stay at $0 and do the writing yourself, choose HubSpot."
+    a: "Try Morning Telos if a free CRM hasn't solved your follow-up problem. Its AI employees draft replies to leads for one flat monthly price. It's free for 14 days and $59 a month after that. If you'd rather stay at $0 and do the writing yourself, choose HubSpot."
 
 offer:
   kicker: "Morning Telos"
@@ -527,7 +527,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** If you want a CRM that stays at $0, start with HubSpot for one or two people, or Vtiger for up to ten. Morning Telos is our top pick to try for free, because its AI employees draft your lead replies and follow-ups during a 14-day trial with no card. It's $49 a month after that.
+> **Short answer:** If you want a CRM that stays at $0, start with HubSpot for one or two people, or Vtiger for up to ten. Morning Telos is our top pick to try for free, because its AI employees draft your lead replies and follow-ups during a 14-day trial with no card. It's $59 a month after that.
 
 A free CRM keeps your contacts, deals, and reminders together at no cost. Every free plan has limits, and moving to another tool takes time once you've entered all your customers. That makes it important to check the limits before you import your list.
 
@@ -610,4 +610,4 @@ A free CRM is a good first step for almost any new business. HubSpot suits one o
 
 A CRM stores your leads, but someone still has to reply and follow up. If that work often gets delayed, compare your free CRM with a tool that also writes the messages.
 
-[Morning Telos](/) isn't free, but its AI employees handle that work. Midas replies to leads and follows up on quotes, even in your busiest weeks. Use the 14-day free trial with ten real contacts, and decide whether the time saved is worth $49 a month.
+[Morning Telos](/) isn't free, but its AI employees handle that work. Midas replies to leads and follows up on quotes, even in your busiest weeks. Use the 14-day free trial with ten real contacts, and decide whether the time saved is worth $59 a month.

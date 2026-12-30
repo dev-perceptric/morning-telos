@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus in Morning Telos, showing AI mentions, keywords in the top 10 and a content plan to review (example data)"
     known_for: "Weekly competitor notes and response drafts"
     best_for_short: "Responding to competitors"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a competitor analysis tool for small business owners that need help responding to what they learn. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, sends a weekly note on the searches competitors win and the AI answers that name them. [Leo](/ai-employees/ai-social-media-manager/) drafts social media posts and [Cyrus](/ai-employees/ai-email-marketing/) drafts emails in response. You can also compare any site's visits and top keywords with yours. It doesn't track competitors' prices or newsletters.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-competitor-analysis-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-competitor-analysis-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who want a short weekly note on competitors, with the response already drafted."
 
   - name: "Arrowsterr"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their latest activity (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "SEO and follow-up around listings"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need help with the marketing work around their listings. Theseus, the SEO employee, plans the service and location pages that listings link to. Midas, the sales rep, follows up on the leads they bring, and the team also drafts review requests. It doesn't submit or sync listings, so you'll need one of the citation tools below as well.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-citation-building-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-citation-building-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who plan to pay once for listings and want ongoing help with SEO, reviews, and leads."
 
   - name: "BrightLocal Citation Builder"

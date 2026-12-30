@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Motion?"
     a: "Morning Telos and Motion do different jobs, so the better one depends on what you need. Motion is better if you want AI to plan your tasks, projects, and calendar, and to take meeting notes. Morning Telos is better if you want AI employees to draft lead replies, customer answers, email campaigns, social posts, and app automations."
   - q: "Which is cheaper, Morning Telos or Motion?"
-    a: "Motion is cheaper for a solo owner. It starts at $19/month per seat billed annually on Pro AI for teams, or $29/month billed annually for one person. Morning Telos costs $49/month for Starter or $149/month for Pro. Motion charges per seat, so its bill grows with each person you add."
+    a: "Motion is cheaper for a solo owner. It starts at $19/month per seat billed annually on Pro AI for teams, or $29/month billed annually for one person. Morning Telos costs $59/month with 4,000 AI credits. Motion charges per seat, so its bill grows with each person you add."
   - q: "Can I switch from Motion to Morning Telos?"
     a: "Yes, and you may not need to switch at all. The two tools do different jobs, so some owners keep Motion for planning and add Morning Telos for sales, support, and marketing. Morning Telos reads your website at sign-up and connects to Gmail, Outlook, and Google Calendar in one click, so setup is quick."
   - q: "Does Morning Telos or Motion have a free plan?"
@@ -43,7 +43,7 @@ It covers what each tool does, how they handle meetings, sales, support, and mar
 | | Morning Telos | Motion |
 |---|---|---|
 | Best for | Small businesses that want sales, support, and marketing work done | People and teams who want AI to plan tasks and projects |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-motion) (Starter) | [$19/month per seat](https://www.usemotion.com/pricing) billed annually (Pro AI, Teams) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-motion) | [$19/month per seat](https://www.usemotion.com/pricing) billed annually (Pro AI, Teams) |
 | Free plan or trial | 14-day free trial, no card | Free trial, billing details needed |
 | Calendar | Cleo books meetings and sends invites | AI Task Planner blocks time for every task |
 | Projects | Routines repeat jobs on a schedule | AI Project Manager builds full projects |
@@ -109,13 +109,13 @@ Business AI adds team capacity planning, dashboards, Gantt charts, time tracking
 
 ![Motion plans page](/img/blog/shots/motion-pricing.webp)
 
-Morning Telos has two plans, billed monthly:
+Morning Telos has one plan, billed monthly:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
 
-For one person who only needs planning, Motion's Pro AI plan at $29/month billed annually costs less. If you want several jobs done, compare Morning Telos's $49/month with what you would pay a person, or several apps, to cover sales, support, email, and social posts. For a full plan-by-plan breakdown, see [Motion pricing](/blog/motion-pricing/).
+For one person who only needs planning, Motion's Pro AI plan at $29/month billed annually costs less. If you want several jobs done, compare Morning Telos's $59/month with what you would pay a person, or several apps, to cover sales, support, email, and social posts. For a full plan-by-plan breakdown, see [Motion pricing](/blog/motion-pricing/).
 
 **Best choice:** Motion for the lowest price if you only need planning. Morning Telos for value if you want the work done.
 

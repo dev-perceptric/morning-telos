@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page where a quote follow-up, social posts and a newsletter wait for the owner (example data)"
     known_for: "AI employees for bid follow-up and email"
     best_for_short: "Remodelers without office staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for remodelers who need bids followed up, emails answered, and projects posted. Midas (sales) keeps in touch with homeowners who are still deciding. Leo (social media) plans posts from photos of finished projects, and Alexander (chief of staff) sends a morning summary of what needs your attention. It suits owners who handle the office work themselves after hours. It doesn't price materials or draw floor plans, so you may still need an estimating or design tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-remodelers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-remodelers)
+      - 10,000 credits: $149/month
     best_for: "Owner-led remodeling companies that want an AI team for follow-ups, posts, and email."
 
   - name: "Capybaroar"

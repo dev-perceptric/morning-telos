@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
     known_for: "Midas, an AI sales rep for your leads"
     best_for_short: "Following up on large quotes"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for electricians who need faster lead replies and consistent quote follow-up. Midas, the AI sales rep, answers EV charger and panel upgrade requests from your inbox and follows up on each quote. Cleo, the AI scheduling assistant, books the site visit. Midas keeps a Leads list or updates HubSpot, Pipedrive, or Salesforce. It doesn't dispatch crews or send invoices, so many shops will use it with a field service app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-electricians)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-electricians)
+      - 10,000 credits: $149/month
     best_for: "Electrical contractors who lose jobs to slow replies and missed quote follow-ups."
 
   - name: "ServiceTitan"

@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Agentforce?"
     a: "Morning Telos is better for small businesses, and Agentforce is better for larger companies that use Salesforce. Agentforce lets those companies build agents for sales, service, and HR, including phone and web chat agents. Morning Telos includes 8 ready-made AI employees for leads, customer email, bookings, campaigns, social media posts, SEO, and app automations."
   - q: "Which is cheaper, Morning Telos or Agentforce?"
-    a: "The cheaper option depends on how much work the agents do. Agentforce starts at $5/user/month plus Flex Credits, and customer-facing agents cost $2 per conversation. Flex Credits cost $500 per 100,000. Morning Telos has two flat monthly prices for the whole workspace: Starter at $49/month and Pro at $149/month, with monthly AI credits included (2,400 on Starter, 10,000 on Pro)."
+    a: "The cheaper option depends on how much work the agents do. Agentforce starts at $5/user/month plus Flex Credits, and customer-facing agents cost $2 per conversation. Flex Credits cost $500 per 100,000. Morning Telos has one flat price for the whole workspace: $59/month with 4,000 AI credits."
   - q: "Can I use Morning Telos with Salesforce?"
     a: "Yes, you can use Morning Telos with Salesforce. Midas, the AI sales rep, connects to Salesforce in one click. He replies to new leads, books the call, follows up on every quote, and keeps your Salesforce records up to date. The other AI employees work in your Gmail or Outlook, calendar, help desk, social media accounts, and website."
   - q: "Does Morning Telos or Agentforce have a free plan?"
-    a: "Agentforce has a free option, and Morning Telos has a free trial. Salesforce Foundations lets you start with Agentforce for $0, with tools such as Agentforce Builder, Prompt Builder, and Agent Script. Salesforce also offers free trials. Morning Telos has no free plan, but it has a 14-day free trial with no card, and then you choose Starter or Pro."
+    a: "Agentforce has a free option, and Morning Telos has a free trial. Salesforce Foundations lets you start with Agentforce for $0, with tools such as Agentforce Builder, Prompt Builder, and Agent Script. Salesforce also offers free trials. Morning Telos has no free plan, but it has a 14-day free trial with no card, and then it's one plan at $59 a month."
   - q: "Which is best for small businesses that need more than a CRM agent?"
     a: "Morning Telos is the better choice for most small businesses that need more than a CRM agent. Its AI employees cover sales, support, scheduling, marketing, and app automations. If you run a large Salesforce org and need phone agents at scale, Agentforce is the better fit."
 offer:
@@ -43,7 +43,7 @@ You'll also find current prices, the main limits of each product, and a short gu
 | | Morning Telos | Salesforce Agentforce |
 |---|---|---|
 | Best for | Small businesses that want ready-made AI employees | Mid-size and large companies that use Salesforce |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-agentforce) for the workspace | [$5/user/month](https://www.salesforce.com/agentforce/pricing/) plus Flex Credits, or $2 per conversation for customer-facing agents |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-agentforce) for the workspace | [$5/user/month](https://www.salesforce.com/agentforce/pricing/) plus Flex Credits, or $2 per conversation for customer-facing agents |
 | Free plan or trial | 14-day free trial, no card | Salesforce Foundations at $0; free trial offers available |
 | How you start | Chat with 8 AI employees and tag one with @ | Set up agents with Agent Builder and Agent Script |
 | Phone and web chat | No phone, texting, or website chat | 24/7 agents on the web, by phone, and in apps |
@@ -130,10 +130,10 @@ Each Agentforce action uses 20 Flex Credits, and a Voice action uses 30. So 100,
 Morning Telos has a free trial and two paid plans:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
 
-Morning Telos bills monthly for the whole workspace, and both plans include all 8 AI employees. Adding a partner or office manager doesn't add a seat.
+Morning Telos bills monthly for the whole workspace, and the price includes all 8 AI employees. Adding a partner or office manager doesn't add a seat.
 
 **Best choice:** Agentforce, if you want to pay only for the agent work you use across a large team. Morning Telos, if you want the same bill each month.
 

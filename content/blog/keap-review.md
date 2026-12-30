@@ -16,7 +16,7 @@ faqs:
   - q: "What are the best Keap alternatives?"
     a: "Morning Telos suits owners who want an AI team to reply to leads and write email campaigns from their own inbox. GoHighLevel suits agencies and owners who want unlimited contacts and users with two-way texting. HubSpot has free CRM tools for up to 2 users, and ActiveCampaign suits businesses that mostly need email automation priced by contacts."
   - q: "What is the best option for small businesses that need more than a CRM?"
-    a: "Morning Telos is the best fit for most small businesses. Its AI employees handle lead replies, quote follow-ups, email campaigns, and weekly reports for one flat monthly price. Starter is $49/month. If you only need email automation for a growing list, ActiveCampaign is a more focused option."
+    a: "Morning Telos is the best fit for most small businesses. Its AI employees handle lead replies, quote follow-ups, email campaigns, and weekly reports for one flat monthly price. The plan is $59/month. If you only need email automation for a growing list, ActiveCampaign is a more focused option."
 offer:
   kicker: "Morning Telos"
   title: "Get help with follow-up and email campaigns"
@@ -25,7 +25,7 @@ offer:
     - "Follows up every lead and quote"
     - "Campaigns sent from your own email"
     - "Works in the apps you already use"
-    - "Plans from $49/month"
+    - "From $59/month"
   cta: "Start your free trial"
 ---
 > **Short answer:** Keap is worth it for growing service businesses that win work through follow-up, because one plan covers the CRM, automations, email, texting, booking, and payments, with a person to help you set it up. It starts at [$299/month](https://keap.com/pricing) for 2 users and 1,500 contacts, plus a required setup package, so owners with small lists or tight budgets may prefer a lighter tool.
@@ -145,7 +145,7 @@ Keap is a weaker fit for very small lists, because $299/month plus setup is a la
 
 Businesses usually compare other tools for one of three reasons. Some need help writing campaigns, some want a lower starting cost, and some want unlimited contacts so the price doesn't rise as the list grows.
 
-1. **[Morning Telos](/)**: An AI team for small businesses that need help with sales follow-up and email campaigns. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call, and follows up quotes from your Gmail or Outlook, and keeps HubSpot, Pipedrive, or Salesforce up to date. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns in your voice and sends them from your own inbox after you test them. [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month with a 14-day free trial and no card. It doesn't text, take calls, send invoices, or take payments.
+1. **[Morning Telos](/)**: An AI team for small businesses that need help with sales follow-up and email campaigns. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call, and follows up quotes from your Gmail or Outlook, and keeps HubSpot, Pipedrive, or Salesforce up to date. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns in your voice and sends them from your own inbox after you test them. [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. The plan is $59/month with a 14-day free trial and no card. It doesn't text, take calls, send invoices, or take payments.
 2. **[GoHighLevel](https://www.gohighlevel.com/)**: An all-in-one marketing platform with unlimited contacts and users on every plan, two-way texting, and funnels, from [$97/month](https://www.gohighlevel.com/pricing). The [GoHighLevel vs Keap](/blog/gohighlevel-vs-keap/) comparison covers the differences.
 3. **[HubSpot](https://www.hubspot.com/)**: A CRM with free tools for up to 2 users and paid hubs for marketing, sales, and service as you grow.
 4. **[ActiveCampaign](https://www.activecampaign.com/)**: Email marketing automation priced by contacts, from [$15/month billed yearly](https://www.activecampaign.com/pricing) for 1,000 contacts, with a 14-day free trial and no card.
@@ -164,4 +164,4 @@ Keap is a solid choice for service businesses that sell through regular follow-u
 
 Calculate the full cost before you sign. The plan starts at $299/month, setup is $1,500 one time (marked down to $500 in December 2026), and the price rises as your list grows. You have to call to cancel.
 
-If you'd rather have replies and campaigns written for you, try Morning Telos. Midas replies to leads and follows up quotes, and Cyrus writes email campaigns, from $49/month after a 14-day free trial.
+If you'd rather have replies and campaigns written for you, try Morning Telos. Midas replies to leads and follows up quotes, and Cyrus writes email campaigns, from $59/month after a 14-day free trial.

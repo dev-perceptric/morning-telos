@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos showing Leo's week as a social media manager, with drafts ready for a yes or no (example data)"
     known_for: "A week of posts, planned and written"
     best_for_short: "Shops that handle repairs and installs"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for garage door companies that need regular social posts and booked measuring visits. Leo plans and writes a week of posts from your notes, so you keep posting even when repairs fill the day. Cleo schedules measuring appointments when people email about a replacement, and Cyrus writes to past customers when a tune-up is due. One flat price covers the whole shop. It doesn't dispatch technicians or price doors.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-garage-door-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-garage-door-companies)
+      - 10,000 credits: $149/month
     best_for: "Owner-operators who want regular social media posts but don't have time to write them."
 
   - name: "Buffer"

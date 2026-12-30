@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with drafts from Midas, Leo, Cyrus, and Theseus waiting for the owner (example data)"
     known_for: "Ready-made AI team for customer work"
     best_for_short: "Small businesses with no IT team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need help with customers and marketing. Irene, in customer support, answers email. Midas, the sales rep, follows up on leads, and Alexander, the chief of staff, divides the week's work across the team. Ema's AI employees mostly support a large company's own staff, while these handle customer-facing work. It suits owners without an IT department, but it has no HR or IT roles.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ema-alternatives) with 2,400 AI credits a month
-      - Pro: $149/month with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ema-alternatives) with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Owner-led businesses that want ready-made AI employees for customer service, sales, and marketing."
 
   - name: "Microsoft Copilot Studio"

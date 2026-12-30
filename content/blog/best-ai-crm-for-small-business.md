@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up from Midas ready to approve, edit, or skip (example data)"
     known_for: "AI follow-up on leads and quotes"
     best_for_short: "Owners who need sales emails written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small business owners who need sales emails written as well as tracked. Midas, the sales rep, replies to new inquiries, offers a time from your calendar, and follows up on days 3, 7, and 14 if a quote gets no answer. He only uses prices you've given him. Irene handles customer questions by email. It works with an existing CRM or without one, at a flat price per workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-crm-for-small-business), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-crm-for-small-business), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Owners who want AI to write follow-up emails as well as summarize calls and score leads."
 
   - name: "HubSpot"
@@ -584,7 +584,7 @@ Write down which of the four you need before you compare prices. Many owners pay
 
 Most AI CRMs limit how much AI you can use each month, because each task costs the vendor money. The units have different names:
 
-- **Credits:** You get a monthly allowance, and each task uses some of it. Clarify uses 30 for a meeting summary and 1 for a campaign email. Morning Telos includes 2,400 a month on Starter and 10,000 on Pro, with optional top-ups from $10.
+- **Credits:** You get a monthly allowance, and each task uses some of it. Clarify uses 30 for a meeting summary and 1 for a campaign email. Morning Telos includes 4,000 a month, or up to 20,000 on bigger sizes, with optional top-ups from $20.
 - **Sessions:** Freshsales charges $49 for 100 chats with its AI agent. That's 49 cents each, so estimate how many visitors would use it.
 - **Outcomes:** Nutshell counts finished results. Its first plan has 10 a month and the Pro plan has 40.
 - **Levels:** Breakcold gives each seat a weekly amount of AI work, and higher plans multiply it.

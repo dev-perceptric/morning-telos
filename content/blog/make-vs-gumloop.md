@@ -150,7 +150,7 @@ Building an AI agent means defining its role, giving it the right information, a
 
 Morning Telos comes with the roles already set up. Irene answers support questions, Midas follows up with leads, Cleo books meetings, and Cyrus writes your emails. [Archon, the AI automation builder](/ai-employees/ai-automation-builder/), connects your other apps when you describe what you want. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reviews information from across your tools and suggests who should handle each task. He only reads and reports, so he never changes anything in your tools himself.
 
-You decide how much each AI employee does on its own, and you can change that over time. The price is [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=make-vs-gumloop) for Starter or $149/month for Pro, with AI credits each month and no charge per seat. You can't choose the AI model or design your own workflow visually, so people who want to build will prefer Make or Gumloop.
+You decide how much each AI employee does on its own, and you can change that over time. The price is [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=make-vs-gumloop) with 4,000 AI credits, with AI credits each month and no charge per seat. You can't choose the AI model or design your own workflow visually, so people who want to build will prefer Make or Gumloop.
 
 ## Make or Gumloop: Which Should You Choose?
 

@@ -147,7 +147,7 @@ Zapier and Gumloop both need someone to choose the triggers, write the instructi
 
 Morning Telos is a team of AI employees for owners who want common tasks handled without building workflows. [Midas](/ai-employees/ai-sales-rep/) answers new leads and follows up on quotes, and Irene handles customer questions. When you need apps connected, you tell [Archon, the AI automation builder](/ai-employees/ai-automation-builder/), what should happen, and Archon sets it up across hundreds of apps and turns it on. [Alexander](/ai-employees/ai-chief-of-staff/) tracks the work and answers questions with real numbers.
 
-If you want to build workflows and control every step, Zapier or Gumloop will suit you better, and Zapier connects to more apps. Morning Telos costs [$49/month](https://chat.morningtelos.com/#signup) for Starter, billed monthly for the whole workspace.
+If you want to build workflows and control every step, Zapier or Gumloop will suit you better, and Zapier connects to more apps. Morning Telos costs [$59/month](https://chat.morningtelos.com/#signup), billed monthly for the whole workspace.
 
 ## Which Tool Should You Choose?
 

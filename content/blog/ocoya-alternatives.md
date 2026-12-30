@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos, with next week's five posts ready to review (example data)"
     known_for: "AI social media posts plus lead replies"
     best_for_short: "Owners who want help beyond posting"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an Ocoya alternative for small businesses that need help with leads and customer emails as well as social posts. Leo, the social media employee, plans the week's posts around a goal you choose. Midas, the sales rep, replies to leads and follows up, and Theseus, the SEO employee, researches what your customers search for. One flat monthly price covers all eight AI employees and includes monthly AI credits.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ocoya-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ocoya-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who want AI to handle social posts, lead replies, and customer emails."
 
   - name: "Capybaroar"
@@ -475,7 +475,7 @@ Other tools count usage differently:
 - **ContentStudio** sets separate limits for words, images, and video. Standard has 25 AI image credits a month.
 - **Capybaroar** uses credits for AI images, starting at 6 each, and for video, which costs far more. Scheduling doesn't use credits.
 - **Simplified** lets you skip the subscription on Pay As You Go and pay for each AI task.
-- **Morning Telos** includes 2,400 credits a month on Starter for all eight AI employees, from posts to lead replies, with top-ups from $10.
+- **Morning Telos** includes 4,000 credits a month for all eight AI employees, from posts to lead replies, with top-ups from $20.
 
 To save credits in any of these tools, use real photos for at least half your posts. A photo of your business often does better than an AI image, and it doesn't use credits.
 

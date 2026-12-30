@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a week of scheduled work for each AI employee (example data)"
     known_for: "Answers written from your own policies"
     best_for_short: "Service businesses without a support desk"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for service businesses that need customer emails answered without running a help desk. Irene drafts support replies from the notes you give her, Midas follows up open quotes, and Alexander sends a morning briefing. There are no ticket screens or workflows to set up, and the whole team can log in for one price. It suits companies where one person handles both the jobs and the inbox.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zoho-desk-alternatives), 2,400 AI credits a month
-      - Pro: $149/month, 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zoho-desk-alternatives), 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Owners who have a help desk but still have to write every answer themselves."
 
   - name: "Freshdesk"

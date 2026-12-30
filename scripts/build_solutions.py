@@ -337,7 +337,7 @@ def near_tiles(name):
     return "".join(f'<a class="so-tile" href="/integrations/{slug_of(a["name"])}/">{logo(a["name"], 34)}<span><b>{esc(a["name"])}</b><small>{esc(line(a))}</small></span></a>' for a in near(name))
 
 
-COST_APP = "It\u2019s included in every plan. Telos is free for 14 days, and all you need is an email address. After that, Starter is $49 a month and Pro is $149 a month."
+COST_APP = "It\u2019s included. Telos is free for 14 days, and all you need is an email address. After that, it\u2019s $59 a month for your whole team, with 4,000 credits."
 
 
 def auto_words(name):

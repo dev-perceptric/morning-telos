@@ -150,7 +150,7 @@ Semrush and Ahrefs both show you what to improve, but neither one builds the fin
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos has clear limits next to these two tools. It isn't a backlink research suite, and it tracks 15 AI questions on Starter or 40 on Pro. It doesn't post to Google Business Profile, and it doesn't write or publish pages on your site. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
+Morning Telos has clear limits next to these two tools. It isn't a backlink research suite, and it tracks 15 AI questions at $59 a month (up to 80 with more credits). It doesn't post to Google Business Profile, and it doesn't write or publish pages on your site. Plans cost $59/month with 4,000 AI credits, after a 14-day free trial and no card.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-vs-ahrefs)**
 

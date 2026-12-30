@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with the jobs the team runs on a schedule (sample data)"
     known_for: "AI employees that write and send follow-ups"
     best_for_short: "Owners who need regular follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a marketing automation tool for small businesses that need follow-up written and sent without a marketing hire. Cyrus, the AI email marketer, writes welcome and win-back emails in your voice. Midas, the AI sales rep, follows up on quotes. Routines repeat tasks on a schedule. It works by email only and sends in small batches, so businesses that need texting or have large lists may need another tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-automation-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-automation-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want follow-up emails and repeat marketing tasks written and run by AI employees."
 
   - name: "ActiveCampaign"

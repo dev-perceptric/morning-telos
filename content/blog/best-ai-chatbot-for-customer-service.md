@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with support numbers for the month (example data)"
     known_for: "Irene, an AI support employee"
     best_for_short: "Businesses that get support requests by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI chatbot alternative for small businesses that handle customer service mostly by email. Irene sorts customer messages every morning and drafts replies, and Cleo books the appointments customers ask for. Upset customers are passed to you with a short summary. It doesn't include a website chat window, phone answering, or texting. The price is a flat monthly rate for the workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-customer-service)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-customer-service)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that get most customer questions by email and want replies drafted for them."
 
   - name: "MagpieReply"

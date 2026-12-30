@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI chief of staff and seven specialists"
     best_for_short: "Owners without an executive assistant"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI executive assistant for owners who need scheduling and follow-ups handled along with other daily work. Cleo books meetings around your existing calendar and sends invites, reminders, and follow-ups from your own Gmail or Outlook. Alexander plans the week, Irene replies to customers, and Midas follows up with leads. One flat monthly price covers all 8 AI employees. It has no email app of its own and doesn't answer phone calls.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-executive-assistant)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-executive-assistant)
+      - 10,000 credits: $149/month
     best_for: "Owners who want an AI executive assistant to book meetings and send follow-ups from their own inbox."
 
   - name: "Lindy"

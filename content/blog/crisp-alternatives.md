@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a weekly plan of follow-ups, posts, and briefings (example data)"
     known_for: "AI-written replies to customer emails"
     best_for_short: "Founders who handle support alone"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for founders who need customer emails answered and don't have a support hire. Irene drafts replies to common questions, such as login and billing issues, and builds your FAQ. Other AI employees write welcome emails for new sign-ups, plan social posts, and work on search. It has no website chat box or status page, so it suits companies that handle support mainly by email.
 
@@ -36,8 +36,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=crisp-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=crisp-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Solo founders and very small teams that want help with both support and marketing."
 
   - name: "Intercom"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos routines page with quote follow-ups and win-back emails set to run each week (example data)"
     known_for: "Requests, bookings, and reminders"
     best_for_short: "Solo handymen without office help"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for handymen who need help with office work. Midas replies to new requests and follows up on quotes, Cleo books visits, and Cyrus emails past customers about seasonal work. It works in the apps you already use and learns your services from your website. It suits owners without office staff, but it doesn't answer calls or create invoices.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-handyman)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-handyman)
+      - 10,000 credits: $149/month
     best_for: "Handymen who want an AI team to answer requests, book visits, and bring past customers back."
 
   - name: "RiseLocale"

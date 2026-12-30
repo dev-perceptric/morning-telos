@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, showing keyword wins, and a content plan to review (example data)"
     known_for: "Google and AI answer tracking"
     best_for_short: "Contractors without a marketing person"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for contractors that need more of the right jobs from Google without hiring a marketing manager. Theseus, the SEO specialist, finds what homeowners search for before they hire a builder and turns it into a content plan sorted by value. He also checks whether AI answers name you. Midas, the sales rep, follows up your open bids by email. Morning Telos plans the pages, and you or your writer write them.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-contractors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-contractors)
+      - 10,000 credits: $149/month
     best_for: "Contractors who want keyword research, a page plan, and bid follow-up from one AI team."
 
   - name: "Semrush"

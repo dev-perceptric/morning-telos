@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "AI employees that work from Outlook"
     best_for_short: "Small businesses delegating routine work"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI employee platform for small businesses on Microsoft 365 that need help completing routine work. Its 8 AI employees answer leads and customers from your Outlook, send invites and reminders, and plan your social posts. Alexander, the chief of staff, plans the week and assigns the jobs. It doesn't work inside Word, Excel, or Teams, so it complements Copilot instead of replacing it. Plans have a flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-microsoft-365)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-microsoft-365)
+      - 10,000 credits: $149/month
     best_for: "Small businesses on Microsoft 365 that want an AI team to handle leads, customers, campaigns, and posts from Outlook."
 
   - name: "Microsoft 365 Copilot"

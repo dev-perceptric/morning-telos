@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, Morning Telos's AI social media manager, with next week's posts marked for review (example data)"
     known_for: "Regular posts about finished jobs"
     best_for_short: "Painters who don't want to write posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for painters that need regular posts and follow-up without writing them. Tell Leo, the social media manager, that you finished a cabinet job or a cedar exterior, and he writes and schedules posts about it for the week. Midas, the sales rep, follows up on estimate requests, and Cleo schedules the walk-through. It has no Instagram grid preview, so painters who plan their page visually may prefer another tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-painters)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-painters)
+      - 10,000 credits: $149/month
     best_for: "Painting companies that want posts about finished jobs and follow-up on estimates."
 
   - name: "Later"

@@ -149,7 +149,7 @@ Claude and Gemini work when you ask them to, so tasks such as lead replies and b
 
 Morning Telos handles those tasks without a prompt each time. Midas drafts a reply when a lead writes in, and [Cleo](/ai-employees/ai-scheduling-assistant/) books the visit in Google Calendar or Calendly and sends the reminder. [Theseus](/ai-employees/ai-seo-specialist/) tracks your search rankings and what AI assistants say about you. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reports your daily numbers and plans the next day.
 
-Morning Telos isn't a general assistant, so you'd still use Claude or Gemini for a long document or a picture. The free trial runs for 14 days with no card, and Starter is [$49/month](https://chat.morningtelos.com/#signup) after that.
+Morning Telos isn't a general assistant, so you'd still use Claude or Gemini for a long document or a picture. The free trial runs for 14 days with no card, and the plan is [$59/month](https://chat.morningtelos.com/#signup) after that.
 
 ## Claude or Gemini: Which Should You Choose?
 

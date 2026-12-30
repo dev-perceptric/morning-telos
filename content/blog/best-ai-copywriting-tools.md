@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "Emails written in your voice"
     best_for_short: "Owners who sell by email and online"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and sales team for small businesses that need sales copy written and sent for them. Cyrus, the AI email marketer, writes campaigns and win-back emails. Midas, the AI sales rep, replies to new leads, and Leo, the AI social media manager, writes and schedules posts. It learns your prices and tone from your website. It doesn't write landing pages, so you'll need another tool for those.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-copywriting-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-copywriting-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want sales emails, lead replies, and social posts written and sent for them."
 
   - name: "Jasper"

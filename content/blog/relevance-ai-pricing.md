@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Relevance AI?"
     a: "You can pay less for Relevance AI by choosing annual billing, which saves 33%, once you know the plan fits. Bring your own AI keys so your agents skip Vendor Credits. Stay subscribed so unused Vendor Credits keep rolling over. Watch your Action count each month, since extra Actions cost $80 per 1,000 and can add up fast on the Pro plan."
   - q: "What is a good option for small businesses that need more than sales agents?"
-    a: "Morning Telos is a good option for small businesses that need more than sales agents. Its AI employees work across sales, support, email, social posts, SEO, and app automations, and the Starter plan costs $49/month. If you want to build your own agents across thousands of apps, Zapier Agents is a good fit."
+    a: "Morning Telos is a good option for small businesses that need more than sales agents. Its AI employees work across sales, support, email, social posts, SEO, and app automations, and the plan costs $59/month. If you want to build your own agents across thousands of apps, Zapier Agents is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Sales follow-up at one flat monthly price"
@@ -166,12 +166,12 @@ Relevance AI and other AI agent tools charge by different units, so compare the 
 | Tool | Starting price | Free plan or trial | How it charges |
 |---|---|---|---|
 | Relevance AI | $19/month billed annually | None | Per organization, plus Actions and Vendor Credits |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=relevance-ai-pricing) (Starter) | 14-day free trial, no card | Flat monthly price; Pro is $149/month |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=relevance-ai-pricing) | 14-day free trial, no card | Flat monthly price; bigger credit sizes available |
 | Lindy | [$49.99/month per active user](https://www.lindy.ai/pricing) | Free plan with $50 in credits for 7 days | Per active user, with credits |
 | Zapier Agents | [From $19.99/month billed yearly](https://zapier.com/pricing) | Free plan | Tasks and activities |
 | Artisan | [$250/month billed annually](https://www.artisan.co/pricing) (Intern) | Free plan with 300 credits a month | Credits for leads contacted |
 
-**Morning Telos** charges a flat $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card needed. Monthly AI credits come with each plan (2,400 on Starter, 10,000 on Pro), so there are no Actions to count. Its 8 AI employees are ready-made, so you don't need to build agents. [Midas](/ai-employees/ai-sales-rep/), the sales rep, replies to new leads, books the call, and follows up on every quote from your Gmail or Outlook. He also keeps HubSpot, Pipedrive, or Salesforce up to date. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from your connected apps. Morning Telos isn't a good fit if you want to design your own custom agents. It also doesn't make or answer phone calls, which Relevance AI's calling agents on Team can do. For a detailed comparison, see [Morning Telos vs Relevance AI](/blog/morning-telos-vs-relevance-ai/).
+**Morning Telos** charges $59/month with 4,000 AI credits, after a 14-day free trial and no card needed. 4,000 AI credits come with the plan each month, so there are no Actions to count. Its 8 AI employees are ready-made, so you don't need to build agents. [Midas](/ai-employees/ai-sales-rep/), the sales rep, replies to new leads, books the call, and follows up on every quote from your Gmail or Outlook. He also keeps HubSpot, Pipedrive, or Salesforce up to date. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from your connected apps. Morning Telos isn't a good fit if you want to design your own custom agents. It also doesn't make or answer phone calls, which Relevance AI's calling agents on Team can do. For a detailed comparison, see [Morning Telos vs Relevance AI](/blog/morning-telos-vs-relevance-ai/).
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 

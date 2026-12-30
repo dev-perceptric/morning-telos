@@ -134,7 +134,7 @@ Help desks are most useful when several people share a queue. If you answer cust
 
 ![Morning Telos Approvals page with drafts waiting for the owner's OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-[Irene](/ai-employees/ai-customer-support/) is the AI customer support employee in Morning Telos. She reads new customer emails in Gmail, Outlook, or Zendesk and writes replies based on your policies. If she doesn't have the answer, she asks you. Pricing is flat per workspace: $49/month on Starter or $149/month on Pro. Both plans include monthly AI credits and seven other AI employees, such as [Midas](/ai-employees/ai-sales-rep/), who replies to new leads.
+[Irene](/ai-employees/ai-customer-support/) is the AI customer support employee in Morning Telos. She reads new customer emails in Gmail, Outlook, or Zendesk and writes replies based on your policies. If she doesn't have the answer, she asks you. Pricing is flat per workspace: $59/month with 4,000 AI credits. Both plans include monthly AI credits and seven other AI employees, such as [Midas](/ai-employees/ai-sales-rep/), who replies to new leads.
 
 Morning Telos doesn't connect to Freshdesk, and it doesn't include live chat, a ticket portal, or phone support.
 

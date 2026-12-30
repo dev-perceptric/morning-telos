@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with site visits booked for the week (example data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Site visits and bid follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI scheduling tool for contractors that need site visits booked and bids followed up. [Cleo](/ai-employees/ai-scheduling-assistant/), its AI scheduling assistant, books site visits in Google Calendar or Calendly and plans your week. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to project inquiries and follows up on bids. [Archon](/ai-employees/ai-automation-builder/) connects the apps you already use. It isn't a Gantt chart or job costing system, so it works best alongside your construction software.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-contractors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-contractors)
+      - 10,000 credits: $149/month
     best_for: "Contractors who want help with sales scheduling, from the first email to the signed bid."
 
   - name: "Buildertrend"

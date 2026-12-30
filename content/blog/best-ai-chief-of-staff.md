@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads and what moved them (sample data)"
     known_for: "AI chief of staff and seven specialists"
     best_for_short: "Owners who run a small team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI chief of staff for owners of small teams that need both a weekly plan and help completing it. Alexander plans the week from real numbers in your connected apps, then assigns each task to one of seven other AI employees. Midas handles sales, Irene handles support, and Cleo handles scheduling. Alexander reads your apps but doesn't change anything in them. The monthly price is flat per workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chief-of-staff)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chief-of-staff)
+      - 10,000 credits: $149/month
     best_for: "Owners of small teams who want an AI chief of staff to plan the week from real numbers and assign work to AI employees."
 
   - name: "Lindy"

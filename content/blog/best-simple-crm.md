@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with one lead's history and what happens next (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners who don't update a CRM"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for busy owners who need lead tracking and follow-up without updating a CRM themselves. You connect your email, and Midas keeps the lead list, logs conversations, and records the next step. He also drafts follow-up emails, and you can ask for changes in chat. Cleo books the meetings. It isn't a sales database for large teams, and it doesn't handle calls or texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-simple-crm), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-simple-crm), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Busy owners who stopped using a CRM because it took too long to keep up to date."
 
   - name: "Less Annoying CRM"

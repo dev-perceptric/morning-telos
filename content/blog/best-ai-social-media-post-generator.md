@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "A planned week of posts from one idea"
     best_for_short: "Owners who want finished, scheduled posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media assistant for small businesses that want finished posts on the calendar. Its AI employee Leo turns a single idea into a planned week of posts for each network, schedules them, and reports what worked. Cyrus can turn the same news into an email. It has no built-in photo or video editor, so you supply the visuals.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-social-media-post-generator)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-social-media-post-generator)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want one idea turned into scheduled posts on every network."
 
   - name: "Predis.ai"

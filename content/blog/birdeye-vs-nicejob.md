@@ -148,7 +148,7 @@ Morning Telos is a team of AI employees for small service businesses that don't 
 
 ![Morning Telos Approvals page with a drafted customer email waiting for a yes, an edit, or a skip (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Irene, the customer support employee, emails customers after a job to ask how it went and invite a review. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to people who found you through those reviews and follows up on their quotes. Morning Telos costs $49/month on Starter, whatever the size of your crew.
+Irene, the customer support employee, emails customers after a job to ask how it went and invite a review. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), replies to people who found you through those reviews and follows up on their quotes. Morning Telos costs $59/month, whatever the size of your crew.
 
 It doesn't replace every feature of a review tool. It has no text requests, website widgets, or listing checks, and when it drafts an answer to a review, you post it yourself. You can also use NiceJob for reviews and Morning Telos for email.
 

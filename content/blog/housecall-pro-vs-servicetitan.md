@@ -142,7 +142,7 @@ Morning Telos is a team of 8 AI employees that handles this kind of office work.
 
 ![Morning Telos Approvals page with an estimate follow-up waiting for an OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-It isn't field service software. It has no dispatch board or invoicing, and it doesn't take calls or send texts, so you'd use it alongside Housecall Pro or ServiceTitan. Plans start at $49/month. For details, see the [home services page](/solutions/home-services/).
+It isn't field service software. It has no dispatch board or invoicing, and it doesn't take calls or send texts, so you'd use it alongside Housecall Pro or ServiceTitan. The plan is $59/month. For details, see the [home services page](/solutions/home-services/).
 
 ## Which Should You Choose?
 

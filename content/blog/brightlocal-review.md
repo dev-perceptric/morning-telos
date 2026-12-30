@@ -141,7 +141,7 @@ It's less useful for online-only stores, for national brands that need listings 
 
 Owners usually look for BrightLocal alternatives because they want one feature in more depth or because they want more of the work done for them.
 
-1. **[Morning Telos](/)**: AI employees that work in the email, calendar, and CRM you already use. [Theseus](/ai-employees/ai-seo-specialist/) tracks your keywords and AI mentions, then gives you a content plan. The rest of the team replies to leads, follows up on quotes, and writes review request emails. Starter is [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brightlocal-review). It has no map grid and doesn't manage listings.
+1. **[Morning Telos](/)**: AI employees that work in the email, calendar, and CRM you already use. [Theseus](/ai-employees/ai-seo-specialist/) tracks your keywords and AI mentions, then gives you a content plan. The rest of the team replies to leads, follows up on quotes, and writes review request emails. The plan is [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brightlocal-review). It has no map grid and doesn't manage listings.
 2. **[Whitespark](https://whitespark.ca/)**: Local tools sold one at a time, with rank tracking from [$17/month](https://whitespark.ca/pricing/). See [BrightLocal vs Whitespark](/blog/brightlocal-vs-whitespark/).
 3. **[Local Falcon](https://www.localfalcon.com/)**: Bigger grids, up to 21x21, from [$24.99/month](https://www.localfalcon.com/pricing).
 4. **[Localo](https://localo.com/)**: A short list of guided tasks each week for a single profile, at [$39/month](https://localo.com/pricing).

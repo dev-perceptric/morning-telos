@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with the jobs the team runs on a schedule (sample data)"
     known_for: "Review request emails and reply drafts"
     best_for_short: "Roofers who want requests sent by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a review request tool for roofing companies that want more reviews without adding office staff. Cyrus sends review request emails to past customers from your own inbox, and the team drafts replies for you to paste into Google. Midas also follows up on large replacement quotes. It sends email only and doesn't post replies on review sites. The price is a flat monthly rate.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-roofers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-roofers)
+      - 10,000 credits: $149/month
     best_for: "Roofing owners who want review requests sent from their own inbox and replies drafted."
 
   - name: "NiceJob"

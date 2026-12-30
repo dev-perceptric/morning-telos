@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than SocialBee?"
     a: "It depends on how long your posts stay useful. SocialBee is a better fit if most of your posts are tips that apply all year, since it can repeat them on a schedule. Morning Telos is a better fit if your business changes from week to week. Leo writes posts from what's new, and the rest of the AI team helps with emails, leads, and appointments."
   - q: "Which is cheaper, Morning Telos or SocialBee?"
-    a: "SocialBee is cheaper. Bootstrap costs $29 a month, or $290 for a year, and covers 5 profiles and 1 user. Morning Telos starts at $49 a month. SocialBee's Accelerate plan is also $49 a month. At that price, you'd be comparing 10 social profiles in SocialBee with an AI team that also works on email, leads, and support."
+    a: "SocialBee is cheaper. Bootstrap costs $29 a month, or $290 for a year, and covers 5 profiles and 1 user. Morning Telos starts at $59 a month, and SocialBee's Accelerate plan is $49. At those prices, you'd be comparing 10 social profiles in SocialBee with an AI team that also works on email, leads, and support."
   - q: "Can I switch from SocialBee to Morning Telos?"
     a: "Yes. Before you cancel, export or copy the evergreen posts in each SocialBee category. Add the best 20 to your Morning Telos Knowledge as examples of what you say and how you say it. Then pause your SocialBee categories one at a time, so the two tools never post the same tip on the same day."
   - q: "Does Morning Telos or SocialBee have a free plan?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** SocialBee is the better choice if most of your posts stay relevant all year, because it sorts them into categories and repeats them for you. It starts at [$29/month](https://socialbee.com/pricing/). Morning Telos, from $49/month, is better if your posts depend on what's happening this week, or if you also need help with emails and leads. Its social media employee, Leo, writes new posts.
+> **Short answer:** SocialBee is the better choice if most of your posts stay relevant all year, because it sorts them into categories and repeats them for you. It starts at [$29/month](https://socialbee.com/pricing/). Morning Telos, from $59/month, is better if your posts depend on what's happening this week, or if you also need help with emails and leads. Its social media employee, Leo, writes new posts.
 
 Morning Telos and SocialBee both help small businesses post regularly on social media, but in different ways. [SocialBee](https://socialbee.com/) is a scheduler that sorts your posts by topic and repeats the evergreen ones. Morning Telos is an AI team, and Leo, its social media employee, plans new posts each week from what's happening in your business.
 
@@ -43,7 +43,7 @@ You'll also find a quick way to check which tool fits your content, plus tips fo
 | | Morning Telos | SocialBee |
 |---|---|---|
 | Best for | Owners who need new posts each week and have no time to write them | Experts with a library of evergreen advice |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-socialbee) | [$29/month, or $290 a year](https://socialbee.com/pricing/) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-socialbee) | [$29/month, or $290 a year](https://socialbee.com/pricing/) |
 | Free trial | 14 days, no card | 14 days of Pro, no card |
 | How it keeps you posting | New drafts every week | Categories that repeat on a schedule |
 | AI setup | Reads your website, then works from your notes and edits | Copilot reads your website and suggests categories and posts |
@@ -126,12 +126,12 @@ A human specialist can use judgment and ask questions an AI might miss. They als
 | SocialBee Bootstrap | [$29](https://socialbee.com/pricing/) | $290 a year | 1 user, 5 profiles, 10 categories |
 | SocialBee Accelerate | $49 | $490 a year | 1 user, 10 profiles, approvals, 2 years of stats |
 | SocialBee Pro | $99 | $990 a year | 3 users in each of 5 workspaces, 25 profiles |
-| Morning Telos Starter | $49 | | Your whole team, 2,400 AI credits a month |
-| Morning Telos Pro | $149 | | Your whole team, 10,000 AI credits a month |
+| Morning Telos, 4,000 credits | $59 | | Your whole team, 4,000 AI credits a month |
+| Morning Telos, 10,000 credits | $149 | | Your whole team, 10,000 AI credits a month |
 
 SocialBee also sells agency plans with 50 or 150 profiles. An extra user is $10 a month on monthly billing.
 
-Usage limits differ. SocialBee's AI writing is unlimited, so you can generate as many captions as you need. Morning Telos credits are shared across everything the team does, and you can add more from $10 if you use them up early. One Morning Telos price also covers your whole team, so there's no charge for extra users.
+Usage limits differ. SocialBee's AI writing is unlimited, so you can generate as many captions as you need. Morning Telos credits are shared across everything the team does, and you can add more from $20 if you use them up early. One Morning Telos price also covers your whole team, so there's no charge for extra users.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-socialbee)**
 

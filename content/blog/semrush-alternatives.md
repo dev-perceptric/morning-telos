@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Owners who need an SEO content plan"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI SEO and marketing tool for small businesses that want to appear on Google and in AI answers without hiring an agency. Its AI employee Theseus researches keywords, plans the content your customers search for, and checks how AI answers mention you. Other AI employees reply to leads and plan social posts on the same flat monthly price. It isn't a full SEO research suite, so choose Ahrefs for deep backlink data.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-alternatives)
-      - Pro: $149/month, with 40 tracked AI questions instead of 15
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-alternatives)
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Small business owners who want keyword research turned into a clear content plan."
 
   - name: "Ahrefs"

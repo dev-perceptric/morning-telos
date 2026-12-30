@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up from Midas waiting for the owner's OK (example data)"
     known_for: "Eight AI employees for customer work"
     best_for_short: "Small businesses with daily customer work"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need leads answered and quotes followed up. Midas (sales) replies to new leads and follows up on open quotes from your own inbox. Alexander (chief of staff) plans the week and assigns each job. All eight AI employees share the same knowledge of your business, so you explain it once. It costs one flat price per workspace. It doesn't make slide decks, images, or videos on request, so it replaces the work around Genspark's files more than the files themselves.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=genspark-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=genspark-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that need help with leads, customer emails, and social posts."
 
   - name: "Manus"
@@ -482,7 +482,7 @@ faqs:
   - q: "Will I lose my Genspark files if I cancel?"
     a: "You can lose access to your files if you don't download them first. Your plan stays active until the end of the period you paid for, then the account moves to Free. Free accounts can't download or export files and have 1 GB of storage, so save your decks, sheets, and videos to your own drive before then. Do the same for any site on Genspark Hosting, which needs a paid plan."
   - q: "Which Genspark alternative is best for businesses that need more than files?"
-    a: "Morning Telos is the best fit for businesses that need more than files. It's an AI team for one flat monthly price, and it covers lead replies, social posts, and app automations. Starter is $49 a month after a 14-day trial. If you only need help with your own inbox and calls, Lindy is a good, more focused option."
+    a: "Morning Telos is the best fit for businesses that need more than files. It's an AI team for one flat monthly price, and it covers lead replies, social posts, and app automations. The plan is $59 a month after a 14-day trial. If you only need help with your own inbox and calls, Lindy is a good, more focused option."
 offer:
   kicker: "Morning Telos"
   title: "AI employees for the follow-up after the deck"
@@ -567,7 +567,7 @@ Genspark Plus costs [from $19.99/month billed annually](https://www.genspark.ai/
 - **Occasional decks and meeting notes:** Gamma's free credits plus Fathom's free plan cost $0. You save the full $24.99, at least until the Gamma credits run out.
 - **Reports, simple slides, and spreadsheets:** Claude Pro does all of these for $20 billed monthly, about $5 less.
 - **Research, images, and short videos:** ChatGPT Plus and CapCut Pro add up to $39.99. Here, Genspark is cheaper by $15.
-- **Lead replies and customer emails:** Morning Telos starts at $49. This is separate work, so some owners also keep Genspark's free plan or Gamma.
+- **Lead replies and customer emails:** Morning Telos starts at $59. This is separate work, so some owners also keep Genspark's free plan or Gamma.
 
 To decide, count the Genspark agents you use every week. With one or two, separate tools usually cost less. With three or more, the bundle is often the better value, and staying on Genspark makes sense. Our [Genspark pricing guide](/blog/genspark-pricing/) explains the credits in detail.
 

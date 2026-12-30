@@ -16,7 +16,7 @@ faqs:
   - q: "Does Scrunch AI or Profound offer a free trial?"
     a: "Scrunch has a 7-day free trial of Core. It asks for a card and turns into a paid plan unless you cancel, so set a reminder for day six. Its AI visibility audit is also free and needs no card. Profound starts with a demo, and you can ask the team about testing it on your brand."
   - q: "What can a small business use in place of Profound or Scrunch AI?"
-    a: "Morning Telos is a good alternative for a small business. It includes AI answer checks from $49/month, along with AI employees for sales, support, and marketing. It won't change how your site is served to AI bots, so choose Scrunch if that's the problem you need to solve."
+    a: "Morning Telos is a good alternative for a small business. It includes AI answer checks from $59/month, along with AI employees for sales, support, and marketing. It won't change how your site is served to AI bots, so choose Scrunch if that's the problem you need to solve."
 offer:
   kicker: "Morning Telos"
   title: "Track your business in AI answers"
@@ -132,7 +132,7 @@ A local business with a simple website rarely needs a separate version of its pa
 
 ![Theseus showing planned SEO topics for approval in Morning Telos (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-You can track 15 questions on Starter at $49/month, or 40 on Pro at $149/month. Bot traffic reports aren't included, and you or your writer would create the pages. For drafts, you could add [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-vs-scrunch-ai), from the team behind Morning Telos. It writes articles based on the questions where AI leaves you out, and plans begin at $29/month.
+You can track 15 questions at $59/month, or 40 at $149/month. Bot traffic reports aren't included, and you or your writer would create the pages. For drafts, you could add [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-vs-scrunch-ai), from the team behind Morning Telos. It writes articles based on the questions where AI leaves you out, and plans begin at $29/month.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=profound-vs-scrunch-ai)**
 

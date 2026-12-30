@@ -139,7 +139,7 @@ AG_IC = {"planning": IC["chart"], "sales": IC["money"], "support": IC["chat"], "
 JOB = {k: name for k, name, *_ in A.JOBS}
 SHARED_FAQS = [
     ("Do I approve everything first?", "Yes. Every email, post, invite and automation comes to you for approval first. Once you trust the work, you can turn on autopilot."),
-    ("How much does it cost?", "It's free for 14 days, and all you need is an email address. After that, Starter is $49 a month and Pro is $149 a month."),
+    ("How much does it cost?", "It's free for 14 days, and all you need is an email address. After that, it's $59 a month for your whole team, with 4,000 credits."),
 ]
 
 

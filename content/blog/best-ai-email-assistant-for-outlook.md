@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a weekly plan of briefings, quote follow-ups, and newsletters (example data)"
     known_for: "AI employees that handle customer email"
     best_for_short: "Small firms without office staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI email team for small firms on Outlook that need customer replies and quote follow-ups handled on a schedule. Irene, the AI support agent, sorts the morning mail and drafts replies. Midas, the AI sales rep, follows up on quotes and new leads, and Cyrus sends your newsletter. It connects to your account without an add-in, so it works with any version of Outlook. There's no button inside Outlook itself.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-assistant-for-outlook)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-assistant-for-outlook)
+      - 10,000 credits: $149/month
     best_for: "Small firms on Outlook that want replies, quote follow-ups, and newsletters prepared on a schedule."
 
   - name: "Microsoft 365 Copilot"

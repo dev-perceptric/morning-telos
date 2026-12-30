@@ -146,7 +146,7 @@ Claude and Copilot mostly work when you ask them to, and you move the result to 
 
 Morning Telos handles that kind of work. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reads your connected apps and sends a briefing each morning on what changed and who's waiting. Irene drafts answers to customer questions, Midas follows up on quotes, and five more AI employees cover bookings, email campaigns, social posts, SEO, and app automations. It works with Gmail and Outlook.
 
-One plan covers your whole business, at [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=claude-vs-microsoft-copilot) for Starter or $149/month for Pro, with AI credits included each month. It doesn't rewrite contracts or fix spreadsheets, so you may still want Claude or Copilot for that work.
+One plan covers your whole business, at [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=claude-vs-microsoft-copilot) with 4,000 AI credits, with AI credits included each month. It doesn't rewrite contracts or fix spreadsheets, so you may still want Claude or Copilot for that work.
 
 ## Which Should You Choose?
 

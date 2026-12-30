@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with the week's follow-ups, review requests, and briefings (example data)"
     known_for: "AI employees for office work"
     best_for_short: "Owners who handle the admin alone"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a booking assistant for small businesses that need help with office work as well as appointments. Cleo books visits into Google Calendar and emails the reminders, while Alexander sends a morning briefing on the day ahead. Other AI employees can follow up on a quote or ask a happy customer for a review. You pay one price for the business.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-online-booking-system-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-online-booking-system-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Owners of small service businesses who handle the booking, email, and follow-up themselves."
 
   - name: "Square Appointments"
@@ -460,7 +460,7 @@ Booking system prices vary most as you add staff. These are the yearly-billing r
 
 **Five people.** SimplyBook.me is still $11.9 as long as you're under 100 bookings a month. Setmore Pro is $25, Acuity still costs $27, and Calendly rises to $50. Google Workspace is the most expensive option at this size, at $70, unless you're already paying for it as your email.
 
-Morning Telos stays at $49 at every size. That's more than a booking page costs, because the price covers eight AI employees who also handle email, leads, and marketing tasks.
+Morning Telos stays at $59 at every size. That's more than a booking page costs, because the price covers eight AI employees who also handle email, leads, and marketing tasks.
 
 ## A Five-Day Plan for Setting Up Online Booking
 

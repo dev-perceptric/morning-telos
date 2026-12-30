@@ -134,7 +134,7 @@ Morning Telos connects to both Zendesk and Help Scout, so you can use it with ei
 
 [Irene](/ai-employees/ai-customer-support/) drafts answers to tickets in Zendesk or Help Scout using the policies you've given her. Each morning she sorts the inbox into messages she can answer and messages that need you. Refund requests, legal questions, and upset customers go to a person. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, can add the open items to your morning briefing.
 
-Starter is $49/month and Pro is $149/month for the whole business, with monthly AI credits. Morning Telos isn't a help desk, so you'd keep the one you choose. It has no live chat window, and it doesn't handle calls or texts.
+The plan is $59/month with 4,000 AI credits for the whole business. Morning Telos isn't a help desk, so you'd keep the one you choose. It has no live chat window, and it doesn't handle calls or texts.
 
 If you want an inbox with an AI agent built in, consider [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zendesk-vs-help-scout), from the team behind Morning Telos. It puts email, chat, and WhatsApp in one place with a help center. Its $49/month plan covers 3 people and 300 AI conversations, and anything your team answers without AI is free.
 

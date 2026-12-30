@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (sample data)"
     known_for: "Bookings, invites, and reminders"
     best_for_short: "Booking tune-ups and estimates"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI scheduling option for HVAC companies that need tune-ups and estimates booked without hiring a dispatcher. Cleo, its AI scheduling assistant, books visits in Google Calendar or Calendly and sends the invites and reminders from your own inbox. Midas replies to replacement leads and books the call. The same team writes seasonal emails and builds app automations. It has no dispatch board for techs, and you pay one flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-hvac-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-hvac-companies)
+      - 10,000 credits: $149/month
     best_for: "HVAC owners who want visits with plan members and replacement leads booked quickly."
 
   - name: "ServiceTitan"

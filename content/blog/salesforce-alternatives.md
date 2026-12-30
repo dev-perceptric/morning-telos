@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
     known_for: "AI sales rep for lead replies and follow-up"
     best_for_short: "Owners who need help with follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Salesforce alternative for small businesses that need leads answered and quotes followed up. Midas, its AI sales rep, replies to new inquiries, books the sales call, and follows up on open quotes. Alexander, its AI chief of staff, plans your week. If you already pay for Salesforce, Midas can keep that account current instead of replacing it. It doesn't have the forecasting and quoting tools of a full CRM.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=salesforce-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=salesforce-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want help with lead replies and quote follow-up, with or without Salesforce."
 
   - name: "HubSpot"

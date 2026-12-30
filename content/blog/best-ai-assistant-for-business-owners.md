@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "Team of eight AI employees"
     best_for_short: "Owners who want daily work handled"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI business assistant for owners who need help across sales, support, scheduling, and marketing. Alexander, the AI chief of staff, answers questions with real numbers from your connected apps and plans the week. Cleo books meetings, Midas replies to leads, and Leo writes social posts. All 8 AI employees are included for a flat monthly price per workspace. It doesn't answer phone calls or send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-assistant-for-business-owners)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-assistant-for-business-owners)
+      - 10,000 credits: $149/month
     best_for: "Business owners who want an AI assistant that knows the business and assigns each job to the right AI employee."
 
   - name: "ChatGPT"

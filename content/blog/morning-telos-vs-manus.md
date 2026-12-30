@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Manus?"
     a: "It depends on the work. Morning Telos is better for daily business jobs such as lead replies, quote follow-ups, customer emails, bookings, and social posts, done by 8 ready-made AI employees. Manus is better for large one-off projects, such as a cited research report, a hosted web app, a slide deck, or an edited video."
   - q: "Which is cheaper, Morning Telos or Manus?"
-    a: "Manus costs less to start. It has a Free plan, and Pro starts at $17/month billed yearly or $20/month billed monthly for 4,000 credits. Morning Telos Starter is $49/month and Pro is $149/month, billed monthly. Manus prices rise as you buy more credits, while Morning Telos stays at one flat price per workspace."
+    a: "Manus costs less to start. It has a Free plan, and Pro starts at $17/month billed yearly or $20/month billed monthly for 4,000 credits. Morning Telos is $59/month with 4,000 AI credits, billed monthly. Manus prices rise as you buy more credits, while Morning Telos stays at one flat price per workspace."
   - q: "Can I switch from Manus to Morning Telos?"
     a: "Yes, and many owners keep both. Start the Morning Telos free trial and let it read your website. Connect your Gmail or Outlook, calendar, and CRM, then test the team for a week with real leads and customer emails. If you cancel Manus, keep in mind that sites on a custom domain go offline when the subscription ends."
   - q: "Does Morning Telos or Manus have a free plan?"
-    a: "Manus has a Free plan with 300 credits a day for Manus 2.0 Lite, plus 1,000 credits at sign-up. Morning Telos has a 14-day free trial with no card, then you choose Starter at $49/month or Pro at $149/month. Morning Telos has no free plan after the trial."
+    a: "Manus has a Free plan with 300 credits a day for Manus 2.0 Lite, plus 1,000 credits at sign-up. Morning Telos has a 14-day free trial with no card, then it's $59/month. Morning Telos has no free plan after the trial."
   - q: "Which is best for small businesses that need more than one-off projects?"
     a: "Morning Telos is the better pick for most small businesses that need more than one-off projects. Its AI employees cover sales, support, booking, email, social posts, SEO, and app automations. If you mainly need a hosted web app or a short edited video, Manus is the better fit."
 offer:
@@ -43,7 +43,7 @@ You'll find a comparison of daily business work, website and video creation, mar
 | | Morning Telos | Manus |
 |---|---|---|
 | Best for | Small businesses that want leads, customers, and posts handled every week | Individuals and teams who want large projects done from one request |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-manus) for the workspace | [$17/month billed yearly](https://manus.im/pricing) or $20/month billed monthly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-manus) for the workspace | [$17/month billed yearly](https://manus.im/pricing) or $20/month billed monthly |
 | Free plan or trial | 14-day free trial, no card | Free plan with 300 credits a day |
 | Ready-made roles | 8 AI employees, from sales rep to automation builder | One general agent you direct with prompts |
 | Websites and apps | Doesn't build websites, builds automations between your apps | Builds and hosts full-stack web apps, with custom domains on Pro |
@@ -133,10 +133,10 @@ Credits reset each cycle and don't roll over, and both Chat and Agent mode use t
 Morning Telos has these plans:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
 
-Morning Telos bills monthly for the whole workspace and includes all 8 AI employees on both plans.
+Morning Telos bills monthly for the whole workspace and includes all 8 AI employees.
 
 **Who wins:** Manus, if you want a free plan or a low starting price for project work. Morning Telos, if you want one predictable bill for a full team.
 

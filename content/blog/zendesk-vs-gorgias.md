@@ -124,7 +124,7 @@ If you get about ten customer emails a day, support may be only one part of your
 
 ![Morning Telos chat with the email teammate preparing a campaign (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos covers that wider list with eight AI employees. [Irene](/ai-employees/ai-customer-support/) drafts replies about shipping times and returns from the policies you give her, in Gmail, Outlook, or Zendesk. She passes refund requests to you. [Cyrus](/ai-employees/ai-email-marketing/) writes your email campaigns. One workspace is $49/month on Starter or $149/month on Pro, and both come with a monthly pool of AI credits.
+Morning Telos covers that wider list with eight AI employees. [Irene](/ai-employees/ai-customer-support/) drafts replies about shipping times and returns from the policies you give her, in Gmail, Outlook, or Zendesk. She passes refund requests to you. [Cyrus](/ai-employees/ai-email-marketing/) writes your email campaigns. One workspace is $59/month with 4,000 AI credits, and both come with a monthly pool of AI credits.
 
 Morning Telos doesn't replace your store tools. It doesn't connect to Gorgias or change orders, and it doesn't chat with shoppers on your site or answer the phone.
 

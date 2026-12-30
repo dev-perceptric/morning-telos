@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (sample data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Owners booking client meetings"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI scheduling and sales team for small businesses that need client meetings booked into Google Calendar. Cleo, the scheduling assistant, finds open times, books the meeting, and sends invites and reminders from Gmail or Outlook. Midas, the sales rep, replies to new leads, and Alexander, the chief of staff, plans the week. The price is flat per workspace. It isn't a dispatch board for field crews.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-google-calendar)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-google-calendar)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want client meetings booked into Google Calendar, with invites and reminders sent."
 
   - name: "Reclaim.ai"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos, with next week's five posts ready for the owner to review (example data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Getting your own clients"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and scheduling platform for salons and spas that need more clients of their own. Leo, the social media employee, plans your posts. Midas replies to inquiries and follows up, and Cleo books the visit. It isn't a salon calendar, so you'd use it with one. It works well alongside Fresha, because bookings from your own links have no commission there. The price is a flat monthly fee, with no charge for new clients.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=fresha-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=fresha-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Salon and spa owners who want to attract their own clients instead of paying a fee for each new one."
 
   - name: "Booksy"

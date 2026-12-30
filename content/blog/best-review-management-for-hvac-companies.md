@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with the jobs the team runs on a schedule (sample data)"
     known_for: "Review request emails and reply drafts"
     best_for_short: "HVAC shops that want requests sent for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for HVAC companies that need review requests sent and replies written without hiring office staff. Cyrus emails review requests to recent customers from your own inbox. The team also drafts replies for you to paste into Google. The same plan covers quote follow-ups and tune-up campaigns for one flat monthly price. It doesn't send text requests or post replies on review sites, so it suits shops that contact customers by email.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-hvac-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-hvac-companies)
+      - 10,000 credits: $149/month
     best_for: "HVAC owners who want review requests sent and reply drafts written in their voice."
 
   - name: "Podium"

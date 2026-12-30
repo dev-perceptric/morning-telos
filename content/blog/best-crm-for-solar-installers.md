@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos routines page with weekly quote follow-ups and lead checks (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Installers with unsigned proposals"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for local solar installers that need every lead and proposal followed up without a dedicated sales team. Midas, the sales rep, follows up on proposals on a schedule you set. Cleo, the scheduling employee, books consultations and site surveys. Irene, the customer support employee, drafts answers to customer emails. It works alongside your existing CRM and design software, and it doesn't include solar design, permits, or crew dispatch.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-solar-installers)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-solar-installers)
+      - 10,000 credits: $149/month
     best_for: "Small and mid-size solar companies whose leads often stop replying after the proposal."
 
   - name: "Enerflo"

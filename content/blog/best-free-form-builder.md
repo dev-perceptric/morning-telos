@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with the AI employees and what each one does (example data)"
     known_for: "An AI team that answers your form leads"
     best_for_short: "Owners who need faster replies to form leads"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI follow-up team for small businesses that need form leads answered the same day. It has no form builder, so you use it with a free form from this list. When someone submits the form, Midas, the sales rep, drafts the reply, and Cleo, the scheduling assistant, offers a time to talk. It has a 14-day free trial, then a paid plan.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-form-builder)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-form-builder)
+      - 10,000 credits: $149/month
     best_for: "Owners who already get form replies and want each one answered the same day."
 
   - name: "Tally"

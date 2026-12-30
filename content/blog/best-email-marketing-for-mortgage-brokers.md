@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Approvals page in Morning Telos with a draft held because it mentions financing terms (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "Independent brokers"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for mortgage brokers that need borrower and partner emails written without running another app. Cyrus, the AI email marketer, writes notes to past borrowers, and Midas, the AI sales rep, drafts answers to new inquiries and checks in with people who are still house hunting. Your compliance contact can read drafts before borrowers do. One flat price covers the whole team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-mortgage-brokers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-mortgage-brokers)
+      - 10,000 credits: $149/month
     best_for: "Independent brokers who want emails drafted for them and a clear review step before each send."
   - name: "BNTouch"
     url: "https://bntouch.com/"

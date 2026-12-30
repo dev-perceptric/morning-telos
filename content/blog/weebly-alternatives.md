@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Team page in Morning Telos, with Leo, Theseus, Cyrus, and Archon the Connector and what each one does (example data)"
     known_for: "AI employees that handle leads and marketing"
     best_for_short: "Owners who need help with leads and marketing"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need help with the leads and marketing around a website. It isn't a website builder, so you'll still need one of the tools below for the site itself. Archon connects your site's form to your CRM, Midas drafts replies to new leads, and Theseus tracks your rankings while you change platforms. One flat monthly price covers the whole team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=weebly-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=weebly-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that already know which builder they want and need help with leads, emails, and posts."
 
   - name: "Square Online"

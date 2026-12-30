@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Sintra AI?"
     a: "It depends on the work you need done. Sintra AI is a good fit for solo owners who want help making content, images, short video ads, and slide decks from one chat. Morning Telos fits owners who want lead replies, quote follow-ups, support emails, and bookings handled in their own inbox, calendar, and CRM."
   - q: "Which is cheaper, Morning Telos or Sintra AI?"
-    a: "The answer depends on whether Sintra has a sale on. Its list prices are $52/month on the 12-month plan, paid upfront, or $97 month to month. A December 2026 sale cut those to $15.60 and $48.50, which makes Sintra cheaper if you prepay a year. Morning Telos is $49/month for Starter or $149/month for Pro, billed monthly, so the two cost about the same month to month during the sale."
+    a: "The answer depends on whether Sintra has a sale on. Its list prices are $52/month on the 12-month plan, paid upfront, or $97 month to month. A December 2026 sale cut those to $15.60 and $48.50, which makes Sintra cheaper if you prepay a year. Morning Telos is $59/month with 4,000 AI credits, billed monthly, so Sintra costs about $10 less month to month during the sale."
   - q: "Can I switch from Sintra AI to Morning Telos?"
     a: "Yes. Start the 14-day Morning Telos trial while your Sintra plan is still active. Morning Telos reads your website at sign-up, so it learns your services and tone without a manual import. Copy any brand notes or files from Sintra's Brain AI into Morning Telos Knowledge, connect your inbox and calendar, and then test it on one real job."
   - q: "Does Morning Telos or Sintra AI have a free plan?"
@@ -43,7 +43,7 @@ This guide compares their roles, app connections, content tools, approvals, busi
 | | Morning Telos | Sintra AI |
 |---|---|---|
 | Best for | Small businesses that want help with leads, customers, and posts | Solo owners and small teams who want content and media help from one chat |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup) (Starter, billed monthly) | [$52/month](https://sintra.ai/pricing) list price on the 12-month plan, paid upfront ($15.60 in a December 2026 sale) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup) billed monthly | [$52/month](https://sintra.ai/pricing) list price on the 12-month plan, paid upfront ($15.60 in a December 2026 sale) |
 | Free plan or trial | 14-day free trial, no card | No free trial; 14-day money-back guarantee |
 | AI roles | 8 AI employees, including a chief of staff and a sales rep | 12 AI helpers, from social media to recruiting |
 | Business memory | Learns from your website, plus Knowledge and Memory you can edit | Brain AI with a Brand Kit, uploaded files, and saved notes |
@@ -119,13 +119,13 @@ Every Sintra X plan includes all 12 helpers, 250 credits a month, unlimited team
 
 Those are Sintra's list prices, the crossed-out numbers in the screenshot. Sintra's page showed a sale when we checked on December 22, 2026: $15.60/month on the 12-month plan, $23.60 on 3 months, and $48.50 month to month. No end date was shown. Sintra runs sales often, so check its page on the day you decide.
 
-Morning Telos has two plans, both billed monthly:
+Morning Telos has one plan, billed monthly:
 
 - Free trial: 14 days, no card
-- Starter: $49/month
-- Pro: $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- The plan: $59/month
+- More credits: $149 a month for 10,000, or $295 for 20,000
 
-Compared with Sintra's list prices, Morning Telos Starter costs about half as much month to month. If you pay a year upfront, the prices are close, so base your choice on the work you need done. For a full breakdown of Sintra's credit plans, see the [Sintra AI pricing guide](/blog/sintra-ai-pricing/).
+Compared with Sintra's list prices, Morning Telos costs about 40% less month to month. If you pay a year upfront, Sintra costs a little less, so base your choice on the work you need done. For a full breakdown of Sintra's credit plans, see the [Sintra AI pricing guide](/blog/sintra-ai-pricing/).
 
 **Who wins:** Morning Telos for a free trial and a lower monthly list price. Sintra AI for unlimited workspaces on one plan.
 

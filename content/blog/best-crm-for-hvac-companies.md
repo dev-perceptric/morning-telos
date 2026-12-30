@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Lead and quote follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a CRM option for HVAC companies that need faster lead replies and consistent quote follow-up. Midas, its AI sales rep, replies to new inquiries, books the call, and follows up every replacement quote. Cyrus sends tune-up emails, and Leo posts to your social accounts. It works best for owners who want more booked jobs in busy seasons without hiring office staff. You pay one flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-hvac-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-hvac-companies)
+      - 10,000 credits: $149/month
     best_for: "HVAC owners who want every new lead answered and every quote followed up."
 
   - name: "ServiceTitan"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads and what moved them (sample data)"
     known_for: "Social posts and customer email"
     best_for_short: "Shops and service businesses"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI tool for local shops and service businesses that need regular marketing and faster email replies. Leo, the social media manager, plans and schedules posts. Irene, the customer support employee, answers customer emails in your voice, and Cyrus writes email campaigns. All eight AI employees learn your services and service area from your website and share one flat monthly price. It doesn't answer calls or send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-local-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-local-business)
+      - 10,000 credits: $149/month
     best_for: "Local businesses that want AI to publish social posts, answer customer emails, and contact past customers."
 
   - name: "ChatGPT"
@@ -472,7 +472,7 @@ For tools beyond local marketing, see the [15 best AI tools for small business](
 
 AI tools for local businesses charge per account, per location, per seat, or by usage. Two similar tools can cost very different amounts once you add locations, staff, and extras. Here is how the tools on this list charge.
 
-- **Flat price per account:** Morning Telos costs $49 a month for Starter or $149 for Pro. NiceJob starts at $95 a month, and Podium starts at $399 a month.
+- **Flat price per account:** Morning Telos costs $59 a month with 4,000 AI credits. NiceJob starts at $95 a month, and Podium starts at $399 a month.
 - **Per location:** BrightLocal starts at $31 a month for 1 location billed annually, and the price rises with each location. Birdeye also prices per location, but you need a quote to see it.
 - **By list size:** Mailchimp starts at $13 a month for 500 contacts, and the price rises as your list grows.
 - **By conversations:** Tidio prices by the number of chats each month, with up to 10 seats on Starter and Growth.

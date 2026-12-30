@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus's page in Morning Telos, with a content plan waiting for review (example data)"
     known_for: "Drafted replies, topic plans, and posts"
     best_for_short: "Solo lawyers and small firms"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing tool for solo lawyers and small firms that need regular marketing without hiring staff. Midas, the sales rep, drafts replies to new inquiries. Theseus, the SEO employee, plans article topics around the questions people search for, and Leo, the social media employee, writes your LinkedIn posts. A lawyer is responsible for what the firm says in public, so you can review and edit each draft. Legal questions are always passed to you.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-lawyers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-lawyers)
+      - 10,000 credits: $149/month
     best_for: "Solo lawyers and small firms with no time or staff for marketing."
 
   - name: "Lawmatics"

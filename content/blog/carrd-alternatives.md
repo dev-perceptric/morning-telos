@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a December newsletter waiting for review and new subscribers welcomed (example data)"
     known_for: "AI employees for sign-up follow-up"
     best_for_short: "Owners who need help after the sign-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for owners who need help with the emails and posts around a landing page. Cyrus writes the welcome email, Leo drafts the posts that bring visitors to your page, and Archon connects your form to your email list. One flat price covers the whole team. It has no page editor, so you'll need Carrd or another page builder from this list alongside it.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=carrd-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=carrd-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who like their current page and want help with the emails and posts around it."
 
   - name: "Framer"

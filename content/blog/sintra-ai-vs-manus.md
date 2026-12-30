@@ -146,7 +146,7 @@ Neither Sintra nor Manus focuses on answering leads and customers. If price requ
 
 Morning Telos is an AI team for that work. [Irene](/ai-employees/ai-customer-support/) answers customers from your business knowledge and passes sensitive questions to you. Midas replies to leads and follows up on quotes, and Cleo reschedules appointments. [Leo](/ai-employees/ai-social-media-manager/) manages your social posts on eight networks. [Alexander, your AI chief of staff](/ai-employees/ai-chief-of-staff/), coordinates the team. He can report on your week with numbers from your connected apps, then assign the next tasks to the right AI employee.
 
-Morning Telos won't build websites, apps, or slide decks, so Manus is the better choice for those. It costs [$49/month](https://chat.morningtelos.com/#signup) for Starter or $149/month for Pro, billed monthly. Each plan includes monthly AI credits, and you can add more in a busy month.
+Morning Telos won't build websites, apps, or slide decks, so Manus is the better choice for those. It costs [$59/month](https://chat.morningtelos.com/#signup) with 4,000 AI credits, billed monthly. Each plan includes monthly AI credits, and you can add more in a busy month.
 
 ## Sintra AI or Manus: Which Should You Choose?
 

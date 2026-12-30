@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Approvals screen in Morning Telos, where next week's Facebook posts from Leo wait beside other drafts (example data)"
     known_for: "Posts written and scheduled by AI"
     best_for_short: "Local businesses with an inactive Page"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       [Morning Telos](https://morningtelos.com/) is a Facebook post scheduler and AI team for small businesses that need an active Page but don't have time to write posts. Leo, its AI social media manager, plans the week's posts, writes them in your voice, and schedules each one. Instagram and six other networks are included. Other AI employees help with customer questions and new leads for the same flat price. It doesn't post in Facebook Groups.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-facebook-post-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-facebook-post-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Local businesses that want an active Facebook Page and have no time to write the posts themselves."
 
   - name: "Meta Business Suite"

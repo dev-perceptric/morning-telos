@@ -15,7 +15,7 @@ entries:
     shot_alt: "Work from the AI team lined up for a yes or no in Morning Telos (example data)"
     known_for: "A GEO plan based on real AI answers"
     best_for_short: "Owner-led businesses"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for owner-led businesses that need a clear plan for appearing in AI answers. Theseus, the AI SEO specialist, reads the full answer to your customers' questions and compares the recommended business with yours. He then plans the page or listing that could close the gap. Leo handles social media and Irene handles customer support on the same flat monthly plan. Theseus plans articles but doesn't write them.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-generative-engine-optimization-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-generative-engine-optimization-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who want to know why AI recommends a competitor and what to do about it this month."
 
   - name: "Arrowsterr"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with questions resolved by AI, a customer rating, and new leads (example data)"
     known_for: "Replies based on your own policies"
     best_for_short: "Owners with no support team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is customer service software for small businesses that need replies written and appointments booked without a support team. Irene answers customer emails, Cleo arranges appointment times, and Midas follows up on sales. The team can also ask customers for reviews and turn common questions into an FAQ. It charges a flat monthly price and isn't designed for call centers.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-customer-service-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-customer-service-software)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who handle customer service themselves and want replies drafted for them."
 
   - name: "Zendesk"
@@ -504,7 +504,7 @@ faqs:
   - q: "What's the difference between customer service software and a help desk?"
     a: "A help desk is one type of customer service software. It turns each request into a numbered ticket and tracks it until it's solved. Customer service software is the broader category, which also includes phone systems, texting apps, shared inboxes, and AI assistants. If your requests take several days to resolve, a help desk is a good place to start."
   - q: "How much does customer service software cost for a small business?"
-    a: "Customer service software costs roughly $20 to $150 a month for a team of one to three. Per-person tools such as Zoho Desk and Freshdesk begin at $7 to $19 each, while flat plans such as MagpieReply and Morning Telos start at $49. Texting and phone platforms usually cost more. Check for AI fees, since many tools bill them separately."
+    a: "Customer service software costs roughly $20 to $150 a month for a team of one to three. Per-person tools such as Zoho Desk and Freshdesk begin at $7 to $19 each, while flat plans start at $49 for MagpieReply and $59 for Morning Telos. Texting and phone platforms usually cost more. Check for AI fees, since many tools bill them separately."
   - q: "Do I need customer service software if I only get a few messages a day?"
     a: "You may not need it yet. If you answer ten or fewer messages a day from one inbox and nothing gets missed, a few saved replies may be enough. Consider customer service software when a second person starts helping, when customers use more than one channel, or when you regularly answer messages at ten at night."
   - q: "What's the best customer service software for a small business without a support team?"
@@ -583,9 +583,9 @@ Buy for the channel with the most contacts first, and add others later. Many bus
 
 These four examples show how the tools can work together. They use the list prices from this guide, before tax and usage fees.
 
-**A plumber working alone: $49 a month, plus phone answering.** Morning Telos Starter drafts emails, follows up on open quotes, and asks for reviews. RiseLocale can answer calls that come in during a job. Its free trial lasts two weeks, so ask for the plan price before the trial ends.
+**A plumber working alone: $59 a month, plus phone answering.** Morning Telos drafts emails, follows up on open quotes, and asks for reviews. RiseLocale can answer calls that come in during a job. Its free trial lasts two weeks, so ask for the plan price before the trial ends.
 
-**A two-person Shopify store: $139 a month.** Gorgias Basic is $90 and covers 300 tickets about orders. Morning Telos Starter is $49 and handles other work, such as supplier emails, the newsletter, and social posts.
+**A two-person Shopify store: $149 a month.** Gorgias Basic is $90 and covers 300 tickets about orders. Morning Telos is $59 and handles other work, such as supplier emails, the newsletter, and social posts.
 
 **A tour company that books on WhatsApp: $79 a month.** respond.io Starter includes five users on yearly billing. Budget extra for WhatsApp's own message fees, which vary by country and type of message.
 

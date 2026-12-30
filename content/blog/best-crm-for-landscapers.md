@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
     known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Landscapers losing track of leads"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI sales and scheduling team for landscaping companies that need faster replies and consistent quote follow-up. Midas, the sales rep, answers new estimate requests, follows up on every open quote, and updates your Leads list or CRM. Cleo, the scheduling assistant, books the walk-through. The price is flat per workspace. It isn't a field service app, so you'll need another tool for job records and invoices.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-landscapers)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-landscapers)
+      - 10,000 credits: $149/month
     best_for: "Landscaping companies that want AI to handle leads, walk-throughs, and quote follow-ups."
 
   - name: "Jobber"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Email Marketing page in Morning Telos showing Cyrus's sent campaigns and one newsletter to review (example data)"
     known_for: "AI-written emails in your voice"
     best_for_short: "Stores run by one or two people"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an email marketing option for small stores that need the emails written as well as sent. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes campaigns for new arrivals, sales, and past customers. [Irene](/ai-employees/ai-customer-support/) drafts replies to order questions, and [Leo](/ai-employees/ai-social-media-manager/) turns new products into social posts. The price is flat for the whole team. It doesn't send cart reminders, so keep the one in your store turned on.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ecommerce-email-marketing)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ecommerce-email-marketing)
+      - 10,000 credits: $149/month
     best_for: "Owners who run the whole store and want emails, replies, and posts drafted for them."
 
   - name: "Klaviyo"
@@ -472,7 +472,7 @@ faqs:
   - q: "What is the best free ecommerce email marketing tool?"
     a: "The best free tool depends on your store platform. On Shopify, start with Shopify Messaging, which includes 10,000 free emails a month. On other platforms, Sender is a strong choice, because its free plan covers 2,500 subscribers with automation included. Klaviyo and Omnisend are free for up to 250 people, which is enough to test their store features before you pay."
   - q: "How much does ecommerce email marketing cost for 2,500 contacts?"
-    a: "Expect to pay between nothing and about $60 a month for 2,500 contacts. Sender's free plan covers 2,500 subscribers. SmartrMail Essentials works out to $41.25 a month at that size, and Omnisend Pro is $59. Morning Telos costs $49 for any list size, since you're paying for the whole team, although big lists will need a separate sending tool."
+    a: "Expect to pay between nothing and about $60 a month for 2,500 contacts. Sender's free plan covers 2,500 subscribers. SmartrMail Essentials works out to $41.25 a month at that size, and Omnisend Pro is $59. Morning Telos costs $59 for any list size, since you're paying for the whole team, although big lists will need a separate sending tool."
   - q: "Can I send marketing emails to everyone who has bought from me?"
     a: "Not always. The safest approach is to email only the people who agreed to marketing, usually by ticking a box at checkout. Rules differ from country to country, and some allow more than others. Order updates are separate, so those can go to every buyer. Asking clearly at checkout also gives you a list of people who want to hear from you."
   - q: "Which tool is best for a store that needs more than email?"

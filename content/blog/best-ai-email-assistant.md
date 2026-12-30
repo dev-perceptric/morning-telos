@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page showing AI employees for marketing, sales, and scheduling (example data)"
     known_for: "AI employees for customer email"
     best_for_short: "Owners who handle all the email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI email and sales team for small business owners who need customer emails answered and quotes followed up. Irene, the AI support agent, sorts the inbox and drafts replies each morning. Midas, the AI sales rep, follows up on quotes and leads, and Cyrus writes newsletters and win-back emails. It works with your current mail app and doesn't replace it. One flat monthly price covers the whole business.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-assistant)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-assistant)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who want customer email, sales follow-up, and campaigns handled by one AI team."
 
   - name: "Superhuman"

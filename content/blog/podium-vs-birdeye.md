@@ -142,7 +142,7 @@ Morning Telos is an AI team for small businesses that need follow-up work done b
 
 Its AI employees can write review request emails to recent customers and draft replies to reviews for you to post. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books the call, and follows up on every quote from your Gmail or Outlook. [Irene](/ai-employees/ai-customer-support/), the customer support agent, answers customer emails from your own knowledge and passes upset customers to you.
 
-Morning Telos doesn't send texts, answer phone calls, or add a chat bubble to your website. It also doesn't post replies on Google, Yelp, or other review sites, and it doesn't manage listings. If you need those features, Podium or Birdeye is the right tool. Morning Telos costs $49/month for Starter and $149/month for Pro, with a 14-day free trial and no card.
+Morning Telos doesn't send texts, answer phone calls, or add a chat bubble to your website. It also doesn't post replies on Google, Yelp, or other review sites, and it doesn't manage listings. If you need those features, Podium or Birdeye is the right tool. Morning Telos costs $59/month with 4,000 AI credits, after a 14-day free trial and no card.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=podium-vs-birdeye)**
 

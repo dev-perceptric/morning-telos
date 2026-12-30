@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page showing AI employees for social media, SEO, email marketing, and app connections (example data)"
     known_for: "AI employees with set roles"
     best_for_short: "Owners without a technical team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need daily work done without building agents. The AI employees come trained for sales, support, scheduling, and marketing. Midas answers new leads, Alexander sets the week's priorities, and Archon builds and tests app automations. The price is public and covers the whole workspace, so you don't need to book a demo. It isn't a standalone web scraper or flow builder.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gumloop-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gumloop-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI agents but have nobody available to build them."
 
   - name: "n8n"
@@ -508,7 +508,7 @@ faqs:
   - q: "Which Gumloop alternative is best for web scraping?"
     a: "Browse AI is the easiest place to start, because you click on the data you want and it keeps checking the page for changes. Bardeen is better when you need a list of people with contact details. Whichever you pick, read the website's terms first, since some sites don't allow automated collection."
   - q: "Which Gumloop alternative is best for businesses that need more than an agent builder?"
-    a: "Morning Telos is the best fit. You get an AI team with set roles, so nobody at your business has to design a flow. It covers leads, support, bookings, email, and social posts from $49 a month. If you only need rows of web data, Browse AI is a good single-purpose choice."
+    a: "Morning Telos is the best fit. You get an AI team with set roles, so nobody at your business has to design a flow. It covers leads, support, bookings, email, and social posts from $59 a month. If you only need rows of web data, Browse AI is a good single-purpose choice."
 offer:
   kicker: "Morning Telos"
   title: "AI employees that are ready to work"

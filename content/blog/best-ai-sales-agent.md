@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with a timeline of what Midas did for one lead, from the first form to the quote follow-up (example data)"
     known_for: "AI team that follows up your quotes"
     best_for_short: "Small businesses with inbound leads"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI sales agent and support team for small businesses that need every lead answered and every quote followed up. Midas, the sales rep, replies to each inquiry and follows up open quotes on the days you set. Archon connects the other apps involved in the sale. It works by email with leads you already have, so it suits businesses that get inquiries and don't need cold outreach.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sales-agent)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sales-agent)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that already get inquiries and want an agent to answer and follow up."
 
   - name: "Salesforce Agentforce"
@@ -533,7 +533,7 @@ AI sales agents are priced in at least four ways: by action, by lead, by year, o
 - **By the action:** Agentforce uses 20 credits per action at $500 for 100,000 credits, which works out to 10 cents each. For 120 leads with five steps, that's 600 actions, or about $60, plus the $5 user license.
 - **By the lead:** HubSpot's agent charges $1 when it recommends outreach. All 120 leads would cost $120 on top of your seats.
 - **By the year:** Artisan's Intern plan at $250 a month is $3,000 a year, whether or not you use it every month.
-- **Flat:** Morning Telos Starter is $49 a month for the whole workspace, and it includes 2,400 AI credits. If you use more than that, top-ups start at $10.
+- **Flat:** Morning Telos is $59 a month for the whole workspace, and it includes 4,000 AI credits. If you use more than that, top-ups start at $20.
 
 Per-action pricing suits small, well-defined tasks. Flat pricing suits owners who want the same bill each month.
 
@@ -570,4 +570,4 @@ Morning Telos is the best AI sales agent for most small businesses, because it a
 
 Whichever agent you choose, give it your real prices and clear limits, and run the ten test messages before customers use it.
 
-With [Morning Telos](/), Midas answers inquiries and follows up quotes on a schedule you set, and Archon connects the rest of your apps. The Starter plan is $49 a month, and the 14-day free trial doesn't require a card.
+With [Morning Telos](/), Midas answers inquiries and follows up quotes on a schedule you set, and Archon connects the rest of your apps. The plan is $59 a month, and the 14-day free trial doesn't require a card.

@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Keap?"
     a: "Morning Telos is better than Keap for owners whose leads send questions and expect a personal answer, because its AI employees draft each reply. Keap is better for businesses that send planned campaigns to a list of a thousand or more, or that need texting, checkout forms, and recurring payments in one account."
   - q: "Which is cheaper, Morning Telos or Keap?"
-    a: "Morning Telos costs much less than Keap. Starter is $49/month and Pro is $149/month. Keap starts at $299/month for 2 users and 1,500 contacts, and new customers also buy a setup package, currently $500. Keap includes texting and payment tools in that price, so list which of those you'd use before you compare the totals."
+    a: "Morning Telos costs much less than Keap. The plan is $59/month with 4,000 AI credits. Keap starts at $299/month for 2 users and 1,500 contacts, and new customers also buy a setup package, currently $500. Keap includes texting and payment tools in that price, so list which of those you'd use before you compare the totals."
   - q: "Can I switch from Keap to Morning Telos?"
     a: "You can switch some of your work from Keap to Morning Telos, including replies, quote follow-ups, basic email campaigns, and social posts. Morning Telos doesn't replace recurring card payments, text broadcasts, or branching sequences, so keep Keap or find another tool for them first. Export your contacts and tags early, and give Keap notice at least 10 days before your next invoice."
   - q: "Does Morning Telos or Keap have a free plan?"
@@ -24,11 +24,11 @@ offer:
   points:
     - "Replies drafted from your own prices and services"
     - "Quote follow-ups after 3 days, 7 days, and 14 days"
-    - "One price for the whole workspace, from $49/month"
+    - "One price for the whole workspace, from $59/month"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Keap is the better choice if you sell to a large list through planned campaigns and want texting, checkout forms, and payments in the same account. Morning Telos is the better choice if each lead asks something different and you want the reply written for you. At today's prices, the first year of Keap costs about $4,088 with setup, and a year of Morning Telos Starter costs $588.
+> **Short answer:** Keap is the better choice if you sell to a large list through planned campaigns and want texting, checkout forms, and payments in the same account. Morning Telos is the better choice if each lead asks something different and you want the reply written for you. At today's prices, the first year of Keap costs about $4,088 with setup, and a year of Morning Telos costs $708.
 
 Morning Telos and Keap both help small businesses follow up with leads, but they work in different ways. Keap sends the same planned campaign to many people, while Morning Telos writes an individual reply to each person.
 
@@ -43,7 +43,7 @@ This comparison is for coaches, consultants, bookkeepers, and other service busi
 | | Morning Telos | Keap |
 |---|---|---|
 | Best for | Owners who answer leads individually | Businesses that sell to a list with planned campaigns |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-keap) for the whole workspace | [$299/month](https://keap.com/pricing) for 2 users and 1,500 contacts |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-keap) for the whole workspace | [$299/month](https://keap.com/pricing) for 2 users and 1,500 contacts |
 | Setup cost | None | Required package, [currently $500](https://keap.com/resources/implementation-services) |
 | Free trial | 14 days, no card | 14 days, no card, up to 25 emails |
 | Texting and a phone line | No | Yes, with limits outside the U.S. |
@@ -117,14 +117,14 @@ Keap charges a setup fee on top of its monthly price, so compare the full cost o
 |---|---|---|---|
 | Keap, 2 users and 1,500 contacts | [$299](https://keap.com/pricing) | $500 | $4,088 |
 | Keap, 2 users and 2,500 contacts | $335 | $500 | $4,520 |
-| Morning Telos Starter | $49 | $0 | $588 |
-| Morning Telos Pro | $149 | $0 | $1,788 |
+| Morning Telos, 4,000 credits | $59 | $0 | $708 |
+| Morning Telos, 10,000 credits | $149 | $0 | $1,788 |
 
 Keap's setup package is marked down from $1,500 to $500 at the moment, so confirm the offer is still available. Extra users cost $39/month each after the first two. Texts over your allowance cost $0.015 each, or you can move to a higher tier from $24/month.
 
 The setup fee pays for help from Keap's team. The package includes a planning session, two automations launched for you, up to 15 hours of migration help, and strategy calls through your first year. That support can be worth the cost if you've struggled to finish setting up software before.
 
-Morning Telos charges one flat price for the workspace, and AI credits are included: 2,400 a month on Starter and 10,000 on Pro. If you use more in a busy month, you can choose to buy a top-up, which starts at $10.
+Morning Telos charges one flat price for the workspace, and AI credits are included: 4,000 a month for $59, or 10,000 for $149. If you use more in a busy month, you can choose to buy a top-up, which starts at $20.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-keap)**
 

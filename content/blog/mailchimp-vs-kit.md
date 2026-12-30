@@ -134,7 +134,7 @@ Some businesses send emails to start conversations with clients. For a consultan
 
 ![The AI team in Morning Telos, with each teammate's job on one page (example data)](/img/blog/shots/morning-telos-team.webp)
 
-Morning Telos isn't a publishing tool. It has no paid newsletters, sign-up forms, or landing pages, and it sends in small batches. If you have thousands of readers, keep them in Kit or Mailchimp. After a 14-day free trial, it costs $49/month on Starter or $149/month on Pro.
+Morning Telos isn't a publishing tool. It has no paid newsletters, sign-up forms, or landing pages, and it sends in small batches. If you have thousands of readers, keep them in Kit or Mailchimp. After a 14-day free trial, it costs $59/month with 4,000 AI credits.
 
 For a full campaign or launch, consider [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=mailchimp-vs-kit), from the team behind Morning Telos. It turns one goal into draft emails, posts, and a form for you to review. You can import a list from Mailchimp or Kit, including tags. It's free for 30 days, and plans start at $49/month.
 

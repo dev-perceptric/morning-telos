@@ -145,7 +145,7 @@ Acting on a report takes more time than reading it. If short videos did well, so
 
 Morning Telos handles that step. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, sends a plain-language report each Monday and drafts the next week of posts to go with it. If reach was flat, he might suggest testing short videos and have the captions ready. He can schedule them to any of eight networks.
 
-Leo works alongside seven other AI employees for one price, $49/month on Starter or $149/month on Pro, and each plan includes a set number of AI credits a month. Morning Telos has no competitor charts or ad management, and Leo doesn't publish to Google Business Profile. You can keep Metricool's free plan for the charts and use Leo for the posts.
+Leo works alongside seven other AI employees for one price, $59/month with 4,000 AI credits, and each plan includes a set number of AI credits a month. Morning Telos has no competitor charts or ad management, and Leo doesn't publish to Google Business Profile. You can keep Metricool's free plan for the charts and use Leo for the posts.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-vs-metricool)**
 

@@ -199,7 +199,7 @@ test("a viewer reads, but can't write, send, ask or change anything", async () =
 });
 
 test("out of credits says so, and nothing about the email is logged when something breaks", async () => {
-  db.tables.workspaces[0].plan = "starter";
+  db.tables.workspaces[0].plan = "base";
   db.rpcs.ai_spend = () => 999;
   assert.match((await call({ act: "write" })).notice, /AI credits/);
   thread = [];

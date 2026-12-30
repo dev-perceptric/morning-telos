@@ -102,7 +102,7 @@ test("toStaffWorkspace: plan in force from effectivePlan, money to the cent, all
   assert.equal(pro.allowance, 50);
   assert.equal(pro.stripe, true);
   // Same rule as the app everywhere else.
-  for (const r of [row(), row({ plan: "starter", status: "canceled" }), row({ plan: "pro", status: "past_due" })]) {
+  for (const r of [row(), row({ plan: "base", status: "canceled" }), row({ plan: "pro", status: "past_due" })]) {
     assert.equal(toStaffWorkspace(r, NOW).effective, effectivePlan(r, NOW).plan);
   }
 });
@@ -143,7 +143,7 @@ test("summarize: workspaces by plan in force, trials ending, failed jobs and AI 
   ].map((r) => toStaffWorkspace(r, NOW));
   const s = summarize(rows, { failedJobs: 3, aiTotal: "10.456" }, NOW);
   assert.equal(s.workspaces, 5);
-  assert.deepEqual(s.byPlan, { trial: 2, starter: 0, pro: 1, internal: 1, expired: 1 });
+  assert.deepEqual(s.byPlan, { trial: 2, base: 0, pro: 1, max: 0, internal: 1, expired: 1 });
   assert.equal(s.trialsEnding, 1);
   assert.equal(s.failedJobs, 3);
   assert.equal(s.aiMonth, 10.46);
@@ -162,7 +162,7 @@ test("isFailedJob: not done and every attempt used", () => {
 
 test("planPatch: a trial is trialing, every other plan set by hand is active, and the plan then counts", () => {
   assert.deepEqual(planPatch("trial"), { plan: "trial", status: "trialing" });
-  for (const p of ["starter", "pro", "internal"] as const) {
+  for (const p of ["base", "pro", "internal"] as const) {
     assert.deepEqual(planPatch(p), { plan: p, status: "active" });
     assert.equal(effectivePlan({ ...planPatch(p), trial_ends_at: iso(NOW - DAY) }, NOW).plan, p);
   }
@@ -180,7 +180,7 @@ test("readDays and readJobId take whole numbers in range only", () => {
 });
 
 test("actionLine says what a staff change did, in plain words", () => {
-  assert.equal(actionLine({ action: "set_plan", details: { from: { plan: "trial", status: "trialing" }, to: { plan: "pro", status: "active" } } }), "Plan changed from Free trial to Pro");
+  assert.equal(actionLine({ action: "set_plan", details: { from: { plan: "trial", status: "trialing" }, to: { plan: "pro", status: "active" } } }), "Plan changed from Free trial to 10,000 credits a month");
   assert.equal(actionLine({ action: "extend_trial", details: { days: 7 } }), "Trial extended by 7 days");
   assert.equal(actionLine({ action: "extend_trial", details: { days: 1 } }), "Trial extended by 1 day");
   assert.equal(actionLine({ action: "retry_job", details: { job: 4, kind: "provision" } }), "Job provision sent to run again");
@@ -300,9 +300,9 @@ test("staffRoute plan: known plans only, not the same one again, saved with the 
   assert.equal(ok.status, 200);
   assert.deepEqual(calls[0], { fn: "setPlan", args: [{ userId: "staff1", email: "vin@morningtelos.com" }, WS, { plan: "internal", status: "active" }] });
   // A canceled starter set back to starter is a real change: its status becomes active.
-  const { d: d2, calls: c2 } = deps({ workspaces: async () => [row({ plan: "starter", status: "canceled" })] });
-  assert.equal((await staffRoute("plan", { workspaceId: WS, plan: "starter" }, d2)).status, 200);
-  assert.deepEqual(c2[0].args[2], { plan: "starter", status: "active" });
+  const { d: d2, calls: c2 } = deps({ workspaces: async () => [row({ plan: "base", status: "canceled" })] });
+  assert.equal((await staffRoute("plan", { workspaceId: WS, plan: "base" }, d2)).status, 200);
+  assert.deepEqual(c2[0].args[2], { plan: "base", status: "active" });
   // The workspace went away between the read and the change.
   const { d: d3 } = deps({ setPlan: async () => null });
   assert.equal((await staffRoute("plan", { workspaceId: WS, plan: "pro" }, d3)).status, 404);

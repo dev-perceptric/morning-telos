@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with each lead's Gmail history and next step (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners who sell from their inbox"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need Gmail leads answered and quotes followed up. Midas, the AI sales rep, reads new inquiries, drafts a reply with your prices, and keeps each person on a list with their next step and its date. He writes quote follow-ups at 3 days, 7 days, and 14 days, and Cleo books calls into Google Calendar. The price is flat for the whole workspace. It isn't a full CRM with custom fields or sales forecasts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-gmail) for the whole workspace
-      - Pro: $149/month, with a larger monthly pool of AI credits
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-gmail) for the whole workspace
+      - 10,000 credits: $149/month
     best_for: "Small business owners who want Gmail leads answered and followed up without adding a per-seat CRM."
 
   - name: "Streak"

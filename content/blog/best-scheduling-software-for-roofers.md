@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (sample data)"
     known_for: "AI booking, invites, and reminders"
     best_for_short: "Booking inspections by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI scheduling and sales team for roofing companies that get inspection requests by email. Midas, the AI sales rep, replies to each request. Cleo, the AI scheduling assistant, offers times from Google Calendar or Calendly, then sends the invite and reminders. It learns your service area from your website. It isn't a dispatch board for crews and doesn't answer phone calls or send texts, so it works best for owners who want more inspections booked.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-roofers)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-roofers)
+      - 10,000 credits: $149/month
     best_for: "Roofing companies that want inspection and adjuster visits booked from their inbox."
 
   - name: "AccuLynx"

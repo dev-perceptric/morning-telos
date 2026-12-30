@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI-written posts and past-client emails"
     best_for_short: "Painters without marketing staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for painting contractors that need regular marketing without hiring a marketing person. Leo turns your finished jobs into a week of social posts. Cyrus writes seasonal emails to past clients, and Midas follows up on open estimates. It learns your services and prices from your website. It charges a flat monthly price per workspace, and it doesn't answer phones or send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-painters)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-painters)
+      - 10,000 credits: $149/month
     best_for: "Painting contractors who want social posts, past-client emails, and estimate follow-ups handled by one AI team."
 
   - name: "Canva"
@@ -384,7 +384,7 @@ faqs:
   - q: "How do painters get more jobs in the slow season?"
     a: "Painters can get more jobs in the slow season by starting their marketing in early fall. Email past clients about interior rooms, cabinets, and holiday touch-ups before the weather turns. Post your best interior jobs, and ask last summer's clients for reviews. Offer early dates for next spring's exteriors in January, so your calendar starts to fill before the busy season."
   - q: "How much do marketing tools for painters cost?"
-    a: "Several marketing tools for painters are free, and paid ones usually charge a monthly price. Google Business Profile and Canva Free cost nothing. Mailchimp starts at $13/month billed monthly, NiceJob at $95/month, and CompanyCam at $63/month billed yearly. Google Local Services Ads charge per lead. Morning Telos starts at $49/month and covers posts, emails, and estimate follow-ups in one plan."
+    a: "Several marketing tools for painters are free, and paid ones usually charge a monthly price. Google Business Profile and Canva Free cost nothing. Mailchimp starts at $13/month billed monthly, NiceJob at $95/month, and CompanyCam at $63/month billed yearly. Google Local Services Ads charge per lead. Morning Telos starts at $59/month and covers posts, emails, and estimate follow-ups in one plan."
   - q: "What features should marketing tools for painters include?"
     a: "Marketing tools for painters should include photo-friendly social posting, automatic review requests, simple emails to past clients, and a way to follow up on estimates. A link to your Google profile matters too. Morning Telos covers several of these, because its AI employees write posts, client emails, and estimate follow-ups in your voice."
   - q: "Which tool is best for painters who need more than a post scheduler?"

@@ -110,7 +110,7 @@ export const SEO_MESSAGES = {
   load: "We couldn't load Telos's work. Try again.",
   question: "Write the question people ask an AI.",
   questionLong: "Keep the question under 300 characters.",
-  full: (max: number) => (max ? `Your plan tracks ${max} questions, and they're all in use. Upgrade to track more.` : "Your plan has ended. Pick a plan to track questions."),
+  full: (max: number) => (max ? `Your plan tracks ${max} questions, and they're all in use. A bigger credit size on the Billing page tracks more.` : "Your plan has ended. Pick a plan to track questions."),
   keyword: "Write the topic's keyword.",
   topic: "That topic was not found.",
   status: "Pick a status.",

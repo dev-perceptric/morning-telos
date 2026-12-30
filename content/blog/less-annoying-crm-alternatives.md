@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (example data)"
     known_for: "Writes lead and quote follow-ups"
     best_for_short: "Owners who work alone"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Less Annoying CRM alternative for owners who get follow-up reminders but don't have time to write the messages. Midas, its AI sales rep, writes follow-ups in your tone with your prices. Cleo, its AI scheduling assistant, offers times that are open on your calendar. It costs more than a contact list, so it fits best when one extra sale covers the monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=less-annoying-crm-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=less-annoying-crm-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who know whom to follow up with but don't have time to write the messages."
 
   - name: "HubSpot"

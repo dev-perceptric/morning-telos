@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Small businesses that use Outlook"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need campaigns, customer replies, and lead follow-up handled from their own Outlook account. Cyrus sends email campaigns, Irene drafts customer replies, and Midas follows up on leads and quotes. It costs a flat monthly price for the workspace. It doesn't work inside Word or Excel, and it books meetings through Google Calendar or Calendly.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-outlook)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-outlook)
+      - 10,000 credits: $149/month
     best_for: "Small businesses on Outlook that want campaigns, customer replies, and lead follow-ups handled by an AI team."
 
   - name: "Microsoft 365 Copilot"

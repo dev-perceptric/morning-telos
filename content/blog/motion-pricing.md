@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Motion?"
     a: "Pay annually to save 33% on Motion. Choose a Teams plan if you work with others, since a Pro AI seat costs $19 on Teams and $29 on the Individuals plan, billed annually. If you buy a lot of extra AI credits, Business AI may cost less overall because its extra credits are cheaper."
   - q: "What is a good option for small businesses that need more than task planning?"
-    a: "Morning Telos is a good option for small businesses that need help beyond task planning. Its AI employees handle work across sales, support, email, social posts, SEO, and app automations. It costs $49/month for Starter. If you only want a simple daily planner for one person, Sunsama is a good fit."
+    a: "Morning Telos is a good option for small businesses that need help beyond task planning. Its AI employees handle work across sales, support, email, social posts, SEO, and app automations. It costs $59/month. If you only want a simple daily planner for one person, Sunsama is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Get help with the work on your task list"
@@ -155,13 +155,13 @@ Motion's price is in the middle of the planning app market. This table compares 
 | Tool | Starting price | Free plan or trial | What you pay for |
 |---|---|---|---|
 | Motion | $19/month per seat billed annually | Free trial | AI task planning and projects |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=motion-pricing) (Starter) | 14-day free trial, no card | AI employees who draft and send work |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=motion-pricing) | 14-day free trial, no card | AI employees who draft and send work |
 | Sunsama | [$17/month per person billed yearly](https://www.sunsama.com/pricing) | 14-day free trial, no card | Guided daily planning |
 | Akiflow | [$19/month billed yearly](https://akiflow.com/pricing) | 7-day free trial, card needed | Calendar, tasks, and an AI assistant |
 | ClickUp | [$9/user/month billed yearly](https://clickup.com/pricing) | Free Forever plan | Tasks, docs, chat, and AI |
 | Notion AI | [$20/month per seat billed yearly](https://www.notion.com/pricing) (Business) | Free plan with an AI trial | Docs, projects, and AI agents |
 
-**Morning Telos** costs $49/month for Starter or $149/month for Pro, billed monthly, with a 14-day free trial and no card. Motion plans your work, while Morning Telos's 8 AI employees draft and send it. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up on quotes. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings in Google Calendar or Calendly and sends invites and reminders. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and assigns each task to the right AI employee. Morning Telos has no task planner or project boards, and it doesn't answer phone calls or send texts. For a side-by-side comparison, see [Morning Telos vs Motion](/blog/morning-telos-vs-motion/).
+**Morning Telos** costs $59/month with 4,000 AI credits, billed monthly, with a 14-day free trial and no card. Motion plans your work, while Morning Telos's 8 AI employees draft and send it. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up on quotes. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings in Google Calendar or Calendly and sends invites and reminders. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and assigns each task to the right AI employee. Morning Telos has no task planner or project boards, and it doesn't answer phone calls or send texts. For a side-by-side comparison, see [Morning Telos vs Motion](/blog/morning-telos-vs-motion/).
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 

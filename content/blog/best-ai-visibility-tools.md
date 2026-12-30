@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus in Morning Telos, with this week's AI mentions and top 10 keywords (example data)"
     known_for: "AI tracking with suggested next steps"
     best_for_short: "Small businesses"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need to know whether AI assistants recommend them. Theseus, the AI SEO specialist, asks ChatGPT, Gemini, and Google AI Overviews your customers' questions every day. He shows which businesses they name, explains the results in plain English, and suggests what to do next. The same flat price includes AI employees for sales, support, scheduling, and marketing. It covers fewer AI engines than specialist trackers.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-visibility-tools), 15 tracked questions
-      - Pro: $149/month, 40 tracked questions
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-visibility-tools), 15 tracked questions
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Owners who want to know if AI recommends them, and who want help improving the result."
 
   - name: "Arrowsterr"

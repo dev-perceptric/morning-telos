@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "Eight AI employees in one workspace"
     best_for_short: "Solo owners who need support staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for solopreneurs who need marketing, customer email, and lead follow-up done without hiring. Cyrus writes your email campaigns, Irene answers customer emails, Midas follows up leads, and Leo plans social posts. They work inside your own inbox, calendar, and social accounts, using what they learn from your website. The price is flat for the whole team, with monthly AI credits included. There's no free plan after the trial.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-solopreneurs)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-solopreneurs)
+      - 10,000 credits: $149/month
     best_for: "Solopreneurs who want help with email, customers, leads, and social posts without hiring staff."
 
   - name: "ChatGPT"
@@ -445,7 +445,7 @@ Few solo owners need every tool on this list. These four example setups range fr
 - **Free:** ChatGPT, Canva, Notion, and Zapier all have free plans. Gamma and OpusClip have free plans too, with tighter limits. This is enough to learn which tasks AI does well for you.
 - **Content:** Descript Hobbyist at $16/month billed annually plus OpusClip Starter at $15/month comes to $31 a month. That lets you turn one recording into many posts.
 - **Inbox:** Fyxer AI Pro at $37/month billed annually, plus a free ChatGPT or Claude plan for writing, suits a solo owner who handles most work by email.
-- **A full AI team:** Morning Telos Starter at $49/month covers email campaigns, customer replies, lead follow-up, social posts, and more. Adding Claude Pro at $17/month billed annually for long writing brings the total to $66 a month.
+- **A full AI team:** Morning Telos at $59/month covers email campaigns, customer replies, lead follow-up, social posts, and more. Adding Claude Pro at $17/month billed annually for long writing brings the total to $66 a month.
 
 Start with the free setup, then pay for one tool at a time once it saves you hours. Try a month before you commit to a year. To compare ready-made AI teams, see the list of [best AI employees](/blog/best-ai-employees/).
 

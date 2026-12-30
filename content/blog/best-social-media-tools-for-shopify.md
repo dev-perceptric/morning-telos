@@ -15,7 +15,7 @@ entries:
     shot_alt: "The team page in Morning Telos, showing Leo for social posts and Cyrus for email marketing (example data)"
     known_for: "AI employees for posts, email, and support"
     best_for_short: "Stores run by one or two people"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a social media tool for small Shopify stores that also need help with email and customer questions. [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager, plans the week's posts, [Cyrus](/ai-employees/ai-email-marketing/) emails your past buyers, and [Irene](/ai-employees/ai-customer-support/) drafts answers to shipping questions. The flat monthly price covers the whole team. It doesn't sync your product catalog, so use it with the free apps from Meta, TikTok, and Pinterest.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-shopify)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-shopify)
+      - 10,000 credits: $149/month
     best_for: "Small stores that want help with posts, customer emails, and campaigns in one place."
 
   - name: "Facebook & Instagram by Meta"

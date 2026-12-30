@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming estimate visits (example data)"
     known_for: "AI follow-up on estimates"
     best_for_short: "Painters with unanswered estimates"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for painting businesses that need leads answered and estimates followed up. Midas, the sales rep, replies to homeowners and checks in a few days after you send an estimate. Cleo books color talks and estimate visits, and Leo drafts posts about finished jobs. It has no square-foot estimating or crew calendar, so it suits painters who already have a way to price and schedule work.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-painters)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-painters)
+      - 10,000 credits: $149/month
     best_for: "Painting business owners who send good estimates but don't have time to follow up on them."
 
   - name: "Jobber"

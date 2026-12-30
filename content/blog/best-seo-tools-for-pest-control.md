@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)"
     known_for: "Search and AI answer tracking with a content plan"
     best_for_short: "Pest firms that need a content plan"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an SEO assistant for pest control companies that want more service plan signups from Google without hiring an agency. Theseus finds what homeowners search when they have ants, termites, or mice, then builds a content plan of pages worth writing. Archon sends new leads to your CRM and inbox. It doesn't write or publish pages on your site, so you or a writer still handle that step.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-pest-control)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-pest-control)
+      - 10,000 credits: $149/month
     best_for: "Pest control companies that want their searches researched, planned, and tracked."
 
   - name: "Semrush"
@@ -510,7 +510,7 @@ Most pest companies need only one or two of these fourteen tools. These steps he
 2. **Count your pests and your towns.** Multiply them. Eight pests across six towns is 48 searches to track. That number affects the price of most local tools, since Whitespark counts each keyword in each city and BrightLocal charges more for each location.
 3. **Find your weakest area.** If you don't appear on the map a few miles from the office, a map tracker like Local Falcon or Localo helps most. If you rank on the map but your website gets few visits, you need better pages more than another report.
 4. **Decide who will write the pages.** Surfer and Yoast SEO guide a writer. Ubersuggest drafts a few articles a month for you to edit. Morning Telos plans which pages to write from real searches, and you or your writer write them. If you have no writer, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-seo-tools-for-pest-control), from the team behind Morning Telos, writes articles in your company's voice and publishes them, so a post on early termite signs can be live before swarm season.
-5. **Check what AI answers say.** Some homeowners now ask ChatGPT or Google's AI to name a good exterminator nearby. Semrush (from its Starter plan up), Moz, SE Ranking, Local Falcon, and Morning Telos all track those answers. Theseus tracks 15 AI questions a day on Starter and 40 on Pro.
+5. **Check what AI answers say.** Some homeowners now ask ChatGPT or Google's AI to name a good exterminator nearby. Semrush (from its Starter plan up), Moz, SE Ranking, Local Falcon, and Morning Telos all track those answers. Theseus tracks 15 AI questions a day at $59 a month, or up to 80 with more credits.
 6. **Count your branches.** A single office can use almost any tool here. If you have several branches, look at tools that handle many locations, like SE Ranking, BrightLocal, or Localo's Pro 10 plan.
 
 ## How to Test an SEO Tool During a Free Trial
@@ -532,7 +532,7 @@ SEO tools charge by location, by credits, or by plan size, so the listed price m
 - **By location:** BrightLocal plans rise with each location, and Whitespark's Local Platform costs $1/month per location. A one-office company pays the lowest price. A company with four branches should price all four.
 - **By credits:** Local Falcon charges one credit per map point, so a 5x5 grid scan uses 25 credits. Weekly scans on several pests across a large area use more credits than a quick monthly check.
 - **By plan size:** Semrush, Ahrefs, SE Ranking, and Moz set limits on projects, tracked keywords, and users. Extra users cost more on some plans, such as Semrush's added users from $45/month.
-- **Flat monthly price:** Morning Telos has a flat Starter or Pro plan that covers all its AI employees, from SEO planning to email and social posts.
+- **Flat monthly price:** Morning Telos has one flat price that covers all its AI employees, from SEO planning to email and social posts.
 
 If you use SE Ranking now and its plans no longer fit, the guide to [SE Ranking alternatives](/blog/se-ranking-alternatives/) compares other options. The list of [SEO tools for landscapers](/blog/best-seo-tools-for-landscapers/) compares these tools for another seasonal trade.
 

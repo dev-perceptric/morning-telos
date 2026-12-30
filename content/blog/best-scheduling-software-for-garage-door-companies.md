@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up waiting for the owner's OK (example data)"
     known_for: "Measuring visits booked by email"
     best_for_short: "New door quotes and measuring visits"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for garage door companies that need new door inquiries answered and measuring visits booked. Cleo schedules the visit by email, Midas follows up the quote, Irene sends review requests, and Cyrus emails past customers about tune-ups. It suits owner-operators who want more door replacements alongside spring repairs. It has no live map of techs or parts inventory, so you'll need a separate tool for dispatch.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-garage-door-companies)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-garage-door-companies)
+      - 10,000 credits: $149/month
     best_for: "Garage door owners who want new door inquiries answered and measuring visits booked while they're on repair jobs."
 
   - name: "ServiceTitan"

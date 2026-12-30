@@ -122,7 +122,7 @@ Neither tool fully covers the follow-up after a chat. For example, a visitor ask
 
 ![Morning Telos Contacts page with a lead's history and the next follow-up (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-[Midas](/ai-employees/ai-sales-rep/), the AI sales rep in Morning Telos, handles that work. He drafts the follow-up emails for each quote, while [Irene](/ai-employees/ai-customer-support/) drafts answers to support questions in Gmail, Outlook, or Zendesk. A workspace costs $49 a month on Starter or $149 on Pro, with eight AI employees and a monthly amount of AI work included.
+[Midas](/ai-employees/ai-sales-rep/), the AI sales rep in Morning Telos, handles that work. He drafts the follow-up emails for each quote, while [Irene](/ai-employees/ai-customer-support/) drafts answers to support questions in Gmail, Outlook, or Zendesk. A workspace costs $59 a month with 4,000 AI credits, with eight AI employees and a monthly amount of AI work included.
 
 You'd still need a separate chat tool, since Morning Telos has no live chat and doesn't connect to Tidio. It also doesn't handle calls or texts.
 

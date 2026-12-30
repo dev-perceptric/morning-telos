@@ -16,7 +16,7 @@ faqs:
   - q: "Do Hootsuite and Sprout Social have free plans?"
     a: "No, neither Hootsuite nor Sprout Social has a free plan, but both have a free trial. Sprout Social gives you 30 days with no card, and it asks you to pick a plan when that ends. Hootsuite gives you 14 days with a daily limit on posts, and paid billing starts automatically unless you cancel first."
   - q: "What if my small business has nobody to write the posts?"
-    a: "Morning Telos is likely a better fit if nobody on your team can write posts, because both suites expect you to supply the content. Leo, its AI social media manager, writes and schedules the posts for a flat $49/month on Starter. If you need brand monitoring or review tracking, choose Hootsuite or Sprout Social."
+    a: "Morning Telos is likely a better fit if nobody on your team can write posts, because both suites expect you to supply the content. Leo, its AI social media manager, writes and schedules the posts for a flat $59/month. If you need brand monitoring or review tracking, choose Hootsuite or Sprout Social."
 offer:
   kicker: "Morning Telos"
   title: "Get posts written at one flat price"
@@ -147,7 +147,7 @@ Both suites assume that someone on your team creates the content. In many small 
 
 Morning Telos gives you eight AI employees for one flat price. [Leo, the AI social media manager](/ai-employees/ai-social-media-manager/), plans the week around a goal you choose, writes the captions in your voice, and schedules them to Instagram, Facebook, LinkedIn, X, TikTok, YouTube, Threads, and Pinterest. On Mondays, he sends a short summary of what worked.
 
-Starter is $49/month with 2,400 AI credits included, and Pro is $149/month with 10,000. Leo doesn't track brand mentions or collect Yelp reviews, so a team that needs those should choose one of the two suites above.
+The plan is $59/month with 4,000 AI credits included, or $149/month with 10,000. Leo doesn't track brand mentions or collect Yelp reviews, so a team that needs those should choose one of the two suites above.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-vs-sprout-social)**
 

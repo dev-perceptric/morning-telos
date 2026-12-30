@@ -2,7 +2,8 @@
 // so changing a plan is a change to this file only (and a run of scripts/stripe-setup.mjs for a new price).
 // Shared by the server and the browser. Copied from Arrowsterr's plans.ts and Omniscient's planOf.
 
-export type PlanId = "trial" | "starter" | "pro" | "internal";
+// One plan is sold, with every feature. The owner picks how many credits a month it comes with: base, pro or max.
+export type PlanId = "trial" | "base" | "pro" | "max" | "internal";
 /** What a workspace has right now: a plan, or "expired" when the trial ended or the plan was canceled. */
 export type EffectivePlan = PlanId | "expired";
 export type Interval = "month";
@@ -27,8 +28,9 @@ export const TRIAL_DAYS = 14;
 export const PLANS: Record<PlanId, Plan> = {
   // 14 days free, no card. Starts when the person signs up (trial_from_signup in schema.sql).
   trial: { id: "trial", name: "Free trial", price: 0, aiAllowance: 5, aiQuestions: 15, leadSearches: 3, meetingNotes: 5, textSegments: 30 },
-  starter: { id: "starter", name: "Starter", price: 49, aiAllowance: 12, aiQuestions: 15, leadSearches: 10, meetingNotes: 30, textSegments: 150 },
-  pro: { id: "pro", name: "Pro", price: 149, aiAllowance: 50, aiQuestions: 40, leadSearches: 25, meetingNotes: 100, textSegments: 400 },
+  base: { id: "base", name: "4,000 credits a month", price: 59, aiAllowance: 20, aiQuestions: 15, leadSearches: 15, meetingNotes: 50, textSegments: 200 },
+  pro: { id: "pro", name: "10,000 credits a month", price: 149, aiAllowance: 50, aiQuestions: 40, leadSearches: 25, meetingNotes: 100, textSegments: 400 },
+  max: { id: "max", name: "20,000 credits a month", price: 295, aiAllowance: 100, aiQuestions: 80, leadSearches: 50, meetingNotes: 200, textSegments: 800 },
   // Our own workspaces. Never sold and never set by Stripe: staff set it in the database (015_internal_plan.sql).
   // The allowance is high enough to never stop the team.
   internal: { id: "internal", name: "Internal", price: 0, aiAllowance: 1_000_000, aiQuestions: 500, leadSearches: 100, meetingNotes: 500, textSegments: 2000 },
@@ -36,7 +38,7 @@ export const PLANS: Record<PlanId, Plan> = {
 
 /** Plans sold by card. */
 export type PaidPlan = Exclude<PlanId, "trial" | "internal">;
-export const PAID_PLANS: PaidPlan[] = ["starter", "pro"];
+export const PAID_PLANS: PaidPlan[] = ["base", "pro", "max"];
 export const isPaidPlan = (p: unknown): p is PaidPlan => typeof p === "string" && (PAID_PLANS as string[]).includes(p);
 
 /** The Stripe lookup key for a plan's price, like morningtelos_pro_month. Made by scripts/stripe-setup.mjs, never hard-coded ids. */
@@ -47,14 +49,15 @@ const CENTS_PER_DOLLAR = 100;
 /** Which plan and interval a lookup key stands for. Keys from other products never match. */
 export function planOfLookup(key: string | null | undefined): { plan: PaidPlan; interval: Interval } | null {
   // Our plan keys only: matches "morningtelos_pro_month", rejects "omniscient_pro_month" and "morningtelos_trial_month".
-  // Try it: https://regex101.com/?regex=%5Emorningtelos_(starter%7Cpro)_(month)%24&testString=morningtelos_pro_month%0Aomniscient_pro_month%0Amorningtelos_trial_month
-  const m = key?.match(/^morningtelos_(starter|pro)_(month)$/);
+  // Try it: https://regex101.com/?regex=%5Emorningtelos_(base%7Cpro%7Cmax)_(month)%24&testString=morningtelos_pro_month%0Aomniscient_pro_month%0Amorningtelos_trial_month
+  const m = key?.match(/^morningtelos_(base|pro|max)_(month)$/);
   return m ? { plan: m[1] as PaidPlan, interval: m[2] as Interval } : null;
 }
 
 // ─────────────── credits ───────────────
 // People see the AI allowance as credits. Inside, the meter keeps US dollars of AI cost (meter.ts, ai_usage).
-// One credit is half a cent of AI cost, so a top-up sold at $10 per 1,000 credits ($5 of AI) keeps a 2x margin.
+// One credit is half a cent of AI cost, so a top-up sold at $20 per 1,000 credits ($5 of AI) keeps a 4x margin. A top-up
+// costs more per credit than any size sold (tests/plans.test.ts checks), so a bigger monthly size is always the better deal.
 // A plan's monthly credits reset each period and don't roll over. Top-up credits never expire and are used only once
 // the monthly credits run out (ai_record_usage in supabase/053_ai_credits.sql).
 
@@ -74,10 +77,10 @@ export const formatCredits = (credits: number) => Math.max(0, Math.floor(credits
 /** Top-up packs, one-time payments. Credits from a pack never expire. */
 export type CreditPack = "1000" | "5000";
 const SMALL_PACK_CREDITS = 1000;
-const SMALL_PACK_PRICE = 10;
+const SMALL_PACK_PRICE = 20;
 const BIG_PACK_CREDITS = 5000;
 // A 10% discount for the bigger pack.
-const BIG_PACK_PRICE = 45;
+const BIG_PACK_PRICE = 90;
 const SMALL_PACK = { credits: SMALL_PACK_CREDITS, price: SMALL_PACK_PRICE };
 const BIG_PACK = { credits: BIG_PACK_CREDITS, price: BIG_PACK_PRICE };
 export const CREDIT_PACKS: Record<CreditPack, { credits: number; price: number }> = { "1000": SMALL_PACK, "5000": BIG_PACK };

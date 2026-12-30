@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)"
     known_for: "Seasonal content plans and AI answer tracking"
     best_for_short: "Landscapers who need a content plan"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI SEO option for landscapers that need a content plan built from real local searches. Theseus finds what homeowners search for each season, from spring cleanup to paver patios, and turns those searches into a list of pages worth writing. He also checks AI answers about your business. Morning Telos doesn't write or publish the pages. It costs a flat monthly price, which suits owners who don't want to pay an agency.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-landscapers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-landscapers)
+      - 10,000 credits: $149/month
     best_for: "Landscaping companies that want seasonal searches researched, planned, and tracked."
 
   - name: "Semrush"
@@ -574,7 +574,7 @@ Most landscapers need only one or two of these 16 tools. Use these steps to find
 2. **Separate maintenance and project searches.** Mowing and cleanup are mostly map searches. Patios, walls, and design work are mostly website searches. Track each group on its own so a strong mowing rank doesn't hide a weak patio page.
 3. **Measure your service area before you compare prices.** Local Falcon charges one credit per map point, so a 7x7 scan uses 49 credits. BrightLocal prices rise with each location, and Whitespark counts each keyword in each city separately.
 4. **Decide who will write the pages.** Surfer and Yoast SEO give you suggestions while you write. Search Atlas writes and publishes automatically. Morning Telos plans which pages to write from real searches, and you or your writer write them.
-5. **Check AI answers as well.** More homeowners now ask ChatGPT or Google's AI questions like "who's a good landscaper near me." Semrush (from its Starter plan up), Moz, Mangools, Local Falcon, and Morning Telos all track those answers. Theseus checks 15 questions every day on Starter and 40 on Pro.
+5. **Check AI answers as well.** More homeowners now ask ChatGPT or Google's AI questions like "who's a good landscaper near me." Semrush (from its Starter plan up), Moz, Mangools, Local Falcon, and Morning Telos all track those answers. Theseus checks 15 questions every day at $59 a month, or up to 80 with more credits.
 6. **Run your trial in winter.** January and February are quiet for most crews. Use that time to test a tool, fix what it finds, and publish spring pages before the busy season.
 
 ## A Seasonal SEO Calendar for Landscapers

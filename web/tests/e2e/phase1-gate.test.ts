@@ -114,11 +114,11 @@ async function signUp(p: Page) {
 async function seeTrial(p: Page) {
   await p.goto(`${BASE}/billing`);
   await p.getByRole("heading", { level: HEADING_LEVEL, name: "Free trial", exact: true }).waitFor();
-  await p.getByRole("button", { name: "Choose Starter" }).waitFor();
+  await p.getByRole("button", { name: "Get 4,000 credits" }).waitFor();
 }
 
-async function payForStarter(p: Page) {
-  await p.getByRole("button", { name: "Choose Starter" }).click();
+async function payForPlan(p: Page) {
+  await p.getByRole("button", { name: "Get 4,000 credits" }).click();
   await p.waitForURL((u) => u.hostname === "checkout.stripe.com", { timeout: CHECKOUT_WAIT_MS });
   assert.ok(!p.url().includes("cs_live_"), "Stripe Checkout opened in live mode. Staging must use Stripe test-mode keys.");
 
@@ -144,22 +144,22 @@ async function payForStarter(p: Page) {
   await p.waitForURL((u) => u.href.startsWith(`${BASE}/billing`), { timeout: PAYMENT_WAIT_MS });
 }
 
-/** Reloads Billing until the plan reads Starter. The webhook can reach the server a moment after Stripe's redirect. */
-async function waitForStarter(p: Page, deadline: number): Promise<void> {
-  const paid = p.getByRole("heading", { level: HEADING_LEVEL, name: "Starter", exact: true });
+/** Reloads Billing until the plan shows the paid plan. The webhook can reach the server a moment after Stripe's redirect. */
+async function waitForPlan(p: Page, deadline: number): Promise<void> {
+  const paid = p.getByRole("heading", { level: HEADING_LEVEL, name: "4,000 credits a month", exact: true });
   if (await paid.waitFor({ timeout: RELOAD_EVERY_MS }).then(() => true, () => false)) return;
   if (Date.now() > deadline) {
-    throw new Error(`The plan is still not Starter ${WEBHOOK_WAIT_MS / MS_PER_SECOND} seconds after paying. Check that staging's Stripe webhook points at /api/billing/webhook.`);
+    throw new Error(`The plan is still not paid ${WEBHOOK_WAIT_MS / MS_PER_SECOND} seconds after paying. Check that staging's Stripe webhook points at /api/billing/webhook.`);
   }
   await p.reload();
-  return waitForStarter(p, deadline);
+  return waitForPlan(p, deadline);
 }
 
 async function seePaidPlan(p: Page) {
   await p.getByText("Thanks! Your plan is active.").waitFor();
-  await waitForStarter(p, Date.now() + WEBHOOK_WAIT_MS);
+  await waitForPlan(p, Date.now() + WEBHOOK_WAIT_MS);
   await p.getByText("Current plan", { exact: true }).waitFor();
-  await p.getByText("Starter", { exact: true }).first().waitFor();
+  await p.getByText("4,000 credits a month", { exact: true }).first().waitFor();
 }
 
 async function inviteMember(p: Page) {
@@ -196,7 +196,7 @@ test(
 
     await step("sign up", signUp);
     await step("see the free trial", seeTrial);
-    await step("pay for Starter", payForStarter);
+    await step("pay for the plan", payForPlan);
     await step("see the paid plan", seePaidPlan);
     await step("invite a member", inviteMember);
     await step("delete the workspace", deleteWorkspace);

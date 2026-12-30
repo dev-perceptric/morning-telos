@@ -15,7 +15,7 @@ entries:
     shot_alt: "The email page in Morning Telos, where Cyrus has drafts ready for the owner to review (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "Owners who need the emails written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and sales team for small businesses that need a drip series written and quotes followed up. Cyrus, the email marketer, writes the whole series and suggests the days to send it. Midas, the sales rep, follows up on each quote until someone answers. Emails come from your own address. It has no timer yet, so each email goes out in turn instead of on a preset schedule, and it suits small lists best.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-drip-campaign-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-drip-campaign-software)
+      - 10,000 credits: $149/month
     best_for: "Owners who want a follow-up series but don't have time to write one."
 
   - name: "ActiveCampaign"

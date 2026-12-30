@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with each lead and what happens next (example data)"
     known_for: "AI quote replies and follow-up"
     best_for_short: "Owners who are slow to answer quotes"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for cleaning businesses that want more recurring clients without hiring an office manager. Midas, the sales rep, answers quote requests from your inbox and follows up every estimate. Cleo, the scheduling assistant, books walkthroughs. Cyrus, the email marketer, writes to lapsed clients. Leads are stored in its own list or in HubSpot. It doesn't handle crew scheduling, time tracking, or invoicing, so you'd use it beside a cleaning app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-cleaning-business), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-cleaning-business), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Cleaning company owners who lose jobs to slow replies and want the emails written for them."
 
   - name: "Jobber"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "Emails written in your voice"
     best_for_short: "Bid follow-ups and past clients"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for contractors that need bid follow-ups and client emails written for them. Cyrus drafts project updates and referral requests for past clients, and Midas follows up on open bids. Both work from your own Gmail or Outlook address. It suits remodelers and general contractors who want more signed jobs without hiring office help. It sends in small batches, so it works best with modest client lists.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-contractors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-contractors)
+      - 10,000 credits: $149/month
     best_for: "Contractors who want bid follow-ups and past-client emails written for them."
 
   - name: "Mailchimp"

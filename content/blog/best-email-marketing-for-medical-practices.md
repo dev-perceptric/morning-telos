@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Team page in Morning Telos with AI employees for social media, SEO, and email (example data)"
     known_for: "Public newsletters and social posts"
     best_for_short: "Community newsletters"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for medical practices that need regular community newsletters. Cyrus, the email marketer, suggests topics and writes a newsletter for people who signed up on your website. Leo, the social media manager, prepares matching posts, and Irene, in customer support, drafts answers to general questions. It's made for public marketing, so patient messages stay in your EHR.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-medical-practices)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-medical-practices)
+      - 10,000 credits: $149/month
     best_for: "Independent practices that want community news and social posts written for them, then checked by staff."
   - name: "Paubox"
     url: "https://www.paubox.com/"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a weekly plan that includes following up every quote (example data)"
     known_for: "AI sales rep for quote follow-up"
     best_for_short: "Following up on unanswered quotes"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is lead follow-up software for small businesses that need help with unanswered quotes. Midas, its AI sales rep, tracks each quote you send. If nobody answers, he drafts a check-in after three days, another at a week, and a last one at two weeks. He reads the earlier emails first, so each note can mention details from the job. When someone replies, the follow-ups stop and you're notified. He follows up by email only for now.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-follow-up-software), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-follow-up-software), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Owners who send quotes, get no answer, and don't have time to follow up."
 
   - name: "GoHighLevel"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with review requests set to run after each completed job (example data)"
     known_for: "AI review requests and follow-ups"
     best_for_short: "Handymen who forget to ask"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for handymen who need review requests, replies, and quote follow-ups done on time. Cyrus, the email marketer, writes each request in your voice and sends it from your own inbox. Midas, the sales rep, follows up the quotes you sent. It also drafts an answer for each review you paste in. It works best for a one-person business with little time for evening paperwork.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-handyman)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-handyman)
+      - 10,000 credits: $149/month
     best_for: "Handymen who want review requests, quote follow-ups, and customer emails drafted for them."
 
   - name: "NiceJob"

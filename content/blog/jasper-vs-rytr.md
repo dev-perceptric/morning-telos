@@ -133,7 +133,7 @@ Jasper and Rytr give you drafts, but you still have to send emails, schedule pos
 
 Morning Telos covers both the writing and the sending. [Cyrus](/ai-employees/ai-email-marketing/) writes email campaigns and sends them from your own inbox after you've seen a test. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up on quotes until he gets an answer. [Leo](/ai-employees/ai-social-media-manager/) writes posts and schedules them on eight networks. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week and assigns the work.
 
-Morning Telos doesn't write blog posts or website pages, and Jasper gives you far more control over long content. Starter is [$49/month](https://chat.morningtelos.com/#signup) for all of the AI employees, billed monthly.
+Morning Telos doesn't write blog posts or website pages, and Jasper gives you far more control over long content. The plan is [$59/month](https://chat.morningtelos.com/#signup) for all of the AI employees, billed monthly.
 
 ## Which Should You Pick?
 

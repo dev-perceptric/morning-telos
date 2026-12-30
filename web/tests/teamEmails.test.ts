@@ -232,7 +232,7 @@ test("ask= is read, cleaned and capped, and taken out of the address without tou
 // The trial from lifecycle.test.ts: started Nov 16 at 3:30 PM in Chicago, ends Nov 30. 9 AM CST is 15:00 UTC.
 const ENDS = "2026-11-30T21:30:00.000Z";
 const trial: LifecycleWorkspace = { id: "w1", plan: "trial", status: "trialing", trial_ends_at: ENDS, timezone: "America/Chicago", created_at: "2026-11-16T21:30:00.000Z" };
-const paid: LifecycleWorkspace = { id: "w2", plan: "starter", status: "active", trial_ends_at: "2026-10-01T00:00:00Z", period_start: "2026-11-10T00:00:00.000Z", timezone: "America/Chicago", created_at: "2026-09-01T00:00:00Z" };
+const paid: LifecycleWorkspace = { id: "w2", plan: "base", status: "active", trial_ends_at: "2026-10-01T00:00:00Z", period_start: "2026-11-10T00:00:00.000Z", timezone: "America/Chicago", created_at: "2026-09-01T00:00:00Z" };
 // The welcome is due for its first two days on every run (the email log sends it once), so most tests leave it out.
 const due = (ws: LifecycleWorkspace, iso: string, usage: Usage | null = fresh()) => dueEmails(ws, { now: T(iso), spentUsd: 0, usage }).filter((d) => d.kind !== "welcome");
 const kinds = (ws: LifecycleWorkspace, iso: string, usage: Usage | null = fresh()) => due(ws, iso, usage).map((d) => d.kind);
@@ -308,11 +308,11 @@ test("win-backs go 4, 7, 14 and 30 days after a trial ended with no plan", () =>
   assert.deepEqual(wb(ended, "2026-12-30T15:00:00Z"), ["winback_30"]);
   assert.deepEqual(wb(ended, "2027-01-10T15:00:00Z"), []);
   assert.deepEqual(wb({ ...ended, status: "incomplete" }, "2026-12-04T15:00:00Z"), [], "a payment still going through");
-  assert.deepEqual(wb({ ...paid, plan: "starter", status: "canceled" }, "2026-12-04T15:00:00Z"), [], "a paid plan that ended");
+  assert.deepEqual(wb({ ...paid, plan: "base", status: "canceled" }, "2026-12-04T15:00:00Z"), [], "a paid plan that ended");
 });
 
 test("payment_failed goes once per billing period while the payment is past due", () => {
-  assert.deepEqual(due({ ...paid, status: "past_due" }, "2026-11-20T03:00:00Z", null), [{ kind: "payment_failed", periodKey: "starter:2026-11-10" }]);
+  assert.deepEqual(due({ ...paid, status: "past_due" }, "2026-11-20T03:00:00Z", null), [{ kind: "payment_failed", periodKey: "base:2026-11-10" }]);
 });
 
 test("usage is read during the trial, in the first days and in the 9 AM hour", () => {

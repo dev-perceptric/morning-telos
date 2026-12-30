@@ -33,7 +33,7 @@ import { AutomationPanel, type AutomationRef } from "./AutomationPanel";
 import { AnswerCards, CardsProvider, GoalPin, type CardsEnv } from "./Cards";
 import { Icon, type IconName } from "./icons";
 import { callApi, message, navigate } from "./nav";
-import { BuyCredits, FirstCharge } from "./Billing";
+import { BuyCredits, FirstCharge, PlanPicker } from "./Billing";
 import type { Workspace } from "./Settings";
 import { Empty, ErrorText, Notice, to } from "./ui";
 import { announceThreads, RenameField, renameThread, ThreadMenu, useThreadsChanged } from "./ThreadMenu";
@@ -1452,7 +1452,7 @@ export function PickPlan({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
     try {
       const out = await callApi<{ url?: string; changed?: boolean }>(sb, "/api/billing/checkout", { workspaceId: ws.id, plan });
       if (out.url) return window.location.assign(out.url);
-      if (out.changed) setDone(`You're on ${PLANS[plan].name} now. Send your message again.`);
+      if (out.changed) setDone(`You have ${PLANS[plan].name} now. Send your message again.`);
     } catch (err) {
       setError(message(err));
     }
@@ -1461,13 +1461,7 @@ export function PickPlan({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
   return (
     <div className="mt-2 flex flex-col gap-2">
       <FirstCharge ws={ws} />
-      <div className="flex flex-wrap gap-2">
-        {(["starter", "pro"] as const).map((p) => (
-          <button key={p} type="button" className="btn sm" disabled={busy} onClick={() => choose(p)}>
-            Upgrade to {PLANS[p].name}, ${PLANS[p].price} a month
-          </button>
-        ))}
-      </div>
+      <PlanPicker current={null} busy={busy} onChoose={choose} small />
       {error ? <ErrorText>{error}</ErrorText> : null}
       {done ? <Notice>{done}</Notice> : null}
     </div>

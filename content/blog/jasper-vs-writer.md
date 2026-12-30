@@ -132,7 +132,7 @@ Jasper and Writer focus on creating drafts. Many small businesses also need help
 
 ![Leo, the Morning Telos social media manager, with next week's posts ready to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-Morning Telos handles both the drafting and the sending. [Leo, the AI social media manager](/ai-employees/ai-social-media-manager/), drafts a week of posts and schedules them. Cyrus does the same for newsletters. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reads across your apps and points out overdue work, like a list you haven't emailed since October. There are 8 AI employees in all, for [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=jasper-vs-writer) on Starter or $149/month on Pro, with a monthly allowance of AI credits.
+Morning Telos handles both the drafting and the sending. [Leo, the AI social media manager](/ai-employees/ai-social-media-manager/), drafts a week of posts and schedules them. Cyrus does the same for newsletters. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reads across your apps and points out overdue work, like a list you haven't emailed since October. There are 8 AI employees in all, for [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=jasper-vs-writer) with 4,000 AI credits, with a monthly allowance of AI credits.
 
 Morning Telos doesn't write long content. Use Jasper or Writer for blog posts, web pages, and white papers.
 

@@ -128,7 +128,7 @@ Buffer has few extra costs. There's no fee for extra users on Team, no charge fo
 | Tool | Starting price | Free plan or trial | Best for |
 |---|---|---|---|
 | Buffer | [$6/month per channel](https://buffer.com/pricing), or $5 billed yearly | Free for 3 channels | Basic scheduling on a small budget |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=buffer-pricing) | 14-day free trial, no card | Owners who want posts written for them |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=buffer-pricing) | 14-day free trial, no card | Owners who want posts written for them |
 | Capybaroar | [$15/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=buffer-pricing), or $12 billed yearly | 14-day free trial, no card | Up to 5 channels with AI planning |
 | Metricool | [$25/month](https://metricool.com/pricing/), or $20 billed yearly | Free for 1 brand | Detailed stats |
 | Later | [$25/month](https://later.com/pricing/), or $18.75 billed yearly | 14-day free trial | Instagram-led brands |
@@ -145,7 +145,7 @@ Buffer has one of the lowest prices for one to three channels. The difference is
 
 Many owners sign up for a scheduler, use it for two weeks, and then stop, because writing posts takes much longer than scheduling them. A lower price doesn't solve that problem.
 
-[Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in [Morning Telos](/), covers the writing too. Leo plans a week of posts, writes the captions in your voice, and suggests a time for each. You also get a short report every Monday on how people responded. At $49/month, it costs more than Buffer, but the price also covers seven other AI employees for jobs like email, lead replies, and SEO planning.
+[Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in [Morning Telos](/), covers the writing too. Leo plans a week of posts, writes the captions in your voice, and suggests a time for each. You also get a short report every Monday on how people responded. At $59/month, it costs more than Buffer, but the price also covers seven other AI employees for jobs like email, lead replies, and SEO planning.
 
 ![Leo, the AI social media manager in Morning Telos, with next week's posts ready for review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 

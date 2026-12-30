@@ -149,7 +149,7 @@ With either tool, someone still has to choose the topics every week. Many small 
 
 Theseus doesn't write or publish the pages, and there's no content score like Surfer's. If you want the articles drafted as well, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-vs-surfer-seo), from the team behind Morning Telos, has a writing agent that learns your voice and can publish to WordPress, Webflow, or Shopify. It starts at $29/month with about 6 articles.
 
-Morning Telos costs $49/month on Starter and $149/month on Pro. Both include seven other AI employees, for tasks such as email and social posts.
+Morning Telos costs $59/month with 4,000 AI credits. Both include seven other AI employees, for tasks such as email and social posts.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-vs-surfer-seo)**
 

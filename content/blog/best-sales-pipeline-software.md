@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads marked Quote sent, Booked and Won, and the full history of one $4,800 quote (example data)"
     known_for: "AI employees that follow up on quotes"
     best_for_short: "Owners who need follow-up done"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is sales pipeline software with AI employees for small businesses that need open quotes followed up on time. Midas, the AI sales rep, keeps your lead list current, writes the next message for each deal, and updates your CRM. Alexander, the AI chief of staff, sums up your leads and numbers each week. It works on its own or with HubSpot, Pipedrive, or Salesforce, but it doesn't have a drag-and-drop board.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-sales-pipeline-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-sales-pipeline-software)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want follow-up done for each deal, with or without an existing CRM."
 
   - name: "Pipedrive"

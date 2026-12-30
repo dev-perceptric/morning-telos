@@ -16,13 +16,13 @@ faqs:
   - q: "How can I pay less for Sprout Social?"
     a: "Reduce your number of seats first, since seats have the biggest effect on the total. Give logins to the people who publish or reply every day, and send reports to everyone else as PDFs. Yearly billing saves $240 to $1,200 per seat a year. US nonprofits with 501(c)(3) status can also get lower rates on Professional and Advanced with two or more seats."
   - q: "What is a good option for small businesses that need more than social media management?"
-    a: "Morning Telos is a good option for small businesses that need more than social media management. Leo writes and schedules your posts, and other AI employees cover leads, support emails, and campaigns, all for a flat $49/month on Starter. If you only need a shared calendar and reports, Agorapulse is a closer match to Sprout Social."
+    a: "Morning Telos is a good option for small businesses that need more than social media management. Leo writes and schedules your posts, and other AI employees cover leads, support emails, and campaigns, all for a flat $59/month. If you only need a shared calendar and reports, Agorapulse is a closer match to Sprout Social."
 offer:
   kicker: "Morning Telos"
   title: "Social Posts Written for One Flat Price"
   text: "Leo plans the week, writes every caption, and schedules posts for a good time of day."
   points:
-    - "$49/month on Starter for the whole workspace"
+    - "$59/month for the whole workspace"
     - "A full week of posts, drafted in your voice"
     - "Learns your tone from your edits"
     - "14-day free trial, no card"
@@ -147,7 +147,7 @@ Starting prices can be misleading, since Sprout charges per person and many tool
 | Tool | Cost for two people | How it's priced |
 |---|---|---|
 | Sprout Social | [$398/month](https://sproutsocial.com/pricing/) on Standard, billed yearly | Per seat |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sprout-social-pricing) on Starter | Flat for the workspace, with monthly AI credits included |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sprout-social-pricing) | Flat for the workspace, with monthly AI credits included |
 | Capybaroar, from the team behind Morning Telos | [$29/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=sprout-social-pricing) on Creator, or $23 billed yearly | Flat, up to 3 members and 10 channels |
 | Later | [$37.50/month](https://later.com/pricing/) on Growth, billed yearly | Flat, with 2 users included |
 | Agorapulse | [$158/month](https://www.agorapulse.com/pricing/) on Standard, billed yearly | Per user |

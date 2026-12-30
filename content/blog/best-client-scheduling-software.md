@@ -15,7 +15,7 @@ entries:
     shot_alt: "Upcoming client visits and booking links on the Morning Telos Meetings page (example data)"
     known_for: "Client sessions and follow-up emails"
     best_for_short: "Consultants and coaches"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for consultants, coaches, and small agencies that need sessions booked and followed up. Cleo (scheduling) books the session, drafts the reminder, and writes a recap from your notes afterward. Cyrus (email marketing) prepares check-in emails for clients you haven't seen recently. It works with Google Calendar and Calendly, and it can add follow-up tasks to Asana or Trello. One flat price covers the whole workspace. It doesn't answer calls or send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-client-scheduling-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-client-scheduling-software)
+      - 10,000 credits: $149/month
     best_for: "Consultants, coaches, and small agencies who want each session booked and followed up without hiring an assistant."
 
   - name: "Acuity Scheduling"

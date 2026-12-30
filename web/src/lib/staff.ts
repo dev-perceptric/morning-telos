@@ -137,7 +137,7 @@ export function trialEndingSoon(w: Pick<StaffWorkspace, "effective" | "trialEnds
   return Number.isFinite(t) && t > now && t - now <= TRIAL_SOON_DAYS * DAY;
 }
 
-export const PLAN_ORDER: readonly EffectivePlan[] = ["trial", "starter", "pro", "internal", "expired"];
+export const PLAN_ORDER: readonly EffectivePlan[] = ["trial", "base", "pro", "max", "internal", "expired"];
 
 export type StaffSummary = {
   workspaces: number;
@@ -170,7 +170,7 @@ export type StaffAction = { id: number; staff_email: string | null; action: stri
 // ─────────────── changes ───────────────
 
 /** Plans staff can set. */
-export const STAFF_PLANS: readonly PlanId[] = ["trial", "starter", "pro", "internal"];
+export const STAFF_PLANS: readonly PlanId[] = ["trial", "base", "pro", "max", "internal"];
 export const isStaffPlan = (p: unknown): p is PlanId => typeof p === "string" && (STAFF_PLANS as string[]).includes(p);
 
 /**
@@ -184,7 +184,7 @@ export function planPatch(plan: PlanId): { plan: PlanId; status: string } {
 export const STAFF_MESSAGES = {
   notFound: "Not found.",
   noWorkspace: "That workspace was not found.",
-  pickPlan: "Pick trial, starter, pro or internal.",
+  pickPlan: "Pick trial, base, pro, max or internal.",
   samePlan: "The workspace is already on that plan.",
   days: `Enter a whole number of days from 1 to ${MAX_TRIAL_DAYS}.`,
   noJob: "That job is not a failed job in this workspace. It may have run again already.",

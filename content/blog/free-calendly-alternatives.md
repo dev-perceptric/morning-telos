@@ -15,7 +15,7 @@ entries:
     shot_alt: "Three booking links and a list of upcoming visits in Morning Telos (example data)"
     known_for: "Lead replies and booking together"
     best_for_short: "Leads who email before they book"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI scheduling and sales team for small businesses that need leads answered as well as booked. Midas, the sales rep, replies to new leads. Cleo, the scheduling assistant, suggests times and adds the meeting to your calendar. Cleo also works with Calendly, so you can keep your current page. There's a trial but no free plan, so it makes sense when unanswered leads cost you more than the subscription.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=free-calendly-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=free-calendly-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses whose leads ask questions by email before they're ready to pick a time."
 
   - name: "Cal.com"

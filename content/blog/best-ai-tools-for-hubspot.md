@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners who want leads followed up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need faster lead follow-up and an up-to-date HubSpot CRM. Midas, the AI sales rep, replies to new leads from your Gmail or Outlook, books calls, and follows up on each quote, then updates the contact and deal in HubSpot. Alexander, the chief of staff, answers questions about your pipeline. The price is flat for the whole workspace, with a monthly AI allowance.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hubspot)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hubspot)
+      - 10,000 credits: $149/month
     best_for: "Small businesses on HubSpot that want an AI sales rep to answer leads, follow up on quotes, and update the CRM."
 
   - name: "HubSpot Breeze"

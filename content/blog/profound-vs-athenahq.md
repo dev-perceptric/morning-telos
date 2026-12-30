@@ -16,7 +16,7 @@ faqs:
   - q: "Do Profound and AthenaHQ have free plans?"
     a: "AthenaHQ has a free plan, and Profound doesn't. AthenaHQ's Essential plan comes with $25 in credits, or 300 AI answers from ChatGPT, Perplexity, Google AI Overviews, Gemini, and Copilot. Profound sells through demos, so ask the sales team whether they can set up a short pilot with your own prompts."
   - q: "What should a small business use to check AI answers?"
-    a: "Morning Telos suits most small businesses, because it checks AI answers as part of a wider AI team. Theseus, its SEO employee, runs the checks and plans content to close the gaps. Plans start at $49/month. If you only want a quick look at what AI says about you, start with AthenaHQ's free plan."
+    a: "Morning Telos suits most small businesses, because it checks AI answers as part of a wider AI team. Theseus, its SEO employee, runs the checks and plans content to close the gaps. The plan is $59/month. If you only want a quick look at what AI says about you, start with AthenaHQ's free plan."
 offer:
   kicker: "Morning Telos"
   title: "Know what AI says about you"
@@ -141,7 +141,7 @@ For a shop or local service company, $295 a month is a high price for AI visibil
 
 ![Theseus reviewing SEO topics in Morning Telos before the owner approves them (Example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-It tracks 15 questions on Starter ($49/month) or 40 on Pro ($149/month), so it isn't suited to a big brand with hundreds of prompts. Theseus plans the articles, and you write them yourself. If you want both tracking and writing, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-vs-athenahq), from the team behind Morning Telos, checks 25 prompts a day on its $29/month plan and drafts articles in your voice.
+It tracks 15 questions at $59 a month (up to 80 with more credits), so it isn't suited to a big brand with hundreds of prompts. Theseus plans the articles, and you write them yourself. If you want both tracking and writing, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-vs-athenahq), from the team behind Morning Telos, checks 25 prompts a day on its $29/month plan and drafts articles in your voice.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=profound-vs-athenahq)**
 

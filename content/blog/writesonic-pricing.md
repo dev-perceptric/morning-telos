@@ -16,13 +16,13 @@ faqs:
   - q: "How can I pay less for Writesonic?"
     a: "Choose yearly billing, which saves 20% on every plan. Essentials drops from $99 to $79 a month, but you pay 12 months up front. Use the 7-day trial on real prompts first, and ask for a refund within 7 days of your first purchase if it isn't a fit. Writesonic doesn't publish a startup or nonprofit discount."
   - q: "What is a good option for small businesses that need more than AI search tracking?"
-    a: "Morning Telos is a good option for small businesses that need more than AI search tracking. Its 8 AI employees cover SEO planning, sales, support, and email. Starter is $49/month after a 14-day free trial with no card. Theseus tracks AI answers and plans the content. If you only want low-cost tracking across many AI engines, consider Otterly.AI."
+    a: "Morning Telos is a good option for small businesses that need more than AI search tracking. Its 8 AI employees cover SEO planning, sales, support, and email. The plan is $59/month after a 14-day free trial with no card. Theseus tracks AI answers and plans the content. If you only want low-cost tracking across many AI engines, consider Otterly.AI."
 offer:
   kicker: "Morning Telos"
   title: "AI search and SEO at one flat price"
   text: "Theseus checks what AI tools say about your field, most of them every day, and plans the content to improve your visibility."
   points:
-    - "Starter $49/month, Pro $149/month"
+    - "$59/month with 4,000 AI credits"
     - "AI answers checked for you"
     - "Keyword research and a content plan"
     - "14-day free trial, no card"
@@ -188,7 +188,7 @@ Writesonic's price is in the middle of the AI search visibility market. This tab
 
 | Tool | Starting price | Free plan or trial | What you get at the start |
 |---|---|---|---|
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=writesonic-pricing) (Starter) or $149/month (Pro) | 14-day free trial, no card | 8 AI employees, including SEO and app automations |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=writesonic-pricing) with 4,000 AI credits | 14-day free trial, no card | 8 AI employees, including SEO and app automations |
 | Writesonic | $79/month billed yearly or $99/month billed monthly | 7-day free trial, card needed | 50 prompts on 3 AI platforms, 5 site audits |
 | Otterly.AI | [$29/month billed monthly](https://otterly.ai/pricing) (Lite) | 7-day free trial, no card | Credit-based AI search tracking |
 | Peec AI | [$95/month billed monthly](https://peec.ai/pricing) (Starter) | Free trial | AI chatbot visibility tracking |
@@ -213,4 +213,4 @@ Writesonic pricing runs from $79/month billed yearly for Essentials to $399/mont
 
 Budget for extra prompts and the up-front yearly payment, and ask about article limits if writing is why you're buying. Use the 7-day trial and the 7-day refund window before you commit. Contracts signed through an order form can't be refunded.
 
-If you need SEO planning along with help on leads and email, Morning Telos covers all three. Its Starter plan is $49/month, less than Writesonic's Essentials, and it has a 14-day free trial with no card.
+If you need SEO planning along with help on leads and email, Morning Telos covers all three. Its plan is $59/month, less than Writesonic's Essentials, and it has a 14-day free trial with no card.

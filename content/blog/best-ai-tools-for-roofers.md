@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "AI employees for leads, estimates, and marketing"
     best_for_short: "Roofers who need office help"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for roofing companies that need help with office work. Midas, the AI sales rep, replies to inspection requests and follows up on open estimates. Leo plans your social media posts, and Alexander, the AI chief of staff, answers questions about your business. It works by email and doesn't measure roofs or create estimates, so you'll still need a roofing app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-roofers)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-roofers)
+      - 10,000 credits: $149/month
     best_for: "Roofing companies that want AI to handle lead replies, estimate follow-ups, and marketing."
 
   - name: "Roofr"
@@ -585,13 +585,13 @@ Similar tools can cost very different amounts once you turn on the AI features. 
 - **Higher tiers:** CompanyCam's AI features start on Crew, at $119 a month billed yearly. ServiceTitan includes AI in its Demand AI, Field AI, and MAX packages.
 - **Pay as you go:** Hover charges per project, from $59 for a simple exterior on Starter. Smith.ai plans include a set number of calls, and CallRail's Voice Assist adds $1 per call after 50 calls longer than 15 seconds.
 - **Included in the plan:** AccuLynx includes AI lead scoring on both plans. ChatGPT and Canva both have free plans with smaller AI allowances.
-- **Flat price:** Morning Telos costs $49 a month for Starter or $149 a month for Pro, and Pro adds a larger monthly AI allowance.
+- **Flat price:** Morning Telos costs $59 a month with 4,000 AI credits, and bigger credit sizes suit busier teams.
 
 ## Best AI Tools by Roofing Company Size
 
 The right combination depends on how many crews you have and who sells the jobs.
 
-- **One crew, with the owner selling:** Use Roofr reports or Hover's pay-per-project plan for measurements and CompanyCam Core for photos. Add Morning Telos Starter so Midas answers web leads and follows up on estimates while you're working. ChatGPT's free plan covers occasional writing tasks.
+- **One crew, with the owner selling:** Use Roofr reports or Hover's pay-per-project plan for measurements and CompanyCam Core for photos. Add Morning Telos so Midas answers web leads and follows up on estimates while you're working. ChatGPT's free plan covers occasional writing tasks.
 - **Two to five crews with an office:** At this size, a roofing CRM is usually worth the cost. The guide to the [best CRMs for roofers](/blog/best-crm-for-roofers/) compares AccuLynx, JobNimbus, Roofr, and others. Add CompanyCam Crew for AI reports and CallRail if you run ads. Morning Telos can keep HubSpot, Pipedrive, or Salesforce up to date, or keep its own Leads list.
 - **Several offices or many reps:** ServiceTitan or Zuper can manage the whole operation, Birdeye can manage reviews across locations, and Avoca can answer a high volume of calls.
 

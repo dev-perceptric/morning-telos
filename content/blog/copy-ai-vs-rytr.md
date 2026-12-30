@@ -155,7 +155,7 @@ Most small businesses need both marketing copy and individual replies. [Morning 
 
 ![The Morning Telos team page with its AI employees (example data)](/img/blog/shots/morning-telos-team.webp)
 
-It includes 8 AI employees for $49/month across the whole workspace, with AI credits included. It isn't a blank page for free-form writing, though. If you like to compare a dozen versions of a headline, Copy.ai is the better tool.
+It includes 8 AI employees for $59/month across the whole workspace, with AI credits included. It isn't a blank page for free-form writing, though. If you like to compare a dozen versions of a headline, Copy.ai is the better tool.
 
 ## Which Should You Choose: Copy.ai or Rytr?
 

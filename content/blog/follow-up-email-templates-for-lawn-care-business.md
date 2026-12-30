@@ -467,7 +467,7 @@ faqs:
   - q: "What's the best way to get lawn customers back?"
     a: "Ask past customers why they left, then offer something specific, such as their old day at a set price. Early spring works best, because last year's arrangement may have ended or their mower may not start. Write once or twice, and stop if they don't answer."
   - q: "Can AI send follow-up emails to my lawn care customers?"
-    a: "Yes. Cyrus in Morning Telos drafts renewals and seasonal emails to your past customers, and Midas follows up on open quotes. Morning Telos doesn't plan mowing routes or take card payments, so keep your usual app for those. Starter is $49 a month."
+    a: "Yes. Cyrus in Morning Telos drafts renewals and seasonal emails to your past customers, and Midas follows up on open quotes. Morning Telos doesn't plan mowing routes or take card payments, so keep your usual app for those. The plan is $59 a month."
 sources:
   - title: "15 U.S. Code 7704: rules for commercial email"
     url: "https://www.law.cornell.edu/uscode/text/15/7704"

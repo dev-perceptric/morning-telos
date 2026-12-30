@@ -168,7 +168,7 @@ A grid shows you where you rank poorly, but it doesn't fix the ranking. What usu
 
 ![Drafts from the Morning Telos team, including a newsletter and social posts, waiting for approval (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos has no map grid, and it can't post to your Google profile for you, so it works alongside these tools. It's $49/month on Starter or $149/month on Pro.
+Morning Telos has no map grid, and it can't post to your Google profile for you, so it works alongside these tools. It's $59/month with 4,000 AI credits.
 
 Better map rankings can also bring more phone calls, and a missed call often goes to the next business on the list. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=whitespark-vs-local-falcon), from the team behind Morning Telos, can answer when you can't. Its AI phone agent books the job and texts a confirmation, at any hour. You keep your number, and the first 14 days are free.
 

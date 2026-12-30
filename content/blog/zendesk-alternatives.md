@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI replies to customer emails"
     best_for_short: "Owners who handle email support"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Zendesk alternative for small businesses that need customer emails answered without a support team. Irene, the AI customer support employee, drafts answers from your own business knowledge and turns repeat questions into an FAQ. She passes refunds, legal questions, and complaints to you. She works in Gmail, Outlook, Zendesk, or Help Scout. Other AI employees cover sales, email marketing, and social media.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zendesk-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zendesk-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that get support by email and want an AI employee to draft every answer."
 
   - name: "Intercom"
@@ -436,7 +436,7 @@ AI agents can save hours of support work, but each tool bills for them different
 - **Sessions included:** Freshdesk includes 500 Freddy AI Agent sessions on every paid plan, then charges $49 per 100 more.
 - **Per conversation:** Front's Autopilot starts at $0.39 per conversation. Gorgias charges $0.85 to $1.00 per automated interaction, depending on the plan.
 - **Credits and conversation limits:** Crisp includes AI credits on paid plans. Tidio prices its plans by how many AI and human conversations you have each month.
-- **Flat monthly price:** Morning Telos costs $49/month for Starter or $149/month for Pro, and the Pro plan has a larger monthly AI allowance.
+- **Flat monthly price:** Morning Telos costs $59/month with 4,000 AI credits, and bigger credit sizes suit busier teams.
 
 A per-resolution price looks small, but the total can rise in a busy month. Estimate how many questions the AI would answer, then calculate the monthly cost. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zendesk-alternatives), from the team behind Morning Telos, includes 3 seats and 300 AI conversations in its $49/month Starter plan, which makes the cost easier to predict.
 

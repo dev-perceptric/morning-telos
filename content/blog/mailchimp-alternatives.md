@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "Cyrus, an AI email marketer"
     best_for_short: "Owners who want emails written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need marketing emails written as well as sent. Cyrus, the AI email marketer, writes campaigns, welcome emails, and win-back emails in your voice and sends them from your own Gmail or Outlook. Midas, the AI sales rep, follows up every open quote. It works best for owners who want to email past customers regularly. It sends a few emails at a time, so it suits smaller lists.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mailchimp-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mailchimp-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI to write their emails and send them from their own inbox."
 
   - name: "Klaviyo"

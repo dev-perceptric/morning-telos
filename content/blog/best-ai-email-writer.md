@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the Morning Telos email marketer, with a December newsletter ready for review (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "Emails written and sent for you"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI email writer for small businesses that need customer emails written and sent. Cyrus, the email marketing employee, writes newsletters, welcome emails, and win-backs, then sends you a test and mails the campaign from your own Gmail or Outlook. Irene drafts replies to customer questions, and Midas writes the follow-up after a quote. It's designed for your existing contacts, so it isn't suitable for cold email lists.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-writer)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-writer)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want campaigns and customer replies written in their voice and sent from their own inbox."
 
   - name: "ChatGPT"

@@ -16,14 +16,14 @@ faqs:
   - q: "How can I pay less for Podium?"
     a: "Start on Core and add Phones only for the people who take calls. Count the phone numbers and bulk texts you need. Ask whether paying yearly upfront lowers the price, and whether the $500 phones fee can be waived. Put your renewal date in your calendar so you can give 30 days' notice if you need to."
   - q: "What is a good option for small businesses that need more than lead texting?"
-    a: "Morning Telos is a strong option. It gives you a full AI team for one flat monthly price, covering lead replies, quote follow-ups, emails, and social posts. Starter is $49/month after a 14-day free trial. If you only want review requests by text with no contract, NiceJob starts at $95/month."
+    a: "Morning Telos is a strong option. It gives you a full AI team for one flat monthly price, covering lead replies, quote follow-ups, emails, and social posts. The plan is $59/month after a 14-day free trial. If you only want review requests by text with no contract, NiceJob starts at $95/month."
 offer:
   kicker: "Morning Telos"
   title: "Published Prices, Billed Monthly"
   text: "Morning Telos publishes its prices and bills monthly. Its AI team replies to leads, follows up on quotes, and writes your emails."
   points:
-    - "Starter $49/month, Pro $149/month"
-    - "8 AI employees on every plan"
+    - "$59/month with 4,000 AI credits"
+    - "8 AI employees included"
     - "Learns your business from your website"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -183,7 +183,7 @@ Podium's starting price is at the higher end for review and lead tools. This tab
 | Tool | Starting price | Free plan or trial | Contract |
 |---|---|---|---|
 | Podium | [$399/month](https://www.podium.com/pricing) (Core) | No free plan, through sales | 12 months by default, auto-renews |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=podium-pricing) Starter, $149/month Pro | 14-day free trial, no card | Billed monthly |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=podium-pricing) with 4,000 AI credits | 14-day free trial, no card | Billed monthly |
 | NiceJob | [$95/month](https://get.nicejob.com/pricing) Starter, $135/month Pro | 14-day free trial | No contract |
 | GatherUp | [$99/month billed annually](https://gatherup.com/pricing/) for 1 location | 14-day free trial, no card | Annual or month to month |
 | Broadly | [$199/month](https://broadly.com/pricing-ai-workforce) AI Voice, $299/month AI Front Desk | Through sales | 12-month agreement |

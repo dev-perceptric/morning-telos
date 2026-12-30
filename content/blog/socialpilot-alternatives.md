@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Team page in Morning Telos, with Leo for social media and Cyrus for email marketing (example data)"
     known_for: "AI employees that plan and write posts"
     best_for_short: "Owners who need posts written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for small businesses that need posts written as well as scheduled. Leo, the AI social media manager, plans each week and writes the posts. Cyrus, the AI email marketer, writes newsletters and win-back emails. One flat price covers all eight AI employees. It works best for owners who want to post every week, and it's less suited to agencies that manage client accounts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=socialpilot-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=socialpilot-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who already have a scheduler but don't have time to plan or write posts."
 
   - name: "Capybaroar"
@@ -366,7 +366,7 @@ offer:
   points:
     - "A full week of posts to review"
     - "Newsletters in your own voice"
-    - "$49 a month for the full AI team"
+    - "$59 a month for the full AI team"
     - "14-day free trial"
   cta: "Start your free trial"
 ---
@@ -432,7 +432,7 @@ Find your current plan below. All prices are billed monthly unless noted.
 
 **On Essentials ($30, 7 accounts, 1 user).** This plan lacks analytics and an inbox. Capybaroar Creator has both for $29, with ten channels and three members. Metricool Starter is from $25 if you manage several brands. With four channels or fewer, Buffer Essentials costs $24 at most.
 
-**On Standard ($50, 15 accounts, 3 users).** This is the strongest plan for small teams, so a small saving isn't a good enough reason to leave. Capybaroar Pro is $49 with 30 channels and client approvals. Morning Telos is also $49, and it's the better choice if you need help with writing.
+**On Standard ($50, 15 accounts, 3 users).** This is the strongest plan for small teams, so a small saving isn't a good enough reason to leave. Capybaroar Pro is $49 with 30 channels and client approvals. Morning Telos is $59, and it's the better choice if you need help with writing.
 
 **On Premium ($100, 25 accounts, 6 users).** You need client approval and branded reports. RecurPost Agency has both for $79 with three users and 20 accounts, so it's cheaper only if your team is small. ContentStudio Agency Unlimited costs more at $139 and has no user limit.
 

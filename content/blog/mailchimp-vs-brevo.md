@@ -149,7 +149,7 @@ Many owners switch email tools and then stop sending because nobody has time to 
 
 ![Cyrus, the AI email marketer in Morning Telos, with a campaign waiting for approval (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-It has limits. Emails go out from your inbox in small batches, so it doesn't suit a list the size of the garden center's 10,000 contacts. It can't send texts either. After the 14-day trial, Starter is $49/month and Pro is $149/month, each with a monthly allowance of AI credits.
+It has limits. Emails go out from your inbox in small batches, so it doesn't suit a list the size of the garden center's 10,000 contacts. It can't send texts either. After the 14-day trial, the plan is $59/month with 4,000 AI credits.
 
 [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=mailchimp-vs-brevo), from the team behind Morning Telos, is another option for larger lists. It's a marketing platform that plans a campaign from one goal and drafts the emails, posts, and sign-up form for you to review. It starts at $49/month for 10,000 emails, with a 30-day free trial, and it may suit you if you want full campaigns and a larger list in one tool.
 

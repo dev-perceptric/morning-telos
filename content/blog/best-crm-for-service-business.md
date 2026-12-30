@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and this week's customer visits (example data)"
     known_for: "AI employees that follow up on quotes"
     best_for_short: "Service owners with slow email replies"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for service businesses that win work through estimates or consultations. When a request arrives by email or web form, Midas replies with your real prices, and Cleo offers open times from your calendar. If a customer doesn't answer a quote, Midas has a reminder ready on day 3. It works alongside your current dispatch app, since it has no route planning, job costing, or invoices.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-service-business), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-service-business), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Service companies that lose jobs because of slow replies and missed estimate follow-ups."
 
   - name: "Jobber"

@@ -25,7 +25,7 @@ offer:
     - "Daily AI answer checks"
     - "A weekly report in plain English"
     - "Learns your tone from your edits"
-    - "From $49/month after a free trial"
+    - "From $59/month after a free trial"
   cta: "Start your free trial"
 ---
 > **Short answer:** Peec AI is one of the best choices for a marketing team that wants to know how ChatGPT, Gemini, and Google's AI describe its brand. It's quick to set up, shows the sources behind each answer, and starts at [$95/month](https://peec.ai/pricing) with unlimited users. Owners with little time for marketing may find it's more detail than they can use.
@@ -144,7 +144,7 @@ It's less suited to a business that gets nearly all its work from word of mouth.
 
 Businesses usually look for a Peec AI alternative because they don't have time to act on the data, or because they need content or a lower price. These four tools cover different needs.
 
-1. **[Morning Telos](/)**: An AI team for owners with little time for marketing. [Theseus](/ai-employees/ai-seo-specialist/) checks 15 questions across five AI tools on the $49 plan, with Claude and Perplexity weekly and the rest daily, and gives you a content plan. The other seven AI employees help with email, support, sales, and more. Its reports are much simpler than Peec's, and it doesn't read your server logs.
+1. **[Morning Telos](/)**: An AI team for owners with little time for marketing. [Theseus](/ai-employees/ai-seo-specialist/) checks 15 questions across five AI tools on the $59 plan, with Claude and Perplexity weekly and the rest daily, and gives you a content plan. The other seven AI employees help with email, support, sales, and more. Its reports are much simpler than Peec's, and it doesn't read your server logs.
 2. **[Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=peec-ai-review)**: A tool from the team behind Morning Telos that combines tracking with Google keyword research and article writing. Starter is [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=peec-ai-review) with 25 prompts a day, after a 7-day free trial.
 3. **[Otterly.AI](https://otterly.ai/)**: A simpler tracker with a [$29/month](https://otterly.ai/pricing) plan for 20 prompts. It's a low-cost way to check whether AI answers matter in your field.
 4. **[Profound](https://www.tryprofound.com/)**: A platform for larger brands, with data on what people ask AI tools. You'll need to [talk to sales](https://www.tryprofound.com/pricing) for a price, and the [Profound review](/blog/profound-review/) explains who it suits.

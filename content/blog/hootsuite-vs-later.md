@@ -165,7 +165,7 @@ Hootsuite and Later help you publish, and their AI helps with drafts. Someone st
 
 Morning Telos is a team of 8 AI employees for small businesses. Its [AI social media manager](/ai-employees/ai-social-media-manager/), Leo, plans next week's posts, writes them in your voice, and schedules them to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X, and YouTube. He also reports what works. You can review each post or put Leo on Autopilot.
 
-Leo's job is limited to planning, writing, scheduling, and reporting. If you need social listening, a Link in Bio page, Snapchat posting, or creator campaigns, Hootsuite or Later is the better fit. Morning Telos starts at $49/month on Starter or $149/month on Pro, after a 14-day free trial with no card. It also includes Theseus for SEO and other AI employees for email and lead replies.
+Leo's job is limited to planning, writing, scheduling, and reporting. If you need social listening, a Link in Bio page, Snapchat posting, or creator campaigns, Hootsuite or Later is the better fit. Morning Telos starts at $59/month with 4,000 AI credits, after a 14-day free trial with no card. It also includes Theseus for SEO and other AI employees for email and lead replies.
 
 If you want a bio link and help writing the week's posts, consider [Capybaroar](https://capybaroar.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-vs-later), from the team behind Morning Telos. It has a link in bio and an agent that drafts a week of posts for you to check. You can try it for 14 days without a card.
 

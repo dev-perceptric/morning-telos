@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a customer newsletter and a quote follow-up waiting for an OK (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "Wix owners with no time to write"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI email marketing and sales team for Wix service businesses that need newsletters and lead follow-up but don't have time to write them. Cyrus, the AI email marketer, plans and writes your campaigns. Midas, the AI sales rep, follows up with new leads. You upload your Wix contacts as a spreadsheet file, and emails are sent from your own Gmail or Outlook. It isn't made for abandoned cart emails, so an online store will need another tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-wix)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-wix)
+      - 10,000 credits: $149/month
     best_for: "Service businesses on Wix that want campaigns and lead follow-ups written and sent for them."
 
   - name: "Wix Email Marketing"

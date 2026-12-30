@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos page for Leo, the social media employee, with posts waiting for review (example data)"
     known_for: "AI employees for marketing outside Etsy"
     best_for_short: "Sellers with no time for marketing"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and support tool for Etsy sellers that need help outside their shop. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, plans and writes a week of posts. [Cyrus](/ai-employees/ai-email-marketing/) writes newsletters and win-back emails, and other AI employees draft replies to custom order emails. It has no direct Etsy connection, so you still manage listings and Etsy Messages yourself. It suits makers whose listings are in good shape but whose marketing gets delayed.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-etsy)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-etsy)
+      - 10,000 credits: $149/month
     best_for: "Etsy sellers who want posts, newsletters, and email replies written for them."
 
   - name: "Capybaroar"

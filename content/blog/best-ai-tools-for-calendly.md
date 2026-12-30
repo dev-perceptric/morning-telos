@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (sample data)"
     known_for: "Lead replies and meeting booking"
     best_for_short: "Owners who book client calls"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for Calendly users that need leads answered and calls booked. Midas replies to new leads and follows up on quotes. Cleo picks an open time in your Calendly account and handles the invite and reminders. Other AI employees cover support and marketing. It charges a flat monthly price per workspace, and it doesn't take payments or deposits at booking.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-calendly)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-calendly)
+      - 10,000 credits: $149/month
     best_for: "Small businesses on Calendly that want leads answered, calls booked, and reminders sent."
 
   - name: "Fyxer AI"

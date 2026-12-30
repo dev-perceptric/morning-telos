@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI customer support employee"
     best_for_short: "Owners who answer support emails"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI customer support tool for small businesses that need help answering email. Irene, its AI customer support employee, drafts replies based on your services, prices, and tone, and passes refunds and upset customers to you. She can work inside Help Scout, so you don't have to change your help desk. Midas, its AI sales rep, handles sales questions and quotes. It doesn't include live chat or a website chat widget.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=help-scout-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=help-scout-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who answer support by email and want replies drafted for them, in Help Scout or their own inbox."
 
   - name: "Zendesk"

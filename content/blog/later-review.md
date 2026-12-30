@@ -146,7 +146,7 @@ Later is a weaker fit if you're a plumber or a dentist who relies on Google, or 
 
 Businesses usually look beyond Later because they need more networks, a lower price, or help creating posts. These four options cover those needs.
 
-1. **[Morning Telos](/)**: An AI team for small businesses that need posts written as well as scheduled. [Leo](/ai-employees/ai-social-media-manager/) suggests what to post, writes it in your voice, and schedules it. Plans start at $49/month after a 14-day free trial with no card. Later has better tools for arranging a grid by eye.
+1. **[Morning Telos](/)**: An AI team for small businesses that need posts written as well as scheduled. [Leo](/ai-employees/ai-social-media-manager/) suggests what to post, writes it in your voice, and schedules it. The plan is $59/month after a 14-day free trial with no card. Later has better tools for arranging a grid by eye.
 2. **[Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=later-review)**: A social media calendar from the team behind Morning Telos. It posts to 14 networks, including X and Bluesky, and has a link in bio page on every plan. Solo is $15/month for 5 channels.
 3. **[Buffer](https://buffer.com/)**: Easy to learn, with a free plan for 3 channels and posting to Google Business Profile. Paid plans start at [$6/month per channel](https://buffer.com/pricing).
 4. **[Planoly](https://www.planoly.com/)**: Another planner built around the Instagram grid, with plans from [$29/month](https://www.planoly.com/pricing) and a free plan with 10 posts a month.

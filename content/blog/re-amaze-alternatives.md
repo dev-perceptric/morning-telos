@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the Morning Telos email marketer, with a December newsletter waiting for the owner's review (example data)"
     known_for: "Email replies based on your store policies"
     best_for_short: "Owners who run the store alone"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small store owners who handle support and marketing themselves. Irene, the customer support employee, writes replies based on your store policies. Cyrus, the email marketing employee, drafts newsletters and win-back emails, and Leo suggests social posts for the week. It works in your existing Gmail or Outlook inbox. It doesn't include website chat, and you still change orders in your store.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=re-amaze-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=re-amaze-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Store owners who handle support and marketing on their own and need help with both."
 
   - name: "Gorgias"

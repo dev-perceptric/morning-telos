@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI employees for posts and emails"
     best_for_short: "Regular social posts and emails"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need regular social posts and email campaigns. Leo, the social media manager, writes and schedules a week of posts for 8 networks. Cyrus, the email marketer, writes campaigns and sends them from your own inbox. Both write in your voice, which they learn from your website. It isn't a design or video editing tool, so you need another product for those formats.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-content-generator)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-content-generator)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want social posts and emails written and scheduled in one place."
 
   - name: "Jasper"
@@ -602,7 +602,7 @@ Each type of AI content generator measures usage differently. Learn the unit eac
 - **Voice:** ElevenLabs uses 1 credit per character for text to speech, and the free plan gives 10,000 credits a month. That's enough for a short ad script, while a long training video uses far more.
 - **Slides:** Gamma charges credits for each AI action. The free plan starts you with 400 credits that don't refresh.
 - **Ads:** Predis.ai's Core plan includes 1,300 credits a month across your ad and post creatives.
-- **One flat price:** Morning Telos charges $49/month for Starter or $149/month for Pro, and Pro adds a larger monthly AI allowance.
+- **One flat price:** Morning Telos charges $59/month with 4,000 AI credits, and bigger credit sizes suit busier teams.
 
 Before you pay, make one real piece on each free plan or trial and note how many credits it used. Then multiply by the number of pieces you make in a normal month.
 

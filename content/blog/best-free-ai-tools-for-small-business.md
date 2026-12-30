@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI chief of staff and seven teammates"
     best_for_short: "Owners ready to test an AI team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need leads answered, quotes followed up, and marketing done each week. Midas handles new leads and quotes, Leo schedules social posts, Cyrus writes campaigns, and Irene answers customer emails. There is no free plan, but the 14-day trial includes the AI team and doesn't require a card. It suits owners who have reached the limits of free chat tools and want AI that completes the work.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-ai-tools-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-ai-tools-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Owners who have outgrown free chat tools and want to test an AI team on their own work for 14 days before paying."
 
   - name: "ChatGPT"
@@ -523,7 +523,7 @@ offer:
     - "14 days free, no card"
     - "8 AI employees in one app"
     - "Runs on the days you choose"
-    - "From $49/month after the trial"
+    - "From $59/month after the trial"
   cta: "Start your free trial"
 ---
 > **Short answer:** The best AI tool to try free for most small businesses is Morning Telos, because its 14-day trial needs no card and its AI team completes work like replying to leads and planning posts. For a free plan with no end date, ChatGPT is a good choice.

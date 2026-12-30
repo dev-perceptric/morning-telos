@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page listing leads and customers beside one person's timeline (example data)"
     known_for: "AI sales rep for lead replies and quotes"
     best_for_short: "Owner-run businesses"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is lead management software for owner-run businesses that need new inquiries answered quickly. When an inquiry arrives in your inbox, Midas, its AI sales rep, reads it, adds the person to your lead list, and has a reply ready within minutes. He asks qualifying questions, suggests a time, and sets the next step with a date. If a lead isn't a good fit, you can tell him and he'll close it politely. It doesn't include ad tracking or lead scoring screens.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-management-software), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-management-software), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Owners who get their leads by email or web form and often answer them late at night."
 
   - name: "HubSpot"

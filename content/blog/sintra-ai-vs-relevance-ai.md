@@ -162,7 +162,7 @@ Each of its 8 AI employees has a set role. [Midas, the AI sales rep](/ai-employe
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 
-Morning Telos has some limits to know about before you sign up. It doesn't answer phones or send texts, so choose Relevance AI if you need calling agents. You can't build your own agents, because the teammates come ready-made. It also doesn't make short video ads, which Sintra AI does. Starter is $49/month and Pro is $149/month. The 14-day free trial needs no card, and there's no free plan once it ends.
+Morning Telos has some limits to know about before you sign up. It doesn't answer phones or send texts, so choose Relevance AI if you need calling agents. You can't build your own agents, because the teammates come ready-made. It also doesn't make short video ads, which Sintra AI does. The plan is $59/month with 4,000 AI credits. The 14-day free trial needs no card, and there's no free plan once it ends.
 
 ## Sintra AI vs Relevance AI: Which Should You Choose?
 

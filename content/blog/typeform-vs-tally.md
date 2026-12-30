@@ -139,7 +139,7 @@ Morning Telos helps with these replies. When a form response reaches your inbox,
 
 ![Morning Telos Contacts page showing a lead that came in through a form (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-Morning Telos isn't a form builder and doesn't make web pages, so use it alongside Typeform or Tally. After a free trial, it starts at $49/month. If you'd rather write the replies yourself, use these [lead follow-up email templates](/blog/lead-follow-up-email-templates/).
+Morning Telos isn't a form builder and doesn't make web pages, so use it alongside Typeform or Tally. After a free trial, it starts at $59/month. If you'd rather write the replies yourself, use these [lead follow-up email templates](/blog/lead-follow-up-email-templates/).
 
 ## Which Should You Choose?
 

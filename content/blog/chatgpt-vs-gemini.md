@@ -146,7 +146,7 @@ Morning Telos can also track how AI assistants present your business, since more
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 
-Morning Telos is designed for business tasks, so keep a general assistant for open questions. It doesn't answer phones or send texts, and you can't build custom agents, since all 8 teammates come ready-made. Starter is $49/month and Pro is $149/month, and the 14-day free trial needs no card.
+Morning Telos is designed for business tasks, so keep a general assistant for open questions. It doesn't answer phones or send texts, and you can't build custom agents, since all 8 teammates come ready-made. The plan is $59/month with 4,000 AI credits, and the 14-day free trial needs no card.
 
 ## ChatGPT vs Gemini: Which Should You Choose?
 

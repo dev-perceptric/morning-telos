@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with drafted customer emails waiting for the owner's OK (example data)"
     known_for: "Review emails written in your voice"
     best_for_short: "Movers with little office help"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for local and regional moving companies that need customer emails handled without extra office staff. Cyrus, the email marketer, writes review requests. Midas, the sales rep, follows up open estimates, and Irene, the support employee, drafts answers to delivery questions. It suits movers with one person in the office. It works by email only and doesn't manage crews or dispatch.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-moving-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-moving-companies)
+      - 10,000 credits: $149/month
     best_for: "Moving companies that want review requests, estimate follow-ups, and customer emails drafted by one AI team."
 
   - name: "SmartMoving"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the SEO specialist in Morning Telos, with a plan ready to review (example data)"
     known_for: "Weekly rankings with page plans"
     best_for_short: "Improving weak rankings"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a rank tracking and marketing tool for owners who need help improving their local visibility. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks your website's Google rankings each week, checks daily whether AI apps mention you, and plans the local pages you're missing. [Midas](/ai-employees/ai-sales-rep/) follows up with the leads that come in. It doesn't have a map grid or show Google Maps positions, so you need another tool here for street-by-street scans.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-local-rank-tracker)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-local-rank-tracker)
+      - 10,000 credits: $149/month
     best_for: "Owners who already know they rank poorly and want help improving their position."
 
   - name: "Local Falcon"

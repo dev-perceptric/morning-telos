@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing one lead's path from web form to site visit to a $4,800 quote (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners who sell and deliver the work"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need help with the work around each proposal. Midas, the AI sales rep, answers the inquiry, writes the cover email, and follows up until you hear back. Cleo, the AI scheduling assistant, books the call before the proposal. One flat price covers the whole team. It doesn't design documents or collect signatures, so pair it with another tool on this list if you need those.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-proposal-software), one price for the workspace
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-proposal-software), one price for the workspace
+      - 10,000 credits: $149/month
     best_for: "Owners who lose deals to slow replies and missed follow-ups more than to the look of their documents."
 
   - name: "PandaDoc"

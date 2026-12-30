@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "AI-written campaigns sent from your inbox"
     best_for_short: "Owners who want emails written for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Constant Contact alternative for small businesses that need regular email but don't have anyone to write it. Cyrus, its AI email marketer, writes newsletters, welcome emails, and win-back emails in your voice and sends them from your own inbox. Midas, the AI sales rep, follows up on every quote. It doesn't send texts, and its small sending batches suit smaller lists best.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=constant-contact-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=constant-contact-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want newsletters and follow-ups written in their voice and sent from their own inbox."
 
   - name: "Mailchimp"

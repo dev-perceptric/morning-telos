@@ -24,7 +24,7 @@ offer:
   points:
     - "Campaigns sent from your own Gmail or Outlook"
     - "Posts scheduled to 8 social networks"
-    - "$49/month for the whole workspace"
+    - "$59/month for the whole workspace"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -146,7 +146,7 @@ It includes 8 AI employees who share what they know about your business. [Cyrus]
 
 ![An email newsletter waiting for approval in Morning Telos (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Plans start at $49/month for the whole workspace, with monthly AI credits included. It doesn't write website articles. Theseus, the SEO specialist, researches keywords and plans topics, but you'd still need a writer or a tool such as Writesonic to produce the article.
+The plan is $59/month for the whole workspace, with monthly AI credits included. It doesn't write website articles. Theseus, the SEO specialist, researches keywords and plans topics, but you'd still need a writer or a tool such as Writesonic to produce the article.
 
 ## Which Should You Choose: Copy.ai or Writesonic?
 

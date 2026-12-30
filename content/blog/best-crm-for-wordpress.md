@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with Cyrus and Archon among the AI employees (example data)"
     known_for: "AI follow-up on form inquiries and quotes"
     best_for_short: "Service sites with a contact form"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI lead follow-up team for service businesses that need faster replies to website inquiries. Midas, the AI sales rep, reads each form email in your Gmail or Outlook, drafts an answer, and keeps the lead on a list with a next step. There's no plugin to install or update. If you want form leads copied to HubSpot or a sheet, Archon builds and tests that automation, and you turn it on.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-wordpress), flat for the workspace
-      - Pro: $149/month, with extra AI credits
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-wordpress), flat for the workspace
+      - 10,000 credits: $149/month
     best_for: "Service businesses that get steady form inquiries but are slow to reply."
 
   - name: "HubSpot"

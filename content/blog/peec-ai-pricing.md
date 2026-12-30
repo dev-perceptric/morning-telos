@@ -16,13 +16,13 @@ faqs:
   - q: "What happens when Peec AI agent credits run out?"
     a: "When your Peec AI agent credits run out, the Peec Agent stops for the month, apart from three messages a day for each person. There are no automatic extra charges, because only the account owner can buy more credits. Your prompt tracking continues as normal, since it has a separate allowance. Unused agent credits don't roll over."
   - q: "What is a lower-cost option than Peec AI for a small business?"
-    a: "Morning Telos is a lower-cost option for small businesses, starting at $49/month. Theseus checks 15 AI questions a day and builds a content plan, while other AI employees help with email and leads. If you need 50 prompts and detailed charts, Peec AI is the better value."
+    a: "Morning Telos is a lower-cost option for small businesses, starting at $59/month. Theseus checks 15 AI questions a day and builds a content plan, while other AI employees help with email and leads. If you need 50 prompts and detailed charts, Peec AI is the better value."
 offer:
   kicker: "Morning Telos"
   title: "Track the 15 questions that matter most"
   text: "Give Theseus the questions your best customers ask. He checks the AI answers and tells you which gap to work on first."
   points:
-    - "15 questions a day on Starter, 40 on Pro"
+    - "15 questions a day at $59 a month"
     - "A clear next step for each gap"
     - "Email, lead, and social media help included"
     - "14-day free trial, no card"
@@ -136,7 +136,7 @@ If you cancel, send the notice in writing by email. You have 30 days to export y
 | Tool | Starting price | What that price covers | Best for |
 |---|---|---|---|
 | Peec AI | [$95/month](https://peec.ai/pricing) | 50 prompts a day on 3 models | Marketing teams that need detailed data |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=peec-ai-pricing) | 15 AI questions a day and 8 AI employees | Owners with little time for marketing |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=peec-ai-pricing) | 15 AI questions a day and 8 AI employees | Owners with little time for marketing |
 | Arrowsterr | [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=peec-ai-pricing) | 25 prompts a day and about 6 articles a month | Tracking and writing together |
 | Otterly.AI | [$29/month](https://otterly.ai/pricing) | 20 prompts a day on 3 AI tools | A small, simple tracker |
 | Ahrefs | [$129/month](https://ahrefs.com/pricing) for Lite | 150 AI prompt checks plus SEO data | Teams that also need backlinks |
@@ -148,7 +148,7 @@ Peec AI has a mid-range price and more detailed reports than most of these tools
 
 ![Arrowsterr plans, starting with Starter at $29 a month](/img/blog/shots/arrowsterr-pricing.webp)
 
-[Morning Telos](/) suits owners who need help with more than AI visibility. [Theseus](/ai-employees/ai-seo-specialist/) tracks a shorter set of questions and tells you what to write about, while other AI employees handle email and follow-ups. With only 15 questions on Starter, it tracks far less than Peec AI.
+[Morning Telos](/) suits owners who need help with more than AI visibility. [Theseus](/ai-employees/ai-seo-specialist/) tracks a shorter set of questions and tells you what to write about, while other AI employees handle email and follow-ups. With only 15 questions at $59 a month, it tracks far less than Peec AI.
 
 ![The approvals list in Morning Telos, including an article plan from Theseus (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
@@ -164,4 +164,4 @@ Write your prompt list before you choose a Peec AI plan. If you have 50 or fewer
 
 Pro is worth the price when you sell in more than one country or need a second project. Advanced suits teams that report on several brands.
 
-If 15 questions cover what you need, consider Morning Telos. Its $49 plan checks that many AI questions a day, plans your content, and includes AI employees for email, leads, and social posts. You can try it free for 14 days with no card.
+If 15 questions cover what you need, consider Morning Telos. Its $59 plan checks that many AI questions a day, plans your content, and includes AI employees for email, leads, and social posts. You can try it free for 14 days with no card.

@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Podium?"
     a: "For collecting reviews by text, Podium is better. It sends the request to a customer's phone, reminds them, and keeps the review in the same inbox as their messages. Morning Telos is better if your main problem is slow replies to emails and quotes, because its AI employees draft those for you. Many smaller shops will get more use from that."
   - q: "Which is cheaper, Morning Telos or Podium?"
-    a: "Morning Telos costs less. Starter is $49/month and Pro is $149/month for the whole workspace, billed monthly. Podium Core is $399/month and Pro is $599/month, with a 12-month term by default. The two prices cover different features, though. Podium includes texting, a website chat widget, and payment tools, which Morning Telos doesn't have."
+    a: "Morning Telos costs less. The plan is $59/month with 4,000 AI credits for the whole workspace, billed monthly. Podium Core is $399/month and Pro is $599/month, with a 12-month term by default. The two prices cover different features, though. Podium includes texting, a website chat widget, and payment tools, which Morning Telos doesn't have."
   - q: "Can I switch from Podium to Morning Telos?"
     a: "Yes, as long as you're willing to ask for reviews by email. Check your renewal date first, since Podium's standard terms require notice at least 30 days before the term ends. Export your contacts while your account is still open. If you use Podium Phones, decide where your calls will go before you cancel."
   - q: "Does Morning Telos or Podium have a free plan?"
@@ -43,7 +43,7 @@ You'll also find sample review requests, a list of questions to send before a Po
 | | Morning Telos | Podium |
 |---|---|---|
 | Best for | Owners who manage the inbox themselves | Local shops with staff who text and call customers |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-podium) | [$399/month for Core](https://www.podium.com/pricing) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-podium) | [$399/month for Core](https://www.podium.com/pricing) |
 | Commitment | Billed monthly | 12-month term by default |
 | Free trial | 14 days, no card | Demo through sales |
 | Review requests | By email, after your approval | By text, with reminders |
@@ -114,9 +114,9 @@ Morning Telos works best when nobody is available to manage the inbox. The AI em
 
 Consider who has the inbox open on a normal weekday. If it's three people, Podium gives them a shared place to work. If it's only you, and you're usually out on a job, drafts that are ready to review are probably more useful.
 
-## What the Extra $350 a Month for Podium Includes
+## What the Extra $340 a Month for Podium Includes
 
-Podium Core is $399 a month and Morning Telos Starter is $49, a difference of $350. For the higher price, Podium includes:
+Podium Core is $399 a month and Morning Telos is $59, a difference of $340. For the higher price, Podium includes:
 
 - Texting with customers, with no cap on one-to-one messages
 - A chat widget for your website
@@ -128,15 +128,15 @@ Mark the features you'd use every week. Then check what you already pay for a te
 
 | Plan | Per month | Over 12 months | Key features |
 |---|---|---|---|
-| Morning Telos Starter | [$49](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-podium) | $588 | All 8 AI employees, 2,400 AI credits a month |
-| Morning Telos Pro | $149 | $1,788 | All 8 AI employees, 10,000 AI credits a month |
+| Morning Telos, 4,000 credits | [$59](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-podium) | $708 | All 8 AI employees, 4,000 AI credits a month |
+| Morning Telos, 10,000 credits | $149 | $1,788 | All 8 AI employees, 10,000 AI credits a month |
 | Podium Core | [$399](https://www.podium.com/pricing) | $4,788 | Inbox, reviews, payments, and 250 bulk texts a month |
 | Podium Pro | $599 | $7,188 | Lead routing, automatic review replies, and 500 bulk texts |
 | Podium Signature | Custom | Custom | AI Scheduler, Salesperson, and Marketer |
 
 ![Podium plans and prices](/img/blog/shots/podium-pricing.webp)
 
-A few things can add to Podium's total. Phone seats are $30 per user a month for up to 4 people, and phones carry a $500 network fee per location. US locations also pay a $5 monthly fee for business texting. The AI Employee is priced on request, and HVAC companies get their own quote. Morning Telos has one extra, and it's optional: more AI credits in a busy month, from $10.
+A few things can add to Podium's total. Phone seats are $30 per user a month for up to 4 people, and phones carry a $500 network fee per location. US locations also pay a $5 monthly fee for business texting. The AI Employee is priced on request, and HVAC companies get their own quote. Morning Telos has one extra, and it's optional: more AI credits in a busy month, from $20.
 
 Check the payment schedule too. Podium's [standard terms](https://legal.podium.com/) collect the subscription a year in advance unless your order form says otherwise. Paying $4,788 at once can be difficult for a two-person shop, so if you'd rather pay monthly, ask for that in writing.
 

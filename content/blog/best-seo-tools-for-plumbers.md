@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)"
     known_for: "SEO research and content planning"
     best_for_short: "Plumbers who want a content plan"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for plumbing businesses that need SEO research and planning done without hiring an agency. Theseus, the AI SEO specialist, researches what local homeowners search for, plans the service pages worth writing, and tracks AI answers. Archon sends new leads to your CRM and inbox, and Midas follows up with them. It doesn't write or publish pages on your site, so you or a writer still need to create the content.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-plumbers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-plumbers)
+      - 10,000 credits: $149/month
     best_for: "Plumbing owners who want the keyword research done and the service pages planned."
 
   - name: "Semrush"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with a week of posts waiting for the owner's OK (example data)"
     known_for: "AI-planned and written social posts"
     best_for_short: "Owners without a social team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and support team for small businesses that need social posts written and customer emails answered. Leo, the social media manager, plans, writes, and schedules each week of posts. Irene, the customer support employee, drafts replies to emails and help desk tickets. The team also follows up with leads. One flat monthly price covers everyone. It isn't a social inbox, so you answer comments and DMs in each network's own app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=agorapulse-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=agorapulse-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses without a social media person that need posts and customer emails written."
 
   - name: "Capybaroar"

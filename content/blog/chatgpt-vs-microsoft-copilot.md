@@ -147,7 +147,7 @@ An AI assistant helps you work faster, but you still handle each step. You open 
 
 Morning Telos is a team of AI employees for small businesses that want those tasks handled. Midas replies to new leads from your Outlook or Gmail and follows up on quotes. [Irene](/ai-employees/ai-customer-support/) answers customer questions using information about your business and passes refunds and upset customers to you. [Alexander](/ai-employees/ai-chief-of-staff/) answers questions such as "How did we do this week?" with real numbers from your connected apps, then assigns the next tasks to the team.
 
-Morning Telos doesn't write Word files, build decks, or summarize Teams calls, so many owners use an assistant as well. Starter is [$49/month](https://chat.morningtelos.com/#signup) for the workspace. For more detail, read [Morning Telos vs Microsoft Copilot](/blog/morning-telos-vs-microsoft-copilot/).
+Morning Telos doesn't write Word files, build decks, or summarize Teams calls, so many owners use an assistant as well. The plan is [$59/month](https://chat.morningtelos.com/#signup) for the workspace. For more detail, read [Morning Telos vs Microsoft Copilot](/blog/morning-telos-vs-microsoft-copilot/).
 
 ## Which AI Assistant Should You Choose?
 

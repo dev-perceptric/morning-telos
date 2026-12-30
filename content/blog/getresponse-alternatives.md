@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page, with one lead's history from first form to quote and the follow-up Midas drafted (example data)"
     known_for: "AI email marketer and sales follow-up"
     best_for_short: "Service businesses with leads to follow up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and sales tool for service businesses that need to turn event signups into booked calls. Cyrus, its AI email marketer, writes the invitations, reminders, and thank-you emails. Midas, its AI sales rep, follows up with each lead, and Cleo books the calls. It works with your existing Gmail or Outlook account. It doesn't include a webinar room or course hosting, so you'd need another tool for those.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=getresponse-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=getresponse-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Consultants, agencies, and local firms that need booked calls more than a large email list."
 
   - name: "ActiveCampaign"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "A follow-up to a new lead and a content plan waiting for an OK in Morning Telos (example data)"
     known_for: "Topic plans based on competitor gaps"
     best_for_short: "Owners who want help responding to competitors"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need to respond to competitors without hiring marketing help. Theseus finds questions where AI assistants name a competitor and plans topics that could win them back. Midas drafts replies to your leads. One flat price covers the whole team. It doesn't show competitors' ads, bids, or budgets, so you'll need another tool for paid search research.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=spyfu-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=spyfu-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who want to act on competitor research more than collect it."
 
   - name: "Semrush"

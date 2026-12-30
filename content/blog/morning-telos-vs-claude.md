@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Claude?"
     a: "Morning Telos is better for daily customer work, and Claude is better for long writing, research, code, and building documents, slides, and spreadsheets. Morning Telos suits owners who want AI employees to answer leads, reply to customers, book meetings, and keep posts and campaigns moving inside their own apps."
   - q: "Which is cheaper, Morning Telos or Claude?"
-    a: "Claude costs less for one person. Claude Pro is $17/month with an annual subscription or $20/month billed monthly, and Team seats start at $20/seat/month billed annually. On Morning Telos, Starter runs $49/month and Pro runs $149/month. That covers the whole workspace at that price, while Claude Team adds a cost for each seat."
+    a: "Claude costs less for one person. Claude Pro is $17/month with an annual subscription or $20/month billed monthly, and Team seats start at $20/seat/month billed annually. Morning Telos runs $59/month for the whole workspace. That covers the whole workspace at that price, while Claude Team adds a cost for each seat."
   - q: "Can Claude do the same jobs as Morning Telos?"
     a: "Claude can do parts of the same jobs. It can write a lead reply, a support answer, or a post if you ask, and paid plans can hand off and schedule tasks. Morning Telos assigns each of those jobs to a set AI employee who works in Gmail or Outlook, your calendar, your CRM, your help desk, and your social accounts."
   - q: "Does Morning Telos or Claude have a free plan?"
-    a: "Claude has a Free plan at $0, with usage limits that reset every 5 hours and every week. Morning Telos has no free plan, but it offers a 14-day free trial that needs no card. After that, you choose Starter for $49/month or Pro for $149/month."
+    a: "Claude has a Free plan at $0, with usage limits that reset every 5 hours and every week. Morning Telos has no free plan, but it offers a 14-day free trial that needs no card. After that, it's $59/month."
   - q: "Which is best for small businesses that need more than a writing assistant?"
     a: "For most small businesses, Morning Telos is the better choice. It includes a whole AI team for one flat monthly price, covering lead replies, support, bookings, campaigns, social posts, search work, and app automations. If you mainly write code or build slide decks, Claude is the better fit."
 offer:
@@ -43,7 +43,7 @@ You'll also find what Morning Telos doesn't do and how the two tools work togeth
 | | Morning Telos | Claude |
 |---|---|---|
 | Best for | Owners who want customer and marketing jobs handled every week | People who write, research, code, and build documents |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-claude), whole workspace | [$17/month](https://claude.com/pricing) with an annual subscription, or $20/month billed monthly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-claude), whole workspace | [$17/month](https://claude.com/pricing) with an annual subscription, or $20/month billed monthly |
 | Free plan or trial | 14-day trial with no card | Free plan, with limits every 5 hours and every week |
 | What it builds | Automations that link your apps | Documents, slides, spreadsheets, Artifacts, and code |
 | Works inside | Your inbox, calendar, CRM, help desk, and social accounts | Chrome, Microsoft 365, Outlook, and Google Workspace (paid plans) |
@@ -120,7 +120,7 @@ Morning Telos has no coding tool and no builder for custom agents. You get 8 rea
 
 Claude applies usage limits on every plan. On Free, they reset every 5 hours and every week. Max gives you 5x Pro usage, and Ultra gives you 10x Pro usage each week with no 5-hour limit for verified accounts. The Team plan also includes SSO, central billing, and up to $500 a month in pooled API credits, and Anthropic doesn't train models on your content by default.
 
-Morning Telos plans come with a monthly AI allowance, and Pro gives you a larger one. You control the output through approvals: you see each draft before a customer does, and you decide which AI employees, if any, run on Autopilot.
+Morning Telos comes with 4,000 AI credits a month, and you can pick a bigger amount. You control the output through approvals: you see each draft before a customer does, and you decide which AI employees, if any, run on Autopilot.
 
 **Best fit:** Claude Team for companies that need SSO and central billing. Morning Telos for owners who want to set the level of control for each AI employee.
 
@@ -144,10 +144,10 @@ Claude's prices exclude tax.
 Morning Telos's plans:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
 
-Morning Telos bills monthly, and both plans include the full team.
+Morning Telos bills monthly, and the price includes the full team.
 
 **Best fit:** Claude if you're one person on a limited budget, especially if you can commit to a year. Morning Telos if you want a whole team for one price that doesn't rise with each seat.
 

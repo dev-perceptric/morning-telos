@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Owners who want posts written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need social posts written as well as scheduled. Leo, the AI social media manager, plans your posts, writes the captions, and schedules them to eight networks, then reports what worked. The same price covers seven more AI employees for work such as leads, email, and search. It isn't a link-in-bio or influencer tool, and it doesn't post to Google Business Profile.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=later-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=later-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want their social posts planned, written, and scheduled for them."
 
   - name: "Buffer"
@@ -470,7 +470,7 @@ Later sells social sets, where one set is one profile on each network it support
 - **Per brand:** Metricool counts brands, where each brand is one business or location with one profile per network.
 - **Per social set or client:** Planoly, Pallyy and Later all use social sets. Pallyy adds each extra set for a flat $10 a month.
 - **Per user or seat:** Hootsuite and Sprout Social charge for each person who logs in, which suits large teams more than solo owners.
-- **Flat price for a whole team:** Morning Telos charges $49/month for Starter or $149/month for Pro, and that covers all 8 AI employees.
+- **Flat price for a whole team:** Morning Telos charges $59/month with 4,000 AI credits, and that covers all 8 AI employees.
 
 Before you compare prices, write down how many accounts you post to and how many people log in. Then price each tool on your shortlist using its own model.
 

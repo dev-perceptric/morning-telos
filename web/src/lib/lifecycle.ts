@@ -24,7 +24,7 @@
 // the owner never gets a pile of email in one day.
 
 import { spendWindowStart, type MeterWorkspace } from "./meter.ts";
-import { effectivePlan, hadPlan, TRIAL_DAYS } from "./plans.ts";
+import { effectivePlan, hadPlan, isPaidPlan, TRIAL_DAYS } from "./plans.ts";
 import { TOPICS, TRIAL_TOPICS, WINBACK_DAYS, type Usage } from "./teamEmails.ts";
 
 export const LIFECYCLE_KINDS = [
@@ -153,7 +153,7 @@ export function trialTimes(trialEndsAt: number, tz: string): TrialTimes {
 /** True when the plan in force needs an AI spend number for the ai_80 email. */
 export function needsSpend(ws: LifecycleWorkspace, now: number): boolean {
   const p = effectivePlan(ws, now).plan;
-  return p === "trial" || p === "starter" || p === "pro";
+  return p === "trial" || isPaidPlan(p);
 }
 
 /**

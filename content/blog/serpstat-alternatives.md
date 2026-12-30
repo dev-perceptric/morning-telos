@@ -15,7 +15,7 @@ entries:
     shot_alt: "A Morning Telos weekly report showing new leads and why the numbers moved (example data)"
     known_for: "Google rankings and AI answer checks"
     best_for_short: "Owners without time for SEO reports"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small business owners who need SEO guidance without studying reports. Theseus (SEO) checks your rankings and AI answers, researches keywords when you ask in chat, and sends a weekly note with what changed and what to do next. Midas (sales) follows up with the leads your site brings in. Both plans have one flat price for all eight AI employees. It has no backlink index, technical site audit, or API for raw SEO data.
 
@@ -27,7 +27,7 @@ entries:
       - Short weekly note on ranking changes
       - Learns your tone from the edits you make
       - [Midas](/ai-employees/ai-sales-rep/) follows up with the leads your site brings in
-      - AI answer checks on both plans
+      - AI answer checks included
 
       **Cons**
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=serpstat-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=serpstat-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who don't have time to study SEO data and want clear next steps."
 
   - name: "SE Ranking"

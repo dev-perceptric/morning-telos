@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads and what moved them (sample data)"
     known_for: "Reports that lead to a post plan"
     best_for_short: "Owners who need reports and new posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media tool for small businesses that need their results turned into new posts. Leo, its AI social media manager, reports what works on each network and plans the next round of posts. Alexander, its AI chief of staff, answers questions about the business using current numbers from the apps you connect. It isn't a standalone analytics suite, so choose another tool if you need in-depth competitor research.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-analytics-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-analytics-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who want help reading their results and planning the next posts."
 
   - name: "Sprout Social"

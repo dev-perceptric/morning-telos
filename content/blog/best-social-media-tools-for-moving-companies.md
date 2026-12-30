@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos, with five posts for next week waiting for the owner's review (example data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Movers with no time to post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a social media tool for moving companies that also need help with quote requests and email. [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager, writes weekly posts about packing, crews, and open dates. When a customer emails for a price, [Midas](/ai-employees/ai-sales-rep/) drafts a reply and follows up if they don't answer. [Cyrus](/ai-employees/ai-email-marketing/) emails past customers and referral partners about the same open dates. It doesn't dispatch trucks or answer phones.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-moving-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-moving-companies)
+      - 10,000 credits: $149/month
     best_for: "Moving companies where one person handles both marketing and truck bookings."
 
   - name: "Buffer"

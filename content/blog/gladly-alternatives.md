@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with drafts from several AI employees waiting for the owner's OK (example data)"
     known_for: "AI replies to customer emails"
     best_for_short: "Small brands without a support team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Gladly alternative for founders and small brands that need customer emails and marketing done without hiring a support team. Irene drafts replies from your policies, Cyrus plans win-back emails, and Leo prepares social posts. It costs one flat monthly price per workspace, so it suits small teams better than large contact centers.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gladly-alternatives) with 2,400 AI credits a month
-      - Pro: $149/month with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gladly-alternatives) with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Founders and small shops that answer customers by email and want the replies drafted for them."
 
   - name: "Kustomer"
@@ -481,7 +481,7 @@ This comparison shows the monthly cost for a team of ten on the plan closest to 
 - **Richpanel Pro:** $690.
 - **HubSpot Service Hub Professional:** $900, plus $1,500 once for onboarding.
 
-Morning Telos is priced differently, since its Pro plan is $149 for the workspace. It reduces writing work more than it replaces seats, so it suits a team of one or two better than a team of ten.
+Morning Telos is priced differently, since $149 covers the whole workspace with 10,000 credits a month. It reduces writing work more than it replaces seats, so it suits a team of one or two better than a team of ten.
 
 AI fees are a separate cost. Say your AI takes on 1,000 conversations and solves all of them. That adds $990 with Intercom's Fin and €400 with Dixa, where you'd pay the same even if some went to a person. Ask each company what counts as "solved", since they don't all count it the same way.
 

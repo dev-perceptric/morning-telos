@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo in Morning Telos with a list of finished social tasks and one batch of posts to review (example data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "One-person businesses short on time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for solo handymen who need help with social media posts and customer emails. Leo, the AI social media manager, writes a few posts a week about the small jobs you do, from sticking doors to grab bars. When someone emails about a repair, Cleo can offer visit times that fit your calendar. Cyrus can email past customers each season. All of this is included in one monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-handyman)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-handyman)
+      - 10,000 credits: $149/month
     best_for: "Solo handymen who want help with social media posts and customer emails."
 
   - name: "Buffer"

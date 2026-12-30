@@ -15,7 +15,7 @@ entries:
     shot_alt: "The approvals screen in Morning Telos, with emails waiting for the owner's yes (example data)"
     known_for: "AI email marketing and lead follow-up"
     best_for_short: "Following up with undecided leads"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small design-build firms that need consistent follow-up without hiring a marketer. Cyrus, the AI email marketer, writes project emails and check-ins with past clients. Midas, the AI sales rep, follows up with homeowners who haven't decided and answers their questions about timelines. Cleo books design consults on your calendar. It suits firms where the owner also handles sales.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-remodelers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-remodelers)
+      - 10,000 credits: $149/month
     best_for: "Owner-led remodeling firms that want steady follow-up with undecided homeowners without hiring a marketer."
   - name: "HubSpot"
     url: "https://www.hubspot.com/"

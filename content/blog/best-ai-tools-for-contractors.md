@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos reports page with new leads by week and Alexander's notes on why they moved (example data)"
     known_for: "AI employees for leads and bids"
     best_for_short: "Contractors without an office manager"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for contractors who need inquiries answered and bids followed up. Midas, the AI sales rep, replies to project inquiries and follows up on every bid. Cleo, the AI scheduling assistant, sets site visits on your calendar, and Alexander sends a Monday report on open work. It doesn't cover takeoffs, job costing, or project schedules, so you'd use it with your construction software.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-contractors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-contractors)
+      - 10,000 credits: $149/month
     best_for: "Remodelers, builders, and trade contractors who want an AI team to handle leads, bids, and client emails."
 
   - name: "RiseLocale"
@@ -475,7 +475,7 @@ faqs:
   - q: "How accurate are AI construction estimates?"
     a: "AI construction estimates are a strong starting point, and they get better once the tool knows your own prices. They're usually weakest on things the AI can't see, such as a rotten subfloor, a tight stairway, or a city that takes six weeks for a permit. Read each line before you send an estimate, and compare a few with jobs you've already finished."
   - q: "What AI tools work for a one-person contracting business?"
-    a: "A one-person contracting business can start with two or three simple tools. A free plan from Claude can help with scopes and contracts, Contractor Foreman starts at $49 a month for one user, and Morning Telos handles inquiries and bid follow-ups from $49 a month. Together, they cover paperwork and new work without a large system to learn. Add takeoff software later if you begin bidding from plans."
+    a: "A one-person contracting business can start with two or three simple tools. A free plan from Claude can help with scopes and contracts, Contractor Foreman starts at $49 a month for one user, and Morning Telos handles inquiries and bid follow-ups from $59 a month. Together, they cover paperwork and new work without a large system to learn. Add takeoff software later if you begin bidding from plans."
   - q: "Can AI help me win more bids?"
     a: "Yes, AI can help you win more bids, mainly by making you faster and more consistent. A bid that arrives in two days, explains what's included, and gets a friendly follow-up often beats a slightly cheaper one with no follow-up. AI helps with all three. Your price, your references, and how you treat people on the site visit still matter most."
   - q: "Which AI tool is best for contractors overall?"

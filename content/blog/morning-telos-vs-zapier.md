@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Zapier?"
     a: "Morning Telos is better for owners who want the whole job done, including the email or post that goes with it. You describe the task, and its AI employees build the automation and write the messages. Zapier is better if you enjoy building your own automations or depend on an unusual app, since it connects to more than 10,000 of them."
   - q: "Which is cheaper, Morning Telos or Zapier?"
-    a: "Zapier costs less to start. It has a free plan with 100 tasks a month, and Professional starts from $19.99/month billed yearly for 750 tasks. Morning Telos is $49/month for Starter and $149/month for Pro. The difference shrinks if your Zaps run often, because Zapier's price rises with the number of tasks you use."
+    a: "Zapier costs less to start. It has a free plan with 100 tasks a month, and Professional starts from $19.99/month billed yearly for 750 tasks. Morning Telos is $59/month with 4,000 AI credits. The difference shrinks if your Zaps run often, because Zapier's price rises with the number of tasks you use."
   - q: "Can I switch from Zapier to Morning Telos?"
     a: "Yes, and it's easiest to move one job at a time. Pick a Zap that sends something to customers, describe the same job to Archon or Midas during the free trial, and compare the results for a week. Pause the old Zap before you turn on the new version, so nobody gets two emails."
   - q: "Does Morning Telos or Zapier have a free plan?"
-    a: "Zapier has a free plan. It covers two-step Zaps and 100 tasks a month, which is enough for one or two light jobs. Morning Telos has a 14-day free trial with no card needed, and after that you choose Starter or Pro, both billed monthly. That gives you two weeks to test it on real leads."
+    a: "Zapier has a free plan. It covers two-step Zaps and 100 tasks a month, which is enough for one or two light jobs. Morning Telos has a 14-day free trial with no card needed, and after that it's one plan at $59 a month. That gives you two weeks to test it on real leads."
   - q: "Which is best for small businesses that need more than app connections?"
     a: "Morning Telos is the better choice for most small businesses that need more than app connections. Its AI employees cover replies, campaigns, and posts along with the automations, for one flat monthly price. If you only need to pass data between two specialist apps, Zapier is a better match."
 offer:
@@ -43,7 +43,7 @@ It also compares connected apps, pricing, task limits, and what happens when an 
 | | Morning Telos | Zapier |
 |---|---|---|
 | Best for | Owners who want the task and the writing handled | People who like building automations, and teams with unusual apps |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-zapier) | [From $19.99/month billed yearly](https://zapier.com/pricing) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-zapier) | [From $19.99/month billed yearly](https://zapier.com/pricing) |
 | Free plan or trial | 14-day free trial, no card | Free plan with 100 tasks a month |
 | App reach | Hundreds of apps through Archon | 10,000+ apps |
 | Who builds the automation | Archon, from your description | You, or an AI assistant you connect |
@@ -108,10 +108,10 @@ Archon links hundreds of apps, including common forms, CRMs, calendars, spreadsh
 **Morning Telos plans**
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month with 2,400 AI credits a month
-- **Pro:** $149/month with 10,000 AI credits a month
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000
 
-One price covers the whole workspace. If you use all your credits in a busy month, you can add more from $10.
+One price covers the whole workspace. If you use all your credits in a busy month, you can add more from $20.
 
 ### How to Estimate Your Tasks
 

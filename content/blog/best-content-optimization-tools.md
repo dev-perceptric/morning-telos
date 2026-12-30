@@ -15,7 +15,7 @@ entries:
     shot_alt: "The approvals page in Morning Telos, where the owner says yes or no to each piece of work (example data)"
     known_for: "Content planning and topic priorities"
     best_for_short: "Deciding which page to improve"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small business owners that need help deciding which content to work on and promoting it afterward. Theseus, the SEO specialist, tracks your rankings, finds the questions customers ask AI tools, and puts topics in priority order. Leo drafts social posts for finished articles. It doesn't score or rewrite pages, so you edit the page yourself and can add a scoring editor if you want one.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-content-optimization-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-content-optimization-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who want help choosing topics and promoting each improved article."
 
   - name: "Arrowsterr"

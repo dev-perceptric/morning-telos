@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Reports page in Morning Telos, with new leads by week and notes on a local search ranking that moved up (example data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Marketing help beyond Google posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing tool for small businesses that need help with social media, email, and search as well as Google posts. Its AI employee Leo drafts Google posts for you in chat and schedules posts on eight social networks. Theseus works on your search rankings, and Cyrus writes your newsletters. Morning Telos doesn't publish to Google Business Profile, so you paste those posts in yourself.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-google-business-profile-post-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-google-business-profile-post-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Owners who want help with social posts, email, and search, and can paste Google posts in by hand."
 
   - name: "Google Business Profile"

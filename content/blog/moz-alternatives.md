@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)"
     known_for: "SEO planning and AI answer tracking"
     best_for_short: "Owners who want SEO planned for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need an SEO plan as well as SEO data. Theseus, its AI SEO specialist, turns keyword research into a content plan and checks whether AI answers mention your business. Archon sends new leads to your CRM and inbox. It isn't a backlink research tool, so choose another option if link data is your main need.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=moz-alternatives)
-      - Pro: $149/month, tracks 40 AI questions instead of 15
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=moz-alternatives)
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Small businesses that want keyword research, AI answer tracking, and content plans handled by one team."
 
   - name: "Semrush"
@@ -463,7 +463,7 @@ This section groups the tools on this list by their lowest paid plan.
 - **Free:** Google Search Console is free for any site owner. Semrush has a free plan, Ahrefs Free covers site owners, Mangools has a free plan, and Ubersuggest has a free account.
 - **Under $50 a month:** Ubersuggest starts at $16/month billed annually. Ahrefs Starter and SpyFu Basic start at $29/month, and BrightLocal at $31/month billed annually. Mangools Basic is $37.70/month billed annually, and Surfer Discovery is $49/month billed yearly.
 - **$50 to $150 a month:** Serpstat starts at $50/month billed annually and Search Atlas at $99/month. SE Ranking Core is $103.20/month billed annually, Ahrefs Lite is $108/month billed annually, and the Semrush SEO plan is $117.33/month billed annually.
-- **An AI team:** Morning Telos is $49/month for Starter and $149/month for Pro, billed monthly. It covers SEO planning plus social posts, email, and lead follow-up.
+- **An AI team:** Morning Telos is $59/month with 4,000 AI credits, billed monthly. It covers SEO planning plus social posts, email, and lead follow-up.
 
 If you're considering Semrush or Ahrefs, which are among the more expensive options here, see the guides to [Semrush alternatives](/blog/semrush-alternatives/) and [Ahrefs alternatives](/blog/ahrefs-alternatives/).
 

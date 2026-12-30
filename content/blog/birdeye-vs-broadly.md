@@ -148,7 +148,7 @@ Birdeye and Broadly focus on calls and reviews, so emails to past customers ofte
 
 Morning Telos has AI employees for this work. [Cyrus](/ai-employees/ai-email-marketing/) writes the seasonal email in your voice, and [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers the people who write back asking for dates or a price. He also follows up any quote that's still open.
 
-Broadly's top plan does include campaigns to bring customers back, so if you're already paying $699 you may not need this. For other businesses, Morning Telos starts at $49/month. It doesn't take calls, send texts, or update listings, so use it alongside a tool that covers the phone.
+Broadly's top plan does include campaigns to bring customers back, so if you're already paying $699 you may not need this. For other businesses, Morning Telos starts at $59/month. It doesn't take calls, send texts, or update listings, so use it alongside a tool that covers the phone.
 
 ## Birdeye or Broadly: Which Should You Choose?
 

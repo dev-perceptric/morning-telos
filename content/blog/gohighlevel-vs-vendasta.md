@@ -16,7 +16,7 @@ faqs:
   - q: "Do GoHighLevel and Vendasta have free plans?"
     a: "GoHighLevel has no free plan, but every plan comes with a 14-day free trial. Vendasta lets you sign up free with no credit card, so you can explore the platform before you choose a plan. Some features require a paid plan, including payments, email campaigns, and outside Marketplace products."
   - q: "Which is best for small businesses that need more than agency software?"
-    a: "Morning Telos is the better fit for an owner who doesn't resell software. Its AI employees reply to leads, answer customer emails, and run social media for one business, and one $49/month plan covers the workspace. If you run an agency and want client sub-accounts to resell, choose GoHighLevel."
+    a: "Morning Telos is the better fit for an owner who doesn't resell software. Its AI employees reply to leads, answer customer emails, and run social media for one business, and one $59/month plan covers the workspace. If you run an agency and want client sub-accounts to resell, choose GoHighLevel."
 offer:
   kicker: "Morning Telos"
   title: "Follow up on your own leads while you serve clients"
@@ -151,7 +151,7 @@ GoHighLevel and Vendasta are designed for agencies, so both can include far more
 
 ![Morning Telos Contacts page with leads and their next steps (Example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-Morning Telos gives you 8 AI employees with defined roles, so there's no system to build. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call, and follows up on quotes from your Gmail or Outlook. Irene answers customer emails, and Leo writes your social posts. [Alexander, the chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and answers questions with data from your connected apps. Starter is [$49/month](https://chat.morningtelos.com/#signup) and includes monthly AI credits.
+Morning Telos gives you 8 AI employees with defined roles, so there's no system to build. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call, and follows up on quotes from your Gmail or Outlook. Irene answers customer emails, and Leo writes your social posts. [Alexander, the chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and answers questions with data from your connected apps. The plan is [$59/month](https://chat.morningtelos.com/#signup) and includes monthly AI credits.
 
 Agencies can also use it for their own leads and follow-ups. It doesn't offer client sub-accounts or reselling, and it doesn't text or answer phones. If you need those, choose one of the platforms above.
 

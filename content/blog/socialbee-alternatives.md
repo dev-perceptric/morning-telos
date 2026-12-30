@@ -15,7 +15,7 @@ entries:
     shot_alt: "Routines in Morning Telos, where Leo plans next week's posts every Monday and waits for the owner's OK (example data)"
     known_for: "Posts written for you each week"
     best_for_short: "Owners with no time to write posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a SocialBee alternative for small businesses that want their posts written for them. With SocialBee, you sort posts into categories and keep each one stocked. In Morning Telos, Leo, the AI social media manager, reads your website and your goal and drafts next week's posts on a routine. The same plan includes AI employees for leads, support, email, and search. It isn't a category scheduler, so it suits owners who'd rather review a week of posts than write one.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=socialbee-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=socialbee-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that keep running out of content for their categories and want the posts written for them."
 
   - name: "Capybaroar"

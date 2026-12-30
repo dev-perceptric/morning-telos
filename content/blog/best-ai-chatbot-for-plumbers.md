@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI replies to customer emails"
     best_for_short: "Plumbers who quote by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI customer service and sales team for plumbing companies that need emails and quote requests answered quickly. Irene replies to customer emails and help desk tickets, Midas answers new job requests and follows up on quotes, and Cleo books visits. They work in your own inbox and help desk instead of a website chat window. The price is flat per workspace, so it suits shops that want written replies without hiring office help.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-plumbers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-plumbers)
+      - 10,000 credits: $149/month
     best_for: "Plumbing companies that want customer emails, help desk tickets, and quote follow-ups handled from their own inbox."
 
   - name: "Tidio"

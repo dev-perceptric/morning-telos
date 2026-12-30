@@ -128,7 +128,7 @@ A chatbot won't help much if most of your customers contact you by email. Count 
 
 ![Morning Telos team page showing AI employees and their jobs (example data)](/img/blog/shots/morning-telos-team.webp)
 
-Morning Telos is designed for email support. [Irene](/ai-employees/ai-customer-support/) reads customer emails in Gmail, Outlook, Zendesk, or Help Scout and drafts answers from what you've taught her. [Archon](/ai-employees/ai-automation-builder/) can link hundreds of apps with automations. Starter is $49/month and Pro is $149/month for the whole workspace, each with a monthly allowance of AI work.
+Morning Telos is designed for email support. [Irene](/ai-employees/ai-customer-support/) reads customer emails in Gmail, Outlook, Zendesk, or Help Scout and drafts answers from what you've taught her. [Archon](/ai-employees/ai-automation-builder/) can link hundreds of apps with automations. The plan is $59/month with 4,000 AI credits for the whole workspace.
 
 It doesn't replace a website bot, since there's no chat window, and it doesn't take calls or texts.
 

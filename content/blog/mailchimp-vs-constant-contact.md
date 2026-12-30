@@ -134,7 +134,7 @@ Morning Telos gives a small business 8 AI employees for sales, support, scheduli
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-It has limits. Morning Telos can't text, so it doesn't replace Constant Contact's SMS. Sending in small batches from your inbox suits a list of past customers better than a very large list. After the 14-day trial there is no free plan. Starter is $49/month and Pro is $149/month.
+It has limits. Morning Telos can't text, so it doesn't replace Constant Contact's SMS. Sending in small batches from your inbox suits a list of past customers better than a very large list. After the 14-day trial there is no free plan. The plan is $59/month with 4,000 AI credits.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mailchimp-vs-constant-contact)**
 

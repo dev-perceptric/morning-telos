@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Owners who need posts written for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need social posts written as well as scheduled. Leo, the AI social media manager, drafts a week of posts in your voice, picks the days and times, and schedules them on eight networks. The same flat price includes seven other AI employees for work such as email, leads, and search. It suits owners who want to post regularly without hiring or using several tools.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want their posts planned, written, and scheduled for them."
 
   - name: "Buffer"

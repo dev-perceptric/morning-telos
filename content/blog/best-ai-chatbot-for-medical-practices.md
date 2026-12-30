@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus's page in Morning Telos with search topics and a content plan ready to review (example data)"
     known_for: "Search topics and social posts for practices"
     best_for_short: "Public marketing for practices"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for medical practices that need to attract new patients. It works on the public side of your practice only. Theseus, the SEO specialist, finds what local people search for and plans topics. Leo, the social media manager, turns those into posts, and Irene, in customer support, drafts answers to general questions, such as your hours or the plans you accept. Patient care stays in your medical systems.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-medical-practices)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-medical-practices)
+      - 10,000 credits: $149/month
     best_for: "Independent practices that want to reach new patients and post regularly without hiring a marketer."
 
   - name: "MagpieReply"

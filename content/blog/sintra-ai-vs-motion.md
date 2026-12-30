@@ -16,7 +16,7 @@ faqs:
   - q: "Do Sintra AI or Motion have a free plan?"
     a: "Neither Sintra AI nor Motion has a free plan. Motion has a free trial that asks for billing details and places a $1 hold on your card. Sintra has no trial, but you can ask for your money back within 14 days of your first purchase. Set a reminder for either deadline, because both plans renew automatically."
   - q: "Which is best for small businesses that need more than posts or a planner?"
-    a: "Morning Telos suits small businesses that also need leads answered, quotes followed up, and meetings booked. It's a full team of AI employees for one flat monthly price, and Starter is $49/month after a free trial. If you only want a calendar that plans itself, Motion is the better choice."
+    a: "Morning Telos suits small businesses that also need leads answered, quotes followed up, and meetings booked. It's a full team of AI employees for one flat monthly price, and the plan is $59/month after a free trial. If you only want a calendar that plans itself, Motion is the better choice."
 offer:
   kicker: "Morning Telos"
   title: "Social Posts, Lead Replies, and Weekly Planning"
@@ -149,7 +149,7 @@ Some owners need help with both problems. They want to know what matters this we
 
 Morning Telos is a team of AI employees for small businesses in that position. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans your week, answers questions with numbers from your connected apps, and assigns tasks to seven teammates. [Leo](/ai-employees/ai-social-media-manager/) writes and schedules posts on eight networks. Midas replies to new leads and follows up on every quote from your own Gmail or Outlook. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings in Google Calendar or Calendly and prevents double bookings.
 
-Morning Telos doesn't build websites, plan projects on a Gantt chart, or reschedule your tasks through the day. Starter is [$49/month](https://chat.morningtelos.com/#signup) for the workspace, billed monthly, after a 14-day trial with no card.
+Morning Telos doesn't build websites, plan projects on a Gantt chart, or reschedule your tasks through the day. The plan is [$59/month](https://chat.morningtelos.com/#signup) for the workspace, billed monthly, after a 14-day trial with no card.
 
 ## Which Tool Should You Choose?
 

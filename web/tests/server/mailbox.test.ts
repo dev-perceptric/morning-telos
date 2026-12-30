@@ -163,7 +163,7 @@ test("mailbox_sync: a lost sign-in asks to reconnect, a hiccup waits longer each
   assert.ok(Math.abs(Date.parse(String(m.next_sync_at)) - Date.now() - 10 * 60_000) < 5000);
 
   db.tables.mailboxes = [box()];
-  db.tables.workspaces[0].plan = "starter";
+  db.tables.workspaces[0].plan = "base";
   db.rpcs.ai_spend = () => 999;
   answers = { GMAIL_FETCH_EMAILS: question };
   await sync();

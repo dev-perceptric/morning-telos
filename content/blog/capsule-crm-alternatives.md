@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with one customer's timeline and the next follow-up on it (example data)"
     known_for: "AI sales rep that writes to your clients"
     best_for_short: "Small client practices"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small practices that need client check-ins and replies written on time. Capsule can show that you haven't spoken to a client in six weeks. Midas, the AI sales rep, drafts a short check-in email in your style, and Irene drafts answers to routine questions in your inbox. It's too light to be the only record of thousands of clients, so it suits offices with a smaller list.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=capsule-crm-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=capsule-crm-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small practices that keep good client records but lack time to follow up."
 
   - name: "HubSpot"

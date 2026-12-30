@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with quote follow-ups and win-back emails on a schedule (example data)"
     known_for: "AI employees for leads, quotes, and booking"
     best_for_short: "Owners who still service pools themselves"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a CRM option for pool service companies that need help with new inquiries and repair quotes. Midas, the AI sales rep, replies to people asking about weekly service and follows up on quotes, such as a heater replacement. Cleo books the first visit, and Cyrus emails past customers. It handles email, calendar, and social media posts. It doesn't manage routes, water chemistry, or billing, so you'll still need a pool app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-pool-service), flat for the workspace
-      - Pro: $149/month, with more AI credits for the busy season
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-pool-service), flat for the workspace
+      - 10,000 credits: $149/month
     best_for: "Pool company owners who want new inquiries answered and repair quotes followed up on while they're on the route."
 
   - name: "Skimmer"

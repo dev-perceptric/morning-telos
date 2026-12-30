@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, who handles social media in Morning Telos, with next week's five posts ready for review (example data)"
     known_for: "AI-written emails, posts, and quote follow-ups"
     best_for_short: "Owners who work in the field all day"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for lawn care owners who need help with marketing and quotes while they work in the field. Cyrus writes seasonal emails for aeration and cleanups, Leo plans posts from your lawn photos, and Midas follows up with people who asked for a price. It works in the apps you already use for one flat price. It doesn't answer calls, measure lawns, or plan mowing routes.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-lawn-care-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-lawn-care-business)
+      - 10,000 credits: $149/month
     best_for: "Lawn care owners who want an AI team for seasonal emails, posts, and quotes."
 
   - name: "Claritia"
@@ -501,7 +501,7 @@ faqs:
   - q: "Can AI measure a lawn accurately?"
     a: "Yes, AI measurements are usually accurate enough to quote from. Tools such as Deep Lawn and SiteRecon outline the grass on an aerial photo and add up the square feet. Trees, shadows, and new patios can affect the result, so compare it with a few lawns you've measured by hand. If it's close on those five or six yards, you can use it for everyday quotes."
   - q: "What AI tools can a one-person lawn business afford?"
-    a: "Several AI tools cost little or nothing. ChatGPT, CapCut, and PictureThis all have free versions, and Connecteam costs nothing for up to 10 users. On the paid side, Jobber starts at $29 a month billed annually, and Rosie and Morning Telos start at $49. Choose the one that saves you the most office time."
+    a: "Several AI tools cost little or nothing. ChatGPT, CapCut, and PictureThis all have free versions, and Connecteam costs nothing for up to 10 users. On the paid side, Jobber starts at $29 a month billed annually, Rosie starts at $49, and Morning Telos starts at $59. Choose the one that saves you the most office time."
   - q: "How can AI help me keep lawn customers over winter?"
     a: "AI helps you keep customers by writing messages during the off-season. It can write a thank-you in November, a prepay offer in January, and a spring start date in March. Add one specific detail for each group, such as the lawns you overseeded in fall, so customers know you remember their yard."
   - q: "Can AI tell me which weed killer to use?"

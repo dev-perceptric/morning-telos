@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's Social Media page in Morning Telos with next week's posts waiting for review (example data)"
     known_for: "AI-drafted posts and reply wording"
     best_for_short: "Independent optometry offices"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and support team for independent optometry offices that need help with reply wording and public content. Irene drafts answers to general questions about hours and the vision plans you accept, along with privacy-safe wording you can reuse for review replies. Leo turns the themes patients praise into social posts. Theseus finds the eye care questions people search for nearby. It doesn't text review requests from your schedule, so pair it with a health tool that does.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-optometrists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-optometrists)
+      - 10,000 credits: $149/month
     best_for: "Independent optometrists who want marketing and reply wording drafted, alongside a health tool that sends review requests."
 
   - name: "Weave"

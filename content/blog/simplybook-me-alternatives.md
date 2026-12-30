@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (sample data)"
     known_for: "Email inquiries, bookings, and reminders"
     best_for_short: "Businesses that get booking emails"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for service businesses that need client emails answered and visits booked without front desk staff. Cleo, the scheduling employee, finds an open slot in Google Calendar or Calendly and handles invites and reminders. Irene, the customer support employee, answers client questions. Other employees cover work such as email marketing. Unlike SimplyBook.me, it works from your existing email and calendar, and it doesn't collect payments or deposits.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=simplybook-me-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=simplybook-me-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Service businesses that get booking requests by email and want them answered and scheduled."
 
   - name: "Calendly"
@@ -559,7 +559,7 @@ SimplyBook.me charges one price per account with a booking limit. The alternativ
 - **One-time payment:** TidyCal sells Lifetime plans as a single payment through AppSumo, with a small platform fee on payments.
 - **Bundled:** Microsoft Bookings is included with Microsoft 365 business plans, so you may already pay for it.
 - **Plans by crew size:** Housecall Pro prices each plan by the number of users it includes, with extra users at a monthly fee.
-- **Flat monthly price:** Morning Telos charges $49/month for Starter or $149/month for Pro. Pro includes a larger monthly AI allowance.
+- **Flat monthly price:** Morning Telos charges $59/month with 4,000 AI credits. Bigger credit sizes suit busier teams.
 
 ## How to Choose a SimplyBook.me Alternative
 

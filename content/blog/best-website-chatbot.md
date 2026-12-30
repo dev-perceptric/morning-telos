@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing a website form, the reply and the follow-up for each person (example data)"
     known_for: "AI replies to website emails and forms"
     best_for_short: "Email and form inquiries"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an alternative to a website chatbot for small businesses that receive most inquiries by email or contact form. It doesn't add a chat widget to your pages. Irene, the customer support employee, answers questions that arrive from your site. Cleo offers meeting times from your calendar, and Midas follows up with people who asked for a price. The flat monthly price covers all eight AI employees.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-website-chatbot)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-website-chatbot)
+      - 10,000 credits: $149/month
     best_for: "Owners whose visitors mostly email or fill in a form and who want every inquiry answered and followed up."
 
   - name: "MagpieReply"

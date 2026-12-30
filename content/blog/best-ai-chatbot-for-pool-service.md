@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with an email waiting for the owner's OK (example data)"
     known_for: "Email replies based on your own policies"
     best_for_short: "Pool companies with a busy inbox"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI customer service and sales tool for pool companies that get most of their leads and questions in writing. It works in your inbox and calendar, so a new service request gets a reply while you're on the route. Irene answers customer questions, Cleo books pool visits, and Midas follows up on opening and repair quotes. It doesn't include a website chat widget, phone answering, or texting.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-pool-service)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-pool-service)
+      - 10,000 credits: $149/month
     best_for: "Pool companies that want service requests, visit bookings, and quote follow-ups handled from the inbox."
 
   - name: "MagpieReply"

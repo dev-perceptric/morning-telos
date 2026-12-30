@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booked visits and prep notes from Cleo (example data)"
     known_for: "AI employees that book meetings and reply"
     best_for_short: "Owners with a backlog of replies"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI employee platform for small businesses that need tasks completed as well as planned. Cleo books meetings around your calendar, Midas follows up on quotes, and Alexander splits a goal into jobs for the rest of the team. It doesn't include a task planner or project boards. The flat monthly price covers everyone in the workspace, so the cost doesn't rise when you add coworkers.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=motion-alternatives) for everyone in the workspace
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=motion-alternatives) for everyone in the workspace
+      - 10,000 credits: $149/month
     best_for: "Small business owners whose task list is mostly replies and follow-ups."
 
   - name: "Reclaim.ai"

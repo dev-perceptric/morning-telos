@@ -155,7 +155,7 @@ Many business owners already have a list of keywords but haven't written about a
 
 ![Alexander's weekly report in Morning Telos with a chart of new leads (example data)](/img/blog/shots/morning-telos-reports.webp)
 
-It isn't a keyword database you can search yourself, so choose KWFinder if you want that. You also write the posts yourself. The price is $49/month for Starter or $149/month for Pro, for your whole workspace.
+It isn't a keyword database you can search yourself, so choose KWFinder if you want that. You also write the posts yourself. The price is $59/month with 4,000 AI credits, for your whole workspace.
 
 If you need help with writing, consider [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-vs-mangools), from the team behind Morning Telos. It finds keyword gaps, drafts articles in your voice, and publishes them once you're happy with them. It starts at [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-vs-mangools), which covers about six articles.
 

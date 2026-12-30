@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos page for Leo showing published posts, reach, and five new posts to review (example data)"
     known_for: "Outreach to people who aren't patients yet"
     best_for_short: "Marketing and outreach for a practice"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI outreach and marketing tool for dental practices that need to reach new patients without hiring marketing staff. Leo, the social media employee, drafts posts that introduce your office. Irene, the customer support employee, answers general questions about hours or accepted plans. Midas, the sales rep, follows up with local schools and employers. It works alongside your dental software, which still handles charts, reminders, and recall.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-dentists)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-dentists)
+      - 10,000 credits: $149/month
     best_for: "Dental practices that want more local visibility alongside their current patient software."
 
   - name: "NexHealth"

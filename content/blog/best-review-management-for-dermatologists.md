@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus's page in Morning Telos with a monthly content plan waiting for review (example data)"
     known_for: "Marketing topics, posts, and reply wording"
     best_for_short: "Private dermatology practices"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a marketing assistant for private dermatology practices that need help with content and review replies. Theseus plans topics people search for before a skin check, Leo drafts posts for sun season, and Irene prepares reply wording with personal details left out. It doesn't send review requests from your appointment list, so pair it with a healthcare tool for that. One price covers the whole workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-dermatologists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-dermatologists)
+      - 10,000 credits: $149/month
     best_for: "Dermatology practices that want their public marketing planned and drafted, with a healthcare tool handling requests to patients."
 
   - name: "rater8"

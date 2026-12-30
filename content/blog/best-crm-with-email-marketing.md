@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos page for Cyrus, the email marketer, with a newsletter waiting for review (example data)"
     known_for: "AI email marketer and sales rep"
     best_for_short: "Owners who need the emails written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and sales tool for small businesses that need emails written as well as sent. Cyrus, its AI email marketer, writes newsletters and win-back emails to past customers, while Midas, its AI sales rep, follows up with people who haven't bought yet. Both use the same contact list, so a customer waiting on a quote won't get a sales promotion the same day. Cyrus sends you a test first, then sends from your own Gmail or Outlook.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-with-email-marketing), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-with-email-marketing), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Owners with a list of past customers they haven't emailed in months."
 
   - name: "HubSpot"

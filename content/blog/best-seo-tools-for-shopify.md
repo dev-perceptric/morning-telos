@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Team page in Morning Telos, with cards for Leo, Theseus, Cyrus, and Archon (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "SEO planning plus sales and support"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an SEO and marketing assistant for Shopify store owners who want more visitors and more orders. Theseus finds what shoppers search for, Irene drafts replies to shipping questions, Cyrus writes launch emails, and Leo drafts product posts. It doesn't edit themes or compress images, so you'd add a separate app for technical fixes. One flat price covers all eight AI employees.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-shopify)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-shopify)
+      - 10,000 credits: $149/month
     best_for: "Store owners who handle orders, customer email, and marketing themselves."
 
   - name: "Arrowsterr"

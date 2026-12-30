@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees and the jobs each one does (example data)"
     known_for: "Irene, an AI customer support employee"
     best_for_short: "Businesses without a chat team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a LiveChat alternative for small businesses that need customer messages answered without staffing a chat window. [Irene](/ai-employees/ai-customer-support/), its AI customer support employee, sorts your inbox each day and writes the answers. [Cleo](/ai-employees/ai-scheduling-assistant/) offers a time to people who want to talk. The price is flat, so it doesn't rise as your team grows. It works by email and doesn't include a live chat widget or visitor list.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=livechat-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=livechat-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses without staff for live chat that still want to answer every message."
 
   - name: "Intercom"

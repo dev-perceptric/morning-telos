@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, proposing topics for the owner to approve (example data)"
     known_for: "Topic planning, newsletters, and replies"
     best_for_short: "Marketing beyond blog posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for owners who need topic planning and help with the work around their blog. Theseus decides which topics are worth an article and tracks where you appear on Google and in AI answers. Cyrus drafts newsletters, and Irene drafts replies to reader questions. Unlike Frase, it doesn't write blog posts, build briefs, or score content.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=frase-alternatives)
-      - Pro: $149/month, with 40 tracked AI questions instead of 15
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=frase-alternatives)
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Owners who need help with a blog plan, newsletters, and customer replies."
   - name: "Surfer"
     url: "https://surfer.ai/"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing a lead's quote, visits and follow-ups (example data)"
     known_for: "Estimate booking and quote follow-up"
     best_for_short: "Booking paint estimates"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for painting company owners that need every estimate request answered and booked. Cleo, the scheduling assistant, replies to homeowners and books estimates in Google Calendar or Calendly. Midas, the sales rep, follows up after the quote, and Leo posts your before-and-after photos. It isn't a crew calendar or an estimating tool, so painters with several crews usually need a job app as well.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-painters)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-painters)
+      - 10,000 credits: $149/month
     best_for: "Painting company owners who want each request answered, each estimate booked, and each quote followed up."
 
   - name: "Jobber"

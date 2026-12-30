@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "Ready-made team of 8 AI agents"
     best_for_short: "Teams that don't want to build agents"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI agent platform for small businesses that need working agents without building them. It includes 8 ready-made AI employees that answer leads and customers from your own apps. Midas replies to leads and follows up on quotes, Irene handles customer support, and Archon connects apps and builds automations. Every plan has a flat monthly price per workspace. If you need to design custom agents, choose one of the builders below.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-agent-platforms)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-agent-platforms)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want ready-made AI agents for sales, support, email, and social posts."
 
   - name: "Relevance AI"
@@ -467,7 +467,7 @@ AI agent platforms count usage in different ways, so two with the same starting 
 - **Credits plus a fee:** Gumloop sells credits on Pro and adds an orchestration fee on top.
 - **Workspaces:** Dify charges per workspace, with monthly message credits.
 - **Copilot Credits:** Copilot Studio uses credit packs or pay-as-you-go billing through Azure.
-- **Flat monthly price:** Morning Telos charges $49 a month for Starter or $149 a month for Pro, with a larger AI allowance on Pro.
+- **Flat monthly price:** Morning Telos charges $59 a month with 4,000 AI credits, and bigger credit sizes suit busier teams.
 
 ## Should You Build Your Own Agents or Use Ready-Made Ones?
 

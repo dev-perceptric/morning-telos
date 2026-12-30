@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with each lead's status and the follow-up waiting for approval (example data)"
     known_for: "Irene, an AI support employee"
     best_for_short: "Owners who rely on email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small business owners that need customer messages answered without staffing a chat window. Irene, in customer support, writes replies to emails and form messages. Midas, the sales rep, follows up with people who asked for a price. It doesn't include a website chat widget. The monthly price covers the whole workspace, so the other AI employees don't cost extra.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=tidio-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=tidio-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners whose visitors email or fill in a form, and who want each message answered and followed up."
 
   - name: "MagpieReply"

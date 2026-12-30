@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the SEO specialist in Morning Telos, with a monthly content plan under Needs you (example data)"
     known_for: "Topic planning, posts, and general replies"
     best_for_short: "Marketing a dental practice"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and support tool for dental practices that want to be easier to find online. Theseus, the SEO employee, plans topics that local families search for. Leo, the social media employee, drafts posts, and Irene, the customer support employee, prepares answers about hours, parking, and accepted plans. The office approves the work before it's used. One flat monthly price covers the whole office.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-dentists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-dentists)
+      - 10,000 credits: $149/month
     best_for: "Dental practices that want AI help with topics, posts, and general questions, with office approval first."
 
   - name: "Arrowsterr"
@@ -348,7 +348,7 @@ faqs:
   - q: "Can my team use ChatGPT at the dental office?"
     a: "Your team can use a public chatbot such as ChatGPT for general work with no patient details, such as a hygiene tip or a job ad. Anything that could identify a patient needs a tool whose maker has signed a business associate agreement with you. Write that rule on one page and keep it near each computer, so everyone follows it."
   - q: "How much do AI tools for dentists cost?"
-    a: "AI tools for dentists cost from about $20 a month to several hundred, depending on the job. Arrowsterr starts at $29 a month and Morning Telos at $49 for the public side of your practice. BastionGPT is $20 per person. Phone and clinical tools cost more, with Dentina from $299 and Denti.AI from $333 a month billed annually. Pearl, Overjet, and Videa give a price after a demo."
+    a: "AI tools for dentists cost from about $20 a month to several hundred, depending on the job. Arrowsterr starts at $29 a month and Morning Telos at $59 for the public side of your practice. BastionGPT is $20 per person. Phone and clinical tools cost more, with Dentina from $299 and Denti.AI from $333 a month billed annually. Pearl, Overjet, and Videa give a price after a demo."
   - q: "What is the best AI tool for dentists?"
     a: "Morning Telos is the best AI tool for the public side of a dental practice. Its AI employees plan topics, draft posts, and prepare answers to general questions, and your office approves the work. Keep patient details in your dental software. For help reading X-rays, Pearl is a good place to start."
 offer:

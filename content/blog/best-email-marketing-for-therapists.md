@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter draft waiting for approval (example data)"
     known_for: "AI employees that draft your newsletter"
     best_for_short: "Newsletters drafted for you"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for private practices that want a regular public newsletter but don't have time to write one. Cyrus, the AI email marketer, drafts newsletters for people who joined through your website. Theseus, the AI SEO specialist, suggests topics, and Irene, the AI support agent, answers general questions about location or accepted plans. It suits owners with a full schedule of sessions and no marketing staff.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-therapists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-therapists)
+      - 10,000 credits: $149/month
     best_for: "Private practice owners who want a public newsletter but have only a few minutes to spend on it."
   - name: "Paubox"
     url: "https://www.paubox.com/"

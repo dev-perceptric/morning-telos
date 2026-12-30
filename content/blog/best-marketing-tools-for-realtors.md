@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos meetings page with booking links and upcoming calls (example data)"
     known_for: "AI employees for replies, posts, and emails"
     best_for_short: "Solo agents without an assistant"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for solo agents and small teams that need help with replies, posts, and client emails. Midas, the AI sales rep, drafts replies to buyer emails, and Leo writes listing posts. Cleo suggests showing times that fit your calendar, and Cyrus writes market notes to past clients. The drafts are prepared while you're at showings or inspections. It won't text or call your leads, and it has no MLS feed.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-realtors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-realtors)
+      - 10,000 credits: $149/month
     best_for: "Agents and small teams who lose time for leads and posts to showings, inspections, and closings."
 
   - name: "Follow Up Boss"

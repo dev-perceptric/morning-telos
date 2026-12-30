@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos, where next week's Instagram and Facebook posts wait for the owner's review (example data)"
     known_for: "Plans and writes weekly posts"
     best_for_short: "Owners with no time to post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for small businesses that need Instagram posts written and leads followed up. Leo plans your week of posts and writes the captions. Midas helps you follow up with people who contact you. The team learns how you write from your website, and it suits businesses that get customers from Instagram but rarely have time to post. It doesn't edit video, so you'll film and edit your own Reels.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-instagram)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-instagram)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want their Instagram posts planned and written each week."
 
   - name: "Later"
@@ -521,7 +521,7 @@ The right set of Instagram tools depends on the size of your account and team. A
 
 **Getting started:** Use Meta Business Suite, Edits, and Canva Free. They cost $0 a month and cover posting, video, and graphics. Focus on finding out which kinds of posts you can keep making.
 
-**Getting regular questions:** When people comment often and you start to miss messages, add LinkDM's free plan and a bio page. If you're also posting less often than you planned, add Morning Telos at $49 a month, and Leo will draft the posts.
+**Getting regular questions:** When people comment often and you start to miss messages, add LinkDM's free plan and a bio page. If you're also posting less often than you planned, add Morning Telos at $59 a month, and Leo will draft the posts.
 
 **Getting sales from Instagram:** At this stage, track your results. Iconosquare shows which format brings people in, and Flick does the same for hashtags. You can also show your best photos on your website with Elfsight.
 

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page listing drafts from the AI team, each with Approve and Edit buttons (example data)"
     known_for: "Irene, an AI customer support employee"
     best_for_short: "A free two-week test with AI"
-    price_short: "Free for 14 days, then from $49/month"
+    price_short: "Free for 14 days, then $59/month"
     body: |
       Morning Telos is an AI team for owners who want customer emails written for them, and you can try it alongside free help desk software. It isn't free forever. The trial lasts 14 days without a card, and in that time its AI employees write replies to your real customer emails, sort the inbox, and follow up on open quotes. It suits owners who value saving time more than avoiding software fees.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-help-desk-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-help-desk-software)
+      - 10,000 credits: $149/month
     best_for: "Owners with a small future budget who want to test AI-written replies."
 
   - name: "HubSpot"

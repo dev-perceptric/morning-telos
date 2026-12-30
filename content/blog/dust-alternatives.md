@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads by week and Alexander's notes on why the numbers moved (example data)"
     known_for: "AI employees who act on your business data"
     best_for_short: "Small teams that need answers and follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Dust alternative for small businesses that want AI to answer questions and then do the follow-up work. Alexander reads your connected apps and sends a Monday report on what changed and why. Irene drafts customer replies, and Midas writes to leads. It isn't a standalone search engine for company files. Pricing is flat per workspace, so you don't pay by seat.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=dust-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=dust-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI to use company knowledge and complete the next task."
 
   - name: "Glean"
@@ -436,7 +436,7 @@ Per-seat prices add up quickly for larger teams. These figures show a month for 
 
 You can lower the cost of Dust by mixing seat types. With 8 Pro seats for regular users and 17 Free seats, the bill drops to $192. Free seats get 500 credits once, so this works for people who only use Dust occasionally.
 
-Morning Telos doesn't charge by person, so a direct comparison isn't possible. The workspace costs $49 or $149 a month, with monthly AI credits included. It also does different work, so some teams use a search tool for staff questions and Morning Telos for leads and customers.
+Morning Telos doesn't charge by person, so a direct comparison isn't possible. The workspace costs $59 a month, with monthly AI credits included. It also does different work, so some teams use a search tool for staff questions and Morning Telos for leads and customers.
 
 ## Where Dust Works Well
 

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals screen where a lead follow-up that mentions financing terms is held for the owner to check (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Independent brokers and small shops"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for mortgage brokers that need SEO planning along with borrower follow-up. Theseus, the AI SEO specialist, plans topics by loan type and area. Midas drafts follow-ups to borrowers who stopped responding, and Cyrus drafts newsletters for past clients. The team also drafts posts when the market changes. Review matters in lending, so every draft waits for you or your compliance contact to read it first. It has no loan pricing or application features.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-mortgage-brokers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-mortgage-brokers)
+      - 10,000 credits: $149/month
     best_for: "Brokers who want marketing and follow-up drafted, with a clear review step before anything is sent."
 
   - name: "Semrush"

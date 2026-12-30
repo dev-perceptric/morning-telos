@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos approvals screen with a sales follow-up and next week's posts waiting for the owner's OK (example data)"
     known_for: "AI team that writes posts and follows up"
     best_for_short: "Service firms short on time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media tool for small businesses that need regular LinkedIn posts and prompt follow-up. Leo, the social media manager, writes posts for your profile and company Page. When someone responds, Midas drafts the email and Cleo helps book the meeting. It doesn't search LinkedIn for new leads, so it suits businesses that attract inquiries through their reputation and content. One price covers LinkedIn and the other networks it supports.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-linkedin)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-linkedin)
+      - 10,000 credits: $149/month
     best_for: "Consultants, agencies, and trades that want regular LinkedIn posts and prompt replies to people who respond."
 
   - name: "Taplio"

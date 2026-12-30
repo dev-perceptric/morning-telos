@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Jasper?"
     a: "It depends on what you write. Jasper is better for blog posts, ads, and product pages, and it gives you far more control over style. Morning Telos is better when your writing is mostly emails, replies, and social posts, because its AI team drafts them and then sends or schedules them."
   - q: "Which is cheaper, Morning Telos or Jasper?"
-    a: "Morning Telos has the lower starting price at $49/month, and that covers the whole workspace. Jasper Pro is $59/month per seat billed yearly or $69/month billed monthly, for one person. If two or more people need Jasper, you move to the Business plan, which is priced by the sales team and starts with a 12-month commitment."
+    a: "Morning Telos is $59/month, billed monthly, and that covers the whole workspace. Jasper Pro is also $59/month when billed yearly, or $69/month billed monthly, for one person. If two or more people need Jasper, you move to the Business plan, which is priced by the sales team and starts with a 12-month commitment."
   - q: "Can I switch from Jasper to Morning Telos?"
     a: "You can move your newsletters, follow-ups, and social captions to Morning Telos. Keep Jasper, or another content tool, for blog posts and website pages, because Morning Telos doesn't write those. Before you cancel, copy your best brand voice notes and a few strong examples into Morning Telos Knowledge, so the AI team can learn your style."
   - q: "Does Morning Telos or Jasper have a free plan?"
@@ -43,7 +43,7 @@ It covers the types of writing each one suits, how they learn your voice, what h
 | | Morning Telos | Jasper |
 |---|---|---|
 | Best for | Owners whose writing is mostly messages and posts | Marketers who publish a lot of content |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-jasper) per workspace | [$59/month per seat billed yearly](https://www.jasper.ai/pricing), or $69 billed monthly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-jasper) per workspace | [$59/month per seat billed yearly](https://www.jasper.ai/pricing), or $69 billed monthly |
 | Free trial | 14 days, no card | 7 days, card needed |
 | Blog posts and web pages | No | Yes |
 | Ads and product copy | Captions and emails only | Yes, with ready-made agents |
@@ -127,13 +127,13 @@ Jasper can write strong articles, but you still need to know which topics people
 | | One person | Three people |
 |---|---|---|
 | Jasper | [$59/month](https://www.jasper.ai/pricing) billed yearly, or $69/month billed monthly (Pro) | Business plan, custom price, 12-month commitment |
-| Morning Telos | $49/month (Starter) or $149/month (Pro) | The same, since the price covers the workspace |
+| Morning Telos | $59/month with 4,000 AI credits | The same, since the price covers the workspace |
 
 Jasper Pro is for a single user, and adding a colleague means contacting sales. Monthly billing costs a little more, but you can cancel at any time or pause for 30 days, so it's a lower-risk way to start. Nonprofits can ask for 20% off.
 
 Jasper is focusing more on large companies. Its headline today is "Applied AI for Enterprise Marketing," and recent additions such as custom agents, bulk content runs, and AI search tracking are on the Business plan. Pro is still a good product for one marketer, but the newest features may need a bigger budget.
 
-With Morning Telos, you can invite staff to the same workspace, and they can chat with the AI team too. Starter comes with 2,400 AI credits each month and Pro with 10,000. If you need more, a top-up costs from $10.
+With Morning Telos, you can invite staff to the same workspace, and they can chat with the AI team too. You get 4,000 AI credits each month, or 10,000 for $149. If you need more, a top-up costs from $20.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-jasper)**
 

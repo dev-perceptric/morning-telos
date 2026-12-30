@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Genspark?"
     a: "Pay yearly to save about 20%. Use the weekly Free Quota and the core chat and image models, which don't cost credits. Start tasks in Standard mode, skip Auto-select for audio and music, and compress long chats. If you run out of credits, a $20 credit pack may cost less than moving to a bigger tier."
   - q: "What is a good option for small businesses that need more than an AI workspace?"
-    a: "Morning Telos is a good option for small businesses that need more than an AI workspace. Its AI team answers leads and customers and helps with social posts, SEO planning, and app automations. Starter is $49/month with a 14-day free trial. If you only want a lower-cost general AI agent, Manus Pro starts at $17/month billed yearly."
+    a: "Morning Telos is a good option for small businesses that need more than an AI workspace. Its AI team answers leads and customers and helps with social posts, SEO planning, and app automations. The plan is $59/month with a 14-day free trial. If you only want a lower-cost general AI agent, Manus Pro starts at $17/month billed yearly."
 offer:
   kicker: "Morning Telos"
   title: "An AI team at one flat monthly price"
@@ -193,13 +193,13 @@ Genspark competes with general AI agents and AI assistants. This table compares 
 | Tool | Starting price | Free plan or trial | What you pay for |
 |---|---|---|---|
 | Genspark | $19.99/month billed annually (Plus) | Free plan | Credits plus a weekly Free Quota |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=genspark-pricing) (Starter) | 14-day free trial, no card | Flat monthly price; Pro is $149/month |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=genspark-pricing) | 14-day free trial, no card | Flat monthly price; bigger credit sizes available |
 | Manus | [$17/month billed yearly](https://manus.im/pricing) (Pro) | Free plan, 300 credits a day | Credit levels |
 | ChatGPT | [$20/month](https://chatgpt.com/pricing/) (Plus, billed monthly) | Free plan | Plan usage limits |
 | Claude | [$17/month with an annual subscription](https://claude.com/pricing) (Pro) | Free plan | Plan usage limits |
 | Lindy | [$49.99/month per active user](https://www.lindy.ai/pricing) (Team) | Free plan with $50 in credits for 7 days | Credits per user |
 
-**Morning Telos** costs $49/month for Starter or $149/month for Pro, billed monthly, after a 14-day trial that needs no card. It does a different job from Genspark. Its 8 AI employees work inside your own Gmail or Outlook, calendar, CRM, help desk, social accounts, and website. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), can tell you how the business is doing using real numbers from the apps you connect, then assigns tasks to the right AI employee. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up on quotes. It has no free plan after the trial and doesn't make phone calls, which Genspark's Call For Me does on Plus and Pro. For the full comparison, read [Morning Telos vs Genspark](/blog/morning-telos-vs-genspark/).
+**Morning Telos** costs $59/month with 4,000 AI credits, billed monthly, after a 14-day trial that needs no card. It does a different job from Genspark. Its 8 AI employees work inside your own Gmail or Outlook, calendar, CRM, help desk, social accounts, and website. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), can tell you how the business is doing using real numbers from the apps you connect, then assigns tasks to the right AI employee. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up on quotes. It has no free plan after the trial and doesn't make phone calls, which Genspark's Call For Me does on Plus and Pro. For the full comparison, read [Morning Telos vs Genspark](/blog/morning-telos-vs-genspark/).
 
 **Manus** is the closest match to Genspark. Pro costs $17/month billed yearly or $20/month billed monthly for 4,000 credits a month.
 

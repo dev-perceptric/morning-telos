@@ -15,7 +15,7 @@ entries:
     shot_alt: "Approvals in Morning Telos, with a quote follow-up, a newsletter and a December content plan waiting for an OK (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Your agency's own marketing"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small agencies that need help with their own leads and marketing. Theseus, the AI SEO specialist, plans content from real searches, and Midas replies to leads and follows up on proposals. Leo and Cyrus draft social posts and emails for your agency's brand. The price is flat, however many AI employees you use. Each workspace holds one business, and there are no white-label client reports.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-agencies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-agencies)
+      - 10,000 credits: $149/month
     best_for: "Small agencies that don't have time for their own leads and marketing."
 
   - name: "Arrowsterr"

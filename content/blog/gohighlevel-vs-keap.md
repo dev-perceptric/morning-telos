@@ -153,7 +153,7 @@ Morning Telos is a team of 8 AI employees for small businesses that need follow-
 
 [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new leads, books calls, and follows up on every quote from your Gmail or Outlook. He keeps HubSpot, Pipedrive, or Salesforce up to date, or keeps a Leads list if you have no CRM. [Cyrus](/ai-employees/ai-email-marketing/) writes welcome emails, campaigns, and win-back emails in your voice and sends them from your own inbox. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about the business with real numbers from your connected apps.
 
-Morning Telos doesn't text, answer calls, or send missed call text-backs. It doesn't take payments, send invoices, or build funnels. Bulk email goes out from your own inbox a few at a time, so it suits small lists better than very large ones. If you mainly need those features, GoHighLevel or Keap covers them better. Plans start at $49/month after a 14-day free trial with no card.
+Morning Telos doesn't text, answer calls, or send missed call text-backs. It doesn't take payments, send invoices, or build funnels. Bulk email goes out from your own inbox a few at a time, so it suits small lists better than very large ones. If you mainly need those features, GoHighLevel or Keap covers them better. The plan is $59/month after a 14-day free trial with no card.
 
 ## Which Should You Pick?
 

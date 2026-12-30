@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Predis.ai?"
     a: "It depends on the work you need done. Predis.ai is much better for visuals, since Morning Telos doesn't create images or video. Morning Telos is better for the work around them: planning a week of posts, writing to past customers, and answering order questions. If you mainly need new ads, choose Predis.ai."
   - q: "Which is cheaper, Morning Telos or Predis.ai?"
-    a: "Predis.ai Core is cheaper at $32/month, but it doesn't include auto posting. Rise does, and costs $79/month on monthly billing. Morning Telos Starter is $49/month with scheduling included, so it sits between the two. Predis.ai also lowers its prices for yearly billing, sometimes by a lot during a sale."
+    a: "Predis.ai Core is cheaper at $32/month, but it doesn't include auto posting. Rise does, and costs $79/month on monthly billing. Morning Telos is $59/month with scheduling included, so it sits between the two. Predis.ai also lowers its prices for yearly billing, sometimes by a lot during a sale."
   - q: "Can I switch from Predis.ai to Morning Telos?"
     a: "Yes, but only if you have another way to create images, because Morning Telos doesn't make them. Many shops can take good product photos with a phone and natural light. Before you leave, download every video and image you've made, including the ones you never used. Leo can write new captions for them, which could cover a month or two of posts."
   - q: "Does Morning Telos or Predis.ai have a free plan?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Predis.ai is the better tool if you need more videos and images. Give it a product link, and it makes video ads, carousels, and images. Core is [$32/month](https://predis.ai/pricing/), and auto posting starts on Rise at $79/month. Morning Telos is the better tool if you need more time. At $49/month, its AI team plans and writes your posts around your own photos, emails past customers, and drafts replies to order questions.
+> **Short answer:** Predis.ai is the better tool if you need more videos and images. Give it a product link, and it makes video ads, carousels, and images. Core is [$32/month](https://predis.ai/pricing/), and auto posting starts on Rise at $79/month. Morning Telos is the better tool if you need more time. At $59/month, its AI team plans and writes your posts around your own photos, emails past customers, and drafts replies to order questions.
 
 Morning Telos and Predis.ai both help online shops with social media, but they do different parts of the job. [Predis.ai](https://predis.ai/) creates video ads, images, and carousels from a product link.
 
@@ -43,7 +43,7 @@ It uses a two-person tea company preparing for Mother's Day as an example. You'l
 | | Morning Telos | Predis.ai |
 |---|---|---|
 | Best for | Small teams with too much daily work | Shops that need new ads all the time |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-predis-ai) | [$32/month](https://predis.ai/pricing/) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-predis-ai) | [$32/month](https://predis.ai/pricing/) |
 | Trial | 14 days, no card | 3 days, card needed |
 | Makes video and images | No | Yes, including AI actors |
 | Writes captions | Yes | Yes |
@@ -120,14 +120,14 @@ If you mainly need email marketing, a dedicated tool is another option. [Clariti
 | Predis.ai Core | [$32](https://predis.ai/pricing/) | 1 brand, 1,300 credits, 10 channels, no auto posting |
 | Predis.ai Rise | $79 | 4 brands, 3,200 credits, 20 channels, auto posting |
 | Predis.ai Enterprise+ | $249 | Unlimited brands, 10,000 credits, 60 channels |
-| Morning Telos Starter | $49 | The whole AI team, 2,400 credits, all your staff |
-| Morning Telos Pro | $149 | The whole AI team, 10,000 credits, all your staff |
+| Morning Telos, 4,000 credits | $59 | The whole AI team, 4,000 credits, all your staff |
+| Morning Telos, 10,000 credits | $149 | The whole AI team, 10,000 credits, all your staff |
 
 The screenshot shows a holiday sale on yearly plans that ran until December 26, 2026, so use the table for the usual monthly prices.
 
 Check three things before you pay for Predis.ai. Core doesn't include auto posting, so you publish each post yourself on that plan. Video uses more credits than a still image, so you'll use your allowance faster in a month with a lot of video. The trial is short, so start it on a day when you have time to test the tool.
 
-Morning Telos uses credits for everything the team writes, plans, and looks up. If you run out in a busy month, top-ups start at $10. Don't compare credit numbers between the two tools, because a video and an email use very different amounts of work.
+Morning Telos uses credits for everything the team writes, plans, and looks up. If you run out in a busy month, top-ups start at $20. Don't compare credit numbers between the two tools, because a video and an email use very different amounts of work.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-predis-ai)**
 

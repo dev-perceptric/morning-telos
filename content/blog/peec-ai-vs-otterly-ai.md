@@ -16,7 +16,7 @@ faqs:
   - q: "Do Peec AI and Otterly.AI have free trials?"
     a: "Yes. Otterly.AI gives you 7 days with no card and enough credits for 80 questions on three AI tools. Peec AI also has a free trial you can start from its website. Neither has a permanent free plan, so prepare your list of questions before you sign up for either one."
   - q: "What if I only want to know whether AI recommends my small business?"
-    a: "You may not need a full tracking tool. Morning Telos is an AI team for small businesses, and its SEO specialist, Theseus, checks 15 customer questions on the $49 plan. If you need a longer list or a report for clients, Otterly.AI is a better fit."
+    a: "You may not need a full tracking tool. Morning Telos is an AI team for small businesses, and its SEO specialist, Theseus, checks 15 customer questions on the $59 plan. If you need a longer list or a report for clients, Otterly.AI is a better fit."
 offer:
   kicker: "Morning Telos"
   title: "Find out what AI says about you"
@@ -164,7 +164,7 @@ At [Morning Telos](/), [Theseus](/ai-employees/ai-seo-specialist/), the AI SEO s
 
 ![The Morning Telos approvals list, with a content plan from Theseus among the drafts (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos tracks fewer questions than either tool. Theseus follows 15 questions on Starter ($49/month) and 40 on Pro ($149/month), which is below the 50 needed for a stable score. Use it to spot problems early and plan content. You'd write the pages yourself.
+Morning Telos starts with fewer questions than either tool. Theseus follows 15 questions at $59 a month, which is below the 50 needed for a stable score. Bigger credit sizes track up to 80. Use it to spot problems early and plan content. You'd write the pages yourself.
 
 If you also need help with writing, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=peec-ai-vs-otterly-ai), from the team behind Morning Telos, tracks 25 prompts and drafts around six articles a month on its [$29 plan](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=peec-ai-vs-otterly-ai). It covers fewer engines than Otterly.AI, though Claude is one of them.
 

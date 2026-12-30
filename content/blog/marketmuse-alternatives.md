@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with a monthly content plan waiting for review (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Owners without a content team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need a manageable content plan. Theseus, the SEO specialist, suggests a few topics each month and explains why each one matters. He also checks which AI answers mention you. Cyrus can turn a finished article into a newsletter. It doesn't write articles or score drafts, so it suits owners who can write the pages themselves.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marketmuse-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marketmuse-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who want to know what to publish this month without studying topic charts."
 
   - name: "Clearscope"

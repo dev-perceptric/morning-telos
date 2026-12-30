@@ -607,17 +607,12 @@ button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
 .trialbar{display:flex;justify-content:center;gap:8px;align-items:center;margin:8px auto 0;max-width:max-content;font-size:13px;color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:6px 14px;box-shadow:var(--sh)}
 .trialbar b{color:var(--clay-2)}
 .trialbar.warn{border-color:var(--clay);background:var(--clay-bg)}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.plan{padding:18px 20px;display:flex;flex-direction:column;gap:6px}
-.plan h3{font:400 24px/1.1 var(--serif)}
-.plan .price{font-size:14px;color:var(--ink-2);font-weight:600}
-.plan p{font-size:13px;color:var(--ink-3)}
-.plan .btn{margin-top:10px;align-self:flex-start}
-.plan.cur{border-color:var(--clay)}
+.plan-pick{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.plan-price{font-size:14px;color:var(--ink-3)}
+.plan-price b{font-size:34px;font-weight:400;letter-spacing:-.03em;color:var(--ink)}
 .meter{height:8px;border-radius:99px;background:var(--sunk-2);overflow:hidden;margin:10px 0 6px}
 .meter i{display:block;height:100%;background:var(--clay);border-radius:99px}
 .svc{display:flex;align-items:center;gap:8px;font-size:13px}
-@media (max-width:900px){.plans{grid-template-columns:1fr}}
 
 
 
@@ -799,7 +794,6 @@ span.intg-ic{color:var(--ink-2)}
 .dock .composer{box-shadow:0 2px 10px rgba(46,41,38,.06)}
 
 /* billing */
-.plan .hint-s{margin-top:10px}
 
 /* auth */
 .auth-card h1{font:400 30px/1.1 var(--serif);letter-spacing:-.015em}
@@ -957,7 +951,7 @@ input:focus,input:focus-visible,textarea:focus,textarea:focus-visible,select:foc
 textarea:focus-visible,.composer textarea:focus,.mpop button:focus-visible{box-shadow:none}
 
 /* Headings: Inter 500 with ss07 and ss08 and no ligatures, like Omniscient (was Newsreader serif 400) */
-:is(.ph h1,.th-h h1,.hero h1,.review h3,.empty b,.kpi b,.plan h3,.auth-card h1){font-family:var(--serif);font-weight:500;letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0;text-wrap:balance}
+:is(.ph h1,.th-h h1,.hero h1,.review h3,.empty b,.kpi b,.auth-card h1){font-family:var(--serif);font-weight:500;letter-spacing:-.02em;font-feature-settings:"ss07" 1,"ss08" 1,"liga" 0;text-wrap:balance}
 .th-h h1{font-size:24px;line-height:1.15}
 .ph h1{font-size:32px;line-height:1.12}
 /* Uppercase mono labels become plain Inter labels, like Omniscient: 600, .04em */

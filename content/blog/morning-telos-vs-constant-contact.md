@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Constant Contact?"
     a: "It depends on the kind of help you need. Constant Contact is better if you want live training, ticketed events, surveys, and phone support while you learn to do your own marketing. Morning Telos is better if you already know what to say but don't have time to write it, because Cyrus writes the draft."
   - q: "Which is cheaper, Morning Telos or Constant Contact?"
-    a: "Morning Telos costs $49/month on Starter for the whole workspace. Constant Contact sets its price by plan and by how many contacts you have, so look up your own tier on its [pricing page](https://www.constantcontact.com/pricing). With a short list and one user, it may cost less. With its done-for-you service, from $249/month, it costs much more."
+    a: "Morning Telos costs $59/month for the whole workspace. Constant Contact sets its price by plan and by how many contacts you have, so look up your own tier on its [pricing page](https://www.constantcontact.com/pricing). With a short list and one user, it may cost less. With its done-for-you service, from $249/month, it costs much more."
   - q: "Can I switch from Constant Contact to Morning Telos?"
     a: "Yes, you can move your contacts and your regular emails. Export the list along with the people who've unsubscribed, and only import those who still want to hear from you. Events, surveys, and text messages need a separate tool, so finish any event that's already on sale first. You may need to phone Constant Contact's billing team to close the account."
   - q: "Does Morning Telos or Constant Contact have a free plan?"
@@ -24,11 +24,11 @@ offer:
   points:
     - "Set the day and hour for each email"
     - "Your staff can join at no extra charge"
-    - "All 8 AI employees on every plan"
+    - "All 8 AI employees included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Constant Contact is the better choice if you run ticketed events or want human help while you learn email marketing. Morning Telos is the better choice if you'd like the emails written for you, along with replies to the people who answer. Morning Telos costs $49/month for the workspace. Constant Contact's price depends on your plan and contact count, so check your rate on [its pricing page](https://www.constantcontact.com/pricing).
+> **Short answer:** Constant Contact is the better choice if you run ticketed events or want human help while you learn email marketing. Morning Telos is the better choice if you'd like the emails written for you, along with replies to the people who answer. Morning Telos costs $59/month for the workspace. Constant Contact's price depends on your plan and contact count, so check your rate on [its pricing page](https://www.constantcontact.com/pricing).
 
 Morning Telos and Constant Contact both help small businesses with email marketing, but they provide different kinds of help. [Constant Contact](https://www.constantcontact.com/) offers training, classes, and phone support for people who want to run their own marketing. Morning Telos is a team of AI employees, and one of them, Cyrus, writes your emails for you to check.
 
@@ -43,7 +43,7 @@ One example runs through the guide: a neighborhood wine shop that hosts Thursday
 | | Morning Telos | Constant Contact |
 |---|---|---|
 | Best for | Owners who want the writing done for them | Groups and shops that host events, and first-time senders |
-| Price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-constant-contact) for the workspace | [Set by plan and contact tier](https://www.constantcontact.com/pricing) |
+| Price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-constant-contact) for the workspace | [Set by plan and contact tier](https://www.constantcontact.com/pricing) |
 | Free trial | 14 days, no card | Free trial, then a 30-day money-back guarantee |
 | Tickets, RSVPs, and surveys | No | Yes |
 | Scheduling an email ahead | Every plan | Standard and Premium |
@@ -63,7 +63,7 @@ The type of help is the biggest difference between the two. Constant Contact off
 | [Ask a Trainer](https://knowledgebase.constantcontact.com/email-digital-marketing/articles/KnowledgeBase/53257-Ask-a-Trainer-Daily-Drop-In-Sessions) | Included for Constant Contact customers | Drop-in group calls, Monday to Friday, 10 to 4 Eastern | You |
 | [Marketing Advisor](https://knowledgebase.constantcontact.com/email-digital-marketing/articles/KnowledgeBase/29331-Get-expert-advice-from-a-Marketing-Advisor-every-month) | $60/month | An hour a month on the phone, and a plan to follow | You, with a coach |
 | [Marketing Manager](https://knowledgebase.constantcontact.com/email-digital-marketing/articles/KnowledgeBase/48570-Let-our-Marketing-Managers-handle-your-monthly-marketing-for-you) | From $249/month, for six months | A person who plans with you and makes one designed email, up to 250 words | They do |
-| Morning Telos Starter | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-constant-contact) | 8 AI employees, with 2,400 AI credits a month | Cyrus, then you edit |
+| Morning Telos, 4,000 credits | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-constant-contact) | 8 AI employees, with 4,000 AI credits a month | Cyrus, then you edit |
 
 The Marketing Advisor and Marketing Manager services cost extra on top of your regular plan. An additional designed email from the Marketing Manager team is $100.
 
@@ -117,7 +117,7 @@ Constant Contact has no single starting price, because the cost depends on your 
 4. **Will you use 500 texts a month?** If so, Premium might cost less than Standard with the texting extra. Compare both.
 5. **How long do you expect to stay?** Paying ahead saves 10% for six months or 15% for a year. Nonprofits get a bigger discount, at 20% or 30%. Pay monthly at first, until you know you'll stay.
 
-Look up the price for your tier and for the next one up, since your list may grow. Then compare both with the flat $49 for Morning Telos Starter, or $149 for Pro if you have more work to hand off. Our [Constant Contact pricing guide](/blog/constant-contact-pricing/) explains the refund and pause rules.
+Look up the price for your tier and for the next one up, since your list may grow. Then compare both with the flat $59 for Morning Telos, or $149 with 10,000 credits if you have more work to hand off. Our [Constant Contact pricing guide](/blog/constant-contact-pricing/) explains the refund and pause rules.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-constant-contact)**
 

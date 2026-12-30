@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees and their jobs (example data)"
     known_for: "AI employees for review emails and reminders"
     best_for_short: "Owner-run therapy clinics"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for physical therapy clinics that need help with review requests and front office email. Cyrus, the AI email marketer, drafts review emails for people finishing care. Irene answers common questions about hours and parking, and Cleo sends appointment reminders. The team can also write to referral partners. You review each email before it's sent. Morning Telos doesn't connect to an EMR or read charts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-physical-therapists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-physical-therapists)
+      - 10,000 credits: $149/month
     best_for: "Independent therapy clinics that want front office emails and review requests drafted, with a person approving each one."
 
   - name: "WebPT"

@@ -24,7 +24,7 @@ offer:
   points:
     - "You hold the account directly"
     - "Quotes followed up until you get an answer"
-    - "$49/month flat for the whole workspace"
+    - "$59/month flat for the whole workspace"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -161,7 +161,7 @@ It's a team of 8 AI employees that you sign up for directly. [Midas](/ai-employe
 
 ![A quote follow-up waiting for approval in Morning Telos (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-The price is $49/month for the whole workspace, with AI credits included each month. It doesn't manage directory listings, answer calls, or build websites, so it works well alongside Thryv Starter if you need both.
+The price is $59/month for the whole workspace, with AI credits included each month. It doesn't manage directory listings, answer calls, or build websites, so it works well alongside Thryv Starter if you need both.
 
 ## Which Should You Choose?
 

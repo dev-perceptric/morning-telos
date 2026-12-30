@@ -595,7 +595,7 @@ faqs:
   - q: "Can I email old customers to drum up work?"
     a: "Yes, in the US you can email people who have hired you, as long as you follow the email rules. A note that promotes your services needs your mailing address and an easy way to opt out. Two to four a year is enough, and mentioning a detail about their house keeps it personal."
   - q: "Can AI handle follow-up emails for a one-person handyman business?"
-    a: "Yes, AI can draft follow-up emails for a one-person handyman business. In Morning Telos, Midas writes quote check-ins and Cyrus writes to past customers. Starter is $49 a month for the whole workspace, after a 14-day trial with no card."
+    a: "Yes, AI can draft follow-up emails for a one-person handyman business. In Morning Telos, Midas writes quote check-ins and Cyrus writes to past customers. The plan is $59 a month for the whole workspace, after a 14-day trial with no card."
 sources:
   - title: "CSLB: Handyperson exemption to increase to $1,000 in 2025"
     url: "https://www.cslb.ca.gov/Resources/PressReleases/2024/AB2622.FINAL.pdf"

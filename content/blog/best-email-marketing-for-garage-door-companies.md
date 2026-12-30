@@ -15,7 +15,7 @@ entries:
     shot_alt: "The contacts screen in Morning Telos, with leads and past customers (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "New-door quotes and tune-ups"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for garage door companies that need more replacement jobs and repeat customers. Midas, the sales rep, follows up on new-door quotes. Cyrus, the email marketer, writes tune-up emails to past repair customers, and Irene answers emailed questions about openers. It has no dispatch board and doesn't answer emergency calls. It works best for shops with a few trucks and no one in charge of marketing.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-garage-door-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-garage-door-companies)
+      - 10,000 credits: $149/month
     best_for: "Garage door companies with open replacement quotes and past customers they don't have time to email."
   - name: "Mailchimp"
     url: "https://mailchimp.com/"

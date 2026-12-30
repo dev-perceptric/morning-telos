@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with plain-English notes on why numbers moved (example data)"
     known_for: "Rank tracking with a content plan"
     best_for_short: "Owners who want to act on rankings"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need to know where they rank and what to do next. Theseus, the AI SEO specialist, tracks your Google positions each week, checks whether ChatGPT and other AI apps mention you, and suggests what to work on next. Other AI employees handle email, leads, and support. It suits owners who want recommendations along with the data.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-rank-tracker)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-rank-tracker)
+      - 10,000 credits: $149/month
     best_for: "Owners who check rankings to decide what to do next and want that planning done for them."
 
   - name: "Arrowsterr"

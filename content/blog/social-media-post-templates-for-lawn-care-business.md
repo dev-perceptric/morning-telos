@@ -243,7 +243,7 @@ faqs:
   - q: "Can I post tips about weed killer and fertilizer?"
     a: "You can post general tips about weed killer and fertilizer, but be careful with product advice. Labels set the rules for use, and most states require a license before you apply weed killer for pay. If you have that license, mention it in the post. If you don't, post about mowing, watering, and seeding instead."
   - q: "Can AI write lawn care posts for me?"
-    a: "Yes, AI can write lawn care posts. Leo, the AI social media manager in Morning Telos, plans the week, writes posts from your photos and notes, and schedules the ones you like on Facebook, Instagram, and other networks. Check any lawn tip against your own climate first. It's free for 14 days, then from $49 a month."
+    a: "Yes, AI can write lawn care posts. Leo, the AI social media manager in Morning Telos, plans the week, writes posts from your photos and notes, and schedules the ones you like on Facebook, Instagram, and other networks. Check any lawn tip against your own climate first. It's free for 14 days, then from $59 a month."
 sources:
   - title: "University of Illinois Extension: Mowing your lawn"
     url: "https://extension.illinois.edu/lawns/mowing-your-lawn"

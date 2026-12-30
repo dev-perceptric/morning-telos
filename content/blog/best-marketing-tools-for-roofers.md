@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads and what moved them (sample data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Roofers without a marketer"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and follow-up tool for roofing companies that need regular marketing between storms. Leo, the social media manager, plans and schedules posts. Cyrus writes email campaigns to past customers, and Midas follows up on estimates. All 8 AI employees are included at one flat monthly price per workspace. It isn't a roofing CRM, so you still need another tool for job tracking and invoicing.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-roofers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-roofers)
+      - 10,000 credits: $149/month
     best_for: "Roofing companies that want AI employees to handle social posts, past-customer emails, and estimate follow-ups."
 
   - name: "Google Business Profile"

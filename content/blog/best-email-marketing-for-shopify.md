@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for the owner's review (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "Owner-run Shopify stores"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and support team for Shopify store owners that need regular email campaigns written for them. Cyrus, the email marketer, writes launch, restock, and win-back emails. Irene, the customer support employee, drafts answers to the shoppers who reply. Emails go out from your own inbox, and one flat monthly price covers the whole team. It doesn't send cart reminders, so you'll need another app for those.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-shopify)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-shopify)
+      - 10,000 credits: $149/month
     best_for: "Owners who run the store themselves and need someone to write their marketing emails."
 
   - name: "Klaviyo"
@@ -537,7 +537,7 @@ Starting prices look similar until your list grows. This comparison uses 2,500 s
 - **Omnisend Pro:** $59 a month, with unlimited emails.
 - **Klaviyo Email:** $60 a month, with room for 25,000 emails.
 - **Mailchimp Standard:** $60 a month.
-- **Morning Telos Starter:** $49 a month for the whole team. Emails leave your own inbox a few at a time, so a list this size takes a week or more. Smaller lists are a better fit.
+- **Morning Telos:** $59 a month for the whole team. Emails leave your own inbox a few at a time, so a list this size takes a week or more. Smaller lists are a better fit.
 
 One extra sale a week matters more than a few dollars' difference in price. If two tools are close, choose the one you find easier to use. For more options in the middle of this range, see our guide to [Omnisend alternatives](/blog/omnisend-alternatives/).
 

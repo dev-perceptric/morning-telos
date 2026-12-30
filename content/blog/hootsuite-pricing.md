@@ -16,13 +16,13 @@ faqs:
   - q: "How can I pay less for Hootsuite?"
     a: "Limit the number of logins first, because seats affect the price more than anything else. If one person does all the posting, Essentials saves $360 a year over Standard. Annual billing has a lower monthly rate than paying month to month, and eligible nonprofits can save up to 60% on some plans after they apply."
   - q: "What is a good option for small businesses that need more than a social scheduler?"
-    a: "Morning Telos is a good option for small businesses that need more than scheduling. Leo writes and schedules the posts, and the other AI employees handle leads, support emails, and campaigns, for $49/month on Starter. If you only want to schedule posts you've already written, Buffer costs less."
+    a: "Morning Telos is a good option for small businesses that need more than scheduling. Leo writes and schedules the posts, and the other AI employees handle leads, support emails, and campaigns, for $59/month. If you only want to schedule posts you've already written, Buffer costs less."
 offer:
   kicker: "Morning Telos"
   title: "Social posts written and scheduled for one flat price"
   text: "Leo plans your week, writes each caption in your voice, and picks a good time to post. There's no charge per seat."
   points:
-    - "Starter is $49/month, Pro is $149/month"
+    - "$59/month with 4,000 AI credits"
     - "A week of posts planned around your goal"
     - "A clear Monday report on what worked"
     - "14-day free trial, no card"
@@ -146,7 +146,7 @@ Hootsuite costs more than most social media tools, partly because the price incl
 | Tool | Starting price | How you pay | What that price covers |
 |---|---|---|---|
 | Hootsuite | [$69/month](https://www.hootsuite.com/plans) billed yearly | Per user above Essentials | 1 user and 5 accounts |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-pricing) | Flat price per workspace | 8 AI employees and 2,400 AI credits a month, with approvals built in |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-pricing) | Flat price per workspace | 8 AI employees and 4,000 AI credits a month, with approvals built in |
 | Capybaroar, from the team behind Morning Telos | [$15/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-pricing), or $12 billed yearly | Flat plan by size | 1 member and 5 channels |
 | Buffer | [$6/month per channel](https://buffer.com/pricing), or $5 billed yearly | Per channel | 1 user, with approvals from $12/month per channel |
 | Later | [$25/month](https://later.com/pricing/), or $18.75 billed yearly | Flat plan by size | 1 user, with approvals from $50/month |
@@ -154,7 +154,7 @@ Hootsuite costs more than most social media tools, partly because the price incl
 
 Consider these options based on what you need:
 
-- **AI-written posts:** [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in Morning Telos, plans the week and drafts every caption. Starter's monthly AI credits cover the work, and you can add more from $10. It doesn't include social listening or ad management, so Hootsuite is the stronger tool for those.
+- **AI-written posts:** [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in Morning Telos, plans the week and drafts every caption. The monthly AI credits cover the work, and you can add more from $20. It doesn't include social listening or ad management, so Hootsuite is the stronger tool for those.
 - **Many networks from one calendar:** [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hootsuite-pricing) schedules to 14 networks and has an inbox for comments. Its agent can draft a week of posts for you to check.
 - **The lowest cost:** Buffer has a free plan for 3 channels. The [Hootsuite vs Buffer](/blog/hootsuite-vs-buffer/) comparison explains the differences.
 - **Detailed reports:** Sprout Social is known for its reporting, though a second seat adds to the cost there as well.

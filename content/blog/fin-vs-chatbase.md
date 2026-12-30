@@ -151,7 +151,7 @@ Fin and Chatbase both answer customers automatically, mostly in chat. Morning Te
 
 [Irene](/ai-employees/ai-customer-support/), the AI customer support employee in Morning Telos, answers customers from your business's own knowledge in Gmail, Outlook, Zendesk, or Help Scout. She passes refunds, legal questions, and upset customers to you, and she turns repeat questions into an FAQ. When a support email turns out to be a new lead, [Midas](/ai-employees/ai-sales-rep/) replies, books the call, and follows up the quote. At sign-up, Morning Telos reads your website to learn your services, area, and prices.
 
-Morning Telos has no live chat widget for your website, and it has no phone answering or texting. If you need a bot on your site that replies in seconds, choose Fin or Chatbase. Starter is $49/month and Pro is $149/month, after a 14-day free trial with no card. You can also put Irene on Autopilot so her replies are sent automatically.
+Morning Telos has no live chat widget for your website, and it has no phone answering or texting. If you need a bot on your site that replies in seconds, choose Fin or Chatbase. The plan is $59/month with 4,000 AI credits, after a 14-day free trial with no card. You can also put Irene on Autopilot so her replies are sent automatically.
 
 ## Fin or Chatbase: Which Should You Choose?
 

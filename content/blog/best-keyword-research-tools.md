@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus in Morning Telos, with keywords in the top 10 and a December content plan to review (example data)"
     known_for: "AI keyword research and content planning"
     best_for_short: "Small teams that want research done for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need keyword research turned into a content plan. Theseus, the AI SEO specialist, finds the searches that matter to your business, ranks them by value, and builds a list of pages and posts to write. Midas, the AI sales rep, follows up with the leads those pages bring in. It suits owners who want recommendations more than raw keyword data.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-keyword-research-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-keyword-research-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who want a short, ranked list of topics to write about without managing a large spreadsheet."
 
   - name: "Arrowsterr"

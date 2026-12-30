@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus in Morning Telos with this week's keyword rankings, AI mentions, and a content plan (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Owners who work a route themselves"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for pool service companies that need a seasonal search plan and regular contact with past customers. Its AI SEO specialist, Theseus, finds the pool searches that rise before each season and plans what to write in time. Cyrus, the email marketer, emails last year's customers about openings. It works best for owners who spend the day on a route and want a fuller schedule without extra office staff.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card needed
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-pool-service)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-pool-service)
+      - 10,000 credits: $149/month
     best_for: "Pool companies that want seasonal search planning and past-customer emails handled together."
 
   - name: "Arrowsterr"

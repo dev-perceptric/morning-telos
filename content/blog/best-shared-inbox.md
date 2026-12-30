@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page where a quote follow-up can be approved, edited or skipped (example data)"
     known_for: "AI drafts for customer email replies"
     best_for_short: "Teams with little time to reply"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI email assistant for small teams that need help writing customer replies. Irene, the customer support employee, drafts answers in your Gmail or Outlook based on your own policies. Midas, the sales rep, follows up on quotes that haven't been answered. You can invite teammates without a per-person fee. It isn't a full shared inbox and doesn't assign emails, so it suits teams whose main problem is the time it takes to reply.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-shared-inbox)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-shared-inbox)
+      - 10,000 credits: $149/month
     best_for: "Small teams that need help writing replies more than assigning them."
 
   - name: "Front"

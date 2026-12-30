@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Klaviyo?"
     a: "Klaviyo is better for an online store that relies on repeat orders, because it reacts to carts, views, and purchases, and Morning Telos doesn't. Morning Telos is better for a business that sells through quotes, visits, and emails, because its AI team drafts those messages with you. Shops that sell both ways may have good reason to use both tools."
   - q: "Which is cheaper, Morning Telos or Klaviyo?"
-    a: "Klaviyo is cheaper for small lists. Its Email plan is $20/month for 500 active profiles and $30 for 1,000. At 2,500 profiles it's $60, which is more than the $49/month for Morning Telos Starter. Texts and the AI service agent cost extra with Klaviyo, and Morning Telos may need a credit top-up from $10 in a very busy month."
+    a: "Klaviyo is cheaper for small lists. Its Email plan is $20/month for 500 active profiles and $30 for 1,000. At 2,500 profiles it's $60, about the same as the $59/month for Morning Telos. Texts and the AI service agent cost extra with Klaviyo, and Morning Telos may need a credit top-up from $20 in a very busy month."
   - q: "Can I switch from Klaviyo to Morning Telos?"
     a: "Switch only if you've stopped selling online, or you never used the store features. Morning Telos has no cart reminders, back-in-stock alerts, or texts. A safer approach is to keep Klaviyo for shoppers and have Cyrus and Midas handle your wholesale, custom order, and past client emails. Then compare the results after two months."
   - q: "Does Morning Telos or Klaviyo have a free plan?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Klaviyo is the better email tool for an online store, because it can track each shopper from first click to third order and send the right message automatically. Morning Telos is the better pick when sales start with an email and need a personal answer, like wholesale, custom work, or services. Klaviyo's Email plan starts at [$20/month](https://www.klaviyo.com/pricing) for 500 profiles. Morning Telos starts at $49/month for the whole workspace.
+> **Short answer:** Klaviyo is the better email tool for an online store, because it can track each shopper from first click to third order and send the right message automatically. Morning Telos is the better pick when sales start with an email and need a personal answer, like wholesale, custom work, or services. Klaviyo's Email plan starts at [$20/month](https://www.klaviyo.com/pricing) for 500 profiles. Morning Telos starts at $59/month for the whole workspace.
 
 Morning Telos and Klaviyo both help you send customer emails, but they support different types of sales. [Klaviyo](https://www.klaviyo.com/) sends automated messages based on what shoppers do in your online store. Morning Telos is an AI team that drafts replies to leads, follows up on quotes, and writes to past customers.
 
@@ -43,7 +43,7 @@ You'll also find prices at five list sizes, AI usage limits, and advice on using
 | | Morning Telos | Klaviyo |
 |---|---|---|
 | Best for | Sales that start with a conversation | Sales that start at an online checkout |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-klaviyo), whole workspace | [$20/month](https://www.klaviyo.com/pricing), 500 active profiles |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-klaviyo), whole workspace | [$20/month](https://www.klaviyo.com/pricing), 500 active profiles |
 | Free option | 14 days, no card | Up to 250 active profiles |
 | What it learns from | Your website, notes, and email threads | Orders, carts, page views, and clicks |
 | Cart and back-in-stock emails | No | Yes |
@@ -109,7 +109,7 @@ Both tools include a monthly amount of AI use, so check the limits before you ch
 
 | | Morning Telos | Klaviyo |
 |---|---|---|
-| Included each month | [2,400 credits on Starter, 10,000 on Pro](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-klaviyo) | [$10 of Composer use](https://www.klaviyo.com/pricing) on Email and Marketing |
+| Included each month | [4,000 credits, or 10,000 and 20,000 on bigger sizes](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-klaviyo) | [$10 of Composer use](https://www.klaviyo.com/pricing) on Email and Marketing |
 | Need more? | Top-ups from $10, and they don't expire | More Composer from $20/month |
 | AI that answers shoppers | Irene drafts email replies, included | Customer Agent, from $50/month for 75 solved conversations |
 
@@ -123,17 +123,17 @@ Klaviyo charges for active profiles, meaning anyone you could email, including p
 
 | Active profiles | Klaviyo Email | Klaviyo Marketing | Morning Telos |
 |---|---|---|---|
-| 500 | [$20/month](https://www.klaviyo.com/pricing) | $25/month | $49/month |
-| 1,000 | $30/month | $40/month | $49/month |
-| 2,500 | $60/month | $80/month | $49/month |
-| 5,000 | $100/month | $130/month | $49/month |
-| 10,000 | $150/month | $195/month | $49/month |
+| 500 | [$20/month](https://www.klaviyo.com/pricing) | $25/month | $59/month |
+| 1,000 | $30/month | $40/month | $59/month |
+| 2,500 | $60/month | $80/month | $59/month |
+| 5,000 | $100/month | $130/month | $59/month |
+| 10,000 | $150/month | $195/month | $59/month |
 
 ![Klaviyo pricing page with its free plan for 250 active profiles](/img/blog/shots/klaviyo-pricing.webp)
 
 The Morning Telos price stays the same because it pays for different work. It isn't a cheaper way to send store campaigns to 10,000 people. Cyrus sends from a personal inbox, at a few hundred emails a day. That suits past clients and wholesale buyers, but it's far too slow for a flash sale.
 
-Klaviyo's Marketing plan adds social tools, reviews with no order limit, and a page where shoppers can see their orders. Morning Telos Pro is $149/month for teams that need more AI work. Our [Klaviyo pricing guide](/blog/klaviyo-pricing/) covers larger lists and texting rates.
+Klaviyo's Marketing plan adds social tools, reviews with no order limit, and a page where shoppers can see their orders. Morning Telos with 10,000 credits is $149/month, for teams that need more AI work. Our [Klaviyo pricing guide](/blog/klaviyo-pricing/) covers larger lists and texting rates.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-klaviyo)**
 

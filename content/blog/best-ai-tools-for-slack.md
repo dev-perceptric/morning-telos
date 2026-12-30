@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Teams that need tasks completed"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need customer, sales, and marketing work completed outside Slack. When you connect Slack, the AI employees can read your channels and post updates. They then handle tasks such as answering customers, replying to leads, and planning posts in your other apps. You assign the work in Morning Telos itself, because its Slack connection only covers reading and updates. Plans are one flat monthly price for the full team.
 
@@ -38,8 +38,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want an AI team to complete the work discussed in their Slack channels."
 
   - name: "Slack AI"

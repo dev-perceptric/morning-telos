@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a December newsletter ready for the owner to review (example data)"
     known_for: "AI-written emails in your voice"
     best_for_short: "Studios and shops with no time to write"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Flodesk alternative for small businesses that need their emails written as well as sent. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, writes campaigns about openings, offers, or new collections. [Midas](/ai-employees/ai-sales-rep/) drafts replies to the inquiries that come back, and [Leo](/ai-employees/ai-social-media-manager/) plans matching Instagram posts. You pay one flat monthly price for the team. It isn't a design tool, so choose another option if custom layouts matter most.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=flodesk-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=flodesk-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Photographers, florists, studios, and shops that don't have time to write their own emails."
 
   - name: "Mailchimp"

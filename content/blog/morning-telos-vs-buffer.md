@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Buffer?"
     a: "Morning Telos is better than Buffer if you don't have time to write posts, because Leo plans and writes them for you. Buffer is better if you like writing your own posts. It's cheaper, simpler, and works with more networks. The two tools cover different parts of the job, so start by deciding which part you need help with."
   - q: "Which is cheaper, Morning Telos or Buffer?"
-    a: "Buffer is cheaper. It's free for 3 channels, and Essentials is $6 a month per channel, or $5 billed yearly. Five channels come to $30 on monthly billing. Morning Telos Starter is $49/month and includes social posts, email, leads, and support. Buffer costs less money, and Morning Telos takes less of your time."
+    a: "Buffer is cheaper. It's free for 3 channels, and Essentials is $6 a month per channel, or $5 billed yearly. Five channels come to $30 on monthly billing. Morning Telos is $59/month and includes social posts, email, leads, and support. Buffer costs less money, and Morning Telos takes less of your time."
   - q: "Can I switch from Buffer to Morning Telos?"
     a: "Yes, and you can switch one channel at a time. Move one channel first, such as Facebook, and leave the rest in Buffer for a couple of weeks. Copy your saved ideas across too, because Leo can turn them into posts. Since Buffer bills by the channel, your bill gets smaller as you move each one."
   - q: "Does Morning Telos or Buffer have a free plan?"
-    a: "Buffer has a free plan, and Morning Telos doesn't. Buffer's free plan includes 3 channels, 10 scheduled posts on each, and the AI Assistant, with no time limit. Its paid plans also have a 14-day trial. Morning Telos has a 14-day trial with no card, and then paid plans start at $49/month."
+    a: "Buffer has a free plan, and Morning Telos doesn't. Buffer's free plan includes 3 channels, 10 scheduled posts on each, and the AI Assistant, with no time limit. Its paid plans also have a 14-day trial. Morning Telos has a 14-day trial with no card, and then it's $59/month."
   - q: "Which is best for small businesses that need more than a scheduler?"
     a: "Morning Telos is the better fit for small businesses that need more than a scheduler. Along with social posts, its AI employees reply to leads, write email campaigns, and book appointments, using what they learn about your business. If you only need a simple, low-cost posting queue, Buffer is the better choice."
 offer:
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Buffer is the better choice if you write your own posts and want an easy, low-cost way to schedule them. It's free for 3 channels and [$6 a month per channel](https://buffer.com/pricing) after that. Morning Telos, from $49/month, is the better fit if you don't have time to write posts, because Leo plans and writes them for you.
+> **Short answer:** Buffer is the better choice if you write your own posts and want an easy, low-cost way to schedule them. It's free for 3 channels and [$6 a month per channel](https://buffer.com/pricing) after that. Morning Telos, from $59/month, is the better fit if you don't have time to write posts, because Leo plans and writes them for you.
 
 Buffer and Morning Telos both schedule social media posts, but they do different parts of the work. [Buffer](https://buffer.com/) is a scheduler that publishes the posts you write. Morning Telos is a team of AI employees, and its social media manager, Leo, writes the posts and schedules them.
 
@@ -43,7 +43,7 @@ You'll also find a one-week test that can help you decide before you pay for eit
 | | Morning Telos | Buffer |
 |---|---|---|
 | Best for | Owners with no time to write posts | Owners and creators who like to write |
-| Price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-buffer) flat | [Free for 3 channels](https://buffer.com/pricing), then $6/month per channel |
+| Price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-buffer) flat | [Free for 3 channels](https://buffer.com/pricing), then $6/month per channel |
 | Who writes the post | Leo, from your notes and website | You, with help from an AI Assistant |
 | Who plans the week | Leo | You |
 | Networks | 8, including Instagram, Facebook, LinkedIn, and TikTok | 12, adding Google Business Profile, Bluesky, Mastodon, and Substack |
@@ -86,9 +86,9 @@ Leo only quotes prices you've given him. Add your current price list during setu
 For a shop with four channels, billed monthly, the two compare like this:
 
 - **Buffer Essentials:** 4 channels at $6 comes to $24 a month.
-- **Morning Telos Starter:** $49 a month.
+- **Morning Telos:** $59 a month.
 
-The difference is $25 a month. Compare that with the time you'd save. Suppose you post three times a week and each post takes you 15 minutes from idea to finished caption. That's 12 posts and about three hours a month. If reviewing and editing Leo's drafts takes 45 minutes instead, you save about two hours for $25.
+The difference is $35 a month. Compare that with the time you'd save. Suppose you post three times a week and each post takes you 15 minutes from idea to finished caption. That's 12 posts and about three hours a month. If reviewing and editing Leo's drafts takes 45 minutes instead, you save about two hours for $35.
 
 If you can write a caption in five minutes and enjoy it, Buffer gives you everything you need for less. Time your next three posts before you decide, because most people underestimate how long writing takes.
 
@@ -98,15 +98,15 @@ The comparison also changes if you'd use the other AI employees, which are inclu
 
 ![Buffer plans page showing Free, Essentials, and Team prices per channel](/img/blog/shots/buffer-plans.webp)
 
-| Channels | Buffer Essentials | Buffer Team | Morning Telos Starter |
+| Channels | Buffer Essentials | Buffer Team | Morning Telos |
 |---|---|---|---|
-| 3 | $18/month, or free on the free plan | $36/month | $49/month |
-| 5 | $30/month | $60/month | $49/month |
-| 8 | $48/month | $96/month | $49/month |
+| 3 | $18/month, or free on the free plan | $36/month | $59/month |
+| 5 | $30/month | $60/month | $59/month |
+| 8 | $48/month | $96/month | $59/month |
 
 These are [Buffer's month-to-month prices](https://buffer.com/pricing). Paying yearly brings Essentials down to $5 and Team to $10 for each channel. Team includes unlimited people and an approval step, so compare that column if a partner or a manager needs to check posts.
 
-Morning Telos has a second plan, Pro, at $149/month. Both plans include monthly AI credits, 2,400 on Starter and 10,000 on Pro, which the AI employees use as they work. A shop posting a few times a week can usually start on Starter.
+Morning Telos includes 4,000 AI credits a month, which the AI employees use as they work. You can pick 10,000 for $149/month if you need more. A shop posting a few times a week can usually start with 4,000.
 
 A third option is [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-buffer), from the team behind Morning Telos. It's a scheduler like Buffer with an agent that can draft a week of posts when you ask. Five channels cost [$15 a month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-buffer) on its Solo plan. It doesn't have a free plan or post to Google Business Profile, so Buffer is better on those two points.
 

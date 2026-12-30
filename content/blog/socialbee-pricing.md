@@ -16,13 +16,13 @@ faqs:
   - q: "How can I pay less for SocialBee?"
     a: "You can pay less for SocialBee by choosing yearly billing, which saves $58 on Bootstrap, $98 on Accelerate, and $198 on Pro. Adding one $10 user or workspace to a lower plan often costs less than upgrading. Registered nonprofits can email the team for 50% off any plan. Yearly customers can also have their old posts moved over for free, which normally costs $199."
   - q: "What is a good option for small businesses that need more than post scheduling?"
-    a: "Morning Telos is a good option for small businesses that need more than post scheduling. For $49/month, Leo writes and schedules your posts, while other AI employees handle quotes, emails, and support questions. If you only want a tool that repeats your best posts on a schedule, MeetEdgar is a good fit."
+    a: "Morning Telos is a good option for small businesses that need more than post scheduling. For $59/month, Leo writes and schedules your posts, while other AI employees handle quotes, emails, and support questions. If you only want a tool that repeats your best posts on a schedule, MeetEdgar is a good fit."
 offer:
   kicker: "Morning Telos"
   title: "Get your social posts written and scheduled"
   text: "Leo plans what to post around your goal, writes each post, and schedules it for the week."
   points:
-    - "$49/month for your whole workspace"
+    - "$59/month for your whole workspace"
     - "New posts planned around your goal"
     - "Email, sales, and support employees included"
     - "14-day free trial, no card"
@@ -134,7 +134,7 @@ This table compares what you'd pay for roughly 10 profiles on monthly billing.
 | Tool | Price for about 10 profiles | What's included |
 |---|---|---|
 | SocialBee | [$49/month](https://socialbee.com/pricing/) on Accelerate | 1 user, with approvals and post recycling |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=socialbee-pricing) on Starter | Posts to eight networks, and includes 8 AI employees and monthly AI credits |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=socialbee-pricing) | Posts to eight networks, and includes 8 AI employees and monthly AI credits |
 | Capybaroar, from the team behind Morning Telos | [$29/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=socialbee-pricing) on Creator | 10 channels, 3 team members, and post recycling |
 | MeetEdgar | [$49.99/month](https://meetedgar.com/pricing) on Edgar | 25 accounts, 20 team members, and an evergreen library |
 | Buffer | [$60/month](https://buffer.com/pricing) on Essentials | $6 for each channel, with 1 user |
@@ -142,7 +142,7 @@ This table compares what you'd pay for roughly 10 profiles on monthly billing.
 
 SocialBee's price is competitive with similar tools. The better choice depends on which part of social media takes you the most time.
 
-If writing posts takes the most time, consider [Leo](/ai-employees/ai-social-media-manager/), the social media manager at Morning Telos, who writes new posts each week. The same $49 also includes AI employees for sales, email, and customer questions. SocialBee posts to Google Business Profile and Leo doesn't, so SocialBee may be the better choice for a local shop.
+If writing posts takes the most time, consider [Leo](/ai-employees/ai-social-media-manager/), the social media manager at Morning Telos, who writes new posts each week. The same $59 also includes AI employees for sales, email, and customer questions. SocialBee posts to Google Business Profile and Leo doesn't, so SocialBee may be the better choice for a local shop.
 
 If you want post recycling and room for a couple of teammates, Capybaroar offers a similar feature. It republishes your best posts on a schedule, and that's included from the cheapest plan up. It also has an AI agent that can suggest and draft posts.
 
@@ -158,6 +158,6 @@ MeetEdgar is the closest match for evergreen posting, which means sharing posts 
 
 SocialBee is good value for a small business. Choose Bootstrap if you work alone with a few accounts, and Accelerate if you need more profiles, approvals, or longer analytics. Before you upgrade to Pro, check whether one or two $10 add-ons would cover what you need.
 
-SocialBee schedules posts, but you still need to supply ideas for each week. If you don't have time for that, Morning Telos starts at the same $49/month as Accelerate. Leo writes and schedules your posts, and other AI employees handle lead follow-up, email, and support.
+SocialBee schedules posts, but you still need to supply ideas for each week. If you don't have time for that, Morning Telos starts at $59/month, $10 more than Accelerate. Leo writes and schedules your posts, and other AI employees handle lead follow-up, email, and support.
 
 To choose a SocialBee plan, count your active profiles and the people who need a login, then compare those numbers with the table above.

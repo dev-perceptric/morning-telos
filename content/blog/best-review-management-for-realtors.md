@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus's Email Marketing page in Morning Telos with a newsletter waiting for review (example data)"
     known_for: "Cyrus, an AI email marketer"
     best_for_short: "Solo agents and small teams"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for solo agents and small real estate teams that need more reviews and regular client follow-up. Cyrus writes the review request after closing and emails past clients, Leo turns client praise into a "just sold" post, and Midas follows up with new buyer and seller leads. It works with any brokerage and costs one flat price. It sends requests by email only and has no direct link to Zillow or Realtor.com reviews.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-realtors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-realtors)
+      - 10,000 credits: $149/month
     best_for: "Agents who want reviews, follow-up, and social posts drafted without hiring an assistant."
 
   - name: "RealSatisfied"

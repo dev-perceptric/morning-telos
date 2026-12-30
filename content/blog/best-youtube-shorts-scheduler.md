@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Routines page in Morning Telos, with a week of planned posts and Leo's Monday planning job switched on (example data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Owners who film clips but don't post them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media tool for small businesses that film short videos and need them published. You film and trim the clip. Its AI employee Leo writes the title and description, picks a slot, and schedules the Short next to your Instagram and TikTok posts. Theseus can turn video topics into article ideas. Morning Telos doesn't film or edit video, and it has fewer YouTube-only settings than a video tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-youtube-shorts-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-youtube-shorts-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that can film a short clip and want the writing, planning, and posting done for them."
 
   - name: "YouTube Studio"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for the owner's review (example data)"
     known_for: "AI captions and scheduling"
     best_for_short: "Owners who film but don't post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       [Morning Telos](https://morningtelos.com/) is a TikTok scheduler and AI team for small businesses that have clips ready but no time to post them. Leo, its AI social media manager, plans the week, writes a caption for each video, and picks the posting time. The same video can go to YouTube and Instagram. You film and edit the videos yourself. One flat monthly price also covers AI employees for email, sales, and support.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-tiktok-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-tiktok-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that have finished clips and want captions, timing, and posting handled for them."
 
   - name: "Later"

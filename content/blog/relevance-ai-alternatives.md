@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "Eight ready-made AI employees"
     best_for_short: "Owners who don't want to build agents"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Relevance AI alternative for small businesses that want ready-made AI employees instead of an agent builder. Its 8 AI employees answer new leads, reply to customers, write email campaigns, and plan social posts. Alexander, the AI chief of staff, assigns each job to the right teammate. The flat monthly price covers the whole team. You can't use it to build custom agents.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=relevance-ai-alternatives)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=relevance-ai-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want ready-made AI employees for sales, support, email, and social posts."
 
   - name: "Sintra AI"
@@ -594,7 +594,7 @@ The 16 tools above fall into five groups. Find the group that fits your team fir
 
 1. **Decide who will build.** If nobody on your team wants to design and test agents, skip the builders and look at ready-made teams first.
 2. **List the jobs that wait the longest.** Lead replies, quote follow-ups, support emails, posts, and reports all count. Pick a tool that covers your top two without extra setup. If those are finding B2B leads and keeping the CRM current, consider [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=relevance-ai-alternatives), from the team behind Morning Telos. It does both, and it has a 14-day free trial.
-3. **Work out how each tool charges.** Relevance AI counts Actions and Vendor Credits. Others charge per seat, per credit, per hour of work, per task, or per workflow run. Morning Telos charges a flat $49 or $149 a month. Estimate a busy month before you compare.
+3. **Work out how each tool charges.** Relevance AI counts Actions and Vendor Credits. Others charge per seat, per credit, per hour of work, per task, or per workflow run. Morning Telos charges a flat $59 a month. Estimate a busy month before you compare.
 4. **Check approvals and controls.** If a tool emails customers in your name, you should be able to review messages before they're sent. The better tools let you remove approvals for one job at a time.
 5. **Check support hours and trial terms.** Relevance AI support follows Sydney business hours. Ask each vendor when they answer, and use a trial or money-back window while you test.
 6. **Run a real test.** Give each finalist last week's leads and emails. Choose the one whose drafts need the fewest changes.

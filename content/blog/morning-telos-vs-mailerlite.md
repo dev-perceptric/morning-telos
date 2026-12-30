@@ -1,6 +1,6 @@
 ---
 title: "Morning Telos vs MailerLite: Which Email Tool Is Best? (2027)"
-description: "Morning Telos vs MailerLite in 2027: compare email writing, sign-up forms, automations, client follow-up, and the list size where both tools cost $49 a month."
+description: "Morning Telos vs MailerLite in 2027: compare email writing, sign-up forms, automations, client follow-up, and how each price changes as your list grows."
 category: comparisons
 date: 2026-12-24
 image: /img/blog/morning-telos-vs-mailerlite.webp
@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than MailerLite?"
     a: "MailerLite is better for building an audience from the beginning, because it includes forms, landing pages, and a small website along with email. Morning Telos is better once people are contacting you, because its AI team drafts replies, follow-ups, and emails to past clients. Many businesses start with MailerLite and add or move to Morning Telos as they grow."
   - q: "Which is cheaper, Morning Telos or MailerLite?"
-    a: "MailerLite is cheaper for most small lists. Comfort costs $12/month for 500 subscribers and $19 for 1,000, or slightly less if you pay yearly. It reaches $49 at 5,000 subscribers, which is what Morning Telos Starter costs at any list size. Below that size, you'd pay more for Morning Telos, and the price includes writing and reply drafts."
+    a: "MailerLite is cheaper for most small lists. Comfort costs $12/month for 500 subscribers and $19 for 1,000, or slightly less if you pay yearly. It reaches $49 at 5,000 subscribers and $89 at 10,000, while Morning Telos is $59 at any list size. Below 5,000, you'd pay more for Morning Telos, and the price includes writing and reply drafts."
   - q: "Can I switch from MailerLite to Morning Telos?"
     a: "You can switch by exporting your active subscribers as a spreadsheet file, leaving out anyone who opted out. Your forms, landing pages, website, and automations would stay behind, because Morning Telos doesn't have those features. If your website runs on MailerLite, it's easier to keep that account and use Cyrus to email the people you already know."
   - q: "Does Morning Telos or MailerLite have a free plan?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** MailerLite is the better choice if you're gaining new subscribers and like creating your own newsletters. Morning Telos is the better choice if you already have clients and don't have time to write to them. MailerLite starts at [$12/month](https://www.mailerlite.com/pricing) for 500 subscribers and has a free plan. Morning Telos starts at $49/month, and its AI team drafts the campaigns, the inquiry replies, and the follow-ups.
+> **Short answer:** MailerLite is the better choice if you're gaining new subscribers and like creating your own newsletters. Morning Telos is the better choice if you already have clients and don't have time to write to them. MailerLite starts at [$12/month](https://www.mailerlite.com/pricing) for 500 subscribers and has a free plan. Morning Telos starts at $59/month, and its AI team drafts the campaigns, the inquiry replies, and the follow-ups.
 
 Morning Telos and MailerLite both help small businesses send email, but they cover different tasks. [MailerLite](https://www.mailerlite.com/) is a low-cost newsletter tool for attracting new subscribers. Morning Telos is an AI team that writes to past clients and drafts replies to new inquiries.
 
@@ -43,7 +43,7 @@ You'll also find setup steps, a price table by list size, and a low-cost plan fo
 | | Morning Telos | MailerLite |
 |---|---|---|
 | Best for | Service businesses with existing clients | New audiences, creators, and simple newsletters |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-mailerlite), flat | [$12/month](https://www.mailerlite.com/pricing) for 500 subscribers |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-mailerlite), flat | [$12/month](https://www.mailerlite.com/pricing) for 500 subscribers |
 | Free option | 14-day trial | Free plan up to 250 subscribers, plus a 14-day trial of the paid tools |
 | Finding new subscribers | No forms or pages | Forms, landing pages, and websites |
 | Who writes | Cyrus drafts for you | You, with an AI writing assistant on paid plans |
@@ -125,19 +125,19 @@ For example, you can tell Cyrus, "Write to couples from last spring and ask if t
 
 MailerLite only counts active subscribers, so you don't pay for people who have unsubscribed. These are its monthly prices.
 
-| Active subscribers | MailerLite Comfort | MailerLite Power | Morning Telos Starter |
+| Active subscribers | MailerLite Comfort | MailerLite Power | Morning Telos |
 |---|---|---|---|
-| 500 | [$12](https://www.mailerlite.com/pricing) | $25 | $49 |
-| 1,000 | $19 | $39 | $49 |
-| 2,500 | $33 | $49 | $49 |
-| 5,000 | $49 | $69 | $49 |
-| 10,000 | $89 | $129 | $49 |
+| 500 | [$12](https://www.mailerlite.com/pricing) | $25 | $59 |
+| 1,000 | $19 | $39 | $59 |
+| 2,500 | $33 | $49 | $59 |
+| 5,000 | $49 | $69 | $59 |
+| 10,000 | $89 | $129 | $59 |
 
 ![MailerLite pricing page with its Free, Comfort, and Power plans](/img/blog/shots/mailerlite-pricing.webp)
 
-Comfort and Morning Telos cost the same at 5,000 subscribers. A one-person studio may never have a list that long, so MailerLite could remain the cheaper option. Paying yearly takes off another 10%, and nonprofits get 30% off.
+Comfort costs $49 at 5,000 subscribers, $10 less than Morning Telos. A one-person studio may never have a list that long, so MailerLite could remain the cheaper option. Paying yearly takes off another 10%, and nonprofits get 30% off.
 
-**What each price covers:** Comfort lets you send 10 emails a month to each subscriber and includes 3 logins. Power adds live chat and removes most of the limits. Morning Telos Starter includes 8 AI employees and 2,400 AI credits a month, and Pro has 10,000 credits for $149. The Morning Telos price doesn't rise with list size, but it sends from your own inbox, so reaching a list of 10,000 would take several weeks.
+**What each price covers:** Comfort lets you send 10 emails a month to each subscriber and includes 3 logins. Power adds live chat and removes most of the limits. Morning Telos includes 8 AI employees and 4,000 AI credits a month, or 10,000 credits for $149. The Morning Telos price doesn't rise with list size, but it sends from your own inbox, so reaching a list of 10,000 would take several weeks.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-mailerlite)**
 

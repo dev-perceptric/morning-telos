@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals screen with a content plan, social posts, and a newsletter waiting for a person to check them (example data)"
     known_for: "AI team for SEO planning and public posts"
     best_for_short: "Independent practices without marketing staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for independent medical practices that need help with SEO planning and public posts. Theseus, the AI SEO specialist, studies local searches and plans which service pages your practice needs. Leo, the social media manager, drafts public posts about topics such as flu shot hours or a new physician. It's built for the public side of your marketing, and your office reviews posts before they're published. Theseus doesn't write the pages, so you need a writer for those.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-medical-practices)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-medical-practices)
+      - 10,000 credits: $149/month
     best_for: "Independent practices where office staff handle marketing alongside their other work."
 
   - name: "Semrush"

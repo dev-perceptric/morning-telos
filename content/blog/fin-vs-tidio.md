@@ -124,7 +124,7 @@ Live chat handles quick questions. Longer ones still come by email, along with q
 
 ![Morning Telos Routines page with weekly jobs like follow-ups and a daily briefing (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-An AI team can help with that work. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts answers to customer emails and turns repeated questions into an FAQ, which your chatbot can also use. [Alexander](/ai-employees/ai-chief-of-staff/) collects what needs your attention into a morning briefing. Plans are $49 or $149 a month for the whole workspace, each with monthly AI credits.
+An AI team can help with that work. In Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts answers to customer emails and turns repeated questions into an FAQ, which your chatbot can also use. [Alexander](/ai-employees/ai-chief-of-staff/) collects what needs your attention into a morning briefing. The plan is $59 a month for the whole workspace, with 4,000 AI credits.
 
 Morning Telos has no live chat, no phone line, and no connection to Tidio, so you'd use it alongside a chat tool.
 

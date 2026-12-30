@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the SEO agent in Morning Telos, with keyword counts, AI mentions, and a content plan waiting for review (example data)"
     known_for: "Google rankings and AI answers"
     best_for_short: "SEO work after the audit"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need ongoing SEO work after an audit. Theseus, the SEO employee, tracks your rankings and plans which topics to cover next. Alexander, the chief of staff, coordinates the team, and one flat price covers all eight AI employees. It doesn't crawl your site or fix its code, so use one of the audit tools below for the technical scan.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-audit-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-audit-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who have audited their site and want help keeping their SEO going afterward."
 
   - name: "Arrowsterr"

@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Zapier Agents?"
     a: "It depends on who will do the setup. Morning Telos suits owners who want a ready-made AI team that covers leads, customer email, campaigns, social posts, SEO, and app automations. Zapier Agents suits teams that already use Zapier and want to build their own agents across 10,000+ apps. Those teams need someone with time to set the agents up."
   - q: "Which is cheaper, Morning Telos or Zapier Agents?"
-    a: "Zapier starts lower. Its Free plan costs $0 with 100 tasks a month, and Professional starts at $19.99/month billed yearly or $29.99/month billed monthly for 750 tasks. Prices rise with more tasks. Morning Telos has two monthly plans, Starter at $49/month and Pro at $149/month, and neither counts tasks."
+    a: "Zapier starts lower. Its Free plan costs $0 with 100 tasks a month, and Professional starts at $19.99/month billed yearly or $29.99/month billed monthly for 750 tasks. Prices rise with more tasks. Morning Telos is $59/month with 4,000 AI credits, and it doesn't count tasks."
   - q: "Can I switch from Zapier Agents to Morning Telos?"
     a: "Yes. Start a free trial and give Morning Telos your website address so it can learn about the business. Connect the inbox, calendar, CRM, and help desk your agents used. Then assign each job to the matching AI employee, such as lead replies to Midas. You can keep Zapier running for app-to-app syncs that Morning Telos doesn't cover."
   - q: "Does Morning Telos or Zapier Agents have a free plan?"
@@ -43,7 +43,7 @@ You'll also find the limits of each tool and a short list of reasons to choose o
 | | Morning Telos | Zapier Agents |
 |---|---|---|
 | Best for | Owners who want to assign work without building agents | Teams on Zapier that want to design their own agents |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-zapier-agents) billed monthly | Free, then [from $19.99/month billed yearly](https://zapier.com/pricing) or from $29.99/month billed monthly (Professional) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-zapier-agents) billed monthly | Free, then [from $19.99/month billed yearly](https://zapier.com/pricing) or from $29.99/month billed monthly (Professional) |
 | Free plan or trial | No free plan; free for 14 days without a card | Free plan; 14-day Professional trial for new accounts |
 | How you start | @-mention an AI employee and describe the job | Build an agent with Zapier Copilot |
 | Apps | Gmail, Outlook, calendars, 3 CRMs, 2 help desks, Slack, 8 social networks | 10,000+ apps through Zapier |
@@ -117,7 +117,7 @@ Zapier Agents runs on Zapier's plans, and Zapier is moving agents into AI by Zap
 
 Prices rise with the number of tasks you pick, and Zaps, AI steps, MCP, and the SDK all draw from one shared task pool. An AI by Zapier run pauses after 75 tasks by default, and you can raise that limit up to 500. Agents plans are also measured in activities: 400 a month on Free, with tests counted, and 1,500 on Pro. Zapier MCP usage is free through Jan. 5, 2027.
 
-Morning Telos has two plans after a 14-day free trial with no card. Starter is $49/month. Pro is $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions on Pro instead of 15. Both are billed monthly, both include the whole team, and nothing is metered by tasks or activities.
+Morning Telos has one plan after a 14-day free trial with no card. The plan is $59/month. You can pick more credits, such as 10,000 for $149/month, and then Theseus tracks 40 AI questions instead of 15. The price is billed monthly and includes the whole team, and nothing is metered by tasks or activities.
 
 **Best fit:** Zapier, if your usage is light enough for the Free plan or a small task tier. Morning Telos, if you want one flat, predictable price.
 

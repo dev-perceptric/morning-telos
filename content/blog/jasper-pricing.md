@@ -16,13 +16,13 @@ faqs:
   - q: "How can I pay less for Jasper?"
     a: "Pay yearly if you're sure you'll stay, since Pro drops from $69 to $59 per seat each month in exchange for a 12-month commitment. Nonprofits can ask for 20% off by emailing hey@jasper.ai with proof of status. On Business, prepaid credit packs usually cost less than pay-as-you-go credits."
   - q: "What is a good option for small businesses that need more than AI writing?"
-    a: "Morning Telos is a strong option. Its AI employees handle office work such as lead replies, email campaigns, and social posts. Starter costs $49/month after a 14-day free trial with no card, and Cyrus sends your email campaigns from your own inbox. If you only want a low-cost shared AI chat, consider Copy.ai."
+    a: "Morning Telos is a strong option. Its AI employees handle office work such as lead replies, email campaigns, and social posts. The plan is $59/month after a 14-day free trial with no card, and Cyrus sends your email campaigns from your own inbox. If you only want a low-cost shared AI chat, consider Copy.ai."
 offer:
   kicker: "Morning Telos"
   title: "AI marketing help for a flat monthly price"
   text: "Cyrus writes and sends your email campaigns, and Leo plans and schedules your posts, in your voice."
   points:
-    - "Starter $49/month, Pro $149/month"
+    - "$59/month with 4,000 AI credits"
     - "Emails sent from your own inbox"
     - "All eight AI employees included"
     - "14-day free trial, no card"
@@ -160,7 +160,7 @@ Jasper charges by the seat, with credits on Business. This table compares it wit
 | Tool | Starting price | Free plan or trial | How it charges |
 |---|---|---|---|
 | Jasper | $59/month per seat billed yearly, $69/month monthly | 7-day free trial, card required | Per seat; credits on Business |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Flat monthly price |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup) with 4,000 AI credits | 14-day free trial, no card | Flat monthly price |
 | Copy.ai | [$29/month for 5 seats billed monthly](https://www.copy.ai/prices) | [See pricing](https://www.copy.ai/prices) | Flat price for 5 seats |
 | ChatGPT | [$20/month](https://chatgpt.com/pricing/) for Plus | Free plan | Per person |
 | Claude | [$17/month](https://claude.com/pricing) for Pro with an annual subscription, $20/month monthly | Free plan | Per person |
@@ -168,7 +168,7 @@ Jasper charges by the seat, with credits on Business. This table compares it wit
 
 How to choose based on these prices:
 
-- **For a business without a marketer:** Morning Telos Starter costs $49/month, billed monthly, after a 14-day trial with no card. [Cyrus](/ai-employees/ai-email-marketing/) writes your campaigns and sends them from your own Gmail or Outlook, a few at a time. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about your business and assigns work to the right AI employee. It has no phone answering or texting, and it suits small email lists better than very large ones.
+- **For a business without a marketer:** Morning Telos costs $59/month, billed monthly, after a 14-day trial with no card. [Cyrus](/ai-employees/ai-email-marketing/) writes your campaigns and sends them from your own Gmail or Outlook, a few at a time. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about your business and assigns work to the right AI employee. It has no phone answering or texting, and it suits small email lists better than very large ones.
 - **For a small team on a budget:** Copy.ai covers five seats for less than one Jasper Pro seat. The [Jasper vs Copy.ai](/blog/jasper-vs-copy-ai/) comparison explains what you give up for the lower price.
 - **For general drafts and research:** ChatGPT Plus and Claude Pro cost about a third of Jasper Pro, and both have free plans. You'll need to set up your own brand rules in prompts.
 - **For one strict brand voice across many writers:** Jasper's higher price includes Brand Voice, with the Style Guide and admin controls on Business.

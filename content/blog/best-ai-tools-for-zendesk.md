@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Approvals page in Morning Telos, with a drafted message and buttons to approve, edit or skip (example data)"
     known_for: "AI replies to Zendesk tickets"
     best_for_short: "Small teams without support staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need Zendesk tickets answered on time without hiring support staff. Irene, the AI customer support rep, reads your tickets, writes replies based on what your business has taught her, and passes refunds and upset customers to you. Other AI employees cover sales, email, and scheduling for one flat monthly price. It has no live chat widget and doesn't answer calls or send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-zendesk)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-zendesk)
+      - 10,000 credits: $149/month
     best_for: "Small businesses on Zendesk that want a drafted reply for each ticket."
 
   - name: "Zendesk AI"
@@ -586,7 +586,7 @@ AI tools for Zendesk use different pricing models, which makes them hard to comp
 - **Per resolved question:** If Fin resolved half of them, that's 250 outcomes at $0.99, or about $248. You pay more as it resolves more, but you also save more time.
 - **Per ticket:** eesel AI charges $299 for up to 500 tickets or chats. My AskAI's Pro plan is $199 and covers 1,000, so your volume can double before you need a larger plan.
 - **Per person:** Swifteq's Agent Co-writer costs $27 for three agents. Stylo's Basic plan costs $45, plus about $0.35 for each AI response. Your team still sends each reply, so these tools save writing time more than headcount.
-- **One flat price:** Morning Telos starts at $49 a month, and Irene is one of eight AI employees who can help with other parts of the business.
+- **One flat price:** Morning Telos starts at $59 a month, and Irene is one of eight AI employees who can help with other parts of the business.
 
 Before you decide, work out what a ticket costs you today. If a reply takes six minutes, 500 tickets take about 50 hours a month. Compare the value of those hours with the prices above.
 

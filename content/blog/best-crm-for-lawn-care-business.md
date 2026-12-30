@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos team page with AI employees and what each one is working on (example data)"
     known_for: "AI-written quote replies and follow-ups"
     best_for_short: "Owners who work in the field all day"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for lawn care owners who need quote requests and customer emails answered while they work in the field. Midas replies to quote requests and follows up, Cyrus writes to last year's customers in late winter, and Leo plans posts from your before-and-after photos. It learns your services from your website. It doesn't plan mowing routes, log chemicals, or send invoices, so many companies will need a field app as well.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-lawn-care-business)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-lawn-care-business)
+      - 10,000 credits: $149/month
     best_for: "Lawn care owners who don't have time to answer emails during the day."
 
   - name: "Jobber"

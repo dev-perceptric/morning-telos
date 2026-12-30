@@ -22,7 +22,7 @@ offer:
   title: "One Monthly Price for Your Whole Workspace"
   text: "Cyrus writes the email and sends it in small batches from your own Gmail or Outlook. Monthly AI credits are included."
   points:
-    - "Starter is $49/month, Pro is $149/month"
+    - "$59/month with 4,000 AI credits"
     - "Email writing included"
     - "All 8 AI employees included"
     - "14-day free trial, no card"
@@ -124,7 +124,7 @@ Most email tools charge by contact, and a few charge by emails sent or a flat ra
 | Tool | Starting price | Free option | How the bill grows |
 |---|---|---|---|
 | Constant Contact | [See its pricing page](https://www.constantcontact.com/pricing) | Free trial | By plan and contact tier |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=constant-contact-pricing) | 14-day trial, no card | Flat plan with monthly AI credits, and top-ups from $10 |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=constant-contact-pricing) | 14-day trial, no card | Flat plan with monthly AI credits, and top-ups from $20 |
 | Claritia, from the team behind Morning Telos | [$49/month](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=constant-contact-pricing) | 30-day trial, no card | By emails sent, with free teammates |
 | Mailchimp | [$13/month](https://mailchimp.com/pricing/marketing/) | Under 250 contacts | By contacts |
 | MailerLite | [$12/month](https://www.mailerlite.com/pricing), or $10.80 billed yearly | 250 subscribers | By subscribers |

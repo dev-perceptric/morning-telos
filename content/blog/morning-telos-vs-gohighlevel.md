@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than GoHighLevel?"
     a: "Morning Telos is often better for a single business that mostly deals with customers by email, because the AI team writes the replies and posts. GoHighLevel is better for marketing agencies, and for any business that needs texting, phone calls, landing pages, or payments in the same account. The two products overlap in only a few areas."
   - q: "Which is cheaper, Morning Telos or GoHighLevel?"
-    a: "Morning Telos has the lower starting price at $49/month, with Pro at $149/month. GoHighLevel starts at $97/month, then $297 and $497, and usage such as texts, calls, email, and AI is charged on top. An agency with many clients may still find GoHighLevel cheaper per client, since contacts and users aren't capped."
+    a: "Morning Telos has the lower starting price at $59/month for the whole workspace. GoHighLevel starts at $97/month, then $297 and $497, and usage such as texts, calls, email, and AI is charged on top. An agency with many clients may still find GoHighLevel cheaper per client, since contacts and users aren't capped."
   - q: "Can I switch from GoHighLevel to Morning Telos?"
     a: "You can switch the email, follow-up, and social media work from GoHighLevel to Morning Telos. Export your contacts, import them into a CRM that Morning Telos connects to, or let Midas track new leads for you. Keep GoHighLevel, or replace it with something similar, if you rely on its phone number, text messages, funnels, or payment pages."
   - q: "Does Morning Telos or GoHighLevel have a free plan?"
@@ -43,7 +43,7 @@ It also lists what Morning Telos doesn't do, questions to ask if an agency runs 
 | | Morning Telos | GoHighLevel |
 |---|---|---|
 | Best for | One small business and its owner | Agencies, and businesses that sell by text and phone |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gohighlevel) | [$97/month](https://www.gohighlevel.com/pricing) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gohighlevel) | [$97/month](https://www.gohighlevel.com/pricing) |
 | Free trial | 14 days, no card | 14 days on any plan |
 | How billing works | One price with AI credits included, plus optional top-ups | Plan price, with phone, texts, email, and AI on top |
 | Texting and calls | No | Yes, in one inbox with email |
@@ -108,12 +108,12 @@ With GoHighLevel, you manage a system. With Morning Telos, you review completed 
 | GoHighLevel Starter | [$97](https://www.gohighlevel.com/pricing) | One business or a few clients, with 3 sub-accounts |
 | GoHighLevel Unlimited | $297 | Agencies with many clients |
 | GoHighLevel Founder | $497 | Agencies that resell the software |
-| Morning Telos Starter | $49 | One business that wants the whole AI team, with 2,400 AI credits |
-| Morning Telos Pro | $149 | Busier teams that need 10,000 AI credits |
+| Morning Telos, 4,000 credits | $59 | One business that wants the whole AI team, with 4,000 AI credits |
+| Morning Telos, 10,000 credits | $149 | Busier teams that need 10,000 AI credits |
 
 GoHighLevel's plans include unlimited contacts and users. Phone numbers, texts, calls, emails, and AI replies are charged separately, so a busy month costs more than a slow one. Estimate a normal month before you sign up. The [GoHighLevel pricing guide](/blog/gohighlevel-pricing/) has the rates and a worksheet for that.
 
-Morning Telos charges one flat price for the whole workspace, with AI credits included each month. An optional top-up starts at $10 if you need more. Emails go out from your own Gmail or Outlook, so there's no fee per message. Campaigns are sent a few at a time, which suits a customer list better than a very large mailing.
+Morning Telos charges one flat price for the whole workspace, with AI credits included each month. An optional top-up starts at $20 if you need more. Emails go out from your own Gmail or Outlook, so there's no fee per message. Campaigns are sent a few at a time, which suits a customer list better than a very large mailing.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gohighlevel)**
 

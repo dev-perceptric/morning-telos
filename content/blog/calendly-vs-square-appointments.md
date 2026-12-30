@@ -147,7 +147,7 @@ Morning Telos handles the email requests. [Cleo, the AI scheduling assistant](/a
 
 For phone calls, [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=calendly-vs-square-appointments), from the team behind Morning Telos, is an AI phone agent that answers when you're with a client, books the caller, and texts them the details. It speaks English and Spanish, and you can try it for 14 days.
 
-Morning Telos works in email and calendars, so it has no checkout, card reader, or phone line of its own. It starts at $49 a month after the free trial. If you only get a couple of these emails each week, you may not need it yet.
+Morning Telos works in email and calendars, so it has no checkout, card reader, or phone line of its own. It starts at $59 a month after the free trial. If you only get a couple of these emails each week, you may not need it yet.
 
 ## Calendly vs Square Appointments: Which Should You Choose?
 

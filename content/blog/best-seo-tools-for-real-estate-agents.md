@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with Leo for social media, Theseus for SEO, Cyrus for email, and Archon for connecting apps (example data)"
     known_for: "SEO planning, posts, and lead follow-up"
     best_for_short: "Agents who work alone or in small teams"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing tool for real estate agents who need help with SEO planning, social posts, and lead follow-up. Theseus, its AI SEO specialist, chooses which neighborhoods to write about next. Leo drafts posts for new listings, Midas follows up with open house visitors by email, and Cleo sets showing times on your calendar. Theseus plans the topics but doesn't write the guides, so you or a writer create them.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-real-estate-agents)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-real-estate-agents)
+      - 10,000 credits: $149/month
     best_for: "Agents and small teams who need SEO planning and lead follow-up in the same place."
 
   - name: "Semrush"

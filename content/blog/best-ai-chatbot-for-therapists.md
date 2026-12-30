@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos with drafted posts waiting for review (example data)"
     known_for: "AI marketing team for private practices"
     best_for_short: "Practices that want more clients"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and support team for private practices that want to reach new clients. Theseus, the AI SEO specialist, finds what people nearby search for, such as couples counseling or help with panic attacks. Leo, the AI social media manager, turns those topics into posts, and Irene drafts answers to general questions. It covers only the public side of a practice, so client messages, notes, and records should stay in your EHR.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-therapists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-therapists)
+      - 10,000 credits: $149/month
     best_for: "Private practices with open slots that need help with search topics and social posts."
 
   - name: "MagpieReply"

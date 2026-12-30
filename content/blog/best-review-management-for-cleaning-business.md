@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI employees for review requests and replies"
     best_for_short: "Cleaners without office staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for cleaning businesses that need more reviews but don't have office staff to ask for them. Cyrus, the AI email marketer, sends review requests to recent clients from your own Gmail or Outlook. You also get a drafted reply for each review you share. Irene, the AI customer support rep, answers client emails. One flat price covers the whole team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-cleaning-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-cleaning-business)
+      - 10,000 credits: $149/month
     best_for: "Cleaning businesses that want review requests, reply drafts, and client emails handled by AI employees."
 
   - name: "Birdeye"

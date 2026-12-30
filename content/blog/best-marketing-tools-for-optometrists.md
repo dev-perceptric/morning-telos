@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its eight AI employees and their jobs (example data)"
     known_for: "AI-planned local topics and social posts"
     best_for_short: "Practices with an optical to promote"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and support team for optometry practices that need regular public content and quick answers to general questions. Leo plans posts about new frames and eye health. Irene drafts answers about hours, location, and vision plans. Theseus finds the topics local patients search for. It can announce a trunk show, explain what a dilated exam is, and tell people which vision plans you take. One flat monthly price covers the whole office, but it doesn't handle recall or exam reminders.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-optometrists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-optometrists)
+      - 10,000 credits: $149/month
     best_for: "Optometrists who want posts, topic ideas, and general questions handled, with a review step before anything goes live."
 
   - name: "Google Business Profile"
@@ -472,7 +472,7 @@ offer:
   text: "Leo plans posts for new collections and eye health, Irene drafts answers to common questions, and Theseus finds what local patients search for. You review each piece before it goes out."
   points:
     - "Posts for frames and eye health"
-    - "Replies about hours and vision plans"
+    - "Replies about hours and visiincluded"
     - "Local search topics"
     - "14-day free trial, no card"
   cta: "Start your free trial"

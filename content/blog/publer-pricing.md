@@ -24,7 +24,7 @@ offer:
   points:
     - "A week of posts drafted for you"
     - "Works in the apps you already use"
-    - "$49/month for the whole workspace"
+    - "$59/month for the whole workspace"
     - "14 days free, no card needed"
   cta: "Start your free trial"
 ---
@@ -135,7 +135,7 @@ Publer has the lowest starting price in this comparison. Check how each tool cou
 | Tool | Starting price | Free plan or trial | Best for |
 |---|---|---|---|
 | Publer | [$5/month](https://publer.com/plans) for 1 account | Free for 3 accounts | Low-cost scheduling with many features |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=publer-pricing) for the workspace | 14-day free trial, no card | Owners who want the posts written too |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=publer-pricing) for the workspace | 14-day free trial, no card | Owners who want the posts written too |
 | Capybaroar | [$15/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=publer-pricing) | 14-day free trial, no card | Comments and posts in one place |
 | Buffer | [$6/month](https://buffer.com/pricing) per channel | Free for 3 channels | A simple post queue |
 | Metricool | [$25/month](https://metricool.com/pricing/), or $20/month paid yearly | Free for 1 brand | Owners who want detailed reports |
@@ -147,7 +147,7 @@ If you get more comments than you can answer, consider [Capybaroar](https://capy
 
 ![Capybaroar homepage](/img/blog/shots/capybaroar.webp)
 
-[Morning Telos](/) costs more because it covers more work. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, plans the week and writes each post. The same $49 includes seven other AI employees for work such as email, support, and sales follow-up. Like Capybaroar, it doesn't publish to Google Business Profile, so you'd add those posts yourself.
+[Morning Telos](/) costs more because it covers more work. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, plans the week and writes each post. The same $59 includes seven other AI employees for work such as email, support, and sales follow-up. Like Capybaroar, it doesn't publish to Google Business Profile, so you'd add those posts yourself.
 
 ![Leo's page in Morning Telos with next week's posts ready to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 

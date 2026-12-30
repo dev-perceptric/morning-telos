@@ -143,7 +143,7 @@ faqs:
   - q: "Can I ask a customer to remove a negative solar review?"
     a: "You can fix the problem and mention that they're free to update their review if they wish. Offering money or a discount for a change goes against Google's rules, and an unfounded legal threat over a review can break a federal rule. If a post is spam or about another company, report it to Google."
   - q: "Can AI write replies to my solar reviews?"
-    a: "Yes, AI can write a solid first draft. With Morning Telos, you paste the review into the chat, Irene writes a reply for you to check, and you post it on Google or wherever it appeared. Bill, roof, and contract complaints come to you. Plans are $49 or $149 a month after a 14-day free trial."
+    a: "Yes, AI can write a solid first draft. With Morning Telos, you paste the review into the chat, Irene writes a reply for you to check, and you post it on Google or wherever it appeared. Bill, roof, and contract complaints come to you. Plans are $59 a month after a 14-day free trial."
 sources:
   - title: "IRS: Residential Clean Energy Credit"
     url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit"

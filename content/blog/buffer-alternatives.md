@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI-written and scheduled posts"
     best_for_short: "Owners who want posts written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Buffer alternative for small businesses that need posts written as well as scheduled. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, plans the week, writes each post in your voice, and schedules it to eight networks. The same plan includes AI employees for leads, support, email, and SEO, such as [Cyrus](/ai-employees/ai-email-marketing/) for email campaigns. It doesn't post to Google Business Profile, which Buffer does.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=buffer-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=buffer-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI to plan, write, and schedule posts, plus help with leads and email."
 
   - name: "Hootsuite"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a daily briefing sent to Slack and email (example data)"
     known_for: "AI lead replies with Slack updates"
     best_for_short: "Small teams that work in Slack"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that use Slack internally and answer customers by email. Midas drafts replies to leads and follows up on quotes. In Slack, your AI employees can read the channels you connect and post updates, and Alexander's morning briefing can arrive there too. It also reads and updates HubSpot, Pipedrive, or Salesforce. Lead lists stay in the Morning Telos app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-slack) per workspace
-      - Pro: $149/month per workspace, with more AI credits
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-slack) per workspace
+      - 10,000 credits: $149/month
     best_for: "Small teams that plan in Slack and need help writing customer emails."
 
   - name: "Slack CRM"

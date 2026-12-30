@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Routines page in Morning Telos with a newsletter and win-back emails on a weekly schedule (example data)"
     known_for: "AI employees for marketing and intake replies"
     best_for_short: "Small firms with no marketing staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI email marketing tool for solo and small law firms that need newsletters and consultation replies written without hiring a marketer. Cyrus, the email marketing employee, drafts client newsletters. Midas, the sales rep, prepares replies to consultation requests, and Cleo, the scheduling employee, books the meetings. An attorney can review each draft before it's sent, which helps firms meet their advertising and confidentiality duties.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-law-firms)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-law-firms)
+      - 10,000 credits: $149/month
     best_for: "Solo and small firms that want marketing emails drafted for an attorney to approve."
   - name: "Lawmatics"
     url: "https://www.lawmatics.com/"

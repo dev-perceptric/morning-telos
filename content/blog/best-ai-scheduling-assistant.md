@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page where the owner asks Cleo to make a booking link (example data)"
     known_for: "Scheduling plus sales and support help"
     best_for_short: "Small businesses that book clients"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI scheduling assistant for small businesses that book meetings with clients. You can type "find Dana 30 minutes this week," and Cleo checks your calendar and writes the message. Midas, the sales rep, can also find a lead who stopped replying and ask for a time to meet. Once you trust Cleo's messages, you can let her send them on her own.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-scheduling-assistant)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-scheduling-assistant)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want help with client meetings, from the first reply to the reminder."
 
   - name: "Reclaim.ai"

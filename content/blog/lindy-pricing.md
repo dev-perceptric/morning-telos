@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Lindy?"
     a: "Use the free week to measure how many credits a normal day takes, then choose the smallest pack that covers it. Set a credit cap for each person, pause routines you no longer need, and remove seats nobody uses. Remember that anyone who @mentions Lindy in Slack takes a seat. Larger teams can also ask about annual terms."
   - q: "What is a good option for small businesses that need more than an inbox assistant?"
-    a: "Morning Telos is a good option for most small businesses that need more than an inbox assistant. It provides 8 AI employees for $49/month on Starter or $149/month on Pro, with no per-user fee. If you only want email drafts and meeting notes, consider Fyxer AI."
+    a: "Morning Telos is a good option for most small businesses that need more than an inbox assistant. It provides 8 AI employees for $59/month with 4,000 AI credits, with no per-user fee. If you only want email drafts and meeting notes, consider Fyxer AI."
 offer:
   kicker: "Morning Telos"
   title: "One Flat Price for 8 AI Employees"
@@ -145,7 +145,7 @@ Lindy charges per active user plus credits. The table below compares it with oth
 
 | Tool | Starting price | Free plan or trial | How it charges |
 |---|---|---|---|
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=lindy-pricing) (Starter) or $149/month (Pro) | 14-day free trial, no card | One flat monthly price for the workspace |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=lindy-pricing) with 4,000 AI credits | 14-day free trial, no card | One flat monthly price for the workspace |
 | Lindy | $49.99/month per active user | Free plan with $50 in credits for 7 days | Per active user, plus credits |
 | Fyxer AI | [$37/month per person billed annually](https://www.fyxer.com/pricing) or $49/month billed monthly | Free plan, plus a 14-day Team trial | Per person, with monthly credits |
 | Motion | [$19/month per seat billed annually](https://www.usemotion.com/pricing) or $29/month billed monthly | Free trial | Per seat, with AI credits |

@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Taskade?"
     a: "Morning Telos is better for owners who want ready-made help, and Taskade is better for people who want to build. Taskade lets you design your own AI agents and apps, and it covers project work too. Morning Telos gives you 8 AI employees for leads, support, email, social posts, SEO, and app automations."
   - q: "Which is cheaper, Morning Telos or Taskade?"
-    a: "Taskade is cheaper. It has a free plan, Starter is $6/month billed yearly with 3 users, and Pro is $10/month billed yearly with 10 users. Morning Telos Starter is $49/month and Pro is $149/month. The higher price covers ready-made roles. With Taskade, you or someone on your team builds and tests each agent."
+    a: "Taskade is cheaper. It has a free plan, Starter is $6/month billed yearly with 3 users, and Pro is $10/month billed yearly with 10 users. Morning Telos is $59/month with 4,000 AI credits. The higher price covers ready-made roles. With Taskade, you or someone on your team builds and tests each agent."
   - q: "Can I switch from Taskade to Morning Telos?"
     a: "Yes. Start the Morning Telos 14-day free trial and let it read your website. Then connect the Gmail or Outlook, calendar, and CRM your Taskade automations use. Run both on real work for a week. Many people keep Taskade for projects and docs, and use Morning Telos for customer-facing work."
   - q: "Does Morning Telos or Taskade have a free plan?"
-    a: "Taskade has a free forever plan for 2 users with 3 AI apps, 1 AI agent, and 10 automation runs a month. It has no monthly AI credits, though. Morning Telos has no free plan. It gives you a 14-day free trial with no card, and then you pick Starter at $49/month or Pro at $149/month."
+    a: "Taskade has a free forever plan for 2 users with 3 AI apps, 1 AI agent, and 10 automation runs a month. It has no monthly AI credits, though. Morning Telos has no free plan. It gives you a 14-day free trial with no card, and then it's $59/month."
   - q: "Which is best for small businesses that need more than an AI workspace?"
     a: "Morning Telos is the better choice for most small businesses that need more than an AI workspace. Its AI employees do the work itself, from lead replies to app automations. If you mainly want to build your own apps and agents on a tight budget, Taskade is the better fit."
 offer:
@@ -43,7 +43,7 @@ It also lists what neither tool does, so you can check for gaps before you start
 | | Morning Telos | Taskade |
 |---|---|---|
 | Best for | Small business owners who want work done for them | Builders, creators, and teams who want to make their own AI tools |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-taskade) | [$6/month billed yearly](https://www.taskade.com/pricing), 3 users included |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-taskade) | [$6/month billed yearly](https://www.taskade.com/pricing), 3 users included |
 | Free plan or trial | 14-day free trial, no card | Free forever plan for 2 users |
 | How the AI is set up | 8 AI employees with set jobs | You build agents and teams of agents yourself |
 | Projects and tasks | Cleo updates tasks in Asana, Trello, or Linear | Built in, with list, board, table, calendar, and Gantt views |
@@ -118,8 +118,8 @@ Pro also lets you bring your own key for OpenAI, Anthropic, or Google models. Bu
 Morning Telos plans:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000
 
 A team of 10 can use Taskade Pro for $120 a year. With Taskade, you pay less and build the agents yourself. With Morning Telos, you pay more and the roles are ready to use, so consider how much your time is worth.
 

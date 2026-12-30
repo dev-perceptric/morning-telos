@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Gemini?"
     a: "It depends on the task. Gemini is better for writing and analysis inside Gmail, Docs, Sheets, and Slides, and for making images and video. Morning Telos is better if you want AI employees to reply to leads and customers, set up meetings, and keep posts and campaigns on schedule."
   - q: "Which is cheaper, Morning Telos or Gemini?"
-    a: "Gemini has the lower starting price. A single user can start with Google AI Plus at $4.99/month or choose Google AI Pro at $19.99/month. For a business, the Workspace plan begins at $14/month per seat. Morning Telos costs $49/month for Starter or $149/month for Pro. Gemini charges per seat for teams, while one Morning Telos price covers the whole workspace."
+    a: "Gemini has the lower starting price. A single user can start with Google AI Plus at $4.99/month or choose Google AI Pro at $19.99/month. For a business, the Workspace plan begins at $14/month per seat. Morning Telos costs $59/month with 4,000 AI credits. Gemini charges per seat for teams, while one Morning Telos price covers the whole workspace."
   - q: "Does Morning Telos work with Gmail and Google Calendar?"
     a: "Yes. You connect Gmail and Google Calendar in one click. Midas answers leads from Gmail, Irene replies to customers, Cyrus sends campaigns in small batches, and Cleo books meetings on your Google Calendar without double bookings. You can review messages and bookings first, or turn on Autopilot for each AI employee."
   - q: "Does Morning Telos or Gemini have a free plan?"
-    a: "Gemini has a free plan, and Morning Telos doesn't. Anyone with a Google Account can use Gemini for $0/month, with 15 GB of storage. The Workspace plan also offers a trial. You can test the full Morning Telos team for 14 days without a card. To continue, choose Starter ($49/month) or Pro ($149/month)."
+    a: "Gemini has a free plan, and Morning Telos doesn't. Anyone with a Google Account can use Gemini for $0/month, with 15 GB of storage. The Workspace plan also offers a trial. You can test the full Morning Telos team for 14 days without a card. To continue, it's $59/month."
   - q: "Which is best for small businesses that need more than a writing helper?"
     a: "Morning Telos is the better choice for most small businesses that need more than writing help. Its AI employees cover leads, support, scheduling, email campaigns, social media, SEO, and app automations. If you only want to draft faster in Gmail and Docs, Gemini covers that well."
 offer:
@@ -43,7 +43,7 @@ You'll also find the limits of each tool and a way to use them together.
 | | Morning Telos | Google Gemini |
 |---|---|---|
 | Best for | Owners who want help with leads, customers, bookings, and marketing | People and teams who work mainly in Gmail, Docs, Sheets, and Slides |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gemini), covering the workspace | [$4.99/month](https://gemini.google/subscriptions/) for Google AI Plus; business from $14/month per seat |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gemini), covering the workspace | [$4.99/month](https://gemini.google/subscriptions/) for Google AI Plus; business from $14/month per seat |
 | Free plan or trial | 14 days free, no card | $0 plan for any Google Account, 15 GB included |
 | Inside Gmail | Answers leads and customers | Helps you draft and analyze on paid plans |
 | Booking | Cleo finds a time, books it, and sends reminders | Booking pages on the Workspace plan |
@@ -108,7 +108,7 @@ Morning Telos is not an office suite. It doesn't host email, store files, take m
 
 Your customers may also use Gemini to find a business. When someone asks an AI assistant for a good local plumber or bookkeeper, the businesses it names are more likely to get the call.
 
-[Theseus](/ai-employees/ai-seo-specialist/), the Morning Telos SEO specialist, tracks whether your business appears. He checks the questions people ask Gemini, ChatGPT, and Google AI Overviews every day, and Claude and Perplexity every week. He also does keyword research, builds a content plan, and tracks your Google rankings. Starter tracks 15 AI questions, and Pro tracks 40.
+[Theseus](/ai-employees/ai-seo-specialist/), the Morning Telos SEO specialist, tracks whether your business appears. He checks the questions people ask Gemini, ChatGPT, and Google AI Overviews every day, and Claude and Perplexity every week. He also does keyword research, builds a content plan, and tracks your Google rankings. The $59 size tracks 15 AI questions, and bigger ones track up to 80.
 
 **Bottom line:** Choose Morning Telos if you want to know whether Gemini recommends your business.
 
@@ -132,8 +132,8 @@ Usage limits in the app reset every 5 hours, with a weekly maximum. You can buy 
 Morning Telos's plans:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance and 40 tracked AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000
 
 Morning Telos bills monthly. Both plans include all 8 AI employees, for any number of people in the workspace.
 

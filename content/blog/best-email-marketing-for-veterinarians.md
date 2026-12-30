@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for review (example data)"
     known_for: "AI-written newsletters and replies"
     best_for_short: "Clinics with no time to write"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an email marketing tool for vet clinics that don't have time to write a newsletter. [Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer, picks the month's topic, writes the newsletter, and sends you a test. [Irene](/ai-employees/ai-customer-support/) drafts answers when pet owners reply, and [Leo](/ai-employees/ai-social-media-manager/) turns the same topic into social posts. It doesn't read patient records, so keep vaccine reminders in your practice software.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-veterinarians)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-veterinarians)
+      - 10,000 credits: $149/month
     best_for: "Independent clinics that want a regular newsletter and quick replies without hiring a marketer."
   - name: "PetDesk"
     url: "https://petdesk.com/"

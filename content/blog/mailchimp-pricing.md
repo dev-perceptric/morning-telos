@@ -153,7 +153,7 @@ Starting prices look similar, so this table compares two list sizes. All prices 
 | Tool | 500 contacts | 5,000 contacts | Free plan or trial |
 |---|---|---|---|
 | Mailchimp Standard | [$20](https://mailchimp.com/pricing/marketing/) | $100 | Free for 250 contacts |
-| Morning Telos | [$49](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mailchimp-pricing) | $49, best for existing customers | 14-day trial, no card |
+| Morning Telos | [$59](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mailchimp-pricing) | $59, best for existing customers | 14-day trial, no card |
 | Claritia Growth | [$49](https://tryclaritia.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=mailchimp-pricing) | $49, up to 10,000 emails a month | 30-day trial, no card |
 | MailerLite Comfort | [$12](https://www.mailerlite.com/pricing) | $49 | Free for 250 subscribers |
 | Brevo Starter | [$9](https://www.brevo.com/pricing/) | $32, up to 20,000 emails a month | Free for 300 emails a day |
@@ -170,7 +170,7 @@ Mailchimp costs more than the simple newsletter tools once your list grows, but 
 
 Your cost per campaign depends on how often you send. If you pay $60 a month and send one campaign a quarter, each campaign costs you $180. In many small businesses, the limit is the time to write the email, not the tool.
 
-[Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer in [Morning Telos](/), does that work. You tell him about a fall special or new hours, and he writes the email in your brand voice and sends you a test. Campaigns go out in small batches from your own Gmail or Outlook, so people can reply directly to you. It works best with past customers and people who know your business. The $49 a month also covers seven other AI employees.
+[Cyrus](/ai-employees/ai-email-marketing/), the AI email marketer in [Morning Telos](/), does that work. You tell him about a fall special or new hours, and he writes the email in your brand voice and sends you a test. Campaigns go out in small batches from your own Gmail or Outlook, so people can reply directly to you. It works best with past customers and people who know your business. The $59 a month also covers seven other AI employees.
 
 ![Cyrus's page in Morning Telos with a December newsletter ready to review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 

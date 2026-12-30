@@ -162,7 +162,7 @@ This matters most for work with several parts, such as a spring offer. Either as
 
 ![A report in Morning Telos showing new leads and why the number moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 
-Starter is $49/month for the whole workspace, with monthly AI credits included. Morning Telos doesn't edit spreadsheets or build slides, so many owners will want to keep Gemini or Copilot for that and use Morning Telos for follow-up.
+The plan is $59/month for the whole workspace, with monthly AI credits included. Morning Telos doesn't edit spreadsheets or build slides, so many owners will want to keep Gemini or Copilot for that and use Morning Telos for follow-up.
 
 ## Should You Choose Gemini or Microsoft Copilot?
 

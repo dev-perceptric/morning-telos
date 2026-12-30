@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up waiting for a yes (example data)"
     known_for: "AI team for quotes and scheduling"
     best_for_short: "New door quotes and email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for garage door companies that need help with quotes, email, and scheduling. Midas, the AI sales rep, follows up on new door quotes. Cleo books measure visits and tune-ups, and Irene replies to property managers and builders. It handles written messages by email, so you'll need a separate phone tool for emergency calls. One flat monthly price covers the whole team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-garage-door-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-garage-door-companies)
+      - 10,000 credits: $149/month
     best_for: "Garage door companies that sell new doors and service accounts, and don't have time to follow up on quotes between repairs."
 
   - name: "RiseLocale"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's desk in Morning Telos, where next week's social posts wait for approval (example data)"
     known_for: "Regular posts during peak season"
     best_for_short: "Crews with full mowing schedules"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a social media and customer follow-up tool for lawn care businesses that need to keep marketing during peak season. Leo, the social media employee, writes the week's posts, such as mowing height tips and before-and-after captions. Midas, the sales rep, replies to emailed price requests and follows up if someone doesn't answer. Cyrus, the email marketing employee, offers aeration to current customers. All eight AI employees are included in one flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-lawn-care-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-lawn-care-business)
+      - 10,000 credits: $149/month
     best_for: "Lawn care owners who don't have time for marketing in spring."
 
   - name: "Buffer"

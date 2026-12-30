@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-seo-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-seo-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who've tried free dashboards and want help with the next step."
 
   - name: "Arrowsterr Free Tools"
@@ -365,7 +365,7 @@ offer:
     - "No card to get started"
   cta: "Start your free trial"
 ---
-> **Short answer:** The best free SEO tool to set up first is Google Search Console, since it shows your real Google clicks and has no paid version. If you'd rather have help with SEO planning, Morning Telos gives you its AI team free for 14 days with no card, then costs $49 a month and up.
+> **Short answer:** The best free SEO tool to set up first is Google Search Console, since it shows your real Google clicks and has no paid version. If you'd rather have help with SEO planning, Morning Telos gives you its AI team free for 14 days with no card, then costs $59 a month and up.
 
 Free SEO tools help you research keywords, find technical problems, and track your Google rankings without a monthly bill. Many tools that call themselves free only show a few results before they ask you to pay, so it helps to know the limits before you sign up.
 

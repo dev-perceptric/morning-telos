@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus in Morning Telos with top 10 keywords, AI mentions, and a content plan waiting for sign-off (example data)"
     known_for: "AI planning for treatment topics"
     best_for_short: "Private practices with a busy front desk"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI SEO and marketing team for independent dental practices that need more new patients. Theseus finds what people near you search for before they choose a dentist and plans which treatment pages to write. Irene drafts answers to general questions about hours, parking, and accepted plans, and your staff approves messages before they go out. It plans pages but doesn't write or publish them.
 
@@ -38,8 +38,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card required
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-dentists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-dentists)
+      - 10,000 credits: $149/month
     best_for: "Independent dental practices that want help with search planning and front desk email."
 
   - name: "Semrush"

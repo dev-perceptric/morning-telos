@@ -144,7 +144,7 @@ Clients still email questions even when you have a good booking page, such as "D
 
 ![Morning Telos Approvals page with drafts waiting for the owner's OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Cleo doesn't connect to Setmore directly, so you'd use Setmore Pro's Google Calendar sync to keep the two up to date. Morning Telos also can't take payments, send texts, or answer calls, and health practices should ask about a HIPAA agreement before they share patient details. It's $49 a month after a free 14-day trial. You probably don't need it in week one, but it can help by month six, when you get more email.
+Cleo doesn't connect to Setmore directly, so you'd use Setmore Pro's Google Calendar sync to keep the two up to date. Morning Telos also can't take payments, send texts, or answer calls, and health practices should ask about a HIPAA agreement before they share patient details. It's $59 a month after a free 14-day trial. You probably don't need it in week one, but it can help by month six, when you get more email.
 
 ## Calendly vs Setmore: Which Should You Choose?
 

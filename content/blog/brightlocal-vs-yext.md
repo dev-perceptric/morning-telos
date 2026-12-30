@@ -128,7 +128,7 @@ BrightLocal and Yext keep your listings accurate and track your visibility. Neit
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos doesn't manage listings or citations, doesn't post to Google Business Profile, and doesn't reply on Google, Yelp, or other review sites. It can write review request emails and reply drafts for you to post yourself. A local business can pair it with BrightLocal, using BrightLocal for listings and map ranks and Morning Telos for content plans and follow-up. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
+Morning Telos doesn't manage listings or citations, doesn't post to Google Business Profile, and doesn't reply on Google, Yelp, or other review sites. It can write review request emails and reply drafts for you to post yourself. A local business can pair it with BrightLocal, using BrightLocal for listings and map ranks and Morning Telos for content plans and follow-up. Plans cost $59/month with 4,000 AI credits, after a 14-day free trial and no card.
 
 For more options, see the [14 best Ahrefs alternatives](/blog/ahrefs-alternatives/), which include local tools such as Localo and full SEO suites.
 

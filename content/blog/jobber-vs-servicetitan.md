@@ -140,7 +140,7 @@ Companies of every size lose work when quotes go unanswered and nobody follows u
 
 ![Morning Telos Routines page with quote follow-ups running each day (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-Morning Telos works alongside your job software, so Jobber or ServiceTitan would still hold your jobs, routes, and invoices. It can't text customers or answer the phone. It costs $49/month to start, after a free trial. If you'd rather follow up yourself, you can copy these free [quote follow-up templates](/blog/quote-follow-up-templates/).
+Morning Telos works alongside your job software, so Jobber or ServiceTitan would still hold your jobs, routes, and invoices. It can't text customers or answer the phone. It costs $59/month to start, after a free trial. If you'd rather follow up yourself, you can copy these free [quote follow-up templates](/blog/quote-follow-up-templates/).
 
 ## Which Should You Pick?
 

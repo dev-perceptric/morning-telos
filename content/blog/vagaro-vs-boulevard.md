@@ -149,7 +149,7 @@ Morning Telos is a team of AI employees for salons that need help with that mark
 
 ![Leo the AI social media manager in Morning Telos, with a week of posts to review (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-Morning Telos doesn't book treatments, take payments, or answer the phone, so it works alongside your salon app. Plans start at $49 a month after a 14-day trial. If you run a med spa, use it only for public marketing, and ask about a HIPAA agreement before you share patient details.
+Morning Telos doesn't book treatments, take payments, or answer the phone, so it works alongside your salon app. The plan is $59 a month after a 14-day trial. If you run a med spa, use it only for public marketing, and ask about a HIPAA agreement before you share patient details.
 
 ## Which Should You Pick?
 

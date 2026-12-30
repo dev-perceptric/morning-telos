@@ -152,7 +152,7 @@ A CRM can remind you that a quote has been open for three days, but someone stil
 
 [Midas, the AI sales rep](/ai-employees/ai-sales-rep/) in Morning Telos, handles that work. Midas reads new inquiries in your Gmail or Outlook, drafts a reply with your own prices, books the call, and follows up on each quote. Midas connects directly to HubSpot and updates records along the way. Zoho CRM isn't one of the direct connections, so with Zoho, Midas works from your inbox and keeps a separate Leads tab.
 
-Starter is $49/month. Morning Telos doesn't replace either CRM's reports or forecasting, and it doesn't call or text anyone.
+The plan is $59/month. Morning Telos doesn't replace either CRM's reports or forecasting, and it doesn't call or text anyone.
 
 Teams that sell to other companies have another option. [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hubspot-crm-vs-zoho-crm), from the team behind Morning Telos, is a B2B sales CRM that finds leads, runs outreach, and updates deals from your emails and calls. It has more features than a local business needs. It offers a 14-day free trial.
 

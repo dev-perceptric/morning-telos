@@ -140,7 +140,7 @@ On yearly billing, an upgrade restarts your 12 months from that day. If you expe
 | Tool | Starting price | How it charges | Free plan or trial |
 |---|---|---|---|
 | Metricool | [$25/month](https://metricool.com/pricing/), or $20 yearly | By brand | Free for 1 brand |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=metricool-pricing) | One price for the workspace | 14-day trial, no card |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=metricool-pricing) | One price for the workspace | 14-day trial, no card |
 | Capybaroar | [$15/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=metricool-pricing), or $12 yearly | By plan, with channels included | 14-day trial, no card |
 | Publer | [$5/month per account](https://publer.com/plans), or $4 yearly | By social account | Free for 3 accounts |
 | SocialBee | [$29/month](https://socialbee.com/pricing/) | By plan | 14-day trial, no card |
@@ -156,7 +156,7 @@ If you need X, compare totals with [Capybaroar](https://capybaroar.com?utm_sourc
 
 Metricool's reports show which posts performed best, but you still need to write and schedule the next ones. For example, if a before-and-after photo gets twice the engagement of a quote, someone has to create a similar post for next week. Busy owners often don't get to that step.
 
-[Leo](/ai-employees/ai-social-media-manager/) handles that work in [Morning Telos](/). His Monday report explains what people liked, and his drafts for the coming week build on it. Morning Telos costs $49 a month and has fewer charts than Metricool, so you could use Metricool Free for the data and Leo for the writing.
+[Leo](/ai-employees/ai-social-media-manager/) handles that work in [Morning Telos](/). His Monday report explains what people liked, and his drafts for the coming week build on it. Morning Telos costs $59 a month and has fewer charts than Metricool, so you could use Metricool Free for the data and Leo for the writing.
 
 ![The Morning Telos Reports page, with new leads by week and notes on why the numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 

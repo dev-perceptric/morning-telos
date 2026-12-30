@@ -143,7 +143,7 @@ Morning Telos is a team of AI employees for businesses that need to answer form 
 
 ![Morning Telos Contacts page with each lead and what happens next (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-Morning Telos doesn't build the form, collect the deposit, or gather signatures, so you'd use it alongside Typeform or Fillout. It costs $49 a month after a 14-day trial, and it's most useful once you get more inquiries than you can answer the same day.
+Morning Telos doesn't build the form, collect the deposit, or gather signatures, so you'd use it alongside Typeform or Fillout. It costs $59 a month after a 14-day trial, and it's most useful once you get more inquiries than you can answer the same day.
 
 ## Which Should You Pick?
 

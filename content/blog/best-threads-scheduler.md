@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, showing a week of posts ready for review (example data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Owners who want Threads handled for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media tool for small businesses that need regular Threads posts and don't have time to write them. Its AI employee Leo plans the week's posts, writes them in your voice, and schedules them. The same plan covers seven other networks and includes AI employees for email and search. It costs more than a basic posting queue, and it doesn't post to Bluesky.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-threads-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-threads-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want an active Threads account without writing every post themselves."
 
   - name: "Buffer"

@@ -408,7 +408,7 @@ describe("the daily expire_trials job", () => {
   for (const c of [
     { name: "a trial that is still running", set: () => onTrial(3) },
     { name: "a paid plan that is active", set: () => Object.assign(db.tables.workspaces[0], { plan: "pro", status: "active" }) },
-    { name: "a paid plan that is past due", set: () => Object.assign(db.tables.workspaces[0], { plan: "starter", status: "past_due" }) },
+    { name: "a paid plan that is past due", set: () => Object.assign(db.tables.workspaces[0], { plan: "base", status: "past_due" }) },
   ]) {
     test(`the daily job leaves ${c.name} alone`, async () => {
       c.set();

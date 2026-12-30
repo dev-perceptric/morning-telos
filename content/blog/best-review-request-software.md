@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus's page in Morning Telos with a customer email waiting for the owner's review (example data)"
     known_for: "Personal review requests by email"
     best_for_short: "Businesses that email customers"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need review requests sent by email after each job. Cyrus, the AI email marketer, writes a short request that mentions the work you did and thanks the customer. It goes out from your own Gmail or Outlook. Midas also follows up on open quotes in the same workspace. It suits businesses whose customers already know them by email, since it doesn't send texts or printed QR cards.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-request-software), flat for the workspace
-      - Pro: $149/month, for heavier use
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-request-software), flat for the workspace
+      - 10,000 credits: $149/month
     best_for: "Owners who want a personal request after every job and help with the rest of their email."
 
   - name: "NiceJob"

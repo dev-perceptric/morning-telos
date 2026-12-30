@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Surfer SEO?"
     a: "Match the plan to the number of articles you publish, because leftover documents don't carry over. If you write two articles a month, Discovery is enough. Yearly billing saves $120 to $720, but it can't be refunded, so test the tool on a monthly plan first. Nonprofits can ask the support team about a discount."
   - q: "What is a good option for small businesses that need more than article optimization?"
-    a: "Morning Telos is a good option for small businesses that need help with more than articles. Theseus, its AI SEO specialist, plans your keywords and content, and other AI employees handle emails, social posts, and customer questions for $49/month. If you mainly want to score drafts on a budget, choose NEURONwriter."
+    a: "Morning Telos is a good option for small businesses that need help with more than articles. Theseus, its AI SEO specialist, plans your keywords and content, and other AI employees handle emails, social posts, and customer questions for $59/month. If you mainly want to score drafts on a budget, choose NEURONwriter."
 offer:
   kicker: "Morning Telos"
   title: "Plan your topics before you write"
@@ -24,7 +24,7 @@ offer:
   points:
     - "Keyword research and a content plan"
     - "Daily checks of AI answers"
-    - "$49/month for a full AI team"
+    - "$59/month for a full AI team"
     - "14 days to try it, no card"
   cta: "Start your free trial"
 ---
@@ -133,7 +133,7 @@ Refunds are limited. Surfer doesn't refund a month that has started, and yearly 
 | Tool | Starting price | What that buys each month |
 |---|---|---|
 | Surfer | [$59/month](https://surfer.ai/pricing/), or $49 billed yearly | 10 documents with a live content score |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=surfer-seo-pricing) | An SEO specialist and 7 other AI employees, with monthly AI credits |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=surfer-seo-pricing) | An SEO specialist and 7 other AI employees, with monthly AI credits |
 | Arrowsterr, from the team behind Morning Telos | [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=surfer-seo-pricing) | About 6 written articles and 25 AI prompts checked daily |
 | NEURONwriter | [$23/month](https://neuronwriter.com/pricing/) | 25 documents with a live content score |
 | Frase | [$69/month](https://www.frase.io/pricing), or $55 billed yearly | 10 AI articles with research and briefs |

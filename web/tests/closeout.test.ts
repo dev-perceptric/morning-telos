@@ -372,8 +372,8 @@ test("planAction: close only when the subscription ended, reopen while any plan 
   const future = new Date(now + DAYS(5)).toISOString();
   const cases: [Record<string, string>, string][] = [
     [{ plan: "pro", status: "canceled", trial_ends_at: past }, "close"],
-    [{ plan: "starter", status: "unpaid", trial_ends_at: past }, "close"],
-    [{ plan: "starter", status: "incomplete_expired", trial_ends_at: past }, "close"],
+    [{ plan: "base", status: "unpaid", trial_ends_at: past }, "close"],
+    [{ plan: "base", status: "incomplete_expired", trial_ends_at: past }, "close"],
     [{ plan: "pro", status: "canceled", trial_ends_at: future }, "reopen"], // canceled during the trial: the trial still runs
     [{ plan: "pro", status: "active", trial_ends_at: past }, "reopen"],
     [{ plan: "pro", status: "past_due", trial_ends_at: past }, "reopen"], // Stripe is still retrying the card
@@ -452,7 +452,7 @@ test("trialOver: only a trial that ended with no plan in force, never a payment 
     [{ plan: "trial", status: "trialing", trial_ends_at: past }, true],
     [{ plan: "trial", status: "trialing", trial_ends_at: future }, false],
     [{ plan: "pro", status: "active", trial_ends_at: past }, false],
-    [{ plan: "starter", status: "past_due", trial_ends_at: past }, false],
+    [{ plan: "base", status: "past_due", trial_ends_at: past }, false],
     [{ plan: "pro", status: "canceled", trial_ends_at: past }, true], // a missed webhook close is caught too
     [{ plan: "pro", status: "incomplete", trial_ends_at: past }, false],
     [{ plan: "pro", status: "incomplete_expired", trial_ends_at: past }, true],

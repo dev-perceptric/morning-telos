@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Mailchimp?"
     a: "Morning Telos is better if your list is made of past customers and you don't have time to write emails. Cyrus drafts the message, and the other AI employees help with the replies. Mailchimp is better if you want designed newsletters, sign-up forms, and automatic emails for a list that grows every week. Choose based on which of those two problems you have."
   - q: "Which is cheaper, Morning Telos or Mailchimp?"
-    a: "Mailchimp is cheaper for a short list. Essentials starts at $13/month and Standard at $20/month for 500 contacts, while Morning Telos starts at $49/month for the workspace. The difference shrinks as your list grows. Standard is $45 at 1,500 contacts and $60 at 2,500, and Morning Telos stays at $49 because it doesn't charge by contact."
+    a: "Mailchimp is cheaper for a short list. Essentials starts at $13/month and Standard at $20/month for 500 contacts, while Morning Telos starts at $59/month for the workspace. The difference shrinks as your list grows. Standard is $45 at 1,500 contacts and $60 at 2,500, and Morning Telos stays at $59 because it doesn't charge by contact."
   - q: "Can I switch from Mailchimp to Morning Telos?"
     a: "Yes, you can switch from Mailchimp to Morning Telos. Export your audience, then upload only the file of subscribed people, with their names and emails. Keep the unsubscribed file so you don't email anyone who opted out. Automatic welcome emails, pop-ups, and text messages won't transfer, so finish or replace those before you cancel anything."
   - q: "Does Morning Telos or Mailchimp have a free plan?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Choose Mailchimp if you want to design newsletters, collect sign-ups, and send automatic emails to a growing list. Choose Morning Telos if you have a few hundred or a few thousand past customers and nobody to write to them. Mailchimp starts at [$13/month](https://mailchimp.com/pricing/marketing/) for 500 contacts and rises with your list. Morning Telos is $49/month for the workspace, and its AI team writes the email, then helps with the replies.
+> **Short answer:** Choose Mailchimp if you want to design newsletters, collect sign-ups, and send automatic emails to a growing list. Choose Morning Telos if you have a few hundred or a few thousand past customers and nobody to write to them. Mailchimp starts at [$13/month](https://mailchimp.com/pricing/marketing/) for 500 contacts and rises with your list. Morning Telos is $59/month for the workspace, and its AI team writes the email, then helps with the replies.
 
 Morning Telos and Mailchimp both help small businesses email their customers, but they do different parts of the work. [Mailchimp](https://mailchimp.com/) gives you templates, forms, and automation for emails you write yourself. Morning Telos gives you Cyrus, an AI email marketer who writes the message and sends it from your own inbox.
 
@@ -43,7 +43,7 @@ You'll see how each tool creates the email and handles the replies, which tasks 
 | | Morning Telos | Mailchimp |
 |---|---|---|
 | Best for | Owners who rarely email their customer list | Regular newsletters to a growing audience |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-mailchimp) for the workspace | [$13/month](https://mailchimp.com/pricing/marketing/) for 500 contacts |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-mailchimp) for the workspace | [$13/month](https://mailchimp.com/pricing/marketing/) for 500 contacts |
 | Free option | 14-day trial, no card | Free plan for up to 250 contacts |
 | Who writes the email | Cyrus, and you edit | You, with AI writing help from Standard up |
 | How it looks | A plain letter from you | Templates with photos, columns, and buttons |
@@ -121,22 +121,22 @@ If you want finished campaigns without writing them, there's a third option. [Cl
 
 Mailchimp's price depends on the number of contacts you store, including people who have unsubscribed. Morning Telos has one price for the workspace, so a longer list doesn't change it.
 
-| People on your list | Mailchimp Essentials | Mailchimp Standard | Morning Telos Starter |
+| People on your list | Mailchimp Essentials | Mailchimp Standard | Morning Telos |
 |---|---|---|---|
-| Up to 500 | [$13](https://mailchimp.com/pricing/marketing/) | $20 | $49 |
-| Up to 1,500 | $26.50 | $45 | $49 |
-| Up to 2,500 | $45 | $60 | $49 |
-| Up to 5,000 | $75 | $100 | $49, sent over many days |
+| Up to 500 | [$13](https://mailchimp.com/pricing/marketing/) | $20 | $59 |
+| Up to 1,500 | $26.50 | $45 | $59 |
+| Up to 2,500 | $45 | $60 | $59 |
+| Up to 5,000 | $75 | $100 | $59, sent over many days |
 | Up to 10,000 | $110 | $135 | A bulk sender suits this size better |
 
 ![Mailchimp pricing page with a menu for choosing how many contacts you have](/img/blog/shots/mailchimp-pricing.webp)
 
-The framing shop in this example, with 620 customers, would pay $45 a month for Standard and $49 for Morning Telos. At that size the prices are close, so choose based on features.
+The framing shop in this example, with 620 customers, would pay $45 a month for Standard and $59 for Morning Telos. At that size the prices are close, so choose based on features.
 
 **What the price includes:**
 
 - Mailchimp Standard includes AI writing help, up to 200 automated flows, and 5 logins. Premium starts at $350/month for 10,000 contacts.
-- Morning Telos Starter includes all 8 AI employees and 2,400 AI credits a month. Pro is $149/month with 10,000 credits. If you use them up in a busy month, top-ups start at $10.
+- Morning Telos includes all 8 AI employees and 4,000 AI credits a month. You can pick 10,000 credits for $149/month. If you use them up in a busy month, top-ups start at $20.
 
 Our [Mailchimp pricing guide](/blog/mailchimp-pricing/) covers the other plans and explains how to reduce your current bill.
 

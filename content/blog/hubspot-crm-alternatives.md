@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
     known_for: "AI follow-up on leads and quotes"
     best_for_short: "Owners without a sales rep"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a HubSpot CRM alternative for small businesses that need leads answered and quotes followed up, as well as recorded. Midas, the AI sales rep, replies to new leads, books the call, and follows up on every quote. Alexander, the chief of staff, answers questions about your sales. It keeps its own Leads list, or it updates HubSpot, Pipedrive, or Salesforce if you already use one of them.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hubspot-crm-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hubspot-crm-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want an AI sales rep to answer leads and follow up on quotes."
 
   - name: "Pipedrive"

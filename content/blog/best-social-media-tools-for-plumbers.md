@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Plumbers without a marketer"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a social media tool for plumbing companies that need regular posts but have nobody to write them. Leo, its AI social media manager, writes a week of posts about your services, such as drain cleaning and water heater installs, and schedules them to eight networks. Theseus, its AI SEO specialist, works on your visibility in Google and AI search. You pay one flat monthly price for the whole team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-plumbers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-plumbers)
+      - 10,000 credits: $149/month
     best_for: "Plumbing companies that want an AI employee to write and schedule social media posts every week."
 
   - name: "Buffer"

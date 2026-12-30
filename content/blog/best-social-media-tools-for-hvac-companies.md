@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI-written seasonal posts"
     best_for_short: "HVAC shops with no time to post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a social media tool for HVAC companies that need regular posts but have nobody to write them. Leo, its AI social media manager, plans and writes a season of tune-up and maintenance plan posts, then schedules them to your accounts. Cyrus writes tune-up emails, so your email and social marketing cover the same services. The price is a flat monthly fee for the whole team. It doesn't post to Google Business Profile.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-hvac-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-hvac-companies)
+      - 10,000 credits: $149/month
     best_for: "HVAC companies that want an AI employee to plan and write posts for every season."
 
   - name: "Hootsuite"
@@ -449,7 +449,7 @@ Social media tools use different pricing models, which makes them hard to compar
 - **Per brand or location:** Metricool counts brands, and each brand is one business or location. This suits HVAC companies with more than one branch.
 - **Plans with set limits:** SocialPilot, Vista Social, and Loomly sell plans with a set number of accounts and users. Loomly's Starter plan, for example, includes 3 users and 12 social accounts at one price.
 - **AI credits:** Some tools limit AI use with credits. Sprout Social's Trellis includes 100 credits per seat each month, SocialPilot's AI Pilot runs on monthly credits, Predis.ai sells extra credits, and Vista Social sells extra AI credits by the thousand. Buffer's AI Assistant has unlimited credits.
-- **A flat price for an AI team:** Morning Telos charges $49 a month for Starter or $149 a month for Pro. Pro adds a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15.
+- **A flat price for an AI team:** Morning Telos charges $59 a month with 4,000 AI credits. Pick more credits, and Theseus tracks more AI questions too.
 
 Before you buy, write down how many people will post and how many locations you run. Then price each tool for the team you expect next summer. The [Morning Telos page for home service companies](/solutions/home-services/) explains what each AI employee does for a trade business. If you also offer plumbing, the [social media tools for plumbers](/blog/best-social-media-tools-for-plumbers/) guide compares similar tools for that trade.
 

@@ -15,9 +15,9 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Owners who want posts written for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
-      Morning Telos is a team of AI employees for small businesses that need social posts written and scheduled without a social media manager. Leo plans, writes, and schedules your posts on eight networks and reports what's working. Theseus plans SEO topics on the same team. It charges a flat monthly price per workspace, and the Starter plan costs less than a single Sprout seat.
+      Morning Telos is a team of AI employees for small businesses that need social posts written and scheduled without a social media manager. Leo plans, writes, and schedules your posts on eight networks and reports what's working. Theseus plans SEO topics on the same team. It charges a flat monthly price per workspace, and it costs less than a single Sprout seat.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sprout-social-alternatives)**
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sprout-social-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sprout-social-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI to plan, write, and schedule their social posts, and don't have a social media team."
 
   - name: "Hootsuite"

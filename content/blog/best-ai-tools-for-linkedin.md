@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts ready to review (example data)"
     known_for: "Weekly posts from an AI employee"
     best_for_short: "Owners who need regular posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need to post on LinkedIn every week. Leo, the social media manager, plans your posts, writes them for your profile or company page, and schedules each one. Midas, the sales rep, follows up your leads by email. You also get a Monday report on what worked. It doesn't send automated LinkedIn messages or connection requests, and one flat price covers the whole team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-linkedin)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-linkedin)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want LinkedIn posts planned, written, and scheduled every week."
 
   - name: "Taplio"

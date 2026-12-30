@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing one lead's history and the follow-up Midas drafted (example data)"
     known_for: "Midas, an AI sales rep"
     best_for_short: "Owners without a sales rep"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Freshsales alternative for small businesses that need help replying to leads. Freddy AI in Freshsales scores a lead so a rep knows whom to contact. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep in Morning Telos, reads the inquiry, drafts a reply with your real prices, and plans the follow-up. [Irene](/ai-employees/ai-customer-support/) handles customer support emails on the same account. It isn't a full sales CRM with forecasting, so it suits owners whose main problem is follow-up.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=freshsales-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=freshsales-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who want each lead answered and followed up without hiring a rep to run the CRM."
 
   - name: "HubSpot"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Approvals page in Morning Telos with a sales follow-up from Midas waiting for the owner (example data)"
     known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Small, targeted outreach lists"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need targeted outreach without running another app. Midas, the AI sales rep, drafts an email to each business you choose, follows up, answers replies, and books the call. Cyrus, the email marketer, stays in touch with people who already know you. It suits owners who contact a few dozen companies at a time and want every reply handled.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-cold-email-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-cold-email-software)
+      - 10,000 credits: $149/month
     best_for: "Owners who write to a small, targeted list and want someone to handle the emails, follow-ups, and replies."
 
   - name: "Omniscient"

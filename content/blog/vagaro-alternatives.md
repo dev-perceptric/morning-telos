@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with follow-ups, review requests, and win-back emails on a weekly schedule (example data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Owners who handle front desk and marketing"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for salon, spa, and studio owners who need help with office work and marketing. Cyrus writes newsletters and win-back emails, Cleo replies to inquiries and books visits, and Theseus tracks how you appear in search. It works in the email, calendar, and CRM you already use. It has no checkout, so many salons would keep their front desk system and use it alongside.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=vagaro-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=vagaro-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Salon, spa, and studio owners who don't have time to write newsletters, answer inquiries, and book visits."
 
   - name: "Mindbody"

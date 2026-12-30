@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (example data)"
     known_for: "Front desk emails and review requests"
     best_for_short: "Offices with a small front desk"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for chiropractic offices that need help with front desk email and marketing. Irene answers routine questions about hours and new patient visits, Cleo offers open times, and Cyrus drafts review requests and thank-you emails. It suits offices where one person handles check-in, phone calls, and the inbox. It isn't an EHR, so patient records stay in your current system.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-chiropractors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-chiropractors)
+      - 10,000 credits: $149/month
     best_for: "Chiropractic offices that want front desk emails, reminders, and review requests drafted for staff to approve."
 
   - name: "ChiroTouch"

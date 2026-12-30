@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with upcoming visits for the week and recaps of past ones (example data)"
     known_for: "Email booking and reminders"
     best_for_short: "Businesses with a few high-value appointments"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for businesses that need important appointments booked, reminded, and followed up. Cleo, the scheduling employee, offers times from your calendar, books the visit, and sends the reminder email. Midas, the sales rep, drafts a follow-up when someone asks for a price and doesn't reply. It fits estimates and consultations. A business with 40 short visits a day is better served by a tool that sends automatic texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-appointment-reminder-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-appointment-reminder-software)
+      - 10,000 credits: $149/month
     best_for: "Contractors, consultants, and agencies with a few important meetings each day."
 
   - name: "Calendly"

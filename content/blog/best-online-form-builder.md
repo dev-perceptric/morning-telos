@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with a lead's history, from the form she filled in to the booked visit (example data)"
     known_for: "AI follow-up on form entries"
     best_for_short: "Turning form leads into booked calls"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI follow-up team for small businesses that need form leads answered quickly. It doesn't build forms, so you use it with any form tool below. Archon, the automation builder, adds each new lead to your CRM. Midas, the sales rep, drafts a personal reply, and Cleo, the scheduling assistant, offers times to talk. They work in the email, calendar, and CRM you already use.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-online-form-builder)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-online-form-builder)
+      - 10,000 credits: $149/month
     best_for: "Owners who already have a form and lose leads because replies take too long."
 
   - name: "Claritia"

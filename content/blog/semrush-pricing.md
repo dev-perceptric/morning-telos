@@ -16,15 +16,15 @@ faqs:
   - q: "Can I get a refund from Semrush?"
     a: "Only in some cases. There's a one-time 7-day money-back guarantee on your first yearly plan or your first add-on, paid by card. Monthly plans don't qualify. You need to ask in writing within 7 calendar days, and Semrush wants the refund request written in the comment box of its cancellation form."
   - q: "What can I use if Semrush is more than my business needs?"
-    a: "Morning Telos is a good option if Semrush is more than you need. It's an AI team that handles sales, support, scheduling, and marketing. Theseus picks the keywords, plans your content, and tracks AI answers, for $49/month with seven other AI employees included. If you need backlink data on competitors, Mangools is a cheaper way to get it."
+    a: "Morning Telos is a good option if Semrush is more than you need. It's an AI team that handles sales, support, scheduling, and marketing. Theseus picks the keywords, plans your content, and tracks AI answers, for $59/month with seven other AI employees included. If you need backlink data on competitors, Mangools is a cheaper way to get it."
 offer:
   kicker: "Morning Telos"
   title: "SEO Help for Small Budgets"
   text: "Theseus researches what your customers search for and turns it into a content plan. He's one of 8 AI employees on the same plan, so you also get help with email, leads, and social posts."
   points:
     - "A keyword plan in plain English"
-    - "15 AI questions checked daily on Starter"
-    - "All 8 AI employees from $49/month"
+    - "15 AI questions checked daily"
+    - "All 8 AI employees from $59/month"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -135,7 +135,7 @@ This means the yearly plan has a refund option that the monthly plan doesn't, wh
 | Tool | Starting price | Free plan or trial | Best for |
 |---|---|---|---|
 | Semrush | [$139/month](https://www.semrush.com/pricing/seo-ai-search/), or $117.33 paid yearly | Free account, 7-day trial with card | Teams that do SEO every week |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-pricing) | 14-day trial, no card | Owners who want a plan and help with other work |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=semrush-pricing) | 14-day trial, no card | Owners who want a plan and help with other work |
 | Arrowsterr | [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-pricing) | 7-day trial, no card | AI answers, keywords, and written articles |
 | Ahrefs | [$129/month](https://ahrefs.com/pricing) for Lite, $29 for Starter | Free for sites you own | Backlink research |
 | SE Ranking | [$129/month](https://seranking.com/subscription.html), or $103.20 paid yearly | 14-day trial, no card | Rank tracking for several sites |
@@ -147,7 +147,7 @@ Semrush has the widest set of tools here, and its keyword and backlink databases
 
 ![Arrowsterr plans and prices](/img/blog/shots/arrowsterr-pricing.webp)
 
-[Morning Telos](/) is for owners who want a content plan without learning an SEO dashboard. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, picks the searches to target, puts them into a content plan, and asks 15 questions across five AI tools on the $49 plan, most of them daily. You still need someone to write and publish the pages, and it has no backlink database.
+[Morning Telos](/) is for owners who want a content plan without learning an SEO dashboard. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, picks the searches to target, puts them into a content plan, and asks 15 questions across five AI tools on the $59 plan, most of them daily. You still need someone to write and publish the pages, and it has no backlink database.
 
 ![A weekly report in Morning Telos that explains why numbers moved (example data)](/img/blog/shots/morning-telos-reports.webp)
 

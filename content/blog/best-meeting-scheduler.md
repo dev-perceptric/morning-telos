@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (example data)"
     known_for: "Meetings booked by email"
     best_for_short: "Owners who book by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need meetings booked without a long email exchange. Cleo (scheduling) reads your calendar, offers a few open times in the email reply, and books the one the guest chooses. She also drafts the reminder and the follow-up note after the call. Midas (sales) answers the lead who asked for the meeting. It reads open times from Google Calendar or Calendly only. One flat price covers the whole team, so it suits owners who also want help with leads and email.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-meeting-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-meeting-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who set up most meetings by email and want someone to handle the replies."
 
   - name: "Calendly"

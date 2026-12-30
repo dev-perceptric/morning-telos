@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for review (example data)"
     known_for: "Email campaigns from your own inbox"
     best_for_short: "Owners who also work in the field"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for lawn care owners who need review requests and seasonal marketing done alongside field work. Cyrus, the AI email marketer, sends review requests and spring sign-up emails from your inbox. Leo, the AI social media manager, turns good reviews into social posts. Cleo helps book estimate visits by email. One flat price covers the whole team. It doesn't plan routes or send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-lawn-care-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-lawn-care-business)
+      - 10,000 credits: $149/month
     best_for: "Lawn care owners who want reviews, seasonal emails, and social posts handled all year."
 
   - name: "GorillaDesk"
