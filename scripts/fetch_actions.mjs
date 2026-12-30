@@ -32,6 +32,16 @@ const clean = (found) => {
   return { n: new Set(names).size, names: easy.slice(0, KEEP) };
 };
 
+/** How a person signs in to an automation app: on its own page, or with a key, and what its help text says to do. */
+const signIn = (auth) => {
+  const x = [auth].flat().filter(Boolean);
+  if (!x.length) return { by: "none" };
+  if (x.some((k) => k.type === "OAUTH2")) return { by: "page" };
+  const k = x[0], props = Object.values(k.props ?? {}).filter((f) => f.displayName && f.type !== "MARKDOWN");
+  const fields = k.type === "SECRET_TEXT" ? [k.displayName] : k.type === "BASIC_AUTH" ? [k.username?.displayName ?? "Username", k.password?.displayName ?? "Password"] : props.map((f) => f.displayName);
+  return { by: "key", fields, help: [k.description, ...props.map((f) => f.description)].filter(Boolean).join("\n") };
+};
+
 async function one(a) {
   if (a.chat) {
     if (!known.has(a.id)) return null; // LinkedIn, Instagram and TikTok connect through Social accounts.
@@ -43,7 +53,7 @@ async function one(a) {
   if (!r.ok) throw new Error(String(r.status));
   const p = await r.json();
   const names = (o) => clean(Object.values(o ?? {}).map((x) => x.displayName).filter((n) => !/custom api call/i.test(n)));
-  return { when: names(p.triggers), do: names(p.actions), about: (p.description ?? "").trim() };
+  return { when: names(p.triggers), do: names(p.actions), about: (p.description ?? "").trim(), auth: signIn(p.auth) };
 }
 
 const out = {}, bad = [], left = [...apps];
