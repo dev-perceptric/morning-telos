@@ -7,6 +7,7 @@
   const yes = row => {
     if (row.classList.contains('ok')) return;
     row.classList.add('ok');
+    if (window.sunburst) sunburst(row.querySelector('.yes'));
     const app = stage.querySelector(`.aw[data-i="${rows.indexOf(row)}"]`);
     if (app) app.classList.add('ok');
     const left = rows.filter(r => !r.classList.contains('ok')).length;
@@ -34,14 +35,41 @@
   }, { threshold: .6 }).observe(box);
 })();
 
-/* The product screens: each plays once, the first time it comes into view, and stays on its last picture.
-   data-at shows a part, data-type types it, data-find lights up a source and data-press sends the cursor to a button.
-   Every number is milliseconds from the start. */
+/* The headline names a few teams, then comes back to the whole company. */
+(() => {
+  const box = document.querySelector('#hero h1 .clay');
+  if (!box || !box.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const last = box.textContent, turns = ['for your sales team.', 'for your support team.', 'for your finance team.', last], h1 = box.parentElement;
+  const word = document.createElement('span');
+  word.className = 'turn'; word.textContent = last;
+  const next = () => {
+    const text = turns.shift();
+    word.animate([{ opacity: 1, translate: '0 0' }, { opacity: 0, translate: '0 -.35em' }], { duration: 200, easing: 'ease-in' }).onfinish = () => {
+      word.textContent = text;
+      word.animate([{ opacity: 0, translate: '0 .5em' }, { opacity: 1, translate: '0 0' }], { duration: 480, easing: 'cubic-bezier(.16,1,.3,1)' });
+      if (turns.length) return setTimeout(next, 1150);
+      box.textContent = last; box.style.minHeight = ''; h1.removeAttribute('aria-label');
+    };
+  };
+  setTimeout(() => {
+    if (scrollY > innerHeight / 2) return;
+    /* The longest words set the height, so the page below stays put. */
+    box.style.minHeight = box.offsetHeight + 'px'; h1.setAttribute('aria-label', h1.textContent);
+    box.replaceChildren(word); next();
+  }, 1500);
+})();
+
+/* The product screens: each plays when it comes into view and stays on its last picture. When you leave and come back,
+   it plays again. data-at shows a part, data-type types it, data-find lights up a source and data-press sends the
+   cursor to a button. Every number is milliseconds from the start. */
 (() => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const type = el => {
-    const { node, text, rest } = el.typed, t0 = performance.now();
+  /* A step that was planned before the scene started over is dropped. */
+  const later = (scene, run, ms) => { const n = scene.turn; setTimeout(() => { if (scene.turn === n) run(); }, ms); };
+  const type = (scene, el) => {
+    const { node, text, rest } = el.typed, t0 = performance.now(), turn = scene.turn;
     (function f(t) {
+      if (scene.turn !== turn) return;
       const n = Math.min(text.length, Math.max(0, Math.round((t - t0) / 26)));
       node.data = text.slice(0, n); rest.textContent = text.slice(n);
       if (n < text.length) requestAnimationFrame(f);
@@ -54,18 +82,29 @@
     cur.getBoundingClientRect();
     cur.classList.add('on');
     cur.style.transform = `translate(${x}px, ${y}px)`;
-    setTimeout(() => button.classList.add('press'), 800);
-    setTimeout(() => { button.classList.remove('press'); scene.classList.add('finished'); }, 960);
-    setTimeout(() => cur.classList.remove('on'), 1300);
+    later(scene, () => button.classList.add('press'), 800);
+    later(scene, () => { button.classList.remove('press'); if (window.sunburst) sunburst(button); scene.classList.add('finished'); }, 960);
+    later(scene, () => cur.classList.remove('on'), 1300);
+  };
+  const reset = scene => {
+    scene.turn = (scene.turn || 0) + 1; scene.played = false;
+    scene.classList.remove('finished');
+    scene.querySelectorAll('.on[data-at], .found, .press, .cur.on').forEach(el => el.classList.remove('on', 'found', 'press'));
+    scene.querySelectorAll('[data-type]').forEach(el => { el.typed.node.data = ''; el.typed.rest.textContent = el.typed.text; });
   };
   const play = scene => {
-    const at = (key, run) => scene.querySelectorAll(`[data-${key}]`).forEach(el => setTimeout(run, +el.dataset[key], el));
+    scene.played = true;
+    const at = (key, run) => scene.querySelectorAll(`[data-${key}]`).forEach(el => later(scene, () => run(el), +el.dataset[key]));
     at('at', el => el.classList.add('on'));
-    at('type', type);
+    at('type', el => type(scene, el));
     at('find', el => el.classList.add('found'));
     at('press', el => press(scene, el));
   };
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.unobserve(e.target); play(e.target); } }), { threshold: .35 });
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const scene = e.target;
+    scene.classList.toggle('seen', e.isIntersecting);
+    if (!e.isIntersecting) { if (scene.played) reset(scene); } else if (!scene.played && e.intersectionRatio >= .35) play(scene);
+  }), { threshold: [0, .35] });
   document.querySelectorAll('.scene').forEach(scene => {
     scene.classList.add('live');
     /* The words still to come keep their space, so nothing moves while they are typed. */

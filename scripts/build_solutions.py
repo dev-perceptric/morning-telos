@@ -7,6 +7,7 @@ import json
 import re
 import sys
 import pathlib
+import urllib.parse
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_service as B  # noqa: E402
@@ -18,6 +19,8 @@ from pages.integrations import APPS, GROUPS, POPULAR  # noqa: E402
 from pages.solutions import INDUSTRIES, SECURITY, SIZES, TEAMS  # noqa: E402
 
 SIGN_UP = "https://chat.morningtelos.com/#signup"
+# Opens Telos with a question typed in, ready to send.
+ASK = "https://chat.morningtelos.com/?ask={}#signup"
 esc = lambda s: html.escape(s, quote=False).replace("'", "&rsquo;")
 LOCAL = [
     ("clinics", "Dental & medical clinics", "Your front desk, with backup"), ("home-services", "Home services", "Every lead answered while you work"),
@@ -40,6 +43,7 @@ FACES = {"Maya": 1, "Tom": 2, "Leo": 3, "Grace": 4, "Sam": 5, "Nina": 6}
 TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
 MICROSOFT = {"Outlook", "Microsoft Teams", "Microsoft Excel", "OneDrive", "SharePoint"}
 BUBBLE = '<svg viewBox="0 0 24 24" role="img" aria-label="Works in chat"><path d="M4 11.5a7.5 7.5 0 0 1 7.5-7.5h1a7.5 7.5 0 0 1 0 15H5.5L4 20.5z"/></svg>'
+ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 CLOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>'
 CURSOR = '<svg class="cur" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.5L10 19z"/></svg>'
 OK = ("Do we approve what it does?", "Yes. Telos drafts the work and asks for approval before it sends or changes anything. When you trust a job, you can switch it to autopilot.")
@@ -67,11 +71,18 @@ def head(title, desc, path, trail, faqs=()):
     return h, crumb
 
 
+def state(title, word):
+    """The end of a row: where the work stands, or a button to approve it yourself."""
+    if word == "Needs your approval":
+        return f'<button type="button" class="yes" data-yes aria-label="Approve: {html.escape(title)}">Approve</button>'
+    return f'<em class="so-tag">{esc(word)}</em>'
+
+
 def board(hero):
     """The window beside a page's headline: one number and four pieces of work."""
     label, big, sub, rows = hero
-    li = "".join(f'<li>{logo(a)}<span><b>{esc(t)}</b><small>{esc(n)}</small></span><em class="so-tag{" warm" if g == "Needs your approval" else ""}">{esc(g)}</em></li>' for a, t, n, g in rows)
-    return f'''<div class="board" role="img" aria-label="Sample: {esc(label)}"><p class="board-h"><img class="face" src="/img/telos.webp" alt="" width="30" height="30"><b>{esc(label)}</b><small>Sample</small></p>
+    li = "".join(f'<li>{logo(a)}<span><b>{esc(t)}</b><small>{esc(n)}</small></span>{state(t, g)}</li>' for a, t, n, g in rows)
+    return f'''<div class="board" role="group" aria-label="Sample you can try: {esc(label)}"><p class="board-h"><img class="face" src="/img/telos.webp" alt="" width="30" height="30"><b>{esc(label)}</b><small>Sample</small></p>
         <p class="board-n"><strong>{esc(big)}</strong><span>{esc(sub)}</span></p><ul>{li}</ul></div>'''
 
 
@@ -263,7 +274,7 @@ def integration(a):
     others = [x for x in APPS if x["group"] == a["group"] and x is not a] + [x for x in APPS if x["group"] != a["group"]]
     telos = '<img class="face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy">'
     does = f'<div><h3>It can change</h3><ul>{chips(a["changes"])}</ul></div>' if writes and not social else f'<div><h3>It can do</h3><ul>{chips(["Write posts in your voice", "Plan the whole week", "Schedule what you approve"] if social else ["Write notes and summaries", "List to-dos with owners", "Draft emails and updates"])}</ul></div>'
-    asks = "".join(f'<li data-at="{200 + i * 350}">{esc(q)}</li>' for i, q in enumerate(tries))
+    asks = "".join(f'<li data-at="{200 + i * 350}"><a href="{ASK.format(urllib.parse.quote(q))}">{esc(q)}{ARROW}</a></li>' for i, q in enumerate(tries))
     return h + f'''<main id="top" class="so">
   <section class="so-app"><div class="wrap"><div>{crumb}<p class="so-mark" aria-hidden="true">{logo(name, 44)}</p><h1>{esc(a["h1"][0])} <span class="clay">{esc(a["h1"][1])}</span></h1><p class="lead">{esc(a["lead"])}</p>{ctas(("See all apps", "/integrations/"))}<p class="hero-note">Free for 14 days. Included in every plan.</p></div>
     <div class="scene" role="img" aria-label="{html.escape(f"Sample chat. {who} asks: {ask} Telos answers: {answer}")}">{chat("", who, ask, answer, rows, None, True)}</div></div></section>

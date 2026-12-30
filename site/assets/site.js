@@ -145,4 +145,115 @@
     countTo(el, to, suf);
   }), { threshold: .6 });
   $$('.countup').forEach(el => cio.observe(el));
+
+  /* Motion. The styles are at the end of site.css. */
+  // Little rays around whatever was just approved, like the sun in the logo. home.js uses it too.
+  const burst = window.sunburst = el => {
+    if (reduce || !el.animate) return;
+    const r = el.getBoundingClientRect(), x = r.left + r.width / 2 + scrollX, y = r.top + r.height / 2 + scrollY;
+    for (let i = 0; i < 12; i++) {
+      const ray = document.createElement('i'), a = i * 30;
+      ray.className = 'ray'; ray.style.left = x + 'px'; ray.style.top = y + 'px';
+      /* The rays start on the button's edge, so a wide button gets a wide sun. */
+      const turn = a * Math.PI / 180, at = d => `translate(${Math.sin(turn) * (r.width / 2 + d)}px, ${-Math.cos(turn) * (r.height / 2 + d)}px) rotate(${a}deg)`;
+      document.body.append(ray);
+      ray.animate([{ transform: at(2) + ' scaleY(.3)', opacity: 1 }, { transform: at(16), opacity: 1, offset: .55 }, { transform: at(26) + ' scaleY(.1)', opacity: 0 }], { duration: 650, easing: 'ease-out' }).onfinish = () => ray.remove();
+    }
+  };
+
+  /* the board beside a headline: approve the work yourself */
+  $$('.board [data-yes]').forEach(b => b.addEventListener('click', () => {
+    const done = document.createElement('em');
+    done.className = 'so-tag ok'; done.textContent = 'Approved'; done.tabIndex = -1;
+    burst(b);
+    b.replaceWith(done); done.focus({ preventScroll: true });
+  }));
+  document.addEventListener('click', e => { const b = e.target.closest('#uc-yes'); if (b) burst(b); }, true);
+
+  $$('.final:not(.dawn)').forEach(f => { const sun = document.createElement('i'); sun.className = 'f-sun'; sun.setAttribute('aria-hidden', 'true'); f.append(sun); });
+  const rise = new IntersectionObserver(es => es.forEach(e => e.target.lastElementChild.classList.toggle('up', e.isIntersecting)), { threshold: .45 });
+  $$('.final:not(.dawn)').forEach(f => rise.observe(f));
+
+  if (reduce) return;
+
+  /* numbers count up to themselves: $214,000 or 1,000 credits */
+  const countUp = el => {
+    const text = el.textContent, m = text.match(/\d[\d,]*(\.\d+)?/);
+    if (!m || el.children.length) return;
+    const to = +m[0].replace(/,/g, ''), dec = (m[1] || '.').length - 1, t0 = performance.now(), dur = 1300;
+    const show = v => text.replace(m[0], v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }));
+    (function f(t) {
+      const k = Math.min(1, Math.max(0, (t - t0 - 250) / dur));
+      el.textContent = k < 1 ? show(to * (1 - Math.pow(1 - k, 4))) : text;
+      if (k < 1) requestAnimationFrame(f);
+    })(t0);
+  };
+  $$('.board-n strong, .pr-credits b').forEach(countUp);
+
+  /* what is below the screen waits, then arrives in turn */
+  const below = el => el.getBoundingClientRect().top > innerHeight * .92;
+  const words = h => {
+    let i = 0;
+    h.was = h.innerHTML;
+    [h, ...$$('.clay', h)].forEach(box => [...box.childNodes].forEach(n => {
+      if (n.nodeType !== 3) return;
+      const parts = n.data.split(/(\s+)/).filter(Boolean).map(w => {
+        if (!w.trim()) return ' ';
+        const s = document.createElement('span');
+        s.className = 'wd'; s.textContent = w; return s;
+      });
+      n.replaceWith(...parts);
+    }));
+    $$('.wd', h).forEach(w => w.style.setProperty('--i', i++));
+  };
+  const show = new IntersectionObserver(es => {
+    let i = 0;
+    es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      show.unobserve(el);
+      if (!el.was) el.style.setProperty('--i', Math.min(i++, 9));
+      el.classList.add('go');
+      /* Everything goes back to how it was written, so hovers and copied text work as before. */
+      setTimeout(() => { if (el.was) el.innerHTML = el.was; el.classList.remove('mv', 'go', 'pop', 'side'); el.style.removeProperty('--i'); }, 1700);
+    });
+  }, { threshold: .12, rootMargin: '0px 0px -5% 0px' });
+  const wait = (sel, kind) => $$(sel).filter(el => below(el) && !el.closest('.rv, .scene, .mv, .dd, footer')).forEach(el => { el.classList.add('mv'); if (kind) el.classList.add(kind); show.observe(el); });
+  $$('main h2.big').filter(h => below(h) && !h.closest('.rv')).forEach(h => { words(h); show.observe(h); });
+  wait('.so-tile .app-logo, .belt span, .bchip', 'pop');
+  wait('.ticks li, .can li, .pr-list li, .promise li, .pr-table tbody tr, .asks li, .dir-tabs button', 'side');
+  wait('.cell, .so-tile, .bento article, .three > li, .nsteps li, .uc-card, .uc-steps li, .uc-fact, .pcard, .pr-pack, .pr-all > div, .pr-talk, .icard, .acard, .win, .dir-box, .post-cta, .lead, .more, .final .hero-ctas, .duo > svg, .prose > :is(figure, table, img, .tpl, blockquote.answer), .band-t p');
+  addEventListener('beforeprint', () => $$('.mv, .big').forEach(el => el.classList.add('go')));
+
+  /* the menus' links follow one another */
+  $$('.dd-panel').forEach(p => $$('a', p).forEach((a, i) => a.style.setProperty('--i', Math.min(i, 14))));
+
+  /* the logo strips run faster while you scroll */
+  const strips = $$('.lg-track, .belt, .uc-belt').flatMap(el => el.getAnimations().filter(a => a.animationName !== 'mv-rise'));
+  if (strips.length) {
+    let last = scrollY, speed = 1, raf = 0;
+    const ease = () => {
+      speed += (1 - speed) * .07;
+      if (speed < 1.02) { speed = 1; raf = 0; } else raf = requestAnimationFrame(ease);
+      strips.forEach(a => { a.playbackRate = speed; });
+    };
+    addEventListener('scroll', () => { speed = Math.min(9, speed + Math.abs(scrollY - last) / 40); last = scrollY; if (!raf) raf = requestAnimationFrame(ease); }, { passive: true });
+  }
+
+  /* the first screen leans toward the pointer (--px and --py run from -.5 to .5) */
+  if (matchMedia('(hover: hover)').matches) $$('.so-hero, .home #hero, .so-app, .hero.svc').forEach(h => h.addEventListener('pointermove', e => {
+    const r = h.getBoundingClientRect();
+    h.style.setProperty('--px', ((e.clientX - r.left) / r.width - .5).toFixed(3)); h.style.setProperty('--py', ((e.clientY - r.top) / r.height - .5).toFixed(3));
+  }));
+
+  /* words and numbers that change after a press or a slider answer with a small move */
+  $$('#uc-text, .uc-sum b').forEach(el => new MutationObserver(() => el.animate(el.id ? [{ opacity: 0, translate: '0 10px' }, { opacity: 1, translate: '0 0' }] : [{ scale: 1.07 }, { scale: 1 }], { duration: 350, easing: 'cubic-bezier(.16,1,.3,1)' })).observe(el, { childList: true, characterData: true, subtree: true }));
+
+  /* the app directory deals its apps out again after each choice */
+  const dir = $('#dir');
+  if (dir) {
+    const deal = () => [...dir.children].filter(li => !li.hidden).slice(0, 36).forEach((li, i) => li.animate([{ opacity: 0, translate: '0 14px', scale: .94 }, { opacity: 1, translate: '0 0', scale: 1 }], { duration: 380, delay: i * 14, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'backwards' }));
+    $$('.dir-tabs button, #more').forEach(b => b.addEventListener('click', deal));
+    $('#chat-only').addEventListener('change', deal);
+  }
 })();

@@ -76,6 +76,7 @@
   /* reveal system */
   .rv { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
   .rv.in { opacity: 1; transform: none; }
+  @media (scripting: none) { .rv { opacity: 1; transform: none; } }
 
   .rv-s { transform: scale(.94); }
 
@@ -661,4 +662,69 @@ p.more a:not(.btn) { color: var(--orange-ink); }
   .cells .cell.all { grid-template-columns: minmax(0, 1fr); }
   .nsteps { grid-template-columns: minmax(0, 1fr); margin-top: 36px; } .nsteps li, .nsteps li + li { padding: 18px 0 22px; border-left: 0; } .nsteps li + li { border-top: 1px solid var(--line-2); }
   .nsteps h3 { margin-top: 12px; }
+}
+
+/* Motion, on every page. The idea comes from the logo: the sun comes up as work gets done.
+   It moves translate, scale, rotate and opacity only, so it never fights a hover that uses transform.
+   site.js adds the classes that hide things, so without the script everything shows. */
+.btn-dark { position: relative; overflow: hidden; isolation: isolate; }
+.btn-dark::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 100%; width: 130%; aspect-ratio: 1; border-radius: 50%; background: var(--sunup, #b4562f); translate: -50% 0; transition: translate .55s var(--ease); }
+@media (hover: hover) { .btn-dark:hover::before { translate: -50% -72%; } }
+.btn-dark:focus-visible::before { translate: -50% -72%; }
+.foot-cta .btn-dark { --sunup: var(--clay-soft); } .foot-cta .btn-dark:hover { background: var(--ivory); color: var(--ink); }
+.ray { position: absolute; z-index: 90; width: 4px; height: 14px; margin: -7px 0 0 -2px; border-radius: 3px; background: var(--clay); pointer-events: none; }
+.final { overflow: hidden; }
+.f-sun { position: absolute; z-index: 0; left: 50%; bottom: 0; width: min(280px, 60vw); aspect-ratio: 2; border-radius: 999px 999px 0 0; background: var(--clay); translate: -50% 101%; }
+.f-sun.up { translate: -50% 0; transition: translate 1.6s var(--ease); }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* one page hands over to the next */
+  @view-transition { navigation: auto; }
+  .nav { view-transition-name: nav; }
+  ::view-transition-old(root) { animation: mv-out .16s ease-in both; }
+  ::view-transition-new(root) { animation: mv-in .3s ease-out both; }
+  @keyframes mv-out { to { opacity: 0; } }
+  @keyframes mv-in { from { opacity: 0; } }
+  @keyframes mv-rise { from { opacity: 0; translate: 0 34px; } }
+  @keyframes mv-word { from { opacity: 0; translate: 0 .55em; rotate: 4deg; } }
+  @keyframes mv-card { from { opacity: 0; translate: var(--from-x, 60px) 40px; rotate: var(--lean, 3deg); } }
+  @keyframes mv-pop { 0% { opacity: 0; scale: .5; } 60% { opacity: 1; scale: 1.08; } }
+  @keyframes mv-side { from { opacity: 0; translate: -22px 0; } }
+
+  /* the first screen arrives line by line. No script, so it never waits for one. */
+  main > :is(section, header):first-of-type :is(.crumb, h1, .lead, .dek, .hero-ctas, .hero-note, .uc-small, .uc-with, .uc-by, .chips) { animation: mv-rise .8s var(--ease) backwards; }
+  main > :is(section, header):first-of-type h1 { animation-delay: .04s; }
+  main > :is(section, header):first-of-type h1 .clay { animation: mv-rise .9s var(--ease) .18s backwards; }
+  main > :is(section, header):first-of-type :is(.lead, .dek) { animation-delay: .22s; }
+  main > :is(section, header):first-of-type :is(.hero-ctas, .chips) { animation-delay: .32s; }
+  main > :is(section, header):first-of-type :is(.hero-note, .uc-small, .uc-with, .uc-by) { animation-delay: .42s; }
+  :is(.board, .so-app .scene, .hero .askwin, .uc-demo, .book-form) { animation: mv-card 1.1s var(--ease) .2s backwards; }
+  @media (max-width: 1420px) { :root { --from-x: 0px; --lean: 0deg; } }
+  .pr-card { animation: mv-rise .9s var(--ease) .3s backwards; } .pr-card:nth-child(2) { animation-delay: .4s; } .pr-card:nth-child(3) { animation-delay: .5s; }
+  .pr-tag { animation: mv-pop .6s var(--ease) 1s backwards; }
+  :is(.board, .ask-in ul, .uc-rows, .bk-steps) li { animation: mv-side .6s var(--ease) backwards; animation-delay: calc(.55s + var(--n, 0) * .13s); }
+  :is(.board, .ask-in ul, .uc-rows, .bk-steps) li:nth-child(2) { --n: 1; } :is(.board, .ask-in ul, .uc-rows, .bk-steps) li:nth-child(3) { --n: 2; } :is(.board, .ask-in ul, .uc-rows, .bk-steps) li:nth-child(n+4) { --n: 3; }
+
+  /* further down: site.js marks what is still below the screen, and it arrives when you reach it */
+  .mv { opacity: 0; }
+  .mv.go { animation: mv-rise .8s var(--ease) calc(var(--i, 0) * 70ms) backwards; opacity: 1; }
+  .mv.go.pop { animation-name: mv-pop; animation-duration: .6s; } .mv.go.side { animation-name: mv-side; animation-duration: .6s; }
+  .wd { display: inline-block; opacity: 0; transform-origin: 0 100%; }
+  .go > .wd, .go .clay > .wd { opacity: 1; animation: mv-word .75s var(--ease) calc(var(--i) * 55ms) backwards; }
+
+  /* big pictures lift up to you as you scroll, where the browser can tie motion to the scroll */
+  @supports (animation-timeline: view()) {
+    :is(.band, .panel, .uc-prompt, .uc-calc) { animation: mv-lift linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; }
+    @keyframes mv-lift { from { translate: 0 70px; scale: .93; } }
+  }
+
+  /* things answer the pointer */
+  @media (hover: hover) {
+    .cell .app-logo, .so-tile > :first-child, .dir-a .app-logo, .belt span, .uc-belt .app-logo, .uc-card .app-logo, .lg .app-logo { transition: scale .35s cubic-bezier(.3,1.6,.5,1), rotate .35s cubic-bezier(.3,1.6,.5,1); }
+    a.cell:hover .app-logo, a.so-tile:hover > :first-child, a.dir-a:hover .app-logo, .uc-card:hover .app-logo, .lg:hover .app-logo { scale: 1.18; rotate: -6deg; }
+    .belt span:hover { scale: 1.16; rotate: -5deg; }
+    a.so-tile, a.cell > b, .pr-card { transition: translate .35s var(--ease), background .2s, box-shadow .2s; }
+    a.so-tile:hover, .pr-card:hover { translate: 0 -4px; } a.cell:hover > b { translate: 5px 0; }
+    .dd.open .dd-panel a { animation: mv-rise .45s var(--ease) backwards; animation-delay: calc(var(--i, 0) * 18ms); }
+  }
 }
