@@ -203,17 +203,14 @@ export function Icon({ name, small, className = "" }: { name: IconName; small?: 
   );
 }
 
-/** The Morning Telos mark: four clay bars, as on the current app. */
+/** The Morning Telos mark: the sun coming up over a cup of coffee. */
 export function Mark() {
   return (
     <span className="logo" aria-hidden="true">
-      <svg viewBox="0 0 28 20">
-        <g fill="#D97757">
-          <rect x="8" y="0" width="12" height="4" />
-          <rect x="4" y="4" width="20" height="4" />
-          <rect x="0" y="8" width="28" height="4" />
-          <rect x="0" y="16" width="28" height="4" />
-        </g>
+      <svg viewBox="8 16 82.5 69">
+        <path d="M19 38A22 22 0 0 1 63 38Z" fill="#d97757" />
+        <path d="M12 45H70A3 3 0 0 1 73 48V57A28 28 0 0 1 45 85H37A28 28 0 0 1 9 57V48A3 3 0 0 1 12 45Z" fill="#fcfbf9" />
+        <path d="M71 51H76A9.5 9.5 0 0 1 76 70H67" fill="none" stroke="#fcfbf9" strokeWidth="8" />
       </svg>
     </span>
   );

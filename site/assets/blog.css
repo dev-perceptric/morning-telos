@@ -9,7 +9,8 @@
 .dek { margin-top: 24px; font-size: 19px; line-height: 1.55; color: var(--ink-3); max-width: 58ch; text-wrap: pretty; }
 .byline { display: flex; align-items: center; gap: 12px; margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--line-2); }
 .byline .av { width: 42px; height: 42px; border-radius: 50%; background: var(--ink); display: grid; place-items: center; flex: none; }
-.byline .av .mark { grid-template-columns: repeat(7, 3px); grid-auto-rows: 3px; }
+.byline .av .mark { color: var(--ivory); }
+.byline .av .mark svg { height: 19px; }
 .byline b { display: block; font-size: 15px; font-weight: 600; }
 .byline small { font-size: 13.5px; color: var(--ink-3); }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; align-items: center; }
@@ -177,7 +178,8 @@
 .prose .offer .btn:hover { background: var(--clay); color: #fff; }
 .promo { display: flex; gap: 14px; align-items: flex-start; border-left: 3px solid var(--clay); padding: 10px 0 10px 20px; }
 .promo .pm-mark { width: 34px; height: 34px; border-radius: 50%; background: var(--ink); display: grid; place-items: center; flex: none; margin-top: 2px; }
-.promo .pm-mark .mark { grid-template-columns: repeat(7, 2px); grid-auto-rows: 2px; }
+.promo .pm-mark .mark { color: var(--ivory); }
+.promo .pm-mark .mark svg { height: 14px; }
 .prose .promo p { margin: 0; font-size: 16.5px; color: var(--ink-2); }
 
 .side-cta .side-alt { display:block; margin-top:10px; font-size:13px; color:#c2c0b6; text-align:center; text-decoration:underline; text-underline-offset:3px; }
