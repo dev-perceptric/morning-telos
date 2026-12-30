@@ -98,7 +98,7 @@ def build(p):
         <p class="hero-note">{p["proof"]}</p>
       </div>
       <div class="askwin" role="img" aria-label="A sample chat with Telos"><div class="win-h">{FACE.format(28)}<b>Telos</b><span>Sample</span></div>
-        <div class="ask-in"><p class="td-me">What did you get done this morning?</p><p>Four things so far. Here&rsquo;s the list.</p><ul>{done}</ul><p class="ask-ok">You gave each one your OK.</p></div></div>
+        <div class="ask-in"><p class="td-me">What did you get done this morning?</p><p>Four things so far. Here&rsquo;s the list.</p><ul>{done}</ul><p class="ask-ok">You gave each one your approval.</p></div></div>
     </div>
   </section>
 

@@ -475,7 +475,7 @@ def page(p):
     <div class="uc-facts">
       <div class="uc-fact">{figure("plug")}<h3>What you {"connect" if p["apps"] else "need"}</h3>{f'<div class="uc-apps">{chips(p["apps"] + p["or"])}</div>' if p["apps"] else ""}<p>{esc(p["apps_note"])}</p></div>
       <div class="uc-fact">{figure("clock")}<h3>When it runs</h3><p>{esc(p["runs"])}</p></div>
-      <div class="uc-fact">{figure("gate")}<h3>What needs your OK</h3><p>{esc(p["ok"])}</p></div>
+      <div class="uc-fact">{figure("gate")}<h3>What needs your approval</h3><p>{esc(p["ok"])}</p></div>
     </div>
   </div></section>
 

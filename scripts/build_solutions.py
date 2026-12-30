@@ -42,7 +42,7 @@ MICROSOFT = {"Outlook", "Microsoft Teams", "Microsoft Excel", "OneDrive", "Share
 BUBBLE = '<svg viewBox="0 0 24 24" role="img" aria-label="Works in chat"><path d="M4 11.5a7.5 7.5 0 0 1 7.5-7.5h1a7.5 7.5 0 0 1 0 15H5.5L4 20.5z"/></svg>'
 CLOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>'
 CURSOR = '<svg class="cur" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.5L10 19z"/></svg>'
-OK = ("Do we approve what it does?", "Yes. Telos drafts the work and asks for an OK before it sends or changes anything. When you trust a job, you can switch it to autopilot.")
+OK = ("Do we approve what it does?", "Yes. Telos drafts the work and asks for approval before it sends or changes anything. When you trust a job, you can switch it to autopilot.")
 CSS = '<link rel="stylesheet" href="/assets/home.css">\n<link rel="stylesheet" href="/assets/solutions.css">\n'
 SCRIPTS = '  <script src="/assets/figures.js" defer></script>\n  <script src="/assets/home.js" defer></script>\n'
 
@@ -70,7 +70,7 @@ def head(title, desc, path, trail, faqs=()):
 def board(hero):
     """The window beside a page's headline: one number and four pieces of work."""
     label, big, sub, rows = hero
-    li = "".join(f'<li>{logo(a)}<span><b>{esc(t)}</b><small>{esc(n)}</small></span><em class="so-tag{" warm" if g == "Needs your OK" else ""}">{esc(g)}</em></li>' for a, t, n, g in rows)
+    li = "".join(f'<li>{logo(a)}<span><b>{esc(t)}</b><small>{esc(n)}</small></span><em class="so-tag{" warm" if g == "Needs your approval" else ""}">{esc(g)}</em></li>' for a, t, n, g in rows)
     return f'''<div class="board" role="img" aria-label="Sample: {esc(label)}"><p class="board-h"><img class="face" src="/img/telos.webp" alt="" width="30" height="30"><b>{esc(label)}</b><small>Sample</small></p>
         <p class="board-n"><strong>{esc(big)}</strong><span>{esc(sub)}</span></p><ul>{li}</ul></div>'''
 
@@ -204,7 +204,7 @@ def integrations():
     faqs = [("How do we connect an app?", "An admin opens Integrations in Telos, picks the app and signs in. Apps you use in automations connect while Telos builds the automation, and some of those ask for a key from the app\u2019s settings. You can disconnect any of them later."),
             ("What does \"Works in chat\" mean?", f"Telos can work with those {CHAT} apps right from a chat: ask a question, or ask for a change and approve it. You can use the others in automations, which run by themselves on a schedule or when something happens."),
             ("What if our app isn't here?", "Tell Telos what you use, and it will suggest a way. It can also work from an email or a sheet your app sends."),
-            ("Can Telos delete things?", "Deleting stays in the app itself. Telos reads, adds and updates, and each change waits for your OK until you choose autopilot."), SECURITY]
+            ("Can Telos delete things?", "Deleting stays in the app itself. Telos reads, adds and updates, and each change waits for your approval until you choose autopilot."), SECURITY]
     h, crumb = head("Integrations: Connect the Apps Your Team Uses | Morning Telos", f"Connect Telos to more than {MANY} apps, like Gmail, Slack, HubSpot, Salesforce, Notion and QuickBooks. Ask questions, get work done and build automations.", "/integrations/", [("Home", "/"), ("Integrations", "/integrations/")], faqs)
     wall = [n for n in POPULAR if n != "OpenAI"][:60]
     cell = lambda n: f'<span>{logo(n, 34)}</span>'
@@ -236,7 +236,7 @@ def approve(name, d, mark):
     """A change that waits: what it is, its three details and the button."""
     title, lines, button = d
     li = "".join(f'<div data-at="{300 + i * 250}"><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for i, (k, v) in enumerate(lines))
-    return f'''<div class="scene" role="img" aria-label="{html.escape(f"Sample: {title}, waiting for your OK")}"><div class="ap"><p class="ap-h">{mark}<b>{esc(title)}</b><em class="so-tag warm">Needs your OK</em></p><dl>{li}</dl>
+    return f'''<div class="scene" role="img" aria-label="{html.escape(f"Sample: {title}, waiting for your approval")}"><div class="ap"><p class="ap-h">{mark}<b>{esc(title)}</b><em class="so-tag warm">Needs your approval</em></p><dl>{li}</dl>
           <div class="acts swap"><div><button class="btn btn-dark" type="button" tabindex="-1" data-press="1500">{esc(button)}</button><span class="btn btn-ghost">Edit</span></div><span class="sent">{TICK}Done</span></div></div>{CURSOR}</div>'''
 
 
@@ -253,7 +253,7 @@ def integration(a):
     who, ask, answer, rows, change, auto, tries = SHOW[name]
     writes = bool(a["changes"])
     social = name in ("LinkedIn", "Instagram", "TikTok")
-    can = f"It can {join([c[0].lower() + c[1:] for c in a['changes']])}. Each change waits for your OK, until you choose autopilot." if writes else f"It only reads {name}. Anything it writes for you in another app waits for your OK."
+    can = f"It can {join([c[0].lower() + c[1:] for c in a['changes']])}. Each change waits for your approval, until you choose autopilot." if writes else f"It only reads {name}. Anything it writes for you in another app waits for your approval."
     faqs = [(f"How do I connect {name}?", f"Open social accounts in Telos and sign in to {name}. An owner or admin can do it in a few clicks." if social else f"Open Integrations in Telos, pick {name} and sign in. An owner or admin can do it in a few clicks." + (" Some companies ask their Microsoft admin to approve new apps first." if name in MICROSOFT else "")),
             (f"What can Telos do in {name}?", f"It reads {join([r[0].lower() + r[1:] if not r.startswith(('Google', 'Meta')) else r for r in a['reads']])}. " + can),
             *a["faqs"], (f"Does the {name} integration cost extra?", "It's included in every plan. Telos is free for 14 days, and all you need is an email address. After that, Starter is $49 a month and Pro is $149 a month."),
@@ -267,7 +267,7 @@ def integration(a):
     return h + f'''<main id="top" class="so">
   <section class="so-app"><div class="wrap"><div>{crumb}<p class="so-mark" aria-hidden="true">{logo(name, 44)}</p><h1>{esc(a["h1"][0])} <span class="clay">{esc(a["h1"][1])}</span></h1><p class="lead">{esc(a["lead"])}</p>{ctas(("See all apps", "/integrations/"))}<p class="hero-note">Free for 14 days. Included in every plan.</p></div>
     <div class="scene" role="img" aria-label="{html.escape(f"Sample chat. {who} asks: {ask} Telos answers: {answer}")}">{chat("", who, ask, answer, rows, None, True)}</div></div></section>
-  <section class="sec"><div class="wrap"><h2 class="big mid">More done in {esc(name)}, with your OK.</h2><div class="bento">
+  <section class="sec"><div class="wrap"><h2 class="big mid">Get more done in {esc(name)}.</h2><div class="bento">
     <article class="b1"><h3>{"It writes the update." if writes else "It writes the next step."} You say yes.</h3>{approve(name, change, logo(name, 28) if writes else telos)}</article>
     <article class="b2"><h3>It runs while you do other work.</h3>{flow(auto)}</article>
     <article class="b3 asks"><h3>Try asking</h3><ul class="scene">{asks}</ul></article>

@@ -1,6 +1,6 @@
 """The words on the integration pages (site/integrations/). scripts/build_solutions.py draws them.
 APPS are the apps people connect on the Integrations page in the app. What each one can read and change follows
-web/src/lib/composio/catalog.ts and kindOf in actions.ts: nothing deletes, and each change waits for an OK.
+web/src/lib/composio/catalog.ts and kindOf in actions.ts: nothing deletes, and each change waits for approval.
 The sample screens, and the pages for 25 more apps, are in app_demos.py."""
 
 
@@ -14,7 +14,7 @@ APPS = [
       ["Contacts and companies", "Deals and pipelines", "Notes and tasks", "Owners and stages"], ["Add or update a contact", "Move a deal to a new stage", "Add a note or a task", "Create a deal"],
       jobs=["brief-me-before-every-call", "clean-up-the-pipeline", "weekly-pipeline-report"]),
     A("Salesforce", "CRM and sales", "Account briefs and opportunity updates", ("Salesforce answers,", "in plain words."),
-      "Ask about any account or opportunity, and Telos finds it. When something needs an update, it writes the change for your OK.",
+      "Ask about any account or opportunity, and Telos finds it. When something needs an update, it writes the change for your approval.",
       ["Leads and contacts", "Accounts", "Opportunities and stages", "Tasks and notes"], ["Add or update a lead", "Update an opportunity", "Add a note or a task", "Add a contact to an account"],
       jobs=["track-deals-closing-this-month", "warn-about-deals-at-risk", "brief-me-before-every-call"]),
     A("Pipedrive", "CRM and sales", "Follow-ups and a Monday call list", ("Every Pipedrive deal", "has a next step."),

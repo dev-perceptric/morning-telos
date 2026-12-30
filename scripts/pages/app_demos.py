@@ -3,7 +3,7 @@ scripts/build_solutions.py draws them.
 
 SHOW[app] = (who asks, question, answer, three rows, change, automation, three questions to try)
   a row         (app, title, note, tag)
-  the change    (title, three (label, value) lines, button): what waits for an OK. It is one the app's page lists.
+  the change    (title, three (label, value) lines, button): what waits for approval. It is one the app's page lists.
   automation    (name, when it runs, three (app, step) lines)
 Companies, people and numbers in them are made up."""
 from .integrations import A
@@ -64,7 +64,7 @@ NEW = [
     A("Stripe", "Docs and finance", "Payments explained and invoices prepared", ("Stripe numbers,", "explained each morning."),
       "Telos tells you what came in, which payments need a retry and how subscriptions are moving.",
       ["Payments and balances", "Customers", "Subscriptions", "Invoices"], ["Prepare an invoice", "Add a customer", "Make a payment link"],
-      [("Can it refund or charge a customer?", "Refunds, charges and payouts stay with your team in Stripe. Telos shows you what happened and can prepare an invoice or a payment link for your OK.")], ["weekly-cash-summary", "check-for-missed-billing", "list-who-owes-you-money"]),
+      [("Can it refund or charge a customer?", "Refunds, charges and payouts stay with your team in Stripe. Telos shows you what happened and can prepare an invoice or a payment link for your approval.")], ["weekly-cash-summary", "check-for-missed-billing", "list-who-owes-you-money"]),
     A("Square", "Docs and finance", "Daily sales and your best sellers", ("Square sales,", "in one short message."),
       "Get yesterday's sales, your busiest hours and your best sellers before the doors open.",
       ["Orders and sales", "Customers", "Items and stock", "Locations"], ["Add or update a customer", "Update an item", "Change a stock count"],
@@ -123,7 +123,7 @@ SHOW = {
     "Zendesk": ("Sam", "What are customers asking about this week?", "Delivery dates came up 34 times, twice as often as last week. Most ask where to find tracking.",
         [("Zendesk", "Where's my order?", "34 tickets, mostly tracking", "Up 2x"), ("Zendesk", "Changing an address", "12 tickets", "Same"), ("Zendesk", "Returns", "9 tickets", "Down")],
         ("Reply to ticket 4821", [("Customer", "Dana Reed"), ("Answer", "Tracking link and delivery day"), ("Source", "Your shipping guide")], "Send reply"),
-        ("Fast first replies", "When a ticket comes in", [("Zendesk", "Read the question"), ("Notion", "Find the answer in your docs"), ("Zendesk", "Save a reply for your OK")]),
+        ("Fast first replies", "When a ticket comes in", [("Zendesk", "Read the question"), ("Notion", "Find the answer in your docs"), ("Zendesk", "Save a reply for your approval")]),
         ["Which tickets have waited longest?", "Write a help article about tracking.", "How fast did we reply last week?"]),
     "Slack": ("Leo", "@Telos what did the team finish this week?", "The new checkout went live, and two customers came back. Here's a short update you can share.",
         [("Linear", "New checkout", "Live since Wednesday", "Done"), ("Salesforce", "Two customers returned", "$31,000 a year", "Won"), ("Notion", "Help center", "14 of 20 pages written", "70%")],
@@ -193,7 +193,7 @@ SHOW = {
     "Instagram": ("Maya", "Plan next week around the spring menu.", "Five posts, built around the three new dishes. Captions are ready to read.",
         [("Instagram", "Pea and mint soup", "Monday, 11am, photo", "Ready"), ("Instagram", "Meet the chef", "Wednesday, 5pm, video", "Ready"), ("Instagram", "Three new dishes", "Friday, 11am, carousel", "Ready")],
         ("Schedule Monday's post", [("Photo", "Pea and mint soup"), ("Caption", "Spring starts with this bowl."), ("When", "Monday, 11am")], "Schedule it"),
-        ("Good reviews, shared", "When a great review comes in", [("Google Business Profile", "Read the review"), ("Instagram", "Write a caption around it"), ("Slack", "Ask for your OK")]),
+        ("Good reviews, shared", "When a great review comes in", [("Google Business Profile", "Read the review"), ("Instagram", "Write a caption around it"), ("Slack", "Ask for your approval")]),
         ["What did people like most last month?", "Write a caption for this photo.", "Plan a giveaway for our birthday."]),
     "Facebook": ("Sam", "Did anyone ask something on our Page?", "Four questions since yesterday. I've written an answer to each one.",
         [("Facebook", "Are you open on Sunday?", "From Dana, yesterday", "Answer ready"), ("Facebook", "Do you ship to Canada?", "From Ivan, this morning", "Answer ready"), ("Facebook", "Two about parking", "On the event post", "Answer ready")],
@@ -226,7 +226,7 @@ SHOW = {
         ("Move 14 receipts into one folder", [("From", "Downloads"), ("To", "Receipts, January"), ("Files", "14 PDFs")], "Move them"),
         ("Signed papers, filed", "When an email has a signed PDF", [("Outlook", "Spot the signed file"), ("OneDrive", "Save it in Contracts"), ("Microsoft Teams", "Tell the team")]),
         ["Where's the latest price list?", "Sum up the January board pack.", "Which files did we change this week?"]),
-    "SharePoint": ("Tom", "What's our policy on working from abroad?", "Up to 20 days a year, with your manager's OK. You fill in one form two weeks ahead.",
+    "SharePoint": ("Tom", "What's our policy on working from abroad?", "Up to 20 days a year, with your manager's approval. You fill in one form two weeks ahead.",
         [("SharePoint", "Working from abroad", "HR site, updated in October", "Source"), ("SharePoint", "Request form", "Two weeks before you go", "Form"), ("SharePoint", "Travel cover", "Who to call", "Related")],
         ("Add a supplier to the list", [("List", "Approved suppliers"), ("Name", "Paper Lane Print"), ("Status", "Checked, January 8")], "Add the item"),
         ("Ask HR, answered", "When someone asks in Teams", [("Microsoft Teams", "Read the question"), ("SharePoint", "Find the policy"), ("Microsoft Teams", "Prepare the answer with a link")]),
@@ -284,7 +284,7 @@ SHOW = {
     "Attio": ("Maya", "Brief me on Lumen Labs before my 11am.", "They're 60 people, and Ivy runs the project. Last time, she asked about setup time.",
         [("Attio", "Ivy Chen", "Head of Operations", "Your contact"), ("Attio", "Lumen Labs", "$48,000 deal, in review", "Open"), ("Attio", "Last note", "How long does setup take?", "Bring this up")],
         ("Add a note to Lumen Labs", [("From", "Today's call"), ("Says", "Setup is OK in two weeks"), ("Task", "Send the plan by Friday")], "Update Attio"),
-        ("Records filled in", "When a company is added", [("Attio", "Read the new record"), ("Attio", "Suggest the missing details"), ("Slack", "Ask for your OK")]),
+        ("Records filled in", "When a company is added", [("Attio", "Read the new record"), ("Attio", "Suggest the missing details"), ("Slack", "Ask for your approval")]),
         ["Who do we know at Orbit Health?", "Which deals have no next step?", "List companies we haven't talked to since fall."]),
     "Zoho CRM": ("Tom", "Which leads should I look at first?", "Three match your best customers. Fennel asked for a price an hour ago.",
         [("Zoho CRM", "Fennel", "Asked for a price today", "First"), ("Zoho CRM", "Alder", "40 people, right size", "Good fit"), ("Zoho CRM", "Moss Hotels", "Three sites", "Good fit")],
@@ -304,7 +304,7 @@ SHOW = {
     "Google Business Profile": ("Grace", "Any new reviews this week?", "Five, and four of them have five stars. Omar waited a while on Saturday, so I wrote a kind reply first.",
         [("Google Business Profile", "Omar, 3 stars", "Good food, long wait", "Reply ready"), ("Google Business Profile", "Dana, 5 stars", "Loved the lemon cake", "Reply ready"), ("Google Business Profile", "Three others", "5 stars each", "Replies ready")],
         ("Reply to Omar's review", [("Stars", "3 of 5"), ("Says", "Thank you, and sorry about the wait"), ("Offers", "Our calmer hours, 2 to 4")], "Post the reply"),
-        ("Hours, always right", "The week before a holiday", [("Google Calendar", "Read your holiday hours"), ("Google Business Profile", "Prepare the new hours"), ("Slack", "Ask for your OK")]),
+        ("Hours, always right", "The week before a holiday", [("Google Calendar", "Read your holiday hours"), ("Google Business Profile", "Prepare the new hours"), ("Slack", "Ask for your approval")]),
         ["What do people praise most?", "Which days bring the most calls?", "Write a post about the spring menu."]),
     "Mailchimp": ("Sam", "Draft this month's newsletter.", "Here it is, built around the spring menu. I used your best subject line as a guide.",
         [("Mailchimp", "Subject", "Three new dishes, one is a secret", "Draft"), ("Mailchimp", "Audience", "Regulars, 2,140 people", "Picked"), ("Mailchimp", "Best time", "Thursday, 10am", "Suggested")],
