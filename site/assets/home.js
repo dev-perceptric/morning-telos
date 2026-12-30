@@ -12,7 +12,7 @@
     const left = rows.filter(r => !r.classList.contains('ok')).length;
     stage.style.setProperty('--up', rows.length - left);
     box.classList.toggle('all', !left);
-    text.textContent = left ? `${left} ${left === 1 ? 'thing is' : 'things are'} ready for your yes` : 'All done. Enjoy your coffee.';
+    text.textContent = left ? `${left} ${left === 1 ? 'thing is' : 'things are'} ready for your OK` : 'All done. Your teams are ahead.';
   };
   let touched = false;
   rows.forEach((row, i) => row.querySelector('.yes').addEventListener('click', e => {

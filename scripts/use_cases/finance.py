@@ -717,7 +717,7 @@ DEPT = {
     "name": "Finance",
     "short": "Invoices, cash and receipts, explained in plain words.",
     "title": "AI for Small Business Finance: 20 Jobs | Morning Telos",
-    "desc": "Twenty money jobs Telos can do for a small business, from invoice reminders to cash summaries. You approve every email. Try one free for 14 days.",
+    "desc": "Twenty money jobs Telos can do for your company, from invoice reminders to cash summaries. You approve every email. Try one free for 14 days.",
     "h1": ("Get paid sooner.", "Plan with ease."),
     "lead": "Spend less time on the books and more on the business. Telos checks your books, tells you what matters in normal words, and drafts the emails that bring the money in.",
     "figure": "table",

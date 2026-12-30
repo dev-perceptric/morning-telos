@@ -51,7 +51,7 @@ page = head + f'''<main id="top">
       <div class="book-copy">
         <div class="crumb"><a href="/">Home</a> / Book a Telos Session</div>
         <h1>Book your free <span class="clay">Telos Session.</span></h1>
-        <p class="lead">Thirty minutes with a person from Morning Telos. Tell us which jobs eat your week, and we'll help you pick the first one to hand over.</p>
+        <p class="lead">Thirty minutes with a person from Morning Telos. Tell us how your teams work, and we'll help you pick the first job to hand over.</p>
         <ol class="bk-steps">
           <li><span class="n">01</span><div><b>Tell us about your business</b><span>Your name, your company and the job you'd love to hand over.</span></div></li>
           <li><span class="n">02</span><div><b>Pick a time that suits you</b><span>Choose a 30-minute slot on the calendar.</span></div></li>

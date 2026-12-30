@@ -22,7 +22,7 @@ SMALL, BIG = DATA["packs"]
 DAYS = DATA["days"]
 num = "{:,}".format
 
-TITLE = f"Pricing: Your AI Assistant From ${STARTER['price']} a Month | Morning Telos"
+TITLE = f"Pricing: One AI Assistant for Your Company From ${STARTER['price']} a Month | Morning Telos"
 DESC = f"Try Telos free for {DAYS} days with only an email address. Then pick Starter at ${STARTER['price']} a month or Pro at ${PRO['price']}. Cancel anytime."
 
 FAQS = [
@@ -120,11 +120,11 @@ def page():
     head = head.replace(sheet, sheet + "\n" + extra, 1)
 
     cards = "".join([
-        card(TRIAL, "sprout", "Give Telos a few jobs and see.", f"<b>{num(TRIAL['credits'])} credits</b> to try it with", "Start free",
+        card(TRIAL, "sprout", "Try Telos with your team.", f"<b>{num(TRIAL['credits'])} credits</b> to try it with", "Start free",
              ["Telos, with every feature included", "Every app we connect to", "Sign up yourself in minutes", "It asks for your OK before it sends, until you choose autopilot"]),
-        card(STARTER, "table", "For owners handing off the daily work.", f"<b>{num(STARTER['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
+        card(STARTER, "table", "For teams handing off the daily work.", f"<b>{num(STARTER['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
              ["Everything in the trial, every month", f"{STARTER['meetingNotes']} meetings a month with notes written for you", f"{STARTER['leadSearches']} searches a day for new leads", "Buy more credits when you need them"], True),
-        card(PRO, "dominoes", "For busy teams with more to hand off.", f"<b>{num(PRO['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
+        card(PRO, "dominoes", "For companies with more to hand off.", f"<b>{num(PRO['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
              ["Everything in Starter", f"{PRO['meetingNotes']} meetings a month with notes written for you", f"{PRO['leadSearches']} searches a day for new leads", f"{PRO['aiQuestions']} questions checked daily in AI search tools"]),
     ])
     packs = "".join(f'<div class="pr-pack"><svg class="fig" data-level="coins" data-value="{level}" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>{num(k["credits"])} credits</b><span>${k["price"]}, one time</span></div>' for k, level in ((SMALL, .25), (BIG, .95)))
@@ -135,7 +135,7 @@ def page():
         ("AI search questions", "Telos checks daily if AI tools mention you.", "aiQuestions"),
     ])
     both = "".join(f"<div>{U.figure(art)}<h3>{t}</h3><p>{d}</p></div>" for art, t, d in [
-        ("bubbles", "Every kind of job", "Email, leads, meetings, posts, SEO and automations, on every plan."),
+        ("bubbles", "Every team", "Sales, marketing, support, finance and operations, on every plan."),
         ("plug", "Your apps", "Connect Gmail, Slack, HubSpot, QuickBooks and the others at no extra cost."),
         ("dominoes", "Automations", "Jobs that run by themselves, on a schedule or when something happens."),
         ("stamp", "Your OK first", "Telos drafts and you approve. Turn on autopilot if you come to trust it."),
@@ -145,8 +145,8 @@ def page():
     return head + f'''<main id="top" class="pr">
   <section class="pr-hero">
     <div class="wrap">
-      <div class="split"><h1>One assistant for everything, <span class="clay">${STARTER["price"]} a month.</span></h1>
-      <p class="lead">One price covers every kind of job and everyone at your business. Try it free for {DAYS} days first, so you know what you&rsquo;re paying for.</p></div>
+      <div class="split"><h1>One assistant for your whole company, <span class="clay">${STARTER["price"]} a month.</span></h1>
+      <p class="lead">One price covers every team and everyone you invite. Try it free for {DAYS} days first, so you know what you&rsquo;re paying for.</p></div>
       <div class="pr-cards">{cards}</div>
       <p class="pr-note">Prices are in US dollars. Cancel anytime. Already have an account? <a href="https://chat.morningtelos.com/billing"><u>Pick a plan in Billing</u></a></p>
     </div>

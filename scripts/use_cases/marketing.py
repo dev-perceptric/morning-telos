@@ -1192,7 +1192,7 @@ DEPT = {
     "name": "Marketing",
     "short": "Posts, ads, emails and getting found, all from one chat.",
     "title": "AI for Marketing: 33 Jobs to Hand Over | Morning Telos",
-    "desc": "33 marketing jobs Telos can do for a small business, from weekly posts to ad checks. You approve what goes out. Try one free for 14 days.",
+    "desc": "33 marketing jobs Telos can do for your company, from weekly posts to ad checks. You approve what goes out. Try one free for 14 days.",
     "h1": ("Marketing that happens", "even in a busy week."),
     "lead": "Your marketing can keep going while you look after customers. Telos keeps your posts and ads moving, writes your emails, and helps people find you on Google and in AI answers.",
     "figure": "lighthouse",

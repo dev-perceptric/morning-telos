@@ -542,13 +542,13 @@ FIRST = 6
 
 
 def library():
-    hero = (f'<h1>Pick a job. <span class="clay">See it done.</span></h1><p class="lead">{len(PAGES)} jobs Telos can take on, sorted by department. Open one, change the words to fit your business, and try it.</p>'
+    hero = (f'<h1>Work for every team, <span class="clay">ready to hand over.</span></h1><p class="lead">{len(PAGES)} jobs Telos can take on, sorted by department. Open one, change the words to fit your business, and try it.</p>'
             f'<input class="uc-find" type="search" placeholder="Search, like invoices or HubSpot" aria-label="Search the jobs">{jump()}</div><div>{figure("table")}')
     body = '<p class="uc-none wrap" role="status" hidden>No job matches that. Try one word, like email.</p>'
     for i, (k, d) in enumerate(DEPTS.items()):
         jobs = [p for p in PAGES if p["dept"] == k]
         body += f'<section class="uc-dept{" uc-tint" if i % 2 else ""}" id="{k}"><div class="wrap"><div class="uc-dept-h"><h2 class="big">{esc(d["name"])}</h2><a href="/use-cases/{k}/">See all {len(jobs)} {esc(d["name"].lower())} jobs →</a></div><p class="lead">{esc(d["short"])}</p><div class="uc-more">{"".join(card(p, more=i >= FIRST) for i, p in enumerate(jobs))}</div></div></section>'
-    return index_page(f"{len(PAGES)} Jobs Telos Can Do | Morning Telos", "Browse jobs an AI assistant can do for a small business, from chasing invoices to planning posts. Try any of them free for 14 days.", "/use-cases/", [("Home", "/"), ("Use cases", "/use-cases/")], hero, body)
+    return index_page(f"{len(PAGES)} Jobs Telos Can Do | Morning Telos", "Browse jobs one AI assistant can do for every team, from invoice reminders to planning posts. Try any of them free for 14 days.", "/use-cases/", [("Home", "/"), ("Use cases", "/use-cases/")], hero, body)
 
 
 def dept_page(k):

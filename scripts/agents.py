@@ -21,7 +21,7 @@ JOBS = [
 AGENTS = [
     dict(
         key="planning", service_type="AI chief of staff",
-        title="AI Chief of Staff for Small Business | Morning Telos",
+        title="AI Chief of Staff for Your Company | Morning Telos",
         desc="Telos is your AI chief of staff. It reads the apps you connect, answers with real numbers, plans your week and does the jobs you hand it.",
         h1=("Wake up to", "a day that&rsquo;s planned."),
         lead="Telos is your AI chief of staff. It reads the apps you connect, tells you what matters today, and gets started on the jobs you give it.",
@@ -46,7 +46,7 @@ AGENTS = [
         points=["Reports and briefs only read your apps.", "When something needs doing, Telos drafts it and asks for your OK.", "It sees only the apps you connect, and you can disconnect one anytime."],
         rules=[("Gmail", "Read your email", "read"), ("Google Calendar", "Check your calendar", "read"), ("QuickBooks", "Look up invoices", "read"), ("HubSpot", "Update a deal", "ask")],
         faqs=[
-            ("What is an AI chief of staff?", "It&rsquo;s software that sees across your business apps, answers questions, plans your week and helps you follow through. Telos does that for small business owners."),
+            ("What is an AI chief of staff?", "It&rsquo;s software that sees across your business apps, answers questions, plans your week and helps you follow through. Telos does that for your whole company."),
             ("Can Telos send emails or change things?", "Yes, once you say so. It writes the email or the change and shows you the exact words. It goes out with your OK."),
             ("What can it see?", "Only the apps you connect, like Gmail or Outlook, Google Calendar, HubSpot, QuickBooks and Slack. You can disconnect any of them whenever you like."),
             ("How is this different from ChatGPT?", "ChatGPT is great for writing and questions. Telos reads your own apps, remembers what you tell it, and can finish the job in those apps with your OK."),
@@ -57,7 +57,7 @@ AGENTS = [
     ),
     dict(
         key="sales", service_type="AI sales representative",
-        title="AI Sales Rep for Small Business | Morning Telos",
+        title="AI Sales Rep for Your Sales Team | Morning Telos",
         desc="Telos is your AI sales rep. It finds leads, briefs you before calls, follows up on every quote and sends kind invoice reminders, all with your OK.",
         h1=("Every lead gets", "a follow-up."),
         lead="Telos is your AI sales rep. It finds new leads, follows up on every quote and writes kind invoice reminders, so you can spend your time on the work you sold.",
@@ -82,10 +82,10 @@ AGENTS = [
         points=["It quotes only the prices you gave it or the ones already in the deal.", "Every price, date and promise comes from you.", "Edit any draft before it goes out, or skip it."],
         rules=[("Gmail", "Email a customer", "ask"), ("Google Calendar", "Book a meeting", "ask"), ("HubSpot", "Update a deal", "ask"), ("QuickBooks", "Look up open invoices", "read")],
         faqs=[
-            ("What is an AI sales rep?", "It&rsquo;s software that finds leads, writes follow-ups, prepares you for calls and keeps your CRM up to date. Telos does all of that for small businesses."),
+            ("What is an AI sales rep?", "It&rsquo;s software that finds leads, writes follow-ups, prepares you for calls and keeps your CRM up to date. Telos does all of that for your sales team."),
             ("Do I approve emails first?", "Yes. Every email comes to you for an OK first. Once you trust the work, you can turn on autopilot."),
             ("What does it connect to?", "Gmail or Outlook, Google Calendar or Calendly, and HubSpot, Pipedrive or Salesforce. It also works with Google Sheets and QuickBooks."),
-            ("I don&rsquo;t have a CRM. Is that OK?", "Yes. Telos keeps a Leads list in the app with each lead, the next step and the date. For many small businesses that&rsquo;s plenty."),
+            ("I don&rsquo;t have a CRM. Is that OK?", "Yes. Telos keeps a Leads list in the app with each lead, the next step and the date. For many teams that&rsquo;s plenty."),
             ("Where do prices and promises come from?", "From you. It uses the prices you gave it or the ones in the deal, and it asks you about anything else."),
             ("Will it sound like me?", "It writes from the notes you give it about your business and how you talk. You can change any draft, and it remembers what you teach it."),
         ],
@@ -93,7 +93,7 @@ AGENTS = [
     ),
     dict(
         key="support", service_type="AI customer support agent",
-        title="AI Customer Support Agent for Small Business | Morning Telos",
+        title="AI Customer Support Agent for Teams | Morning Telos",
         desc="Telos is your AI customer support agent. It sorts your inbox, writes replies from your own policies and brings refunds and delicate cases to you.",
         h1=("Every customer", "gets an answer."),
         lead="Telos is your AI customer support agent. It sorts the inbox, writes kind replies from your own policies, and brings you only the ones that really need you.",
@@ -129,7 +129,7 @@ AGENTS = [
     ),
     dict(
         key="scheduling", service_type="AI scheduling assistant",
-        title="AI Scheduling Assistant for Small Business | Morning Telos",
+        title="AI Scheduling Assistant for Teams | Morning Telos",
         desc="Telos is your AI scheduling assistant. It finds open times, books meetings, sends reminders and keeps tasks moving in Asana, Trello or Linear.",
         h1=("Meetings booked,", "in one reply."),
         lead="Telos is your AI scheduling assistant. It finds open times, sends friendly reminders, and keeps your tasks moving.",
@@ -165,7 +165,7 @@ AGENTS = [
     ),
     dict(
         key="email", service_type="AI email marketing",
-        title="AI Email Marketing for Small Business | Morning Telos",
+        title="AI Email Marketing for Teams | Morning Telos",
         desc="Telos is your AI email marketer. It writes offers, welcome emails and event invites in your voice, and sends them from your own inbox after you approve.",
         h1=("Campaigns written", "and sent for you."),
         lead="Telos is your AI email marketer. It writes your emails in your voice and sends them from your own inbox after you approve.",
@@ -207,7 +207,7 @@ AGENTS = [
     ),
     dict(
         key="social", service_type="AI social media management",
-        title="AI Social Media Manager for Small Business | Morning Telos",
+        title="AI Social Media Manager for Teams | Morning Telos",
         desc="Telos is your AI social media manager. It plans your week of posts, writes them in your voice, drafts replies to comments and keeps an eye on your ads.",
         h1=("A week of posts,", "ready for your yes."),
         lead="Telos is your AI social media manager. It plans a week of posts, writes them in your voice, and checks your ads each morning so your money works hard.",
@@ -243,7 +243,7 @@ AGENTS = [
     ),
     dict(
         key="seo", service_type="AI search engine optimization",
-        title="AI SEO Specialist for Small Business | Morning Telos",
+        title="AI SEO Specialist for Marketing Teams | Morning Telos",
         desc="Telos is your AI SEO specialist. It finds what your customers search for, checks if ChatGPT and Gemini mention you, and tells you what to write next.",
         h1=("Get found on Google", "and in AI answers."),
         lead="Telos is your AI SEO specialist. It finds what your customers type into Google, checks if AI tools like ChatGPT name you, and tells you what to write next.",
@@ -279,7 +279,7 @@ AGENTS = [
     ),
     dict(
         key="automations", service_type="AI automation builder",
-        title="AI Automation Builder for Small Business | Morning Telos",
+        title="AI Automation Builder for Teams | Morning Telos",
         desc="Telos is your AI automation builder. Say what should happen between your apps, and Telos builds it, tests it and turns it on once you say OK.",
         h1=("Say it once.", "It runs from now on."),
         lead="Telos is your AI automation builder. Say what should happen, like &ldquo;put new inquiries in HubSpot and email me.&rdquo; Telos builds it, tests it and turns it on after you say OK.",

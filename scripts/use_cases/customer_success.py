@@ -861,7 +861,7 @@ DEPT = {
     "name": "Customer success",
     "short": "Replies, reminders and check-ins that keep people happy.",
     "title": "AI for Customer Success: 24 Jobs | Morning Telos",
-    "desc": "24 customer jobs Telos can do for a small business, from sorting the inbox to keeping customers close. Try one free for 14 days.",
+    "desc": "24 customer jobs Telos can do for your company, from sorting the inbox to keeping customers close. Try one free for 14 days.",
     "h1": ("Look after customers", "like you have ten people."),
     "lead": "People stay with a business that answers, and remembers. Telos drafts the replies, keeps the appointments straight and shows you which customers to say hello to.",
     "figure": "bubbles",

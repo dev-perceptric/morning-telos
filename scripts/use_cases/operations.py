@@ -1189,7 +1189,7 @@ DEPT = {
     "name": "Operations",
     "short": "Briefs, plans and follow-ups that keep the week on track.",
     "title": "AI for Operations: 33 Jobs to Hand Over | Morning Telos",
-    "desc": "33 everyday jobs Telos can do for a small business, from a morning brief to onboarding someone new. Try one free for 14 days.",
+    "desc": "33 everyday jobs Telos can do for your company, from a morning brief to onboarding someone new. Try one free for 14 days.",
     "h1": ("Run the week", "with time to spare."),
     "lead": "Keeping a business going takes a hundred small things, done well. Telos keeps an eye on all of it, looks after the calendar and the tasks, and you get your evenings back.",
     "figure": "drawer",

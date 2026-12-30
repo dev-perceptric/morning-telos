@@ -29,6 +29,7 @@
 .mr-t { flex: 1; min-width: 0; line-height: 1.35; transition: opacity .3s; }
 .mr-t b { display: block; font-size: 17px; font-weight: 500; }
 .mr-t small { font-size: 15px; color: var(--ink-3); }
+.mr-t em { display: block; font-size: 13.5px; font-style: normal; color: var(--orange-ink); }
 .mr-a { display: grid; justify-items: end; align-items: center; }
 .mr-a > * { grid-area: 1 / 1; transition: opacity .25s, transform .3s var(--ease), background-color .2s; }
 .yes { min-width: 78px; min-height: 44px; padding: 0 20px; border-radius: 99px; background: var(--ink); color: #fff; font-size: 15px; font-weight: 500; }
@@ -123,6 +124,11 @@
 .au-f li small { display: block; } .au-f .ln { width: 22px; height: 22px; } .au-f .chip .ln { width: 15px; height: 15px; }
 .au-f .acts { margin-top: 6px; }
 
+.sk-h { display: flex; align-items: center; gap: 10px; padding: 17px 50px; border-bottom: 1px solid var(--line); font-size: 17px; }
+.sk ul { display: grid; gap: 34px; padding: 32px 24px 0 50px; }
+.sk li { display: flex; gap: 13px; font-size: 16px; } .sk .by { font-size: 15px; }
+.sk .at { padding: 1px 5px; border-radius: 5px; background: var(--clay-bg); color: var(--orange-ink); font-style: normal; }
+
 .sp { display: flex; flex-direction: column; height: 100%; }
 .sp-h { display: flex; align-items: center; gap: 13px; padding: 17px 50px 17px 20px; border-bottom: 1px solid var(--line); line-height: 1.3; } .sp-h b { display: block; font-size: 17px; font-weight: 500; }
 .sp-i { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #2f6f73; color: #fff; font-size: 19px; }
@@ -165,6 +171,7 @@
 .home #services { padding-top: 0; }
 .home .cell { align-items: center; padding: 26px 16px 28px; text-align: center; }
 .home .cell .fig { margin: 0 0 12px; }
+.cells.teams { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 /* 7. the promise */
 .promise { padding: 128px 0; background: var(--ink); color: var(--ivory); text-align: center; }
@@ -217,6 +224,7 @@
   .au-f { padding: 16px 16px 20px; border: 0; border-top: 1px solid var(--line); }
   .sp-h { padding: 15px 16px; } .src { border: 0; border-bottom: 1px solid var(--line); } .src li:nth-child(n+4) { display: none; } .src li:nth-child(3) { margin-bottom: 0; }
   .qa-b { gap: 18px; padding: 18px 16px 20px; }
+  .sk-h { padding: 15px 16px; } .sk ul { gap: 18px; padding: 18px 16px 20px; }
   .home .cells:not(.four) { grid-template-columns: 1fr 1fr; }
   .home .cells:not(.four) .cell { display: flex; padding: 18px 10px 20px; }
   .home .cell b { font-size: 16px; }

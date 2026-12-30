@@ -898,7 +898,7 @@ DEPT = {
     "name": "Sales",
     "short": "Follow-ups, call prep and new leads. Telos does the digging and you do the talking.",
     "title": "AI for Sales: 25 Jobs to Hand Over | Morning Telos",
-    "desc": "25 sales jobs Telos can take on for a small business, from quote follow-ups to call prep. You approve every email. Try one free for 14 days.",
+    "desc": "25 sales jobs Telos can take on for your company, from quote follow-ups to call prep. You approve every email. Try one free for 14 days.",
     "h1": ("Sell more.", "Type less."),
     "lead": "Selling is mostly remembering: who to call, what they asked, which quote needs a follow-up. Telos keeps track of all that, so your time goes to the conversations.",
     "figure": "dominoes",

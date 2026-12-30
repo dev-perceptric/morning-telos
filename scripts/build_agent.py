@@ -293,7 +293,7 @@ def page(a):
     assert all(p["who"] == a["key"] for p in jobs), f"a sample job on the {a['key']} page belongs to another page"
     path = f"/{SECTION}/{slug}/"
     crumb, trail = U.crumbs([("Home", "/"), ("What Telos does", f"/{SECTION}/"), (name, path)])
-    app = {"@context": "https://schema.org", "@type": "Service", "name": f"Telos: {name}", "serviceType": a["service_type"], "provider": {"@type": "Organization", "name": "Morning Telos", "url": U.SITE + "/"}, "url": U.SITE + path, "audience": {"@type": "BusinessAudience", "audienceType": "Small business owners"}}
+    app = {"@context": "https://schema.org", "@type": "Service", "name": f"Telos: {name}", "serviceType": a["service_type"], "provider": {"@type": "Organization", "name": "Morning Telos", "url": U.SITE + "/"}, "url": U.SITE + path, "audience": {"@type": "BusinessAudience", "audienceType": "Companies and their teams"}}
     head = U.head_for(a["title"], a["desc"], path, [U.faq_schema(a["faqs"]), trail, app])
     head = head.replace(f"<style>{U.CSS}</style>", f"<style>{CSS}</style>")
     l1, l2 = a["h1"]
@@ -366,7 +366,7 @@ def page(a):
 
 HUB_FAQS = [
     ("Is this one assistant or several?", "One. You talk to Telos in one chat, and it picks the right way to do each job. You explain your business once, and every job uses what it learned."),
-    ("Which job should I start with?", "Try the one you keep putting off. For most owners that&rsquo;s email or follow-ups, because the time you save shows up the same day."),
+    ("Which job should I start with?", "Try one that comes up every week. For most teams that&rsquo;s email or follow-ups, because the time you save shows up the same day."),
     ("Do I approve what Telos does?", "Yes. Drafts come to you for an OK, and you switch on each new automation yourself, until you choose autopilot."),
     ("Which apps does it work with?", "You can connect Gmail, Outlook, Google Calendar, Slack, HubSpot, QuickBooks and more. Start with one, since most first jobs only need your email."),
 ]
@@ -376,21 +376,21 @@ def hub():
     """Everything Telos does on one page."""
     path = f"/{SECTION}/"
     crumb, trail = U.crumbs([("Home", "/"), ("What Telos does", path)])
-    head = U.head_for("What Telos Does for Your Business | Morning Telos", "Telos answers email, follows up with leads, books meetings, plans posts and builds automations. See each kind of job with examples you can try.", path, [U.faq_schema(HUB_FAQS), trail])
+    head = U.head_for("What Telos Does for Your Company | Morning Telos", "Telos answers email, follows up with leads, books meetings, plans posts and builds automations. See each kind of job with examples you can try.", path, [U.faq_schema(HUB_FAQS), trail])
     rows = "".join(f'''<section class="sec{" tint" if i % 2 else ""}"><div class="wrap duo{" flip" if i % 2 else ""}"><div><h2 class="big">{n}</h2><p class="lead">{line}</p>
       <ul class="ticks">{"".join(f'<li>{CHECK}<span><a href="/use-cases/{p["slug"]}/">{esc(p["name"])}</a></span></li>' for p in [U.BY_SLUG[x] for x in next(a["demo"] for a in AGENTS if a["key"] == k)])}</ul>
       <p class="more"><a class="btn btn-ghost" href="/{SECTION}/{s}/">See how it works</a></p></div>{U.figure(art)}</div></section>''' for i, (k, n, line, s, art, _) in enumerate(JOBS))
     done = window([("6 emails answered", "Drafts ready for you to send", None), ("Demo booked with Dana", "Thursday at 2 PM", None), ("3 invoice reminders written", "Ready for your OK", None), ("New automation built", "Ready for you to turn on", None)])
     return head + f"""<main id="top" class="hub">
   <section class="hero svc"><div class="wrap two"><div>{crumb}
-      <h1>Everything you&rsquo;d hand off, <span class="clay">in one chat.</span></h1>
-      <p class="lead">Tell Telos what needs doing, and it gets to work in the apps you already use. Here&rsquo;s each kind of job, with examples you can try.</p>
+      <h1>One assistant <span class="clay">for every kind of work.</span></h1>
+      <p class="lead">Anyone on your team can ask Telos, and it gets to work in the apps you already use. Here&rsquo;s each kind of job, with examples you can try.</p>
       <div class="hero-ctas"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Start free</a><a class="btn btn-ghost btn-lg" href="/use-cases/">Browse {len(U.PAGES)} jobs</a></div>
       <p class="hero-note">All you need is an email address. Everything goes out with your yes.</p></div>
     {done}
   </div></section>
   {rows}
-{bs.faq_block("Good to know", HUB_FAQS)}{bs.final("Pick one job you&rsquo;d love to hand over and try it today. You&rsquo;ll see a draft first.")}""" + bs.FOOTER.replace("</body>", '<script src="/assets/figures.js" defer></script>\n</body>')
+{bs.faq_block("Good to know", HUB_FAQS)}{bs.final("Try one job today, then invite your team. One price covers everyone.")}""" + bs.FOOTER.replace("</body>", '<script src="/assets/figures.js" defer></script>\n</body>')
 
 
 def built():
