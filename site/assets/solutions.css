@@ -143,7 +143,8 @@ a.dir-a { transition: background .2s; } a.dir-a:hover { background: var(--clay-b
 .fl li .app-logo { width: 42px; height: 42px; padding: 8px; border-radius: 13px; box-shadow: var(--ring); }
 .fl li b { display: block; font-size: 15.5px; font-weight: 500; } .fl li small { font-size: 14.5px; color: var(--ink-3); }
 .asks ul { display: grid; justify-items: start; gap: 12px; list-style: none; }
-.asks li { padding: 14px 20px; border-radius: 20px 20px 20px 6px; background: var(--white); font-size: 17px; line-height: 1.4; box-shadow: 0 16px 30px -24px rgba(60,24,8,.7); } .asks li:nth-child(2) { margin-left: 36px; } .asks li:nth-child(3) { margin-left: 12px; }
+.asks a { display: flex; align-items: center; gap: 12px; padding: 14px 20px; border-radius: 20px 20px 20px 6px; background: var(--white); font-size: 17px; line-height: 1.4; box-shadow: 0 16px 30px -24px rgba(60,24,8,.7); transition: background .2s, translate .35s var(--ease); } .asks a svg { flex: none; width: 18px; height: 18px; fill: none; stroke: var(--clay-hover); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: translate .35s var(--ease); }
+.asks a:hover { background: var(--clay-bg); translate: 6px 0; } .asks a:hover svg { translate: 4px 0; } .asks li:nth-child(2) { margin-left: 36px; } .asks li:nth-child(3) { margin-left: 12px; }
 .bento .can { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .can li { display: flex; gap: 11px; padding: 11px 0; border-top: 1px solid var(--line-2); font-size: 16px; line-height: 1.4; } .can ul { margin-top: 24px; } .can svg { margin-top: 2px; color: var(--clay-hover); }
 
@@ -170,3 +171,26 @@ a.dir-a { transition: background .2s; } a.dir-a:hover { background: var(--clay-b
   .belt span { width: 62px; height: 62px; margin-right: 12px; } .belts { gap: 12px; margin-top: 44px; }
 }
 @media (prefers-reduced-motion: reduce) { .so-sun, .belt { animation: none; } }
+.board .yes { min-width: 0; min-height: 36px; padding: 0 16px; font-size: 14px; }
+.board .so-tag.ok:focus { outline: none; }
+@media (max-width: 640px) { .board .yes { min-height: 44px; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .board { transform: perspective(1200px) rotateY(calc(var(--px, 0) * 7deg)) rotateX(calc(var(--py, 0) * -6deg)); transition: transform .4s var(--ease); }
+  .so-sun { translate: calc(var(--px, 0) * -46px) calc(var(--py, 0) * -30px); transition: translate .7s var(--ease); }
+  .so-mark { animation: mv-pop .7s var(--ease) .1s backwards; }
+  .board .so-tag.ok { animation: mv-pop .45s var(--ease); }
+  .board .yes { animation: yes-ring 2.4s ease-out 2s 6; }
+  @keyframes yes-ring { from { box-shadow: 0 0 0 0 rgba(217,119,87,.7); } 45%, to { box-shadow: 0 0 0 12px rgba(217,119,87,0); } }
+  /* the automation keeps running, one step after the other, while it is on the screen */
+  .seen .fl li .app-logo { animation: fl-step 4.8s var(--ease) 2.2s infinite; } .seen .fl li:nth-child(2) .app-logo { animation-delay: 3.4s; } .seen .fl li:nth-child(3) .app-logo { animation-delay: 4.6s; }
+  @keyframes fl-step { 0%, 30%, 100% { box-shadow: var(--ring); scale: 1; } 10% { box-shadow: 0 0 0 2px var(--clay), 0 0 0 8px var(--halo); scale: 1.1; } }
+  .fl li + li::after { content: ""; position: absolute; left: 17px; top: -16px; width: 8px; height: 8px; border-radius: 50%; background: var(--clay); opacity: 0; }
+  .seen .fl li + li::after { animation: fl-dot 4.8s ease-in-out 3s infinite; } .seen .fl li:nth-child(3)::after { animation-delay: 4.2s; }
+  @keyframes fl-dot { 0% { opacity: 0; translate: 0 -4px; } 4% { opacity: 1; } 11% { opacity: 1; translate: 0 14px; } 14%, 100% { opacity: 0; translate: 0 14px; } }
+  /* three dots while Telos writes its answer */
+  .ch-m { position: relative; }
+  .live .ch-m:has(+ [data-at]:not(.on))::after { content: ""; position: absolute; left: 46px; top: calc(100% + 26px); width: 39px; height: 8px; background: radial-gradient(circle, var(--clay) 3.5px, transparent 4px) 0 0 / 13px 8px repeat-x; animation: dots .9s steps(4, jump-none) infinite; }
+  @keyframes dots { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+  .seen .fl-on::before { animation: pulse 2s infinite; }
+}

@@ -194,3 +194,5 @@
 .pcard { border-radius: 14px; } .pcard:hover { box-shadow: none; transform: none; }
 
 .blog-post .istrip, .blog-post .more { padding-top: 72px; padding-bottom: 96px; }
+/* On a phone the AI menu opens inside the screen. */
+@media (max-width: 640px) { :has(> .act.ai) { position: relative; } .act.ai { position: static; } }
