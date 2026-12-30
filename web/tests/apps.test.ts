@@ -739,7 +739,7 @@ test("more apps: an ad change and an invoice wait for the owner and run as check
   assert.equal((await run(telos.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_GET_PROFIT_AND_LOSS_REPORT", arguments: {} }, ctx())).isError, undefined);
 });
 
-test("one-click apps: running a Google Analytics report is a read; a run that isn't marked read-only waits for an OK", () => {
+test("one-click apps: running a Google Analytics report is a read; a run that isn't marked read-only waits for approval", () => {
   const run = (toolkit: string, slug: string, tags: string[]) => kindOf(toolkit, { slug, name: slug, description: "", tags }).kind;
   assert.equal(run("google_analytics", "GOOGLE_ANALYTICS_RUN_REPORT", ["readOnlyHint"]), "read");
   assert.equal(run("google_analytics", "GOOGLE_ANALYTICS_BATCH_RUN_REPORTS", ["readOnlyHint"]), "read");

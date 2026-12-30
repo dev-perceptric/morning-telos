@@ -13,7 +13,7 @@ type Gate = (min: "owner" | "admin" | "editor" | "viewer") => Promise<{ ok: true
 export type PostItem = {
   /** Unique on the page: "p:<post id>" or "a:<approval id>:<index>". */
   key: string;
-  /** "wait": waiting for the person's OK. "draft": on the calendar in Capybaroar, not set to go out. */
+  /** "wait": waiting for the person's approval. "draft": on the calendar in Capybaroar, not set to go out. */
   status: "wait" | "draft" | "sched" | "done" | "failed";
   text: string;
   /** ISO time it goes out, or null for "as soon as it's approved". */

@@ -1,6 +1,6 @@
 ---
 name: fix-a-broken-flow
-description: Finds why an automation failed and fixes it, with the owner's OK. Use it when someone says "my automation stopped", "it didn't run", "the lead never reached the CRM" or "fix the flow". Do not use it to build a new one (use build-an-automation).
+description: Finds why an automation failed and fixes it, with the owner's approval. Use it when someone says "my automation stopped", "it didn't run", "the lead never reached the CRM" or "fix the flow". Do not use it to build a new one (use build-an-automation).
 tools: list_flows, flow_runs, list_apps, connect_app, build_flow, test_flow, turn_off_flow
 ---
 # Fix a broken automation
@@ -18,9 +18,9 @@ The step that broke, why, and a fix that is tested before it goes live again.
 - flow_runs: recent runs, and with a run's id, what each step got and its error.
 - list_apps: the app's fields and the business's logins, to check a login or a field.
 - connect_app: the link to log in to an app again.
-- build_flow: changes the steps. On an automation that is on, the change waits for the owner's OK.
-- test_flow: runs each step once with a sample. It waits for the owner's OK.
-- turn_off_flow: stops it while it is broken. It waits for the owner's OK.
+- build_flow: changes the steps. On an automation that is on, the change waits for the owner's approval.
+- test_flow: runs each step once with a sample. It waits for the owner's approval.
+- turn_off_flow: stops it while it is broken. It waits for the owner's approval.
 
 ## Steps
 1. Find the automation with list_flows, then its failed runs with flow_runs.
@@ -35,6 +35,6 @@ The step that broke, why, and a fix that is tested before it goes live again.
 - The fix, and the approval numbers that wait for the owner.
 
 ## Rules
-- Never change, turn off or delete an automation without the owner's OK, unless they put you on autopilot.
+- Never change, turn off or delete an automation without the owner's approval, unless they put you on autopilot.
 - Never guess why it failed. Use the run's own error.
 - Never ask for a password, key or code in chat.

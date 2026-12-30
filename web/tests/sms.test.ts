@@ -206,9 +206,9 @@ test("smsAnswer: name first, plain words, 3 segments at most with a link to the 
   assert.ok(out.includes("More in the app: https://app/chat/t1"));
   assert.ok(segmentsOf(out).segments <= REPLY_SEGMENTS, `${segmentsOf(out).segments} segments`);
   const withApproval = smsAnswer({ ...base, text: long, approvals: TWO });
-  assert.ok(withApproval.endsWith("2 changes wait for your OK: https://app/approvals"));
+  assert.ok(withApproval.endsWith("2 changes wait for your approval: https://app/approvals"));
   assert.ok(segmentsOf(withApproval).segments <= REPLY_SEGMENTS);
-  assert.ok(smsAnswer({ ...base, text: "Saved.", approvals: ONE }).includes("1 change waits for your OK"));
+  assert.ok(smsAnswer({ ...base, text: "Saved.", approvals: ONE }).includes("1 change waits for your approval"));
 });
 
 test("alert and code texts: short, name Morning Telos, the first text carries the rates line", () => {
@@ -217,7 +217,7 @@ test("alert and code texts: short, name Morning Telos, the first text carries th
   assert.ok(w.includes("Ana's Bakery") && w.includes("(415) 555-0123") && w.endsWith(SMS_DISCLOSURE));
   assert.ok(welcomeText("X", null).includes("Text this number"));
   assert.equal(SMS_DISCLOSURE, "Msg & data rates may apply. Reply STOP to stop.");
-  assert.equal(approvalsText(THREE, "https://app/approvals"), "Morning Telos: 3 changes wait for your OK. https://app/approvals");
+  assert.equal(approvalsText(THREE, "https://app/approvals"), "Morning Telos: 3 changes wait for your approval. https://app/approvals");
   assert.ok(notesText([{ title: "Pricing call", todos: TWO }], "u").includes('notes from "Pricing call" are ready, with 2 to-dos'));
   assert.ok(notesText([{ title: "A", todos: 0 }, { title: "B", todos: 1 }], "u").includes("notes from 2 meetings"));
   assert.equal(morningText({ done: 0, approvals: 0, notes: 0 }, "u"), null, "nothing to say, no text");

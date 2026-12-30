@@ -1,6 +1,6 @@
 // Telos finds new leads: find_people and find_companies search MoltSets (moltsets.ts), a B2B database, for people
 // and businesses outside the owner's list. A search only reads, so it needs no approval; Telos saves the good ones
-// with save_lead, and every email to them still waits for the owner's OK. Each plan has a daily cap on searches
+// with save_lead, and every email to them still waits for the owner's approval. Each plan has a daily cap on searches
 // (plans.ts leadSearches, 042_lead_search.sql). Copied from Omniscient's src/lib/scout/askLeads.ts, but the search
 // runs at once and the list comes back to Telos instead of a plan card. Pure: deps come in (teamTools.ts wires them).
 import type { ToolDef } from "./agentLoop.ts";
@@ -64,7 +64,7 @@ const PEOPLE_KEYS = ["title", "seniority", "department", "industry", "employee_r
 const COMPANY_KEYS = ["industry", "employee_range", "revenue_range", "country", "state", "city", "exclude_domain"] as const;
 
 const AFTER =
-  "These are not leads yet. Pick the ones that fit the business, add each with save_lead (name, company, email, a note on why they fit, and a next step), then write to them with the follow-up-new-leads skill. Every email waits for the owner's OK. Never make up an email: leave it out when the list says no email.";
+  "These are not leads yet. Pick the ones that fit the business, add each with save_lead (name, company, email, a note on why they fit, and a next step), then write to them with the follow-up-new-leads skill. Every email waits for the owner's approval. Never make up an email: leave it out when the list says no email.";
 
 export function prospectTools(deps: ProspectDeps): ToolDef[] {
   /** Runs one capped search, or says why it can't. */

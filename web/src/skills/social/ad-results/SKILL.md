@@ -1,6 +1,6 @@
 ---
 name: ad-results
-description: Checks how the Meta and Google ads did: spend, clicks, leads and cost per result by campaign, what to pause and where to move the budget. Changes wait for the owner's OK. Use it when someone asks "how are our ads doing", "ad spend", "is Facebook advertising working", "Google Ads results" or "cut wasted spend". Do not use it for results without ads (use social-report).
+description: Checks how the Meta and Google ads did: spend, clicks, leads and cost per result by campaign, what to pause and where to move the budget. Changes wait for the owner's approval. Use it when someone asks "how are our ads doing", "ad spend", "is Facebook advertising working", "Google Ads results" or "cut wasted spend". Do not use it for results without ads (use social-report).
 tools: search_knowledge, app_search_actions, app_action
 ---
 # Ad results

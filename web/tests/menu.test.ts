@@ -34,9 +34,9 @@ test("every address in the menu opens its own page, and lights up its own place"
     }
 });
 
-test("only Needs your OK, under Chats, carries the count of approvals waiting", () => {
+test("only Needs your approval, under Chats, carries the count of approvals waiting", () => {
   const counted = customer.flatMap((i) => i.tabs.filter((t) => t.count).map((t) => [i.id, t.label, t.path]));
-  assert.deepEqual(counted, [["chats", "Needs your OK", "/approvals"]]);
+  assert.deepEqual(counted, [["chats", "Needs your approval", "/approvals"]]);
 });
 
 test("pages that left the menu open from their old address, in their new place", () => {
@@ -61,7 +61,7 @@ test("pages that left the menu open from their old address, in their new place",
 });
 
 test("tabs show where a place has more than one page, but not on one chat or one kind of work", () => {
-  assert.deepEqual(at("/").tabs.map((t) => t.label), ["New chat", "All chats", "Needs your OK"]);
+  assert.deepEqual(at("/").tabs.map((t) => t.label), ["New chat", "All chats", "Needs your approval"]);
   assert.deepEqual(at("/spaces").tabs.map((t) => t.label), ["Spaces", "Meetings"]);
   assert.deepEqual(at("/meetings").tabs.map((t) => t.label), ["Spaces", "Meetings"]);
   for (const p of ["/inbox", "/automations", "/settings"]) assert.deepEqual(at(p).tabs, [], p);

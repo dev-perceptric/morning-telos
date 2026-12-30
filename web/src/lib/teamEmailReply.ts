@@ -43,7 +43,7 @@ export function teamReplyEmail(r: ReplyInput): Email {
   const god = AGENTS[r.agent].god;
   const blocks: Block[] = [{ t: "md", text: r.text.trim() || "Done." }];
   if (r.approvals.length) {
-    blocks.push({ t: "p", text: r.approvals.length === 1 ? "This needs your OK:" : `These ${r.approvals.length} need your OK:` });
+    blocks.push({ t: "p", text: r.approvals.length === 1 ? "This needs your approval:" : `These ${r.approvals.length} need your approval:` });
     for (const a of r.approvals) {
       blocks.push({ t: "item", text: a.title, links: [...(a.approveUrl ? [{ label: "Approve", url: a.approveUrl }] : []), { label: "Open", url: a.openUrl }] });
     }

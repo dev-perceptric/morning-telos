@@ -22,8 +22,8 @@ import { NEEDS, type Action } from "@/lib/workspace";
 //   oauth        owners and admins: { app } answers with the app's own sign-in page (back at /api/automations/oauth)
 //   disconnect   owners and admins: { id } removes a login
 //   flow         members: one automation with its steps and its last runs { flowId }
-//   turn_on, turn_off, delete  editors: { flowId }. The person's own click is the OK.
-//   test         editors: { flowId, sample? } runs each step once, for real. The person's own click is the OK.
+//   turn_on, turn_off, delete  editors: { flowId }. The person's own click is the approval.
+//   test         editors: { flowId, sample? } runs each step once, for real. The person's own click is the approval.
 export const dynamic = "force-dynamic";
 // A test waits for each step.
 export const maxDuration = 300;

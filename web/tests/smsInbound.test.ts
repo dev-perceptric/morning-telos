@@ -358,7 +358,7 @@ test("job: a text soon after the last one goes on in the same chat; a late one s
 test("job: approvals the turn saved are named with a link; a capped or failed text is counted or failed", async () => {
   const w = world({ events: [{ type: "approval", id: APPROVAL_ID, title: "Email Bo" } as ChatEvent, { type: "approval", id: APPROVAL_ID, title: "Email Bo" } as ChatEvent, { type: "message", agent: "email", text: "Drafted it." }] });
   await processSms(job(), w.d);
-  assert.equal(w.texts[0][1], "Telos: Drafted it.\n1 change waits for your OK: https://app/approvals");
+  assert.equal(w.texts[0][1], "Telos: Drafted it.\n1 change waits for your approval: https://app/approvals");
 
   const capped = world({ delivery: "capped" });
   assert.deepEqual(await processSms(job(), capped.d), { status: "done" });
@@ -453,7 +453,7 @@ function alerts(o: { phone?: Partial<AlertPhone>; at?: string; pending?: { total
 test("alerts: approvals waiting, one text an hour at most, with how many wait", async () => {
   const a = alerts();
   assert.deepEqual(await runSmsAlerts(a.d), { sent: 1, held: 0, skipped: 0 });
-  assert.deepEqual(a.texts, ["Morning Telos: 3 changes wait for your OK. https://app/approvals"]);
+  assert.deepEqual(a.texts, ["Morning Telos: 3 changes wait for your approval. https://app/approvals"]);
   // Texted 20 minutes ago: nothing now.
   const recent = alerts({ phone: { approvals_texted_at: "2026-12-18T14:40:00Z" } });
   await runSmsAlerts(recent.d);

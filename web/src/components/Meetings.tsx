@@ -17,7 +17,7 @@ import { Drawer, ErrorText, Notice } from "./ui";
 
 type Data = { source: "googlecalendar" | "calendly" | null; lost: string[]; meetings: Meeting[]; summary: string | null; error?: string | null };
 
-const WORD: Record<Meeting["status"], string> = { wait: "Invite waiting for your OK", booked: "Meeting", busy: "Busy", done: "Meeting done" };
+const WORD: Record<Meeting["status"], string> = { wait: "Invite waiting for your approval", booked: "Meeting", busy: "Busy", done: "Meeting done" };
 const minutes = (m: Meeting) => Math.round((Date.parse(m.end) - Date.parse(m.start)) / 60_000);
 
 export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {

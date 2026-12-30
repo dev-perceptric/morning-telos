@@ -60,16 +60,16 @@ export type TelegramAnswer = {
   text: string;
   /** Who answered, by name. */
   name: string;
-  /** How many changes this turn saved for the owner's OK, and where to see them. */
+  /** How many changes this turn saved for the owner's approval, and where to see them. */
   approvals: number;
   approvalsUrl: string;
 };
 
 const plural = (n: number, one: string, many: string) => (n === 1 ? `1 ${one}` : `${n} ${many}`);
 
-/** The message that goes back: "Telos: " and the answer as plain words, then a line about changes waiting for an OK. */
+/** The message that goes back: "Telos: " and the answer as plain words, then a line about changes waiting for approval. */
 export function telegramAnswer(a: TelegramAnswer): string {
-  const waits = a.approvals ? `\n\n${plural(a.approvals, "change waits", "changes wait")} for your OK: ${a.approvalsUrl}` : "";
+  const waits = a.approvals ? `\n\n${plural(a.approvals, "change waits", "changes wait")} for your approval: ${a.approvalsUrl}` : "";
   return `${a.name}: ${plainReply(a.text)}${waits}`;
 }
 

@@ -151,7 +151,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
                 <small>{q.wait ? "Telos wants to track this" : q.position !== null ? `You show up at #${Math.round(q.position)} when you're named` : "No AI names you yet"}</small>
               </span>
               {q.wait ? (
-                <span className="tag clay wt">Waiting for your OK</span>
+                <span className="tag clay wt">Waiting for your approval</span>
               ) : (
                 <span className="eng">
                   {engines.map((e) => (
@@ -177,7 +177,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
                 <b>{t.keyword}</b>
                 <small>{t.volume !== null ? `${t.volume.toLocaleString()} searches a month` : "Search volume not known yet"}</small>
               </span>
-              {t.wait ? <span className="tag clay wt">Waiting for your OK</span> : <span className={`tag ${STATUS_TONE[t.status] ?? ""}`}>{STATUS_WORD[t.status] ?? t.status}</span>}
+              {t.wait ? <span className="tag clay wt">Waiting for your approval</span> : <span className={`tag ${STATUS_TONE[t.status] ?? ""}`}>{STATUS_WORD[t.status] ?? t.status}</span>}
             </button>
           ))}
           {data && !plan.length ? <Empty art="sprout" title="No topics yet">Telos plans what to write next from the questions people ask.</Empty> : null}
@@ -192,7 +192,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
 
       <Drawer
         open={open !== null}
-        title={open ? (open.kind === "q" ? (open.item ? (open.item.wait ? "Waiting for your OK" : "AI answers") : "Track a question") : open.item ? (open.item.wait ? "Waiting for your OK" : "Topic") : "Add topic") : ""}
+        title={open ? (open.kind === "q" ? (open.item ? (open.item.wait ? "Waiting for your approval" : "AI answers") : "Track a question") : open.item ? (open.item.wait ? "Waiting for your approval" : "Topic") : "Add topic") : ""}
         onClose={() => setOpen(null)}
       >
         {open?.kind === "q" ? (

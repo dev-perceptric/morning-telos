@@ -211,15 +211,15 @@ function TextFlow() {
               phone
               lines={[
                 { me: true, text: "Any new leads today?" },
-                { telos: true, text: "3 new ones. Replies wait for your OK." },
+                { telos: true, text: "3 new ones. Replies wait for your approval." },
               ]}
             />
           ),
         },
         {
           title: "Get a heads-up",
-          text: "We text you when something needs your OK. Never from 9 pm to 8 am.",
-          art: <ArtChat phone lines={[{ text: "Morning Telos: 2 changes wait for your OK." }]} />,
+          text: "We text you when something needs your approval. Never from 9 pm to 8 am.",
+          art: <ArtChat phone lines={[{ text: "Morning Telos: 2 changes wait for your approval." }]} />,
         },
       ]}
     />

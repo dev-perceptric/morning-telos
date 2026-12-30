@@ -61,9 +61,9 @@ export const slackText = (markdown: string) =>
     .filter((t) => t.trim())
     .join("\n\n");
 
-/** The message that goes back: who answered, the answer, and a line about changes waiting for an OK. */
+/** The message that goes back: who answered, the answer, and a line about changes waiting for approval. */
 export function slackAnswer(a: { name: string; text: string; approvals: number; approvalsUrl: string }): string {
-  const waits = a.approvals ? `\n\n<${a.approvalsUrl}|${a.approvals === 1 ? "1 change waits" : `${a.approvals} changes wait`} for your OK>` : "";
+  const waits = a.approvals ? `\n\n<${a.approvalsUrl}|${a.approvals === 1 ? "1 change waits" : `${a.approvals} changes wait`} for your approval>` : "";
   return `*${a.name}*\n${slackText(a.text)}${waits}`;
 }
 
@@ -123,7 +123,7 @@ export const SLACK_MESSAGES = {
   keep: "Keep it",
   disconnected: "Slack is disconnected.",
   dmTitle: "Send a direct message",
-  dmText: "Ask for anything you'd ask in the app. Changes still wait for your OK.",
+  dmText: "Ask for anything you'd ask in the app. Changes still wait for your approval.",
   channelTitle: "Mention it in a channel",
   channelText: "Start with @Morning Telos, then just reply in the thread. Everyone there can read the answers, so they only come from your Knowledge.",
   notSetUp: "Slack is not set up yet. Check back soon.",

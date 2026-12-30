@@ -15,8 +15,8 @@ test("badgeText: nothing for none, the number, then 99+", () => {
   assert.equal(badgeText(3.7), "3");
 });
 
-test("badgeTitle says how many wait for an OK", () => {
+test("badgeTitle says how many wait for approval", () => {
   assert.equal(badgeTitle(0), "Morning Telos");
-  assert.equal(badgeTitle(2), "Morning Telos: 2 waiting for your OK");
-  assert.equal(badgeTitle(500), "Morning Telos: 99+ waiting for your OK");
+  assert.equal(badgeTitle(2), "Morning Telos: 2 waiting for your approval");
+  assert.equal(badgeTitle(500), "Morning Telos: 99+ waiting for your approval");
 });

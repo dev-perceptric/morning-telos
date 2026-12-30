@@ -13,5 +13,5 @@ export function badgeText(count) {
 export function badgeTitle(count) {
   const n = Number(count);
   if (!Number.isFinite(n) || n < 1) return "Morning Telos";
-  return `Morning Telos: ${n > 99 ? "99+" : Math.floor(n)} waiting for your OK`;
+  return `Morning Telos: ${n > 99 ? "99+" : Math.floor(n)} waiting for your approval`;
 }

@@ -6,7 +6,7 @@ import { NEEDS } from "@/lib/workspace";
 import { sendReply } from "./sendReply";
 
 // The Inbox page's Send. POST { workspaceId, threadId, text, last }: replies in one of the signed-in person's own
-// threads (editors and up). The person's press is the OK. Who it goes to is picked here from the thread itself.
+// threads (editors and up). The person's press is the approval. Who it goes to is picked here from the thread itself.
 export const dynamic = "force-dynamic";
 export const maxDuration = 120;
 

@@ -80,7 +80,7 @@ test("waitingMeetings: Cleo's pending invites, with the end from the length when
 
 test("formsSummary: what's coming up and what waits", () => {
   const all = [...googleMeetings(GOOGLE, NOW), ...waitingMeetings([{ id: 9, product: "googlecalendar", tool: "GOOGLECALENDAR_CREATE_EVENT", status: "pending", input: { start_datetime: "2027-01-08T14:00:00Z" } }])];
-  assert.equal(formsSummary(all, NOW), "1 meeting coming up, and 1 invite waits for your OK.");
+  assert.equal(formsSummary(all, NOW), "1 meeting coming up, and 1 invite waits for your approval.");
   assert.equal(formsSummary(googleMeetings({ items: [GOOGLE.items[1]] }, NOW), NOW), null);
 });
 

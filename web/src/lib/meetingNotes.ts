@@ -2,7 +2,7 @@
 // to-dos with who said they'd do them, and a follow-up email for the people on the call. The transcript itself is
 // never stored. Copied from Omniscient's src/lib/calls.ts (processCall) and trimmed: Morning Telos has no CRM deal to
 // file facts on, so the notes go on a meetings row (supabase/048_meeting_notes.sql), on the matching lead from Telos's
-// list, and to the owner through Telos on Home. Telos drafts the follow-up email, which waits for the owner's OK in
+// list, and to the owner through Telos on Home. Telos drafts the follow-up email, which waits for the owner's approval in
 // Approvals before it goes out from the business's own Gmail or Outlook.
 // Pure: the database, the AI and the apps come in as deps (src/lib/meetingServer.ts wires the real ones).
 
@@ -217,7 +217,7 @@ export type NotesDeps = {
   save: (m: NewMeeting) => Promise<{ id: string }>;
   /** The connected inbox to send from, Gmail first, or null. */
   inbox: (workspaceId: string) => Promise<"gmail" | "outlook" | null>;
-  /** Saves the follow-up email as Telos's change waiting for the owner's OK. Returns its approval id. */
+  /** Saves the follow-up email as Telos's change waiting for the owner's approval. Returns its approval id. */
   approval: (workspaceId: string, app: "gmail" | "outlook", meetingTitle: string, f: FollowUp) => Promise<number>;
   setApproval: (workspaceId: string, meetingId: string, approvalId: number) => Promise<void>;
   /** A line on Home from a teammate. */
@@ -319,7 +319,7 @@ export async function writeMeetingNotes(input: NotesInput, d: NotesDeps, now = D
     }
   }
   const todoWord = out.todos.length === 1 ? "1 to-do" : `${out.todos.length} to-dos`;
-  const line = `Notes from "${title}" are ready on your Meetings page, with ${todoWord}.${approvalId ? " Telos drafted the follow-up email for your OK." : ""}`;
+  const line = `Notes from "${title}" are ready on your Meetings page, with ${todoWord}.${approvalId ? " Telos drafted the follow-up email for your approval." : ""}`;
   await d.activity(ws, NOTES_AGENT, line, null).catch((e) => d.log(`Activity for meeting ${saved.id} wasn't saved: ${String((e as Error)?.message ?? e)}`));
   if (approvalId) await d.activity(ws, FOLLOW_UP_AGENT, `drafted the follow-up email for "${title}" for your approval`, approvalId).catch(() => {});
   return { id: saved.id, title, summary: out.summary, todos: out.todos.length, followUpApproval: approvalId };

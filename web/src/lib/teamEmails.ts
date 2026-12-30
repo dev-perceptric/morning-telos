@@ -125,7 +125,7 @@ export const TOPICS: Topic[] = [
       "Hi, it's Telos. Can I paint you a picture?",
       "It's 9 PM. You're finally on the couch, and 40 emails are still waiting for you.",
       "Now picture this instead: you open your inbox and the replies are already written, in your voice.",
-      "You read each one and tap approve. Nothing goes out without your OK.",
+      "You read each one and tap approve. Nothing goes out without your approval.",
       "Want to try it on today's inbox? It takes about a minute.",
     ],
     button: { label: "Ask Telos to check my inbox", path: "/", ask: "Please look at my inbox and tell me what needs a reply today." },
@@ -213,7 +213,7 @@ export const TOPICS: Topic[] = [
   {
     id: "approvals",
     agent: "chief",
-    subject: "Nothing goes out without your OK",
+    subject: "Nothing goes out without your approval",
     preview: "What if the AI sends something I didn't want?",
     title: "You're always in charge",
     body: [
@@ -252,7 +252,7 @@ export const TOPICS: Topic[] = [
       "Hi, it's Telos. Picture this: you're out on a job and a customer question pops into your head.",
       "You can just text me.",
       "Link your phone, and you can reach me by text or Telegram from anywhere.",
-      "I'll text you too when something's waiting for your OK, so nothing sits for days.",
+      "I'll text you too when something's waiting for your approval, so nothing sits for days.",
       "Setup takes about a minute.",
     ],
     button: { label: "Link my phone", path: "/settings/text" },
@@ -363,7 +363,7 @@ export const TOPICS: Topic[] = [
     body: [
       "Telos here. Did you know I have my own email address?",
       "Forward me anything from any inbox, and I'll take it from there.",
-      "Send a customer question, and I'll draft the answer for your OK.",
+      "Send a customer question, and I'll draft the answer for your approval.",
       "It's the fastest way to hand off a job when you're on the go.",
     ],
     button: { label: "Find the address", path: "/settings/email" },
@@ -435,15 +435,15 @@ export function firstChatEmail(o: TeamMail, unsubscribeUrl: string): Email {
   });
 }
 
-/** Work has waited for the owner's OK for more than a day. */
+/** Work has waited for the owner's approval for more than a day. */
 export function approvalsWaitingEmail(o: TeamMail, w: { count: number }, unsubscribeUrl: string): Email {
   return renderEmail({
-    subject: w.count > 1 ? `${w.count} things are waiting for your OK` : "I have something ready for your OK",
+    subject: w.count > 1 ? `${w.count} things are waiting for your approval` : "I have something ready for your approval",
     preview: "It only takes a moment to look.",
     title: "Ready when you are",
     blocks: [
       fromBlock(o),
-      { t: "p", text: `Hi, it's ${NAME}. I finished something for you, and it's waiting for your OK.` },
+      { t: "p", text: `Hi, it's ${NAME}. I finished something for you, and it's waiting for your approval.` },
       ...(w.count > 1 ? [{ t: "p" as const, text: `There are ${w.count} things waiting in all.` }] : []),
       { t: "p", text: "Whenever you have a minute, take a look. You can approve it, change it or say no." },
     ],

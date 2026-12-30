@@ -237,7 +237,7 @@ function actions() {
     S.gmail.box && { icon: "mail", label: "Draft a reply", short: "Draft a reply", hint: "Written from the open email, for you to send", run: draftReply, main: !S.items.some((it) => it.draftTab) },
     mail && S.me?.staff && !S.space && { icon: "client", label: "Show Space", short: "Show Space", hint: "Notes, to-dos and your last meeting", run: showSpace, main: !S.gmail.box },
     { icon: "lines", label: mail ? "Summarize this email" : "Summarize this page", short: "Summarize", hint: "The main points in a few lines", run: () => quickAction("summary") },
-    { icon: "lead", label: "Save as a lead", short: "Save as a lead", hint: "Added to your CRM after your OK", run: () => quickAction("lead") },
+    { icon: "lead", label: "Save as a lead", short: "Save as a lead", hint: "Added to your CRM after your approval", run: () => quickAction("lead") },
     !mail && { icon: "search", label: "Check this site", short: "Check this site", hint: "Its Google traffic and best keywords", run: () => quickAction("check") },
     { icon: "clip", label: mail ? "Attach this email" : "Attach this page", short: "Attach", hint: "Then ask your own question about it", run: usePage },
     { icon: "book", label: "Save to Knowledge", short: "Save", hint: "Telos reads it from now on", run: savePage },
@@ -344,7 +344,7 @@ function drawItem(it) {
     return h("div", { class: "msg me" }, h("div", { class: "bubble" }, richText(shownText(it.text)), it.page ? h("small", {}, icon(ICONS.clip), h("span", { class: "cut", text: it.page.title || it.page.url })) : null));
   if (it.kind === "note") return h("div", { class: "note", text: it.text });
   if (it.kind === "approval")
-    return h("div", { class: "card row" }, h("div", { class: "grow" }, h("div", { class: "meta", text: "Waiting for your OK" }), h("b", { text: it.title })), h("button", { type: "button", class: "btn", onclick: () => switchTab("approvals") }, "Review"));
+    return h("div", { class: "card row" }, h("div", { class: "grow" }, h("div", { class: "meta", text: "Waiting for your approval" }), h("b", { text: it.title })), h("button", { type: "button", class: "btn", onclick: () => switchTab("approvals") }, "Review"));
   if (it.draftTab && !it.error) return draftView(it);
   return h("div", { class: `msg${it.error ? " err" : ""}` }, face(), h("div", { class: "body" }, h("div", { class: "who" }, TELOS.god), richText(it.text)));
 }
@@ -808,7 +808,7 @@ async function decide(ap, action) {
 
 function approvalsView() {
   const list = h("div", {});
-  if (!S.approvals.length) list.append(h("div", { class: "clear", enter: true }, h("span", { class: "big" }, icon(ICONS.tick)), h("h2", { text: "All caught up" }), h("p", { text: "Nothing is waiting for your OK." })));
+  if (!S.approvals.length) list.append(h("div", { class: "clear", enter: true }, h("span", { class: "big" }, icon(ICONS.tick)), h("h2", { text: "All caught up" }), h("p", { text: "Nothing is waiting for your approval." })));
   for (const ap of S.approvals) {
     list.append(
       h(

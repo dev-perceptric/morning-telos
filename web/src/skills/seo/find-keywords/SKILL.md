@@ -36,4 +36,4 @@ Real search data for the business's market, sorted down to a short list worth wr
 
 ## Rules
 - Never invent search numbers.
-- Don't add anything to the plan without the owner's OK.
+- Don't add anything to the plan without the owner's approval.

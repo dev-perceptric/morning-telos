@@ -24,7 +24,7 @@ type Data = {
 };
 type Open = { item: PostItem } | { item: null };
 
-const WORD: Record<PostItem["status"], string> = { wait: "Waiting for your OK", draft: "Draft", sched: "Scheduled", done: "Posted", failed: "Didn't go out" };
+const WORD: Record<PostItem["status"], string> = { wait: "Waiting for your approval", draft: "Draft", sched: "Scheduled", done: "Posted", failed: "Didn't go out" };
 const MAX = 3000;
 
 /** The day a post shows on: its time, or today when it goes out as soon as it's approved. */

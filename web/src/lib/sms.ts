@@ -287,7 +287,7 @@ export type SmsAnswer = {
   name: string;
   /** The chat in the app, for anything that doesn't fit. */
   chatUrl: string;
-  /** How many changes this turn saved for the owner's OK, and where to see them. */
+  /** How many changes this turn saved for the owner's approval, and where to see them. */
   approvals: number;
   approvalsUrl: string;
 };
@@ -299,7 +299,7 @@ const plural = (n: number, one: string, many: string) => (n === 1 ? `1 ${one}` :
  * longer, then a line about changes waiting for approval.
  */
 export function smsAnswer(a: SmsAnswer): string {
-  const waits = a.approvals ? `\n${plural(a.approvals, "change waits", "changes wait")} for your OK: ${a.approvalsUrl}` : "";
+  const waits = a.approvals ? `\n${plural(a.approvals, "change waits", "changes wait")} for your approval: ${a.approvalsUrl}` : "";
   const body = `${a.name}: ${plainReply(a.text)}`;
   const whole = `${body}${waits}`;
   const info = segmentsOf(whole);
@@ -329,7 +329,7 @@ export const SMS_MESSAGES = {
   removed: "Your phone was removed. We won't text it again.",
   workspace: "Texts go to",
   alerts: "Text me when",
-  alertApprovals: "Changes wait for my OK",
+  alertApprovals: "Changes wait for my approval",
   alertApprovalsHint: "At most one text an hour, with how many wait.",
   alertNotes: "Meeting notes are ready",
   alertNotesHint: "When notes from a call are ready to read.",
@@ -362,7 +362,7 @@ export const welcomeText = (workspace: string, number: string | null) =>
 export const HELP_TEXT = "Morning Telos: text this number to reach Telos. Manage texts at chat.morningtelos.com. Reply STOP to stop.";
 
 /** Changes waiting for approval. */
-export const approvalsText = (count: number, url: string) => `Morning Telos: ${plural(count, "change waits", "changes wait")} for your OK. ${url}`;
+export const approvalsText = (count: number, url: string) => `Morning Telos: ${plural(count, "change waits", "changes wait")} for your approval. ${url}`;
 
 const NOTE_TITLE_CHARS = 60;
 /** Meeting notes that are ready. */
@@ -377,7 +377,7 @@ export function morningText(s: { done: number; approvals: number; notes: number 
   if (!s.done && !s.approvals && !s.notes) return null;
   const parts = [
     s.done ? `Since yesterday Telos did ${plural(s.done, "thing", "things")}.` : "",
-    s.approvals ? `${plural(s.approvals, "change waits", "changes wait")} for your OK.` : "",
+    s.approvals ? `${plural(s.approvals, "change waits", "changes wait")} for your approval.` : "",
     s.notes ? `${plural(s.notes, "meeting has", "meetings have")} new notes.` : "",
   ].filter(Boolean);
   return `Good morning from Morning Telos. ${parts.join(" ")} ${url}`;

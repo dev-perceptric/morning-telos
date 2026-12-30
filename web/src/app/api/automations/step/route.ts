@@ -6,7 +6,7 @@ import { adminClient } from "@/lib/serverAuth";
 
 // One step of a running automation, in an app connected on the Integrations page. Our Activepieces calls it with the
 // step's sealed pass, which names the workspace, the automation and the one action it allows (runStep in
-// src/lib/automations/appRuns.ts). There is no signed-in person here: the owner's OK was turning the automation on.
+// src/lib/automations/appRuns.ts). There is no signed-in person here: the owner's approval was turning the automation on.
 export const dynamic = "force-dynamic";
 /** Seconds one step may take. */
 export const maxDuration = 90;

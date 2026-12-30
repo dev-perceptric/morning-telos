@@ -32,7 +32,7 @@ test("quick actions tag nobody and name the page's domain", () => {
   assert.equal(domainOf(page.url), "anasbakery.com");
   assert.equal(domainOf("nope"), "");
   assert.match(quickMessage("check", page), /^Check this site: .*domain_overview on anasbakery\.com/);
-  assert.match(quickMessage("lead", page), /^Save this as a lead.*CRM.*wait.*OK.*which app to connect/s);
+  assert.match(quickMessage("lead", page), /^Save this as a lead.*CRM.*wait.*approval.*which app to connect/s);
   assert.match(quickMessage("summary", page), /^Summarize this page/);
   assert.throws(() => quickMessage("other", page));
   assert.match(DRAFT, /^Draft a reply/);

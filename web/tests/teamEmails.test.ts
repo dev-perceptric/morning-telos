@@ -142,8 +142,8 @@ test("the paused win-backs show a gray face, and the 30-day one says it's the la
 });
 
 test("the approvals nudge says one thing is ready, or how many things wait", () => {
-  assert.equal(approvalsWaitingEmail(owner, { count: 1 }, unsub).subject, "I have something ready for your OK");
-  assert.equal(approvalsWaitingEmail(owner, { count: 3 }, unsub).subject, "3 things are waiting for your OK");
+  assert.equal(approvalsWaitingEmail(owner, { count: 1 }, unsub).subject, "I have something ready for your approval");
+  assert.equal(approvalsWaitingEmail(owner, { count: 3 }, unsub).subject, "3 things are waiting for your approval");
 });
 
 test("day 7 lists jobs to try next and offers an automation; a busy digest has no nudge", () => {

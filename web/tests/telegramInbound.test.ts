@@ -238,7 +238,7 @@ test("job: saves the message in a chat marked as Telegram, runs the turn and sen
 test("job: approvals the turn saved are named with a link; a blocked bot unlinks the member; other failures fail the job", async () => {
   const w = world({ events: [{ type: "approval", id: APPROVAL_ID, title: "Email Bo" } as ChatEvent, { type: "message", agent: "email", text: "Drafted it." }] });
   await processTelegram(job(), w.d);
-  assert.equal(w.sent[0][1], "Telos: Drafted it.\n\n1 change waits for your OK: https://app/approvals");
+  assert.equal(w.sent[0][1], "Telos: Drafted it.\n\n1 change waits for your approval: https://app/approvals");
   const blocked = world({ sendFails: new TelegramError("blocked", FORBIDDEN, true) });
   assert.deepEqual(await processTelegram(job(), blocked.d), { status: "done" });
   assert.deepEqual(blocked.unlinked, ["u-ana"]);
@@ -319,7 +319,7 @@ test("Telegram alerts: approvals and meeting notes go to the linked chat, with t
   const a = alerts();
   assert.deepEqual(await runTelegramAlerts(a.d), { sent: TWO, held: 0, skipped: 0 });
   assert.deepEqual(a.sent, [
-    [CHAT, "Morning Telos: 3 changes wait for your OK. https://app/approvals"],
+    [CHAT, "Morning Telos: 3 changes wait for your approval. https://app/approvals"],
     [CHAT, 'Morning Telos: notes from "Pricing call" are ready, with 2 to-dos. https://app/meetings'],
   ]);
 });

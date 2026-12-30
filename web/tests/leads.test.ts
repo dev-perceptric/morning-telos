@@ -25,7 +25,7 @@ test("cleanLead checks every field, and a change keeps what wasn't sent", () => 
 
 test("leadsSummary: open deals, their worth, and follow-ups waiting", () => {
   assert.equal(leadsSummary([], 0), null);
-  assert.equal(leadsSummary([{ stage: "open", value: 4800 }, { stage: "open", value: 3200 }, { stage: "won", value: 1000 }], 2), "2 open deals worth $8,000, and 2 follow-ups wait for your OK.");
+  assert.equal(leadsSummary([{ stage: "open", value: 4800 }, { stage: "open", value: 3200 }, { stage: "won", value: 1000 }], 2), "2 open deals worth $8,000, and 2 follow-ups wait for your approval.");
   assert.equal(leadsSummary([{ stage: "open", value: null }], 0), "1 open deal.");
 });
 

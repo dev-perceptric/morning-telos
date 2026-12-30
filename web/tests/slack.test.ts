@@ -50,7 +50,7 @@ test("a message's tags become plain words, and an answer can't ping people", () 
   assert.equal(slackWords("<!here> look", BOT_USER), "@here look");
   assert.equal(slackText("Hi <!channel> and <@U123>"), "Hi &lt;!channel&gt; and &lt;@U123&gt;");
   assert.equal(slackText("## Plan\n\n- **One** thing\n- [Two](https://a.co/?q=1&r=2)"), "*Plan*\n\n• *One* thing\n• <https://a.co/?q=1&amp;r=2|Two>");
-  assert.equal(slackAnswer({ name: "Telos", text: "Done", approvals: 2, approvalsUrl: "https://x.test/approvals" }), "*Telos*\nDone\n\n<https://x.test/approvals|2 changes wait for your OK>");
+  assert.equal(slackAnswer({ name: "Telos", text: "Done", approvals: 2, approvalsUrl: "https://x.test/approvals" }), "*Telos*\nDone\n\n<https://x.test/approvals|2 changes wait for your approval>");
   assert.match(slackBlock("hi", "channel"), /everyone in it can read/);
   assert.equal(slackPlace({ slack: "nope" }), null);
 });
