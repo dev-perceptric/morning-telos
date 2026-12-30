@@ -10,7 +10,7 @@
 
 import { AppSetupError, hiccup, toolsOf, type ActionOpts, type Conn, type JsonSchema } from "../composio/actions.ts";
 import { inputsOf, toolkitOf } from "../composio/appAction.ts";
-import { appArgs, appName, APPS } from "../composio/catalog.ts";
+import { ALL_APPS, appArgs, appName, TOOLKITS } from "../composio/catalog.ts";
 import { composioUser } from "../composio/composio.ts";
 import { eventsOf, startEvent, stopEvent } from "../composio/events.ts";
 import type { ConnRow } from "../composio/store.ts";
@@ -57,16 +57,27 @@ const MAX_ABOUT = 140;
 const MAX_START = 4000;
 
 /** Activepieces' names for apps that Composio names differently. */
-const ALIASES: Readonly<Record<string, string>> = { "microsoft-outlook": "outlook" };
+const ALIASES: Readonly<Record<string, string>> = {
+  "microsoft-outlook": "outlook",
+  "microsoft-onedrive": "one_drive",
+  "microsoft-sharepoint": "share_point",
+  "microsoft-excel-365": "excel",
+  "microsoft-onenote": "onenote",
+  "microsoft-365-planner": "microsoft_planner",
+  "microsoft-dynamics-crm": "dynamics365",
+  "google-my-business": "google_business_profile",
+  "zoho-crm": "zoho",
+  "lead-connector": "highlevel_location",
+};
 
 /**
  * The toolkit when this app is used through the Integrations page. Null for an app Composio doesn't have, one that
- * doesn't connect on this server, or one this business already logged in to for automations.
+ * doesn't connect on this server, one whose own login does more in automations (keyed), or one this business already logged in to for automations.
  */
 export function kitFor(app: string, link: AppLink | undefined, logins: ConnectionInfo[]): string | null {
   const name = shortName(app.trim().toLowerCase());
   const kit = toolkitOf(ALIASES[name] ?? name);
-  if (!link || !kit || !link.connectable(kit) || logins.some((l) => l.app === name)) return null;
+  if (!link || !kit || TOOLKITS[kit].keyed || !link.connectable(kit) || logins.some((l) => l.app === name)) return null;
   return kit;
 }
 
@@ -93,7 +104,7 @@ const wordsOf = (q: string) => q.toLowerCase().split(" ").filter(Boolean);
 /** Connected-page apps that match the words, the connected ones first. */
 export async function searchKits(ws: string, q: string, link: AppLink, logins: ConnectionInfo[]) {
   const on = new Set((await link.connections(ws)).filter((r) => r.workspace_id === ws && r.status === "active").map((r) => r.toolkit));
-  return APPS.filter((a) => kitFor(a.toolkit, link, logins) && matches(wordsOf(q), a.toolkit, a.name))
+  return ALL_APPS.filter((a) => kitFor(a.toolkit, link, logins) && matches(wordsOf(q), a.toolkit, a.name))
     .map((a) => ({ app: nameOf(a.toolkit), name: a.name, connected: on.has(a.toolkit) }))
     .sort((a, b) => Number(b.connected) - Number(a.connected));
 }

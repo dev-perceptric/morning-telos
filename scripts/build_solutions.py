@@ -3,6 +3,7 @@
 integration pages (site/integrations/). The words are in scripts/pages/. build_solution.py builds the local business
 guides, which share the same address. Usage: python3 scripts/build_solutions.py"""
 import html
+import json
 import re
 import sys
 import pathlib
@@ -12,7 +13,8 @@ import build_service as B  # noqa: E402
 import build_use_case as U  # noqa: E402
 from build_agent import sitemap  # noqa: E402
 from pages.icons import icon  # noqa: E402
-from pages.integrations import APPS, AUTOMATED, GROUPS  # noqa: E402
+from pages.app_demos import NEW, SHOW  # noqa: E402
+from pages.integrations import APPS, GROUPS, POPULAR  # noqa: E402
 from pages.solutions import INDUSTRIES, SECURITY, SIZES, TEAMS  # noqa: E402
 
 SIGN_UP = "https://chat.morningtelos.com/#signup"
@@ -23,12 +25,22 @@ LOCAL = [
     ("accounting", "Accounting firms", "Documents in on time"), ("insurance", "Insurance agencies", "Quotes out fast, renewals on time"),
     ("fitness", "Fitness studios & gyms", "More members, more time to coach"),
 ]
-LOGO = {**U.LOGO, **U.SEEN, **{n: f for n, f, _ in AUTOMATED}}
+APPS = APPS + NEW
+# Every app Telos can connect: scripts/fetch_apps.py.
+ALL = json.loads(pathlib.Path(__file__).with_name("pages").joinpath("apps.json").read_text())
+CHAT = sum(a["chat"] for a in ALL)
+MANY = len(ALL) // 50 * 50
+LOGO = {a["name"]: f'/img/dir/{a["pic"]}' for a in ALL} | {n: f"/img/apps/{f}.svg" for n, f in (U.LOGO | U.SEEN).items()}
 BY_APP = {a["name"]: a for a in APPS}
-assert set(BY_APP) == set(U.LOGO), "every app people can connect has an integration page"
+assert set(U.LOGO) <= set(BY_APP) == set(SHOW), "every page has its sample screens"
+assert set(BY_APP) <= {a["name"] for a in ALL if a["chat"]}, "an app with a page works in chat"
+assert set(POPULAR) <= {a["name"] for a in ALL}, set(POPULAR) - {a["name"] for a in ALL}
 assert all(a["group"] in GROUPS for a in APPS)
 FACES = {"Maya": 1, "Tom": 2, "Leo": 3, "Grace": 4, "Sam": 5, "Nina": 6}
 TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
+MICROSOFT = {"Outlook", "Microsoft Teams", "Microsoft Excel", "OneDrive", "SharePoint"}
+BUBBLE = '<svg viewBox="0 0 24 24" role="img" aria-label="Works in chat"><path d="M4 11.5a7.5 7.5 0 0 1 7.5-7.5h1a7.5 7.5 0 0 1 0 15H5.5L4 20.5z"/></svg>'
+CLOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>'
 CURSOR = '<svg class="cur" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.5L10 19z"/></svg>'
 OK = ("Do we approve what it does?", "Yes. Telos drafts the work and asks for an OK before it sends or changes anything. When you trust a job, you can switch it to autopilot.")
 CSS = '<link rel="stylesheet" href="/assets/home.css">\n<link rel="stylesheet" href="/assets/solutions.css">\n'
@@ -42,7 +54,7 @@ def slug_of(name):
 def logo(name, size=26):
     if not name:
         return f'<span class="so-dot" style="width:{size}px;height:{size}px" aria-hidden="true"></span>'
-    return f'<img class="app-logo" src="/img/apps/{LOGO[name]}.svg" alt="" width="{size}" height="{size}" loading="lazy">'
+    return f'<img class="app-logo" src="{LOGO[name]}" alt="" width="{size}" height="{size}" loading="lazy">'
 
 
 def ctas(second=("Book a demo", "/book/")):
@@ -63,9 +75,9 @@ def board(hero):
         <p class="board-n"><strong>{esc(big)}</strong><span>{esc(sub)}</span></p><ul>{li}</ul></div>'''
 
 
-def chat(channel, who, ask, answer, rows, button):
-    """A question and Telos's answer. A chat that ends in a button is drawn as Telos's own app, the rest as Slack."""
-    top = f'<img class="face" src="/img/telos.webp" alt="" width="24" height="24" loading="lazy"><b>Telos</b>' if button else f'{logo("Slack", 20)}<b># {esc(channel)}</b>'
+def chat(channel, who, ask, answer, rows, button, own=False):
+    """A question and Telos's answer. A chat with own, or that ends in a button, is drawn as Telos's own app, the rest as Slack."""
+    top = f'<img class="face" src="/img/telos.webp" alt="" width="24" height="24" loading="lazy"><b>Telos</b>' if button or own else f'{logo("Slack", 20)}<b># {esc(channel)}</b>'
     li = "".join(f'<li data-at="{1500 + i * 350}">{logo(a, 24)}<span><b>{esc(t)}</b><small>{esc(n)}</small></span><em class="so-tag">{esc(g)}</em></li>' for i, (a, t, n, g) in enumerate(rows))
     done = f'<div class="acts swap" data-at="{1700 + len(rows) * 350}"><div><button class="btn btn-dark" type="button" tabindex="-1" data-press="{2500 + len(rows) * 350}">{esc(button)}</button></div><span class="sent">{TICK}Done</span></div>' if button else ""
     return f'''<div class="ch{"" if button else " plain"}"><p class="ch-h">{top}</p><div class="ch-b">
@@ -86,9 +98,9 @@ def demo(d, i):
       <div class="scene" role="img" aria-label="{html.escape(label)}">{chat(channel, who, ask, answer, rows, button)}{slip(*card)}{CURSOR if button else ""}</div></article>'''
 
 
-def jobs(title, slugs, more=("See all jobs", "/use-cases/")):
+def jobs(title, slugs, more=("See all jobs", "/use-cases/"), app=None):
     def cell(p):
-        marks = "".join(logo(n, 24) for n in (p["apps"] + p["sees"])[:3]) or '<img class="face" src="/img/telos.webp" alt="" width="24" height="24" loading="lazy">'
+        marks = "".join(logo(n, 24) for n in ([app] if app else (p["apps"] + p["sees"])[:3])) or '<img class="face" src="/img/telos.webp" alt="" width="24" height="24" loading="lazy">'
         return f'<a class="cell" href="/use-cases/{p["slug"]}/"><span class="cell-l">{marks}</span><b>{esc(p["name"])}</b><p>{esc(p["line"])}</p></a>'
     return f'''  <section class="sec"><div class="wrap"><h2 class="big mid">{title}</h2><div class="cells teams jobs">{"".join(cell(U.BY_SLUG[s]) for s in slugs)}</div>
     <p class="more mid"><a href="{more[1]}">{more[0]}</a></p></div></section>
@@ -106,7 +118,7 @@ def faq(title, faqs):
 
 def page(p, kind):
     path = f"/solutions/{p['slug']}/"
-    apps = ("Which apps does it work with?", f"{len(APPS)} apps connect directly, including Gmail, Outlook, Slack, HubSpot, Salesforce, Notion and QuickBooks. When you build an automation, Telos can reach around 500.")
+    apps = ("Which apps does it work with?", f"More than {MANY} apps, including Gmail, Outlook, Slack, HubSpot, Salesforce, Notion and QuickBooks. {CHAT} of them work right in chat, and you can use the rest in automations.")
     faqs = [*p["faqs"], OK, *([] if any("work with" in q for q, _ in p["faqs"]) else [apps]), U.COST]
     h, crumb = head(p["title"], p["desc"], path, [("Home", "/"), ("Solutions", "/solutions/"), (p["name"], path)], faqs)
     more = (f"See every {p['name'].lower()} job", f"/use-cases/{p['slug']}/") if kind == "team" else (f"See all {len(U.PAGES)} jobs Telos can do", "/use-cases/")
@@ -147,23 +159,40 @@ def reach_mark(key, size=26):
 
 
 def app_tile(a):
-    return f'<a class="so-tile app" href="/integrations/{slug_of(a["name"])}/" data-group="{esc(a["group"])}" data-words="{html.escape((a["name"] + " " + a["line"] + " " + a["group"]).lower())}">{logo(a["name"], 34)}<span><b>{esc(a["name"])}</b><small>{esc(a["line"])}</small></span></a>'
+    return f'<a class="so-tile" href="/integrations/{slug_of(a["name"])}/">{logo(a["name"], 34)}<span><b>{esc(a["name"])}</b><small>{esc(a["line"])}</small></span></a>'
+
+
+def dir_app(a, first):
+    """One app in the directory. The ones with a page are links."""
+    name = a["name"]
+    tag, link = ("a", f' href="/integrations/{slug_of(name)}/"') if name in BY_APP else ("span", "")
+    words = f'{name} {a["line"]} {a["group"]}'.lower()
+    return f'<li data-g="{esc(a["group"])}" data-w="{html.escape(words)}"{" data-chat" if a["chat"] else ""}{" data-top" if first else ""}><{tag} class="dir-a"{link}>{logo(name, 28)}<b>{esc(name)}</b>{BUBBLE if a["chat"] else ""}</{tag}></li>'
 
 
 FIND = '''<script>
 (() => {
-  const box = document.getElementById('find'), tiles = [...document.querySelectorAll('.so-tile.app')], tabs = [...document.querySelectorAll('.dir-tabs button')], none = document.getElementById('none'), more = document.getElementById('more');
-  let group = '';
+  const box = document.getElementById('find'), dir = document.getElementById('dir'), all = [...dir.children], tabs = [...document.querySelectorAll('.dir-tabs button')], chat = document.getElementById('chat-only');
+  const none = document.getElementById('none'), more = document.getElementById('more'), count = document.getElementById('count');
+  let group = '', open = false;
   const draw = () => {
-    const words = box.value.toLowerCase().split(' ').filter(Boolean);
+    const words = box.value.toLowerCase().split(' ').filter(Boolean), browsing = !group && !words.length && !chat.checked;
     let n = 0;
-    tiles.forEach(t => { const on = (!group || t.dataset.group === group) && words.every(w => t.dataset.words.includes(w)); t.hidden = !on; if (on) n++; });
-    document.querySelectorAll('.dir-g').forEach(g => { g.hidden = !g.querySelector('.so-tile:not([hidden])'); });
-    more.hidden = !document.querySelector('.dir-auto .so-tile:not([hidden])');
+    /* A name that starts with the search comes first. */
+    all.forEach(a => {
+      const on = (!group || a.dataset.g === group) && (!chat.checked || 'chat' in a.dataset) && words.every(w => a.dataset.w.includes(w));
+      if (on) n++;
+      a.hidden = !on || (browsing && !open && !('top' in a.dataset));
+      a.style.order = words.length && a.dataset.w.startsWith(words[0]) ? -1 : '';
+    });
+    more.hidden = !browsing || open;
     none.hidden = n > 0;
+    count.textContent = n === 1 ? '1 app' : n + ' apps';
   };
   tabs.forEach(b => b.addEventListener('click', () => { group = b.dataset.g; tabs.forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); }));
   box.addEventListener('input', draw);
+  chat.addEventListener('change', draw);
+  more.addEventListener('click', () => { open = true; const next = all.find(a => a.hidden); draw(); const link = next && next.querySelector('a'); if (link) link.focus({ preventScroll: true }); });
   box.value = new URLSearchParams(location.search).get('q') || '';
   draw();
 })();
@@ -172,19 +201,19 @@ FIND = '''<script>
 
 
 def integrations():
-    faqs = [("How do we connect an app?", "An admin opens Integrations in Telos, picks the app and signs in. Most take a few clicks, and you can disconnect at any time."),
-            ("What's the difference between the two lists?", f"Telos can read and update the first {len(APPS)} apps right from a chat. The second list is for automations, which run by themselves on a schedule or when something happens. You connect those apps while Telos builds the automation."),
-            ("What if our app isn't here?", "Ask Telos in chat. It can look through around 500 apps for automations, and it can also work from an email or a sheet your app sends."),
+    faqs = [("How do we connect an app?", "An admin opens Integrations in Telos, picks the app and signs in. Apps you use in automations connect while Telos builds the automation, and some of those ask for a key from the app\u2019s settings. You can disconnect any of them later."),
+            ("What does \"Works in chat\" mean?", f"Telos can work with those {CHAT} apps right from a chat: ask a question, or ask for a change and approve it. You can use the others in automations, which run by themselves on a schedule or when something happens."),
+            ("What if our app isn't here?", "Tell Telos what you use, and it will suggest a way. It can also work from an email or a sheet your app sends."),
             ("Can Telos delete things?", "Deleting stays in the app itself. Telos reads, adds and updates, and each change waits for your OK until you choose autopilot."), SECURITY]
-    h, crumb = head("Integrations: Connect the Apps Your Team Uses | Morning Telos", f"Connect Telos to {len(APPS)} apps like Gmail, Slack, HubSpot, Salesforce, Notion and QuickBooks, and reach around 500 more with automations.", "/integrations/", [("Home", "/"), ("Integrations", "/integrations/")], faqs)
-    wall = [a["name"] for a in APPS] + [n for n, _, _ in AUTOMATED]
+    h, crumb = head("Integrations: Connect the Apps Your Team Uses | Morning Telos", f"Connect Telos to more than {MANY} apps, like Gmail, Slack, HubSpot, Salesforce, Notion and QuickBooks. Ask questions, get work done and build automations.", "/integrations/", [("Home", "/"), ("Integrations", "/integrations/")], faqs)
+    wall = [n for n in POPULAR if n != "OpenAI"][:60]
     cell = lambda n: f'<span>{logo(n, 34)}</span>'
-    rows = [wall[i::3] for i in range(3)]
-    belts = "".join(f'<div class="belt{" back" if i == 1 else ""}">{"".join(map(cell, r)) * 2}</div>' for i, r in enumerate(rows))
-    direct = "".join(f'<div class="dir-g"><h3>{esc(g)}</h3><div class="tiles">{"".join(app_tile(a) for a in APPS if a["group"] == g)}</div></div>' for g in GROUPS)
-    auto_groups = list(dict.fromkeys(g for *_, g in AUTOMATED))
-    auto = "".join(f'<div class="dir-g dir-auto"><h3>{esc(g)}</h3><div class="tiles four">' + "".join(f'<div class="so-tile app" data-group="{esc(g)}" data-words="{html.escape((n + " " + g + " automation").lower())}">{logo(n, 30)}<span><b>{esc(n)}</b><small>In automations</small></span></div>' for n, _, k in AUTOMATED if k == g) + "</div></div>" for g in auto_groups)
-    tabs = '<button type="button" data-g="" aria-pressed="true">All</button>' + "".join(f'<button type="button" data-g="{esc(g)}" aria-pressed="false">{esc(g)}</button>' for g in GROUPS)
+    belts = "".join(f'<div class="belt{" back" if i == 1 else ""}">{"".join(map(cell, wall[i::3])) * 2}</div>' for i in range(3))
+    by_name = {a["name"]: a for a in ALL}
+    listed = [by_name[n] for n in POPULAR] + sorted((a for a in ALL if a["name"] not in POPULAR), key=lambda a: a["name"].lower())
+    directory = "".join(dir_app(a, i < 48) for i, a in enumerate(listed))
+    sizes = {g: sum(a["group"] == g for a in ALL) for g in dict.fromkeys(a["group"] for a in ALL)}
+    tabs = f'<button type="button" data-g="" aria-pressed="true">All <small>{len(ALL)}</small></button>' + "".join(f'<button type="button" data-g="{esc(g)}" aria-pressed="false">{esc(g)} <small>{n}</small></button>' for g, n in sizes.items())
     reach = "".join(f'<div class="so-tile">{reach_mark(k, 30)}<span><b>{n}</b><small>{l}</small></span></div>' for k, n, l in REACH)
     steps = f'''<ol class="three"><li><div class="pic" aria-hidden="true"><div class="mini">{"".join(f'<p>{logo(n, 24)}<b>{n}</b><span class="so-tag ok">Connected</span></p>' for n in ["Salesforce", "Slack", "Notion", "QuickBooks"])}</div></div><h3>Connect your apps</h3></li>
       <li><div class="pic" aria-hidden="true"><div class="mini ask"><p class="ask-t">Which deals close this month, and are their invoices ready?</p><p class="ask-b"><span>+</span><span class="go-b"><svg class="ln" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span></p></div></div><h3>Ask across all of them</h3></li>
@@ -192,39 +221,59 @@ def integrations():
     return h + f'''<main id="top" class="so">
   <section class="so-top wall"><div class="wrap">{crumb}<h1>One assistant. <span class="clay">All your apps.</span></h1><p class="lead">Connect the tools your company runs on. Telos reads them, answers from them and gets work done in them, once you say yes.</p>{ctas(("Browse the apps", "#apps"))}</div><div class="belts" aria-hidden="true">{belts}</div></section>
   <section class="sec"><div class="wrap"><h2 class="big mid">Connect once. Then ask.</h2>{steps}</div></section>
-  <section class="sec so-tint" id="apps"><div class="wrap"><h2 class="big mid">Find your apps</h2>
-    <div class="dir-f"><input id="find" type="search" placeholder="Search, like HubSpot or invoices" aria-label="Search the apps"><div class="dir-tabs" role="group" aria-label="Kinds of apps">{tabs}</div></div>
-    {direct}
-    <div class="dir-more" id="more"><h2 class="big">Around 500 more in automations</h2><p class="lead">When you ask Telos to build an automation, it can link apps like these too. Name the ones you use, and Telos looks them up.</p></div>
-    {auto}
-    <p id="none" class="lead mid" role="status" hidden>That one isn&rsquo;t on this page. Ask Telos in chat, and it can look through around 500 apps.</p></div></section>
-  <section class="sec" id="reach"><div class="wrap"><h2 class="big mid">Reach Telos from anywhere</h2><div class="tiles">{reach}</div></div></section>
+  <section class="sec so-tint" id="apps"><div class="wrap"><h2 class="big mid">{MANY}+ apps, ready to connect.</h2>
+    <div class="dir-f"><input id="find" type="search" placeholder="Search, like HubSpot or invoices" aria-label="Search the apps"></div>
+    <div class="dir-box"><div class="dir-tabs" role="group" aria-label="Kinds of apps">{tabs}</div>
+      <div class="dir-list"><div class="dir-bar"><span id="count" role="status">{len(ALL)} apps</span><label class="dir-sw"><input type="checkbox" id="chat-only" role="switch"><span aria-hidden="true"></span>{BUBBLE.replace(' role="img" aria-label="Works in chat"', ' aria-hidden="true"')}Works in chat</label></div>
+      <ul class="dir" id="dir">{directory}</ul>
+      <p id="none" hidden>That one isn&rsquo;t here yet. Ask Telos in chat, and it will suggest a way to work with it.</p>
+      <button class="btn btn-ghost" id="more" type="button" hidden>Show all {len(ALL)} apps</button></div></div></div></section>
+  <section class="sec" id="reach"><div class="wrap"><h2 class="big mid">Reach Telos from anywhere</h2><div class="tiles five">{reach}</div></div></section>
 {CONTROL}{faq("Good to know", faqs)}{B.final("Connect one app today and ask it a question. You can add the rest as you go.")}{SCRIPTS}''' + B.FOOTER.replace("</body>", FIND + "</body>")
+
+
+def approve(name, d, mark):
+    """A change that waits: what it is, its three details and the button."""
+    title, lines, button = d
+    li = "".join(f'<div data-at="{300 + i * 250}"><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for i, (k, v) in enumerate(lines))
+    return f'''<div class="scene" role="img" aria-label="{html.escape(f"Sample: {title}, waiting for your OK")}"><div class="ap"><p class="ap-h">{mark}<b>{esc(title)}</b><em class="so-tag warm">Needs your OK</em></p><dl>{li}</dl>
+          <div class="acts swap"><div><button class="btn btn-dark" type="button" tabindex="-1" data-press="1500">{esc(button)}</button><span class="btn btn-ghost">Edit</span></div><span class="sent">{TICK}Done</span></div></div>{CURSOR}</div>'''
+
+
+def flow(d):
+    """An automation: when it runs, and its three steps."""
+    name, when, steps = d
+    li = "".join(f'<li data-at="{400 + i * 500}">{logo(app, 26)}<span><b>{esc(app)}</b><small>{esc(step)}</small></span></li>' for i, (app, step) in enumerate(steps))
+    return f'''<div class="scene" role="img" aria-label="{html.escape(f"Sample automation: {name}. {when}")}"><div class="fl"><p class="fl-h"><b>{esc(name)}</b><span class="fl-on">On</span></p><p class="fl-w">{CLOCK}{esc(when)}</p><ol>{li}</ol></div></div>'''
 
 
 def integration(a):
     name, slug = a["name"], slug_of(a["name"])
     path = f"/integrations/{slug}/"
-    picks = [U.BY_SLUG[s] for s in a["jobs"]]
-    p = picks[0]
-    who = ["Maya", "Leo", "Grace", "Sam", "Nina", "Tom"][APPS.index(a) % 6]
-    window = chat(p["dept"], who, p["asked"], p["answer"], [(r["value"] if r["value"] in LOGO else name, r["name"], r["why"], r["value"]) for r in p["rows"]], None)
+    who, ask, answer, rows, change, auto, tries = SHOW[name]
     writes = bool(a["changes"])
-    change = f"It can {join([c[0].lower() + c[1:] for c in a['changes']])}. Each change waits for your OK, until you choose autopilot." if writes else f"It only reads {name}. Anything it writes for you, like a follow-up email, waits for your OK."
-    faqs = [(f"How do I connect {name}?", f"Open Integrations in Telos, pick {name} and sign in. An owner or admin can do it in a few clicks." if a["group"] != "Marketing" or name in ("Meta Ads", "Google Ads", "Facebook") else f"Open social accounts in Telos and sign in to {name}. An owner or admin can do it in a few clicks."),
-            (f"What can Telos do in {name}?", f"It reads {join([r[0].lower() + r[1:] if not r.startswith(('Google', 'Meta')) else r for r in a['reads']])}. " + change),
+    social = name in ("LinkedIn", "Instagram", "TikTok")
+    can = f"It can {join([c[0].lower() + c[1:] for c in a['changes']])}. Each change waits for your OK, until you choose autopilot." if writes else f"It only reads {name}. Anything it writes for you in another app waits for your OK."
+    faqs = [(f"How do I connect {name}?", f"Open social accounts in Telos and sign in to {name}. An owner or admin can do it in a few clicks." if social else f"Open Integrations in Telos, pick {name} and sign in. An owner or admin can do it in a few clicks." + (" Some companies ask their Microsoft admin to approve new apps first." if name in MICROSOFT else "")),
+            (f"What can Telos do in {name}?", f"It reads {join([r[0].lower() + r[1:] if not r.startswith(('Google', 'Meta')) else r for r in a['reads']])}. " + can),
             *a["faqs"], (f"Does the {name} integration cost extra?", "It's included in every plan. Telos is free for 14 days, and all you need is an email address. After that, Starter is $49 a month and Pro is $149 a month."),
             ("Can I disconnect it later?", f"Yes, at any time in Telos. You can also remove Telos's access from your {name} account.")]
     h, crumb = head(f"{name} AI Assistant: Connect {name} to Telos | Morning Telos" if len(name) < 9 else f"{name} AI Assistant | Morning Telos", f"{a['lead']}"[:160], path, [("Home", "/"), ("Integrations", "/integrations/"), (name, path)], faqs)
-    ticks = lambda items: "".join(f"<li>{TICK}{esc(x)}</li>" for x in items)
+    chips = lambda items: "".join(f"<li>{TICK}{esc(x)}</li>" for x in items)
     others = [x for x in APPS if x["group"] == a["group"] and x is not a] + [x for x in APPS if x["group"] != a["group"]]
-    right = f'<div><h3>What it can change</h3><p>Each one waits for your OK.</p><ul>{ticks(a["changes"])}</ul></div>' if writes else f'<div><h3>What it writes for you</h3><p>You approve each one.</p><ul>{ticks(["Meeting notes", "To-dos with owners", "A follow-up email"])}</ul></div>'
+    telos = '<img class="face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy">'
+    does = f'<div><h3>It can change</h3><ul>{chips(a["changes"])}</ul></div>' if writes and not social else f'<div><h3>It can do</h3><ul>{chips(["Write posts in your voice", "Plan the whole week", "Schedule what you approve"] if social else ["Write notes and summaries", "List to-dos with owners", "Draft emails and updates"])}</ul></div>'
+    asks = "".join(f'<li data-at="{200 + i * 350}">{esc(q)}</li>' for i, q in enumerate(tries))
     return h + f'''<main id="top" class="so">
-  <section class="so-app"><div class="wrap"><div>{crumb}<p class="pair" aria-hidden="true"><span>{logo(name, 40)}</span><span><img class="face" src="/img/telos.webp" alt="" width="48" height="48"></span></p><h1>{esc(a["h1"][0])} <span class="clay">{esc(a["h1"][1])}</span></h1><p class="lead">{esc(a["lead"])}</p>{ctas(("See all apps", "/integrations/"))}<p class="hero-note">Free for 14 days. Included in every plan.</p></div>
-    <div class="scene" role="img" aria-label="{html.escape(f'Sample chat. {who} asks: {p["asked"]} Telos answers: {p["answer"]}')}">{window}</div></div></section>
-  <section class="sec"><div class="wrap"><h2 class="big mid">What Telos does in {esc(name)}</h2><div class="can"><div><h3>What it can read</h3><p>So its answers come from your work.</p><ul>{ticks(a["reads"])}</ul></div>{right}</div></div></section>
-{jobs(f"{esc(name)} jobs to try first.", a["jobs"])}{CONTROL}{faq(f"Questions about {esc(name)}", faqs)}
-  <section class="sec"><div class="wrap"><h2 class="big mid">Works well together</h2><div class="tiles">{"".join(app_tile(x) for x in others[:6])}</div><p class="more mid"><a href="/integrations/">See all integrations</a></p></div></section>
+  <section class="so-app"><div class="wrap"><div>{crumb}<p class="so-mark" aria-hidden="true">{logo(name, 44)}</p><h1>{esc(a["h1"][0])} <span class="clay">{esc(a["h1"][1])}</span></h1><p class="lead">{esc(a["lead"])}</p>{ctas(("See all apps", "/integrations/"))}<p class="hero-note">Free for 14 days. Included in every plan.</p></div>
+    <div class="scene" role="img" aria-label="{html.escape(f"Sample chat. {who} asks: {ask} Telos answers: {answer}")}">{chat("", who, ask, answer, rows, None, True)}</div></div></section>
+  <section class="sec"><div class="wrap"><h2 class="big mid">More done in {esc(name)}, with your OK.</h2><div class="bento">
+    <article class="b1"><h3>{"It writes the update." if writes else "It writes the next step."} You say yes.</h3>{approve(name, change, logo(name, 28) if writes else telos)}</article>
+    <article class="b2"><h3>It runs while you do other work.</h3>{flow(auto)}</article>
+    <article class="b3 asks"><h3>Try asking</h3><ul class="scene">{asks}</ul></article>
+    <article class="b5 can"><div><h3>It can read</h3><ul>{chips(["Your posts", "How each one did", "The ideas you share"] if social else a["reads"])}</ul></div>{does}</article></div></div></section>
+{jobs(f"Good first jobs for {esc(name)}.", a["jobs"], app=name)}{CONTROL}{faq(f"Questions about {esc(name)}", faqs)}
+  <section class="sec"><div class="wrap"><h2 class="big mid">Works well with</h2><div class="tiles">{"".join(app_tile(x) for x in others[:6])}</div><p class="more mid"><a href="/integrations/">See all {len(ALL)} apps</a></p></div></section>
 {B.final(f"Connect {esc(name)} and ask one question. You&rsquo;ll see what it can do right away.")}{SCRIPTS}''' + B.FOOTER
 
 

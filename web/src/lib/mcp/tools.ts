@@ -2,7 +2,7 @@ import "server-only";
 import type { TeamWorkspace, ToolContext, ToolDef } from "../agentLoop.ts";
 import { workspaceAlertDeps } from "../alertsServer.ts";
 import { approvalId, clip, decide, STATUS_LABEL, type Approval, type Decision } from "../approvals.ts";
-import { APPS } from "../composio/catalog.ts";
+import { appName } from "../composio/catalog.ts";
 import { connectionsOf } from "../composio/store.ts";
 import { leadTools } from "../leadTools.ts";
 import { meetingTools } from "../meetingTools.ts";
@@ -84,7 +84,7 @@ const telosStatus: Tool = {
       connectionsOf(ctx.db, ctx.ws),
     ]);
     const pref = prefs?.[0];
-    const nameOf = (t: string) => APPS.find((a) => a.toolkit === t)?.name ?? t;
+    const nameOf = appName;
     return textResult(
       {
         name: AGENTS[LEAD].god,

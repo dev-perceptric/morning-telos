@@ -2386,7 +2386,7 @@ test("app_connections: members read which apps are connected and their labels, n
   assert.equal((await db.query("select composio_account from app_connections where id = $1", [mine])).rows[0].composio_account, "ca_mine1");
 });
 
-test("app_connections: known apps only, one connection per app in a workspace, gone with the workspace", async (t) => {
+test("app_connections: app ids only, one connection per app in a workspace, gone with the workspace", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, owner } = await team("apps-shape");
   const add = (toolkit: string, account = `ca_${toolkit}1`, extra = "") => db!.query(`insert into app_connections (workspace_id, toolkit, composio_account${extra ? ", status" : ""}) values ($1, $2, $3${extra ? ", $4" : ""})`, extra ? [ws, toolkit, account, extra] : [ws, toolkit, account]);
@@ -2394,8 +2394,7 @@ test("app_connections: known apps only, one connection per app in a workspace, g
   for (const k of ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", "framer", "webflow", "wordpress_com"]) await add(k);
   await assert.rejects(add("gmail", "ca_again"), /app_connections_ws_toolkit_idx/);
   await assert.rejects(add("framer", "ca_again"), /app_connections_ws_toolkit_idx/);
-  await assert.rejects(add("linkedin"), /app_connections_toolkit_check/);
-  await assert.rejects(add("wordpress"), /app_connections_toolkit_check/);
+  await assert.rejects(add("Not an app", "ca_other1"), /app_connections_toolkit_check/);
   const fresh = await team("apps-shape2");
   await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, 'gmail', 'bad id!')", [fresh.ws]), /app_connections_composio_account_check/);
   await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account, status) values ($1, 'gmail', 'ca_ok1', 'broken')", [fresh.ws]), /app_connections_status_check/);
@@ -2480,18 +2479,18 @@ test("app_connections takes Shopify (020_wordpress.sql)", async (t) => {
   const { ws } = await team("apps-shopify");
   await db.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, 'shopify', 'ca_shop1')", [ws]);
   await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, 'shopify', 'ca_shop2')", [ws]), /app_connections_ws_toolkit_idx/);
-  await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, 'wordpress', 'ca_wp1')", [ws]), /app_connections_toolkit_check/);
+  await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, 'Word Press', 'ca_wp1')", [ws]), /app_connections_toolkit_check/);
 });
 
-test("app_connections takes the notes, projects, bookkeeping and ads apps (047_more_apps.sql), and still nothing else", async (t) => {
+test("app_connections takes any app's id (063_more_one_click_apps.sql), and nothing that isn't one", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws } = await team("apps-more");
   const conn = db;
   const add = (toolkit: string) => conn.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, $2, $3)", [ws, toolkit, `ca_${toolkit}`]);
-  const apps = ["notion", "googledrive", "googlesheets", "asana", "trello", "linear", "quickbooks", "metaads", "googleads", "facebook"];
+  const apps = ["notion", "googledrive", "googlesheets", "asana", "trello", "linear", "quickbooks", "metaads", "googleads", "facebook", "jira", "share_point", "dynamics365"];
   await Promise.all(apps.map(add));
   assert.equal((await db.query("select count(*)::int n from app_connections where workspace_id = $1", [ws])).rows[0].n, apps.length);
-  await assert.rejects(add("xero"), /app_connections_toolkit_check/);
+  for (const bad of ["Xero", "9lives", "a b", "", "x".repeat(41)]) await assert.rejects(conn.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, $2, 'ca_bad1')", [ws, bad]), /app_connections_toolkit_check/, bad);
 });
 
 // ─────────────── lifecycle emails (018_email_log.sql) ───────────────

@@ -13,7 +13,7 @@ import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } fr
 import type { ActivityRow } from "../productTools.ts";
 import type { ToolSource } from "../toolRegistry.ts";
 import { AppSetupError, needsReconnect, runTool, toolsOf, type ActionOpts, type Conn, type JsonSchema, type Sorted } from "./actions.ts";
-import { appAction, appArgs, APPS, appName, changeTitle, groupOf, GROUPS, isExtra, isToolkit, TOOLKITS } from "./catalog.ts";
+import { ALL_APPS, appAction, appArgs, appName, changeTitle, groupOf, GROUPS, isExtra, isToolkit, TOOLKITS } from "./catalog.ts";
 import { composioUser } from "./composio.ts";
 import type { ConnRow } from "./store.ts";
 
@@ -44,7 +44,7 @@ const MAX_LONG_DATA = 14_000;
 const MAX_ARGS = 20_000;
 
 /** The apps Telos may use: every one in the catalog. Changes wait for approval below autopilot. */
-export const access = (): { toolkits: string[]; reads: boolean } => ({ toolkits: APPS.map((a) => a.toolkit), reads: false });
+export const access = (): { toolkits: string[]; reads: boolean } => ({ toolkits: ALL_APPS.map((a) => a.toolkit), reads: false });
 
 /** Why a connected app can't be used right now, for the agent's prompt ("Not available right now: ..."). */
 export const missingApp = (toolkit: string) => `${appName(toolkit)} (it needs to be connected again in Settings, Apps)`;
@@ -57,16 +57,18 @@ export const missingApp = (toolkit: string) => `${appName(toolkit)} (it needs to
  */
 export function notConnected(toolkits: string[], have: string[], on: boolean): string[] {
   const or = (names: string[]) => (names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} or ${names[names.length - 1]}`);
-  // Apps in an extra group (notes, projects, bookkeeping, ads) are used when connected and never asked for.
+  // Apps in an extra group (notes, projects, bookkeeping, ads) and the ones in more.ts are used when connected and
+  // never asked for. One of more.ts still covers its kind: with Teams connected, nobody is told to connect Slack.
   const all = toolkits.filter((t) => !isExtra(t));
   if (!all.length) return [];
+  const asked = all.filter((t) => !TOOLKITS[t]?.more);
   const covered = (g: string | undefined) => all.some((t) => groupOf(t) === g && have.includes(t));
   if (on)
     return GROUPS.flatMap((g) => {
-      const kit = all.filter((t) => groupOf(t) === g.id);
+      const kit = asked.filter((t) => groupOf(t) === g.id);
       return kit.length && !covered(g.id) ? [`${g.label} (connect ${or(kit.map(appName))} in Settings, Apps)`] : [];
     });
-  const off = all.filter((t) => !covered(groupOf(t)));
+  const off = asked.filter((t) => !covered(groupOf(t)));
   return off.length ? [`${or(off.map(appName))} (connecting apps isn't ready yet, so do the work here in chat)`] : [];
 }
 

@@ -8,7 +8,7 @@ import type { TeamWorkspace, ToolContext } from "../src/lib/agentLoop.ts";
 import { cardTools, CARD_RESULTS, type CardToolDeps } from "../src/lib/cardTools.ts";
 import { cardsNote, CARD_KINDS, readCard, SHOW_KINDS } from "../src/lib/cards.ts";
 import { APPS, isToolkit, TOOLKITS } from "../src/lib/composio/catalog.ts";
-import { andList, connectedNote, filterTiles, hasConnection, integrationLines, OWN_TILES, POPULAR, TILE_GROUPS, tileOf, TILES, tileSections, tileState, type IntegrationState } from "../src/lib/integrations.ts";
+import { andList, connectedNote, filterTiles, hasConnection, integrationLines, moreToConnect, OWN_TILES, POPULAR, TILE_GROUPS, tileOf, TILES, tileSections, tileState, type IntegrationState } from "../src/lib/integrations.ts";
 import { integrationState, integrationToolSource, integrationTools, LIST_INTEGRATIONS, accessOf, type IntegrationToolDeps } from "../src/lib/integrationTools.ts";
 import { parseRoute, settingsPath } from "../src/lib/routes.ts";
 import { CONNECT_HELP, JOBS, ORDER, type AgentKey } from "../src/lib/team.ts";
@@ -57,7 +57,7 @@ test("tileState: connected, sign in again, ready, needs setup and open", () => {
 });
 
 test("filterTiles: words match the name, the blurb or the group; the group filter narrows", () => {
-  assert.deepEqual(filterTiles(TILES, "hub", "all").map((t) => t.id), ["hubspot"]);
+  assert.deepEqual(filterTiles(TILES, "hubs", "all").map((t) => t.id), ["hubspot"]);
   assert.deepEqual(filterTiles(TILES, "  GOOGLE   calendar ", "all").map((t) => t.id), ["googlecalendar"]);
   assert.deepEqual(filterTiles(TILES, "", "mail").map((t) => t.id), ["gmail", "outlook"]);
   assert.ok(filterTiles(TILES, "booking", "all").some((t) => t.id === "calendly"), "group label counts");
@@ -81,7 +81,11 @@ test("tileSections: connected first, then popular in order, then the rest; nothi
 
 test("integrationLines: one line per app Telos can read from, with plain status words", () => {
   const lines = integrationLines(with_({ connections: [{ toolkit: "gmail", status: "active" }] }), (app) => (app === "gmail" ? "read" : "none"));
-  assert.equal(lines.length, TILES.length - OWN_TILES.length + 1, "our own ways in are left out, social accounts stay");
+  assert.equal(lines.length, APPS.length + 1, "our own ways in are left out, social accounts stay");
+  // The many one-click apps are in once connected, and named in short until then.
+  const jira = with_({ connectable: ["gmail", "jira", "attio"], connections: [{ toolkit: "jira", status: "active" }] });
+  assert.equal(integrationLines(jira, () => "read").find((l) => l.app === "jira")!.status, "connected");
+  assert.deepEqual(moreToConnect(jira), ["attio"]);
   assert.deepEqual(lines.find((l) => l.app === "gmail"), { app: "gmail", name: "Gmail", group: "Email", status: "connected", you_can: "read" });
   assert.equal(lines.find((l) => l.app === "social")!.status, "not connected");
 });

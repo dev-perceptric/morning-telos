@@ -1,7 +1,7 @@
 """The words on the integration pages (site/integrations/). scripts/build_solutions.py draws them.
 APPS are the apps people connect on the Integrations page in the app. What each one can read and change follows
 web/src/lib/composio/catalog.ts and kindOf in actions.ts: nothing deletes, and each change waits for an OK.
-AUTOMATED are apps Telos reaches when it builds an automation (web/src/lib/automations, about 500 in all)."""
+The sample screens, and the pages for 25 more apps, are in app_demos.py."""
 
 
 def A(name, group, line, h1, lead, reads, changes, faqs=(), jobs=()):
@@ -21,7 +21,7 @@ APPS = [
       "Telos looks through your pipeline, picks who to talk to next and writes the follow-up for you to approve.",
       ["People and organizations", "Deals and stages", "Activities", "Notes and leads"], ["Add or update a person", "Update a deal", "Add an activity", "Add a note"],
       jobs=["follow-up-on-quiet-quotes", "monday-call-list", "clean-up-the-pipeline"]),
-    A("Calendly", "CRM and sales", "Booking links in every reply", ("The right booking link,", "in every reply."),
+    A("Calendly", "Meetings", "Booking links in every reply", ("The right booking link,", "in every reply."),
       "Telos knows your event types and open times, so each reply to a lead can include a link that works.",
       ["Your event types", "Open times", "Upcoming bookings", "Who booked and their answers"], ["Make a one-time booking link", "Update an event type"],
       jobs=["brief-me-before-every-call", "remind-customers-of-appointments", "cut-down-on-no-shows"]),
@@ -101,11 +101,8 @@ APPS = [
 ]
 GROUPS = ["CRM and sales", "Email and support", "Meetings", "Projects", "Docs and finance", "Marketing"]
 
-# (name, its logo in site/img/apps, group)
-AUTOMATED = [
-    ("Shopify", "shopify", "Store and payments"), ("Stripe", "stripe", "Store and payments"), ("WooCommerce", "woocommerce", "Store and payments"), ("Square", "square", "Store and payments"), ("Xero", "xero", "Store and payments"),
-    ("GitHub", "github", "Product and engineering"), ("GitLab", "gitlab", "Product and engineering"), ("Jira", "jira", "Product and engineering"), ("Confluence", "confluence", "Product and engineering"), ("PostHog", "posthog", "Product and engineering"),
-    ("Airtable", "airtable", "Work and files"), ("ClickUp", "clickup", "Work and files"), ("monday.com", "monday", "Work and files"), ("Todoist", "todoist", "Work and files"), ("Dropbox", "dropbox", "Work and files"),
-    ("Microsoft Teams", "microsoft_teams", "Messages and forms"), ("Discord", "discord", "Messages and forms"), ("Intercom", "intercom", "Messages and forms"), ("Typeform", "typeform", "Messages and forms"), ("Google Forms", "googleforms", "Messages and forms"),
-    ("Mailchimp", "mailchimp", "Websites and email"), ("ActiveCampaign", "active_campaign", "Websites and email"), ("Webflow", "webflow", "Websites and email"), ("WordPress", "wordpress", "Websites and email"),
-]
+# The directory (apps.json, from scripts/fetch_apps.py) opens on these, and shows the rest by name.
+POPULAR = """Gmail|Outlook|Slack|Microsoft Teams|Google Calendar|Zoom|HubSpot|Salesforce|Notion|Google Drive|Google Sheets|QuickBooks|Stripe|Shopify|Jira|GitHub|Asana|Trello|ClickUp|monday.com
+Linear|Airtable|Zendesk|Intercom|Microsoft Excel|OneDrive|SharePoint|Dropbox|Google Docs|Confluence|Calendly|Pipedrive|Attio|Zoho CRM|Mailchimp|Meta Ads|Google Ads|LinkedIn|Instagram|Facebook
+TikTok|YouTube|Google Analytics|Google Search Console|WhatsApp Business|Discord|Telegram|Twilio|WordPress|WooCommerce|Typeform|Google Forms|Jotform|Tally|Canva|Figma|Miro|Greenhouse|BambooHR|Square
+Docusign|Todoist|Smartsheet|Power BI|GitLab|Sentry|OpenAI|Anthropic Claude|ElevenLabs|Klaviyo|ActiveCampaign|Freshdesk""".replace("\n", "|").split("|")

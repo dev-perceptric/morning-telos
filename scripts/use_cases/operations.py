@@ -1096,7 +1096,7 @@ JOBS = [
             ("gate", "Turns it on", "It starts only after you approve, and it stays on until you say stop.", []),
         ],
         world_head=("The apps here are examples.", "Telos can link many more."),
-        world="Around 500 apps can be part of an automation, including form tools that aren't on this page. Name the two you use and it'll look them up.",
+        world="More than 650 apps can be part of an automation, including form tools that aren't on this page. Name the two you use and it'll look them up.",
         apps_note="A sign-in for each app you want to link. Telos shares the page where you do that, and it'll never ask for a password in chat.",
         runs="You ask for it once. After that it starts by itself when its trigger happens, and some apps take a few minutes to report something new.",
         ok="The test, turning it on and any later change to it. Once it's on, its steps run without asking you, so read the plan with care.",

@@ -19,8 +19,9 @@
 
 import type { AgentKey } from "../team.ts";
 import type { ComposioTool } from "./composio.ts";
+import { MORE } from "./more.ts";
 
-export type AppGroup = "mail" | "calendar" | "meetings" | "crm" | "chat" | "support" | "files" | "projects" | "books" | "ads";
+export type AppGroup = "mail" | "calendar" | "meetings" | "crm" | "chat" | "support" | "files" | "projects" | "books" | "sell" | "marketing" | "ads" | "data" | "code" | "design" | "forms" | "people";
 
 /**
  * The Apps page's groups, in its order. `extra`: apps a teammate uses when the owner has them, never needed for the
@@ -36,7 +37,14 @@ export const GROUPS: { id: AppGroup; label: string; extra?: true }[] = [
   { id: "files", label: "Notes and files", extra: true },
   { id: "projects", label: "Projects and tasks", extra: true },
   { id: "books", label: "Bookkeeping", extra: true },
+  { id: "sell", label: "Payments and stores", extra: true },
+  { id: "marketing", label: "Marketing", extra: true },
   { id: "ads", label: "Ads and Facebook", extra: true },
+  { id: "data", label: "Reports and data", extra: true },
+  { id: "code", label: "Engineering", extra: true },
+  { id: "design", label: "Design and content", extra: true },
+  { id: "forms", label: "Forms and booking", extra: true },
+  { id: "people", label: "Hiring and time", extra: true },
 ];
 
 /**
@@ -69,6 +77,10 @@ export type AppEntry = ComposioTool & {
   blurb: string;
   /** The kinds of work this app is for (JOBS in team.ts), so a list can be shown by job. */
   forAgents: AgentKey[];
+  /** From more.ts: its actions follow the stricter rules in kindOf, and nobody is told to connect it. */
+  more?: true;
+  /** From more.ts: automations keep their own login for it. */
+  keyed?: true;
   /**
    * Only these of the app's actions, by Composio slug. Every other one is blocked. Without it, every action of the app
    * is sorted by its name (kindOf in actions.ts).
@@ -283,7 +295,10 @@ export const APPS: AppEntry[] = [
   { ...oauth("facebook"), name: "Facebook", group: "ads", blurb: "Read your Page and its results, and add the posts you approve.", forAgents: ["social"], actions: FACEBOOK_ACTIONS },
 ];
 
-export const TOOLKITS: Readonly<Record<string, AppEntry>> = Object.fromEntries(APPS.map((a) => [a.toolkit, a]));
+/** Every app a customer can connect: the ones above, then the rest of Composio's one-click apps (more.ts). */
+export const ALL_APPS: AppEntry[] = [...APPS, ...MORE.map((a): AppEntry => ({ ...oauth(a.toolkit), ...a, forAgents: [], more: true }))];
+
+export const TOOLKITS: Readonly<Record<string, AppEntry>> = Object.fromEntries(ALL_APPS.map((a) => [a.toolkit, a]));
 export const isToolkit = (v: unknown): boolean => typeof v === "string" && Object.hasOwn(TOOLKITS, v);
 /** An app on the Apps page. */
 export const isAppId = (v: unknown): boolean => isToolkit(v);

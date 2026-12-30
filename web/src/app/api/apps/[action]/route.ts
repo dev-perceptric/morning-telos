@@ -1,5 +1,5 @@
 import * as Sentry from "@sentry/nextjs";
-import { APP_MESSAGES, APPS, appName, isToolkit, TOOLKITS } from "@/lib/composio/catalog";
+import { ALL_APPS, APP_MESSAGES, appName, isToolkit, TOOLKITS } from "@/lib/composio/catalog";
 import { composioOn, composioUser, connectable } from "@/lib/composio/composio";
 import { connectLink, dropAccount, signState } from "@/lib/composio/connect";
 import { connectionsOf, removeConnection } from "@/lib/composio/store";
@@ -42,7 +42,7 @@ export async function POST(request: Request, ctx: { params: Promise<{ action: st
       return reply({
         social: social.error ? 0 : (social.count ?? 0),
         on: composioOn(),
-        connectable: APPS.filter((a) => connectable(a)).map((a) => a.toolkit),
+        connectable: ALL_APPS.filter((a) => connectable(a)).map((a) => a.toolkit),
         connections: rows.map((r) => ({ id: r.id, toolkit: r.toolkit, status: r.status, label: r.account_label, created_at: r.created_at })),
       });
     }

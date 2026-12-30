@@ -1,9 +1,9 @@
 // The Integrations page (src/components/Integrations.tsx) and Telos's connect_apps card: every tool the business
-// can connect, as tiles. The apps through Composio (composio/catalog.ts APPS) and Morning Telos's own ways in (social accounts, team email, texting, the Chrome extension and
+// can connect, as tiles. The apps through Composio (composio/catalog.ts ALL_APPS) and Morning Telos's own ways in (social accounts, team email, texting, the Chrome extension and
 // connected AI apps), which link to their own setup screens. Also what list_integrations tells the team.
 // Pure and shared with the browser: the page and the tool pass in what the server said.
 
-import { APPS, GROUPS, type AppGroup } from "./composio/catalog.ts";
+import { ALL_APPS, GROUPS, TOOLKITS, type AppGroup } from "./composio/catalog.ts";
 import { AGENTS, LEAD, type AgentKey } from "./team.ts";
 
 /** Morning Telos's own connections. Each opens its own screen in Settings. */
@@ -40,7 +40,7 @@ export const OWN_TILES: (Tile & { id: OwnId })[] = [
 
 /** Every tile, in catalog order, then our own ways in. */
 export const TILES: Tile[] = [
-  ...APPS.map((a): Tile => ({ id: a.toolkit, name: a.name, blurb: a.blurb, group: a.group, kind: "composio", agents: [...a.forAgents] })),
+  ...ALL_APPS.map((a): Tile => ({ id: a.toolkit, name: a.name, blurb: a.blurb, group: a.group, kind: "composio", agents: [...a.forAgents] })),
   ...OWN_TILES,
 ];
 const BY_ID: Readonly<Record<string, Tile>> = Object.fromEntries(TILES.map((t) => [t.id, t]));
@@ -128,12 +128,17 @@ const STATUS_WORDS: Record<Exclude<TileState, "open">, string> = {
 /**
  * The apps and their state, for one teammate (list_integrations). `use` says what this teammate may do in each app.
  * Our own ways in (team email, texting) are left out: the team can't read from them. Social accounts stay in.
+ * The many apps of more.ts are in only once connected, so the answer stays short; moreToConnect names the rest.
  */
 export function integrationLines(s: IntegrationState, use: (app: string) => Use): IntegrationLine[] {
-  return TILES.filter((t) => t.kind !== "own" || t.id === "social").map((t) => {
+  const listed = (t: Tile) => (t.kind === "own" ? t.id === "social" : !TOOLKITS[t.id].more || hasConnection(tileState(t, s)));
+  return TILES.filter(listed).map((t) => {
     const st = tileState(t, s);
     const status = st === "open" ? "not connected" : STATUS_WORDS[st];
     const group = TILE_GROUPS.find((g) => g.id === t.group)?.label ?? t.group;
     return { app: t.id, name: t.name, group, status, you_can: use(t.id) };
   });
 }
+
+/** The ids of the more.ts apps this workspace could connect now, for the agent to look through. */
+export const moreToConnect = (s: IntegrationState): string[] => TILES.filter((t) => t.kind !== "own" && TOOLKITS[t.id].more && tileState(t, s) === "ready").map((t) => t.id);
