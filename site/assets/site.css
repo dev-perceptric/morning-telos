@@ -379,7 +379,7 @@
 @media (max-width: 1000px) { .igrid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .igrid { grid-template-columns: 1fr; } .foot-top { grid-template-columns: 1fr 1fr; } }
 
-.dd-grid.three { grid-template-columns: repeat(3, 1fr); }
+.dd-grid.trio { grid-template-columns: repeat(3, 1fr); }
 
   /* ---------- App design system ----------
    Same rules as the "MorningTelos design system" section of web/src/app/mt.css: Inter headings with ss07 and ss08 and
@@ -410,7 +410,6 @@ h1, h2, h3, h4, .brand, .big, blockquote { font-feature-settings: "ss07" 1, "ss0
 .mnav-in a.mi { display: flex; align-items: center; gap: 12px; }
 .mnav-in .mi .dd-face { width: 30px; height: 30px; }
 .mnav-in .mi .dd-ic { width: 30px; height: 30px; padding: 6px; border-radius: 8px; }
-.dd-grid.three .dd-item { align-items: flex-start; }
 
 /* the menu's panels (scripts/build_menu.py) */
 .nav .wrap { position: relative; }
@@ -451,6 +450,33 @@ h1, h2, h3, h4, .brand, .big, blockquote { font-feature-settings: "ss07" 1, "ss0
 .mnav-in details a.mi { padding: 8px 0; font-size: 16px; border: 0; }
 .mnav-in details a.mi:last-child { padding-bottom: 14px; }
 .mnav-in a.mi.all { font-weight: 500; color: var(--orange-ink); }
+/* Solutions and Resources: wide panels that scroll by themselves on a short screen */
+.dd-panel.wide { width: min(1180px, 100%); padding: 0; }
+.dd-in { max-height: calc(100vh - 110px); overflow-y: auto; padding: 16px; border-radius: 24px; }
+.dd-by { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+.dd-two { display: grid; gap: 6px; align-content: start; }
+.dd-pills { display: flex; flex-wrap: wrap; gap: 7px; padding: 0 12px; }
+.nav-links .dd-pills a { display: inline-flex; align-items: center; gap: 7px; padding: 6px 13px 6px 9px; border-radius: 99px; box-shadow: var(--ring); font-size: 14px; color: var(--ink); transition: background .2s; }
+.dd-pills a:hover { background: var(--clay-bg); }
+.dd-pills .dd-ic { width: 18px; height: 18px; padding: 0; background: none; stroke: var(--orange-ink); }
+.dd-more { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+.dd-more a { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-radius: 14px; background: var(--ivory-2); color: var(--ink); transition: background .2s; }
+.dd-more a + a { background: var(--clay-bg); } .dd-more a:hover { background: var(--clay-soft); }
+.dd-more b, .dd-more small { display: block; } .dd-more b { font-size: 15px; font-weight: 600; } .dd-more small { font-size: 13px; color: var(--ink-3); }
+.dd-res { display: grid; grid-template-columns: repeat(3, 1fr) 320px; gap: 8px; }
+.dd-col { display: grid; align-content: start; }
+.nav-links .dd-col a { padding: 6px 14px; border-radius: 9px; font-size: 14.5px; color: var(--ink); transition: background .2s; } .dd-col a:hover { background: var(--ivory-2); }
+.dd-feat { display: flex; flex-direction: column; padding: 18px; border-radius: 16px; background: linear-gradient(150deg, #fdeee6, #f0b498); color: var(--ink); }
+.dd-wall { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; } .dd-wall i { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--white); }
+.dd-feat b { margin-top: auto; font-size: 17px; font-weight: 500; letter-spacing: -.01em; } .dd-feat small { font-size: 13.5px; }
+.dd-int { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.dd-int-h { display: flex; align-items: center; gap: 14px; padding: 0 14px; } .dd-int-h b { font-weight: 600; font-size: 15px; } .dd-int-h a { font-size: 14px; color: var(--orange-ink); }
+.dd-int-h form { margin-left: auto; } .dd-int-h input { width: 210px; padding: 7px 14px; border: 1px solid var(--line-2); border-radius: 99px; background: var(--white); font: inherit; font-size: 14px; }
+.dd-int-h input:focus { outline: 2px solid var(--clay); outline-offset: 1px; }
+.dd-reach { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin: 12px 0 8px; padding: 11px 14px; border-radius: 12px; background: var(--clay-bg); color: var(--ink); font-size: 14.5px; }
+.dd-reach small { font-size: 13px; color: var(--orange-ink); } .dd-reach span { display: inline-flex; align-items: center; gap: 7px; } .dd-reach .dd-ic { width: 20px; height: 20px; padding: 0; background: none; }
+.dd-apps6 { display: grid; grid-template-columns: repeat(6, 1fr); }
+.nav-links .dd-app { display: flex; align-items: center; gap: 9px; } .dd-app img { width: 20px; height: 20px; object-fit: contain; }
 @media (max-width: 640px) { .nav-in { display: none; } }
 @media (min-width: 1081px) and (max-width: 1180px) { .nav-links { gap: 20px; } }
 
