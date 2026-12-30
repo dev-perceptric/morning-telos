@@ -24,8 +24,8 @@ HEADER = re.compile(r'<header class="nav".*?</header>', re.S)
 # The footer. https://regex101.com/?flavor=python&regex=%3Cfooter%3E.%2A%3F%3C%2Ffooter%3E&flags=s&testString=%3Cfooter%3Ehi%3C%2Ffooter%3E
 FOOTER = re.compile(r"<footer>.*?</footer>", re.S)
 
-READ = [("Blog", "/blog/"), ("Comparisons", "/blog/category/comparisons/"), ("Best tools", "/blog/category/best-tools/"), ("Templates", "/blog/category/templates/"), ("How-to guides", "/blog/category/how-to-automate/")]
-LEARN = [("How it works", "/#how"), ("Use-case library", "/use-cases/"), ("What Telos does", "/ai-employees/"), ("All solutions", "/solutions/")]
+READ = [("Blog", "/blog/"), ("Comparisons", "/blog/category/comparisons/"), ("Best tools", "/blog/category/best-tools/"), ("Templates", "/blog/category/templates/"), ("How-to articles", "/blog/category/how-to-automate/")]
+LEARN = [("How it works", "/#how"), ("Use-case library", "/use-cases/"), ("How-to guides", "/how-to/"), ("Use Telos in Claude", "/how-to/use-telos-in-claude/"), ("Use Telos in ChatGPT", "/how-to/use-telos-in-chatgpt/"), ("What Telos does", "/ai-employees/"), ("All solutions", "/solutions/")]
 HELP = [("Common questions", "/#faq"), ("Book a demo", "/book/"), ("Contact us", "mailto:meet@morningtelos.com"), ("Privacy", "/privacy/")]
 
 DRAW = """
@@ -90,7 +90,7 @@ def menu():
              + fold("Solutions", "".join(mi(f"/solutions/{p['slug']}/", pic(p["slug"], 34), p["name"]) for p in S.TEAMS) + '<a class="mi all" href="/solutions/">See every solution →</a>', " open")
              + fold("Industries", "".join(mi(f"/solutions/{s}/", icon(s), n) for s, n in named(S.INDUSTRIES) + local))
              + fold("Integrations", "".join(mi(f"/integrations/{S.slug_of(n)}/", U.logo(n, 26), n) for n in ["Slack", "Gmail", "Outlook", "HubSpot", "Salesforce", "Notion", "QuickBooks"]) + '<a class="mi all" href="/integrations/">See all integrations →</a>')
-             + fold("Resources", "".join(f'<a class="mi" href="{u}">{n}</a>' for n, u in READ[:3] + LEARN[:2] + HELP[:2]))
+             + fold("Resources", "".join(f'<a class="mi" href="{u}">{n}</a>' for n, u in READ[:3] + LEARN[:3] + HELP[:2]))
              + f'<a href="/pricing/">Pricing</a><a href="/book/">Book a demo</a><a href="{APP}">Log in</a><a class="btn btn-dark" href="{APP}#signup">Start free</a>')
     return nav, phone
 

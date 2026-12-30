@@ -403,7 +403,8 @@ def build_sitemap():
     urls = []
     for f in sorted(SITE.rglob("index.html")):
         rel = f.parent.relative_to(SITE).as_posix()
-        if rel.startswith("demo"):
+        # A page that asks search engines to skip it stays out too.
+        if rel.startswith("demo") or '<meta name="robots" content="noindex' in f.read_text():
             continue
         urls.append("" if rel == "." else rel + "/")
     urls.sort(key=lambda u: (u.count("/"), u))
