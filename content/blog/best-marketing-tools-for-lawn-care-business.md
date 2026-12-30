@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with weekly posts and review requests on a schedule (example data)"
     known_for: "AI team for emails, posts, and quotes"
     best_for_short: "Owners with no time for marketing"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for lawn care businesses that need regular marketing during mowing season. Cyrus writes seasonal emails, such as February renewals. Leo plans social media posts from your lawn photos, Midas follows up on open quotes, and Irene drafts review requests. You can read drafts on your phone between jobs. The price stays flat when you add a crew. It doesn't handle routes, invoices, phone calls, or texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-lawn-care-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-lawn-care-business)
+      - 10,000 credits: $149/month
     best_for: "Lawn care owners who want seasonal emails, posts, and quote follow-ups written for them."
 
   - name: "Google Business Profile"

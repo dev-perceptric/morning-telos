@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Small businesses that need several roles"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need help in several areas at once. It includes 8 roles in one plan. Alexander is the chief of staff, Midas is the sales rep, and Irene handles customer support. Others cover scheduling, email marketing, social media, SEO, and app automations. All of them work in your existing apps, and the monthly price is flat per workspace. It has no HR or IT help desk roles.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-employees)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-employees)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want a full AI team for sales, support, marketing, and app automations."
 
   - name: "Sintra AI"

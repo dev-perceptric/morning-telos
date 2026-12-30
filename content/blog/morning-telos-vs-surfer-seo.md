@@ -10,9 +10,9 @@ faqs:
   - q: "Should I use Morning Telos or Surfer SEO for my blog?"
     a: "Use Surfer if you already have topics and want to improve each article. Its editor scores your draft as you type. Use Morning Telos if you need help choosing topics and promoting your posts. Theseus plans what to write, and the other AI employees share it once it's live. Morning Telos doesn't write articles or score them."
   - q: "What does each tool cost to start?"
-    a: "Morning Telos and Surfer SEO start at nearly the same price. Morning Telos Starter is $49/month with no yearly commitment. Surfer Discovery is $59 when you pay monthly, or $49 a month if you pay for a full year at once. Discovery doesn't include keyword research or AI answer tracking, so many small teams compare Standard, which is $119 monthly or $99 paid yearly."
+    a: "Morning Telos and Surfer SEO start at the same price. Morning Telos is $59/month with no yearly commitment. Surfer Discovery is also $59 when you pay monthly, or $49 a month if you pay for a full year at once. Discovery doesn't include keyword research or AI answer tracking, so many small teams compare Standard, which is $119 monthly or $99 paid yearly."
   - q: "Can Morning Telos and Surfer SEO work together?"
-    a: "Yes, Morning Telos and Surfer SEO work well together, because they do different jobs. Theseus gives you a topic, a keyword, and an angle. You open that keyword in Surfer and write the page there. When it's published, Leo turns it into social posts and Cyrus puts it in an email. The two cost from $98 a month if you pay for Surfer yearly."
+    a: "Yes, Morning Telos and Surfer SEO work well together, because they do different jobs. Theseus gives you a topic, a keyword, and an angle. You open that keyword in Surfer and write the page there. When it's published, Leo turns it into social posts and Cyrus puts it in an email. The two cost from $108 a month if you pay for Surfer yearly."
   - q: "Is there a free trial for both?"
     a: "Yes, both have a free trial. Surfer gives new accounts 7 days of its Pro plan and asks for a card at checkout, then moves you to the plan you chose. If you decide against it, cancel before day seven ends. Morning Telos has a 14-day trial with no card, so you aren't charged when it ends."
   - q: "What if blogging is only a small part of my marketing?"
@@ -43,7 +43,7 @@ This guide compares their features, AI answer tracking, and prices for small bus
 | | Morning Telos | Surfer SEO |
 |---|---|---|
 | Best for | Owners who need topics, tracking, and promotion | People who write or edit articles every month |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-surfer-seo) | [$59/month](https://surfer.ai/pricing/), or $49/month billed yearly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-surfer-seo) | [$59/month](https://surfer.ai/pricing/), or $49/month billed yearly |
 | Free trial | 14 days, no card | 7 days of Pro, card needed |
 | Topic planning | On every plan | Keyword research from Standard, topic maps from Pro |
 | Writing and scoring drafts | No | Yes, this is its main strength |
@@ -121,7 +121,7 @@ Both products can show you whether ChatGPT mentions your business, but the cover
 
 Among Surfer's writing plans, tracking starts on Standard, which checks ChatGPT only, once a week, for 25 prompts. Pro checks 50 prompts every day across five AI tools, including Gemini and Perplexity. It also shows how you're described and which pages the AI used as sources. That level of detail suits an active content team. If you only want the tracking, Surfer sells it separately for $82 a month, billed yearly.
 
-In Morning Telos, Theseus tracks 15 questions on Starter and 40 on Pro. He checks ChatGPT, Gemini, AI Overviews, and AI Mode daily, plus Perplexity and Claude weekly. For a school that wants to know who appears for "best piano teacher near me," the smaller plan is usually enough.
+In Morning Telos, Theseus tracks 15 questions at $59 a month (up to 80 with more credits). He checks ChatGPT, Gemini, AI Overviews, and AI Mode daily, plus Perplexity and Claude weekly. For a school that wants to know who appears for "best piano teacher near me," 15 is usually enough.
 
 ## Morning Telos vs Surfer SEO Pricing
 
@@ -131,12 +131,12 @@ This table shows what the music school would pay to publish two articles a month
 
 | Setup | Monthly cost | What the owner still does |
 |---|---|---|
-| Morning Telos Starter | $49 | Write and publish both articles |
+| Morning Telos, 4,000 credits | $59 | Write and publish both articles |
 | Surfer Discovery | [$59](https://surfer.ai/pricing/), or $49 billed yearly | Find topics, share the posts, check AI answers |
-| Both together | $108, or $98 with Surfer billed yearly | Write in Surfer with a topic from Theseus |
+| Both together | $118, or $108 with Surfer billed yearly | Write in Surfer with a topic from Theseus |
 | Surfer Standard | $119, or $99 billed yearly | Choose from the keyword data, share the posts |
 
-At two articles a month, the owner would use 24 of the 120 documents that come with a year of Discovery, so check your usage before you pay for a bigger plan. The [Surfer SEO pricing guide](/blog/surfer-seo-pricing/) explains the other plans. Morning Telos Starter includes 2,400 AI credits each month for the whole team, with top-ups from $10.
+At two articles a month, the owner would use 24 of the 120 documents that come with a year of Discovery, so check your usage before you pay for a bigger plan. The [Surfer SEO pricing guide](/blog/surfer-seo-pricing/) explains the other plans. Morning Telos includes 4,000 AI credits each month for the whole team, with top-ups from $20.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-surfer-seo)**
 

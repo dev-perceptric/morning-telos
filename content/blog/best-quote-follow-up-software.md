@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with Midas's day 3 follow-up on a $4,800 AC quote ready to approve (example data)"
     known_for: "An AI sales rep that follows up on quotes"
     best_for_short: "Owners who quote by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is quote follow-up software with AI employees for owners who need an answer on every quote without hiring a salesperson. Midas, the AI sales rep, finds the quotes with no reply, writes a message for each customer, and books the call when someone says yes. He works in the email and CRM you already use. Follow-ups go out by email only, and it isn't a full estimating or job costing app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-quote-follow-up-software) for the whole workspace
-      - Pro: $149/month, with a bigger monthly pool of AI credits
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-quote-follow-up-software) for the whole workspace
+      - 10,000 credits: $149/month
     best_for: "Owners who send quotes from Gmail or Outlook and want each follow-up written for them."
 
   - name: "Jobber"

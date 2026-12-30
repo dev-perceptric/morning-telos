@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a week of planned AI team tasks (example data)"
     known_for: "Consultations booked by email"
     best_for_short: "Survey bookings and customer updates"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for local solar installers that need consultations booked and homeowners kept informed. Cleo, the scheduling employee, finds a time with the homeowner who asked for a quote. Midas, the sales rep, follows up on the proposal for weeks afterward, and Irene answers customer questions by email. It suits companies with one or two office staff. It doesn't track permits or schedule crews and trucks, so you'd use it alongside a project tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-solar-installers)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-solar-installers)
+      - 10,000 credits: $149/month
     best_for: "Local solar companies that want consultations booked and customers updated without hiring another coordinator."
 
   - name: "Scoop Solar"

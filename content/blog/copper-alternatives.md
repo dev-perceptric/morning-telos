@@ -15,7 +15,7 @@ entries:
     shot_alt: "A drafted quote follow-up in Morning Telos waiting for the owner to approve, edit, or skip it (example data)"
     known_for: "Follow-up emails for leads and quotes"
     best_for_short: "Firms with many open proposals"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small firms that need open proposals followed up on time. Copper shows you that a proposal is still waiting. Midas reads the email thread and drafts a follow-up in your voice. Cleo books meetings, Irene answers client questions, and Leo writes social posts in the same workspace. The price is flat, so a studio of seven pays the same as a team of two.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=copper-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=copper-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Agencies and consultants that don't have time to follow up on every proposal."
 
   - name: "HubSpot"
@@ -456,7 +456,7 @@ Copper Basic costs $23 per seat and Professional costs $59, a difference of $36.
 
 Copper Basic comes to $115 a month, and Professional comes to $295. That's $180 more every month, or $2,160 more over a year. If you'd use workflows, reports, and bulk email every week, the upgrade can be worth it, and your team keeps the system it already knows.
 
-If you only want one of those features, compare that $180 with the full price of a new tool for five people. NetHunt CRM Basic Plus is $170 a month in total and includes mass email. Nimble comes to about $150 with sequences, and Salesflare Growth is $145. Morning Telos Pro is $149 for the entire workspace, and Starter is $49, because you don't pay by the seat.
+If you only want one of those features, compare that $180 with the full price of a new tool for five people. NetHunt CRM Basic Plus is $170 a month in total and includes mass email. Nimble comes to about $150 with sequences, and Salesflare Growth is $145. Morning Telos starts at $59 for the entire workspace, or $149 with 10,000 credits, because you don't pay by the seat.
 
 Get at least one other quote before you upgrade, as you would for any other $2,000 purchase.
 

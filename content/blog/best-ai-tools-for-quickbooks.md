@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with revenue, quotes won, and new leads (example data)"
     known_for: "AI follow-up based on your QuickBooks data"
     best_for_short: "Following up on unpaid invoices"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need someone to act on their QuickBooks numbers. Alexander, the chief of staff, reads your profit, cash flow, and overdue invoices, then writes a weekly summary in plain English. Midas, the AI sales rep, emails payment reminders and follows up on open quotes. It suits owners whose books are up to date but whose invoice follow-up is inconsistent.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-quickbooks)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-quickbooks)
+      - 10,000 credits: $149/month
     best_for: "Small businesses on QuickBooks that want an AI team to review the numbers weekly and follow up on payments."
 
   - name: "Intuit AI in QuickBooks"

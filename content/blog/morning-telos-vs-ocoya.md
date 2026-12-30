@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Ocoya?"
     a: "Morning Telos is better if you need help with work beyond marketing, such as answering email inquiries, following up on leads, and scheduling meetings. Ocoya is better if you mainly need marketing content, with images, articles, a social inbox, and more places to post. Both write social posts with AI, so choose the one that covers the work you need done most."
   - q: "Which is cheaper, Morning Telos or Ocoya?"
-    a: "Ocoya's first plan costs less. Starter is $39/month at its regular price, and a holiday sale had it at $29. It covers 5 channels and 300 credits. Morning Telos Starter is $49/month with 2,400 credits. The two kinds of credits measure different things, so compare what each one gets done in a week."
+    a: "Ocoya's first plan costs less. Starter is $39/month at its regular price, and a holiday sale had it at $29. It covers 5 channels and 300 credits. Morning Telos is $59/month with 4,000 credits. The two kinds of credits measure different things, so compare what each one gets done in a week."
   - q: "Can I switch from Ocoya to Morning Telos?"
     a: "Yes, and the end of a campaign is the best time to switch. Let the scheduled posts finish, save any images and articles you want to keep, and note which workflows were replying for you. Morning Telos doesn't answer Instagram comments, so decide who will do that. Leo can plan the next campaign from the goal and dates you give him."
   - q: "Does Morning Telos or Ocoya have a free plan?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos and Ocoya both use AI to plan and draft a series of posts. Ocoya does more for marketing, with images, SEO articles, a social inbox, and more than 25 places to publish. It's [$39/month at the regular price](https://www.ocoya.com/pricing), with a 7-day trial. Morning Telos covers more business tasks, so it also answers email leads, follows up, and books meetings. It's $49/month, with a 14-day trial and no card.
+> **Short answer:** Morning Telos and Ocoya both use AI to plan and draft a series of posts. Ocoya does more for marketing, with images, SEO articles, a social inbox, and more than 25 places to publish. It's [$39/month at the regular price](https://www.ocoya.com/pricing), with a 7-day trial. Morning Telos covers more business tasks, so it also answers email leads, follows up, and books meetings. It's $59/month, with a 14-day trial and no card.
 
 Morning Telos and Ocoya both use AI to write social media posts for small businesses. [Ocoya](https://www.ocoya.com/) reads your website, learns your tone, and turns one idea into weeks of drafts. Morning Telos does the same through Leo, its social media employee.
 
@@ -43,7 +43,7 @@ It uses a small day camp as an example, from the first registration post to a fi
 | | Morning Telos | Ocoya |
 |---|---|---|
 | Best for | Owners who need help with leads and office work too | Owners and agencies who need lots of content |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-ocoya) | [$39/month](https://www.ocoya.com/pricing), sometimes discounted |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-ocoya) | [$39/month](https://www.ocoya.com/pricing), sometimes discounted |
 | Trial | 14 days, no card | 7 days, card needed |
 | Drafts wait for approval | Yes | Yes |
 | AI images | No, you send photos | Yes, in a design studio |
@@ -119,14 +119,14 @@ If you want articles and prefer Morning Telos for everything else, [Arrowsterr](
 | Ocoya Starter | [$39/month](https://www.ocoya.com/pricing) | $29/month | 5 channels, 300 credits |
 | Ocoya Team | $105/month | $79/month | 20 channels, 1,500 credits |
 | Ocoya Agency | $265/month | $199/month | 100 channels, 5,000 credits |
-| Morning Telos Starter | $49/month | | Whole team, 2,400 credits |
-| Morning Telos Pro | $149/month | | Whole team, 10,000 credits |
+| Morning Telos, 4,000 credits | $59/month | | Whole team, 4,000 credits |
+| Morning Telos, 10,000 credits | $149/month | | Whole team, 10,000 credits |
 
 The sale prices are from December 2026, so check the current price when you sign up. Paying yearly gets you two months free on Ocoya.
 
-Both products use credits, but the credits measure different things, so you can't compare 300 with 2,400 directly. On Ocoya, publishing a post is 1 credit and an AI image is 5. A three-week campaign with one post a day and a new image on each uses about 126 credits, so Starter covers two campaigns of that size. Unused credits last for 12 months, which helps seasonal businesses.
+Both products use credits, but the credits measure different things, so you can't compare 300 with 4,000 directly. On Ocoya, publishing a post is 1 credit and an AI image is 5. A three-week campaign with one post a day and a new image on each uses about 126 credits, so Starter covers two campaigns of that size. Unused credits last for 12 months, which helps seasonal businesses.
 
-Morning Telos credits cover whatever your AI employees work on, from a caption to a page of lead research, and longer jobs use more. To estimate your use, treat the trial like a normal week and check what's left at the end. You can add credits from $10 in a busy month.
+Morning Telos credits cover whatever your AI employees work on, from a caption to a page of lead research, and longer jobs use more. To estimate your use, treat the trial like a normal week and check what's left at the end. You can add credits from $20 in a busy month.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-ocoya)**
 

@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Routines screen in Morning Telos, with Leo's weekly social posts and other jobs set to run on a schedule (example data)"
     known_for: "AI-written posts and lead follow-up"
     best_for_short: "Small businesses that get clients on LinkedIn"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       [Morning Telos](https://morningtelos.com/) is a LinkedIn scheduler for small businesses that want posts written as well as published. Leo, the AI social media manager, drafts posts about your work, suggests when to share them, and queues them. Midas, the AI sales rep, can follow up with people who get in touch. Both are part of a team of eight AI employees that also covers customer support, scheduling, and email marketing for one flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-linkedin-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-linkedin-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Consultants, agencies, and local firms that want regular LinkedIn posts and help with the leads they bring in."
 
   - name: "Buffer"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the SEO specialist in Morning Telos, with work waiting for approval (example data)"
     known_for: "AI keyword research and content planning"
     best_for_short: "Owners who want research done for them"
-    price_short: "Free for 14 days, then $49/month"
+    price_short: "Free for 14 days, then $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need keyword research turned into a content plan. Theseus, the AI SEO specialist, finds phrases your customers use, checks how many people search for each one, and ranks the best topics in a plan. It isn't a permanently free tool: you can use it at no cost during a 14-day trial. It suits owners who want recommendations more than raw data.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-keyword-research-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-keyword-research-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who want to describe their business once and get a short list of topics to write about."
 
   - name: "Arrowsterr Free Keyword Tool"

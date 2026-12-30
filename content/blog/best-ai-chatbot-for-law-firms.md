@@ -15,7 +15,7 @@ entries:
     shot_alt: "Meetings in Morning Telos with booking links, upcoming visits, and briefs that are ready to read (example data)"
     known_for: "Email intake replies and consult booking"
     best_for_short: "Email inquiries and consultations"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small law firms that need email inquiries answered and consults booked. Midas drafts a reply to each new inquiry with your intake questions, and Cleo offers consult times that fit around court days. Archon sends intake forms to your CRM. Questions that call for legal advice are left for a lawyer. It doesn't answer the phone, send texts, or add a chat window to your website.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-law-firms)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-law-firms)
+      - 10,000 credits: $149/month
     best_for: "Small firms where a lawyer still answers new inquiries and would prefer to review drafted replies."
 
   - name: "RiseLocale"

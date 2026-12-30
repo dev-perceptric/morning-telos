@@ -19,8 +19,8 @@ import { Dropdown, Empty, ErrorText, input, Notice, PageHead, Section, to } from
 type Overview = { summary: StaffSummary; workspaces: StaffWorkspace[] };
 type Detail = { workspace: StaffWorkspace; services: StaffService[]; failedJobs: StaffJob[]; staleApprovals: StaffApproval[]; actions: (StaffAction & { line: string })[] };
 
-const PLAN_LABEL: Record<EffectivePlan, string> = { trial: "Trial", starter: "Starter", pro: "Pro", internal: "Internal", expired: "Expired" };
-const PLAN_TONE: Record<EffectivePlan, string> = { trial: "clay", starter: "green", pro: "green", internal: "", expired: "red" };
+const PLAN_LABEL: Record<EffectivePlan, string> = { trial: "Trial", base: "4,000", pro: "10,000", max: "20,000", internal: "Internal", expired: "Expired" };
+const PLAN_TONE: Record<EffectivePlan, string> = { trial: "clay", base: "green", pro: "green", max: "green", internal: "", expired: "red" };
 const SERVICE_TONE: Record<string, string> = { ready: "green", pending: "clay", waiting: "amber", failed: "red", removing: "", removed: "" };
 
 const usd = (n: number) => `$${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;

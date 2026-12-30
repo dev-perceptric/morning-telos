@@ -141,7 +141,7 @@ Both tools expect someone on staff to read the reports and act on them. Many sma
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos has clear limits compared with these two tools. On Starter, Theseus tracks 15 AI questions, and Pro raises that to 40. That's close to Otterly.AI's Lite plan and far below its larger plans, and it covers fewer engines than Otterly.AI's list of 11. Morning Telos suits one business with one website. Agencies with many clients will get more from Otterly.AI or Profound. Plans are $49/month for Starter and $149/month for Pro, and the 14-day free trial needs no card.
+Morning Telos has clear limits compared with these two tools. Theseus tracks 15 AI questions at $59 a month (up to 80 with more credits). That's close to Otterly.AI's Lite plan and far below its larger plans, and it covers fewer engines than Otterly.AI's list of 11. Morning Telos suits one business with one website. Agencies with many clients will get more from Otterly.AI or Profound. Plans are $59/month with 4,000 AI credits, and the 14-day free trial needs no card.
 
 If you also need rank tracking for Google, see the [SE Ranking alternatives](/blog/se-ranking-alternatives/) list, which covers traditional SEO suites.
 

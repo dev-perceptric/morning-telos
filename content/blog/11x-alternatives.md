@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing a quote follow-up that Midas drafted for approval (example data)"
     known_for: "Follow-up for leads and quotes"
     best_for_short: "Owners with leads waiting for a reply"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need faster follow-up on the leads they already have. Midas, the AI sales rep, answers people who contact you and follows up every open quote. Cleo handles bookings, and other AI employees cover support and marketing. It suits owners who want to win more work without hiring a sales rep. It doesn't do cold outreach to purchased lists.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=11x-alternatives) for the whole workspace
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=11x-alternatives) for the whole workspace
+      - 10,000 credits: $149/month
     best_for: "Small businesses that get regular inquiries and lose some because nobody has time to follow up."
 
   - name: "Omniscient"
@@ -432,7 +432,7 @@ Each tool charges for something different, so the plans are hard to compare dire
 - **Amplemarket Startup:** $600/month on an annual term is $7,200 for the year, shared by two users.
 - **Jason AI SDR from Reply.io:** From $800/month when billed monthly.
 
-Compare those costs with the leads already in your inbox. If 20 people asked for a price last month and five never got a second message, following up those five costs far less than finding 500 new contacts. Morning Telos is designed for that. Its flat $49/month Starter plan covers your whole workspace and includes 2,400 AI credits a month.
+Compare those costs with the leads already in your inbox. If 20 people asked for a price last month and five never got a second message, following up those five costs far less than finding 500 new contacts. Morning Telos is designed for that. Its $59/month plan covers your whole workspace and includes 4,000 AI credits a month.
 
 ## What 11x Does Well
 

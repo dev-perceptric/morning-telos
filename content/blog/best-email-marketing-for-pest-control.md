@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "AI-written emails and quote follow-ups"
     best_for_short: "Service plan and renewal emails"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and sales team for pest control companies that need more customers on recurring plans. Cyrus, the email marketer, writes your seasonal pest and service plan emails. Midas, the sales rep, follows up on every open termite or rodent quote. Emails go out from your own Gmail or Outlook, and one flat monthly price covers the whole team. It sends a few emails at a time and doesn't text, so visit-day reminders need another tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-pest-control)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-pest-control)
+      - 10,000 credits: $149/month
     best_for: "Pest control companies that want plan offers, renewal reminders, and quote follow-ups written for them."
 
   - name: "Mailchimp"
@@ -488,7 +488,7 @@ Most pest control companies have a list in the low thousands and send a few camp
 - **Low monthly plans:** Brevo Starter is $8.08/month billed yearly. Sender Standard is $9/month billed monthly, and MailerLite Comfort is $10.80/month billed yearly. AWeber Lite is $12.50/month billed annually, and Mailchimp Essentials starts from $13/month.
 - **Automation-focused plans:** ActiveCampaign Starter is $15/month billed yearly for 1,000 contacts. GetResponse Starter is $19/month billed monthly, with unlimited sends.
 - **Inside a field service app:** Jobber starts at $29/month billed annually, and its Marketing Tools add-on is $99/month more. Housecall Pro Basic starts at $59/month billed annually, with Campaigns sold as an add-on.
-- **Flat monthly price:** Morning Telos is $49/month for Starter or $149/month for Pro. It sends from your own inbox a few at a time, so it suits a customer list in the low thousands better than a mass campaign.
+- **Flat monthly price:** Morning Telos is $59/month with 4,000 AI credits. It sends from your own inbox a few at a time, so it suits a customer list in the low thousands better than a mass campaign.
 
 Holiday promotions, such as a gift offer for a pest-free year, can also bring in plan signups. You can adapt these [holiday sale email templates](/blog/holiday-sale-email-templates/) for that kind of offer.
 

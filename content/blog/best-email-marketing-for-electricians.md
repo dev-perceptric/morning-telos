@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "Cyrus, an AI email marketer"
     best_for_short: "Electricians with open quotes"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an email marketing option for electrical contractors that need quote follow-ups and customer emails written for them. Cyrus, its AI email marketer, writes welcome and win-back emails in your voice. Midas, the AI sales rep, follows up quotes for work such as panel upgrades and EV chargers. Emails go out from your own inbox, so it suits small lists better than very large ones. One flat monthly price covers the whole team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-electricians)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-electricians)
+      - 10,000 credits: $149/month
     best_for: "Electrical contractors that want an AI employee to follow up quotes and write customer emails."
 
   - name: "Constant Contact"
@@ -562,7 +562,7 @@ Most email tools charge by list size, so two shops can pay very different amount
 - **Free to start:** Sender's free plan covers up to 2,500 subscribers, AWeber's covers 500, and MailerLite's and Mailchimp's cover about 250. HubSpot's free tools cover up to 2 users.
 - **Per seat:** HubSpot Starter is $20/month per seat.
 - **Inside a field service app:** Jobber's Marketing Tools add-on is $99/month on top of your plan. Housecall Pro sells Campaigns as an add-on, and ServiceTitan provides prices only on request.
-- **Flat monthly price:** Morning Telos is $49/month for Starter or $149/month for Pro. Because it sends from your own inbox in small batches, it suits a list of past customers and open quotes better than a large newsletter.
+- **Flat monthly price:** Morning Telos is $59/month with 4,000 AI credits. Because it sends from your own inbox in small batches, it suits a list of past customers and open quotes better than a large newsletter.
 
 Consider how the price changes as you grow. A list that doubles after a busy year can move you up a tier on most contact-based plans. If you also want to appear when people search for an electrician, see the [best SEO tools for electricians](/blog/best-seo-tools-for-electricians/).
 

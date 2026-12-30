@@ -153,7 +153,7 @@ Publer and Hootsuite schedule posts, but someone still has to prepare them. In a
 
 Morning Telos writes the posts for you. [Leo, the AI social media manager](/ai-employees/ai-social-media-manager/), creates a week of posts from what he knows about your business. He schedules them to Instagram, Facebook, TikTok, LinkedIn, X, YouTube, Threads, and Pinterest.
 
-It costs $49/month on Starter or $149/month on Pro for your whole workspace. Each plan includes a monthly amount of AI credits, and you can add more from $10 when you need them. Leo doesn't post to Telegram, WordPress, or Google Business Profile. Publer covers all three for less if you prefer to write the posts yourself.
+It costs $59/month with 4,000 AI credits for your whole workspace. The price includes a monthly amount of AI credits, and you can add more from $20 when you need them. Leo doesn't post to Telegram, WordPress, or Google Business Profile. Publer covers all three for less if you prefer to write the posts yourself.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-vs-publer)**
 

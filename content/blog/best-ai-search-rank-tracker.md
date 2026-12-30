@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus's page in Morning Telos with keywords in the top 10, AI mentions, and a content plan to review (example data)"
     known_for: "Google rankings and AI answers together"
     best_for_short: "Owners who want tracking and a plan"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need AI search tracking and a plan to improve. Theseus, the AI SEO specialist, asks ChatGPT, Perplexity, Gemini, Claude, and Google's AI Overview your buyers' questions and records who gets named. He then plans topics to close the gaps, and you or your writer create the pages. Weekly Google rankings appear next to the AI results, and one flat price covers all the AI employees.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-search-rank-tracker), 15 tracked AI questions
-      - Pro: $149/month, 40 tracked AI questions
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-search-rank-tracker), 15 tracked AI questions
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Owners who want to know where they stand in AI answers and what to do next."
 
   - name: "Arrowsterr"
@@ -432,7 +432,7 @@ Most local businesses need only 10 to 20 prompts, split between a few kinds of q
 
 Plans count usage in different ways, so calculate your needs before you pay. Multiply prompts by engines by checks per month. Fifteen prompts in four engines every day comes to 1,800 answers a month. The same list checked weekly is about 260.
 
-How often you check can change which plan you need. Peec AI and OtterlyAI sell by the number of prompts and check them daily. Rankscale and Keyword.com sell credits, so checking less often lowers your cost. LLMrefs and Mangools include 500 prompts and refresh weekly. Morning Telos includes 15 questions on Starter and 40 on Pro, a list small enough for an owner to act on.
+How often you check can change which plan you need. Peec AI and OtterlyAI sell by the number of prompts and check them daily. Rankscale and Keyword.com sell credits, so checking less often lowers your cost. LLMrefs and Mangools include 500 prompts and refresh weekly. Morning Telos includes 15 questions at $59 a month (up to 80 with more credits), a list small enough for an owner to act on.
 
 ## How to Choose an AI Search Rank Tracker
 

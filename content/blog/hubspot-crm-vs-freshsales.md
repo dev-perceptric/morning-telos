@@ -139,7 +139,7 @@ Lead scoring shows you who to contact, but someone still has to write to them. I
 
 Morning Telos handles that step. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), reads the inquiry when it arrives in your Gmail or Outlook and drafts an answer from your services and prices. He keeps following up until there's an answer. If you use HubSpot, he logs it there. If you use Freshsales, he keeps his own Leads tab, because the two aren't directly connected.
 
-For a business with one to three people selling, that may be enough without a separate CRM, at $49/month for everyone. A team of eight will still need a CRM for reports, territories, and forecasts. Midas also doesn't handle calls or live chat.
+For a business with one to three people selling, that may be enough without a separate CRM, at $59/month for everyone. A team of eight will still need a CRM for reports, territories, and forecasts. Midas also doesn't handle calls or live chat.
 
 ## HubSpot CRM or Freshsales: Which Should You Choose?
 

@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Make?"
     a: "For owners who want help with leads, customers, and marketing, usually yes. The AI employees come with ready-made roles, and nobody has to design a workflow. Make is better when the job has many branches and moves a lot of data, and when someone on your team wants to see and adjust every step."
   - q: "Which is cheaper, Morning Telos or Make?"
-    a: "Make is much cheaper. Core costs $12/month billed annually or $16/month billed monthly for 10,000 credits. Morning Telos Starter is $49/month and Pro is $149/month. Include your own time in the comparison, since you design, test, and maintain each Make scenario yourself."
+    a: "Make is much cheaper. Core costs $12/month billed annually or $16/month billed monthly for 10,000 credits. Morning Telos is $59/month with 4,000 AI credits. Include your own time in the comparison, since you design, test, and maintain each Make scenario yourself."
   - q: "Can I switch from Make to Morning Telos?"
     a: "Yes, but you can't transfer a scenario automatically. Open each one, write a sentence or two about what it does, and give that description to Archon, the Morning Telos automation builder. Start with a simple scenario to test the result. Large data jobs with many branches are often better left in Make."
   - q: "Does Morning Telos or Make have a free plan?"
@@ -43,7 +43,7 @@ You'll also find a side-by-side pricing table and a two-week test you can run fo
 | | Morning Telos | Make |
 |---|---|---|
 | Best for | Owners who want to delegate work | People who like to build and control each step |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-make) | [$12/month billed annually](https://www.make.com/pricing) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-make) | [$12/month billed annually](https://www.make.com/pricing) |
 | Free plan or trial | 14 days free, no card | Free plan with 1,000 credits a month |
 | How you set up a job | Write a chat message | Drag modules onto a canvas, or ask Maia |
 | Apps | Hundreds through Archon | 3,500+ |
@@ -104,10 +104,10 @@ Lists can use credits quickly. If an order contains 6 items and you process each
 | Make Pro | $21/month billed annually or $28/month billed monthly | Adds priority runs and custom variables |
 | Make Teams | $38/month billed annually | Adds team roles and shared templates |
 | Make Enterprise | Custom pricing, contact sales | For larger companies |
-| Morning Telos Starter | $49/month | All 8 AI employees, 2,400 AI credits a month |
-| Morning Telos Pro | $149/month | All 8 AI employees, 10,000 AI credits a month |
+| Morning Telos, 4,000 credits | $59/month | All 8 AI employees, 4,000 AI credits a month |
+| Morning Telos, 10,000 credits | $149/month | All 8 AI employees, 10,000 AI credits a month |
 
-Both tools use the word "credits," but they measure different things, so you can't compare the totals directly. Make's credits count the steps in a scenario, while Morning Telos's credits cover the AI work your team does. Extra Morning Telos credits start at $10.
+Both tools use the word "credits," but they measure different things, so you can't compare the totals directly. Make's credits count the steps in a scenario, while Morning Telos's credits cover the AI work your team does. Extra Morning Telos credits start at $20.
 
 On price alone, Make costs far less. To compare the full cost, estimate the hours you'd spend building and fixing scenarios and what those hours are worth to you. If you like that work, Make is very good value.
 

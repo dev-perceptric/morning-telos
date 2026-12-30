@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos contacts page listing leads and the next follow-up for each one (example data)"
     known_for: "AI follow-up for leads and renewals"
     best_for_short: "Pest companies with little office staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for pest control companies that need leads, quotes, and renewals followed up without more office staff. Midas, the AI sales rep, replies to termite and rodent leads and follows up inspection quotes. Cyrus writes renewal emails for quarterly customers, and Irene drafts answers to customer questions. It works by email, so it doesn't answer calls, plan routes, or keep chemical records.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-pest-control)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-pest-control)
+      - 10,000 credits: $149/month
     best_for: "Pest control owners who want an AI team to follow up leads, renewals, and customer emails."
 
   - name: "RiseLocale"

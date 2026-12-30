@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos, with a week of posts waiting for review (example data)"
     known_for: "AI employees for social posts and SEO topics"
     best_for_short: "Practices with little time to post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for dermatology practices that need regular marketing but have little staff time for it. Leo plans and writes social posts on skin health topics, and Theseus finds the questions people nearby search for. A dermatologist can review a week of posts on sunscreen, acne, or laser treatments and correct anything that isn't medically accurate. Use it for general, public topics that don't involve patient information.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-dermatologists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-dermatologists)
+      - 10,000 credits: $149/month
     best_for: "Dermatologists who want help turning their expertise into regular posts and search topics."
 
   - name: "Google Business Profile"

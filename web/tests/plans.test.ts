@@ -12,25 +12,28 @@ test("prices and AI allowances match the plan", () => {
     Object.values(PLANS).map((p) => [p.id, p.name, p.price, p.aiAllowance]),
     [
       ["trial", "Free trial", 0, 5],
-      ["starter", "Starter", 49, 12],
-      ["pro", "Pro", 149, 50],
+      ["base", "4,000 credits a month", 59, 20],
+      ["pro", "10,000 credits a month", 149, 50],
+      ["max", "20,000 credits a month", 295, 100],
       ["internal", "Internal", 0, 1_000_000],
     ],
   );
-  assert.deepEqual(PAID_PLANS, ["starter", "pro"]);
-  assert.equal(priceCents("starter"), 4900);
+  assert.deepEqual(PAID_PLANS, ["base", "pro", "max"]);
+  assert.equal(priceCents("base"), 5900);
   assert.equal(priceCents("pro"), 14900);
 });
 
 test("lookup keys name the plan, and other products' keys never match", () => {
   assert.equal(lookupKey("pro"), "morningtelos_pro_month");
-  assert.deepEqual(planOfLookup("morningtelos_starter_month"), { plan: "starter", interval: "month" });
+  assert.deepEqual(planOfLookup("morningtelos_base_month"), { plan: "base", interval: "month" });
   assert.equal(planOfLookup("morningtelos_trial_month"), null);
   assert.equal(planOfLookup("arrowsterr_v6_scale_month"), null);
   assert.equal(planOfLookup("omniscient_pro_month"), null);
   assert.equal(planOfLookup(null), null);
   assert.equal(isPaidPlan("pro"), true);
   assert.equal(isPaidPlan("trial"), false);
+  assert.equal(isPaidPlan("starter"), false, "the old plan is no longer sold");
+  assert.equal(planOfLookup("morningtelos_starter_month"), null);
   assert.equal(isPaidPlan("__proto__"), false);
 });
 
@@ -45,8 +48,8 @@ test("trial ended: expired, with no AI allowance", () => {
 });
 
 test("active: the paid plan wins over the trial", () => {
-  const s = effectivePlan({ plan: "starter", status: "active", trial_ends_at: at(5) }, now);
-  assert.deepEqual([s.plan, s.trial, s.paid, s.aiAllowance], ["starter", false, true, 12]);
+  const s = effectivePlan({ plan: "base", status: "active", trial_ends_at: at(5) }, now);
+  assert.deepEqual([s.plan, s.trial, s.paid, s.aiAllowance], ["base", false, true, 20]);
   assert.equal(effectivePlan({ plan: "pro", status: "active", trial_ends_at: at(-30) }, now).aiAllowance, 50);
 });
 
@@ -58,7 +61,7 @@ test("past due: keeps the plan while Stripe retries the card", () => {
 test("canceled: expired after the trial, back on the trial while it lasts", () => {
   assert.equal(effectivePlan({ plan: "pro", status: "canceled", trial_ends_at: at(-30) }, now).plan, "expired");
   assert.equal(effectivePlan({ plan: "pro", status: "canceled", trial_ends_at: at(2) }, now).plan, "trial");
-  assert.equal(effectivePlan({ plan: "starter", status: "unpaid", trial_ends_at: at(-30) }, now).plan, "expired");
+  assert.equal(effectivePlan({ plan: "base", status: "unpaid", trial_ends_at: at(-30) }, now).plan, "expired");
 });
 
 test("an unknown plan or missing fields never unlock a paid plan", () => {
@@ -81,20 +84,20 @@ test("the internal plan is always in force, never expires and is never sold", as
 
 
 test("questionLimit: the AI questions Theseus may track on each plan", () => {
-  assert.deepEqual(["trial", "starter", "pro", "internal", "expired"].map((p) => questionLimit(p as Parameters<typeof questionLimit>[0])), [15, 15, 40, 500, 0]);
+  assert.deepEqual(["trial", "base", "pro", "internal", "expired"].map((p) => questionLimit(p as Parameters<typeof questionLimit>[0])), [15, 15, 40, 500, 0]);
 });
 
 test("textSegmentLimit: more texts a day on bigger plans, none once the plan ended", () => {
   assert.ok(textSegmentLimit("trial") > 0);
-  assert.ok(textSegmentLimit("starter") > textSegmentLimit("trial"));
-  assert.ok(textSegmentLimit("pro") > textSegmentLimit("starter"));
+  assert.ok(textSegmentLimit("base") > textSegmentLimit("trial"));
+  assert.ok(textSegmentLimit("pro") > textSegmentLimit("base"));
   assert.equal(textSegmentLimit("expired"), 0);
 });
 
-test("credits: one credit is half a cent of AI cost, so plans show 1,000, 2,400 and 10,000 credits", () => {
+test("credits: one credit is half a cent of AI cost, so plans show 1,000 in the trial, then 4,000, 10,000 and 20,000 a month", () => {
   assert.equal(CREDITS_PER_USD, 200);
   assert.equal(monthlyCredits("trial"), 1000);
-  assert.equal(monthlyCredits("starter"), 2400);
+  assert.equal(monthlyCredits("base"), 4000);
   assert.equal(monthlyCredits("pro"), 10_000);
   assert.equal(usdOfCredits(1000), 5);
   // Rounded down, never shown bigger than it is, and never below 0.
@@ -107,11 +110,11 @@ test("credits: one credit is half a cent of AI cost, so plans show 1,000, 2,400 
   assert.equal(formatCredits(-4), "0");
 });
 
-test("top-up packs: 1,000 credits for $10 and 5,000 for $45, with their own lookup keys", () => {
+test("top-up packs: 1,000 credits for $20 and 5,000 for $90, with their own lookup keys", () => {
   assert.deepEqual(PACK_IDS, ["1000", "5000"]);
-  assert.deepEqual(CREDIT_PACKS, { "1000": { credits: 1000, price: 10 }, "5000": { credits: 5000, price: 45 } });
-  assert.equal(packCents("1000"), 1000);
-  assert.equal(packCents("5000"), 4500);
+  assert.deepEqual(CREDIT_PACKS, { "1000": { credits: 1000, price: 20 }, "5000": { credits: 5000, price: 90 } });
+  assert.equal(packCents("1000"), 2000);
+  assert.equal(packCents("5000"), 9000);
   assert.equal(packUsd("1000"), 5);
   assert.equal(packUsd("5000"), 25);
   assert.equal(creditLookupKey("1000"), "morningtelos_credits_1000");
@@ -120,6 +123,8 @@ test("top-up packs: 1,000 credits for $10 and 5,000 for $45, with their own look
   assert.equal(planOfLookup(creditLookupKey("1000")), null);
   // Every pack sells for well over its AI cost.
   PACK_IDS.forEach((p) => assert.ok(CREDIT_PACKS[p].price >= packUsd(p) * 1.8, p));
+  // A top-up costs more per credit than any size, so a bigger size is the better deal for a team that needs more every month.
+  for (const pack of PACK_IDS) for (const p of PAID_PLANS) assert.ok(CREDIT_PACKS[pack].price / CREDIT_PACKS[pack].credits > PLANS[p].price / monthlyCredits(p), `${pack} ${p}`);
   assert.equal(isCreditPack("1000"), true);
   assert.equal(isCreditPack(1000), false);
   assert.equal(isCreditPack("toString"), false);
@@ -127,7 +132,7 @@ test("top-up packs: 1,000 credits for $10 and 5,000 for $45, with their own look
 });
 
 test("only paid plans can buy top-ups", () => {
-  assert.equal(canBuyCredits("starter"), true);
+  assert.equal(canBuyCredits("base"), true);
   assert.equal(canBuyCredits("pro"), true);
   assert.equal(canBuyCredits("trial"), false);
   assert.equal(canBuyCredits("expired"), false);
@@ -136,10 +141,10 @@ test("only paid plans can buy top-ups", () => {
 
 test("creditsLine: credits left and when they reset, in plain words", () => {
   const c = { monthly: 2400, monthlyLeft: 1234, topup: 0, resetsAt: "2026-12-05T10:00:00.000Z", canBuy: true };
-  assert.equal(creditsLine("starter", c), "1,234 of 2,400 monthly credits left. Resets Dec 5.");
+  assert.equal(creditsLine("base", c), "1,234 of 2,400 monthly credits left. Resets Dec 5.");
   assert.equal(creditsLine("trial", { ...c, monthly: 1000, monthlyLeft: 0, canBuy: false }), "0 of 1,000 trial credits left. They last until your trial ends on Dec 5.");
   assert.equal(creditsLine("pro", { ...c, resetsAt: null }), "1,234 of 2,400 monthly credits left.");
   assert.equal(creditsLine("internal", { ...c, monthly: null, monthlyLeft: null }), "No limits for the Morning Telos team.");
   // No dashes in the words: rejects "left — resets" and "left – resets".
-  [creditsLine("starter", c), creditsLine("trial", c)].forEach((line) => assert.ok(!line.includes("\u2014") && !line.includes("\u2013"), line));
+  [creditsLine("base", c), creditsLine("trial", c)].forEach((line) => assert.ok(!line.includes("\u2014") && !line.includes("\u2013"), line));
 });

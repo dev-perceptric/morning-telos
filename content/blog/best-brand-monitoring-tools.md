@@ -15,7 +15,7 @@ entries:
     shot_alt: "Approvals in Morning Telos with a drafted message to a customer waiting for the owner to approve, edit, or skip it (example data)"
     known_for: "Tracks AI answers and Google rankings"
     best_for_short: "Owners who need help with replies"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a brand monitoring tool for small business owners that need to track AI answers and respond to customers. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks what ChatGPT, Gemini, and other assistants say about you. [Irene](/ai-employees/ai-customer-support/), the AI customer support employee, reads incoming customer emails and drafts replies. [Leo](/ai-employees/ai-social-media-manager/) prepares social media posts. It doesn't scan news sites or every social network, so pair it with a listening tool if you need wide coverage.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-brand-monitoring-tools), 15 tracked AI questions
-      - Pro: $149/month, 40 tracked AI questions
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-brand-monitoring-tools), 15 tracked AI questions
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Small business owners who want to know what AI assistants say about them and need help replying to customers."
 
   - name: "Arrowsterr"

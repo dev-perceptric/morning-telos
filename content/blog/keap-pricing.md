@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Keap?"
     a: "Keep your list just under a tier limit, since 2,500 contacts costs $335/month but 2,600 costs $383/month. Remove old contacts before you reach the next tier. Ask Keap about current promotional offers and ways to save on implementation. Add text tiers only when you need them, and read the annual contract terms before you sign."
   - q: "What is a good option for small businesses that need more than a CRM?"
-    a: "Morning Telos is a strong option. Its AI employees handle lead replies, quote follow-ups, email campaigns, and other office work. Starter is $49/month with a 14-day free trial and no card. If you only need a low-cost CRM for a few users, Zoho CRM has a free edition."
+    a: "Morning Telos is a strong option. Its AI employees handle lead replies, quote follow-ups, email campaigns, and other office work. The plan is $59/month with a 14-day free trial and no card. If you only need a low-cost CRM for a few users, Zoho CRM has a free edition."
 offer:
   kicker: "Morning Telos"
   title: "AI follow-up for a flat monthly price"
@@ -178,7 +178,7 @@ Keap charges by contacts and users and adds a one-time setup fee. Other tools ch
 | Tool | Starting price | Free plan or trial | How it charges |
 |---|---|---|---|
 | Keap | $299/month billed monthly | 14-day free trial, no card | By contacts and users, plus a setup package ($1,500, marked down to $500) |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Flat monthly price, billed monthly |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup) with 4,000 AI credits | 14-day free trial, no card | Flat monthly price, billed monthly |
 | GoHighLevel | [$97/month](https://www.gohighlevel.com/pricing) billed monthly | 14-day free trial | Per agency account, unlimited contacts and users, usage extra |
 | ActiveCampaign | [$15/month billed yearly](https://www.activecampaign.com/pricing) | 14-day free trial, no card | By contacts (1,000 to start) |
 | Zoho CRM | [US$14/user/month billed yearly](https://www.zoho.com/en-us/crm/zohocrm-pricing.html), US$20 billed monthly | Free edition for up to 3 users | Per user |
@@ -192,7 +192,7 @@ The main differences are:
 - **For email automation alone,** ActiveCampaign starts lower and also prices by contacts.
 - **For a low-cost CRM,** Zoho CRM charges per user and has a free edition.
 - **For local listings and reviews,** Thryv Starter is $99/month. Ask sales whether its CRM, booking, and invoicing tools cost extra.
-- **For help with follow-up,** Morning Telos Starter costs $49/month. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about your business with real numbers from your connected apps. It doesn't text, take calls, or take payments, so it can't replace Keap's texting or checkout tools.
+- **For help with follow-up,** Morning Telos costs $59/month. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up quotes from your Gmail or Outlook, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about your business with real numbers from your connected apps. It doesn't text, take calls, or take payments, so it can't replace Keap's texting or checkout tools.
 
 The [GoHighLevel vs Keap](/blog/gohighlevel-vs-keap/) comparison explains how Keap's costs compare with GoHighLevel's usage model.
 
@@ -206,4 +206,4 @@ Keap costs $299/month for 2 users and 1,500 contacts, billed monthly. Larger lis
 
 Budget for the extra costs too. Larger text tiers cost up to $279/month, and annual contracts carry a $299 fee if you leave early. The implementation package adds $1,500 at the start, or $500 if the December 2026 discount still applies. To cancel, you have to call at least 10 days before your next invoice.
 
-If you'd rather pay one flat price for help with follow-up, try Morning Telos. Midas replies to leads and follows up quotes, and Cyrus writes email campaigns, from $49/month after a 14-day free trial.
+If you'd rather pay one flat price for help with follow-up, try Morning Telos. Midas replies to leads and follows up quotes, and Cyrus writes email campaigns, from $59/month after a 14-day free trial.

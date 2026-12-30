@@ -145,7 +145,7 @@ It's a weaker match for large online stores that need detailed shopping data, or
 
 Businesses often look for an alternative when their list grows and the bill rises with it, or when nobody has time to write the newsletter. These four options solve different problems.
 
-1. **[Morning Telos](/)**: A team of AI employees for one flat monthly price. [Cyrus](/ai-employees/ai-email-marketing/) writes newsletters, seasonal offers, and win-back emails, then sends them from your own Gmail or Outlook. It costs $49/month on Starter after a free 14-day trial, no card needed. It has no event or survey tools.
+1. **[Morning Telos](/)**: A team of AI employees for one flat monthly price. [Cyrus](/ai-employees/ai-email-marketing/) writes newsletters, seasonal offers, and win-back emails, then sends them from your own Gmail or Outlook. It costs $59/month after a free 14-day trial, no card needed. It has no event or survey tools.
 2. **[Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=constant-contact-review)**: From the team behind Morning Telos, for people who plan whole campaigns at once. It drafts the emails, posts, and form for you to review, and everyone on your team can log in at no extra cost. Growth is $49/month after a 30-day trial.
 3. **[Mailchimp](https://mailchimp.com/)**: A good option if you rely on many connected apps, starting from [$13/month](https://mailchimp.com/pricing/marketing/). Our [Mailchimp vs Constant Contact](/blog/mailchimp-vs-constant-contact/) comparison covers the differences.
 4. **[Brevo](https://www.brevo.com/)**: Charges by emails sent, from [$9/month](https://www.brevo.com/pricing/), so it stays affordable if you have a large list and email it occasionally.

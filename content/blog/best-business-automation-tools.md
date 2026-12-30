@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with the jobs the team runs on a schedule (sample data)"
     known_for: "AI employees for sales, support, and marketing"
     best_for_short: "Owners who want whole processes handled"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a business automation tool for small businesses that need whole processes handled by AI employees. Each one covers an area: Irene answers customers, Cyrus sends email campaigns, Midas follows up with leads, and Leo plans social posts. The team reads your website to learn your services and prices. It doesn't handle invoicing or let you build custom agents. Pricing is flat per workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-business-automation-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-business-automation-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI employees to run their sales, support, email, and social processes."
 
   - name: "Zapier"

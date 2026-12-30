@@ -15,7 +15,7 @@ entries:
     shot_alt: "Team page in Morning Telos with Cyrus, who writes, and sends email campaigns, next to Leo, and Theseus (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "Owners who want finished emails"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need marketing emails written as well as laid out. Cyrus, the email marketer, writes the subject line and the full email in your voice, then sends it from your own inbox. Leo, the social media manager, turns the same news into posts. It isn't a drag-and-drop design tool, so it suits basic, personal emails more than detailed layouts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-template-builder)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-template-builder)
+      - 10,000 credits: $149/month
     best_for: "Owners who want a finished email more than control over the layout."
 
   - name: "Claritia"

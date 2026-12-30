@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with repeat jobs the AI team runs each week (example data)"
     known_for: "AI sales rep for lead follow-up"
     best_for_short: "Owners who don't want to build boards"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a monday CRM alternative for owners who want leads and quotes followed up without building boards. You give tasks to its AI employees in chat. Midas, the AI sales rep, replies to leads and drafts follow-up emails for quotes older than three days. Archon, the AI automation builder, can connect your apps, such as passing new form leads to your CRM. It charges one flat monthly price with no seat minimum, but it has no custom boards or project tracking.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=monday-crm-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=monday-crm-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who want follow-up work done for them and don't want to build a system for it."
 
   - name: "HubSpot"

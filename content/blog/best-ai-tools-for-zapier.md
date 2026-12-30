@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a weekly schedule of jobs for each AI employee (example data)"
     known_for: "AI employees for work a Zap can't finish"
     best_for_short: "Owners who don't want to build Zaps"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small business owners that need work finished without building Zaps. Midas, the sales rep, writes the lead reply and follows up on open quotes, and Cleo books the meeting. Archon builds automations across hundreds of apps and tests each one before it goes live. It has no Zapier app, so your current Zaps stay in Zapier, and it connects to fewer apps than Zapier does.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-zapier)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-zapier)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want writing, booking, and follow-up done for them."
 
   - name: "Zapier Agents"

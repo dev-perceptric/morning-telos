@@ -115,7 +115,7 @@ Automatic DMs depend on regular posts, and someone has to write them. For many o
 
 ![Morning Telos chat with Leo planning social posts (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-[Leo](/ai-employees/ai-social-media-manager/), the social media employee in Morning Telos, drafts posts for your channels. [Irene](/ai-employees/ai-customer-support/) drafts replies to customer emails, using past answers and the policies you've shared. Other AI employees can follow up with leads and book calls. Morning Telos costs $49/month for Starter or $149/month for Pro, a flat price for your workspace with AI credits included each month.
+[Leo](/ai-employees/ai-social-media-manager/), the social media employee in Morning Telos, drafts posts for your channels. [Irene](/ai-employees/ai-customer-support/) drafts replies to customer emails, using past answers and the policies you've shared. Other AI employees can follow up with leads and book calls. Morning Telos costs $59/month with 4,000 AI credits, a flat price for your workspace with AI credits included each month.
 
 Morning Telos doesn't send instant DMs to commenters, and it has no chat window for your website. If you need those features, choose one of the two tools above and use Leo for the posts.
 

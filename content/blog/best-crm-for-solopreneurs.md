@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up waiting for the owner's yes (example data)"
     known_for: "Midas, an AI sales rep for your leads"
     best_for_short: "Solo owners who need help with email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for solopreneurs that need inquiries and check-ins answered while they do client work. Midas drafts replies to new leads, Cyrus writes to past clients in your voice, and Cleo handles scheduling emails. All drafts appear on one page. It works in the apps you already use, at a flat price. It doesn't include contracts, invoices, or time tracking.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-solopreneurs), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-solopreneurs), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Solopreneurs with regular inquiries and little time to answer them."
 
   - name: "HubSpot"

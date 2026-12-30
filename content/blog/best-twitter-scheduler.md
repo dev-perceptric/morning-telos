@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Approvals page in Morning Telos, with next week's posts from Leo waiting for the owner's OK (example data)"
     known_for: "Planning and writing a week of posts"
     best_for_short: "Owners who don't have time to write posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media tool for small businesses that need X posts written as well as scheduled. Its AI employee Leo plans your week on X, writes each post in your voice, and picks the time. The same plan includes AI employees for sales, support, scheduling, and email, at one flat price per workspace. It has fewer X-only growth features than a specialist app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-twitter-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-twitter-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want their X posts planned, written, and scheduled for them."
 
   - name: "Buffer"

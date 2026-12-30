@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page, with a quote follow-up from Midas open and a newsletter and social posts waiting for a yes (example data)"
     known_for: "Cyrus, an AI email marketer"
     best_for_short: "Owners with a list but little writing time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need emails written and sent, as well as an email tool. Cyrus writes newsletters and messages to past customers, and Irene drafts answers to customer questions. Emails go out from your usual Gmail or Outlook address, and the flat price doesn't change with the size of your list. It works better for small lists of existing customers than for mass mailings.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=aweber-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=aweber-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Local services, clinics, shops, and advisers who haven't sent a newsletter recently."
 
   - name: "Constant Contact"
@@ -580,7 +580,7 @@ Many small businesses have about a thousand subscribers, so it's a useful size f
 
 You could save from $6 to $25 a month compared with Lite. That saving alone is rarely enough to justify the work of moving. A stronger reason to switch is a tool that helps you send emails more often.
 
-Morning Telos isn't in this list because it isn't priced by contacts. Starter is $49 a month for the whole team, and that covers follow-up and support drafts along with the emails.
+Morning Telos isn't in this list because it isn't priced by contacts. The plan is $59 a month for the whole team, and that covers follow-up and support drafts along with the emails.
 
 ## How to Move from AWeber
 

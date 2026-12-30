@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing where each homeowner stands and the next step (example data)"
     known_for: "AI follow-up from your own inbox"
     best_for_short: "Installers with long sales cycles"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a marketing tool for solar installers that need regular follow-up over a long sales cycle. [Midas](/ai-employees/ai-sales-rep/), its AI sales rep, writes a follow-up for every open proposal. [Cyrus](/ai-employees/ai-email-marketing/) drafts nurture emails for homeowners who need months to decide, and [Leo](/ai-employees/ai-social-media-manager/) turns install photos into planned posts. You pay one price for all of the AI employees, with monthly AI credits. It doesn't include roof design, shading, or savings tools.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-solar-installers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-solar-installers)
+      - 10,000 credits: $149/month
     best_for: "Solar installers that want follow-up on every proposal and regular contact with undecided homeowners."
 
   - name: "Google Business Profile"

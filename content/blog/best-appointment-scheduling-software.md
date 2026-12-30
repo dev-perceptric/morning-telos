@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links, upcoming visits, and past meetings (example data)"
     known_for: "AI employees that book for you"
     best_for_short: "Owners who want booking handled"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need help with booking and the emails around it. Cleo, the scheduling assistant, finds open times in Google Calendar or Calendly, books the visit, and sends the invite and the reminder emails. Midas follows up with people who asked for a price and didn't book. You also get booking links for clients who prefer to choose their own time. The price is flat per workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-appointment-scheduling-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-appointment-scheduling-software)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI employees to answer inquiries, find a time, and book the appointment."
 
   - name: "Calendly"

@@ -133,7 +133,7 @@ Morning Telos handles that work inside your own apps. It gives a small business 
 
 Morning Telos can also show you how these assistants describe your business. [Theseus](/ai-employees/ai-seo-specialist/) checks what ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews say when people ask about your type of business.
 
-Morning Telos is built for business work, so it won't replace a general assistant for every question. It has no phone answering or texting, and its 8 AI employees are ready-made, with no builder for custom agents. It costs $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
+Morning Telos is built for business work, so it won't replace a general assistant for every question. It has no phone answering or texting, and its 8 AI employees are ready-made, with no builder for custom agents. It costs $59/month with 4,000 AI credits, after a 14-day free trial and no card.
 
 ![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
 

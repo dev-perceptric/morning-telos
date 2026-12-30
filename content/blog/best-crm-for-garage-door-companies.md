@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos email view with a drafted customer message ready to review (example data)"
     known_for: "AI team that follows up your quotes"
     best_for_short: "Shops with open new-door quotes"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for garage door companies that need quotes followed up and customer emails answered. Midas follows up new-door and opener quotes, Cleo books measuring visits, and Cyrus drafts tune-up emails for past customers. The team works from the inbox you already have, so setup is simple. It suits shops where repairs take up most of the day. It has no dispatch board, price book, or parts list.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-garage-door-companies)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-garage-door-companies)
+      - 10,000 credits: $149/month
     best_for: "Garage door owners who want more of their door and opener quotes to become installs."
 
   - name: "Workiz"

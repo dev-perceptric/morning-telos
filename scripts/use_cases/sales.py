@@ -103,7 +103,7 @@ JOBS = [
         faq_title="Questions about finding leads",
         faqs=[
             ("Where do the names come from?", "From a business database with job titles, company sizes and places. Some records have an email and some don't, and Telos leaves a blank where there's nothing."),
-            ("How many searches do I get?", "Three a day on the free trial, 10 on Starter and 25 on Pro. One search can bring back up to 25 people, so a clear description goes a long way."),
+            ("How many searches do I get?", "Three a day on the free trial and 15 a day after that. Teams with more monthly credits get 25 or 50. One search can bring back up to 25 people, so a clear description goes a long way."),
             ("Is it OK to email people who don't know me?", "The rules depend on where you and they live. In the US you need an honest subject line, your address and a way to opt out. Many countries in Europe are stricter, so check before you write."),
             ("Can it find homeowners or shoppers?", "No. The database covers people at businesses, so it suits you if you sell to companies."),
         ],
@@ -247,7 +247,7 @@ JOBS = [
             ("Does it read the company's website?", "No. It uses a business database plus your own apps. If something on their site matters, paste it into the chat and it'll use it."),
             ("What if the company isn't in there?", "Very small or very new businesses sometimes aren't. It'll say so instead of filling the gap with guesses."),
             ("How fresh is the information?", "It varies. People change jobs, so treat a name as a strong hint and check it before a big meeting."),
-            ("Does this use up my lead searches?", "Yes, each company takes at least one. The trial has three a day, Starter 10 and Pro 25."),
+            ("Does this use up my lead searches?", "Yes, each company takes at least one. The trial has three a day, and the paid plan starts at 15."),
         ],
         final="Give Telos one web address and see what comes back.",
     ),

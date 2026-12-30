@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with topics people search for (example data)"
     known_for: "AI team for posts, search topics, and outreach"
     best_for_short: "Clinic owners who also treat patients"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for physical therapy clinics that need regular public content and community outreach. Theseus finds what people in your town search for about knee, back, and shoulder pain. Leo plans social posts around those topics, and Midas drafts notes to local partners. Use it for public marketing only, such as teaching people when they can see a therapist first. The monthly price is flat and covers all eight AI employees.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-physical-therapists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-physical-therapists)
+      - 10,000 credits: $149/month
     best_for: "Private practice owners who want topics, posts, and community outreach drafted for them."
 
   - name: "Arrowsterr"

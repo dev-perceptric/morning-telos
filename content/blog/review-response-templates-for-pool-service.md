@@ -134,7 +134,7 @@ faqs:
   - q: "How quickly should a pool company answer reviews?"
     a: "Reply within a day to a complaint and within a week to a compliment. In peak season, set aside 15 minutes on a slower route day. A thoughtful reply later in the week is better than a rushed one."
   - q: "Can AI help me answer pool service reviews?"
-    a: "Yes, AI can write the drafts. You paste a review into Morning Telos, and Irene drafts a reply you can edit. You post it on Google yourself, because Morning Telos doesn't publish to review sites. Anything about safety or a refund goes to you first. Starter costs $49 a month after a 14-day free trial."
+    a: "Yes, AI can write the drafts. You paste a review into Morning Telos, and Irene drafts a reply you can edit. You post it on Google yourself, because Morning Telos doesn't publish to review sites. Anything about safety or a refund goes to you first. The plan is $59 a month after a 14-day free trial."
 sources:
   - title: "CDC: Home pool and hot tub water treatment and testing"
     url: "https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html"

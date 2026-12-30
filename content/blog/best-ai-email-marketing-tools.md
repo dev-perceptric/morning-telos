@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Team page in Morning Telos, where Cyrus the email marketer sits beside the social, SEO, and automation teammates (example data)"
     known_for: "Cyrus, an AI email marketing employee"
     best_for_short: "Done-for-you email campaigns"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI email marketing tool for small businesses that need finished campaigns, not only writing help. Cyrus, the email marketing employee, picks the audience, writes the campaign, shows you a test, and sends it from your inbox. When readers write back, Midas and Irene help with sales and support replies. You give instructions in chat, so there's no separate email editor to learn. Every plan has a flat monthly price and includes AI credits.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-marketing-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-marketing-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want to request an email in chat and get back a finished campaign."
 
   - name: "Claritia"
@@ -489,7 +489,7 @@ offer:
   points:
     - "Audience, draft, test, and send in one chat"
     - "Learns your voice from your edits"
-    - "2,400 AI credits a month on Starter"
+    - "4,000 AI credits a month"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -555,7 +555,7 @@ Company websites often show every AI feature on one page, even when some require
 - **One plan up:** Mailchimp's generative AI starts on Standard at $20, and ActiveCampaign's AI copy and images start on Plus at $49. Brevo adds AI send times on Standard at $18.
 - **Higher plans:** ActiveCampaign's predictive sending is on Pro at $79. Brevo's AI audiences need Professional at $499, and HubSpot's lead-nurturing agent needs its Professional plan too.
 
-Many of these tools also count credits, which are small units used each time the AI does something. Morning Telos Starter includes 2,400 a month and Claritia Growth 1,000. ActiveCampaign Starter includes 10. You can't compare the numbers directly, because each company measures a credit in its own way. During a trial, do one normal week of work and check how much of the allowance is left.
+Many of these tools also count credits, which are small units used each time the AI does something. Morning Telos includes 4,000 a month and Claritia Growth 1,000. ActiveCampaign Starter includes 10. You can't compare the numbers directly, because each company measures a credit in its own way. During a trial, do one normal week of work and check how much of the allowance is left.
 
 ## How to Test AI Email Marketing Tools
 

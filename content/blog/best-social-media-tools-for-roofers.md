@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI-planned and written social posts"
     best_for_short: "Roofers without time to post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for roofing companies that need regular social posts without writing them. Leo, the social media manager, plans the week, writes each post, and schedules it to Facebook, Instagram, YouTube, and other networks. He also reports which posts worked. Theseus finds the questions homeowners search for, which gives you more topics to cover. It doesn't post to Google Business Profile, so you'll need another tool for that.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-roofers)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-roofers)
+      - 10,000 credits: $149/month
     best_for: "Roofing companies that want a full week of posts planned, written, and scheduled."
 
   - name: "Buffer"

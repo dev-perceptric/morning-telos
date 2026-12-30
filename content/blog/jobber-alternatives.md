@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with weekly quote follow-ups, review requests and win-back emails (example data)"
     known_for: "AI employees for quotes, reviews, and email"
     best_for_short: "Customer follow-up and marketing"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI alternative to Jobber's follow-up and marketing features for home service businesses that need help with customer messages. Midas, its AI sales rep, follows up on open quotes, Irene asks for a review after a job is done, and Cyrus emails customers you haven't served in a year. The price is flat, whatever your crew size. It doesn't plan routes, send invoices, or track jobs, so you still need a job app for that work.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=jobber-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=jobber-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who work in the field all day and need help with customer emails and follow-up."
 
   - name: "Housecall Pro"

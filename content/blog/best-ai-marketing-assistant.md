@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI employees you assign tasks to"
     best_for_short: "Owners who want to delegate"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for small businesses that need tasks completed, not only drafted in a chat. You tag an AI employee, such as Leo for next week's posts or Theseus for a search plan, and the work is done in your real accounts. All 8 AI employees share what they learn about your business. The roles are ready-made, so you can't build custom agents.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-marketing-assistant)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-marketing-assistant)
+      - 10,000 credits: $149/month
     best_for: "Owners who want to assign marketing tasks to AI employees with set roles."
 
   - name: "Jasper"

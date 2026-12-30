@@ -156,7 +156,7 @@ Most form entries need two tasks: someone copies the details into another app, a
 
 ![Morning Telos Routines page showing scheduled work for the week (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-Morning Telos doesn't make forms, take payments, or collect signatures, so you'd use it alongside either form builder. It's $49 a month after 14 free days. If your form gets only two entries a week, a notification email is enough.
+Morning Telos doesn't make forms, take payments, or collect signatures, so you'd use it alongside either form builder. It's $59 a month after 14 free days. If your form gets only two entries a week, a notification email is enough.
 
 ## Which Should You Choose?
 

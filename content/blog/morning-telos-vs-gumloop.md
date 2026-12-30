@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Gumloop?"
     a: "Morning Telos is better for owner-run businesses, and Gumloop is better for companies with several teams. Morning Telos delivers finished drafts for sales, support, email, social, SEO, and app automations. Gumloop lets many teams build and share their own agents, with 35+ AI models and a view of AI spend across the company."
   - q: "Which is cheaper, Morning Telos or Gumloop?"
-    a: "Gumloop has the lower starting price. Gumloop Pro costs $37/month with 20k credits a month, unlimited agents and seats, and an 8% orchestration fee. Unused credits don't roll over. Morning Telos is $49/month on Starter and $149/month on Pro. Both plans bill monthly and include the whole team and its AI use. Your actual Gumloop bill depends on how many credits your agents use."
+    a: "Gumloop has the lower starting price. Gumloop Pro costs $37/month with 20k credits a month, unlimited agents and seats, and an 8% orchestration fee. Unused credits don't roll over. Morning Telos is $59/month with 4,000 AI credits. It bills monthly and includes the whole team and its AI use. Your actual Gumloop bill depends on how many credits your agents use."
   - q: "Can I switch from Gumloop to Morning Telos?"
     a: "Yes. Sign up for the free trial and give Morning Telos your website so it learns the business. Connect the inbox, calendar, and CRM, such as HubSpot or Salesforce, that your Gumloop agents worked in. Then give Midas a week of real leads and Irene a week of customer emails before you cancel anything."
   - q: "Does Morning Telos or Gumloop have a free plan?"
-    a: "Morning Telos doesn't have a free plan. You get 14 days free with no card, and after that Starter is $49/month. Gumloop's listed plans are Pro at $37/month and a custom Enterprise plan. Ask Gumloop about a trial before you sign up, so you can test one agent on real work first."
+    a: "Morning Telos doesn't have a free plan. You get 14 days free with no card, and after that the plan is $59/month. Gumloop's listed plans are Pro at $37/month and a custom Enterprise plan. Ask Gumloop about a trial before you sign up, so you can test one agent on real work first."
   - q: "Which is best for small businesses that need more than an automation builder?"
     a: "Morning Telos is the better fit for most small businesses. You get a team of AI employees with set roles, and there are no agents to build. If you run a larger company that wants every team to build its own agents and track AI spend, choose Gumloop."
 offer:
@@ -43,7 +43,7 @@ The right choice depends mainly on the size of your team and who will run the to
 | | Morning Telos | Gumloop |
 |---|---|---|
 | Best for | Owner-run businesses that want help without building | Companies that want every team building and sharing agents |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gumloop) billed monthly | [$37/month](https://www.gumloop.com/pricing) (Pro) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gumloop) billed monthly | [$37/month](https://www.gumloop.com/pricing) (Pro) |
 | Free plan or trial | Free for 14 days, no card needed | Pro and Enterprise plans listed; ask about a trial |
 | How you start | Hand a job to a teammate in chat | Build agents and share them with your team |
 | Main apps | Gmail or Outlook, Google Calendar or Calendly, HubSpot, Pipedrive, or Salesforce, Zendesk or Help Scout | Slack, HubSpot, Gong, Gmail, Salesforce, GitHub |
@@ -102,7 +102,7 @@ Gumloop has the advantage here, especially for larger companies.
 
 Gumloop lets agents use 35+ AI models, and you can bring your own AI API keys. Its dashboard shows each team's AI spend, model use, and adoption in one place, which helps when AI costs are spread across many people. Enterprise adds SCIM and SAML, audit logs, and an optional private cloud.
 
-Morning Telos includes AI use in the plan, and Pro adds a larger monthly AI allowance. You don't paste any keys, and there's no spend dashboard to manage. You see the work in chat.
+Morning Telos includes AI use in the plan, and you can pick a bigger monthly amount. You don't paste any keys, and there's no spend dashboard to manage. You see the work in chat.
 
 **The verdict:** Choose Gumloop if you need model choice and AI spend tracking. Choose Morning Telos if you don't want to choose or manage AI models.
 
@@ -117,7 +117,7 @@ Current [Gumloop pricing](https://www.gumloop.com/pricing):
 - **Pro:** $37/month, with 20k credits a month, an 8% orchestration fee, and unlimited agents and seats. Pro includes 25 concurrent agent chats and 1 hosted MCP server. Unused credits don't roll over.
 - **Enterprise:** Custom pricing, contact sales. Adds custom credits, SCIM and SAML, audit logs, and an optional private cloud, with discounts available on the orchestration fee.
 
-Morning Telos has two plans after a 14-day free trial that needs no card. [Starter costs $49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gumloop). Pro costs $149/month and adds a larger monthly AI allowance, and on Pro, Theseus tracks 40 AI questions instead of 15. Both plans bill monthly and include the whole team.
+Morning Telos has one plan after a 14-day free trial that needs no card. [The plan is $59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-gumloop). You can pick more credits, such as 10,000 for $149/month, and then Theseus tracks 40 AI questions instead of 15. It bills monthly and includes the whole team.
 
 **The verdict:** Gumloop Pro has the lower list price and unlimited seats, which helps a big team. Morning Telos has one monthly price for the whole workspace. It also uses monthly AI credits, and top-ups are optional, so the bill is easy to predict.
 
@@ -146,7 +146,7 @@ If you need a custom agent for a job none of the 8 AI employees cover, you can b
 - **Pick Gumloop if:** you run a company with several teams that each want to build and share their own AI agents.
 - **Pick Gumloop if:** you need model choice, your own API keys, and a view of AI spend across teams.
 - **Pick Morning Telos if:** you want finished drafts without designing agents, and you need help with leads, customer email, and social posts.
-- **Pick Morning Telos if:** you want a ready-made AI team for a flat $49 or $149 a month.
+- **Pick Morning Telos if:** you want a ready-made AI team for a flat $59 a month.
 
 If you're comparing other agent builders, [Morning Telos vs Zapier Agents](/blog/morning-telos-vs-zapier-agents/) covers agents built on Zapier's app connections.
 

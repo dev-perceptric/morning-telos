@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners who need follow-up done"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need leads answered and quotes followed up. Midas, the AI sales rep, writes the reply to each new lead, finds a time on your calendar, and follows up on open quotes. Midas can work from a built-in Leads list or update the Pipedrive account you already have. Alexander, the AI chief of staff, answers questions about your pipeline. You pay one flat price per workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=pipedrive-alternatives)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=pipedrive-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want an AI sales rep to reply to leads, book calls, and follow up on quotes."
 
   - name: "HubSpot"

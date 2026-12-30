@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing one customer's timeline with HubSpot, Gmail, and calendar steps (example data)"
     known_for: "Drafted replies to customer emails"
     best_for_short: "Small teams keeping HubSpot as their CRM"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a HubSpot Service Hub alternative for small teams that like HubSpot's CRM but can't justify a large plan for service. Irene drafts support replies, Midas follows up on open deals, and Cyrus writes customer emails. It has a flat price, so sales and support can share it. It doesn't include a customer portal, satisfaction surveys, or website chat.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hubspot-service-hub-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hubspot-service-hub-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Companies of one to ten where the same people handle sales, support, and email marketing."
 
   - name: "Zendesk"
@@ -436,7 +436,7 @@ For four people, the first year on Professional comes to $5,820. Every year afte
 - **Help Scout Plus:** $2,160, with the HubSpot app
 - **Front Starter or Hiver Growth:** $1,200
 - **Freshdesk Growth:** $912, with a portal and knowledge base
-- **Morning Telos Starter:** $588 for the workspace
+- **Morning Telos:** $708 for the workspace
 
 These tools don't include everything in Professional, so list the features you'd use every week. If you'd use five or more, HubSpot is likely worth the price. If you mainly need the knowledge base and a shared inbox, you can get both for much less.
 

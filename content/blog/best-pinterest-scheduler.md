@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos, showing social posts published this week and a new batch ready to review (example data)"
     known_for: "AI-written Pin titles and descriptions"
     best_for_short: "Small businesses with little marketing time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       [Morning Telos](https://morningtelos.com/) is a Pinterest scheduler and AI marketing team for small businesses that need Pins planned with their other social posts. Leo, the AI social media manager, plans your Pins, writes the titles and descriptions, and schedules them. Theseus works on search for your website, and Cyrus writes emails to new subscribers. One flat monthly price covers all eight AI employees. It doesn't take photos or design Pins, so you supply the images.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-pinterest-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-pinterest-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Shops, makers, and home businesses that want help with Pinterest and their other marketing."
 
   - name: "Tailwind"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "Business emails written in your voice"
     best_for_short: "Customer replies and campaigns"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI writing platform for small businesses that need customer emails drafted for them. Irene, the customer support employee, drafts replies to customers, and Midas, the sales rep, drafts replies to new leads, both in your own inbox. Cyrus writes email campaigns in your voice. The AI team learns your services and tone from your website. Plans are one flat monthly price with no charge per user, and there's no standalone grammar checker.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-writing-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-writing-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want customer replies, lead emails, and campaigns drafted for them."
 
   - name: "ChatGPT"

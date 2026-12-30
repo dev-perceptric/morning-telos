@@ -139,7 +139,7 @@ Morning Telos can handle that follow-up. [Archon](/ai-employees/ai-automation-bu
 
 ![Morning Telos Reports page showing new leads by week (example data)](/img/blog/shots/morning-telos-reports.webp)
 
-Morning Telos has no form builder or web pages, and it doesn't text people. Plans start at $49/month, with a 14-day free trial. If you only get two inquiries a month, you probably don't need it.
+Morning Telos has no form builder or web pages, and it doesn't text people. The plan is $59/month, with a 14-day free trial. If you only get two inquiries a month, you probably don't need it.
 
 ## Which Should You Pick?
 

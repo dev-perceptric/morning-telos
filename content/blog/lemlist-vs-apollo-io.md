@@ -147,7 +147,7 @@ lemlist and Apollo.io are designed for people who do outreach every day. Many sm
 
 ![Routines in Morning Telos, listing regular jobs such as weekly follow-ups (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-Morning Telos doesn't replace a cold email tool. You can't search for new companies in it, it doesn't work with LinkedIn outreach, and it sends in small numbers from your own inbox. The trial is 14 days, then it's $49/month for Starter or $149/month for Pro.
+Morning Telos doesn't replace a cold email tool. You can't search for new companies in it, it doesn't work with LinkedIn outreach, and it sends in small numbers from your own inbox. The trial is 14 days, then it's $59/month with 4,000 AI credits.
 
 If you sell to other companies and want AI to update your CRM, consider [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=lemlist-vs-apollo-io), from the team behind Morning Telos. It finds decision makers, emails them from your reps' own mailboxes, and suggests deal updates after each call for the rep to accept. Plans start at $47/month per seat, and the 14-day trial includes 100 leads.
 

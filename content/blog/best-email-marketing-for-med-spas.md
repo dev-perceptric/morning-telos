@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with posts waiting for approval (example data)"
     known_for: "Public newsletters and social posts"
     best_for_short: "VIP lists and social media"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for med spas that want to reach new clients through email and social media. Cyrus writes emails to the VIP list people joined on your website, Leo writes Instagram captions on the same theme, and Theseus finds topics people nearby search for. It fits spas with no one free to write between appointments. Leave rebooking and treatment messages to your booking system.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-med-spas)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-med-spas)
+      - 10,000 credits: $149/month
     best_for: "Med spas that want regular email and social media for the public, with approval before sending."
   - name: "Boulevard"
     url: "https://www.joinblvd.com/"

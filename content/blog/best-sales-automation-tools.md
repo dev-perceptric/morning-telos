@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with quote follow-ups, review requests and win-back emails on a weekly schedule (example data)"
     known_for: "AI sales rep for lead and quote follow-up"
     best_for_short: "Owners who don't want to build workflows"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team that handles sales automation for small businesses that don't want to build workflows. Midas, the sales rep, writes replies and follows up quotes on the days you pick. Archon connects your apps and builds automations from a plain-language request. Each message is written for one customer, and one price covers the whole workspace. It has no drag-and-drop canvas, so people who like to build by hand may prefer another tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-sales-automation-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-sales-automation-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who want follow-ups and app connections set up for them."
 
   - name: "HubSpot Sales Hub"

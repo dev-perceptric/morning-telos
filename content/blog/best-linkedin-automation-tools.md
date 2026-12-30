@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Approvals screen in Morning Telos, with a quote follow-up from Midas and posts from Leo waiting for the owner (example data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Automating posts and email follow-ups"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       [Morning Telos](https://morningtelos.com/) is a LinkedIn automation option for small businesses that want regular posts and lead follow-up without putting an account at risk. Leo, the AI social media manager, writes and schedules your LinkedIn posts. Midas, the AI sales rep, follows up with leads by email. It doesn't send connection requests or LinkedIn messages. You get a team of eight AI employees for one flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-linkedin-automation-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-linkedin-automation-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want to post regularly on LinkedIn, follow up with every lead, and stay within LinkedIn's rules."
 
   - name: "HeyReach"

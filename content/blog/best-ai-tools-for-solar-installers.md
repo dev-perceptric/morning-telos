@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, who handles email marketing in Morning Telos, with a newsletter that needs the owner's review (example data)"
     known_for: "Email follow-up from your own inbox"
     best_for_short: "Installers with long sales cycles"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for solar installers that need steady contact with homeowners through a long sale. Cyrus, the email marketing employee, writes emails to buyers who need more time and to past customers. Midas, the sales rep, follows up on open proposals. Irene, the customer support employee, answers questions about timing and permits. It charges a flat price per workspace, and it doesn't design systems or estimate production.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-solar-installers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-solar-installers)
+      - 10,000 credits: $149/month
     best_for: "Solar companies that want AI employees to keep homeowners informed from the first question to system activation."
 
   - name: "MagpieReply"
@@ -463,7 +463,7 @@ faqs:
   - q: "Can AI design a solar system without a site visit?"
     a: "AI can create a good first design from aerial images, and that's often enough for an early proposal. A person should still visit before you order equipment, because aerial photos can miss a worn roof, a full electrical panel, or a new tree. Tell the homeowner that the design may change slightly after the survey."
   - q: "What do AI tools cost for a small solar company?"
-    a: "AI tools for a small solar company range from free to several hundred dollars a month. OpenSolar is free, and Claude and HubSpot have free plans. Morning Telos and MagpieReply both start at $49 a month, and CompanyCam starts at $63 billed annually. Design software with more AI costs more, such as Arka360 from $199 a month. Many small installers do well with a free design tool plus one paid tool."
+    a: "AI tools for a small solar company range from free to several hundred dollars a month. OpenSolar is free, and Claude and HubSpot have free plans. MagpieReply starts at $49 a month, Morning Telos starts at $59, and CompanyCam starts at $63 billed annually. Design software with more AI costs more, such as Arka360 from $199 a month. Many small installers do well with a free design tool plus one paid tool."
   - q: "Can AI answer questions about solar tax credits?"
     a: "AI can answer solar tax credit questions, but only if you give it current, checked information. The federal credit for homeowners doesn't cover systems placed in service after December 31, 2025, and older web pages still say otherwise. Write one short page about federal, state, and utility offers, have it checked, and tell your AI to answer only from that. For personal tax questions, refer people to a tax professional."
   - q: "Do solar customers want to talk to AI?"

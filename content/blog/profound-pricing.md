@@ -16,13 +16,13 @@ faqs:
   - q: "How many users can you have on Profound?"
     a: "There's no limit, since seats are unlimited. That helps if marketing, PR, and product people all want to look at the same numbers. Everyone shares one pool of credits, though. An admin can set a credit limit for each person, so one person's heavy use won't use up the monthly amount."
   - q: "What can a small business use when Profound is too big?"
-    a: "Morning Telos is a good fit for most small businesses. It includes a whole AI team for one flat monthly price. Theseus, its SEO specialist, checks 15 AI questions a day on the $49 plan and plans your content around the gaps. If you only want a tracker for a short prompt list, Otterly.AI starts at $29."
+    a: "Morning Telos is a good fit for most small businesses. It includes a whole AI team for one flat monthly price. Theseus, its SEO specialist, checks 15 AI questions a day on the $59 plan and plans your content around the gaps. If you only want a tracker for a short prompt list, Otterly.AI starts at $29."
 offer:
   kicker: "Morning Telos"
   title: "AI search tracking with a published price"
   text: "See what ChatGPT and other AI tools say about your business without a sales call. Theseus checks the answers each day, tells you what's missing, and plans what to write about it."
   points:
-    - "Published price: $49 or $149 a month"
+    - "Published price: $59 a month"
     - "Daily checks across 5 AI tools"
     - "Next steps in plain language"
     - "14-day free trial, no card"
@@ -125,7 +125,7 @@ These tools all check what AI says about your business. Every tool except Profou
 | Tool | Starting price | What you can track | Best for |
 |---|---|---|---|
 | Profound | [Custom quote](https://www.tryprofound.com/pricing) | Set in your package, daily, up to 11 AI tools | Larger brands with a team |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=profound-pricing) | 15 questions a day on Starter, 40 on Pro | Small businesses that want help acting on the results |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=profound-pricing) | 15 questions a day at $59, up to 80 with more credits | Small businesses that want help acting on the results |
 | Arrowsterr | [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=profound-pricing) | 25 prompts a day on Starter, 75 on Pro | Tracking plus written articles |
 | Otterly.AI | [$29/month](https://otterly.ai/pricing) | 20 prompts a day on 3 AI tools | Basic tracking for beginners |
 | Peec AI | [$95/month](https://peec.ai/pricing) | 50 prompts a day on 3 AI tools | Marketing teams with one brand |

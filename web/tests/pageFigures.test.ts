@@ -8,7 +8,7 @@ import { askFromLink, ASK_MAX } from "../src/lib/emailLinks.ts";
 import { figureSeconds, TURN, type FigureName, type Shape } from "../src/lib/figures/figures.ts";
 import { coins, drawAny, hourglass, isDrawing, PAGE_FIGURES, scene, SCENE, SPOT_COUNT } from "../src/lib/figures/pages.ts";
 import type { AgentKey } from "../src/lib/team.ts";
-import { PLANS, TRIAL_DAYS } from "../src/lib/plans.ts";
+import { formatCredits, monthlyCredits, PLANS, TRIAL_DAYS } from "../src/lib/plans.ts";
 
 const ROOT = new URL("../../", import.meta.url);
 const read = (p: string) => readFileSync(new URL(p, ROOT), "utf8");
@@ -114,7 +114,7 @@ test("every page has the same top menu, the one the builder makes, and its links
 test("the pricing page is the one the builder makes, and the homepage gives the same prices", () => {
   const made = JSON.parse(execFileSync("python3", ["-c", "import sys, json; sys.path.insert(0, 'scripts'); import build_pricing as b; print(json.dumps(b.page()))"], { cwd: ROOT, encoding: "utf8" })) as string;
   assert.ok(read("site/pricing/index.html") === made, "run python3 scripts/build_pricing.py");
-  assert.ok(read("site/index.html").includes(`free for ${TRIAL_DAYS} days, and all you need is an email address. After that, Starter is $${PLANS.starter.price} a month and Pro is $${PLANS.pro.price} a month.`));
+  assert.ok(read("site/index.html").includes(`free for ${TRIAL_DAYS} days, and all you need is an email address. After that, it&rsquo;s $${PLANS.base.price} a month for your whole team, with ${formatCredits(monthlyCredits("base"))} credits.`));
   assert.ok(read("site/sitemap.xml").includes("https://morningtelos.com/pricing/"));
 });
 

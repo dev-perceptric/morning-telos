@@ -72,7 +72,7 @@ export function prospectTools(deps: ProspectDeps): ToolDef[] {
     if (!deps.client) return { ok: false, content: "Lead search isn't turned on yet. Tell the owner it's coming." };
     if (!(await deps.take(ws))) {
       const cap = await deps.limit(ws);
-      return { ok: false, content: cap ? `You've run all ${cap} lead searches the plan allows today. Try again tomorrow, or the owner can move to a bigger plan on the Billing page.` : "The plan has ended, so lead search is off. The owner can pick a plan on the Billing page." };
+      return { ok: false, content: cap ? `You've run all ${cap} lead searches the plan allows today. Try again tomorrow, or the owner can pick a bigger credit size on the Billing page.` : "The plan has ended, so lead search is off. The owner can pick a plan on the Billing page." };
     }
     try {
       return { ok: true, ...(await run(deps.client)) };

@@ -155,7 +155,7 @@ Morning Telos gives a small business a team of 8 AI employees. [Theseus](/ai-emp
 
 [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), coordinates the team. Tell him what you need this week, and he assigns each task to the right teammate. At sign-up, Morning Telos reads your website to learn your services, prices, and tone.
 
-It has limits. Theseus tracks 15 AI questions on Starter and 40 on Pro, so Writesonic is better for teams that need to track many more prompts. Morning Telos has no image tools like Jasper's, and it doesn't write or publish pages on your site. Starter costs $49/month and Pro costs $149/month, after a 14-day free trial with no card.
+It has limits. Theseus tracks 15 AI questions at $59 a month (up to 80 with more credits), so Writesonic is better for teams that need to track many more prompts. Morning Telos has no image tools like Jasper's, and it doesn't write or publish pages on your site. The plan is $59/month with 4,000 AI credits, after a 14-day free trial with no card.
 
 If you also need articles written, consider [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=jasper-vs-writesonic), from the team behind Morning Telos. It writes and publishes them in your brand's voice and shows what AI assistants say about you, from $29 a month.
 

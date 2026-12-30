@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Social Media page in Morning Telos, where Leo's weekly batch of posts waits for the owner (example data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Contractors without marketing staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for contractors that need social media handled without hiring someone for it. Leo, the AI social media manager, plans each week's posts from your current projects and schedules them. The same subscription includes seven more AI employees. Midas follows up on open bids, Cleo books site visits, and Alexander sends a Monday report on results. It doesn't store jobsite photos, answer the phone, or send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-contractors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-contractors)
+      - 10,000 credits: $149/month
     best_for: "Remodelers and small builders that want one AI team to handle posts, bid follow-up, and site visits."
 
   - name: "Hootsuite"

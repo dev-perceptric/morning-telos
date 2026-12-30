@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Weekly Instagram posts, planned and written"
     best_for_short: "Owners who want regular posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need regular Instagram posts without writing them. Leo, its AI social media manager, plans each week of posts, drafts the captions, schedules them, and reports which posts performed well. Other AI employees cover work such as email marketing. The flat price includes the whole team, but there are no photo or Reels editing tools.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-instagram)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-instagram)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want Instagram posts planned, written, and scheduled each week."
 
   - name: "Predis.ai"

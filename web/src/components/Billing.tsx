@@ -1,13 +1,13 @@
 "use client";
 
 // Billing, like the current app's Billing page (app/public/app.js renderBilling): the plan in force with this period's
-// AI meter, then the plans. The owner picks a plan (Stripe Checkout) or manages it (Stripe's portal); everyone else
+// AI meter, then the plan. The owner picks how many credits it comes with (Stripe Checkout) or manages it (Stripe's portal); everyone else
 // sees where things stand. Stripe sends people back to /billing.
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { track } from "@/lib/analytics";
-import { CREDIT_PACKS, creditsLine, effectivePlan, firstChargeAt, formatCredits, monthlyCredits, PACK_IDS, PAID_PLANS, PLANS, type CreditPack, type CreditsView, type PaidPlan, type PlanState } from "@/lib/plans";
+import { CREDIT_PACKS, creditsLine, effectivePlan, firstChargeAt, formatCredits, isPaidPlan, monthlyCredits, PACK_IDS, PAID_PLANS, PLANS, type CreditPack, type CreditsView, type PaidPlan, type PlanState } from "@/lib/plans";
 import { KEPT_LINE, removalLine, type Removal } from "@/lib/removal";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
@@ -15,10 +15,42 @@ import { ErrorText, Notice, PageHead, Section } from "./ui";
 
 type Usage = { plan: string; daysLeft: number; used: number; allowance: number | null; percent: number; credits?: CreditsView; hasBilling: boolean; removal?: Removal | null };
 
-const BLURB: Record<PaidPlan, string> = {
-  starter: `Your full AI assistant with ${formatCredits(monthlyCredits("starter"))} AI credits a month.`,
-  pro: `Your full AI assistant with ${formatCredits(monthlyCredits("pro"))} AI credits a month.`,
-};
+/**
+ * The one plan, with a pick of how many credits it comes with a month. Billing and the chat's limit message both show it.
+ * `current` is the size the workspace pays for now, if any.
+ */
+export function PlanPicker({ current, busy, onChoose, small = false }: { current: PaidPlan | null; busy: boolean; onChoose: (p: PaidPlan) => void; small?: boolean }) {
+  const [size, setSize] = useState<PaidPlan>(current ?? "base");
+  const p = PLANS[size];
+  return (
+    <div className="plan-pick">
+      <p className="text-[13.5px] font-semibold">Credits a month</p>
+      <div className="seg" role="radiogroup" aria-label="Credits a month">
+        {PAID_PLANS.map((id) => (
+          <button key={id} type="button" role="radio" aria-checked={size === id} disabled={busy} onClick={() => setSize(id)}>
+            {formatCredits(monthlyCredits(id))}
+          </button>
+        ))}
+      </div>
+      <p className="plan-price">
+        <b>${p.price}</b> a month
+      </p>
+      {small ? null : (
+        <p className="text-[13px] text-ink-3">
+          Every feature, for your whole team. This size comes with {p.meetingNotes} meeting notes a month, {p.leadSearches} lead searches a day and {p.aiQuestions} tracked AI search questions.
+        </p>
+      )}
+      {size === current ? (
+        <span className="btn sm static">Current plan</span>
+      ) : (
+        <button type="button" className="btn primary sm" disabled={busy} onClick={() => onChoose(size)}>
+          {busy ? "Opening..." : `${current ? "Switch to" : "Get"} ${formatCredits(monthlyCredits(size))} credits`}
+        </button>
+      )}
+      {current && size !== current ? <p className="text-[13px] text-ink-3">We charge or credit the difference right away.</p> : null}
+    </div>
+  );
+}
 
 /** The two top-up buttons. Owner only (the route checks too). Opens Stripe Checkout for a one-time payment. */
 export function BuyCredits({ sb, ws, small = false }: { sb: SupabaseClient; ws: Workspace; small?: boolean }) {
@@ -97,7 +129,7 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
       track("plan_chosen", { plan: p });
       if (out.url) return window.location.assign(out.url);
       if (out.changed) {
-        setDone(`You're on ${PLANS[p].name} now.`);
+        setDone(`You have ${PLANS[p].name} now.`);
         onChanged();
       }
     } catch (e) {
@@ -178,28 +210,14 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
           {usage.credits.canBuy ? <BuyCredits sb={sb} ws={ws} /> : <p className="text-[13px] text-ink-3">Pick a plan first. Then you can buy more credits.</p>}
         </div>
       ) : null}
-      <Section title="Plans">
+      <Section title="Your plan">
         {owner ? <FirstCharge ws={ws} /> : null}
-        <div className="plans">
-          {PAID_PLANS.map((p) => {
-            const current = plan.plan === p;
-            return (
-              <div key={p} className={`card plan${current ? " cur" : ""}`}>
-                <h3>{PLANS[p].name}</h3>
-                <span className="price">${PLANS[p].price}/month</span>
-                <p>{BLURB[p]}</p>
-                {current ? (
-                  <span className="btn sm static">Current plan</span>
-                ) : owner ? (
-                  <button type="button" className="btn primary sm" onClick={() => choose(p)} disabled={busy !== ""}>
-                    {busy === p ? "Opening..." : `Choose ${PLANS[p].name}`}
-                  </button>
-                ) : (
-                  <span className="hint-s mt-2">The workspace owner can pick a plan.</span>
-                )}
-              </div>
-            );
-          })}
+        <div className="card pad">
+          {owner ? (
+            <PlanPicker key={plan.plan} current={isPaidPlan(plan.plan) ? plan.plan : null} busy={busy !== ""} onChoose={choose} />
+          ) : (
+            <p className="text-[13.5px] text-ink-3">The workspace owner can change the plan.</p>
+          )}
         </div>
       </Section>
     </>

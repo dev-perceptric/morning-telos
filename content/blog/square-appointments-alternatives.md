@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (example data)"
     known_for: "Booking visits from email inquiries"
     best_for_short: "Owners who want inquiries turned into visits"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI booking and follow-up tool for service businesses that need email inquiries turned into appointments. Its AI employee Cleo replies with times that are free in Google Calendar or Calendly, books the visit, and sends a reminder. Midas follows up with people who asked but never booked. It doesn't take payments, so you can keep Square for checkout. The same flat monthly price covers support, social media, and SEO work.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=square-appointments-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=square-appointments-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Service businesses that want to keep their card reader and need help answering inquiries, booking visits, and following up."
 
   - name: "Acuity Scheduling"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI-planned and AI-written posts"
     best_for_short: "Owners who want posts written for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Hootsuite alternative for small businesses that need posts written as well as scheduled. Leo, the AI social media manager, plans and writes next week's posts and schedules them to eight networks. The other AI employees cover leads, support, email, and SEO. The plan costs less than one Hootsuite Standard seat. It doesn't post to Google Business Profile.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want an AI employee to plan and write their social posts each week."
 
   - name: "Buffer"

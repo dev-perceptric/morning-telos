@@ -151,11 +151,11 @@ If none of these apply, stay with Ubersuggest and spend the difference on better
 
 Many owners buy an SEO tool and then stop using it because they don't have the time. These tools only help when someone acts on the data.
 
-[Morning Telos](/) is built for that situation. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does the keyword research, tracks your rankings, and suggests a few topics each month. He also checks how AI tools answer your customers' questions, 15 of them on Starter or 40 on Pro. The rest of the team can help with email, social posts, and follow-ups.
+[Morning Telos](/) is built for that situation. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, does the keyword research, tracks your rankings, and suggests a few topics each month. He also checks how AI tools answer your customers' questions, 15 of them at $59 a month, or up to 80 with more credits. The rest of the team can help with email, social posts, and follow-ups.
 
 ![Theseus's page in Morning Telos with a December content plan to review (example data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos doesn't replace Semrush for research, because it has no backlink database, and you'd write the articles yourself. Starter is $49/month and Pro is $149/month for the whole workspace.
+Morning Telos doesn't replace Semrush for research, because it has no backlink database, and you'd write the articles yourself. The plan is $59/month with 4,000 AI credits for the whole workspace.
 
 If you need help with writing, [Arrowsterr](https://arrowsterr.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-vs-ubersuggest), from the team behind Morning Telos, costs about the same as Ubersuggest's monthly plan. For [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-vs-ubersuggest), it finds keywords your competitors rank for and covers about six articles a month, written in your voice and published to your site.
 

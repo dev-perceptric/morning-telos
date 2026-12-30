@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Founders who also run sales"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for founders who need sales follow-up, scheduling, and marketing done without hiring staff. Midas follows up every lead and quote from your own inbox, Cleo books calls, and Cyrus writes email campaigns. Alexander, the AI chief of staff, plans the week with you and answers questions with real numbers from your connected apps. You pay one flat monthly price for the team. It doesn't send cold email to bought lists.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-founders)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-founders)
+      - 10,000 credits: $149/month
     best_for: "Founders who want an AI team to follow up leads, book calls, and plan the week."
 
   - name: "Claude"

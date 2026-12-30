@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Relevance AI?"
     a: "It depends on your business. Morning Telos is better for small business owners who want 8 ready-made AI employees for leads, support, email, social posts, SEO, and app automations. Relevance AI is better for sales and marketing teams who want to build their own agents and workforces, often with someone on staff who can design and test them."
   - q: "Which is cheaper, Morning Telos or Relevance AI?"
-    a: "Relevance AI Pro has the lower starting price, at $19/month billed annually or $29/month billed monthly, but it covers 2 build users and 1 project. Team costs $234/month billed annually or $349/month billed monthly. Morning Telos costs $49/month for Starter or $149/month for Pro, billed monthly, with all 8 AI employees included."
+    a: "Relevance AI Pro has the lower starting price, at $19/month billed annually or $29/month billed monthly, but it covers 2 build users and 1 project. Team costs $234/month billed annually or $349/month billed monthly. Morning Telos costs $59/month with 4,000 AI credits, billed monthly, with all 8 AI employees included."
   - q: "Can I switch from Relevance AI to Morning Telos?"
     a: "Yes. Start the Morning Telos free trial and let it read your website. Connect the Gmail or Outlook, calendar, and CRM accounts your Relevance AI agents used, then give Midas a week of real leads. Relevance AI subscriptions run to the end of the billing cycle after you cancel, and unused Actions and Vendor Credits expire at that point."
   - q: "Does Morning Telos or Relevance AI have a free plan?"
-    a: "Neither Morning Telos nor Relevance AI has a free plan. Relevance AI retired its Free plan for new signups and existing accounts, and it offers no trial, so you pay from the start by credit card. Morning Telos has a 14-day free trial with no card, and then you choose Starter or Pro."
+    a: "Neither Morning Telos nor Relevance AI has a free plan. Relevance AI retired its Free plan for new signups and existing accounts, and it offers no trial, so you pay from the start by credit card. Morning Telos has a 14-day free trial with no card, and then it's one plan at $59 a month."
   - q: "Which is best for small businesses that need more than an agent builder?"
     a: "Morning Telos is the better choice for most small businesses that need more than an agent builder. Its AI employees handle leads, support, marketing, and scheduling, with no agents to design or test. If you run a sales team that wants custom outbound agents, along with calling and meeting agents, Relevance AI is the better fit."
 offer:
@@ -43,7 +43,7 @@ You'll also find full pricing for both tools, including how Relevance AI's Actio
 | | Morning Telos | Relevance AI |
 |---|---|---|
 | Best for | Small business owners who want AI employees ready on day one | Sales, marketing, and revenue teams that want to build custom agents |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-relevance-ai) billed monthly | [$19/month billed annually](https://relevanceai.com/pricing) or $29/month billed monthly (Pro) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-relevance-ai) billed monthly | [$19/month billed annually](https://relevanceai.com/pricing) or $29/month billed monthly (Pro) |
 | Free plan or trial | 14-day free trial, no card | No free plan or trial; the Free plan is retired |
 | How you start | Chat with 8 ready-made AI employees | Build agents with Invent from a plain-language description |
 | Jobs covered | Leads, support, email, social posts, SEO, and app automations | Prospect research, outreach, meeting booking, and deal risk |
@@ -116,13 +116,13 @@ Relevance AI features Enterprise on its main pricing page, with a Talk to sales 
 
 Relevance AI measures usage in two ways. Actions count each tool run, and extra Actions cost $80 per 1,000. Vendor Credits pay for the AI models at cost with no markup, and extra credits cost $20 per 10,000. You can use your own AI keys on any plan to skip Vendor Credits. Vendor Credits roll over while you stay subscribed. There's no free plan or trial, it takes credit cards only, and fees aren't refunded if you change your mind. For more detail, see the [Relevance AI pricing guide](/blog/relevance-ai-pricing/).
 
-Morning Telos has two plans and a free trial:
+Morning Telos has one plan and a free trial:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
 
-Morning Telos bills monthly, and every plan includes all 8 AI employees. Each plan comes with monthly AI credits for the work the team does (2,400 on Starter, 10,000 on Pro), and top-ups are optional.
+Morning Telos bills monthly, and the price includes all 8 AI employees. It comes with 4,000 AI credits a month for the work the team does, and top-ups are optional.
 
 **Who wins:** Relevance AI Pro has the lower price for a single builder. Morning Telos is easier to budget for, and you can try it before you pay.
 

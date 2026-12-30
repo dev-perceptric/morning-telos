@@ -149,7 +149,7 @@ Semrush and Moz both show you what to fix and what to write. Neither one writes 
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos has clear limits compared with these two tools. It isn't a backlink research suite, and Theseus tracks 15 AI questions on Starter or 40 on Pro. It doesn't post to Google Business Profile, and it doesn't write or publish pages on your site. Starter is $49/month and Pro is $149/month, and the 14-day free trial needs no card.
+Morning Telos has clear limits compared with these two tools. It isn't a backlink research suite, and Theseus tracks 15 AI questions at $59 a month (up to 80 with more credits). It doesn't post to Google Business Profile, and it doesn't write or publish pages on your site. The plan is $59/month with 4,000 AI credits, and the 14-day free trial needs no card.
 
 If you also want the articles written, use a separate tool. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=semrush-vs-moz), from the team behind Morning Telos, finds searches you're missing, then writes and publishes the articles in your brand's voice.
 

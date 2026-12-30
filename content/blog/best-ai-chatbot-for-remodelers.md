@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page showing a drafted client email ready for review (example data)"
     known_for: "AI follow-up on leads and proposals"
     best_for_short: "Remodelers with long sales cycles"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for remodelers that need steady follow-up over a long sales cycle, since a kitchen lead might take two months to decide. Midas, the AI sales rep, replies to the first inquiry, asks about scope and budget, and checks in again after the proposal. Irene answers client questions by email, and Cleo books consults. It works by email and doesn't include a website chat window.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-remodelers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-remodelers)
+      - 10,000 credits: $149/month
     best_for: "Remodeling companies that lose jobs in the weeks between the first email and the signed contract."
 
   - name: "MagpieReply"

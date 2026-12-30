@@ -153,7 +153,7 @@ The list of jobs is useful, and the grades include sources. But Marblism wrote i
 
 ![A lead's history in Morning Telos, from first message to quote (example data)](/img/blog/shots/morning-telos-contacts.webp)
 
-It starts at $49/month with AI credits included, and you can try it for 14 days without a card, which neither of the other two offers. It doesn't answer phones, build websites, or make contracts, so a business that needs those should look at Marblism first.
+It starts at $59/month with AI credits included, and you can try it for 14 days without a card, which neither of the other two offers. It doesn't answer phones, build websites, or make contracts, so a business that needs those should look at Marblism first.
 
 ## Should You Choose Sintra AI or Marblism?
 

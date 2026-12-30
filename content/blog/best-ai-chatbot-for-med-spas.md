@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's social media page in Morning Telos with a weekly batch of posts to review (example data)"
     known_for: "AI employees for marketing and general questions"
     best_for_short: "Social posts and local search"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI employee platform for med spas that need help with marketing and general client questions. Leo plans posts around your treatments and events. Theseus finds the questions people nearby search for before they book a treatment such as filler. Irene drafts replies to general questions, like hours or gift cards. You assign work to each one in a chat. Keep client details and treatment questions in your med spa software.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-med-spas)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-med-spas)
+      - 10,000 credits: $149/month
     best_for: "Med spas that want regular social posts and local search visibility without hiring a marketing person."
 
   - name: "RiseLocale"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI lead replies and quote follow-up"
     best_for_short: "Electricians short on office time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for electricians that need leads answered and quotes followed up without hiring a coordinator. Midas, the sales rep, replies to panel upgrade and EV charger leads and follows up open quotes. Cleo, the scheduling assistant, books the site visits. Other AI employees cover social posts, SEO, and email. It isn't a field service app, so it works alongside your job software. The price is one flat monthly fee.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-electricians)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-electricians)
+      - 10,000 credits: $149/month
     best_for: "Electrical contractors who want an AI team to answer leads and follow up quotes."
 
   - name: "Jobber"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI-written posts from your job notes"
     best_for_short: "Electricians with no time to post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a social media tool for electrical contractors that need regular posts without hiring a marketer. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, turns jobs such as panel upgrades and EV charger installs into a week of posts. He schedules them to Facebook, Instagram, LinkedIn, and other networks. The same team builds [automations](/ai-employees/ai-automation-builder/) that connect your apps. It doesn't post to Google Business Profile, so you'd need to add those posts separately.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-electricians)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-electricians)
+      - 10,000 credits: $149/month
     best_for: "Electrical contractors who want an AI employee to turn real jobs into weekly posts."
 
   - name: "Buffer"

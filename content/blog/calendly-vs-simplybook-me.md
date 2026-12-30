@@ -138,7 +138,7 @@ Some clients email to ask for a time instead of using a booking page. Someone ha
 
 ![Morning Telos Meetings page with booking links and upcoming visits (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
-Morning Telos has some limits. Cleo doesn't connect to SimplyBook.me's calendar directly, so you'd need to sync that tool with Google Calendar. Morning Telos also doesn't take payments, answer calls, or give you a booking website. Plans begin at $49/month, and the first 14 days are free.
+Morning Telos has some limits. Cleo doesn't connect to SimplyBook.me's calendar directly, so you'd need to sync that tool with Google Calendar. Morning Telos also doesn't take payments, answer calls, or give you a booking website. The plan is $59/month, and the first 14 days are free.
 
 ## Should You Choose Calendly or SimplyBook.me?
 

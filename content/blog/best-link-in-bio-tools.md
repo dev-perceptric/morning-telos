@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with a week of posts waiting for the owner's review (example data)"
     known_for: "Posts that send people to your bio link"
     best_for_short: "Businesses whose link gets few visits"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need more visitors on their link in bio page. It doesn't host the page itself, so you pair it with one of the tools below. Its AI employees write the social posts that direct people to your link, then draft follow-ups to the leads that come in. It fits best when your page is already set up but few people visit it.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-link-in-bio-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-link-in-bio-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that already have a link in bio page and need regular posts that send people to it."
 
   - name: "Linktree"

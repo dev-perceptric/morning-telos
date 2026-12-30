@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus in Morning Telos showing planned topics, AI mentions, and site visits for the week (example data)"
     known_for: "Local topic plans and social posts"
     best_for_short: "Independent clinics without a marketing person"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an SEO and office assistant for independent vet clinics that need help planning content and answering routine email. Theseus plans topics for each season, Leo drafts a week of social posts, and Irene prepares replies to everyday questions about hours, prices, or new-client forms. A person at the clinic reads each draft before it's sent, and medical questions stay with your team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-veterinarians)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-veterinarians)
+      - 10,000 credits: $149/month
     best_for: "Independent clinics that want help with search topics, social posts, and routine email in one place."
 
   - name: "BrightLocal"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up from Midas waiting for the owner's OK (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners who also do the selling"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI sales assistant and business team for small companies that need leads answered and quotes followed up. Midas drafts the reply to a new lead and the follow-up on an open quote, and Cleo books the call on your calendar. Six more AI employees cover other work at the same price. It suits owners who handle sales alongside the rest of the business.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sales-assistant)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sales-assistant)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who do their own selling and want replies, bookings, and follow-ups drafted for them."
 
   - name: "HubSpot Breeze"
@@ -524,7 +524,7 @@ You can also combine two tools. For example, a free notetaker plus an assistant 
 1. **Review last week's sales.** Write down five moments when a sale slowed down. If four of them were late replies, prioritize an assistant that drafts messages.
 2. **Check where it works.** An assistant built into a CRM only helps if you use that CRM. If you work mainly in Gmail or Outlook, choose one that works from your inbox.
 3. **Check who sends the message.** Many owners prefer to review drafts at first, because one wrong price can cost a customer. Find out whether the tool holds messages by default, or whether you have to turn that on.
-4. **Calculate the price for your actual team.** Seats, credits, and call minutes add up in different ways. Clarify charges for credits and includes unlimited users, Fyxer AI charges per person, and Morning Telos has one price for the whole workspace with 2,400 AI credits a month on Starter.
+4. **Calculate the price for your actual team.** Seats, credits, and call minutes add up in different ways. Clarify charges for credits and includes unlimited users, Fyxer AI charges per person, and Morning Telos has one price for the whole workspace with 4,000 AI credits a month.
 5. **Try one tool for two weeks.** That's long enough to see a quote go from sent to answered, so you can judge the results.
 
 If you also need a tool to store every contact, see our guide to the [best CRM for small business](/blog/best-crm-for-small-business/).

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI-planned and AI-written posts"
     best_for_short: "Landscapers with no time to post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for landscaping companies that need regular social posts but don't have time to create them. Leo, the social media manager, plans the month around your season, writes each post, and schedules it. Midas, the sales rep, follows up on the leads those posts bring in. It has a flat monthly price per workspace, and it doesn't post to Google Business Profile.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-landscapers)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-landscapers)
+      - 10,000 credits: $149/month
     best_for: "Landscapers who want project photos and seasonal tips turned into planned posts."
 
   - name: "Buffer"

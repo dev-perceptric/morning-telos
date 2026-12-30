@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up for an AC install waiting for the owner's OK (example data)"
     known_for: "AI team that follows up on quotes"
     best_for_short: "Following up on quotes and new leads"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for home service companies that need help with quotes, inquiries, and customer emails. Midas, the AI sales rep, writes follow-ups for open quotes, such as a $4,800 install. Cleo books estimate visits on your calendar, and Cyrus drafts seasonal tune-up emails. The price is flat, whatever the size of your crew. Morning Telos has no dispatch board and doesn't take payments, so shops with trucks on the road would use it alongside a job app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=housecall-pro-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=housecall-pro-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners whose jobs run well but who fall behind on quotes, inquiries, and customer emails."
 
   - name: "Jobber"

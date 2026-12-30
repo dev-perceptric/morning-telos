@@ -141,7 +141,7 @@ Morning Telos can help with that work. It's a team of 8 AI employees who work in
 
 ![Leo the AI social media manager in Morning Telos (example data)](/img/blog/shots/morning-telos-agent-social.webp)
 
-It doesn't replace either app in this guide. Morning Telos has no chair calendar or checkout, and it doesn't text or answer the phone. Plans start at $49/month after the trial, so it makes the most sense once admin work takes up your evenings.
+It doesn't replace either app in this guide. Morning Telos has no chair calendar or checkout, and it doesn't text or answer the phone. The plan is $59/month after the trial, so it makes the most sense once admin work takes up your evenings.
 
 ## Vagaro or Fresha: Which Should You Pick?
 

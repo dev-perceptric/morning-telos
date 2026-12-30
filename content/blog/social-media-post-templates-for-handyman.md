@@ -294,7 +294,7 @@ faqs:
   - q: "How can one person keep up with posting?"
     a: "Take two photos on every job, before and after, and save them in one album. Once a month, spend half an hour writing eight posts from it, which gives you two a week. A scheduling tool or an AI employee can publish them while you're working."
   - q: "Can AI write my handyman posts?"
-    a: "Yes. Leo, from Morning Telos, plans your week and writes posts from the photos and notes you give him. He uses your edits to match your tone in the next batch. Starter costs $49 a month after a 14-day free trial."
+    a: "Yes. Leo, from Morning Telos, plans your week and writes posts from the photos and notes you give him. He uses your edits to match your tone in the next batch. The plan is $59 a month after a 14-day free trial."
 ---
 > **Short answer:** The best social media posts for a handyman show one small job and make it easy to ask for the next. For example: "This bedroom door hadn't closed properly since they moved in. It needed one long screw and a few minutes with a plane. Got one like it? Send me a photo."
 

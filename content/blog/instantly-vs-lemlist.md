@@ -149,7 +149,7 @@ Morning Telos gives a small business a team of 8 AI employees. [Midas](/ai-emplo
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos is not a cold email tool. It has no lead database and no inbox warmup, and it sends from your own inbox a few at a time. It doesn't make calls or send texts either. Starter costs $49/month and Pro costs $149/month, after a 14-day free trial with no card.
+Morning Telos is not a cold email tool. It has no lead database and no inbox warmup, and it sends from your own inbox a few at a time. It doesn't make calls or send texts either. The plan is $59/month with 4,000 AI credits, after a 14-day free trial with no card.
 
 If your outreach brings in phone calls, set up a clear greeting for the hours you're closed. These [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help.
 

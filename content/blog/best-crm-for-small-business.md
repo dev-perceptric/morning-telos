@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with AI employees for marketing, sales, and scheduling (example data)"
     known_for: "AI follow-up on leads and quotes"
     best_for_short: "Owners without a sales team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small business owners who need leads answered and quotes followed up without a sales team. Midas, the sales rep, tracks leads, replies to new ones, and follows up on quotes. Irene drafts replies to customers, and other employees handle the calendar and email. The AI learns your writing style from your edits. One price covers the whole workspace, so adding a coworker doesn't change the bill.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-small-business) for the workspace, with 2,400 AI credits a month
-      - Pro: $149/month for the workspace, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-small-business) for the workspace, with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Businesses where the owner handles sales, support, and scheduling and needs help with all three."
 
   - name: "HubSpot"
@@ -426,7 +426,7 @@ This list shows the monthly cost for five people on the lowest paid plan with ye
 
 - **Freshsales Growth:** $45 a month
 - **Bitrix24 Basic:** $49 a month, flat for up to five people
-- **Morning Telos Starter:** $49 a month, flat for the workspace and billed monthly
+- **Morning Telos:** $59 a month, flat for the workspace and billed monthly
 - **monday CRM Basic:** $60 a month
 - **EngageBay Basic:** $63.70 a month
 - **Nutshell Foundation:** $65 a month

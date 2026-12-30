@@ -113,7 +113,7 @@ You can also keep Lindy for your inbox and use another tool for marketing. [Clar
 
 Lindy is a strong inbox and meeting assistant. Some owners look for an alternative because they want help with more types of work, or a price that doesn't rise with each new user. Others want a tool that does one job for less. These are the options to compare:
 
-1. **[Morning Telos](/)**: A team of 8 AI employees for small businesses that covers leads, support, email campaigns, social posts, SEO, and app automations. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and assigns each job to the right AI employee. It costs $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card. It has no phone answering or texting.
+1. **[Morning Telos](/)**: A team of 8 AI employees for small businesses that covers leads, support, email campaigns, social posts, SEO, and app automations. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), plans the week with you and assigns each job to the right AI employee. It costs $59/month with 4,000 AI credits, after a 14-day free trial with no card. It has no phone answering or texting.
 2. **[Fyxer AI](https://www.fyxer.com/)**: An assistant for client-facing teams that sorts email, drafts replies in your tone, and takes meeting notes, with a free plan to start.
 3. **[Motion](https://www.usemotion.com/)**: A work app that uses AI to plan your tasks and projects on your calendar and reschedule them when things change.
 4. **[Marblism](https://www.marblism.com/)**: Seven AI workers in one plan, including an AI receptionist that answers your phone and books jobs.

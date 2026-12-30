@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page, with the AI employees who write emails, answer leads and plan posts (example data)"
     known_for: "Emails written in your voice"
     best_for_short: "Owners short on marketing time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that want their email marketing written for them. Cyrus plans, writes, and sends your campaigns, and Irene drafts replies to the customers who respond. The same flat price also covers scheduling and social posts. It suits owners who don't have time for marketing, but it isn't the cheapest way to email a very large list.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=moosend-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=moosend-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses where the owner's time costs more than the email software does."
 
   - name: "Constant Contact"
@@ -468,7 +468,7 @@ Email tools with similar prices at 500 contacts can differ widely at 5,000. Thes
 
 The gap between the lowest and highest price is $21 a month. That's less than the value of an hour for most business owners, so a tool that costs slightly more but saves you an hour each month can still be the better deal.
 
-Two tools use different pricing. Claritia's Growth plan is $49 and covers 10,000 emails, which means two sends a month to 5,000 people. Morning Telos is also $49. It sends in small batches from your own inbox, so it works best for lists of a few hundred to a couple of thousand people who know you.
+Two tools use different pricing. Claritia's Growth plan is $49 and covers 10,000 emails, which means two sends a month to 5,000 people. Morning Telos is $59. It sends in small batches from your own inbox, so it works best for lists of a few hundred to a couple of thousand people who know you.
 
 ## Pay-As-You-Go Options for Occasional Senders
 

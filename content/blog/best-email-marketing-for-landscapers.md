@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "Emails written in your voice"
     best_for_short: "Seasonal and renewal emails"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and sales team for landscaping companies that need seasonal emails and estimate follow-up done for them. Cyrus writes your spring sign-up, renewal, and win-back emails and sends them from your own Gmail or Outlook. Midas follows up on every open design or planting estimate. It learns your services and service area from your website. Emails go out in small batches, so it's best for lists of past clients, and it doesn't send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-landscapers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-landscapers)
+      - 10,000 credits: $149/month
     best_for: "Landscaping companies that want seasonal emails and estimate follow-ups written for them."
 
   - name: "Mailchimp"

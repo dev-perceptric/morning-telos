@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the Morning Telos email marketer, with a newsletter waiting for review (example data)"
     known_for: "Follow-up on customer email and wholesale leads"
     best_for_short: "Shop owners who work alone"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a CRM alternative for Shopify owners that need customer follow-up done for them. [Irene](/ai-employees/ai-customer-support/), its AI customer support employee, drafts answers to customer email. [Cyrus](/ai-employees/ai-email-marketing/) writes win-back campaigns, and [Midas](/ai-employees/ai-sales-rep/) replies to wholesale inquiries. Each buyer inquiry gets a next step and a date. Archon can also build an automation that starts from a store event, such as a large order. It doesn't copy your full Shopify order history.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-shopify), monthly AI credits included
-      - Pro: $149/month, with a bigger set of AI credits
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-shopify), monthly AI credits included
+      - 10,000 credits: $149/month
     best_for: "Owner-run shops where one person handles customer emails, wholesale leads, and shipping."
 
   - name: "Klaviyo"

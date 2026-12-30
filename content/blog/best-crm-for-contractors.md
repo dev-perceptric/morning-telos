@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page showing a quote follow-up ready to send (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Contractors without an office manager"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a CRM alternative for contractors that need leads answered and bids followed up. [Midas](/ai-employees/ai-sales-rep/), its AI sales rep, replies to project inquiries, follows up on each bid, and can keep HubSpot or Pipedrive up to date. [Cleo](/ai-employees/ai-scheduling-assistant/) books site walks, and [Alexander](/ai-employees/ai-chief-of-staff/) lists what needs your attention. You pay one flat monthly price for the workspace. It doesn't include takeoffs, change orders, or job costing.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-contractors), one price for the workspace
-      - Pro: $149/month, with a bigger monthly pool of AI credits
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-contractors), one price for the workspace
+      - 10,000 credits: $149/month
     best_for: "General and specialty contractors who win work by email and need help with replies and bid follow-ups."
 
   - name: "Buildertrend"
@@ -442,7 +442,7 @@ faqs:
   - q: "What's the difference between a contractor CRM and construction management software?"
     a: "A contractor CRM manages people and sales: who asked, what you bid, and when to call. Construction management software manages the build: schedules, budgets, change orders, and crews. Several tools here do some of both. If you already like your project software, you can add a CRM for the sales side and keep the rest as it is."
   - q: "How much should a small contractor spend on a CRM?"
-    a: "Many small contractors spend between $50 and $200 a month on a CRM. Contractor Foreman starts at $49 billed annually, Morning Telos at $49, and JobTread at $159 for the first user billed annually. Before you pay more, estimate what one extra signed job is worth to you and whether the tool is likely to bring it in."
+    a: "Many small contractors spend between $50 and $200 a month on a CRM. Contractor Foreman starts at $49 billed annually, Morning Telos at $59, and JobTread at $159 for the first user billed annually. Before you pay more, estimate what one extra signed job is worth to you and whether the tool is likely to bring it in."
   - q: "Can I track subcontractors and vendors in a CRM?"
     a: "Yes, you can in most of them. You can add subs and suppliers as contacts with notes about their trade, insurance dates, and pricing. JobTread, Contractor Foreman, and Buildertrend go further, with bid requests or portals for outside partners. In a general CRM, start by adding a custom field for each insurance expiry date."
   - q: "Which CRM should contractors pick in 2027?"

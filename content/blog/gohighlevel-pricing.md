@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for GoHighLevel?"
     a: "Pick the smallest plan that covers your sub-accounts, and buy a Workflow Pro tier when premium actions pass about 1,000 a month. Agencies on Unlimited or Founder can rebill usage to clients. If you need a break, the $27/month Pause Plan keeps your data so you don't have to cancel."
   - q: "What is a good option for small businesses that need more than a CRM?"
-    a: "Morning Telos is a good option for small businesses that want the work done as well as tracked. Its AI employees handle lead replies, quote follow-ups, email campaigns, and social posts. Starter is $49/month after a 14-day free trial. If your main need is texting leads and collecting reviews, consider Podium."
+    a: "Morning Telos is a good option for small businesses that want the work done as well as tracked. Its AI employees handle lead replies, quote follow-ups, email campaigns, and social posts. The plan is $59/month after a 14-day free trial. If your main need is texting leads and collecting reviews, consider Podium."
 offer:
   kicker: "Morning Telos"
   title: "AI employees for lead follow-up at one monthly price"
@@ -25,7 +25,7 @@ offer:
     - "Midas follows up on every lead and quote"
     - "Alexander answers questions with real numbers"
     - "One price for the whole team"
-    - "Plans from $49/month"
+    - "From $59/month"
   cta: "Start your free trial"
 ---
 > **Short answer:** GoHighLevel starts at [$97/month](https://www.gohighlevel.com/pricing) for Starter, billed monthly. A single business or an agency with up to 3 clients usually fits Starter, while agencies with more clients move to Unlimited at $297/month. Your real bill adds usage on top, such as phone numbers, texts, email, and AI.
@@ -197,7 +197,7 @@ GoHighLevel charges per agency account and adds usage on top. Other tools charge
 | Tool | Starting price | Free plan or trial | How it charges |
 |---|---|---|---|
 | GoHighLevel | $97/month billed monthly | 14-day free trial | Per agency account, plus wallet usage |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Flat monthly price, billed monthly |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup) with 4,000 AI credits | 14-day free trial, no card | Flat monthly price, billed monthly |
 | Keap | [$299/month billed monthly](https://keap.com/pricing) | Free trial, no card | By users and contacts (2 users, 1,500 contacts to start) |
 | HubSpot | Free; Starter lists at [$20/month per seat](https://www.hubspot.com/pricing/crm) | Free tools for up to 2 users | Per seat |
 | ActiveCampaign | [$15/month billed yearly](https://www.activecampaign.com/pricing) | 14-day free trial, no card | By contacts (1,000 to start) |
@@ -207,7 +207,7 @@ GoHighLevel charges per agency account and adds usage on top. Other tools charge
 How the options compare:
 
 - **For agencies,** GoHighLevel is hard to match. Unlimited users and contacts, plus rebilling, keep costs low per client.
-- **For a single business that wants the work done,** Morning Telos Starter costs about half of GoHighLevel Starter. Its AI employees answer leads, follow up on quotes, write emails, and plan posts. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with real numbers from your connected apps. It doesn't text or take calls, so it can't replace missed call text-back.
+- **For a single business that wants the work done,** Morning Telos costs $59 a month, against $97 for GoHighLevel Starter. Its AI employees answer leads, follow up on quotes, write emails, and plan posts. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with real numbers from your connected apps. It doesn't text or take calls, so it can't replace missed call text-back.
 - **For email marketing alone,** ActiveCampaign starts lower, with prices that rise with your contact list.
 - **For texting and reviews from a local storefront,** Podium is a focused option at a higher starting price.
 - **For listings and reviews at a similar starting price,** Thryv Starter is $99/month. Ask sales whether booking and invoicing cost extra. The [Thryv pricing guide](/blog/thryv-pricing/) has a full list of questions.
@@ -224,4 +224,4 @@ GoHighLevel costs $97/month for Starter, $297/month for Unlimited, and $497/mont
 
 Phone numbers, texts, calls, email, AI, and premium actions all draw from your wallet, so your total depends on your usage. Fill in the worksheet, then check your wallet history after the first month.
 
-If you'd rather pay one flat monthly price, consider Morning Telos. Its AI employees reply to leads, follow up on quotes, write email campaigns, and plan social posts. Starter is $49/month after a 14-day free trial.
+If you'd rather pay one flat monthly price, consider Morning Telos. Its AI employees reply to leads, follow up on quotes, write email campaigns, and plan social posts. The plan is $59/month after a 14-day free trial.

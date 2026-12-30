@@ -15,7 +15,7 @@ entries:
     shot_alt: "A weekly report in Morning Telos, written by Alexander with reasons the numbers moved (example data)"
     known_for: "AI employees that work from your docs"
     best_for_short: "Turning notes into finished work"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need their Notion docs used in daily work. Its AI employees read your docs and act on them. Irene, the customer support employee, answers customers from the policies you've written, and Alexander, the chief of staff, plans your week. You see a preview of each new Notion page. It charges one flat monthly price and isn't a note-taking app itself.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-notion)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-notion)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that document their processes in Notion and want an AI team to act on them."
 
   - name: "Notion AI"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a weekly plan and Irene's Google review requests (example data)"
     known_for: "Irene, an AI support employee"
     best_for_short: "Owners who can't monitor live chat"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a live chat alternative for small businesses that don't have anyone to monitor a chat window. Its AI employees handle customer email instead. Irene drafts replies from your policies, Cleo arranges meeting times, and Alexander sends a short briefing each morning. It doesn't include live chat, phone calls, or text messages. The price is a flat monthly rate for the workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-live-chat-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-live-chat-software)
+      - 10,000 credits: $149/month
     best_for: "Busy owners who can't answer chats in real time and handle most customers by email."
 
   - name: "Text by LiveChat"

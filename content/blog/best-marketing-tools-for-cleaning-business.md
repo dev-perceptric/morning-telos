@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Cleaners short on time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for cleaning businesses that need regular marketing without hiring a marketer. Leo plans and schedules social posts, including before-and-after photos. Cyrus writes rebooking emails to past clients, and Midas follows up on every quote. They learn your services and service area from your website. It doesn't answer calls, send texts, or post to Google Business Profile.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-cleaning-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-cleaning-business)
+      - 10,000 credits: $149/month
     best_for: "Cleaning businesses that want social posts, past-client emails, and quote follow-ups done for them."
 
   - name: "Canva"
@@ -445,7 +445,7 @@ faqs:
   - q: "How do cleaning businesses get more clients?"
     a: "Cleaning businesses get more clients through a complete Google Business Profile, regular new reviews, and referrals from happy clients. Email past and one-time clients a few times a year, and post before-and-after photos each week. For office work, build a short list of local offices and property managers, then follow up on every walk-through and bid."
   - q: "How much do marketing tools for a cleaning business cost?"
-    a: "Marketing tools for a cleaning business can cost nothing or several hundred dollars a month. Google Business Profile is free, and Buffer starts at $5/month per channel billed yearly. Mailchimp starts from $13/month and Jobber at $29/month billed annually. Review tools cost more, with NiceJob at $95/month and Podium at $399/month. Local Services Ads charge per lead. Morning Telos starts at $49/month for an AI team that does several jobs."
+    a: "Marketing tools for a cleaning business can cost nothing or several hundred dollars a month. Google Business Profile is free, and Buffer starts at $5/month per channel billed yearly. Mailchimp starts from $13/month and Jobber at $29/month billed annually. Review tools cost more, with NiceJob at $95/month and Podium at $399/month. Local Services Ads charge per lead. Morning Telos starts at $59/month for an AI team that does several jobs."
   - q: "What features should cleaning business marketing tools include?"
     a: "Look for review requests after each clean, emails to past clients, social post scheduling, and a connection to your booking process. Check the yearly cost, including slow months. If you don't have time to write, choose a tool that does it for you. In Morning Telos, Leo plans posts and Cyrus writes rebooking emails."
   - q: "Which tool is best for cleaning businesses that need more than a scheduler?"

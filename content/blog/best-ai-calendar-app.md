@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a week view of briefings, follow-ups, and reports (example data)"
     known_for: "AI employees that work with your calendar"
     best_for_short: "Owners who want help with bookings and tasks"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI calendar assistant for small businesses that need help with client bookings and the work around them. It works with Google Calendar, so you keep the calendar you have. Cleo books client visits into your open hours, Alexander sends a morning briefing, and other AI employees handle tasks such as emails and follow-ups. It doesn't arrange your personal to-dos into time blocks.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-calendar-app)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-calendar-app)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who want help booking clients and completing the tasks on their calendar."
 
   - name: "Motion"

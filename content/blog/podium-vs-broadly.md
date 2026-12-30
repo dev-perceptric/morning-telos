@@ -139,7 +139,7 @@ Podium and Broadly help you win the visit, but the estimate still needs follow-u
 
 [Midas, the AI sales rep](/ai-employees/ai-sales-rep/) at Morning Telos, handles that follow-up. He writes to each open quote from your own email address, answers simple questions from the prices you gave him, and asks you when he isn't sure. Irene can email a review request once the job is done.
 
-Midas doesn't replace a phone receptionist, and Morning Telos doesn't send texts. Many shops will need one tool for calls and another for quotes. Starter is $49/month, so it adds a small amount to either bill. If you'd rather write your own follow-ups, use these [quote follow-up templates](/blog/quote-follow-up-templates/).
+Midas doesn't replace a phone receptionist, and Morning Telos doesn't send texts. Many shops will need one tool for calls and another for quotes. The plan is $59/month, so it adds a small amount to either bill. If you'd rather write your own follow-ups, use these [quote follow-up templates](/blog/quote-follow-up-templates/).
 
 ## Which Should You Choose?
 

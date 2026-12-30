@@ -145,7 +145,7 @@ Content tools can help you write a reply to a lead, but only after you notice th
 
 Morning Telos covers that part of the work. Its 8 AI employees connect to your email, calendar, and CRM. Midas drafts a reply to the new lead, Cleo offers times, and Irene handles support questions. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), monitors all of it and sends you a short morning briefing. Social posts and newsletters are covered as well.
 
-Plans are [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sintra-ai-vs-genspark) for Starter and $149/month for Pro, with monthly AI credits included and everyone in your business on one bill. Morning Telos doesn't make videos, slide decks, or websites, so keep Sintra or Genspark on your list if you need those.
+Plans are [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sintra-ai-vs-genspark) with 4,000 AI credits, with monthly AI credits included and everyone in your business on one bill. Morning Telos doesn't make videos, slide decks, or websites, so keep Sintra or Genspark on your list if you need those.
 
 ## Which Should You Choose?
 

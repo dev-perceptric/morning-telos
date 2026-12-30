@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's Facebook and Instagram posts ready for review (Example data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Owners who want posts written for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need regular Facebook posts but don't have a marketer. Its AI employee Leo plans each week of posts, writes them, schedules them, and reports on the results. Other AI employees cover customer support and email marketing. One flat price covers the full team, but it doesn't include a standalone video editor.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-facebook)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-facebook)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want Facebook posts planned, written, and scheduled every week."
 
   - name: "Meta Business Suite"

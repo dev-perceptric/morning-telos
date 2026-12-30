@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a drafted follow-up from Midas waiting for the owner's OK (example data)"
     known_for: "Following up on form responses"
     best_for_short: "Owners who need help with replies"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need help with the inquiries their forms bring in. It doesn't build the form itself, so you pair it with a form tool. When a new inquiry arrives, Midas, the AI sales rep, drafts a reply. Cleo, who handles scheduling, suggests a time, and Archon adds the lead to your CRM. All eight AI employees are included in one flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-form-builder)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-form-builder)
+      - 10,000 credits: $149/month
     best_for: "Businesses that already have a form and need help answering the inquiries it brings in."
 
   - name: "Claritia"

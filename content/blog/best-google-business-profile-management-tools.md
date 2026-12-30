@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with weekly jobs for each AI teammate (example data)"
     known_for: "AI-written posts and review replies"
     best_for_short: "Help with writing content"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a content tool for small businesses that need help writing for their Google Business Profile. [Leo](/ai-employees/ai-social-media-manager/), its AI social media manager, drafts a weekly Google post. [Irene](/ai-employees/ai-customer-support/) drafts review replies and requests for new reviews, and [Theseus](/ai-employees/ai-seo-specialist/) suggests topics people search for. It doesn't connect directly to Google, so you paste posts and replies in yourself, which takes a minute. It also doesn't send alerts when your listing changes.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-google-business-profile-management-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-google-business-profile-management-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners whose profile is out of date because they don't have time to write new posts."
 
   - name: "Google Business Profile"

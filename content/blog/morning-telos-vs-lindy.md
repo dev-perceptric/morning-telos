@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Lindy?"
     a: "It depends on the work you need done. Morning Telos suits owners who want 8 ready-made AI employees for leads, support, email campaigns, social posts, SEO, and app automations. Lindy suits people who spend most of their day in email and meetings and want one assistant that also makes phone calls."
   - q: "Which is cheaper, Morning Telos or Lindy?"
-    a: "Morning Telos and Lindy have similar starting prices for one person. Morning Telos Starter is $49/month for the whole workspace, and Lindy Team is $49.99/month per active user with 5,000 credits. The difference grows with your team size, because Lindy bills every active user and Morning Telos charges one flat monthly price."
+    a: "Morning Telos and Lindy have similar starting prices for one person. Morning Telos is $59/month for the whole workspace, and Lindy Team is $49.99/month per active user with 5,000 credits. The difference grows with your team size, because Lindy bills every active user and Morning Telos charges one flat monthly price."
   - q: "Can I switch from Lindy to Morning Telos?"
     a: "Yes, you can switch from Lindy to Morning Telos. Start the Morning Telos free trial, let it read your website, then connect the same Gmail or Outlook, calendar, and CRM you use with Lindy. Run both for a week on real leads. When you're satisfied with the drafts, cancel Lindy in Settings, Billing. Your Lindy plan stays active until the end of the paid period."
   - q: "Does Morning Telos or Lindy have a free plan?"
-    a: "Lindy has a Free plan with $50 in credits that last 7 days, and you don't need a card to start. Morning Telos has a 14-day free trial with no card, then you choose Starter or Pro. Neither one stays free permanently, so plan to pay once the trial ends or the credits run out."
+    a: "Lindy has a Free plan with $50 in credits that last 7 days, and you don't need a card to start. Morning Telos has a 14-day free trial with no card, then it's one plan at $59 a month. Neither one stays free permanently, so plan to pay once the trial ends or the credits run out."
   - q: "Which is best for small businesses that need more than an inbox assistant?"
     a: "Morning Telos is the better choice for most small businesses that need more than an inbox assistant. Its AI team works across sales, support, email, social posts, SEO, and app automations. If you mainly want meeting notes and an AI phone line, Lindy is the better fit."
 offer:
@@ -43,7 +43,7 @@ The final section summarizes which type of business each tool suits.
 | | Morning Telos | Lindy |
 |---|---|---|
 | Best for | Small businesses that want a full AI team for leads, support, email, and social posts | Busy people and agencies who work mainly in email, meetings, and Slack |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-lindy) for the workspace | [$49.99/month per active user](https://www.lindy.ai/pricing) with 5,000 credits |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-lindy) for the workspace | [$49.99/month per active user](https://www.lindy.ai/pricing) with 5,000 credits |
 | Free plan or trial | 14-day free trial, no card | Free plan with $50 in credits that last 7 days, no card |
 | Ready-made roles | 8 AI employees, from sales rep to automation builder | One assistant you teach with routines and skills |
 | Meetings and calls | Books meetings and sends invites; no phone or texting | Joins calls, takes notes, and has its own phone number |
@@ -121,10 +121,10 @@ Lindy bills every active user, including people who @mention Lindy in Slack. Top
 Morning Telos's plans:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
 
-Morning Telos bills monthly and charges for the workspace, so adding a business partner doesn't add a seat. A three-person team on Lindy pays the Team price three times each month, which is close to the price of Morning Telos Pro.
+Morning Telos bills monthly and charges for the workspace, so adding a business partner doesn't add a seat. A three-person team on Lindy pays the Team price three times each month, which is close to the price of Morning Telos with 10,000 credits.
 
 **Who wins:** For one person, the prices are about equal. For a team, Morning Telos's flat price is easier to budget.
 

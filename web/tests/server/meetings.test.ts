@@ -23,7 +23,7 @@ const NOT_READY = 503;
 const NOT_FOUND = 404;
 const FORBIDDEN = 403;
 const TOKENS = 100;
-const STARTER_CAP = 30;
+const BASE_CAP = 50;
 const HOURS_AGO = 2;
 const MS_PER_HOUR = 3_600_000;
 
@@ -75,7 +75,7 @@ beforeEach(() => {
   claudeAsks = [];
   counted = [];
   db = fakeDb({ meeting_checks: ["workspace_id", "source", "external_id"] }, { autoId: ["approvals", "activity", "ai_usage"] });
-  db.tables.workspaces = [{ id: WS, name: "Ana's Bakery", website: "https://www.bakery.com", plan: "starter", status: "active", trial_ends_at: null }];
+  db.tables.workspaces = [{ id: WS, name: "Ana's Bakery", website: "https://www.bakery.com", plan: "base", status: "active", trial_ends_at: null }];
   db.tables.workspace_members = [{ workspace_id: WS, user_id: "editor1", email: "ana@bakery.com", role: "editor" }];
   db.tables.app_connections = [
     { id: "c1", workspace_id: WS, toolkit: "gmail", composio_account: "ca_g", status: "active", created_at: "2026-12-01T00:00:00Z" },
@@ -118,7 +118,7 @@ test("upload: an editor's transcript becomes notes on the Meetings page, linked 
   assert.deepEqual(db.tables.activity.map((a) => a.agent), ["chief", "chief"]);
   assert.equal(db.tables.ai_usage.length, 1);
   assert.equal(counted.length, 1);
-  assert.equal(counted[0].p_max, STARTER_CAP);
+  assert.equal(counted[0].p_max, BASE_CAP);
   assert.ok(claudeAsks[0].user.includes("Ana: I'll send it Friday."));
 });
 

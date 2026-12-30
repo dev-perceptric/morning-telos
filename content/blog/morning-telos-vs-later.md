@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Later?"
     a: "Morning Telos is better if you have photos but no time to write captions, and Later is better if you want to plan how your Instagram grid looks. In Later, you arrange photos and preview the feed before anything goes live. In Morning Telos, Leo writes the posts and plans the days, and his teammates handle the emails that follow."
   - q: "Which is cheaper, Morning Telos or Later?"
-    a: "Later has the lower starting price. Its Starter plan costs $25/month, or $18.75/month with yearly billing, for one person. Growth is $50/month and adds the inbox, approvals, and a second user. Morning Telos Starter is $49/month, so it costs about the same as Growth. At that price, you're choosing between a stronger visual planner and an AI that writes the posts."
+    a: "Later has the lower starting price. Its Starter plan costs $25/month, or $18.75/month with yearly billing, for one person. Growth is $50/month and adds the inbox, approvals, and a second user. Morning Telos is $59/month, so it costs $9 more than Growth. At that price, you're choosing between a stronger visual planner and an AI that writes the posts."
   - q: "Can I switch from Later to Morning Telos?"
     a: "Yes, but plan for your Link in Bio page first. If it's in your Instagram profile, moving away from Later means putting a different link there. Then download your best photos from the media library, share them with Leo, and let him plan a week. Keep your Later posts running until his first batch is ready."
   - q: "Does Morning Telos or Later have a free plan?"
-    a: "Neither tool has a free plan, but both offer a 14-day free trial. Morning Telos doesn't ask for a card. After the trials, Later starts at $25/month on monthly billing and Morning Telos at $49/month. During the trials, load one real week of photos into each tool and compare the results."
+    a: "Neither tool has a free plan, but both offer a 14-day free trial. Morning Telos doesn't ask for a card. After the trials, Later starts at $25/month on monthly billing and Morning Telos at $59/month. During the trials, load one real week of photos into each tool and compare the results."
   - q: "Which is best for small businesses that need more than a visual planner?"
     a: "Morning Telos is the better fit for small businesses that need more than a visual planner. Beyond posts, its AI employees answer customer emails, follow up on inquiries, and offer appointment times. If your main goal is a polished Instagram grid and you like arranging it yourself, choose Later."
 offer:
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Choose Later if visuals drive your sales and you want to arrange your Instagram grid by hand before it goes live. It starts at [$25/month, or $18.75 billed yearly](https://later.com/pricing/). Choose Morning Telos, from $49/month, if you have plenty of photos but no time to write captions. Leo writes them and plans the week, and the rest of the team answers customer emails.
+> **Short answer:** Choose Later if visuals drive your sales and you want to arrange your Instagram grid by hand before it goes live. It starts at [$25/month, or $18.75 billed yearly](https://later.com/pricing/). Choose Morning Telos, from $59/month, if you have plenty of photos but no time to write captions. Leo writes them and plans the week, and the rest of the team answers customer emails.
 
 Later and Morning Telos both schedule social media posts, but they handle different parts of the work. [Later](https://later.com/social-media-management/) is a visual planner where you arrange photos and preview your feed. Morning Telos is an AI team, and its social media manager, Leo, writes and schedules the posts that go with your photos.
 
@@ -43,7 +43,7 @@ The examples follow one photo from a dress shop during prom season to show how e
 | | Morning Telos | Later |
 |---|---|---|
 | Best for | Owners with photos but no captions | Visual brands that care how the grid looks |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-later) for the workspace | [$25/month, or $18.75 billed yearly](https://later.com/pricing/), for 1 user |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-later) for the workspace | [$25/month, or $18.75 billed yearly](https://later.com/pricing/), for 1 user |
 | Free trial | 14 days | 14 days |
 | Planning the feed | Leo proposes the week | You drag photos into place and preview the grid |
 | AI captions | Written for every post | Starter has 5 AI credits a month, Growth has 50 |
@@ -122,7 +122,7 @@ Thirty posts a month is enough for many businesses in a normal month. In a busy 
 
 An extra user on Growth or Scale is $3.75 a month on yearly billing, which is low for a social media tool.
 
-Morning Telos uses monthly AI credits. Starter is $49/month with 2,400 of them, and Pro is $149/month with 10,000. Writing posts, drafting emails, and doing research all use the same credits, so a very busy month may need a top-up, starting at $10. Adding a team member to the workspace doesn't cost extra.
+Morning Telos uses monthly AI credits. It's $59/month with 4,000 of them, or $149/month with 10,000. Writing posts, drafting emails, and doing research all use the same credits, so a very busy month may need a top-up, starting at $20. Adding a team member to the workspace doesn't cost extra.
 
 For more detail on Later's plans, see the [Later pricing guide](/blog/later-pricing/).
 

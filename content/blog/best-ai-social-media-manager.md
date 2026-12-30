@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Owners with no time to post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media manager for small businesses that need regular posts but don't have a marketer. [Leo](/ai-employees/ai-social-media-manager/), its AI social media employee, plans next week's posts, writes them in your voice, and schedules them to eight networks. The same plan includes AI employees for email, leads, support, and SEO. It doesn't post to Google Business Profile.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-social-media-manager)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-social-media-manager)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI to plan, write, and schedule their posts."
 
   - name: "Sintra AI"
@@ -480,7 +480,7 @@ faqs:
   - q: "Can an AI social media manager post without me?"
     a: "Yes, many AI social media managers can post automatically, and you decide how much control to keep. Sintra holds drafts for your approval by default, and Predis.ai can auto post from a calendar on Rise and up. Morning Telos asks for approval on every post until you put Leo on Autopilot. Most owners keep approvals on for the first few weeks."
   - q: "How much does an AI social media manager cost?"
-    a: "AI social media managers vary widely in price. Publer starts at $4/month for one account billed yearly, and Buffer has a free plan for 3 channels. Morning Telos costs $49/month for Starter. Sintra AI starts at $52/month on its 12-month plan. Team suites cost more, with Hootsuite starting at $69/month for one user, billed annually."
+    a: "AI social media managers vary widely in price. Publer starts at $4/month for one account billed yearly, and Buffer has a free plan for 3 channels. Morning Telos costs $59/month. Sintra AI starts at $52/month on its 12-month plan. Team suites cost more, with Hootsuite starting at $69/month for one user, billed annually."
   - q: "What features should an AI social media manager include?"
     a: "Look for topic planning as well as captions, scheduling to every network you use, basic reports, and a clear approval step. The tool should also learn your business so posts match your voice. Morning Telos covers topic planning and voice well, because Leo learns your business from your website and writes the week's posts."
   - q: "Which AI social media manager is best for businesses that need more than scheduling?"

@@ -136,7 +136,7 @@ Zendesk and Intercom are built for support teams. In many small businesses, one 
 
 [Irene](/ai-employees/ai-customer-support/), the AI customer support employee in Morning Telos, answers customers from your business's own knowledge in Gmail, Outlook, Zendesk, or Help Scout. She passes refunds, legal questions, and upset customers to you, and she turns repeat questions into an FAQ. If a support email is really a new lead, [Midas](/ai-employees/ai-sales-rep/) can reply and book the call.
 
-Morning Telos has no live chat widget for your website, and it doesn't answer phone calls. Of the two help desks here, it connects only to Zendesk, so Irene can work inside it if you already use Zendesk. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
+Morning Telos has no live chat widget for your website, and it doesn't answer phone calls. Of the two help desks here, it connects only to Zendesk, so Irene can work inside it if you already use Zendesk. The plan is $59/month with 4,000 AI credits, after a 14-day free trial and no card.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zendesk-vs-intercom)**
 

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing a lead's quote, site visit and follow-ups in order (example data)"
     known_for: "Clear replies to customer emails"
     best_for_short: "Businesses run from one Gmail account"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI email team for small businesses that sell to and support customers from one Gmail address. Irene, the AI support agent, drafts answers from your business information. Midas follows up on leads and quotes, Cleo books calls on Google Calendar, and Cyrus sends campaigns. Emails are sent from your own Gmail address. You review drafts in the Morning Telos app more than in Gmail, and there's no free plan after the trial.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-assistant-for-gmail)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-assistant-for-gmail)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that use one Gmail address for sales and support and want replies, follow-ups, and bookings handled."
 
   - name: "Gemini in Gmail"

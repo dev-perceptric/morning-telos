@@ -214,7 +214,7 @@ export function trialDay7Email(o: OwnerMail, stats: TeamStats): Email {
   });
 }
 
-const PLAN_LINES = PAID_PLANS.map((p) => `${PLANS[p].name}: $${PLANS[p].price} a month`);
+const PLAN_LINES = PAID_PLANS.map((p) => `${PLANS[p].name}: $${PLANS[p].price}`);
 
 /** 2 days before the trial's last day: pick a plan. */
 export function trialDay12Email(o: OwnerMail, ends: Date, plans: string[] = PLAN_LINES): Email {
@@ -283,7 +283,7 @@ export function aiAllowanceEmail(o: OwnerMail, u: { percent: number; trial: bool
   const next = u.trial ? ["When they run out, I pause until you pick a plan."] : [
     "When they run out, I pause until they reset next month.",
     "You can buy more credits at any time. Those never expire.",
-    ...(u.top ? [] : ["Upgrade your plan for more credits each month."]),
+    ...(u.top ? [] : ["Need more every month? Pick a bigger size on the Billing page. It costs less per credit."]),
   ];
   return renderEmail({
     subject: `Telos used ${pct}% of its AI credits`,

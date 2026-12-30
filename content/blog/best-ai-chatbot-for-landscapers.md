@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI replies to client emails and quote requests"
     best_for_short: "Landscapers with heavy email volume"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for landscaping companies that need client emails and quote requests answered without hiring office help. Irene replies to client emails, Midas responds to new quote requests and follows up, and Cleo books estimate walk-throughs from your own inbox and calendar. It doesn't include a website chat window, and it doesn't send texts or take calls.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-landscapers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-landscapers)
+      - 10,000 credits: $149/month
     best_for: "Landscaping companies that want client emails, quote requests, and estimate bookings handled from their own inbox."
 
   - name: "Tidio"

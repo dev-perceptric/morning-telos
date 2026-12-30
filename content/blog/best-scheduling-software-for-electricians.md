@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (sample data)"
     known_for: "AI lead replies and estimate booking"
     best_for_short: "Booking install estimates"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for electrical contractors who need estimate visits booked without an office scheduler. Midas, the AI sales rep, answers each new lead from your inbox. Cleo, the AI scheduling assistant, books the panel upgrade or EV charger estimate in Google Calendar or Calendly. The team also follows up on quotes and answers customer emails. It isn't a dispatch board or job tracker, so you'd use it with a field service app for crew schedules.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-electricians)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-electricians)
+      - 10,000 credits: $149/month
     best_for: "Electrical contractors who want new leads answered and estimate visits booked in their own calendar."
 
   - name: "ServiceTitan"

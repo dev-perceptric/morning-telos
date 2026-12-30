@@ -16,14 +16,14 @@ faqs:
   - q: "What are the best Vendasta alternatives?"
     a: "The best Vendasta alternatives depend on what you need. For a small business that wants the work done for it, Morning Telos provides an AI team. Agencies that want a white-label CRM with texting often compare GoHighLevel, which starts at $97/month. Duda suits agencies that mainly build client websites, and Grade.us suits agencies that resell review tools."
   - q: "What is the best option for small businesses that need more than a client portal?"
-    a: "Morning Telos is the best fit for most small businesses buying for themselves. Its AI team handles lead replies, quote follow-ups, social posts, and weekly numbers. Starter is $49/month after a 14-day free trial. It doesn't answer phone calls, so if that's your main need, consider Broadly."
+    a: "Morning Telos is the best fit for most small businesses buying for themselves. Its AI team handles lead replies, quote follow-ups, social posts, and weekly numbers. The plan is $59/month after a 14-day free trial. It doesn't answer phone calls, so if that's your main need, consider Broadly."
 offer:
   kicker: "Morning Telos"
   title: "Get an AI team without a reseller"
   text: "Midas replies to new leads, Leo plans your posts, and Alexander reports on your business results."
   points:
     - "No reseller or sales call needed"
-    - "Published prices from $49/month"
+    - "Published prices from $59/month"
     - "Works in the apps you already use"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -138,7 +138,7 @@ Vendasta is a weaker fit for a single business that buys software for itself. It
 
 Vendasta gives resellers a full catalog, but not every business needs one. A local owner may want software to sign up for and use directly, without a reseller. A small agency may only need one part, such as client websites or review tools. Businesses often compare these four options.
 
-1. **[Morning Telos](/)**: An AI team that works in the email, calendar, and CRM you already use. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up on quotes from your Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. Starter is $49/month with a 14-day free trial and no card. It doesn't take phone calls, send texts, or add a chat bubble to your site, and it isn't designed for reselling.
+1. **[Morning Telos](/)**: An AI team that works in the email, calendar, and CRM you already use. [Midas](/ai-employees/ai-sales-rep/) replies to new leads and follows up on quotes from your Gmail or Outlook, [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts, and [Alexander](/ai-employees/ai-chief-of-staff/) answers questions about the business with real numbers from your connected apps. The plan is $59/month with a 14-day free trial and no card. It doesn't take phone calls, send texts, or add a chat bubble to your site, and it isn't designed for reselling.
 2. **[GoHighLevel](https://www.gohighlevel.com/)**: An all-in-one marketing and CRM platform built mainly for agencies, with client sub-accounts, a white-label app on Unlimited, and reselling on Founder. It starts at [$97/month](https://www.gohighlevel.com/pricing) billed monthly. The [GoHighLevel review](/blog/gohighlevel-review/) covers it in depth.
 3. **[Duda](https://www.duda.co/)**: A website builder for agencies that build and manage client sites, with white labeling, client permissions, and an API. It starts at [$19/month billed annually](https://www.duda.co/pricing).
 4. **[Grade.us](https://www.grade.us/home/)**: Review management made for agencies, with everything except the dashboard white-labeled on every plan. It starts at [$99/month for 1 location](https://www.grade.us/home/plans/).

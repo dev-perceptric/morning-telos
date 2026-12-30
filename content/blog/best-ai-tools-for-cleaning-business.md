@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos meetings page with booking links and visits Cleo has set up (example data)"
     known_for: "AI client replies and quote follow-up"
     best_for_short: "Owners who answer email after hours"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for cleaning businesses that need quote requests and client emails answered on time. Irene, the support specialist, drafts replies from your own policies. Cleo, the scheduling assistant, books walkthroughs, and Midas, the sales rep, follows up quotes and clients who paused. It works by email and doesn't answer the phone or dispatch crews, so you'd use it beside your cleaning app. One flat monthly price covers the team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-cleaning-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-cleaning-business)
+      - 10,000 credits: $149/month
     best_for: "House and office cleaning owners who want an AI team to handle quotes, client emails, and follow-ups."
 
   - name: "RiseLocale"

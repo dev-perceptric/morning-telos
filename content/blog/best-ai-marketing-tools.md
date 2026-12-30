@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI employees across marketing channels"
     best_for_short: "Marketing across several channels"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for owners who want work done across several channels without hiring an agency or paying for a separate tool per job. Leo schedules social posts, Cyrus sends email campaigns from your own inbox, Theseus tracks your rankings, and Archon builds automations between your apps. Bulk email goes out in small batches, so it's better for modest lists.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-marketing-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-marketing-tools)
+      - 10,000 credits: $149/month
     best_for: "Businesses that want social posts, email, SEO, and app automations handled by one AI team."
 
   - name: "Jasper"

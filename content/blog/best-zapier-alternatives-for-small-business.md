@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with the jobs the team runs on a schedule (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Owners who want work done for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small business owners who want the results of automation without building workflows. Midas, the AI sales rep, answers new inquiries, follows up on open quotes, and keeps your CRM current. Weekly jobs run on a schedule as Routines. You connect your apps in one click, and you pay one flat price per workspace. It connects to a set list of apps and isn't a custom workflow builder.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-zapier-alternatives-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-zapier-alternatives-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Owners who want leads answered, quotes followed up, and weekly jobs done for them."
 
   - name: "Make"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "The AI team in Morning Telos, with each employee's job and current status (example data)"
     known_for: "Article planning and promotion"
     best_for_short: "Topic planning and promotion"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small business owners that need topics chosen and finished articles promoted. Theseus, the SEO specialist, researches keywords and builds the article plan. Cyrus, the email marketer, tells your email list about each new piece, and Leo shares it on social media. It doesn't write or publish blog articles, so it suits owners who write their own content or already have a writer.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-content-writing-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-content-writing-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who have a writer and need help choosing topics and promoting articles."
 
   - name: "Arrowsterr"

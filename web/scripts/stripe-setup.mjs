@@ -23,8 +23,7 @@ function encode(params, prefix = "", out = new URLSearchParams()) {
   for (const [k, v] of Object.entries(params)) {
     if (v === undefined || v === null) continue;
     const name = prefix ? `${prefix}[${k}]` : k;
-    if (Array.isArray(v)) v.forEach((x, i) => out.append(`${name}[${i}]`, String(x)));
-    else if (typeof v === "object") encode(v, name, out);
+    if (typeof v === "object") encode(v, name, out);
     else out.append(name, String(v));
   }
   return out;
@@ -42,25 +41,29 @@ async function stripe(method, path, params = {}) {
   return data;
 }
 
+const planPrices = {};
 for (const id of PAID_PLANS) {
   const plan = PLANS[id];
   const productId = `morningtelos_${id}`;
   const product = await stripe("GET", `products/${productId}`).catch(() => null);
+  // The name people see at checkout and on invoices, like "Morning Telos, 4,000 credits a month".
+  const name = `Morning Telos, ${plan.name}`;
   if (!product) {
-    await stripe("POST", "products", { id: productId, name: `Morning Telos ${plan.name}`, metadata: { plan: id } });
+    await stripe("POST", "products", { id: productId, name, metadata: { plan: id } });
     console.log("Made product", productId);
-  } else if (!product.active) {
-    await stripe("POST", `products/${productId}`, { active: true });
+  } else if (!product.active || product.name !== name) {
+    await stripe("POST", `products/${productId}`, { active: true, name });
   }
   const interval = "month";
   const lk = lookupKey(id, interval);
   const cents = priceCents(id);
   const { data } = await stripe("GET", "prices", { lookup_keys: [lk], active: true, limit: 1 });
   if (data[0]?.unit_amount === cents && data[0]?.recurring?.interval === interval) {
+    planPrices[productId] = data[0].id;
     console.log(`${lk}: $${cents / 100} ok`);
     continue;
   }
-  await stripe("POST", "prices", {
+  const price = await stripe("POST", "prices", {
     product: productId,
     currency: "usd",
     unit_amount: cents,
@@ -70,8 +73,30 @@ for (const id of PAID_PLANS) {
     tax_behavior: "exclusive",
     metadata: { plan: id, interval },
   });
+  planPrices[productId] = price.id;
   console.log(`${lk}: $${cents / 100} ${data[0] ? "updated" : "made"}`);
 }
+
+// Stripe's customer portal lets people switch plans too, so it must offer the sizes above and nothing older.
+// A problem here is only reported, so the top-ups and the webhook below still get set up.
+try {
+  const portals = await stripe("GET", "billing_portal/configurations", { is_default: true, active: true, limit: 1 });
+  if (portals.data[0]?.features.subscription_update.enabled) {
+    const products = Object.entries(planPrices).map(([product, id]) => ({ product, prices: [id] }));
+    await stripe("POST", `billing_portal/configurations/${portals.data[0].id}`, { features: { subscription_update: { enabled: true, default_allowed_updates: ["price"], products } } });
+    console.log(`Portal: offers ${products.length} sizes`);
+  }
+  // The old Starter plan is no longer sold.
+  for (const [path, id] of [["prices", (await stripe("GET", "prices", { lookup_keys: ["morningtelos_starter_month"], active: true, limit: 1 })).data[0]?.id], ["products", "morningtelos_starter"]]) {
+    const old = id && (await stripe("GET", `${path}/${id}`).catch(() => null));
+    if (!old?.active) continue;
+    await stripe("POST", `${path}/${id}`, { active: false });
+    console.log(`Retired ${id}`);
+  }
+} catch (e) {
+  console.error("Portal or old plan not updated:", e.message);
+}
+
 // Top-up packs of AI credits: one product, one one-time price per pack (src/lib/plans.ts CREDIT_PACKS). Bought through
 // POST /api/billing/credits, added by the webhook (src/lib/creditTopup.ts).
 const creditsProduct = "morningtelos_credits";

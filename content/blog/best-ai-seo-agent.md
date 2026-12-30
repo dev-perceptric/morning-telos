@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the SEO agent in Morning Telos, switched on, and working, with a content plan under Needs you (example data)"
     known_for: "A clear plan for what to write next"
     best_for_short: "Owners who need an SEO plan"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need steady SEO work without hiring a specialist. Theseus, the AI SEO specialist, checks your rankings and AI answers, updates the content plan, and reports what changed. Alexander, the chief of staff, assigns work across all eight AI employees, so SEO is covered alongside other tasks. It plans articles but doesn't draft or publish them, so it suits owners who have a writer or write their own content.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-seo-agent)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-seo-agent)
+      - 10,000 credits: $149/month
     best_for: "Business owners who want an agent that keeps the SEO plan current and explains what changed."
 
   - name: "Arrowsterr"

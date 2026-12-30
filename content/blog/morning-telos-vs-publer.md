@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Publer?"
     a: "It depends on whether you need posts published or written. Publer is better when you have a lot of finished posts and want them on many accounts at a low price. Morning Telos is better when the posts still need to be written and leads still need replies. If scheduling takes most of your time, choose Publer. If writing does, choose Morning Telos."
   - q: "Which is cheaper, Morning Telos or Publer?"
-    a: "Publer is much cheaper. One account is $5 a month on Professional and five accounts are $20, with a free plan for up to three. Morning Telos starts at $49 a month. For a fair comparison, include your time and whatever you pay now for lead follow-up and email, because Morning Telos covers those jobs too."
+    a: "Publer is much cheaper. One account is $5 a month on Professional and five accounts are $20, with a free plan for up to three. Morning Telos starts at $59 a month. For a fair comparison, include your time and whatever you pay now for lead follow-up and email, because Morning Telos covers those jobs too."
   - q: "Can I switch from Publer to Morning Telos?"
     a: "Yes, but check your scheduled posts first. Posts still waiting in a paid Publer queue are lost when the plan runs out, so let the queue empty or copy the captions somewhere else. Connect your accounts to Morning Telos the week before, and have Leo start planning from the day after your last scheduled post."
   - q: "Does Morning Telos or Publer have a free plan?"
-    a: "Publer has a free plan with 3 social accounts, 10 scheduled posts for each, and no X. It also offers trials of the paid plans, 7 days for Professional and 14 for Business. Morning Telos has a 14-day trial with no card, and paid plans start at $49 a month after that."
+    a: "Publer has a free plan with 3 social accounts, 10 scheduled posts for each, and no X. It also offers trials of the paid plans, 7 days for Professional and 14 for Business. Morning Telos has a 14-day trial with no card, and it's $59 a month after that."
   - q: "Which is best for small businesses that need more than bulk scheduling?"
     a: "Morning Telos is the better choice for small businesses that need more than bulk scheduling. Its AI employees write social posts, reply to leads, and send follow-up emails. For most businesses, a quick reply to a lead is worth more than another scheduled post. If you only need bulk scheduling, Publer does it well for a few dollars."
 offer:
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Publer is the better tool for publishing a lot of finished posts to a lot of accounts. It's free for 3 accounts and [$5/month](https://publer.com/plans) for one on its first paid plan. Morning Telos, at $49/month, is the better choice if you need the posts written for you, or if leads wait too long for a reply. Leo writes the posts, and Midas replies to leads.
+> **Short answer:** Publer is the better tool for publishing a lot of finished posts to a lot of accounts. It's free for 3 accounts and [$5/month](https://publer.com/plans) for one on its first paid plan. Morning Telos, at $59/month, is the better choice if you need the posts written for you, or if leads wait too long for a reply. Leo writes the posts, and Midas replies to leads.
 
 Publer and Morning Telos both help small businesses post on social media, but they do different jobs. [Publer](https://publer.com/) is a bulk scheduler that loads weeks of posts at once. Morning Telos is an AI team that writes the posts and replies to the leads they bring in.
 
@@ -43,7 +43,7 @@ If you sell something else, replace "listing" with "product," and most of the ad
 | | Morning Telos | Publer |
 |---|---|---|
 | Best for | Busy owners who need posts and replies written | Users with finished posts and many accounts |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-publer), all accounts | [$5/month](https://publer.com/plans) for 1 account, or $4 billed yearly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-publer), all accounts | [$5/month](https://publer.com/plans) for 1 account, or $4 billed yearly |
 | Free option | 14-day trial, no card | Free plan for 3 accounts |
 | Bulk upload | No, Leo plans week by week | Up to 500 posts at a time |
 | AI writing | Every post, planned and drafted | On request, with unlimited prompts on Business |
@@ -121,18 +121,18 @@ Morning Telos doesn't answer phone calls. [RiseLocale](https://riselocale.com?ut
 
 Publer charges per account. These are [month-to-month totals](https://publer.com/plans) for one person.
 
-| Accounts | Publer Professional | Publer Business | Morning Telos Starter |
+| Accounts | Publer Professional | Publer Business | Morning Telos |
 |---|---|---|---|
-| 1 | $5 | $10 | $49 |
-| 3 | $12 | $21 | $49 |
-| 5 | $20 | $35 | $49 |
-| 10 | $36 | $63 | $49 |
+| 1 | $5 | $10 | $59 |
+| 3 | $12 | $21 | $59 |
+| 5 | $20 | $35 | $59 |
+| 10 | $36 | $63 | $59 |
 
 Yearly billing lowers Publer's prices by 20%. Business is the plan with unlimited AI prompts, analytics, recycled posts, and approvals, so it's the closer match if you want help with the writing. Enterprise is by quote.
 
-Morning Telos doesn't charge by account or teammate. It includes a monthly amount of AI credits, with 2,400 a month in Starter. [Pro](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-publer) is $149/month with 10,000, which suits a small team with a steady flow of leads. If you use more in a busy month, ten dollars buys a top-up.
+Morning Telos doesn't charge by account or teammate. It includes a monthly amount of AI credits, with 4,000 a month for $59. [The 10,000-credit size](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-publer) is $149/month with 10,000, which suits a small team with a steady flow of leads. If you use more in a busy month, twenty dollars buys a top-up.
 
-For most solo agents, the real choice is between about $35 and $49. The [Publer pricing guide](/blog/publer-pricing/) shows more account totals and the refund rules.
+For most solo agents, the real choice is between about $35 and $59. The [Publer pricing guide](/blog/publer-pricing/) shows more account totals and the refund rules.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-publer)**
 

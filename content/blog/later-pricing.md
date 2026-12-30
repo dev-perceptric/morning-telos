@@ -16,7 +16,7 @@ faqs:
   - q: "Can I get a refund from Later?"
     a: "No, Later doesn't refund its plans, so decide before the trial ends. When you cancel, you keep what you've paid for until the billing period is over. That makes a yearly plan a bigger commitment than a monthly one. Try a month or two first, then switch to yearly once you know you'll keep using it."
   - q: "What's a better value than Later if I need the posts written?"
-    a: "Morning Telos is a better value if you need the posts written as well as scheduled. For $49 a month, Leo plans and writes your posts, while the other AI employees help with email, leads, and more. If you write captions easily and mainly want to plan your Instagram grid, Later Starter costs less and is the better fit."
+    a: "Morning Telos is a better value if you need the posts written as well as scheduled. For $59 a month, Leo plans and writes your posts, while the other AI employees help with email, leads, and more. If you write captions easily and mainly want to plan your Instagram grid, Later Starter costs less and is the better fit."
 offer:
   kicker: "Morning Telos"
   title: "Get Posts Written for One Flat Price"
@@ -146,7 +146,7 @@ You can't start a second trial, so choose two weeks when you have time to use it
 | Tool | Starting price | Free plan or trial | A good match for |
 |---|---|---|---|
 | Later | [$25/month](https://later.com/pricing/), or $18.75 yearly | 14-day trial | A planned grid across eight networks |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=later-pricing) | 14-day trial, no card | Owners who want posts drafted for them |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=later-pricing) | 14-day trial, no card | Owners who want posts drafted for them |
 | Capybaroar | [$15/month](https://capybaroar.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=later-pricing), or $12 yearly | 14-day trial, no card | Five channels with help from an AI agent |
 | Buffer | [$6/month per channel](https://buffer.com/pricing), or $5 yearly | Free for 3 channels | One to four channels |
 | Pallyy | [$25/month](https://pallyy.com/pricing), or $20 yearly | Free for 15 image posts a month | Simple planning for one brand |
@@ -163,7 +163,7 @@ Buffer costs less than Later for up to four networks, and Later costs less from 
 
 A scheduler is only worth the cost if you have posts to put in it. If you stopped using an earlier scheduler because you ran out of content, a cheaper one probably won't fix that.
 
-[Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in [Morning Telos](/), also creates the content. He suggests the topics, writes the captions, and prepares the whole week. The $49 a month covers the finished drafts, plus seven more AI employees who can help with customer email, scheduling, and sales follow-up.
+[Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in [Morning Telos](/), also creates the content. He suggests the topics, writes the captions, and prepares the whole week. The $59 a month covers the finished drafts, plus seven more AI employees who can help with customer email, scheduling, and sales follow-up.
 
 ![Drafts waiting for a yes on the Morning Telos Approvals page (example data)](/img/blog/shots/morning-telos-approvals.webp)
 

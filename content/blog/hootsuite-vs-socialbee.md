@@ -155,7 +155,7 @@ Category plans need new content after a few months, once every post has been use
 
 [Leo](/ai-employees/ai-social-media-manager/), the AI social media manager in Morning Telos, writes new posts on a schedule. He reads your website to learn what you offer, plans the coming week, and drafts every caption for you to review. When you edit a line, he learns from the change.
 
-One price covers all eight AI employees: $49/month on Starter or $149/month on Pro, with a monthly allowance of AI credits in each. Leo doesn't post to Google Business Profile, and there's no category system. If you prefer to organize your own content, SocialBee is the better fit.
+One price covers all eight AI employees: $59/month with 4,000 AI credits, with a monthly allowance of AI credits in each. Leo doesn't post to Google Business Profile, and there's no category system. If you prefer to organize your own content, SocialBee is the better fit.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hootsuite-vs-socialbee)**
 

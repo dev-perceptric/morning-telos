@@ -16,7 +16,7 @@ faqs:
   - q: "How can I pay less for Marblism?"
     a: "Pay yearly, which is 45% off the monthly price, or quarterly, which is 25% off. Choose the smallest plan that fits a normal month, since hours can't be topped up but you can move up later. Use the free tasks, like chat and edits, and enter any discount code you have at checkout."
   - q: "What is a good option for small businesses that need more than an AI receptionist?"
-    a: "Morning Telos is a strong fit for small businesses that need more than an AI receptionist. Its AI team handles lead replies, quote follow-ups, support emails, and social posts. It starts at $49/month after a 14-day free trial. It doesn't answer phone calls, so if you want live people answering your phone, look at Smith.ai."
+    a: "Morning Telos is a strong fit for small businesses that need more than an AI receptionist. Its AI team handles lead replies, quote follow-ups, support emails, and social posts. It starts at $59/month after a 14-day free trial. It doesn't answer phone calls, so if you want live people answering your phone, look at Smith.ai."
 offer:
   kicker: "Morning Telos"
   title: "Try an AI Team Free for 14 Days"
@@ -150,7 +150,7 @@ Marblism has one of the lowest starting prices among AI teams. This table compar
 | Tool | Starting price | Free plan or trial | How it charges |
 |---|---|---|---|
 | Marblism | $24/month billed yearly | 7-day money-back guarantee | Hours of AI work |
-| [Morning Telos](/) | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marblism-pricing) (Pro $149/month) | 14-day free trial, no card | Flat monthly plan |
+| [Morning Telos](/) | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marblism-pricing) | 14-day free trial, no card | Flat monthly plan |
 | Sintra AI | [$52/month on the 12-month plan](https://sintra.ai/pricing) (list price) | 14-day money-back guarantee | Credits, 250 a month |
 | Lindy | [$49.99/month per active user](https://www.lindy.ai/pricing) | $50 in free credits for 7 days | Seats and credits |
 | Smith.ai | [$150/month for 75 AI calls](https://smith.ai/pricing/ai-receptionist) | Free plan with 25 calls a month | Calls answered |

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Leo, an AI social media manager"
     best_for_short: "Owners who need posts written for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media tool for small businesses that need their calendar filled as well as organized. Leo, its AI social media manager, drafts next week's posts, schedules each one, and holds it for your review. Alexander, its AI chief of staff, can plan the week across your other work. It isn't a standalone calendar tool, and it doesn't post to Google Business Profile, so check that your networks are covered.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-calendar)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-calendar)
+      - 10,000 credits: $149/month
     best_for: "Owners who want new posts drafted and added to the calendar each week."
 
   - name: "Loomly"

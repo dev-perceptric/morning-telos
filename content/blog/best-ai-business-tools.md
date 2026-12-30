@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads and what moved them (sample data)"
     known_for: "AI employees for several departments"
     best_for_short: "Work across departments"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI business tool for small and growing companies that need help in several departments at once. Its 8 AI employees cover sales, support, email, social media, SEO, and app automations. Midas replies to leads, Irene answers customers, and Alexander, the chief of staff, reports with real numbers from your connected apps. The price is flat per workspace, with monthly AI credits included, so costs don't rise with each person you add.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-business-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-business-tools)
+      - 10,000 credits: $149/month
     best_for: "Small and growing companies that want one AI team covering sales, support, marketing, and SEO."
 
   - name: "ChatGPT"
@@ -385,7 +385,7 @@ faqs:
   - q: "Which departments benefit most from AI business tools?"
     a: "Sales and customer support often see results first, because they handle many repeat emails. Marketing gets a steady supply of content in one brand voice. Finance saves time when AI sorts expenses and sends invoice reminders. Operations benefits from automation that moves data between apps, which removes manual copying."
   - q: "How much do AI business tools cost per employee?"
-    a: "Most AI business tools charge per seat. ChatGPT Business and Claude Team start at $20 a seat a month billed annually, and Notion Business is $20 a seat billed yearly. Gemini with Google Workspace starts at $14 a seat. Zapier charges per account, and Morning Telos charges a flat $49 or $149 a month."
+    a: "Most AI business tools charge per seat. ChatGPT Business and Claude Team start at $20 a seat a month billed annually, and Notion Business is $20 a seat billed yearly. Gemini with Google Workspace starts at $14 a seat. Zapier charges per account, and Morning Telos charges a flat $59 a month."
   - q: "What features should AI business tools include?"
     a: "AI business tools should include admin controls, clear rules on how your data is used, links to the apps each team already uses, and predictable pricing. Approval settings also matter when AI acts in your company's name. Morning Telos connects to your inbox, CRM, calendar, and social accounts, and its AI employees work across departments."
   - q: "Which tool is best for businesses that need more than an AI assistant?"

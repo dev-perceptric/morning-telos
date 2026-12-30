@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page, with a Tuesday newsletter, win-back emails, and next week's posts on a weekly schedule (example data)"
     known_for: "Email campaigns sent from your own inbox"
     best_for_short: "Businesses that use a newsletter to win customers"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for small businesses that need customers from their newsletter. Cyrus, the email marketer, drafts each issue in your voice, and Leo, the social media manager, turns it into posts. Midas, the sales rep, follows up with readers who ask about your services. One flat price covers all of them. It doesn't offer paid subscriptions or a reader referral program, so it isn't made for writers who sell their content.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=beehiiv-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=beehiiv-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Shops, studios, consultants, and local services that use a newsletter to bring in work."
 
   - name: "Substack"

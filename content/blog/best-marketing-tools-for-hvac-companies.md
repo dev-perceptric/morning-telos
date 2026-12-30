@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads and what moved them (sample data)"
     known_for: "AI team for email and social posts"
     best_for_short: "HVAC shops with no marketing staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for HVAC companies that need consistent email and social media without hiring marketing staff. Cyrus writes seasonal emails to past customers, Leo plans and schedules social posts, and Theseus handles SEO research and topic planning. The AI employees learn your services from your website and are included in one flat monthly price. It doesn't post to Google Business Profile or reply on review sites, so you still need separate tools for those.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-hvac-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-hvac-companies)
+      - 10,000 credits: $149/month
     best_for: "HVAC companies that want an AI team to handle seasonal emails, social posts, and SEO planning."
 
   - name: "ServiceTitan"

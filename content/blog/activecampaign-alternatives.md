@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page, with quote follow-ups and win-back emails on a weekly schedule (example data)"
     known_for: "Emails written in your voice"
     best_for_short: "Owners with no marketing person"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for owner-run businesses that need regular follow-up without building automations. Midas, the AI sales rep, follows up on each open quote on a set schedule. Cyrus, the AI email marketer, writes welcome emails and win-back emails to customers who haven't been back in a while. One flat monthly price covers the whole workspace. It sends a few emails at a time, so it suits smaller lists.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=activecampaign-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=activecampaign-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owner-run businesses that want follow-up done for them without building automation flows."
 
   - name: "HubSpot"

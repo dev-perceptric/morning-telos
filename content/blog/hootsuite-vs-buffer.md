@@ -153,7 +153,7 @@ Morning Telos is a team of 8 AI employees for small businesses. [Leo, the AI soc
 
 At sign-up, Morning Telos reads your website to learn your services, area, prices, and tone. Other AI employees cover more than social media, such as [Theseus](/ai-employees/ai-seo-specialist/) for Google and AI search and [Cyrus](/ai-employees/ai-email-marketing/) for email campaigns.
 
-Morning Telos has some limits. It doesn't post to Google Business Profile, which Buffer does, and it has no free plan after the 14-day trial. It suits owners who want posts handled for them more than teams that need detailed listening tools. Plans cost $49/month for Starter or $149/month for Pro.
+Morning Telos has some limits. It doesn't post to Google Business Profile, which Buffer does, and it has no free plan after the 14-day trial. It suits owners who want posts handled for them more than teams that need detailed listening tools. Plans cost $59/month with 4,000 AI credits.
 
 To compare more tools, see the lists of [Buffer alternatives](/blog/buffer-alternatives/) and [Hootsuite alternatives](/blog/hootsuite-alternatives/).
 

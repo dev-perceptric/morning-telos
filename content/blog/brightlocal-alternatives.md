@@ -15,7 +15,7 @@ entries:
     shot_alt: "Weekly routines in Morning Telos, including one that asks for Google reviews (example data)"
     known_for: "AI employees for weekly local marketing"
     best_for_short: "Owners without time for local SEO"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for local businesses that need regular marketing work done each week. Its AI employees draft review requests, write replies to reviews, and suggest topics for your site. Leo writes the text for your Google posts, and Theseus tracks rankings and AI answers. It doesn't sync directories or scan map grids, and you paste Google posts and review replies in yourself.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brightlocal-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brightlocal-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Local owners who know what needs doing and want help completing it each week."
 
   - name: "Whitespark"
@@ -594,7 +594,7 @@ You can combine smaller tools instead of buying another bundle. For comparison, 
 
 **Map rankings, about $26 a month.** Local Falcon's Starter plan covers the grids, and the $1 Local Platform protects the profile. This works well for trades that travel.
 
-**Help with weekly tasks, about $66 a month.** Morning Telos Starter drafts the requests, replies, and content plan, and Moz Local Lite keeps the listings consistent. This suits owners who already have reports but need the work done.
+**Help with weekly tasks, about $76 a month.** Morning Telos drafts the requests, replies, and content plan, and Moz Local Lite keeps the listings consistent. This suits owners who already have reports but need the work done.
 
 Prices change, so check each vendor's page before you decide.
 

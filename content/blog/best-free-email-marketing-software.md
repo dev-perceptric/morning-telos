@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Routines page in Morning Telos with a Tuesday newsletter and Friday win-back emails on the week's plan (example data)"
     known_for: "AI teammate that writes your campaigns"
     best_for_short: "Testing done-for-you email"
-    price_short: "Free for 14 days, then $49/month"
+    price_short: "Free for 14 days, then $59/month"
     body: |
       Morning Telos is an AI email marketing platform for small businesses that need campaigns written as well as sent. During the 14-day free trial, [Cyrus](/ai-employees/ai-email-marketing/), the email marketing employee, writes and sends campaigns in your voice. There's no free plan after the trial. Plans are a flat monthly price per workspace and include the full AI team, so the trial also covers sales, support, and social media work.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-email-marketing-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-email-marketing-software)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who don't have time to write emails and want to test a tool that drafts them."
 
   - name: "Sender"
@@ -440,7 +440,7 @@ faqs:
   - q: "Can I remove the logo from a free plan?"
     a: "In most cases, you have to pay to remove the logo. EmailOctopus, Sender, and SendPulse remove it on their first paid plan, which costs between $9 and $12 a month. Many small businesses keep the badge for the first few months, since customers care more about what the email says."
   - q: "Which free option is best if I don't have time to write emails?"
-    a: "Morning Telos is the best option to try if you don't have time to write emails. During the 14-day trial, its AI employees write campaigns, so you can find out if finished drafts solve the problem. It costs $49 a month after that. If you need a tool that stays free and you can write the emails yourself, choose Sender."
+    a: "Morning Telos is the best option to try if you don't have time to write emails. During the 14-day trial, its AI employees write campaigns, so you can find out if finished drafts solve the problem. It costs $59 a month after that. If you need a tool that stays free and you can write the emails yourself, choose Sender."
 
 offer:
   kicker: "Morning Telos"
@@ -450,10 +450,10 @@ offer:
     - "Real campaigns during the trial"
     - "No card needed to start"
     - "AI employees for sales, support, and social media included"
-    - "Plans from $49/month"
+    - "From $59/month"
   cta: "Start your free trial"
 ---
-> **Short answer:** Morning Telos is our top pick for small businesses that don't have time for email, because its free 14-day trial includes an AI team that writes the emails. It costs $49 a month afterward. If you need a plan that stays free, Sender is the most generous choice for most businesses, and beehiiv is the best one for newsletters.
+> **Short answer:** Morning Telos is our top pick for small businesses that don't have time for email, because its free 14-day trial includes an AI team that writes the emails. It costs $59 a month afterward. If you need a plan that stays free, Sender is the most generous choice for most businesses, and beehiiv is the best one for newsletters.
 
 Free email marketing software lets you store contacts and send campaigns at no cost, up to a set limit. Those limits have changed a lot. Some plans that used to hold thousands of contacts now stop at 250, while a few smaller companies offer 2,500 or more.
 

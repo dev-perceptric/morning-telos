@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page following one lead from the form she filled out to the quote and the follow-up (example data)"
     known_for: "AI replies to new leads"
     best_for_short: "Service businesses that send quotes"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for service businesses that need faster replies to the leads their forms collect. It doesn't make the form, so you pair it with another tool. Midas, the AI sales rep, drafts a reply that mentions what the person asked for, and later follows up on the quote. Cleo, who handles scheduling, offers a time for a visit. Every lead has a timeline, so you can see its status.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-capture-form)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-capture-form)
+      - 10,000 credits: $149/month
     best_for: "Contractors, consultants, and local services that lose some leads because of slow replies."
 
   - name: "Claritia"

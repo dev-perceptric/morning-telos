@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up to a customer waiting for the owner's OK (example data)"
     known_for: "AI employees that book for you"
     best_for_short: "Owners who want to test before paying"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need help with booking, replies, and follow-up. It has no free plan, but you get a 14-day trial with no card. During the trial, Cleo can book visits on your calendar, Midas can reply to leads, and Irene drafts answers to customer questions. After that, it charges a flat monthly price per workspace. It suits owners who want more than a free booking page.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-appointment-scheduling-app)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-appointment-scheduling-app)
+      - 10,000 credits: $149/month
     best_for: "Owners who are willing to pay for help with booking and email, and want to test it for two weeks first."
 
   - name: "Setmore"

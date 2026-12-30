@@ -15,7 +15,7 @@ entries:
     shot_alt: "A weekly report in Morning Telos with new leads and the reasons the numbers moved (example data)"
     known_for: "Google rankings and AI answers"
     best_for_short: "SEO work beyond the code"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need help with the SEO work beyond the code. Theseus, the SEO employee, finds keywords, tracks your Google positions, and plans what to publish next. Archon sets up routines for repeat jobs. It has no crawler, speed test, or log reader, so it suits owners who already have a developer or a technical tool for those checks.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-technical-seo-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-technical-seo-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners whose developer handles the code and who want help with keywords, rankings, and content plans."
 
   - name: "Sitebulb"

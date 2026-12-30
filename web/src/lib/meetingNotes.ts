@@ -64,7 +64,7 @@ const DAY_CHARS = 10;
 /** The words a person or the team sees. */
 export const MEETING_MESSAGES = {
   empty: "That transcript looks empty. Paste the full text, or upload a .txt, .vtt or .srt file.",
-  cap: (n: number) => `You've used this month's ${n} meeting notes on your plan. Upgrade in Settings, Plans & billing for more.`,
+  cap: (n: number) => `You've used this month's ${n} meeting notes on your plan. Pick a bigger credit size in Settings, Plans & billing for more.`,
   ended: "Your plan has ended, so Telos can't write meeting notes. Pick a plan in Settings, Plans & billing.",
   noAi: "Telos is starting up. Try again in a few minutes.",
   failed: "Telos couldn't write notes for this call. Try again.",

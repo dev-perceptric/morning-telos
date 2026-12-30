@@ -15,7 +15,7 @@ entries:
     shot_alt: "The AI team in Morning Telos, including Cyrus for email and Leo for social media (example data)"
     known_for: "AI team for newsletters and social posts"
     best_for_short: "Newsletters and social posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for dental practices that need regular public newsletters and social posts. Cyrus writes emails to people who signed up on your website, and Leo turns each topic into social posts. Irene drafts answers to general questions, such as your hours or accepted plans. It suits the public side of a practice's marketing. Keep recall, reminders, and patient details in your dental software.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-dentists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-dentists)
+      - 10,000 credits: $149/month
     best_for: "Practices that want regular newsletters and social posts for the public without adding a marketing hire."
   - name: "Weave"
     url: "https://www.getweave.com/"

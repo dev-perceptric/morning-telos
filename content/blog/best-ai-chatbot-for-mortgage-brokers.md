@@ -15,7 +15,7 @@ entries:
     shot_alt: "Approvals in Morning Telos with a follow-up held for review because it mentions financing (example data)"
     known_for: "AI employees for lead follow-up"
     best_for_short: "Follow-up on every inquiry"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for mortgage brokers that need steady follow-up with leads and past clients. Midas drafts replies to new inquiries and follows up with people who stop responding. Cyrus writes to past clients, and Archon moves each web lead into your CRM. You read each message before a borrower or an agent does, which is a useful safeguard in lending. Loan files and Social Security numbers stay in your loan system.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-mortgage-brokers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-mortgage-brokers)
+      - 10,000 credits: $149/month
     best_for: "Independent brokers who want steady follow-up and prefer to review messages before they're sent."
 
   - name: "MagpieReply"

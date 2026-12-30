@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)"
     known_for: "Keyword research and page planning"
     best_for_short: "Electricians who want pages planned"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an SEO planning tool for electrical contractors that want more install jobs from Google without hiring a marketing firm. Theseus, its AI SEO specialist, finds the searches behind panel upgrades and EV charger installs and plans the pages worth writing. Archon sends new leads to your CRM, and Midas follows up on quotes. You write and publish the pages yourself. Plans have a flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-electricians)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-electricians)
+      - 10,000 credits: $149/month
     best_for: "Electrical contractors who want keyword research and a page plan for their most valuable jobs."
 
   - name: "BrightLocal"
@@ -589,7 +589,7 @@ Some searches are more likely to bring in work than others. Plan your website pa
 - **Trust searches:** "Licensed electrician near me" is a common search. Your license number, real reviews, and a complete Google profile help you rank and get chosen.
 - **Commercial work:** Tenant build-outs, lighting retrofits, new office wiring, and service calls. Create a separate commercial page so these buyers don't land on a page about home EV chargers.
 
-Many contractors postpone planning and writing these pages. In Morning Telos, Theseus runs the keyword research, builds a content plan, and tracks your rankings. He also regularly checks the questions people ask ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews, with 15 questions on Starter and 40 on Pro. You then write the pages from his plan. The [home services page](/solutions/home-services/) shows how the team works for trades.
+Many contractors postpone planning and writing these pages. In Morning Telos, Theseus runs the keyword research, builds a content plan, and tracks your rankings. He also regularly checks the questions people ask ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews, with 15 questions at $59 a month (up to 80 with more credits). You then write the pages from his plan. The [home services page](/solutions/home-services/) shows how the team works for trades.
 
 ## Which SEO Tools to Use Together
 

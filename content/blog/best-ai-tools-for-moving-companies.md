@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with one customer's quote, visit and follow-up in order (example data)"
     known_for: "AI employees that follow up on quotes"
     best_for_short: "Movers with unanswered quotes"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for moving companies that need more of their estimates to become booked moves. Midas, the AI sales rep, follows up on quotes by email. Cleo, the scheduling assistant, finds a time for the walkthrough. Irene, the customer support rep, answers questions about packing, storage, and dates. It works by email, so it doesn't answer calls, send texts, or dispatch trucks.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-moving-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-moving-companies)
+      - 10,000 credits: $149/month
     best_for: "Moving company owners who want AI employees to follow up on estimates and answer customer emails."
 
   - name: "RiseLocale"
@@ -376,7 +376,7 @@ faqs:
   - q: "Can AI give a customer an accurate moving quote?"
     a: "AI can give a quote that's close when it has good information. AI surveys count items from video, and AI receptionists can apply your rates to what the caller says. They can miss details nobody mentions, such as a packed attic or a steep gravel driveway. Let AI prepare the number, and have a person check it before the customer sees it."
   - q: "How much do AI tools for moving companies cost?"
-    a: "AI tools for moving companies range from free to several hundred dollars a month. ChatGPT and Claude have free plans, and Connecteam is free for up to 10 users. Morning Telos starts at $49 a month, NiceJob at $95, and MoveBoard at $289. SmartMoving, Supermove, Yembo, and Movegistics give prices by quote, so have your monthly job count ready when you call."
+    a: "AI tools for moving companies range from free to several hundred dollars a month. ChatGPT and Claude have free plans, and Connecteam is free for up to 10 users. Morning Telos starts at $59 a month, NiceJob at $95, and MoveBoard at $289. SmartMoving, Supermove, Yembo, and Movegistics give prices by quote, so have your monthly job count ready when you call."
   - q: "Will older customers be willing to film their home?"
     a: "Many will, especially if a family member can hold the phone. Offer a choice of survey types. A live video call feels more like a visit because someone can ask the customer to open a closet or show another room. If the customer sounds unsure, send an estimator. Customers remember that help, and downsizing moves often lead to referrals."
   - q: "What should a one-truck mover try first?"

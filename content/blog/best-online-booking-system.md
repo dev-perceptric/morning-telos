@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with the AI teammates and what each one does (example data)"
     known_for: "AI employees that book by email"
     best_for_short: "Services with questions before booking"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for service businesses that need to answer questions before a customer books. A booking page can't reply to a question such as "Do you do kids' parties?" Irene drafts the answer, and Cleo offers your open times and adds the booking to your Google Calendar. You also get booking links for customers who are ready to book. It charges a flat monthly price with no commission, but it doesn't sell tickets or rentals.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-online-booking-system)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-online-booking-system)
+      - 10,000 credits: $149/month
     best_for: "Service businesses whose customers ask a question or want a quote before they book."
 
   - name: "SimplyBook.me"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with the jobs the team runs on a schedule (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Owners with too many daily tasks"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI productivity tool for busy owners who need whole tasks completed, such as bookings and email replies. Cleo books meetings, Irene answers customer emails, and Alexander plans the week and assigns tasks. Routines repeat jobs on a schedule, like a Monday report. The monthly price is flat per workspace and includes all 8 AI employees. It works with your existing calendar and email, so it isn't a standalone calendar or task app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-productivity-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-productivity-tools)
+      - 10,000 credits: $149/month
     best_for: "Busy owners who want an AI team to complete whole tasks, like bookings and email replies."
 
   - name: "ChatGPT"

@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than n8n?"
     a: "It depends on who is on your team. With a developer or a very technical owner, n8n gives you code steps, your own server, and AI agents you can customize in detail. Without one, Morning Telos is the easier choice, because its 8 AI employees already have set roles and there's nothing to install."
   - q: "Which is cheaper, Morning Telos or n8n?"
-    a: "n8n has the lower price. The Community Edition is free to run on your own server, and the hosted Starter plan is $20/month billed annually or $24/month billed monthly. Morning Telos starts at $49/month. If you'd pay a freelancer to build and maintain n8n, add that fee before you compare the two."
+    a: "n8n has the lower price. The Community Edition is free to run on your own server, and the hosted Starter plan is $20/month billed annually or $24/month billed monthly. Morning Telos starts at $59/month. If you'd pay a freelancer to build and maintain n8n, add that fee before you compare the two."
   - q: "Can I switch from n8n to Morning Telos?"
     a: "Yes, for customer-facing work. Ask whoever built your workflows to describe what each one does in plain words, then give those descriptions to Archon and the other AI employees one at a time. Workflows that rely on custom code or a private database are usually best left running in n8n."
   - q: "Does Morning Telos or n8n have a free plan?"
@@ -43,7 +43,7 @@ It covers hosting, AI agents, approvals, and pricing, along with seven questions
 | | Morning Telos | n8n |
 |---|---|---|
 | Best for | Owners without technical staff | Developers and technical teams |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-n8n) | [$20/month billed annually](https://n8n.io/pricing/), or free if you host it |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-n8n) | [$20/month billed annually](https://n8n.io/pricing/), or free if you host it |
 | Free plan or trial | 14-day trial, no card | Free Community Edition; 14-day trial of the hosted version |
 | Where it runs | Hosted for you | n8n's cloud or your own server |
 | Custom code | None | JavaScript and Python steps |
@@ -121,7 +121,7 @@ n8n counts executions. One execution is one run of a workflow from start to fini
 
 Users and workflows are unlimited on every plan, which helps growing teams. Schedules use the most executions. A workflow set to run every 5 minutes starts about 8,640 times in a 30-day month, which is well past Starter's limit and close to Pro's. A workflow that runs once an hour starts 720 times. Where you can, start a workflow from an event, so it only runs when there's something to do.
 
-Morning Telos has two plans after the 14-day trial. Starter is $49/month with 2,400 AI credits, and Pro is $149/month with 10,000. Each is one price for the whole workspace, and you can add credits from $10 if you need more in a month.
+Morning Telos has one plan after the 14-day trial. It costs $59/month with 4,000 AI credits, or $149/month with 10,000. The price covers the whole workspace, and you can add credits from $20 if you need more in a month.
 
 **Good match:** n8n on price, if you already have someone to build and maintain it. Morning Telos if you'd have to hire someone to set up n8n.
 

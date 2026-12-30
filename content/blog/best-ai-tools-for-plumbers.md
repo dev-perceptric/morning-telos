@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI team for lead and quote follow-up"
     best_for_short: "Lead and email follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for plumbing businesses that need leads answered and quotes followed up without hiring office staff. Midas, the AI sales rep, replies to new web leads and follows up on water heater and repipe quotes from your own inbox. Irene answers customer emails from your own knowledge. All of the AI employees are included in one flat monthly price. It doesn't answer phones, so shops that take emergency calls also need an answering tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-plumbers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-plumbers)
+      - 10,000 credits: $149/month
     best_for: "Plumbing owners who want every lead answered and every quote followed up."
 
   - name: "ServiceTitan"

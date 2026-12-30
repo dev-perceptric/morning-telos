@@ -305,13 +305,13 @@ test("writeMeetingNotes: no inbox means no approval; a notetaker summary is mark
 });
 
 const TRIAL = 5;
-const STARTER = 30;
+const BASE = 50;
 const PRO = 100;
 
 test("writeMeetingNotes: empty, already saved, over the cap and plan ended are MeetingErrors; no AI or a refusal is not", async () => {
   await assert.rejects(writeMeetingNotes({ ...INPUT, lines: [] }, notesWorld().d), (e) => e instanceof MeetingError && e.message === MEETING_MESSAGES.empty);
   await assert.rejects(writeMeetingNotes({ ...INPUT, externalId: "x" }, notesWorld({ seen: true }).d), (e) => e instanceof MeetingError && e.message === MEETING_MESSAGES.seen);
-  await assert.rejects(writeMeetingNotes(INPUT, notesWorld({ cap: { ok: false, limit: STARTER } }).d), (e) => e instanceof MeetingError && e.message.includes(`${STARTER} meeting notes`));
+  await assert.rejects(writeMeetingNotes(INPUT, notesWorld({ cap: { ok: false, limit: BASE } }).d), (e) => e instanceof MeetingError && e.message.includes(`${BASE} meeting notes`));
   await assert.rejects(writeMeetingNotes(INPUT, notesWorld({ cap: { ok: false, limit: 0 } }).d), (e) => e instanceof MeetingError && e.message === MEETING_MESSAGES.ended);
   await assert.rejects(writeMeetingNotes(INPUT, notesWorld({ claude: null }).d), (e) => !(e instanceof MeetingError));
   const refused = notesWorld({ claude: async () => answer(ANSWER, "refusal") });
@@ -336,8 +336,8 @@ test("the notes and the follow-up are Telos's, who may send email once the owner
 });
 
 test("plan caps: notes per month by plan, none once the plan ended", () => {
-  assert.deepEqual([PLANS.trial.meetingNotes, PLANS.starter.meetingNotes, PLANS.pro.meetingNotes], [TRIAL, STARTER, PRO]);
-  assert.equal(meetingNoteLimit("starter"), STARTER);
+  assert.deepEqual([PLANS.trial.meetingNotes, PLANS.base.meetingNotes, PLANS.pro.meetingNotes], [TRIAL, BASE, PRO]);
+  assert.equal(meetingNoteLimit("base"), BASE);
   assert.equal(meetingNoteLimit("expired"), 0);
 });
 

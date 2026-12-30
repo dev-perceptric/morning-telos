@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with his posts for the coming week (example data)"
     known_for: "Social posts written through the season"
     best_for_short: "Pool companies in peak season"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media and marketing platform for pool companies that need regular posts during their busiest months. Leo, the social media employee, writes posts about openings, algae season, and closings. Irene drafts replies when customers email with water questions, and Cyrus writes the spring email that fills your opening calendar. All of this is included in one flat monthly price. It doesn't plan routes or record chemical readings, so you still need a pool route app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-pool-service)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-pool-service)
+      - 10,000 credits: $149/month
     best_for: "Pool companies that stop posting every summer because everyone is out on a route."
 
   - name: "Buffer"

@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Semrush?"
     a: "Semrush is better for depth of data. It tracks more keywords, scans your site for technical problems, and lets you study any competitor. Morning Telos is better for an owner with little time, because Theseus turns the research into a short plan. Choose the one you have time to use every week."
   - q: "Which is cheaper, Morning Telos or Semrush?"
-    a: "Morning Telos costs less. Starter is $49/month and includes all 8 AI employees. Semrush's SEO plan is $139/month, or $117.33 a month if you pay for the year. If you also want to see how AI tools talk about you, Semrush's Starter plan is $199/month, while Morning Telos includes that on its $49 plan."
+    a: "Morning Telos costs less. It's $59/month and includes all 8 AI employees. Semrush's SEO plan is $139/month, or $117.33 a month if you pay for the year. If you also want to see how AI tools talk about you, Semrush's Starter plan is $199/month, while Morning Telos includes that in its $59 price."
   - q: "Can I switch from Semrush to Morning Telos?"
     a: "Yes, but save your data first. Export your keyword list, your tracked positions, and your latest Site Audit before you cancel. Then share the keyword list with Theseus in chat, so he can use the work you've already done. If you depend on backlink reports or technical scans, keep Semrush for those or find another tool to cover them."
   - q: "Does Morning Telos or Semrush have a free plan?"
@@ -24,7 +24,7 @@ offer:
   points:
     - "A content plan with topics and due dates"
     - "Google rankings checked every week"
-    - "AI answer tracking on every plan"
+    - "AI answer tracking included"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -43,11 +43,11 @@ You'll see who does each SEO task, how AI answer tracking compares, what a full 
 | | Morning Telos | Semrush |
 |---|---|---|
 | Best for | Owners who want a plan and help with other work | Marketers and agencies who work on SEO every week |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-semrush) | [$139/month](https://www.semrush.com/pricing/seo-ai-search/), or $117.33/month billed yearly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-semrush) | [$139/month](https://www.semrush.com/pricing/seo-ai-search/), or $117.33/month billed yearly |
 | Free plan or trial | 14-day trial, no card | Free account, plus a 7-day trial on most plans |
 | Keyword research | A short list picked for your business | A database of about 29 billion keywords to explore |
 | Google rankings | Checked weekly | 500 keywords checked daily on the SEO plan |
-| AI answer tracking | 15 questions on Starter, 40 on Pro | 50 prompts a day, from the $199 Starter plan |
+| AI answer tracking | 15 questions at $59 a month, up to 80 with more credits | 50 prompts a day, from the $199 Starter plan |
 | Technical site scan | No | Yes, with Site Audit |
 | Backlink data | No | Yes |
 | Leads, email, and social posts | Yes, handled by other AI employees | Social and local tools are sold separately |
@@ -100,7 +100,7 @@ Both tools show whether AI tools such as ChatGPT mention your business when cust
 
 Semrush doesn't include AI tracking in its $139 SEO plan. It begins on Starter at $199/month, with 50 prompts a day and up to 300 reports a day on how AI sees any website you enter. Those reports are useful if you want to study competitors too.
 
-In Morning Telos, tracking comes with every plan. Theseus asks your questions in ChatGPT, Gemini, Google AI Overviews, and AI Mode each day, and in Claude and Perplexity each week. You get 15 questions on Starter and 40 on Pro. When a competitor is named and you aren't, he checks which websites the answer used and suggests what to do next, such as a topic to cover or a site where you should be listed.
+In Morning Telos, tracking is included. Theseus asks your questions in ChatGPT, Gemini, Google AI Overviews, and AI Mode each day, and in Claude and Perplexity each week. You get 15 questions at $59 a month (up to 80 with more credits). When a competitor is named and you aren't, he checks which websites the answer used and suggests what to do next, such as a topic to cover or a site where you should be listed.
 
 Fifteen questions are enough for most small companies if you choose them carefully. A good mix includes:
 
@@ -115,12 +115,12 @@ Fifteen questions are enough for most small companies if you choose them careful
 
 | Plan | Monthly price | Total for 12 months |
 |---|---|---|
-| Morning Telos Starter | $49 | $588 |
-| Morning Telos Pro | $149 | $1,788 |
+| Morning Telos, 4,000 credits | $59 | $708 |
+| Morning Telos, 10,000 credits | $149 | $1,788 |
 | Semrush SEO | [$139](https://www.semrush.com/pricing/seo-ai-search/), or $117.33 billed yearly | $1,668, or about $1,408 billed yearly |
 | Semrush Starter, with AI search | $199, or $165.17 billed yearly | $2,388, or about $1,982 billed yearly |
 
-Semrush also charges from $45/month for each extra user. Morning Telos has one price for the workspace, with 2,400 AI credits a month on Starter and 10,000 on Pro. If you use all of them in a month, top-ups start at $10.
+Semrush also charges from $45/month for each extra user. Morning Telos has one price for the workspace, with 4,000 AI credits a month, or more if you pick a bigger size. If you use all of them in a month, top-ups start at $20.
 
 Include your own time in the cost too. For example, if you spend three hours a month in Semrush and value your time at $60 an hour, that adds $2,160 over the year, which is more than the SEO plan itself. This matters less for a marketer on salary, because SEO is part of their job. The [Semrush pricing guide](/blog/semrush-pricing/) has more on add-ons and ways to pay less.
 

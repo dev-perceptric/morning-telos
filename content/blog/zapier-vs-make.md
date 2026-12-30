@@ -133,7 +133,7 @@ Morning Telos gives a small business 8 AI employees with set jobs. [Midas](/ai-e
 
 Routines repeat the same job on a schedule, like a weekly post plan or a Monday report. Skills contain the instructions for each job, and you can copy and change them. You connect apps in one click.
 
-Morning Telos is not a builder for custom workflows or AI agents. It works with a set list of apps, including Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, and the main social networks. If you need to move data between two niche apps, Zapier or Make is the right tool. Plans cost $49/month for Starter or $149/month for Pro, after a 14-day free trial with no card.
+Morning Telos is not a builder for custom workflows or AI agents. It works with a set list of apps, including Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, and the main social networks. If you need to move data between two niche apps, Zapier or Make is the right tool. Plans cost $59/month with 4,000 AI credits, after a 14-day free trial with no card.
 
 ## What Should Small Businesses Automate First?
 

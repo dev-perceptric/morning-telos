@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus's page in Morning Telos, with a December content plan to review and a list of work done this week (example data)"
     known_for: "SEO topic planning"
     best_for_short: "Knowing what to publish next"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for WordPress owners that need help deciding what to publish. Theseus finds what people search for and plans your topics in order, and he explains your rankings each week. When a post is live, Cyrus and Leo draft the email and social posts to promote it. It isn't a WordPress plugin, so keep a free one for titles and sitemaps. You or a writer drafts the posts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-wordpress)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-wordpress)
+      - 10,000 credits: $149/month
     best_for: "WordPress owners who already have a plugin and need help deciding what to write."
 
   - name: "Arrowsterr"

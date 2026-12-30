@@ -122,7 +122,7 @@ test("each plan has a daily cap on lead searches that grows with the plan, and n
   const { leadSearchLimit, PLANS } = await import("../src/lib/plans.ts");
   assert.equal(leadSearchLimit("expired"), 0);
   assert.ok(leadSearchLimit("trial") > 0);
-  assert.ok(leadSearchLimit("trial") < leadSearchLimit("starter"));
-  assert.ok(leadSearchLimit("starter") < leadSearchLimit("pro"));
+  assert.ok(leadSearchLimit("trial") < leadSearchLimit("base"));
+  assert.ok(leadSearchLimit("base") < leadSearchLimit("pro"));
   assert.equal(leadSearchLimit("pro"), PLANS.pro.leadSearches);
 });

@@ -324,7 +324,7 @@ SIZES = [
       "One assistant for your email, leads, invoices and posts, at one price for your whole team. Free for 14 days.",
       ("Big-company help.", "Small-company price."),
       "Telos answers the email, follows up with leads and writes the reminders. Your whole team shares it for one price.",
-      ("This morning", "$49", "a month for your whole team", [("Gmail", "6 replies", "Drafts are written", "Needs your approval"), ("Google Calendar", "2 visits", "Booked for Thursday", "Done"), ("QuickBooks", "Invoice 1042", "Reminder is written", "Needs your approval"), ("Facebook", "Customer story", "Friday at 9:00", "Ready")]),
+      ("This morning", "$59", "a month for your whole team", [("Gmail", "6 replies", "Drafts are written", "Needs your approval"), ("Google Calendar", "2 visits", "Booked for Thursday", "Done"), ("QuickBooks", "Invoice 1042", "Reminder is written", "Needs your approval"), ("Facebook", "Customer story", "Friday at 9:00", "Ready")]),
       [("New leads hear back right away.", "Telos reads each message, checks your calendar and offers a time.", "leads", "Maya", "Any new leads?", "Two came in. Replies are ready with open times.",
         [("Gmail", "Dana Reyes", "Would like a quote", "Thu 10:30"), ("Gmail", "Marcus Lee", "Asked about prices", "Fri 9:00")], "Send both", ("Lead replies", "On each new lead", ["Read the message", "Checked the calendar", "Wrote the reply"])),
        ("Invoices that get paid sooner.", "Telos writes a friendly reminder for each open invoice, and you send it with one tap.", "billing", "Tom", "Who should I remind this week?", "Two customers. I kept both notes friendly.",

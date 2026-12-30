@@ -16,13 +16,13 @@ faqs:
   - q: "How can I pay less for Copy.ai?"
     a: "Switch to yearly billing when you know you'll stay, since Chat drops from $29 to $24 a month, a 20% saving. Fill all five seats so the cost per person stays low. Start on monthly billing first, because moving from yearly back to monthly needs a request to support. Copy.ai doesn't publish a startup or nonprofit discount."
   - q: "What is a good option for small businesses that need more than AI writing?"
-    a: "Morning Telos is a good option for small businesses that need more than AI writing. Its AI employees handle sales, support, scheduling, and marketing tasks. Midas follows up with your leads, and Cyrus sends your campaigns. Starter is $49/month after a 14-day free trial with no card. If you only need sales contact data, consider Apollo.io."
+    a: "Morning Telos is a good option for small businesses that need more than AI writing. Its AI employees handle sales, support, scheduling, and marketing tasks. Midas follows up with your leads, and Cyrus sends your campaigns. The plan is $59/month after a 14-day free trial with no card. If you only need sales contact data, consider Apollo.io."
 offer:
   kicker: "Morning Telos"
   title: "AI Employees for Sales and Email Marketing"
   text: "Midas follows up with your leads, and Cyrus writes and sends your campaigns in your voice."
   points:
-    - "Starter $49/month, Pro $149/month"
+    - "$59/month with 4,000 AI credits"
     - "Leads and quotes followed up"
     - "Campaigns sent from your own inbox"
     - "14-day free trial, no card"
@@ -154,7 +154,7 @@ Copy.ai charges one price for a five-seat workspace, while many AI tools charge 
 
 | Tool | Starting price | Free plan or trial | How it charges |
 |---|---|---|---|
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=copy-ai-pricing) (Starter) or $149/month (Pro) | 14-day free trial, no card | One monthly price for the workspace |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=copy-ai-pricing) with 4,000 AI credits | 14-day free trial, no card | One monthly price for the workspace |
 | Copy.ai | $24/month billed yearly or $29/month billed monthly | No free plan | One price for 5 seats |
 | Jasper | [$59/month per seat billed yearly](https://www.jasper.ai/pricing) or $69/month billed monthly | 7-day free trial, card needed | Per seat |
 | ChatGPT | [$20/month](https://chatgpt.com/pricing/) (Plus, billed monthly) | Free plan | Per person |

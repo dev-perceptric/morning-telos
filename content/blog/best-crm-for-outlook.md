@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up waiting for a yes (example data)"
     known_for: "Midas, an AI sales rep for your leads"
     best_for_short: "Small offices that need follow-up help"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small offices that need help answering email in Outlook. Midas, the AI sales rep, connects to your Outlook mail, identifies sales inquiries, and writes replies using your services and prices. Each lead is saved with a next step, so you can keep a simple record without a separate CRM. If you already use Salesforce, HubSpot, or Pipedrive, Midas can keep it current. Irene handles customer questions. You pay one price for the full office.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-outlook), one workspace price
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-outlook), one workspace price
+      - 10,000 credits: $149/month
     best_for: "Small offices on Outlook that need inquiries answered and quotes followed up without hiring."
 
   - name: "Microsoft Dynamics 365 Sales"

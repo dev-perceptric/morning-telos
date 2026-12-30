@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus's overview in Morning Telos listing keyword moves, AI mentions, and a content plan awaiting review (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Family-run door companies"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for garage door companies that need search planning and faster replies to web inquiries. Theseus, the AI SEO specialist, separates urgent repair searches from new door searches and plans a page for each. Cleo, the AI scheduling assistant, answers web inquiries with open times from your calendar. It suits family companies where the person who handles email also works on repair jobs. You pay one flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days with no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-garage-door-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-garage-door-companies)
+      - 10,000 credits: $149/month
     best_for: "Garage door companies that want search planning and quick email replies without adding office staff."
 
   - name: "BrightLocal"

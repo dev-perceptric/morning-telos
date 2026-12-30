@@ -156,7 +156,7 @@ Morning Telos is a team of 8 AI employees for small businesses, and two of them 
 
 ![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos isn't a cold email tool. It has no lead database, so it won't find leads for you, and it doesn't warm up inboxes. Midas and Cyrus send from the owner's own inbox, a few emails at a time, which suits a small list of real contacts. It also doesn't handle phone calls or texting. Starter is $49/month and Pro is $149/month, and the 14-day free trial needs no card.
+Morning Telos isn't a cold email tool. It has no lead database, so it won't find leads for you, and it doesn't warm up inboxes. Midas and Cyrus send from the owner's own inbox, a few emails at a time, which suits a small list of real contacts. It also doesn't handle phone calls or texting. The plan is $59/month with 4,000 AI credits, and the 14-day free trial needs no card.
 
 For examples of what to send after a first reply, see the [lead follow-up email templates](/blog/lead-follow-up-email-templates/).
 

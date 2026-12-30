@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for the owner's review (example data)"
     known_for: "Emails, posts, and intro call bookings"
     best_for_short: "Studio owners without marketing staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for studio owners that need help with emails, social posts, and intro bookings. Irene answers questions such as whether a class suits beginners, Cleo books intro calls on your calendar, and Cyrus writes to members who've stopped attending. It doesn't run class sign-ups or memberships, so most studios would pair it with one of the systems below.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mindbody-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mindbody-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Studio owners who want emails, social posts, and intro bookings handled for them."
 
   - name: "WellnessLiving"

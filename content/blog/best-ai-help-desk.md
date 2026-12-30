@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with drafted replies waiting for the owner's OK (example data)"
     known_for: "Drafted replies to customer emails"
     best_for_short: "Small teams with no support staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI support tool for small teams that need customer tickets answered without a dedicated support hire. Irene, the customer support employee, reads the inbox and writes the replies. Cleo handles bookings, and Midas follows up on quotes. It works inside your current email or help desk instead of replacing it, and one monthly price covers the whole workspace.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-help-desk)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-help-desk)
+      - 10,000 credits: $149/month
     best_for: "Small teams that want ticket replies drafted without hiring for support."
 
   - name: "Zendesk"
@@ -534,7 +534,7 @@ This example compares monthly totals for one support team. It assumes three peop
 - **Intercom:** Three Essential seats plus 300 outcomes comes to **$384**.
 - **Zendesk:** Three Suite Team seats include 15 resolutions. The other 285 at the [pay-as-you-go rate of $2.00](https://www.zendesk.com/pricing/) bring it to **$735**. If you commit to a volume up front, the rate drops to $1.50 and the total to about $593.
 
-Morning Telos isn't in this list because it's priced differently. You pay $49 or $149 for the whole workspace, and the work uses monthly AI credits that come with the plan.
+Morning Telos isn't in this list because it's priced differently. You pay $59 a month for the whole workspace, and the work uses monthly AI credits that come with the plan.
 
 The lowest total isn't always the best value. If the $384 tool solves 50 more tickets than the $300 one, it may be worth the difference. Use your own numbers, then ask the vendor to confirm the total in writing.
 

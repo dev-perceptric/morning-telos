@@ -66,8 +66,8 @@ test("spendWindowStart: the trial counts from its start, a paid plan from its bi
   assert.equal(spendWindowStart({ plan: "pro", status: "active", trial_ends_at: day(-40), period_start: day(-12) }, NOW), day(-12));
   // A period start older than a month (a missed webhook) or in the future counts the last 31 days.
   assert.equal(spendWindowStart({ plan: "pro", status: "active", trial_ends_at: day(-90), period_start: day(-60) }, NOW), day(-31));
-  assert.equal(spendWindowStart({ plan: "starter", status: "active", trial_ends_at: day(-90), period_start: day(2) }, NOW), day(-31));
-  assert.equal(spendWindowStart({ plan: "starter", status: "active", trial_ends_at: day(-90), period_start: null }, NOW), day(-31));
+  assert.equal(spendWindowStart({ plan: "base", status: "active", trial_ends_at: day(-90), period_start: day(2) }, NOW), day(-31));
+  assert.equal(spendWindowStart({ plan: "base", status: "active", trial_ends_at: day(-90), period_start: null }, NOW), day(-31));
 });
 
 test("aiBlock: expired plans stop, the allowance stops at its limit, under it runs", () => {
@@ -76,22 +76,22 @@ test("aiBlock: expired plans stop, the allowance stops at its limit, under it ru
   assert.equal(aiBlock(trial, PLANS.trial.aiAllowance - 0.01, NOW), null);
   assert.deepEqual(aiBlock(trial, PLANS.trial.aiAllowance, NOW), { reason: "allowance", text: CAP_MESSAGES.trialAllowance });
   assert.deepEqual(aiBlock({ ...trial, trial_ends_at: day(-1) }, 0, NOW), { reason: "expired", text: CAP_MESSAGES.trialOver });
-  const starter = { plan: "starter", status: "active", trial_ends_at: day(-30) };
-  assert.equal(aiBlock(starter, 11.99, NOW), null);
-  assert.deepEqual(aiBlock(starter, 12, NOW), { reason: "allowance", text: CAP_MESSAGES.allowance });
+  const base = { plan: "base", status: "active", trial_ends_at: day(-30) };
+  assert.equal(aiBlock(base, 19.99, NOW), null);
+  assert.deepEqual(aiBlock(base, 20, NOW), { reason: "allowance", text: CAP_MESSAGES.allowance });
   assert.equal(aiBlock({ plan: "pro", status: "past_due", trial_ends_at: day(-30) }, 49, NOW), null, "past due keeps the plan while Stripe retries");
   assert.deepEqual(aiBlock({ plan: "pro", status: "canceled", trial_ends_at: day(-30) }, 0, NOW), { reason: "expired", text: CAP_MESSAGES.stopped });
   assert.deepEqual(aiBlock({ plan: "pro", status: "unpaid", trial_ends_at: day(-30) }, 0, NOW), { reason: "expired", text: CAP_MESSAGES.stopped });
 });
 
 test("aiBlock: top-up credits keep the team working after the month's credits run out", () => {
-  const starter = { plan: "starter", status: "active", trial_ends_at: day(-30) };
-  assert.equal(aiBlock(starter, 12, NOW, 5), null);
-  assert.equal(aiBlock(starter, 16.99, NOW, 5), null);
-  assert.deepEqual(aiBlock(starter, 17, NOW, 5), { reason: "allowance", text: CAP_MESSAGES.allowance });
+  const base = { plan: "base", status: "active", trial_ends_at: day(-30) };
+  assert.equal(aiBlock(base, 20, NOW, 5), null);
+  assert.equal(aiBlock(base, 24.99, NOW, 5), null);
+  assert.deepEqual(aiBlock(base, 25, NOW, 5), { reason: "allowance", text: CAP_MESSAGES.allowance });
   // A bad balance counts as none.
-  assert.deepEqual(aiBlock(starter, 12, NOW, Number.NaN), { reason: "allowance", text: CAP_MESSAGES.allowance });
-  assert.deepEqual(aiBlock(starter, 12, NOW, -3), { reason: "allowance", text: CAP_MESSAGES.allowance });
+  assert.deepEqual(aiBlock(base, 20, NOW, Number.NaN), { reason: "allowance", text: CAP_MESSAGES.allowance });
+  assert.deepEqual(aiBlock(base, 20, NOW, -3), { reason: "allowance", text: CAP_MESSAGES.allowance });
   // Top-ups never bring back a plan that ended.
   assert.deepEqual(aiBlock({ plan: "pro", status: "canceled", trial_ends_at: day(-30) }, 0, NOW, 50), { reason: "expired", text: CAP_MESSAGES.stopped });
   assert.match(CAP_MESSAGES.allowance, /Buy more credits/);

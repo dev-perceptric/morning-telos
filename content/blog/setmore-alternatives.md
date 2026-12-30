@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (example data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Owners who handle booking questions"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Setmore alternative for small service businesses that need help with the messages around each booking. [Cleo](/ai-employees/ai-scheduling-assistant/), its AI scheduling assistant, suggests times from your calendar and sets up the visit. [Irene](/ai-employees/ai-customer-support/) drafts answers to common customer questions, and the wider team follows up with leads. It learns your services and hours from your website. You pay one monthly price for all of the AI employees, though there's no free plan.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=setmore-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=setmore-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small service businesses that spend a lot of time answering questions before a booking."
 
   - name: "Calendly"

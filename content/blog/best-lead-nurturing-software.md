@@ -15,7 +15,7 @@ entries:
     shot_alt: "Contacts page in Morning Telos showing one lead's story, from the first form to the follow-up Midas drafted (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Owners who follow up themselves"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is lead nurturing software for service businesses that need personal follow-up on every lead. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, reads what each lead wrote, drafts a reply, and follows up on open quotes. [Cyrus](/ai-employees/ai-email-marketing/) emails leads who need more time, and [Cleo](/ai-employees/ai-scheduling-assistant/) books the call when they're ready. It doesn't follow up by text or phone, and it isn't a scoring system for thousands of leads.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-nurturing-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-lead-nurturing-software)
+      - 10,000 credits: $149/month
     best_for: "Service businesses that want personal follow-up on every lead but have no time to write it."
 
   - name: "HubSpot"

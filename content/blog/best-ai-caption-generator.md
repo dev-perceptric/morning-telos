@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Captions written and scheduled by Leo"
     best_for_short: "Owners who want captions scheduled too"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI caption and social media assistant for small businesses that want posts written and scheduled for them. Its AI employee Leo writes each caption for the network it goes to and schedules it. Theseus finds the words people search for, and Midas follows up with leads. One flat price covers all eight AI employees. It doesn't create video subtitles.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-caption-generator)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-caption-generator)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want captions written for each network in their own voice and scheduled."
 
   - name: "Predis.ai"

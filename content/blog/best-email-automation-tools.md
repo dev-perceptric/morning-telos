@@ -15,7 +15,7 @@ entries:
     shot_alt: "The approvals page in Morning Telos, where a quote follow-up waits for the owner to say yes (example data)"
     known_for: "Cyrus, an AI email marketer"
     best_for_short: "Owners without time to write emails"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need follow-up emails written and sent without managing another app. Cyrus writes welcome, win-back, and campaign emails. Midas follows up on quotes and stops when people reply. Archon connects your apps and builds automations between them, so new leads don't wait in a form. Each email is written for the current situation instead of a fixed template. It doesn't support long timed sequences or abandoned cart triggers yet.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-automation-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-automation-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want follow-up emails written in the owner's voice."
 
   - name: "ActiveCampaign"

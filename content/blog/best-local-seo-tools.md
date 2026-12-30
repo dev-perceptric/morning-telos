@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with drafts waiting for the owner's OK (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Owners with limited time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a local SEO tool for small businesses that need the planning and drafting work done for them. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, finds what people nearby search for and plans pages around those terms. [Irene](/ai-employees/ai-customer-support/) drafts review requests and replies, and [Leo](/ai-employees/ai-social-media-manager/) writes social posts for your area. It doesn't include a map grid or directory sync, so it suits owners who want steady progress on content and reviews.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-local-seo-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-local-seo-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who know local search matters but don't have time to plan pages and request reviews."
 
   - name: "BrightLocal"

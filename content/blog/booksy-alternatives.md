@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and what happens next for each one (example data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Owners who want more repeat visits"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for shop owners who need help with marketing and client follow-up. Leo, the AI social media manager, plans the week's posts. Cleo, the AI scheduling assistant, answers emails about bookings, and Cyrus writes to clients who haven't visited in a while. It isn't a salon calendar or a client marketplace, so use it with Google Calendar, Calendly, or the salon app you already have.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=booksy-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=booksy-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Shop owners who already take bookings and want help with posts, replies, and win-back emails."
 
   - name: "Squire"

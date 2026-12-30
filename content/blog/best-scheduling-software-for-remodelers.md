@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page showing booking links for client visits (example data)"
     known_for: "AI scheduling for visits and quote follow-up"
     best_for_short: "Design visits and quote follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for remodelers who need first visits booked and quotes followed up. Cleo (scheduling) offers homeowners times for a visit and sends invites and reminders. Midas (sales) checks in after the quote, and Cyrus (email marketing) writes to past clients. It works with Gmail, Outlook, and Google Calendar. It suits small firms where one person sells and runs the jobs. It has no Gantt chart, subcontractor portal, or job costing, so keep a project tool for those.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-remodelers)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-remodelers)
+      - 10,000 credits: $149/month
     best_for: "Owner-led remodeling firms that handle visit requests, quote check-ins, and client emails after hours."
 
   - name: "Buildertrend"

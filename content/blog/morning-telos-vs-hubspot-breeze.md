@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than HubSpot Breeze?"
     a: "It depends on where you do your work. HubSpot Breeze suits businesses that run marketing, sales, and service inside HubSpot and want agents built into it. Morning Telos suits small businesses that want 8 ready-made AI employees working across their email, calendar, CRM, help desk, and social accounts."
   - q: "Which is cheaper, Morning Telos or HubSpot Breeze?"
-    a: "HubSpot has free tools for up to 2 users, and Starter Customer Platform lists at $20/month per seat. Professional costs $1,300/month billed annually for 6 seats. Many agents also use HubSpot Credits. Morning Telos costs $49/month on Starter or $149/month on Pro for the whole workspace, billed monthly, with monthly AI credits included (2,400 on Starter, 10,000 on Pro)."
+    a: "HubSpot has free tools for up to 2 users, and Starter Customer Platform lists at $20/month per seat. Professional costs $1,300/month billed annually for 6 seats. Many agents also use HubSpot Credits. Morning Telos costs $59/month with 4,000 AI credits for the whole workspace, billed monthly."
   - q: "Can I use Morning Telos with HubSpot?"
     a: "Yes. Midas, the Morning Telos sales rep, connects to HubSpot in one click. He replies to new leads, books the call, follows up on every quote, and keeps your HubSpot records up to date. You can keep HubSpot as your CRM and have the rest of the team handle support, campaigns, social posts, and app automations."
   - q: "Does Morning Telos or HubSpot Breeze have a free plan?"
-    a: "HubSpot has free tools at $0 for up to 2 users, with no credit card, and you can start Breeze Assistant for free. Morning Telos has no free plan. It offers a 14-day free trial with no card, then you choose Starter at $49/month or Pro at $149/month."
+    a: "HubSpot has free tools at $0 for up to 2 users, with no credit card, and you can start Breeze Assistant for free. Morning Telos has no free plan. It offers a 14-day free trial with no card, then it's $59/month."
   - q: "Which is best for small businesses that need more than a CRM assistant?"
     a: "Morning Telos is the better choice for most small businesses. Its AI employees cover leads, support, email, social posts, SEO, and app automations. If you need an agent that follows up on unpaid invoices or answers calls, HubSpot Breeze is the better fit."
 offer:
@@ -43,7 +43,7 @@ You can also use both together, and there's a section on how that works.
 | | Morning Telos | HubSpot Breeze |
 |---|---|---|
 | Best for | Small businesses that want AI employees across all their apps | Small and mid-size businesses that run on HubSpot |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-hubspot-breeze) for the workspace | Free tools at $0; [Starter Customer Platform lists at $20/month per seat](https://www.hubspot.com/pricing/suite) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-hubspot-breeze) for the workspace | Free tools at $0; [Starter Customer Platform lists at $20/month per seat](https://www.hubspot.com/pricing/suite) |
 | Free plan or trial | 14-day free trial, no card | Free tools for up to 2 users, no card |
 | Where it works | Gmail or Outlook, calendars, 3 CRMs, 2 help desks, Slack, 8 social networks | Inside the HubSpot CRM |
 | Customer questions | Email and help desk replies; no phone, texting, or website chat | Customer Agent on chat, email, forms, and calls |
@@ -136,10 +136,10 @@ Many AI features and agents use HubSpot Credits. You can buy credit packs or pay
 Morning Telos's plans:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
 
-Morning Telos bills monthly for the whole workspace. Every plan includes all 8 AI employees, with no charge per seat, and comes with monthly AI credits for the work they do (2,400 on Starter, 10,000 on Pro).
+Morning Telos bills monthly for the whole workspace. The price includes all 8 AI employees, with no charge per seat, and comes with 4,000 AI credits a month for the work they do.
 
 **Bottom line:** HubSpot costs less to start for one or two people, because of its free tools. Morning Telos has a more predictable price as your team grows.
 

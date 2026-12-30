@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing one customer's emails, calendar visit and quote in order (example data)"
     known_for: "AI lead replies through Gmail"
     best_for_short: "Small teams that use Gmail and Calendar"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for Google Workspace users who want help with customer follow-up. You connect Gmail and Google Calendar, and each customer gets a page that lists emails and visits in order. Midas drafts replies and quote reminders, and Cleo offers times that are free on your calendar. It has fewer sales forecasting and custom record features than a traditional CRM.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-google-workspace), with 2,400 AI credits a month
-      - Pro: $149/month, with 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-google-workspace), with 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Small companies that work mainly in Gmail and Google Calendar and want follow-up messages written for them."
 
   - name: "Copper"

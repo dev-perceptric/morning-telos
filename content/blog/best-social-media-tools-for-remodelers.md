@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Social Media page in Morning Telos, showing what Leo published this week and what still needs a review (example data)"
     known_for: "Social posts planned and written by AI"
     best_for_short: "Firms with little time to post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and sales team for remodeling firms that need regular posts and consistent follow-up. Leo, the social media manager, turns your notes and project photos into posts, so one bathroom can supply several weeks of content. When a homeowner emails after seeing your work, Cleo offers times for a site visit. Midas, the sales rep, follows up while they decide, which can take months. All of them learn your business from the start.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-remodelers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-remodelers)
+      - 10,000 credits: $149/month
     best_for: "Remodelers that have project photos but no time to write and schedule posts."
 
   - name: "Later"
@@ -354,7 +354,7 @@ faqs:
   - q: "Do I need the homeowner's permission to post their remodel?"
     a: "Yes, ask every time, and get permission in writing. The easiest moment is at contract signing, with a line covering photos before, during, and after the work. Offer choices, such as interiors only or no street name. If a professional photographer took the shots, check your agreement with them too, since they usually own the images unless you've agreed otherwise."
   - q: "How much do social media tools for remodelers cost?"
-    a: "You can start for free with Meta Business Suite, Pinterest, and the free plans of Planoly or Linktree. Paid schedulers on this list mostly run from $12 to about $50 a month. Morning Telos starts at $49 a month for the whole workspace, and that includes help with email follow-up and booking site visits as well as posts."
+    a: "You can start for free with Meta Business Suite, Pinterest, and the free plans of Planoly or Linktree. Paid schedulers on this list mostly run from $12 to about $50 a month. Morning Telos starts at $59 a month for the whole workspace, and that includes help with email follow-up and booking site visits as well as posts."
   - q: "What's the best tool if I want more than a posting calendar?"
     a: "Morning Telos is the best choice if you want more than a posting calendar. Its AI employees write the posts, reply to homeowners by email, and book site visits. If your main problem is keeping track of job photos from several crews, CompanyCam is made for that, and you can use the two together."
 offer:

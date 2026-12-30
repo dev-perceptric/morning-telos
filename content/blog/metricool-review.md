@@ -142,7 +142,7 @@ Metricool isn't the best fit if several people answer messages all day, or if yo
 
 Businesses usually leave Metricool because they've outgrown its inbox or don't have time to create the posts. These four tools cover both needs.
 
-1. **[Morning Telos](/)**: AI employees for marketing, sales, and support at one flat monthly price. [Leo](/ai-employees/ai-social-media-manager/) writes next week's posts and sends a report in plain language. It's $49/month on Starter, with a 14-day free trial and no card. The report is a short summary, so you may want to keep Metricool Free for detailed data.
+1. **[Morning Telos](/)**: AI employees for marketing, sales, and support at one flat monthly price. [Leo](/ai-employees/ai-social-media-manager/) writes next week's posts and sends a report in plain language. It's $59/month, with a 14-day free trial and no card. The report is a short summary, so you may want to keep Metricool Free for detailed data.
 2. **[Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=metricool-review)**: A social media scheduler from the team behind Morning Telos, with X among its 14 networks and one inbox for comments. Its agent can draft a week of posts. Plans start at $15/month.
 3. **[Agorapulse](https://www.agorapulse.com/)**: A more advanced inbox for teams that share the replies, from [$99/month per user](https://www.agorapulse.com/pricing/), or $79 with yearly billing.
 4. **[Buffer](https://buffer.com/)**: A simpler scheduler, with a free plan for 3 channels and paid plans from [$6/month per channel](https://buffer.com/pricing). It's a good option if you don't use most of Metricool's features.

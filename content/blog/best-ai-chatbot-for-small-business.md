@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page showing the eight AI employees and their jobs (example data)"
     known_for: "AI support, sales, and scheduling"
     best_for_short: "Owners with limited time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI assistant for small business owners that need tasks completed as well as questions answered. You assign work to its AI employees in chat. Irene replies to customer emails, Midas follows up with leads and quotes, and Cleo books meetings. They work in the email and calendar you already use, and one flat price covers the whole workspace. It doesn't include a chat widget for your website.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Owners who want one place to delegate customer support, sales follow-up, and scheduling."
 
   - name: "Tidio"
@@ -486,7 +486,7 @@ offer:
   points:
     - "No prompt writing skills needed"
     - "Support, sales, scheduling, and social in one place"
-    - "$49 a month for the whole workspace"
+    - "$59 a month for the whole workspace"
     - "14 days free, no card"
   cta: "Start your free trial"
 ---
@@ -576,9 +576,9 @@ Small business chatbots cost from $0 to about $150 a month, depending on the fea
 
 **Free:** Use tawk.to on your website, or Shopify Inbox if you have a Shopify store, plus the free version of ChatGPT, Claude, or Gemini for yourself. This setup is enough to test for a month, but you'll answer more questions by hand.
 
-**Under $50 a month:** Most plans with useful AI features start here. Tidio with Lyro is $33. Smartsupp's Solo plan with its AI is $36, and HelpCrunch Pro is $25. ChatGPT Plus is $20. Morning Telos and MagpieReply both start at $49, and Morning Telos's price covers the whole workspace.
+**Under $50 a month:** Most plans with useful AI features start here. Tidio with Lyro is $33. Smartsupp's Solo plan with its AI is $36, and HelpCrunch Pro is $25. ChatGPT Plus is $20. MagpieReply starts at $49 and Morning Telos at $59, and Morning Telos's price covers the whole workspace.
 
-**Around $80 to $150 a month:** This budget covers both website chat and internal work. For example, Tidio with Lyro on your website and Morning Telos for your email and follow-ups comes to $82. For busier companies, Morning Telos Pro is $149 with more AI credits.
+**Around $80 to $150 a month:** This budget covers both website chat and internal work. For example, Tidio with Lyro on your website and Morning Telos for your email and follow-ups comes to $82. For busier companies, Morning Telos is $149 with 10,000 AI credits a month.
 
 Stay at each level for a full month before you upgrade. By then you'll know which features are missing and worth paying for.
 

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Routines page in Morning Telos with a weekly schedule that includes review requests (example data)"
     known_for: "Replies based on your own policies"
     best_for_short: "Small and midsize managers"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI review management tool for small and midsize property managers that need help writing requests and replies. Irene, its AI customer support employee, drafts review requests after repairs, replies to reviews, and answers to resident emails. Midas follows up with property owners, and Leo drafts social posts. The price is flat, however many doors you manage. Requests go by email only, and you post each reply to Google yourself.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-property-managers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-property-managers)
+      - 10,000 credits: $149/month
     best_for: "Independent property managers who need help with reviews, resident email, and owner follow-up."
 
   - name: "Respage"

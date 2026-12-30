@@ -143,7 +143,7 @@ GoHighLevel and HubSpot both store your leads, but someone still has to write to
 
 Morning Telos does that work for you. It gives you 8 AI employees with set roles. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), connects to your email and HubSpot, drafts a reply to each new lead, and follows up when a lead doesn't answer. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), checks your connected tools and tells you each morning what needs a decision.
 
-It costs [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gohighlevel-vs-hubspot-crm) on Starter or $149/month on Pro for everyone in the business, and each plan includes monthly AI credits. A very small team can combine HubSpot's free CRM with Morning Telos. For texting, funnels, or a website, you'd still need GoHighLevel.
+It costs [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gohighlevel-vs-hubspot-crm) with 4,000 AI credits for everyone in the business, and each plan includes monthly AI credits. A very small team can combine HubSpot's free CRM with Morning Telos. For texting, funnels, or a website, you'd still need GoHighLevel.
 
 ## GoHighLevel or HubSpot CRM: Which Should You Pick?
 

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page summing up a week of work by the AI team (example data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Businesses with recurring daily work"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need help with recurring work instead of one-off projects. Its eight AI employees handle ongoing tasks, such as answering customers, following up with leads, and scheduling social posts. You assign a job once, and they keep doing it without a new prompt each day. The price is flat and includes monthly AI credits. It doesn't produce long research reports or slide decks.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=manus-alternatives), 2,400 AI credits a month
-      - Pro: $149/month, 10,000 AI credits a month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=manus-alternatives), 4,000 AI credits a month
+      - 10,000 credits: $149/month
     best_for: "Small businesses that need the same customer and marketing tasks done every week."
 
   - name: "ChatGPT"

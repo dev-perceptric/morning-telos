@@ -14,7 +14,7 @@ export async function POST(request: Request) {
   const db = adminClient();
   if (!db) return Response.json({ error: "Add SUPABASE_SECRET_KEY to the server's settings." }, { status: 500 });
   const plan = body.plan;
-  if (!isPaidPlan(plan)) return Response.json({ error: "Pick Starter or Pro." }, { status: 400 });
+  if (!isPaidPlan(plan)) return Response.json({ error: "Pick how many credits you want a month." }, { status: 400 });
 
   const { data: ws, error } = await db.from("workspaces").select("id, name, plan, status, trial_ends_at, stripe_customer_id, stripe_subscription_id").eq("id", body.workspaceId).maybeSingle();
   if (error) return routeError(error, "billing-checkout", "We couldn't open checkout. Try again.");

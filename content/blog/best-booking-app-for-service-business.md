@@ -15,7 +15,7 @@ entries:
     shot_alt: "Meetings page in Morning Telos with booking links and this week's visits (example data)"
     known_for: "Email inquiries turned into booked jobs"
     best_for_short: "Owners who get inquiries by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for service businesses that need email inquiries answered and turned into bookings. Midas (sales) replies to new leads, Cleo (scheduling) finds an open time and books the visit, and Irene (customer support) handles questions from existing customers. Archon (automation) sends form leads to your CRM. All of them are included in one flat price per workspace. It needs Google Calendar or Calendly to see your open times, and it doesn't answer calls or send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-booking-app-for-service-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-booking-app-for-service-business)
+      - 10,000 credits: $149/month
     best_for: "Owners whose customers email or fill in a form first, and who want the reply and the booking handled together."
 
   - name: "RiseLocale"

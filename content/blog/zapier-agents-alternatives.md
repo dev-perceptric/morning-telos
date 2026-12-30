@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a morning briefing, quote follow-ups, and review requests on a weekly schedule (example data)"
     known_for: "Automations built from a chat request"
     best_for_short: "Owners who don't want to build agents"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small business owners who want agents without building them. Each employee has a set role, and you start a job by sending a chat message. Archon, who builds automations, connects your apps and tests each one. Alexander, the chief of staff, answers questions about your business numbers. Repeated work becomes a Routine on a weekly schedule. It has no builder for creating your own agents.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-agents-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-agents-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who want AI agents with roles already set up."
 
   - name: "Make"

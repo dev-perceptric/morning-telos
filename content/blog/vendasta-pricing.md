@@ -16,13 +16,13 @@ faqs:
   - q: "How can I pay less for Vendasta?"
     a: "Pick a plan whose minimum your client orders will cover. Ask about seat-based wholesale discounts and volume commitments, which show under My billing. Partners with very high volume can get Stairstep billing, which lowers the wholesale cost per unit. vCash credits and credit memos apply automatically to later purchases, and CRM AI has unlimited seats."
   - q: "What is a good option for small businesses that need more than a reseller platform?"
-    a: "Morning Telos is a strong option for a business buying for itself. It's an AI team that handles lead replies, social posts, and weekly numbers for one flat monthly price. Starter is $49/month and Pro is $149/month after a 14-day free trial. For agency website work only, look at Duda."
+    a: "Morning Telos is a strong option for a business buying for itself. It's an AI team that handles lead replies, social posts, and weekly numbers for one flat monthly price. The plan is $59/month with 4,000 AI credits after a 14-day free trial. For agency website work only, look at Duda."
 offer:
   kicker: "Morning Telos"
   title: "An AI team for one flat monthly price"
   text: "Midas follows up with your leads, and Alexander answers questions about the business with real numbers."
   points:
-    - "Starter $49/month, Pro $149/month"
+    - "$59/month with 4,000 AI credits"
     - "Billed monthly, no sales call"
     - "Runs on the days you choose"
     - "14-day free trial, no card"
@@ -219,7 +219,7 @@ Vendasta sets a monthly minimum that your client orders count toward. Other tool
 | Tool | Starting price | Free plan or trial | How it charges |
 |---|---|---|---|
 | Vendasta | [$99/month minimum](https://www.vendasta.com/pricing/) billed monthly | Free partner tier; 14-day free trial, no card | Monthly minimum per partner, met by wholesale orders per client account |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Flat monthly price for one business |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup) with 4,000 AI credits | 14-day free trial, no card | Flat monthly price for one business |
 | GoHighLevel | [$97/month](https://www.gohighlevel.com/pricing) billed monthly | 14-day free trial | Per agency account, plus wallet usage |
 | Duda | [$19/month billed annually](https://www.duda.co/pricing) ($25/month billed monthly) | 14-day free trial, no card | Per account, by sites and seats |
 | Grade.us | [$99/month for 1 location](https://www.grade.us/home/plans/) | 14-day free trial, no card | Per location; Agency plan is custom |
@@ -246,4 +246,4 @@ Vendasta's paid plans start at a $99/month minimum on Starter. Professional is $
 
 Include the January 1, 2027 change in your budget, when Conversations AI moves to AI Credits.
 
-If you're a business owner buying for your own company, Morning Telos is a simpler option. Its AI employees reply to leads, follow up on quotes, write emails, and plan social posts for one flat monthly price, starting at $49/month. You can try it free for 14 days with no card.
+If you're a business owner buying for your own company, Morning Telos is a simpler option. Its AI employees reply to leads, follow up on quotes, write emails, and plan social posts for one flat monthly price, starting at $59/month. You can try it free for 14 days with no card.

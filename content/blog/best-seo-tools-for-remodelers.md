@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos SEO specialist page with keyword positions, site visits, and a monthly content plan to approve (example data)"
     known_for: "SEO planning with lead follow-up"
     best_for_short: "Design-build owners with limited time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an SEO planning and follow-up tool for remodelers that don't have time to manage another app. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, finds the kitchen, bath, and addition searches that come from serious buyers and plans pages to answer them. [Midas](/ai-employees/ai-sales-rep/) stays in touch with each lead by email while they decide, and [Leo](/ai-employees/ai-social-media-manager/) writes social posts. You or a writer still need to create the finished pages.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, and no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-remodelers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-remodelers)
+      - 10,000 credits: $149/month
     best_for: "Remodelers that want search planning and regular lead follow-up in one tool during a long sales cycle."
 
   - name: "Ahrefs"

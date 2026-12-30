@@ -153,7 +153,7 @@ Morning Telos gives a small business 8 AI employees with set jobs, so there's no
 
 Routines cover many of the jobs owners build in Zapier or n8n. A Routine repeats a job on a schedule, such as a Monday report or a weekly plan of posts. Each job follows a Skill, a playbook you can copy and edit. Apps connect in one click, with no API keys to paste.
 
-Morning Telos has limits here. It isn't a workflow builder or a custom agent builder, and its app list is fixed: Gmail, Outlook, Slack, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, and the main social networks. If you need to sync data between two niche apps, Zapier or n8n is the right tool. Starter is $49/month and Pro is $149/month, and the 14-day free trial needs no card. For more options, see the list of [Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/).
+Morning Telos has limits here. It isn't a workflow builder or a custom agent builder, and its app list is fixed: Gmail, Outlook, Slack, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, and the main social networks. If you need to sync data between two niche apps, Zapier or n8n is the right tool. The plan is $59/month with 4,000 AI credits, and the 14-day free trial needs no card. For more options, see the list of [Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/).
 
 ## Which Should You Choose, Zapier or n8n?
 

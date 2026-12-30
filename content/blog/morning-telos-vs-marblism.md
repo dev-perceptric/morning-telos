@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Marblism?"
     a: "It depends on the job. Marblism is the better choice if you need an AI receptionist on your phone line or a big lead database for cold outreach. Morning Telos is the better choice if you want help with the customers and leads you already have, across your inbox, CRM, help desk, social posts, and website."
   - q: "Which is cheaper, Morning Telos or Marblism?"
-    a: "Marblism has the lower starting price. Its plan costs $24/month billed yearly or $44/month billed monthly, with 50 hours of AI work. Morning Telos costs $49/month for Starter or $149/month for Pro, billed monthly. Marblism requires payment first, while Morning Telos gives you 14 free days with no card."
+    a: "Marblism has the lower starting price. Its plan costs $24/month billed yearly or $44/month billed monthly, with 50 hours of AI work. Morning Telos costs $59/month with 4,000 AI credits, billed monthly. Marblism requires payment first, while Morning Telos gives you 14 free days with no card."
   - q: "Can I switch from Marblism to Morning Telos?"
     a: "Yes. Start the Morning Telos free trial while your Marblism plan is still active. Add your website so it learns your services, then connect your inbox, calendar, and CRM. Run both side by side for a week. If you rely on Rachel for calls, keep a phone answering service, since Morning Telos does not take calls."
   - q: "Does Morning Telos or Marblism have a free plan?"
@@ -43,7 +43,7 @@ It also compares prices, trial terms, and what each AI employee does, so you can
 | | Morning Telos | Marblism |
 |---|---|---|
 | Best for | Small businesses that want follow-up, support, and marketing done in their own apps | Solo founders and small teams that want phone answering and cold outreach in one low-cost plan |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-marblism) | [$24/month billed yearly](https://www.marblism.com/pricing) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-marblism) | [$24/month billed yearly](https://www.marblism.com/pricing) |
 | Free plan or trial | 14-day free trial, no card | No free trial, 7-day money-back guarantee |
 | Phone answering | No | Yes, Rachel answers calls 24/7 |
 | Finding new leads | Works the leads you already have | Stan searches 700M+ contacts |
@@ -130,7 +130,7 @@ If you don't have a website yet, Walter can build one quickly. If you already ha
 
 Marblism's plan includes all seven workers and 50 hours of AI work a month. It costs [$24/month billed yearly](https://www.marblism.com/pricing), $33/month billed quarterly, or $44/month billed monthly. Team members and extra businesses are free. Hours reset each month and don't roll over. There are no one-off top-ups, so more hours means a bigger plan. For a full breakdown of every hour level, see the [Marblism pricing guide](/blog/marblism-pricing/).
 
-Morning Telos has two plans, billed monthly. Starter costs $49/month. Pro costs $149/month and adds a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15.
+Morning Telos has one plan, billed monthly. It costs $59/month with 4,000 AI credits. You can pick more credits, such as 10,000 for $149/month, and then Theseus tracks 40 AI questions instead of 15.
 
 ![Marblism plans page](/img/blog/shots/marblism-pricing.webp)
 

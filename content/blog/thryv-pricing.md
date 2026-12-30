@@ -16,14 +16,14 @@ faqs:
   - q: "How can I pay less for Thryv?"
     a: "To pay less for Thryv, use the free 30-day trial first, then choose Starter if listings and reviews are your main need. Once you're sure, yearly billing saves $168 a year on Starter and $708 on Signature. Ask whether your plan has an onboarding fee and if it can be waived. Businesses with a lot of card payments can also ask about ThryvPay VIP rates."
   - q: "What is a good option for small businesses that need more than a CRM?"
-    a: "Morning Telos is a good option for small businesses that need more than a CRM. Its AI team handles lead replies, quote follow-ups, emails, and social posts for one flat monthly price. Starter is $49/month after a 14-day free trial. If you want two-way texting and funnels you build yourself, GoHighLevel starts at $97/month."
+    a: "Morning Telos is a good option for small businesses that need more than a CRM. Its AI team handles lead replies, quote follow-ups, emails, and social posts for one flat monthly price. The plan is $59/month after a 14-day free trial. If you want two-way texting and funnels you build yourself, GoHighLevel starts at $97/month."
 offer:
   kicker: "Morning Telos"
   title: "One flat price with an AI team"
   text: "Morning Telos charges one flat price for your whole workspace and bills monthly. Its AI team answers leads, follows up on quotes, and plans your posts."
   points:
-    - "Starter $49/month, Pro $149/month"
-    - "8 AI employees on every plan"
+    - "$59/month with 4,000 AI credits"
+    - "8 AI employees included"
     - "Runs on the days you choose"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -207,7 +207,7 @@ Thryv Starter costs about the same as GoHighLevel, though the two have very diff
 | Tool | Starting price | Free plan or trial | Contract |
 |---|---|---|---|
 | Thryv | [$99/month billed monthly](https://www.thryv.com/pricing/) (Starter) | 30-day free trial, no card | 6-month term that auto-renews; check your order form |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup) Starter, $149/month Pro | 14-day free trial, no card | Billed monthly |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup) with 4,000 AI credits | 14-day free trial, no card | Billed monthly |
 | GoHighLevel | [$97/month billed monthly](https://www.gohighlevel.com/pricing) | 14-day free trial | Month to month, plus usage |
 | Keap | [$299/month billed monthly](https://keap.com/pricing) for 2 users | Free trial, no card | Billed monthly |
 | Housecall Pro | [$79/month for 1 user](https://www.housecallpro.com/pricing/) (Basic), or $59/month billed annually in many trades | 14-day free trial, no card | No long-term contract |
@@ -217,7 +217,7 @@ Thryv Starter costs about the same as GoHighLevel, though the two have very diff
 
 Each alternative suits a different need:
 
-- **For lead and quote follow-up,** Morning Telos starts at about half the price of Thryv Starter and bills monthly. Its AI team replies to leads, follows up on quotes, writes emails, and plans posts. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with data from your connected apps. It doesn't take payments, send invoices, manage listings, text, or take calls, so it won't replace Business Center.
+- **For lead and quote follow-up,** Morning Telos starts at $59 a month, against $99 for Thryv Starter, and bills monthly. Its AI team replies to leads, follows up on quotes, writes emails, and plans posts. [Alexander](/ai-employees/ai-chief-of-staff/), its chief of staff, answers questions about your business with data from your connected apps. It doesn't take payments, send invoices, manage listings, text, or take calls, so it won't replace Business Center.
 - **For funnels and texting at a similar price,** GoHighLevel starts at $97/month. The [GoHighLevel pricing guide](/blog/gohighlevel-pricing/) shows how its usage charges add up.
 - **For jobs, estimates, and invoices,** Housecall Pro is built for home service businesses and has a free trial.
 - **For texting leads and reviews,** Podium is a specialized choice with a higher starting price.

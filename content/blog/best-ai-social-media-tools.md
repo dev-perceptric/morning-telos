@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "Leo, who plans and writes a week of posts"
     best_for_short: "Planning, writing, and scheduling in one tool"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI social media tool for small businesses that want one tool to plan, write, and publish their posts. [Leo](/ai-employees/ai-social-media-manager/), its AI social media employee, plans the week, writes the posts, schedules them to eight networks, and reports what works. The plan also includes AI employees for email, leads, and customer support. It doesn't post to Google Business Profile, and there's no free plan after the trial.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-social-media-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-social-media-tools)
+      - 10,000 credits: $149/month
     best_for: "Owners who want one AI employee to cover planning, captions, scheduling, and reports."
 
   - name: "Predis.ai"
@@ -575,7 +575,7 @@ Check how a tool counts AI use as well as its plan price, because heavy use can 
 - **Monthly AI credits:** Later gives 5, 50, or 100 credits a month by plan, and 100 more cost $3.75/month billed yearly. Sprout Social includes 100 Trellis credits per seat, and Trellis Plus adds 1,000 for $28/month per seat billed yearly.
 - **Credit packs:** Vista Social sells extra AI credits at $10/month per 1,000. Predis.ai sells extra credits for $29/month.
 - **Credits tied to video:** CapCut Pro includes 1,200 AI credits a month. Descript's Hobbyist plan has 10 media hours and 400 AI credits a month, and OpusClip's Starter plan has 150 credits.
-- **A flat monthly price:** Morning Telos costs $49/month for Starter or $149/month for Pro, and Pro adds a larger monthly AI allowance.
+- **A flat monthly price:** Morning Telos costs $59/month with 4,000 AI credits, and bigger credit sizes suit busier teams.
 
 Before you sign up, ask how many credits one normal task uses, like one caption or one minute of video. Then multiply by the number of tasks in a busy month.
 

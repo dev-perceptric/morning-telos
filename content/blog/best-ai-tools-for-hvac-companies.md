@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI sales rep for quote follow-up"
     best_for_short: "Quote follow-up and posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for HVAC companies that need consistent quote follow-up and marketing without hiring office staff. Midas, the AI sales rep, follows up on every replacement quote. Leo plans and schedules social posts for each season, and Cyrus writes email campaigns. All of the AI employees are included in one flat monthly price. It works best for owners who already have a way to answer calls and dispatch techs.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hvac-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hvac-companies)
+      - 10,000 credits: $149/month
     best_for: "HVAC owners who want replacement quotes followed up and seasonal posts planned."
 
   - name: "ServiceTitan"
@@ -598,7 +598,7 @@ Vendors charge for AI in different ways, so two tools with similar features can 
 - **AI as an add-on:** Housecall Pro's CSR AI, Workiz's Genius tools, Podium's AI Employee, and Jobber's Receptionist all cost extra. Receptionist is $99 a month, and CallRail's Voice Assist starts at $95 a month on top of Lead Tracking.
 - **Usage:** CallRail charges for extra numbers and minutes. ChatGPT and Canva set usage limits on each plan.
 - **Unlimited users:** Service Fusion includes unlimited users on every plan, which helps if you hire for summer.
-- **Flat monthly price:** Morning Telos costs $49 a month for Starter or $149 a month for Pro, with the whole AI team included. Pro adds a larger monthly AI allowance.
+- **Flat monthly price:** Morning Telos costs $59 a month with 4,000 AI credits, with the whole AI team included. Bigger credit sizes suit busier teams.
 
 [[OFFER]]
 

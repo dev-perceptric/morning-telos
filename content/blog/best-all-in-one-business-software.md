@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Small businesses short on staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need daily work done across the apps they already use. Alexander, the chief of staff, plans the week and reports on your numbers. Midas replies to leads, Irene answers customers, and Archon connects your apps. It doesn't include a dispatch board, invoicing, or payments, so field service businesses should pair it with a job management app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-all-in-one-business-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-all-in-one-business-software)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI employees to handle leads, customers, email, and social posts across their current apps."
 
   - name: "GoHighLevel"

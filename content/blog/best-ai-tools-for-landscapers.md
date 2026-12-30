@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "Eight AI employees for office work"
     best_for_short: "Landscapers short on office time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for landscapers who need help with estimates, client emails, and marketing. Midas (sales) replies to estimate requests and follows up on open quotes. Alexander (chief of staff) reports on the season with real numbers, and Cyrus (email marketing) writes renewal emails. The team learns your services from your website and keeps working in weeks when you're fully booked. It suits owners who want help with office work. It isn't a field service app, so you need separate software for routes and invoices.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-landscapers)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-landscapers)
+      - 10,000 credits: $149/month
     best_for: "Landscaping companies that want AI to handle estimate follow-ups, client emails, and marketing."
 
   - name: "Jobber"

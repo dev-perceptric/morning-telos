@@ -15,7 +15,7 @@ entries:
     shot_alt: "Team page in Morning Telos with all eight AI employees (example data)"
     known_for: "AI drafts for posts and general replies"
     best_for_short: "Surgeon-owned practices"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for plastic surgeons that need help with educational posts, topics, and general review replies. Leo drafts social posts about subjects such as recovery, and Theseus researches what people ask before a consult. The team can also draft general replies that you keep on file. You approve each draft before it's published. It doesn't connect to patient records or send review requests by text, so use it alongside your practice software.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-plastic-surgeons)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-plastic-surgeons)
+      - 10,000 credits: $149/month
     best_for: "Plastic surgeons who want help with public posts and topics, and already have practice software for patient records."
 
   - name: "PatientNow"

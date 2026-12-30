@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the social media employee in Morning Telos, with his results and next week's drafts (example data)"
     known_for: "A week of posts, planned and written"
     best_for_short: "Installers with little time to write"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for local solar installers that need regular posts and help with the questions those posts bring in. Leo drafts posts about bills, batteries, and completed roofs. Irene writes replies to emailed questions, and Midas follows up with homeowners who asked for a proposal and didn't respond. One flat price covers the whole office. It doesn't answer phones or produce shade reports.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-solar-installers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-solar-installers)
+      - 10,000 credits: $149/month
     best_for: "Local installers who want regular, accurate posts and help answering the questions that follow."
 
   - name: "Hootsuite"

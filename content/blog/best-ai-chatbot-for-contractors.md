@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "Answers written from your own policies"
     best_for_short: "Contractors who run on email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for contractors that need client emails answered, site visits booked, and bids followed up. Irene answers project inquiries in your inbox, Cleo books visits on your calendar, and Midas follows up every bid. The work happens in email and the calendar, so there's no chat window, phone line, or texting. It suits builders and remodelers who want written questions handled without hiring an office manager.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-contractors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-contractors)
+      - 10,000 credits: $149/month
     best_for: "Contractors who get leads and client questions by email and want replies and site visits handled."
 
   - name: "Tidio"

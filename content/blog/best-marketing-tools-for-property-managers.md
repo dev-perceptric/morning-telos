@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos contacts page with each lead and the next step beside it (example data)"
     known_for: "AI employees for owner leads and posts"
     best_for_short: "Small firms marketing to owners and renters"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing tool for property management companies that need more owner contracts and don't have a marketing person. Midas, its AI sales rep, replies to rental owners and prepares follow-ups. Leo, its AI social media manager, writes posts for vacant units, and Cyrus writes a monthly email to owners. The price stays the same as your door count grows. It doesn't send units to rental listing sites, so you'll need a separate tool for that.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-property-managers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-property-managers)
+      - 10,000 credits: $149/month
     best_for: "Property management companies that want more doors and don't have a marketing person."
 
   - name: "Buildium"

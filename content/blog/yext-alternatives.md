@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Morning Telos team page with eight AI employees and their jobs (example data)"
     known_for: "Lead replies and content plans"
     best_for_short: "Shops whose listings are correct"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses whose listings are already correct and that need help winning more local customers. Theseus, the SEO specialist, checks what AI assistants say about you and plans content. Midas, the sales rep, drafts replies to new inquiries. It doesn't manage listings, so you'd pair it with a one-time cleanup. One flat price covers the workspace, with no fee per seat.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=yext-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=yext-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners with one or two shops whose address is right everywhere but whose follow-up is slow."
 
   - name: "BrightLocal"

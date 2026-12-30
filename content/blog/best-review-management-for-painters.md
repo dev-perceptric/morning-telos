@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI-written review requests and reply drafts"
     best_for_short: "Painters without office help"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for painters who need more recent reviews without hiring office help. Cyrus (email marketing) emails review requests to homeowners after the final walkthrough, and the team drafts a reply for each new review. Midas (sales) follows up on open estimates. The team learns your services and towns from your website. Review requests go out by email only, and you post the replies on Google yourself. One flat price covers all of this work.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-painters)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-painters)
+      - 10,000 credits: $149/month
     best_for: "Painting contractors who want review requests and reply drafts written for them and sent from their own inbox."
 
   - name: "Birdeye"

@@ -284,7 +284,7 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 
 ## sintra-ai-vs-manus
 - How many credits a typical Manus task uses isn't published, so the post suggests testing on the free plan.
-- Morning Telos plans include monthly AI credits (web/src/lib/plans.ts: 2,400 on Starter, 10,000 on Pro, top-ups from $10). docs/blog-guide.md and many older posts don't mention this, and some call the price "flat".
+- Morning Telos plans include monthly AI credits (web/src/lib/plans.ts: 4,000 for $59, 10,000 for $149, 20,000 for $295, top-ups from $20). docs/blog-guide.md and many older posts don't mention this, and some call the price "flat".
 
 ## best-social-media-tools-for-cleaning-business
 - Nextdoor's own pages differ on whether local deals are free. The post only calls the Business Page free.

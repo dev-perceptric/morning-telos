@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "AI team that plans and writes marketing"
     best_for_short: "Owners delegating marketing goals"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing agent team for small businesses that need multi-step marketing work done from one request. You give a goal to Alexander, the chief of staff, who splits it into jobs for Leo on social media, Cyrus on email, and Theseus on search. The roles are ready-made, so there are no agents to design, but there's also no custom agent builder. Plans have a flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-marketing-agents)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-marketing-agents)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want to delegate a marketing goal to a ready-made AI team."
 
   - name: "Sintra AI"

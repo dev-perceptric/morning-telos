@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Contacts page in Morning Telos showing one lead's follow-up history (example data)"
     known_for: "Emails written in your voice"
     best_for_short: "Solo agents short on admin time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for real estate agents who need help writing and answering email. Cyrus writes your monthly update and sends it from your own address, Midas drafts replies to buyers and sellers and follows up, and Cleo offers times for a showing. It suits solo agents and small teams. It doesn't pull MLS data, and large farm lists need a separate bulk email tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-real-estate-agents)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-real-estate-agents)
+      - 10,000 credits: $149/month
     best_for: "Solo agents and small teams that want help with follow-up and a monthly update."
   - name: "Follow Up Boss"
     url: "https://www.followupboss.com/"

@@ -134,7 +134,7 @@ Going from one shop to two adds $22 to a monthly Grow bill, and shops three, fou
 | Tool | Starting price | Free plan or trial | Best for |
 |---|---|---|---|
 | BrightLocal | [$41/month](https://www.brightlocal.com/pricing/), or about $31/month billed annually | 14-day free trial, no card | Rankings, listings, and reviews together |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brightlocal-pricing) | 14-day free trial, no card | Owners who want AI employees to plan and follow up |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=brightlocal-pricing) | 14-day free trial, no card | Owners who want AI employees to plan and follow up |
 | Arrowsterr | [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=brightlocal-pricing) | 7-day free trial, no card | Showing up in AI answers |
 | Whitespark | [$17/month](https://whitespark.ca/pricing/) for rank tracking | Free tools | Buying one local tool at a time |
 | Local Falcon | [$24.99/month](https://www.localfalcon.com/pricing) | 100 free credits | Detailed map grids |
@@ -160,4 +160,4 @@ BrightLocal is fairly priced for what it covers, and the cost per location falls
 
 Start the free trial with a specific question, such as where in town you don't appear on the map. If the reports help, choose Track or Grow and pay monthly until you're sure.
 
-If you also need help with follow-up, consider Morning Telos. Theseus plans your SEO topics, Midas replies to leads, and the team writes review request emails. Starter is $49/month after a 14-day free trial.
+If you also need help with follow-up, consider Morning Telos. Theseus plans your SEO topics, Midas replies to leads, and the team writes review request emails. The plan is $59/month after a 14-day free trial.

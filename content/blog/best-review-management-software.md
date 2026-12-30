@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with a week calendar and a running routine that asks for Google reviews (example data)"
     known_for: "Review requests and reply drafts by email"
     best_for_short: "Owner-run businesses"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for owner-run businesses that need help asking for reviews and answering them. Cyrus, the AI email marketer, emails review requests from your own address. Irene, the AI customer support agent, drafts replies and finds messages from upset customers in your inbox. Midas also follows up on quotes in the same app. You paste finished replies into Google yourself, and requests go out by email only.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-software) for the workspace, with monthly AI credits
-      - Pro: $149/month, with more credits for busier teams
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-software) for the workspace, with monthly AI credits
+      - 10,000 credits: $149/month
     best_for: "Owners with one or two locations who want help with reviews, email, quotes, and customer questions."
 
   - name: "Birdeye"

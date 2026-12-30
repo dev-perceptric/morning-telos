@@ -126,7 +126,7 @@ Profound and Peec AI are designed for marketing teams that track many prompts ac
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos has clear limits. Theseus tracks 15 AI questions on Starter and 40 on Pro, far fewer than the plans above. It suits a small business with one website. Large brand teams that need detailed reports across hundreds of prompts should choose Profound or Peec AI. Plans cost $49/month for Starter or $149/month for Pro, with a 14-day free trial and no card.
+Morning Telos has clear limits. Theseus tracks 15 AI questions at $59 a month, far fewer than the plans above. It suits a small business with one website. Large brand teams that need detailed reports across hundreds of prompts should choose Profound or Peec AI. The plan costs $59/month with 4,000 AI credits, after a 14-day free trial and no card.
 
 If you also want traditional SEO data, see the [14 best Ahrefs alternatives](/blog/ahrefs-alternatives/) for tools that track Google and AI answers together.
 

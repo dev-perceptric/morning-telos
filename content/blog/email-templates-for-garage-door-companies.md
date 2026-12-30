@@ -497,7 +497,7 @@ faqs:
   - q: "What do I send while a customer waits weeks for a new door?"
     a: "Send three emails: the order details to double-check, a halfway update, and the arrival note with install dates. Send the halfway update even when there's no news. Customers who hear from you once in the middle rarely write to ask where their door is."
   - q: "Can AI answer emails for my garage door company?"
-    a: "Yes, AI can answer emails about quotes, common questions, and reminders. In Morning Telos, Midas follows up open quotes, Irene drafts answers from what you've taught her, and Cyrus writes the tune-up emails. Emergencies usually come by phone, which Morning Telos doesn't answer, so pair it with a phone service. The Starter plan is $49 a month."
+    a: "Yes, AI can answer emails about quotes, common questions, and reminders. In Morning Telos, Midas follows up open quotes, Irene drafts answers from what you've taught her, and Cyrus writes the tune-up emails. Emergencies usually come by phone, which Morning Telos doesn't answer, so pair it with a phone service. The plan is $59 a month."
 sources:
   - title: "US Consumer Product Safety Commission: garage door opener safety (Pub. 523)"
     url: "https://www.cpsc.gov/s3fs-public/garage.pdf"

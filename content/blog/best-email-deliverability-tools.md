@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the email marketer in Morning Telos, with a December newsletter waiting for review (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "Owners who want safer sending"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses that need marketing emails written and sent at a safe pace. Cyrus, the email marketer, writes to people who already know your business and sends from your own inbox a few at a time, which helps build a good reputation. Irene, the customer support rep, drafts answers to replies. It doesn't run placement tests, so use it with one of the free checkers below.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-deliverability-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-deliverability-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want marketing emails written and sent at a pace mailbox providers accept."
 
   - name: "Google Postmaster Tools"

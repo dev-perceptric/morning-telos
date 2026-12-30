@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Hootsuite?"
     a: "Morning Telos is better for an owner who doesn't have anyone to run social media, because Leo plans and writes the posts. Hootsuite is better for a company with a social media person on staff. That person can make daily use of its shared inbox, brand monitoring, ad tools, and trend forecasts."
   - q: "Which is cheaper, Morning Telos or Hootsuite?"
-    a: "Morning Telos is cheaper on its entry plan, at $49/month for the whole workspace. Hootsuite Essentials is $69/month for one user on yearly billing, and Standard is $99/month per user. The gap grows as you add people, since every extra Hootsuite login is another seat. Morning Telos Pro, at $149/month, still covers your team."
+    a: "Morning Telos is cheaper to start, at $59/month for the whole workspace. Hootsuite Essentials is $69/month for one user on yearly billing, and Standard is $99/month per user. The gap grows as you add people, since every extra Hootsuite login is another seat. Morning Telos with 10,000 credits, at $149/month, still covers your team."
   - q: "Can I switch from Hootsuite to Morning Telos?"
     a: "Yes, and it's easiest at the end of a month. Export your Hootsuite reports first, so you keep last year's numbers for comparison. Let the posts you've already scheduled run out, connect the same accounts to Morning Telos, and ask Leo to plan from the first empty day. Then cancel Hootsuite before your next billing date."
   - q: "Does Morning Telos or Hootsuite have a free plan?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Choose Hootsuite if your company has a social media person who needs an inbox, brand monitoring, and ad tools in one place. Choose Morning Telos if you run the business and handle social media yourself. Its AI social media manager, Leo, writes and schedules the posts. It starts at $49/month for the workspace, while Hootsuite starts at [$69/month for one user](https://www.hootsuite.com/plans).
+> **Short answer:** Choose Hootsuite if your company has a social media person who needs an inbox, brand monitoring, and ad tools in one place. Choose Morning Telos if you run the business and handle social media yourself. Its AI social media manager, Leo, writes and schedules the posts. It starts at $59/month for the workspace, while Hootsuite starts at [$69/month for one user](https://www.hootsuite.com/plans).
 
 Morning Telos and Hootsuite both help businesses post on social media, but they do different parts of the job. [Hootsuite](https://www.hootsuite.com/) gives a social media person tools to plan, publish, and measure posts. Morning Telos includes an AI employee named Leo who plans and writes the posts for you to check.
 
@@ -43,7 +43,7 @@ You'll also find the areas where Hootsuite is stronger and a two-week plan for t
 | | Morning Telos | Hootsuite |
 |---|---|---|
 | Best for | Owners with nobody assigned to social | Companies with a social media person or team |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-hootsuite), whole workspace | [$69/month billed yearly](https://www.hootsuite.com/plans), 1 user and 5 accounts |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-hootsuite), whole workspace | [$69/month billed yearly](https://www.hootsuite.com/plans), 1 user and 5 accounts |
 | Trial | 14 days, no card | 14 days, then billing begins |
 | Where posts come from | Leo plans and writes the week | You write them, with help from Wisdom AI |
 | Approving posts | Every plan | Advanced, $399/month per user |
@@ -128,10 +128,10 @@ Hootsuite charges per user, and Morning Telos charges per workspace, so the numb
 
 | Your setup | Hootsuite | Morning Telos |
 |---|---|---|
-| You, posting to a few accounts | $828 (Essentials) | $588 (Starter) |
-| You and one other person, sharing the inbox | $2,376 (Standard) | $588 (Starter), with no shared social inbox |
-| Four people on social | $4,752 (Standard) | $588 to $1,788, depending on how much AI work you need |
-| Two people, one approving the other's posts | $9,576 (Advanced) | $588 (Starter) |
+| You, posting to a few accounts | $828 (Essentials) | $708 |
+| You and one other person, sharing the inbox | $2,376 (Standard) | $708, with no shared social inbox |
+| Four people on social | $4,752 (Standard) | $708 to $1,788, depending on how much AI work you need |
+| Two people, one approving the other's posts | $9,576 (Advanced) | $708 |
 
 ![Hootsuite plans page with Essentials, Standard, Professional, Advanced, and Enterprise](/img/blog/shots/hootsuite-plans.webp)
 
@@ -146,10 +146,10 @@ Hootsuite charges per user, and Morning Telos charges per workspace, so the numb
 **Morning Telos plans:**
 
 - Free trial: 14 days, no card
-- Starter: $49/month, with 2,400 AI credits each month
-- Pro: $149/month, with 10,000 AI credits each month
+- The plan: $59/month, with 4,000 AI credits each month
+- More credits: $149 a month for 10,000, or $295 for 20,000
 
-The AI team uses credits as it works. If you use all of them in a month, top-ups start at $10. The [Hootsuite pricing guide](/blog/hootsuite-pricing/) covers more ways to lower your Hootsuite cost.
+The AI team uses credits as it works. If you use all of them in a month, top-ups start at $20. The [Hootsuite pricing guide](/blog/hootsuite-pricing/) covers more ways to lower your Hootsuite cost.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-hootsuite)**
 

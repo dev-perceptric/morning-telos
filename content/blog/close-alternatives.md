@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up from Midas waiting for a yes (example data)"
     known_for: "AI lead replies and quote follow-ups"
     best_for_short: "Owners who sell by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI sales tool for small businesses that get leads by email or web form and don't need a dialer. Its AI sales rep, Midas, writes the first reply, offers times for a call, and follows up on every quote. Midas updates your CRM, or keeps a separate Leads list if you don't have one. It suits owners who handle sales themselves. It has no phone answering or texting, and it isn't a full CRM for a large sales team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=close-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=close-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want leads answered and quotes followed up in writing."
 
   - name: "HubSpot"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos email page, where Cyrus has a newsletter ready to review and a group of quiet customers picked out (example data)"
     known_for: "AI replies to customer emails"
     best_for_short: "Small stores that need help with support"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI customer support and marketing platform for small online stores that need help beyond automated emails. Irene, the support employee, drafts answers to order, shipping, and return questions. Cyrus writes launch, sale, and win-back emails, and Leo plans product posts. All of them are included in one flat monthly price. Morning Telos doesn't send cart reminders or text campaigns, so many stores use it alongside a cart email tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=omnisend-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=omnisend-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owner-run stores where one person handles support emails, social posts, and newsletters."
 
   - name: "Klaviyo"

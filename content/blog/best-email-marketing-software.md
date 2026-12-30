@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email teammate in Morning Telos, showing a campaign that waits for review (example data)"
     known_for: "AI employee that writes and sends campaigns"
     best_for_short: "Owners with no email staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is email marketing software for small businesses that need campaigns written and sent without hiring a marketer. Cyrus, its AI email marketer, writes each campaign, emails you a test, and sends it from your own inbox. Midas, the AI sales rep, answers leads who reply. The flat price covers all 8 AI employees. It sends in small batches, so it suits modest lists best.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-software)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want finished emails, plus help with leads and support in the same place."
 
   - name: "Mailchimp"

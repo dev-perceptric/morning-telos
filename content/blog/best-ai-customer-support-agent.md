@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with one customer's full history, from first form to latest email (example data)"
     known_for: "Irene, an AI support employee"
     best_for_short: "Owners who answer support emails themselves"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI customer support agent for small businesses that handle support by email. Irene answers customers from your own policies and asks you when they don't cover something. Cleo handles requests that need a booking, such as moving an appointment. It works in Gmail, Outlook, Zendesk, and Help Scout and costs a flat monthly price. It doesn't include website chat, phone answering, or texting.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-customer-support-agent)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-customer-support-agent)
+      - 10,000 credits: $149/month
     best_for: "Owners and small teams that want an agent to draft replies to customer email."
 
   - name: "Fin"

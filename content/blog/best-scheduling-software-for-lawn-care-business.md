@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with estimate visits coming up this week (example data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Quote requests and renewals"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for lawn care owners who need quote requests answered and yard visits booked while they mow. Midas replies to quote requests by email, Cleo puts yard visits on your calendar, Cyrus emails past customers before each season, and Leo plans posts with your before-and-after photos. One flat price covers the workspace. It doesn't plan mowing routes or track crews, so pair it with a route app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-lawn-care-business)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-lawn-care-business)
+      - 10,000 credits: $149/month
     best_for: "Lawn care owners who lose new customers in spring because replies take too long."
 
   - name: "Service Autopilot"

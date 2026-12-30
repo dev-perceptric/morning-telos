@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and a brief for each upcoming visit (example data)"
     known_for: "AI employees that draft client replies"
     best_for_short: "Small firms with heavy client email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Front alternative for small firms that need help writing and following up on client email. Irene, the AI support agent, drafts replies in your current Gmail or Outlook account. Midas, the AI sales rep, follows up on open quotes, and Cleo, the AI scheduling assistant, helps clients book a time. One price covers the whole office. It isn't a team inbox, so it has no assignments or shared drafts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=front-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=front-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small firms where one or two people handle all the client email and need help writing it."
 
   - name: "Help Scout"

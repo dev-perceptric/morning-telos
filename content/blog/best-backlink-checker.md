@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the SEO Specialist in Morning Telos, with AI mentions, site visits, and a December content plan (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Earning new links"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for small businesses that need to earn backlinks as well as count them. Theseus, the AI SEO specialist, plans pages other sites have a reason to mention and shows which websites AI answers trust. Midas, the AI sales rep, drafts the outreach email. It has no backlink index of its own, so use a free checker alongside it. One price covers the whole AI team.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-backlink-checker)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-backlink-checker)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who need more links and don't have time to earn them."
 
   - name: "Arrowsterr"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's five posts ready to review (example data)"
     known_for: "AI team for posts, email, and customer replies"
     best_for_short: "Shop owners who need more than social posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for shop and studio owners that need help with social posts, email, and customer questions. Planoly's AI drafts posts from the photos you upload. Leo, the AI social media manager, starts from a goal, such as more followers, and writes a new week of captions on a schedule. Irene drafts customer replies, and Midas replies to new leads. It doesn't include a bio store or a photo grid tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=planoly-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=planoly-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who want posts, emails, and customer replies drafted for them."
 
   - name: "Later"

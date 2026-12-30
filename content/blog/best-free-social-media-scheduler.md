@@ -15,9 +15,9 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with next week's posts waiting for approval (sample data)"
     known_for: "AI-written posts during a 14-day trial"
     best_for_short: "Owners ready to test, then pay"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
-      Morning Telos is a team of AI employees for business owners who need social posts written as well as scheduled. Leo, the social media manager, writes posts in your voice and schedules them across eight networks. There's no free plan. The 14-day free trial needs no card, so you can review real posts before you pay. After the trial, Starter costs $49/month and also includes employees for work such as search and sales leads.
+      Morning Telos is a team of AI employees for business owners who need social posts written as well as scheduled. Leo, the social media manager, writes posts in your voice and schedules them across eight networks. There's no free plan. The 14-day free trial needs no card, so you can review real posts before you pay. After the trial, the plan is $59/month and also includes employees for work such as search and sales leads.
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-social-media-scheduler)**
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-social-media-scheduler)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-free-social-media-scheduler)
+      - 10,000 credits: $149/month
     best_for: "Owners who want to test AI-written posts for two weeks and pay only if the results are worth it."
 
   - name: "Buffer"
@@ -388,7 +388,7 @@ faqs:
   - q: "What features should a free social media scheduler include?"
     a: "A free social media scheduler should include every network you post to, enough scheduled posts for a normal month, a calendar, and basic results for each post. A free AI writing assistant is also useful. If you need more than a free plan, Morning Telos adds an AI employee that drafts and schedules your weekly posts."
   - q: "Which tool is best for businesses that need more than a free posting queue?"
-    a: "Morning Telos is the best choice for most small businesses that need more than a posting queue. Its AI employees write and schedule posts, and they also handle work such as email and lead follow-up. You can try it free for 14 days, and plans start at $49/month. For a business that only uses Facebook and Instagram, Meta Business Suite is a good free choice."
+    a: "Morning Telos is the best choice for most small businesses that need more than a posting queue. Its AI employees write and schedule posts, and they also handle work such as email and lead follow-up. You can try it free for 14 days, and the plan is $59/month. For a business that only uses Facebook and Instagram, Meta Business Suite is a good free choice."
 offer:
   kicker: "Morning Telos"
   title: "Two weeks of posts, written for you"
@@ -465,7 +465,7 @@ Most free plans limit the same five things: accounts, scheduled posts, people, n
 
 Four tools here have no free plan you can keep. They're included because their free trials or free actions let you test a paid tool before you buy.
 
-- **Morning Telos:** A 14-day free trial with no card. Leo writes and schedules real posts during the trial. After it ends, Starter is $49/month.
+- **Morning Telos:** A 14-day free trial with no card. Leo writes and schedules real posts during the trial. After it ends, the plan is $59/month.
 - **Later:** A 14-day free trial of its paid plans. There is no free plan after that.
 - **Vista Social:** A 14-day free trial with no card, then paid plans only.
 - **Tailwind:** One-time free actions for each Pinterest account, such as 10 scheduled Pins. They don't reset, and current plans cover Pinterest only.

@@ -133,7 +133,7 @@ Sintra states clearly where it isn't a fit. It says it isn't built for enterpris
 
 Sintra's main strength is content. If your biggest problem is slow lead replies, quotes without follow-up, or a growing support inbox, another tool may fit better. Some owners also want to test a tool on real work before they pay. These four are worth comparing:
 
-1. **[Morning Telos](/)**: AI employees for sales, support, scheduling, and marketing. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up on quotes, [Irene](/ai-employees/ai-customer-support/) answers customers, and [Alexander](/ai-employees/ai-chief-of-staff/) plans the week and assigns work to the others. Starter is $49/month, with a 14-day free trial and no card.
+1. **[Morning Telos](/)**: AI employees for sales, support, scheduling, and marketing. [Midas](/ai-employees/ai-sales-rep/) replies to leads and follows up on quotes, [Irene](/ai-employees/ai-customer-support/) answers customers, and [Alexander](/ai-employees/ai-chief-of-staff/) plans the week and assigns work to the others. The plan is $59/month, with a 14-day free trial and no card.
 2. **[Marblism](https://www.marblism.com/)**: Seven AI workers, including Rachel, who answers your business phone and books jobs. From [$24/month billed yearly](https://www.marblism.com/pricing).
 3. **[Lindy](https://www.lindy.ai/)**: An AI assistant for your inbox, meetings, and phone calls that works in Slack. Team is [$49.99/month per active user](https://www.lindy.ai/pricing).
 4. **[Jasper](https://www.jasper.ai/)**: A marketing platform with Brand Voice and 100+ marketing agents, for teams that produce a lot of content. Pro is [$59/month per seat billed yearly](https://www.jasper.ai/pricing).

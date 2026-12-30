@@ -144,7 +144,7 @@ Many small businesses consider cold email when sales are slow, even though they 
 
 ![Morning Telos Approvals page with a quote follow-up waiting for the owner's OK (example data)](/img/blog/shots/morning-telos-approvals.webp)
 
-Morning Telos doesn't have a contact database or mailbox warmup, and it doesn't make calls. To reach new companies in bulk, choose Instantly or Apollo.io. Morning Telos costs $49/month on Starter or $149/month on Pro.
+Morning Telos doesn't have a contact database or mailbox warmup, and it doesn't make calls. To reach new companies in bulk, choose Instantly or Apollo.io. Morning Telos costs $59/month with 4,000 AI credits.
 
 If you sell to other businesses and want leads and a CRM without high volume, consider [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=instantly-vs-apollo-io), from the team behind Morning Telos. It finds buyers from a plain description, sends from each rep's own mailbox, and stops when someone answers. It's $47/month per seat, with 100 new leads and 5,000 emails a month.
 

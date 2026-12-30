@@ -15,7 +15,7 @@ entries:
     shot_alt: "Contacts in Morning Telos with one lead's timeline of replies, visits, and follow-ups (example data)"
     known_for: "AI employees for lead replies and showings"
     best_for_short: "Leads, showings, and follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for solo agents and small teams that need help replying to leads and booking showings. Midas drafts replies that mention the right listing and continues to follow up for weeks. Cleo offers showing times from your calendar. When a home sells, Leo drafts the "just sold" post, and Cyrus writes to your past clients. It works by email and in your own accounts, with no website chat or texting.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-real-estate-agents)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-real-estate-agents)
+      - 10,000 credits: $149/month
     best_for: "Solo agents and small teams that lose track of leads during showings and want regular follow-up in their own voice."
 
   - name: "MagpieReply"

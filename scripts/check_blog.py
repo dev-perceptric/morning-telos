@@ -58,6 +58,18 @@ def split(slug):
     return yaml.safe_load(m.group(1)), m.group(2)
 
 
+# Morning Telos is one plan: $59 a month with 4,000 credits, or more credits for more (web/src/lib/plans.ts).
+OLD_PRICE = re.compile(r"\[\$49(?:/month| a month)?\]\(https://(?:chat\.)?morningtelos\.com[^)]*\)"
+                       r"|Morning Telos (?:Starter|Pro)\b"
+                       r"|Morning Telos (?:is|costs|charges|starts at|at|from)(?: a flat)? \$49\b"
+                       r"|2,400 (?:AI )?credits|Starter \$49/month, Pro \$149/month"
+                       r"|Theseus[^.\n]*\bon (?:Starter|Pro)\b")
+
+
+def old_price(raw):
+    return sorted({re.sub(r"\]\(.*", "]", m.group(0))[:60] for m in OLD_PRICE.finditer(raw)})
+
+
 def check(slug, typ):
     out = []
     try:
@@ -80,6 +92,7 @@ def check(slug, typ):
     for s in re.split(r"(?<=[.!?])\s+|\n|\|", raw):
         if "Morning Telos" in s and re.search(NO_CREDITS, s, re.I): out.append("says Morning Telos has no credits or limits")
         if re.search(r"Theseus|Arrowsterr", s) and re.search(r"Claude|Perplexity", s) and re.search(r"\b(daily|every day|each day)\b", s, re.I) and not re.search(r"week|most of them", s): out.append("says Claude or Perplexity answers are checked daily (it's weekly)")
+    for x in old_price(raw): out.append(f"old Morning Telos price or plan: {x}")
     # The same claim can sit in the sentence after the one that names Theseus.
     for line in raw.split("\n"):
         if not re.search(r"Theseus|Arrowsterr", line): continue

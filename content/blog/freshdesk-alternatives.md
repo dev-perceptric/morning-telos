@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "AI replies based on your own policies"
     best_for_short: "Owners who answer support email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI support and sales team for small businesses that need customer emails answered without managing a ticket queue. Irene, the customer support employee, drafts each reply from what she knows about your business. She passes refunds, legal questions, and upset customers to you for a personal reply. Midas, the sales rep, answers new leads in the same workspace. One flat monthly price covers the whole team, but there's no live chat or phone support.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=freshdesk-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=freshdesk-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners and small teams who answer customer email themselves and want accurate replies drafted for them."
 
   - name: "Zendesk"

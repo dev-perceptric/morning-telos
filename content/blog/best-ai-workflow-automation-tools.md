@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with the jobs the team runs on a schedule (sample data)"
     known_for: "Ready-made AI employees"
     best_for_short: "Owners who don't want to build flows"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI workflow tool for small businesses that need sales, support, and marketing work completed across their apps. Instead of building flows, you assign tasks to AI employees in chat. Midas replies to new leads, follows up on quotes, and updates the CRM. Alexander, the chief of staff, assigns each task to the right AI employee, and Routines repeat work on a schedule. It doesn't include a builder for your own custom agents.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-workflow-automation-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-workflow-automation-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI to complete tasks across email, calendar, and CRM, with Routines on a schedule."
 
   - name: "Zapier"
@@ -567,7 +567,7 @@ AI workflow automation tools charge by task, credit, full run, seat, or flat fee
 - **Full runs:** n8n charges per full workflow run, no matter how many steps it has. A long flow costs the same as a short one.
 - **Seats:** Lindy bills every active user, and Power Automate Premium is priced per user. Activepieces Plus is one flat price for up to 5 users.
 - **Usage on top of a base fee:** Tray.ai includes a set amount of usage each month and sells top-ups. Gumloop adds an 8% orchestration fee on its Pro plan.
-- **One flat price:** Morning Telos charges $49/month for Starter or $149/month for Pro, and Pro adds a larger monthly AI allowance.
+- **One flat price:** Morning Telos charges $59/month with 4,000 AI credits, and bigger credit sizes suit busier teams.
 
 If you don't have a technical person on your team, the guide to the [11 best small business automation software](/blog/best-small-business-automation-software/) covers easier tools to start with.
 

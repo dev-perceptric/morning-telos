@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with a weekly batch of posts waiting for review (example data)"
     known_for: "AI-planned and AI-written posts"
     best_for_short: "Cleaners who need posts written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and office team for cleaning businesses that need regular posts without writing them. Leo, the AI social media manager, plans the week, writes about services such as deep cleans and move-outs, and schedules each post. Cyrus, the AI email marketer, can email past clients about an open slot. It learns your services and towns from your website. It doesn't post to Google Business Profile.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-cleaning-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-cleaning-business)
+      - 10,000 credits: $149/month
     best_for: "Owners who spend the day cleaning and want the week's posts written for them."
 
   - name: "Buffer"

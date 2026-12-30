@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page listing drafts from the AI team that need the owner's yes (example data)"
     known_for: "Books the first meeting after a form comes in"
     best_for_short: "Consultants, studios, and home services"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for service businesses that need new clients booked soon after they submit an intake form. It has no form builder, so you use it alongside a form tool. When a finished form reaches your inbox, Cleo, the AI scheduling assistant, suggests a time for the first meeting and drafts the invite and reminder emails. Archon can copy the details into your CRM. One flat monthly price covers all eight AI employees.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-intake-form-software)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-intake-form-software)
+      - 10,000 credits: $149/month
     best_for: "Non-medical businesses whose new clients wait days between the form and the first call."
 
   - name: "Jotform"

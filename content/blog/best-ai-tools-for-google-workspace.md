@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "An AI chief of staff and seven other AI employees"
     best_for_short: "Owners who need help with daily work"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for small businesses on Google Workspace that need leads, bookings, and campaigns handled. [Alexander](/ai-employees/ai-chief-of-staff/), the AI chief of staff, plans your week and assigns tasks. [Cleo](/ai-employees/ai-scheduling-assistant/) books meetings in Google Calendar, and [Cyrus](/ai-employees/ai-email-marketing/) sends email campaigns. The team works from your Gmail and Google Calendar for one flat monthly price. It doesn't work inside Google Docs, Sheets, or Drive.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-google-workspace)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-google-workspace)
+      - 10,000 credits: $149/month
     best_for: "Small businesses on Gmail and Google Calendar that want AI employees to handle leads, bookings, and campaigns."
 
   - name: "Gemini in Gmail"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Approvals page in Morning Telos, where drafts wait for the owner's yes (example data)"
     known_for: "An AI social media manager"
     best_for_short: "Small teams short on writing time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need social posts written as well as scheduled. Leo (social media) drafts a week of posts at a time, and Alexander (chief of staff) tracks the week's work. Other AI employees answer customer emails and follow up with leads. All eight are included in one flat price. It suits owners who want to manage social media in-house. It's set up around one business, so agencies with many clients need stronger client tools than it offers.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sendible-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sendible-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who pay an agency today, or do it all themselves, and want the week's posts drafted for them."
 
   - name: "Capybaroar"

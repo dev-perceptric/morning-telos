@@ -156,7 +156,7 @@ It includes 8 AI employees with defined roles. [Archon](/ai-employees/ai-automat
 
 ![Weekly routines running in Morning Telos (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-It costs $49/month for the whole workspace, with AI credits included each month. You get less control in exchange. You can't host it yourself, write code steps, or design an agent from scratch, so technical users may prefer n8n.
+It costs $59/month for the whole workspace, with AI credits included each month. You get less control in exchange. You can't host it yourself, write code steps, or design an agent from scratch, so technical users may prefer n8n.
 
 ## Which Should You Choose?
 

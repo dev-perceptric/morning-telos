@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "AI chief of staff and seven specialists"
     best_for_short: "Owners who want tasks completed"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI agent team for small businesses that need leads answered and meetings booked from their own accounts. Midas replies to new leads, Cleo schedules meetings, Irene answers customers, and Alexander assigns the work. They act in your own Gmail or Outlook instead of only suggesting text in a chat. The 8 agents are ready-made, so there's no builder for custom agents. Each workspace pays a flat monthly price.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-agents-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-agents-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI agents to answer leads and book meetings in the apps they already use."
 
   - name: "Lindy"

@@ -120,7 +120,7 @@ Some owners who look at chatbots mainly need help with email and bookings. If mo
 
 ![Morning Telos Meetings page with upcoming visits and booking links (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
-Morning Telos is an AI team for that work. [Irene](/ai-employees/ai-customer-support/) drafts replies from your own policies, and [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time and sends the invite. At sign-up, it reads your website to learn about your business, so you don't need to design conversations. It costs $49/month on Starter or $149/month on Pro, with monthly AI credits included.
+Morning Telos is an AI team for that work. [Irene](/ai-employees/ai-customer-support/) drafts replies from your own policies, and [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time and sends the invite. At sign-up, it reads your website to learn about your business, so you don't need to design conversations. It costs $59/month with 4,000 AI credits, with monthly AI credits included.
 
 Morning Telos has no website chat and doesn't answer calls or texts. If you need an agent that talks to visitors in real time, choose Fin or Voiceflow.
 

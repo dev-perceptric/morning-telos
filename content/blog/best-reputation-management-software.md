@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus's page in Morning Telos showing AI mentions and a finished check of which AI answers name the business (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Small business owners"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small business owners who need to protect their reputation without a marketing department. Theseus checks whether AI answers name your business, Cyrus writes review requests, and Irene drafts replies to unhappy customers. It charges one flat price per workspace. It doesn't monitor news sites or social media, so brands that get press coverage may also need a listening tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-reputation-management-software) for the workspace
-      - Pro: $149/month, with a larger credit pool
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-reputation-management-software) for the workspace
+      - 10,000 credits: $149/month
     best_for: "Owners who want reputation work handled along with their daily email and marketing tasks."
 
   - name: "Birdeye"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page listing the jobs each AI employee repeats on a schedule (example data)"
     known_for: "Automations built from a written request"
     best_for_short: "Small teams without a process department"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need repeat work handled without building agents. Archon connects your apps and sets up routines from a written description. Irene answers customer emails, and Alexander assigns each request to the right AI employee. Each role is defined in advance, so you don't design a workflow. It suits businesses whose repeat work is mostly in email. It doesn't match invoices inside accounting systems.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=beam-ai-alternatives), with 2,400 AI credits each month
-      - Pro: $149/month, with 10,000 AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=beam-ai-alternatives), with 4,000 AI credits each month
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want customer emails and weekly routines handled without building agents."
 
   - name: "UiPath"

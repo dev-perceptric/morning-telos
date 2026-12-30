@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page showing what the AI team handled and how customers rated it (example data)"
     known_for: "Email replies based on your own policies"
     best_for_short: "Small businesses that want AI for customer email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI customer service tool for small businesses that need customer emails answered without a support hire. Irene, the customer support employee, writes replies from your policies and past answers, and keeps your FAQ up to date. Cyrus, the email marketing employee, writes emails that win back inactive customers. All eight AI employees are included in one flat monthly price, with a 14-day free trial.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-customer-service-tools)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-customer-service-tools)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that need customer email answered well without hiring a support person."
 
   - name: "Fin"

@@ -148,7 +148,7 @@ Morning Telos gives you 8 AI employees who help with that work. [Cyrus](/ai-empl
 
 ![Cyrus the AI email marketer in Morning Telos (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Your salon app still handles bookings and checkout. Morning Telos has no treatment calendar, takes no card payments, and doesn't answer calls or texts. It starts at $49/month once the free trial ends, so a new solo pro might want to wait until bookings increase.
+Your salon app still handles bookings and checkout. Morning Telos has no treatment calendar, takes no card payments, and doesn't answer calls or texts. It starts at $59/month once the free trial ends, so a new solo pro might want to wait until bookings increase.
 
 ## Should You Choose Vagaro or GlossGenius?
 

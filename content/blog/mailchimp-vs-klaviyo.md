@@ -138,7 +138,7 @@ Morning Telos gives a small business a team of 8 AI employees that do that work.
 
 ![Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos also has limits. It sends a few emails at a time from your own inbox, so it suits small lists better than very large ones. It doesn't send text messages or answer the phone, and it has no store flows such as abandoned cart emails. There's no free plan after the 14-day trial. Starter costs $49/month and Pro costs $149/month.
+Morning Telos also has limits. It sends a few emails at a time from your own inbox, so it suits small lists better than very large ones. It doesn't send text messages or answer the phone, and it has no store flows such as abandoned cart emails. There's no free plan after the 14-day trial. The plan is $59/month with 4,000 AI credits.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mailchimp-vs-klaviyo)**
 

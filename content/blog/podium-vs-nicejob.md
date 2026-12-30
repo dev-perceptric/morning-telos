@@ -129,7 +129,7 @@ Reviews are often only one part of the office work that gets delayed. Quotes and
 
 ![Morning Telos Routines page, where Irene asks for a Google review after each completed job (example data)](/img/blog/shots/morning-telos-routines.webp)
 
-Morning Telos gives you AI employees that handle this work by email. Irene can write to each customer after a finished job and ask for a review. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers new inquiries and follows up on quotes until you get a yes or a no. Starter is $49/month.
+Morning Telos gives you AI employees that handle this work by email. Irene can write to each customer after a finished job and ask for a review. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers new inquiries and follows up on quotes until you get a yes or a no. The plan is $59/month.
 
 Morning Telos sends email only, so it doesn't send text requests or answer the phone. It can draft a reply to a review, which you paste into Google yourself. If your customers rarely open email, text requests from NiceJob will suit you better.
 

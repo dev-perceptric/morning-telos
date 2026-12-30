@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos with next week's social posts ready for review (example data)"
     known_for: "AI employees for public-facing marketing"
     best_for_short: "Attracting new patients"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for dental offices that need steady marketing and answers to everyday public questions. Leo plans and drafts social posts, Theseus researches what local patients search for, and Irene drafts answers about hours, parking, and the plans you accept. You work with them by chat. It isn't meant for patient records or medical messages, so keep those in your dental software.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-dentists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-dentists)
+      - 10,000 credits: $149/month
     best_for: "Dental offices that want steady marketing and quick answers to public questions, alongside the patient software they already use."
 
   - name: "MagpieReply"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads and what moved them (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Startups that need marketing help"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for startups that need marketing and sales work done while the founders build the product. Theseus covers SEO and AI visibility, Midas replies to leads and updates your CRM, Leo schedules social posts, and Archon connects your apps. Alexander, the AI chief of staff, reports real numbers from your connected tools. The price is flat per workspace, with monthly AI credits included, so it doesn't rise with each hire.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-startups)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-startups)
+      - 10,000 credits: $149/month
     best_for: "Startups that want an AI team to handle SEO, AI visibility, lead replies, and social posts while the founders build the product."
 
   - name: "ChatGPT"

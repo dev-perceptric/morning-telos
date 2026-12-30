@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus's overview in Morning Telos showing a keyword that moved from ninth to fourth and which AI answers name the business (example data)"
     known_for: "Theseus, an AI SEO specialist"
     best_for_short: "Owners without an SEO team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI Overview tracking tool for small business owners that need help acting on the results. [Theseus](/ai-employees/ai-seo-specialist/), its AI SEO specialist, checks whether Google's AI Overview names you, tracks your weekly rankings, and plans topics that could earn you a mention. [Irene](/ai-employees/ai-customer-support/), the AI customer support employee, answers emails from new visitors. It's lighter than a specialist tracker, and it doesn't save copies of the full results page.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-overview-tracking-tools), 15 tracked AI questions
-      - Pro: $149/month, 40 tracked AI questions
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-overview-tracking-tools), 15 tracked AI questions
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Small business owners who want a short summary of what changed on Google and what to do about it."
 
   - name: "Arrowsterr"

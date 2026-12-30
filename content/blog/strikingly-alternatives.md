@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Approvals page in Morning Telos, where a quote follow-up from Midas waits for Approve, Edit, or Skip (example data)"
     known_for: "Archon, who connects your apps"
     best_for_short: "Owners who need help with sign-ups"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need follow-up on the sign-ups their website collects. Archon adds each new sign-up to your CRM, Midas drafts a reply, and Cyrus writes a regular newsletter to your list. The team doesn't design or publish websites, so use it with Strikingly or another builder from this list. The price is a flat monthly rate.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=strikingly-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=strikingly-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that get sign-ups from their website but fall behind on replies."
 
   - name: "Squarespace"

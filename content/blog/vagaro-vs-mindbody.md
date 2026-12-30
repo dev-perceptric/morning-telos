@@ -155,7 +155,7 @@ Regular clients sometimes stop coming, and busy owners often don't get around to
 
 ![Cyrus the AI email marketer in Morning Telos, with a campaign ready to review (example data)](/img/blog/shots/morning-telos-agent-email.webp)
 
-Morning Telos doesn't manage class schedules, sell memberships, or answer your phone, so you'd use it alongside Vagaro or Mindbody. The first 14 days are free, and it's $49 a month after that for your whole workspace.
+Morning Telos doesn't manage class schedules, sell memberships, or answer your phone, so you'd use it alongside Vagaro or Mindbody. The first 14 days are free, and it's $59 a month after that for your whole workspace.
 
 ## Which Should You Choose?
 

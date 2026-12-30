@@ -554,7 +554,7 @@ faqs:
   - q: "Should I follow up with people who said they aren't ready?"
     a: "Yes, as long as they've agreed to it. Many will remodel within a couple of years, and they're more likely to choose someone they remember. Ask how often you may write, record the season they mentioned, and follow that schedule. A twice-a-year email with one good photo is enough."
   - q: "Can AI follow up with remodeling leads for me?"
-    a: "Yes, AI can draft the emails and track the dates. In Morning Telos, Midas tracks each lead and writes the next check-in, and Cyrus writes to past clients. The price is a flat $49 a month on Starter. If you want automatic email sequences with forms, Claritia is a good fit."
+    a: "Yes, AI can draft the emails and track the dates. In Morning Telos, Midas tracks each lead and writes the next check-in, and Cyrus writes to past clients. The price is a flat $59 a month. If you want automatic email sequences with forms, Claritia is a good fit."
 sources:
   - title: "15 U.S. Code 7702: commercial and transactional email defined"
     url: "https://www.law.cornell.edu/uscode/text/15/7702"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a customer email waiting for the owner's OK (example data)"
     known_for: "AI replies written from your policies"
     best_for_short: "Owners who run a shop alone"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small online shops that need customer emails answered and marketing kept up to date. Irene, the customer support employee, writes replies to sizing and shipping questions from your own policies. Cyrus plans win-back emails for past buyers. It works best for owners without a support team. It doesn't include Shopify order buttons or website chat.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gorgias-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=gorgias-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Shop owners who answer customer email themselves and want replies written for them, plus help with marketing."
 
   - name: "Zendesk"
@@ -581,7 +581,7 @@ This example uses a store with 300 tickets a month and two people answering them
 - **LiveAgent Team:** $58 for two agents, plus what your AI provider bills you.
 - **eDesk Essential:** $90 for two seats on one store or marketplace, at its monthly rate.
 - **Richpanel Pro:** $138 for two agents on a yearly contract.
-- **Morning Telos Starter:** $49 for the workspace, with 2,400 AI credits a month included.
+- **Morning Telos:** $59 for the workspace, with 4,000 AI credits a month included.
 
 Next, calculate the cost for your busiest month. If your tickets triple in a sale month, ticket-priced plans move up and seat-priced plans stay flat, unless you add temporary staff. Use last year's peak month for the number.
 

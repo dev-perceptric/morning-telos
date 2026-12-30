@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with a customer's quote history and next step (example data)"
     known_for: "AI follow-up on requests and quotes"
     best_for_short: "Handymen with many email requests"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for handymen who want the follow-up of a CRM without managing another app. Midas answers new requests and follows up on open quotes, Cleo books visits, and Cyrus emails past customers. It works in the apps you already use. It suits one-person businesses where the owner also handles the office work, but it doesn't include invoices, payments, or job checklists.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-handyman)
-      - Pro: $149/month, for busier months with more AI work
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-handyman)
+      - 10,000 credits: $149/month
     best_for: "Solo handymen and small crews who get many requests by email and don't have time to answer them during the day."
 
   - name: "Jobber"

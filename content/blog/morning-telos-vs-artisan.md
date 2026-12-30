@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Artisan?"
     a: "Morning Telos and Artisan fit different businesses. Artisan is better for B2B sales teams that need AI reps to find new buyers and book meetings. Morning Telos is better for small businesses that already get inquiries and need help to reply, follow up on quotes, answer customers, and keep marketing on schedule."
   - q: "Which is cheaper, Morning Telos or Artisan?"
-    a: "Morning Telos costs less on a paid plan. Starter is $49/month and Pro is $149/month, billed monthly. Artisan's paid plans start at $250/month billed annually for Intern, then $600/month billed annually for Employee. Artisan does have a free plan with 300 credits a month for finding and enriching leads."
+    a: "Morning Telos costs less on a paid plan. It costs $59/month with 4,000 AI credits, billed monthly. Artisan's paid plans start at $250/month billed annually for Intern, then $600/month billed annually for Employee. Artisan does have a free plan with 300 credits a month for finding and enriching leads."
   - q: "Can I switch from Artisan to Morning Telos?"
     a: "Yes, you can switch if you now need follow-up with existing leads more than new buyers. Start the Morning Telos trial, add your website, and connect your inbox, calendar, and CRM. Like Artisan, Morning Telos works with HubSpot and Salesforce. It doesn't run cold outreach to bought lists, so keep another tool for that work if you need it."
   - q: "Does Morning Telos or Artisan have a free plan?"
@@ -41,7 +41,7 @@ This comparison is for owners and sales leads who are choosing between the two. 
 | | Morning Telos | Artisan |
 |---|---|---|
 | Best for | Small businesses that need follow-up, support, and marketing | B2B sales teams, from startups to large companies |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-artisan) | [$250/month billed annually](https://www.artisan.co/pricing) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-artisan) | [$250/month billed annually](https://www.artisan.co/pricing) |
 | Free plan or trial | 14-day free trial, no card | Free plan with 300 credits a month |
 | Finding new buyers | Works the leads you already have | Ava finds and researches buyers |
 | Website visitor chat | No chat bubble for your site | Aaron chats by text and video |
@@ -115,9 +115,9 @@ Artisan uses credits for each action. An email lookup costs 2 credits, a phone l
 
 ![Artisan plans page](/img/blog/shots/artisan-pricing.webp)
 
-Morning Telos has two plans, billed monthly. Starter costs $49/month. Pro costs $149/month and adds a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15. Both start with a 14-day free trial with no card.
+Morning Telos has one plan, billed monthly. The plan is $59/month. You can pick more credits, such as 10,000 for $149/month, and then Theseus tracks 40 AI questions instead of 15. It starts with a 14-day free trial with no card.
 
-Artisan's Intern plan costs about five times as much as Morning Telos Starter, and it covers one job in more depth. Morning Telos covers more types of work for a small team at a lower price.
+Artisan's Intern plan costs about four times as much as Morning Telos, and it covers one job in more depth. Morning Telos covers more types of work for a small team at a lower price.
 
 If your budget is between those two prices, consider [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-artisan), from the team behind Morning Telos. It gives B2B sales teams lead data and outbound from $47 per seat a month, which can suit one or two reps who need new buyers.
 

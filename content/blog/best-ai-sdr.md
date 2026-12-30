@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and the week's calls and visits (example data)"
     known_for: "AI sales rep for inbound leads"
     best_for_short: "Owners without a sales team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI sales and support team for small businesses that need more calls booked without hiring an outbound team. Midas, the AI sales rep, answers inbound leads, follows up old quotes, and finds a few good-fit prospects when you ask. Cleo books the call on your calendar. One flat price covers the whole team, with no per-seat fee. It isn't designed for mass cold email, so there's no inbox warm-up.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sdr)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-sdr)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who want new calls booked with personal emails."
 
   - name: "Artisan"

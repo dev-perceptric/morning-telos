@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a quote follow-up waiting for the owner's OK (example data)"
     known_for: "Quote follow-ups, reviews, and social posts"
     best_for_short: "Movers who need help with quote follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and sales tool for moving companies that send many quotes and don't have time to follow up. Midas writes follow-ups on days 3, 7, and 14. Leo plans social posts from your crew's photos, and Irene drafts review requests after each move. The price is one flat monthly fee for the office. It doesn't answer phones, send texts, or replace your dispatch software.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-moving-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-moving-companies)
+      - 10,000 credits: $149/month
     best_for: "Moving companies that want quote follow-ups, review requests, and social posts written for them."
 
   - name: "Google Business Profile"

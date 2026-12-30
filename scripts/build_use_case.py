@@ -562,7 +562,7 @@ def dept_page(k):
     return index_page(d["title"], d["desc"], path, [("Home", "/"), ("Use cases", "/use-cases/"), (d["name"], path)], hero, body, d["faqs"])
 
 
-COST = ("What does it cost?", "It's free for 14 days, and all you need is an email address. After that, Starter is $49 a month and Pro is $149 a month.")
+COST = ("What does it cost?", "It's free for 14 days, and all you need is an email address. After that, it's $59 a month for your whole team, with 4,000 credits.")
 REPEAT = "It runs once when you send the message. To repeat it, ask Telos to make it an automation, pick the days and the time, and turn it on."
 SMALL = {"a", "an", "and", "are", "before", "by", "for", "from", "in", "into", "is", "of", "on", "or", "that", "the", "to", "who", "with", "your"}
 

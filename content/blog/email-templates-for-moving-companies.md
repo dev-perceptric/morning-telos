@@ -562,7 +562,7 @@ faqs:
   - q: "How do I tell a customer their delivery is late?"
     a: "Tell them the same day you find out, with the reason and a new date range. Movers crossing state lines have to notify customers as soon as a delay is clear, and email is one of the allowed ways. Follow up with a phone call, since the customer is waiting for essential items such as beds."
   - q: "Can AI write these emails for my moving company?"
-    a: "Yes. In Morning Telos, Cleo books surveys and sends reminder emails, Midas follows up on quotes, and Irene drafts answers to customer questions. It doesn't plan truck routes or answer phones, so keep your dispatch tool. Starter is $49 a month after a 14-day trial."
+    a: "Yes. In Morning Telos, Cleo books surveys and sends reminder emails, Midas follows up on quotes, and Irene drafts answers to customer questions. It doesn't plan truck routes or answer phones, so keep your dispatch tool. The plan is $59 a month after a 14-day trial."
 sources:
   - title: "49 CFR 375, appendix A: Your Rights and Responsibilities When You Move"
     url: "https://www.law.cornell.edu/cfr/text/49/appendix-A_to_part_375"

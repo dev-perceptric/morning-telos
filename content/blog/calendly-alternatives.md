@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (sample data)"
     known_for: "AI lead replies and meeting booking"
     best_for_short: "Owners who want meetings booked for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need leads answered and meetings booked. Midas, the AI sales rep, replies to new leads. Cleo, the AI scheduling assistant, finds an open time in Google Calendar or Calendly, books the meeting, and sends the invite and reminders. The other AI employees cover areas such as support, email, and social posts for one flat monthly price. It doesn't send text reminders or take payments at booking.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=calendly-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=calendly-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want leads answered and meetings booked for them."
 
   - name: "Acuity Scheduling"

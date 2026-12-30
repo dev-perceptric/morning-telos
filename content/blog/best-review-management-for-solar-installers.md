@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page showing each customer's timeline and next step (example data)"
     known_for: "Campaigns sent from your own inbox"
     best_for_short: "Installers with long projects"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small and mid-size solar installers that need to keep customers informed over a long project. Cyrus, the email marketer, drafts review requests for each stage. Irene, in customer support, drafts answers to status questions, and Midas, the sales rep, follows up on proposals. It doesn't monitor review sites, so you share the reviews you want help answering.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-solar-installers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-review-management-for-solar-installers)
+      - 10,000 credits: $149/month
     best_for: "Solar companies that want customers kept informed and asked for a review at the right stage, without hiring a coordinator."
 
   - name: "SolarReviews"

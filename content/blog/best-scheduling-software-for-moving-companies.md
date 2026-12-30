@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and a list of upcoming visits (example data)"
     known_for: "Bookings, invites, and reminders by email"
     best_for_short: "Booking surveys and estimate calls by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is scheduling software for moving companies that need to answer quote requests and book surveys faster. [Cleo](/ai-employees/ai-scheduling-assistant/), the AI scheduling assistant, offers open times for the home survey and sends the invite. [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, replies to new requests and follows up on quotes. It covers the work before move day, so many movers will also need a truck and crew board.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-moving-companies)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-moving-companies)
+      - 10,000 credits: $149/month
     best_for: "Moving companies that want survey visits, estimate calls, and reminders booked from the inbox."
 
   - name: "SmartMoving"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo, the AI social media manager in Morning Telos, with a week of posts to review (example data)"
     known_for: "AI employees for public-facing marketing"
     best_for_short: "Chiropractors with little time for marketing"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for chiropractors who need regular marketing without hiring for it. Theseus finds the back pain questions people search, Leo plans and schedules posts that answer them, and Irene answers general questions about hours, parking, and accepted plans. It's best for public marketing, such as posture tips, desk stretches, and clinic news. It isn't a place for patient records.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-chiropractors)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-chiropractors)
+      - 10,000 credits: $149/month
     best_for: "Chiropractors who want help with social posts, topic ideas, and public questions, and want to review the content first."
 
   - name: "Google Business Profile"

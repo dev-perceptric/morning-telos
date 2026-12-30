@@ -155,7 +155,7 @@ Starter is one of the cheaper SEO plans available, while Lite costs about the sa
 | Tool | Starting price | Free plan or trial | Best for |
 |---|---|---|---|
 | Ahrefs | [$29/month](https://ahrefs.com/pricing) Starter, $129/month Lite | Free for your own sites | Backlink and competitor research |
-| Morning Telos | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ahrefs-pricing) Starter, $149/month Pro | 14-day free trial, no card | Owners who want an AI team to do the work |
+| Morning Telos | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ahrefs-pricing) with 4,000 AI credits | 14-day free trial, no card | Owners who want an AI team to do the work |
 | Arrowsterr | [$29/month](https://arrowsterr.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=ahrefs-pricing) Starter, $89/month Pro | 7-day free trial, no card | AI answer tracking and written articles |
 | Semrush | [$139/month](https://www.semrush.com/pricing/seo-ai-search/), or $117.33/month billed yearly | Free plan with 10 reports a day | Daily rank checks, with AI search from $199/month |
 | SE Ranking | [$129/month](https://seranking.com/subscription.html), or $103.20/month billed annually | 14-day free trial, no card | Agencies with local clients |

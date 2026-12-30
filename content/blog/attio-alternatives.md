@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page showing AI employees for social media, SEO, email, and automations (example data)"
     known_for: "Midas, an AI sales rep on your leads"
     best_for_short: "Founders without a sales team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an Attio alternative for small teams that need help with the sales work as well as a place to track it. It gives you a team of AI employees. Midas, the AI sales rep, replies to new leads and follows up after calls. Alexander, the AI chief of staff, sends a daily briefing with the decisions that need your attention. Other AI employees cover support, email marketing, and social media. Pricing is flat per workspace, so adding people doesn't raise the cost, and every plan includes monthly AI credits.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=attio-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=attio-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small founding teams that need help with lead replies and follow-up."
 
   - name: "HubSpot"
@@ -520,7 +520,7 @@ These tools use different pricing models, so list prices are hard to compare dir
 
 **Agents.** On Day AI, one Professional agent costs $60 a month, and colleagues can join for free. You pay more only when you add another agent.
 
-**Flat price.** Morning Telos costs $49 or $149 a month per workspace. Each plan includes a set number of AI credits, and you can buy more if you need them.
+**Flat price.** Morning Telos costs $59 a month per workspace. Each plan includes a set number of AI credits, and you can buy more if you need them.
 
 To choose a model, consider what will grow fastest this year. If you plan to hire, look for unlimited seats or a flat price. If you expect more meetings and leads with the same team, a per-seat plan may cost less.
 

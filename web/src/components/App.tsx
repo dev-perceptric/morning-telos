@@ -718,7 +718,7 @@ function WorkspaceButton({ list, ws, onPick, email, onLogout }: { list: Workspac
   );
 }
 
-/** The plan in a few words, under the workspace's name: "Free trial, 9 days left", "Pro". */
+/** The plan in a few words, under the workspace's name: "Free trial, 9 days left", "4,000 credits a month". */
 function planLabel(ws: Workspace) {
   const p = effectivePlan(ws);
   if (p.plan === "trial") return `Free trial, ${p.daysLeft} day${p.daysLeft === 1 ? "" : "s"} left`;

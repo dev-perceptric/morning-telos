@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus in Morning Telos with weekly counts for keywords, topics, and AI mentions, plus a December content plan (example data)"
     known_for: "Google and AI answer tracking"
     best_for_short: "Businesses without a marketing team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need to track their LLM visibility without running another app. Theseus, the AI SEO specialist, checks ChatGPT, Claude, Gemini, Perplexity, and AI Overviews for your name and plans the topics to cover next. Alexander, the AI chief of staff, explains what changed in a weekly report. The team can also help with social posts, emails, and leads. It tracks fewer questions than enterprise tools.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-llm-visibility-tools), 15 tracked AI questions
-      - Pro: $149/month, 40 tracked AI questions
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-llm-visibility-tools), 15 tracked AI questions
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Businesses without a marketing employee that want AI visibility handled along with other work."
 
   - name: "Arrowsterr"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)"
     known_for: "A clear content plan from keyword research"
     best_for_short: "Owners without time for SEO"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an SE Ranking alternative for small businesses that want SEO planning without hiring an agency. Theseus researches what your customers search for, plans the content, and checks what AI answers say about your business. Other AI employees handle work such as email, social posts, and leads. It isn't a standalone rank tracking suite, and it doesn't post to your Google Business Profile.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=se-ranking-alternatives), with 15 tracked AI questions
-      - Pro: $149/month, with 40 tracked AI questions
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=se-ranking-alternatives), with 15 tracked AI questions
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Small businesses that want keyword research turned into a clear content plan."
 
   - name: "Semrush"
@@ -461,7 +461,7 @@ Nearly every tool here tracks keywords. They differ in seats, local features, an
 1. **List what you used last month.** Open SE Ranking and note which tools you used: rank tracking, local maps, reviews, audits, or AI Visibility. Choose an alternative that covers those first, and don't pay for the rest.
 2. **Count seats and sites.** Core gives you 10 projects and 1 manager seat. If two or three people need their own login, compare Serpstat Team, Moz Medium, or SpyFu Team / Agency.
 3. **Decide how much local help you need.** If you mainly used map rankings, listings, and reviews, BrightLocal keeps those together. If you only need to maintain your Google profile, the free Google Business Profile dashboard may be enough.
-4. **Compare AI answer tracking.** The tools count it differently. Semrush tracks 50 AI prompts a day on its Starter plan, Moz tracks 150 prompts on Standard, Mangools includes 500 prompts on paid plans, and Theseus in Morning Telos checks 15 questions a day on Starter and 40 on Pro. Check which engines are covered as well, because your customers won't all use the same one. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=se-ranking-alternatives), from the team behind Morning Telos, shows what ChatGPT, Claude, Gemini, Perplexity, and Google's AI say about your brand.
+4. **Compare AI answer tracking.** The tools count it differently. Semrush tracks 50 AI prompts a day on its Starter plan, Moz tracks 150 prompts on Standard, Mangools includes 500 prompts on paid plans, and Theseus in Morning Telos checks 15 questions a day at $59 a month, or up to 80 with more credits. Check which engines are covered as well, because your customers won't all use the same one. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=se-ranking-alternatives), from the team behind Morning Telos, shows what ChatGPT, Claude, Gemini, Perplexity, and Google's AI say about your brand.
 5. **Decide who does the work.** An audit only helps if someone fixes the problems. Search Atlas makes changes automatically. Morning Telos turns the findings into a plan. Most of the others give you a list.
 6. **Run a side-by-side trial.** Track the same ten keywords in your current tool and the new one for two weeks, and compare what each one recommends.
 

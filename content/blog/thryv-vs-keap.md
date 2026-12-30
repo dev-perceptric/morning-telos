@@ -16,7 +16,7 @@ faqs:
   - q: "Do Thryv and Keap have free trials?"
     a: "Yes, both have free trials, and neither asks for a card. Thryv gives you 30 days with limited access to its Signature plan. Keap gives you 14 days, during which you can send up to 25 emails but no texts, and you can't take payments. Because Keap's trial is short, list what you want to test before you start."
   - q: "What's a lower-cost option for following up with leads?"
-    a: "Morning Telos is a lower-cost option for lead follow-up, starting at $49 a month. Its AI employees write a reply to each new lead and email past customers regularly. It doesn't manage directory listings, send texts, or take payments, so you'd need Thryv or Keap for those jobs."
+    a: "Morning Telos is a lower-cost option for lead follow-up, starting at $59 a month. Its AI employees write a reply to each new lead and email past customers regularly. It doesn't manage directory listings, send texts, or take payments, so you'd need Thryv or Keap for those jobs."
 offer:
   kicker: "Morning Telos"
   title: "Follow up with leads without building campaigns"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Thryv is the better fit for a local business that needs to be found, with listings, reviews, and a website managed in one place. Keap is the better fit if you have a list of leads and clients and want automatic emails and texts. If you only need help with follow-up and $299 a month is too much, Morning Telos starts at $49.
+> **Short answer:** Thryv is the better fit for a local business that needs to be found, with listings, reviews, and a website managed in one place. Keap is the better fit if you have a list of leads and clients and want automatic emails and texts. If you only need help with follow-up and $299 a month is too much, Morning Telos starts at $59.
 
 Thryv and Keap are both platforms for small businesses, and Thryv owns Keap. They're still sold as separate products, so a salesperson for one may mention the other.
 
@@ -142,7 +142,7 @@ Morning Telos is an alternative for businesses that need Keap's follow-up but no
 
 You don't build sequences in Morning Telos. [Cyrus, the AI email marketer](/ai-employees/ai-email-marketing/), finds customers who haven't been in touch for a year and writes to them. Midas, the sales rep, answers new inquiries and follows up on open quotes. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), checks your connected apps and tells you who to call this week. Messages go out from your own Gmail or Outlook.
 
-It costs [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=thryv-vs-keap) for Starter or $149/month for Pro, with monthly AI credits and no setup fee. Over a year, Starter comes to $588. It doesn't include directory listings, texting, invoices, or a website, so some businesses use it with Thryv or Keap and others use it instead of them.
+It costs [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=thryv-vs-keap) with 4,000 AI credits, with monthly AI credits and no setup fee. Over a year, Starter comes to $708. It doesn't include directory listings, texting, invoices, or a website, so some businesses use it with Thryv or Keap and others use it instead of them.
 
 ## Which Should You Choose: Thryv or Keap?
 

@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Brevo?"
     a: "Morning Telos and Brevo are better at different types of email. Brevo is better for sending high volumes, along with texts, receipts, and chat. Morning Telos is better for messages that need an individual answer, such as a booking question or a quote, because its AI team drafts them. Many seasonal businesses could use both."
   - q: "Which is cheaper, Morning Telos or Brevo?"
-    a: "Brevo costs less at nearly every list size. Starter begins at $9/month for 5,000 emails and 500 contacts, and a list of several thousand people starts at $32/month. Morning Telos is $49/month on Starter and $149/month on Pro. The higher price covers campaign writing and customer replies, so compare it with the hours you spend on those now."
+    a: "Brevo costs less at nearly every list size. Starter begins at $9/month for 5,000 emails and 500 contacts, and a list of several thousand people starts at $32/month. Morning Telos is $59/month with 4,000 AI credits. The higher price covers campaign writing and customer replies, so compare it with the hours you spend on those now."
   - q: "Can I switch from Brevo to Morning Telos?"
     a: "You can switch from Brevo to Morning Telos if your list is a few hundred to a couple of thousand people and you don't rely on texts, receipts, or automations. Export your subscribed contacts and upload them as a spreadsheet file. If Brevo also sends order confirmations from your website, keep that account, because Morning Telos doesn't handle those."
   - q: "Does Morning Telos or Brevo have a free plan?"
-    a: "Brevo has a free plan. You can send 300 emails a day with no time limit, and it includes a basic sales pipeline. Morning Telos has no free plan, but it offers a 14-day free trial with no card, and plans start at $49/month afterward. If your budget is limited, start with Brevo Free and consider Morning Telos when replies take too much time."
+    a: "Brevo has a free plan. You can send 300 emails a day with no time limit, and it includes a basic sales pipeline. Morning Telos has no free plan, but it offers a 14-day free trial with no card, and the plan is $59/month afterward. If your budget is limited, start with Brevo Free and consider Morning Telos when replies take too much time."
   - q: "Which is best for small businesses that need more than bulk email?"
     a: "Morning Telos is the better choice for small businesses that need more than bulk email. Its AI employees answer customer questions, plan social posts, and follow up on quotes. If you need text campaigns, WhatsApp, or transactional email, choose Brevo, which includes all of those in one account. Morning Telos has none of them."
 offer:
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Brevo is the better choice for a large list you email occasionally, and for texts, receipts, and live chat. Morning Telos is the better choice when answering email takes more of your time than sending it. Brevo starts at [$9/month](https://www.brevo.com/pricing/) and costs $32/month for a list of several thousand. Morning Telos is $49/month, with an AI team that drafts your campaigns and your replies.
+> **Short answer:** Brevo is the better choice for a large list you email occasionally, and for texts, receipts, and live chat. Morning Telos is the better choice when answering email takes more of your time than sending it. Brevo starts at [$9/month](https://www.brevo.com/pricing/) and costs $32/month for a list of several thousand. Morning Telos is $59/month, with an AI team that drafts your campaigns and your replies.
 
 Morning Telos and Brevo both send email campaigns, but they're designed for different problems. [Brevo](https://www.brevo.com/) sends high volumes of email, texts, and receipts at a low price. Morning Telos is an AI team that writes smaller campaigns and drafts replies to individual customers.
 
@@ -43,7 +43,7 @@ You'll find a way to choose based on your list size and weekly replies, how long
 | | Morning Telos | Brevo |
 |---|---|---|
 | Best for | Businesses with many customer emails and smaller lists | Large lists and several channels |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-brevo) | [$9/month](https://www.brevo.com/pricing/), or $8.08 billed yearly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-brevo) | [$9/month](https://www.brevo.com/pricing/), or $8.08 billed yearly |
 | Free option | 14-day trial, no card | Free plan, 300 emails a day |
 | How you're charged | One price per workspace, AI credits included | By emails sent each month |
 | Campaign writing | Cyrus writes the first draft | AI drafts inside the editor when you ask |
@@ -130,21 +130,21 @@ Choose Brevo's pipeline if you like a visual board and keep it up to date, becau
 
 These examples use Brevo's monthly prices for its Starter plan, with the tier based on list size.
 
-| Business | List | Brevo Starter | Morning Telos Starter |
+| Business | List | Brevo Starter | Morning Telos |
 |---|---|---|---|
-| Pumpkin farm | 450 people | $108 ([$9 a month](https://www.brevo.com/pricing/)) | $588 |
-| Kayak rental | 1,400 people | $204 ($17 a month) | $588 |
-| Lakeside campground | 6,200 people | $384 ($32 a month) | $588, mainly for replies |
+| Pumpkin farm | 450 people | $108 ([$9 a month](https://www.brevo.com/pricing/)) | $708 |
+| Kayak rental | 1,400 people | $204 ($17 a month) | $708 |
+| Lakeside campground | 6,200 people | $384 ($32 a month) | $708, mainly for replies |
 
 ![Brevo pricing page with Starter, Standard, Professional, and Enterprise plans](/img/blog/shots/brevo-pricing.webp)
 
-For the campground, using both comes to $972 a year, or $81 a month. That covers a season announcement to the whole list and help with the hundreds of questions that follow. Whether it's worth the cost depends on how much time you spend on replies in peak season.
+For the campground, using both comes to $1,092 a year, or $91 a month. That covers a season announcement to the whole list and help with the hundreds of questions that follow. Whether it's worth the cost depends on how much time you spend on replies in peak season.
 
 Check these price details before you decide:
 
 - Brevo Starter shows a "Sent with Brevo" line at the bottom of your emails. Standard, from $18/month, removes it and adds automation.
 - Starter and Standard each come with one login. Morning Telos lets your staff share the workspace.
-- Morning Telos Starter has 2,400 AI credits a month, and Pro, at $149/month, has 10,000. Busy months may use more, and extra credits start at $10.
+- Morning Telos has 4,000 AI credits a month at $59, and you can pick 10,000 for $149. Busy months may use more, and extra credits start at $20.
 - Brevo sells prepaid email credits that don't expire. If you only send four campaigns a year, ask for a price on those first.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-brevo)**

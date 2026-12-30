@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Owners who need help in several areas"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI employee platform for small businesses that need daily work completed across several areas. Its 8 AI employees each have a role. Midas replies to leads, Irene answers customers, Cleo books meetings, Leo plans social posts, and Archon connects your apps. They work in your own accounts instead of a separate chat window. All 8 come with every plan at a flat monthly price per workspace. You can't build custom agents.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-employees-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-employees-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want several AI employees working in sales, support, email, and social posts."
 
   - name: "Sintra AI"
@@ -440,7 +440,7 @@ Start with one repeat task and add more once the results are reliable. The first
 
 AI employee tools charge by flat price, credits, hours, seats, or tasks, so two tools with the same starting price can cost very different amounts by the end of the month. This is how the tools on this list charge:
 
-- **Flat monthly price:** Morning Telos charges $49 a month for Starter or $149 a month for Pro. Pro adds a larger monthly AI allowance.
+- **Flat monthly price:** Morning Telos charges $59 a month with 4,000 AI credits. Bigger credit sizes suit busier teams.
 - **Credits:** Sintra gives 250 credits a month on every plan, and a 15-second video uses about 40 of them. Lindy, Genspark, Manus, Motion, Artisan, and Taskade also use credits. Ask what a normal task costs before you commit.
 - **Hours of work:** Marblism includes 50 hours of work a month in its plan. The limit is easy to understand, but busy months may use more.
 - **Seats:** Lindy bills every active user, and Motion's team plans charge per seat. Taskade offers flat plans that include several users.

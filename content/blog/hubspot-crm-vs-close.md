@@ -138,7 +138,7 @@ Many small businesses get most of their inquiries by email and don't need a dial
 
 ![Morning Telos Meetings page with booking links and briefs for upcoming calls (example data)](/img/blog/shots/morning-telos-meetings.webp)
 
-Morning Telos handles that work with AI employees. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), reads each new inquiry, writes a reply, and follows up if the lead doesn't answer. When someone wants to talk, [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time and prepares a short brief for the call. Midas can log his work in HubSpot. He doesn't connect directly to Close, and he doesn't make calls or send texts. Starter is $49/month.
+Morning Telos handles that work with AI employees. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), reads each new inquiry, writes a reply, and follows up if the lead doesn't answer. When someone wants to talk, [Cleo](/ai-employees/ai-scheduling-assistant/) finds an open time and prepares a short brief for the call. Midas can log his work in HubSpot. He doesn't connect directly to Close, and he doesn't make calls or send texts. The plan is $59/month.
 
 B2B teams that prospect by email can also compare Close with [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=hubspot-crm-vs-close), from the team behind Morning Telos. It finds companies that fit, sends the outreach, and updates deals from your calls and emails. Growth is [$47 per seat a month](https://tryomniscient.com/pricing?utm_source=morningtelos&utm_medium=blog&utm_campaign=hubspot-crm-vs-close), or $39 billed yearly.
 

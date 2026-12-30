@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with the jobs its AI team repeats each day and week (example data)"
     known_for: "AI-written replies to customer emails"
     best_for_short: "Owners with no support person"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need customer emails answered but don't have a support person. Irene writes replies from your policies, Cleo books and moves appointments by email, and Midas follows up on quotes. One price covers the whole workspace, so adding part-time staff costs nothing extra. It doesn't include a shared ticket board, so larger support teams will need a traditional help desk.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-help-desk-software-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-help-desk-software-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Small businesses where the owner answers customers alongside other work."
 
   - name: "MagpieReply"
@@ -523,7 +523,7 @@ This list shows what the same three-person team would pay each month with each t
 - **Crisp Mini:** $45, with a fourth seat included
 - **LiveAgent Starter:** $45
 - **MagpieReply Starter:** $49, with AI replies included
-- **Morning Telos Starter:** $49, with eight AI employees and no fee per person
+- **Morning Telos:** $59, with eight AI employees and no fee per person
 - **Freshdesk Growth:** $57
 - **Help Scout Standard:** $75
 - **Gmelius Growth:** $75

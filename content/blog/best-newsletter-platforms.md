@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus in Morning Telos with a monthly newsletter drafted and ready for the owner to read (example data)"
     known_for: "AI-written business newsletters"
     best_for_short: "Business newsletters that support sales"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for small businesses that need a regular newsletter written for them. Cyrus, the email marketer, drafts each issue from your notes and sends it from your own Gmail or Outlook address. Leo, the social media manager, turns the same news into posts. The team also drafts answers to readers who reply. It sends plain emails in small batches, so it isn't a fit for very large lists or for writers who need a public archive.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-newsletter-platforms)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-newsletter-platforms)
+      - 10,000 credits: $149/month
     best_for: "Businesses that use a newsletter to generate bookings, orders, and conversations."
 
   - name: "beehiiv"
@@ -469,7 +469,7 @@ This comparison assumes one issue a week and about 1,000 readers, which is aroun
 - **Flodesk Email:** $456
 - **Claritia Growth:** $468
 - **beehiiv Lite:** $588
-- **Morning Telos Starter:** $588 at $49 a month, which also covers social posts, sales follow-ups, and customer replies
+- **Morning Telos:** $708 at $59 a month, which also covers social posts, sales follow-ups, and customer replies
 
 A free plan is enough for many newsletters, but include your own time in the cost. If an issue takes you four hours, that's more than 200 hours a year. A paid tool that saves half of that time can be worth the price.
 

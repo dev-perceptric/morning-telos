@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads and what moved them (sample data)"
     known_for: "AI team for email, social, SEO, and leads"
     best_for_short: "Owners without a marketer"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for small business owners that need regular marketing without hiring a marketer. Cyrus writes and sends email campaigns, Leo plans and schedules social posts, Theseus tracks your search rankings, and Midas replies to new leads. All the AI employees are included in one monthly price. It doesn't post to Google Business Profile or review sites, answer the phone, or send texts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-all-in-one-marketing-platform)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-all-in-one-marketing-platform)
+      - 10,000 credits: $149/month
     best_for: "Owners without a marketer who want email, social posts, SEO, and lead replies handled by one AI team."
 
   - name: "HubSpot"
@@ -607,7 +607,7 @@ Two platforms with the same starting price can cost very different amounts over 
 - **By seat or user:** Hootsuite and Sprout Social charge per person. HubSpot Starter charges per seat.
 - **By location:** Birdeye quotes a price per location.
 - **Plus usage:** GoHighLevel bills texts, calls, email, and AI from a prepaid wallet on top of the plan. Brevo and Klaviyo sell texts as add-ons.
-- **Flat team price:** Morning Telos charges $49/month for Starter or $149/month for Pro, with every AI employee included. Cyrus sends from your own Gmail or Outlook a few at a time, so it suits small lists better than very large ones.
+- **Flat team price:** Morning Telos charges $59/month with 4,000 AI credits, with every AI employee included. Cyrus sends from your own Gmail or Outlook a few at a time, so it suits small lists better than very large ones.
 
 If you also need help with jobs, invoices, and team work, see the [11 best all-in-one business software](/blog/best-all-in-one-business-software/).
 

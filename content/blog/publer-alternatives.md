@@ -15,7 +15,7 @@ entries:
     shot_alt: "Approvals in Morning Telos, where drafted posts and emails wait for the owner's yes or no (example data)"
     known_for: "AI-written weekly posts"
     best_for_short: "Owners with no time to write posts"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need posts written as well as scheduled. Publer helps you upload and schedule a month of posts, but someone still has to write them. Leo, the social media manager, plans the week, writes each caption, and schedules the posts. Midas follows up with the leads they bring in. One flat price covers all eight AI employees. It doesn't post to Telegram, WordPress, or Google Business Profile.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=publer-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=publer-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small business owners who already have a scheduler but don't have time to write posts for it."
 
   - name: "Capybaroar"
@@ -554,7 +554,7 @@ These are the monthly totals for each account count, all billed month to month.
 
 Publer is good value for a small number of accounts unless you need analytics. Past five accounts, bundled plans tend to cost less, and the gap grows with each account you add.
 
-Morning Telos isn't included in this comparison, because its $49 price doesn't change with the number of accounts and it covers the writing too. If you currently pay someone for a few hours of captions each month, include that cost when you compare.
+Morning Telos isn't included in this comparison, because its $59 price doesn't change with the number of accounts and it covers the writing too. If you currently pay someone for a few hours of captions each month, include that cost when you compare.
 
 ## Publer Alternatives for Telegram, WordPress, and Mastodon
 

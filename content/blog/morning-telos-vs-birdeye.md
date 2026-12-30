@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Birdeye?"
     a: "Morning Telos is better for an owner with one or two locations who needs help writing emails, following up on quotes, and keeping social posts going. Birdeye is better for a company with a head office and many branches, because it monitors reviews and listings at all of them."
   - q: "Which is cheaper, Morning Telos or Birdeye?"
-    a: "Morning Telos has public pricing: $49/month for Starter or $149/month for Pro, for the whole workspace. Birdeye charges per location each month, and you see your rate after you enter a business email. You can't compare the two directly until you have a quote. For one small location, the Morning Telos cost is easier to plan for."
+    a: "Morning Telos has public pricing: $59/month with 4,000 AI credits, for the whole workspace. Birdeye charges per location each month, and you see your rate after you enter a business email. You can't compare the two directly until you have a quote. For one small location, the Morning Telos cost is easier to plan for."
   - q: "Can I switch from Birdeye to Morning Telos?"
     a: "Yes, you can switch from Birdeye to Morning Telos if you don't use most of Birdeye's platform. Check your Birdeye order form first, since the standard terms ask for written notice at least 90 days before renewal. Then list what Birdeye does for you today. You'd need another tool for listing updates and review alerts, because Morning Telos doesn't cover those."
   - q: "Does Morning Telos or Birdeye have a free plan?"
@@ -43,7 +43,7 @@ It also shows how to set a budget before a Birdeye sales call, because its price
 | | Morning Telos | Birdeye |
 |---|---|---|
 | Made for | One owner, often with one or two locations | Brands with a head office and many branches |
-| Price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-birdeye) for the workspace | [Custom quote](https://birdeye.com/pricing/), per location each month |
+| Price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-birdeye) for the workspace | [Custom quote](https://birdeye.com/pricing/), per location each month |
 | Try it first | 14 days free, no card | Guided demo |
 | Watches your reviews | No | Yes, from 200+ review sites |
 | Asks for reviews | By email, once you approve | On the channel each customer tends to answer |
@@ -141,15 +141,15 @@ Morning Telos publishes its prices, while Birdeye gives a custom quote per locat
 **Morning Telos**
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month with 2,400 AI credits a month
-- **Pro:** $149/month with 10,000 AI credits a month
-- **Top-ups:** Optional, from $10
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000
+- **Top-ups:** Optional, from $20
 
 Because Birdeye's price isn't public, set your own limit before the call. Start with what one extra customer is worth to you.
 
 For example, you own four nail salons, and a new client brings in about $30 of profit. One extra client a week is worth $130 a month for each salon. If Birdeye's quote is well under $130 per location, one more client a week covers the cost. If the quote is higher, work out how many more clients you'd need and whether that's likely. These numbers are only an example, so use your own.
 
-The same calculation works for Morning Telos. At $49 a month, two extra clients would cover the cost.
+The same calculation works for Morning Telos. At $59 a month, two extra clients would cover the cost.
 
 Read the renewal section before you sign with Birdeye. Its [standard terms](https://birdeye.com/terms/) ask for 90 days' written notice to stop, and they add 8% to recurring fees when a contract renews automatically. Your order form can have different terms, so ask. Our [Birdeye pricing guide](/blog/birdeye-pricing/) has a list of questions for the call.
 

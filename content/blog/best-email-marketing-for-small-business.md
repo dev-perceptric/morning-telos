@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Approvals page in Morning Telos with a December newsletter among four drafts waiting for a yes (example data)"
     known_for: "AI employees that write emails and handle replies"
     best_for_short: "Owners with no marketing staff"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an email marketing option for small businesses that need emails written and replies answered without a marketing hire. Send Cyrus, the AI email marketer, one line such as "we've got openings next week," and he writes a finished email. Cleo helps with the bookings, and Irene drafts answers to customer questions. It suits stores, trades, and studios with a modest list. It doesn't send texts or answer calls.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Owner-run businesses that want to email customers regularly but don't have time to write."
 
   - name: "Constant Contact"
@@ -569,7 +569,7 @@ Starting prices usually assume 500 contacts, and many small businesses pass that
 - **Under $15:** Zoho Campaigns Standard is $7, and EmailOctopus Pro is $13.50.
 - **$17 to $19:** Brevo Starter is $17, SendPulse Standard is $18, and MailerLite Comfort, Benchmark Email Pro, and GetResponse Starter are each $19.
 - **$25 to $27:** AWeber Lite is $25. Mailchimp Essentials is $26.50, because its next step after 500 contacts goes up to 1,500.
-- **$46 to $49:** Flodesk is $46, while Claritia Growth and Morning Telos Starter are $49 each.
+- **$46 to $59:** Flodesk is $46, Claritia Growth is $49, and Morning Telos is $59.
 
 The higher-priced tools can make sense because they save you time. If one email takes you two hours to write and send, and you send two a month, that's four hours. A tool that drafts them for you may give you most of that time back for an extra $30 or so. If you like writing your own emails, choose a lower-priced option.
 

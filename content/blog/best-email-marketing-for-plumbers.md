@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus, the AI email marketer in Morning Telos, with a newsletter waiting for approval (sample data)"
     known_for: "AI email marketer that writes and sends"
     best_for_short: "Plumbers who want emails written for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI email marketing and sales team for plumbing companies that need regular repeat work but don't have time to write emails. Cyrus, the AI email marketer, writes water heater reminders and win-back campaigns in your voice. Midas, the AI sales rep, follows up on open quotes. Both send from your own Gmail or Outlook a few emails at a time, so it suits small customer lists better than large bulk sends.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-plumbers)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-plumbers)
+      - 10,000 credits: $149/month
     best_for: "Plumbing companies that want an AI employee to write reminder and follow-up emails and send them from their own inbox."
 
   - name: "Mailchimp"

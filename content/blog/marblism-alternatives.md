@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "AI employees for sales, support, and marketing"
     best_for_short: "Owners who need lead follow-up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Marblism alternative for small businesses that need steady follow-up with leads and customers. [Midas](/ai-employees/ai-sales-rep/), its AI sales rep, replies to leads, follows up on quotes, and updates your CRM. [Irene](/ai-employees/ai-customer-support/) answers customers in your help desk, and other AI employees handle [email campaigns](/ai-employees/ai-email-marketing/) and [social posts](/ai-employees/ai-social-media-manager/). They work inside the inbox and apps you already use. Unlike Marblism, Morning Telos doesn't answer phone calls or include a lead database.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marblism-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=marblism-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want AI employees to handle leads, customers, posts, and app automations inside their own apps."
 
   - name: "Sintra AI"

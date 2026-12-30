@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page with booking links and upcoming visits (sample data)"
     known_for: "Bookings, invites, and reminders handled"
     best_for_short: "Handling meeting requests by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI scheduling tool for small businesses that need meeting requests answered and booked. Cleo, the scheduling employee, checks Google Calendar or Calendly for a free time, emails the invite, and sends a reminder. Midas, the sales rep, replies to new leads and offers a call. Unlike Cal.com, it handles requests that arrive by email instead of through a booking link. It doesn't collect payment when someone books.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=cal-com-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=cal-com-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that need meeting requests answered, times booked, and reminders sent."
 
   - name: "Calendly"
@@ -473,7 +473,7 @@ Cal.com's free plan is the main reason many people choose it. This list shows wh
 - **Doodle:** One poll, one booking page, and one sign-up sheet, all with ads.
 - **SavvyCal:** You can set up links and polls for free, but people can only book once you pay.
 
-Acuity Scheduling has no free plan, and Microsoft Bookings comes with paid Microsoft 365 plans. Morning Telos has a 14-day free trial with no card, then starts at $49/month.
+Acuity Scheduling has no free plan, and Microsoft Bookings comes with paid Microsoft 365 plans. Morning Telos has a 14-day free trial with no card, then starts at $59/month.
 
 ## How to Choose a Cal.com Alternative
 

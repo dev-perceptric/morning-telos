@@ -34,10 +34,10 @@ type Sub = {
   items: { data: { id: string; price: { id: string; lookup_key: string | null }; current_period_start: number }[] };
 };
 const PRICES = [
-  { id: "price_starter_live", lookup_key: "morningtelos_starter_month", unit_amount: 4900, recurring: { interval: "month" } },
+  { id: "price_base_live", lookup_key: "morningtelos_base_month", unit_amount: 5900, recurring: { interval: "month" } },
   { id: "price_pro_live", lookup_key: "morningtelos_pro_month", unit_amount: 14900, recurring: { interval: "month" } },
-  { id: "price_credits_1000", lookup_key: "morningtelos_credits_1000", unit_amount: 1000, recurring: null },
-  { id: "price_credits_5000", lookup_key: "morningtelos_credits_5000", unit_amount: 4500, recurring: null },
+  { id: "price_credits_1000", lookup_key: "morningtelos_credits_1000", unit_amount: 2000, recurring: null },
+  { id: "price_credits_5000", lookup_key: "morningtelos_credits_5000", unit_amount: 9000, recurring: null },
 ];
 const priceOf = (plan: string) => PRICES.find((p) => p.lookup_key === `morningtelos_${plan}_month`) ?? { id: "price_other", lookup_key: null };
 const PERIOD = 1_790_000_000; // a period start, in Unix seconds
@@ -124,9 +124,9 @@ test("webhook: refuses a missing, wrong or old signature, and writes nothing", a
 });
 
 test("webhook: re-reads the subscription, so an out-of-date event can't set the wrong plan", async () => {
-  // The event still says Starter, but the customer has since moved to Pro.
+  // The event still says 4,000 credits, but the customer has since moved to 10,000.
   subs.set("sub_1", subOf("sub_1", "pro"));
-  const res = await hook(subEvent("evt_1", "customer.subscription.updated", subOf("sub_1", "starter")));
+  const res = await hook(subEvent("evt_1", "customer.subscription.updated", subOf("sub_1", "base")));
   assert.equal(res.status, 200);
   assert.deepEqual(
     calls.map((c) => `${c.method} ${c.path}`),
@@ -141,10 +141,10 @@ test("webhook: re-reads the subscription, so an out-of-date event can't set the 
 });
 
 test("webhook: ignores a repeated event id", async () => {
-  subs.set("sub_1", subOf("sub_1", "starter"));
+  subs.set("sub_1", subOf("sub_1", "base"));
   const e = subEvent("evt_twice", "invoice.paid", { id: "in_1", subscription: "sub_1" });
   assert.equal((await hook(e)).status, 200);
-  assert.equal(ws().plan, "starter");
+  assert.equal(ws().plan, "base");
   const writesAfterFirst = wsWrites().length;
   const callsAfterFirst = calls.length;
   // Stripe sends it again, after the plan changed some other way.
@@ -161,7 +161,7 @@ test("webhook: ignores a repeated event id", async () => {
 test("webhook: an older subscription never undoes the current one", async () => {
   Object.assign(ws(), { plan: "pro", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_new" });
   subs.set("sub_new", subOf("sub_new", "pro", { created: 1_785_000_000 }));
-  subs.set("sub_old", subOf("sub_old", "starter", { created: 1_780_000_000 }));
+  subs.set("sub_old", subOf("sub_old", "base", { created: 1_780_000_000 }));
   assert.equal((await hook(subEvent("evt_old", "customer.subscription.updated", subs.get("sub_old")))).status, 200);
   assert.equal((await hook(subEvent("evt_old_gone", "customer.subscription.deleted", { ...subs.get("sub_old"), status: "canceled" }))).status, 200);
   assert.equal(wsWrites().length, 0);
@@ -179,20 +179,20 @@ test("webhook: a canceled plan ends, and after the trial the workspace is expire
 });
 
 test("webhook: a failed payment keeps the plan while Stripe retries", async () => {
-  Object.assign(ws(), { plan: "starter", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
-  subs.set("sub_1", subOf("sub_1", "starter", { status: "past_due" }));
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+  subs.set("sub_1", subOf("sub_1", "base", { status: "past_due" }));
   const invoice = { id: "in_2", parent: { subscription_details: { subscription: "sub_1" } } };
   assert.equal((await hook(subEvent("evt_fail", "invoice.payment_failed", invoice))).status, 200);
   assert.equal(ws().status, "past_due");
-  assert.equal(effectivePlan(ws() as never).plan, "starter");
+  assert.equal(effectivePlan(ws() as never).plan, "base");
 });
 
 test("webhook: checkout finds the workspace from the session when the subscription has no workspace id", async () => {
   ws().stripe_customer_id = "cus_1";
-  subs.set("sub_1", subOf("sub_1", "starter", { metadata: {} }));
+  subs.set("sub_1", subOf("sub_1", "base", { metadata: {} }));
   const session = { id: "cs_1", mode: "subscription", subscription: "sub_1", customer: "cus_1", client_reference_id: "ws1" };
   assert.equal((await hook(subEvent("evt_cs", "checkout.session.completed", session))).status, 200);
-  assert.deepEqual([ws().plan, ws().status, ws().stripe_subscription_id], ["starter", "active", "sub_1"]);
+  assert.deepEqual([ws().plan, ws().status, ws().stripe_subscription_id], ["base", "active", "sub_1"]);
 });
 
 test("webhook: a price with no Morning Telos lookup key keeps the plan", async () => {
@@ -294,11 +294,11 @@ test("checkout: only the owner can pick a plan", async () => {
 });
 
 test("checkout: finds the price by lookup key, makes the customer once and opens Checkout", async () => {
-  const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "starter" });
+  const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "base" });
   assert.equal(res.status, 200);
   assert.deepEqual(await res.json(), { url: "https://checkout.stripe.test/c/1" });
   const lookup = calls.find((c) => c.path === "prices")!;
-  assert.equal(lookup.body.get("lookup_keys[0]"), "morningtelos_starter_month");
+  assert.equal(lookup.body.get("lookup_keys[0]"), "morningtelos_base_month");
   const customer = calls.find((c) => c.path === "customers")!;
   assert.equal(customer.body.get("metadata[workspace_id]"), "ws1");
   assert.equal(ws().stripe_customer_id, "cus_new");
@@ -306,7 +306,7 @@ test("checkout: finds the price by lookup key, makes the customer once and opens
   assert.equal(session.get("mode"), "subscription");
   assert.equal(session.get("customer"), "cus_new");
   assert.equal(session.get("client_reference_id"), "ws1");
-  assert.equal(session.get("line_items[0][price]"), "price_starter_live");
+  assert.equal(session.get("line_items[0][price]"), "price_base_live");
   assert.equal(session.get("subscription_data[metadata][workspace_id]"), "ws1");
   assert.equal(session.get("success_url"), "https://app.test/billing?checkout=done");
   // The plan itself changes only when the webhook hears from Stripe.
@@ -319,8 +319,8 @@ test("checkout: finds the price by lookup key, makes the customer once and opens
 });
 
 test("checkout: with a live subscription, switches its price instead of making a second one", async () => {
-  Object.assign(ws(), { plan: "starter", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
-  subs.set("sub_1", subOf("sub_1", "starter", { schedule: "sub_sched_1" }));
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+  subs.set("sub_1", subOf("sub_1", "base", { schedule: "sub_sched_1" }));
   const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" });
   assert.deepEqual(await res.json(), { changed: true, plan: "pro" });
   assert.ok(calls.some((c) => c.path === "subscription_schedules/sub_sched_1/release"));
@@ -331,7 +331,7 @@ test("checkout: with a live subscription, switches its price instead of making a
   assert.equal(ws().plan, "pro");
 });
 
-const buy = () => checkout.POST(new Request("https://app.test/api/billing/checkout", { method: "POST", headers: { Authorization: "Bearer owner1" }, body: JSON.stringify({ workspaceId: "ws1", plan: "starter" }) }));
+const buy = () => checkout.POST(new Request("https://app.test/api/billing/checkout", { method: "POST", headers: { Authorization: "Bearer owner1" }, body: JSON.stringify({ workspaceId: "ws1", plan: "base" }) }));
 const sessionTrialEnd = () => calls.filter((c) => c.path === "checkout/sessions").at(-1)!.body.get("subscription_data[trial_end]");
 const inHours = (h: number) => new Date(Date.now() + h * 3_600_000).toISOString();
 const unix = (iso: string) => Math.floor(Date.parse(iso) / 1000);
@@ -346,7 +346,7 @@ test("checkout: a first plan keeps the trial's free days, and never fewer than S
   const left = Number(sessionTrialEnd()) - Date.now() / 1000;
   assert.ok(left > 48.9 * 3600 && left <= 49 * 3600, `${left / 3600} hours`);
   // A first payment that never went through isn't a plan.
-  Object.assign(ws(), { plan: "starter", status: "incomplete_expired", trial_ends_at: inHours(200) });
+  Object.assign(ws(), { plan: "base", status: "incomplete_expired", trial_ends_at: inHours(200) });
   await buy();
   assert.ok(sessionTrialEnd());
 });
@@ -354,7 +354,7 @@ test("checkout: a first plan keeps the trial's free days, and never fewer than S
 test("checkout: charges at once when the trial is over or the workspace had a plan before", async () => {
   await buy();
   assert.equal(sessionTrialEnd(), null);
-  Object.assign(ws(), { plan: "starter", status: "canceled", trial_ends_at: inHours(200) });
+  Object.assign(ws(), { plan: "base", status: "canceled", trial_ends_at: inHours(200) });
   await buy();
   assert.equal(sessionTrialEnd(), null, "no second trial");
 });
@@ -363,17 +363,17 @@ test("webhook: a plan picked during the trial counts as paid, then follows Strip
   ws().trial_ends_at = inHours(1);
   const end = unix(inHours(49));
   const step = async (n: number, status: string) => {
-    subs.set("sub_1", { ...subOf("sub_1", "starter", { status }), trial_end: end } as Sub);
+    subs.set("sub_1", { ...subOf("sub_1", "base", { status }), trial_end: end } as Sub);
     assert.equal((await hook(subEvent(`evt_t${n}`, n ? "invoice.paid" : "customer.subscription.created", n ? { subscription: "sub_1", amount_paid: 0 } : { id: "sub_1" }))).status, 200);
     return effectivePlan(ws() as never);
   };
   const free = await step(0, "trialing");
-  assert.deepEqual([free.plan, free.paid, free.trial, free.aiAllowance], ["starter", true, false, 12]);
+  assert.deepEqual([free.plan, free.paid, free.trial, free.aiAllowance], ["base", true, false, 20]);
   assert.equal(unix(ws().trial_ends_at as string), end, "the day shown is Stripe's");
-  assert.equal((await step(1, "active")).plan, "starter");
-  assert.equal((await step(2, "past_due")).plan, "starter");
+  assert.equal((await step(1, "active")).plan, "base");
+  assert.equal((await step(2, "past_due")).plan, "base");
   await step(3, "canceled");
-  assert.deepEqual([ws().plan, ws().status, ws().stripe_subscription_id], ["starter", "canceled", null]);
+  assert.deepEqual([ws().plan, ws().status, ws().stripe_subscription_id], ["base", "canceled", null]);
 });
 
 test("portal: only the owner, and only after a plan was picked", async () => {
@@ -393,7 +393,7 @@ test("portal: only the owner, and only after a plan was picked", async () => {
 // ─────────────── buying credits ───────────────
 
 test("credits: only the owner of a paid plan can buy, and only a pack we sell", async () => {
-  Object.assign(ws(), { plan: "starter", status: "active" });
+  Object.assign(ws(), { plan: "base", status: "active" });
   assert.equal((await post(credits, null, { workspaceId: "ws1", pack: "1000" })).status, 401);
   assert.equal((await post(credits, "admin1", { workspaceId: "ws1", pack: "1000" })).status, 403);
   assert.equal((await post(credits, "stranger", { workspaceId: "ws1", pack: "1000" })).status, 403);
@@ -454,15 +454,15 @@ test("usage: anyone in the workspace sees this period's AI use, never the Stripe
 
 test("usage: a paid plan shows its monthly credits, the top-up credits left and when the month resets", async () => {
   auth.roles.set("viewer1:ws1", "viewer");
-  db.rpcs.ai_spend = () => 12;
+  db.rpcs.ai_spend = () => 20;
   const balance: unknown[] = [];
   db.rpcs.ai_topup_balance = (args) => (balance.push(args.p_ws), 7.5);
   const start = new Date(Date.now() - 3 * 864e5);
-  Object.assign(ws(), { plan: "starter", status: "active", period_start: start.toISOString() });
+  Object.assign(ws(), { plan: "base", status: "active", period_start: start.toISOString() });
   const out = await (await post(usage, "viewer1", { workspaceId: "ws1" })).json();
   const reset = new Date(start);
   reset.setUTCMonth(reset.getUTCMonth() + 1);
-  assert.deepEqual(out.credits, { monthly: 2400, monthlyLeft: 0, topup: 1500, resetsAt: reset.toISOString(), canBuy: true });
+  assert.deepEqual(out.credits, { monthly: 4000, monthlyLeft: 0, topup: 1500, resetsAt: reset.toISOString(), canBuy: true });
   assert.equal(out.percent, 100);
   assert.deepEqual(balance, ["ws1"]);
   // A balance that can't be read is an error, not zero.
@@ -488,7 +488,7 @@ test("checkout and portal: with no Stripe key on the server, the owner gets one 
   delete process.env.STRIPE_SECRET_KEY;
   try {
     for (const route of [checkout, portal, credits]) {
-      const res = await post(route, "owner1", { workspaceId: "ws1", plan: "starter" });
+      const res = await post(route, "owner1", { workspaceId: "ws1", plan: "base" });
       assert.equal(res.status, 503);
       const { error } = (await res.json()) as { error: string };
       assert.match(error, /Payments aren't turned on yet/);

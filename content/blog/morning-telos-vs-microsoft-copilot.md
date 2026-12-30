@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Microsoft Copilot?"
     a: "Morning Telos and Microsoft Copilot do different kinds of work. Microsoft Copilot is better for documents, spreadsheets, slides, and meetings inside Microsoft 365. Morning Telos is better for owners who want 8 AI employees to answer leads, help customers, book meetings, send campaigns, post on social media, and connect apps."
   - q: "Which is cheaper, Morning Telos or Microsoft Copilot?"
-    a: "Copilot is cheaper for one person, while the price of Morning Telos doesn't rise with each user you add. Microsoft 365 Copilot Business costs $21/user/month paid yearly, and Business Standard with Copilot costs $23.50/user/month paid yearly. Morning Telos costs $49/month on Starter or $149/month on Pro, billed monthly, for the whole workspace."
+    a: "Copilot is cheaper for one person, while the price of Morning Telos doesn't rise with each user you add. Microsoft 365 Copilot Business costs $21/user/month paid yearly, and Business Standard with Copilot costs $23.50/user/month paid yearly. Morning Telos costs $59/month with 4,000 AI credits, billed monthly, for the whole workspace."
   - q: "Does Morning Telos work with Outlook?"
     a: "Yes, Morning Telos connects to Outlook in one click. Midas answers leads and follows up on quotes from your Outlook account. Irene replies to customers, Cyrus sends email campaigns a few at a time, and Cleo sends meeting invites and reminders. By default you approve each email before it's sent, and you can turn on Autopilot for any teammate."
   - q: "Does Morning Telos or Microsoft Copilot have a free trial?"
-    a: "Both have a free trial. Microsoft offers a one-month free trial on its business plans, and it asks for a credit card. Morning Telos has a 14-day free trial with no card, then you choose Starter at $49/month or Pro at $149/month. Neither one has a free plan after the trial ends."
+    a: "Both have a free trial. Microsoft offers a one-month free trial on its business plans, and it asks for a credit card. Morning Telos has a 14-day free trial with no card, then it's $59/month. Neither one has a free plan after the trial ends."
   - q: "Which is best for small businesses that need more than an office assistant?"
     a: "Morning Telos is the better choice for most small businesses that need more than an office assistant. Its AI employees cover leads, support, booking, campaigns, social posts, SEO, and app automations. If you mainly want help writing documents and analyzing spreadsheets, Microsoft Copilot is the better fit."
 offer:
@@ -43,7 +43,7 @@ It compares documents, email, scheduling, marketing, security, and pricing, and 
 | | Morning Telos | Microsoft 365 Copilot |
 |---|---|---|
 | Best for | Small businesses that need help with sales, support, and marketing | People and teams who work in Word, Excel, PowerPoint, Outlook, and Teams |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-microsoft-copilot) for the workspace | [$21/user/month paid yearly](https://www.microsoft.com/en-us/copilot/solutions/business) (Copilot Business) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-microsoft-copilot) for the workspace | [$21/user/month paid yearly](https://www.microsoft.com/en-us/copilot/solutions/business) (Copilot Business) |
 | Free plan or trial | 14-day free trial, no card | One-month free trial on business plans, card required |
 | Documents and spreadsheets | No | Drafts documents, analyzes spreadsheets, and builds slides |
 | Meetings | Books meetings and sends invites | Summarizes meetings and works in Teams |
@@ -121,13 +121,13 @@ Current [Microsoft Copilot business prices](https://www.microsoft.com/en-us/copi
 
 Business plans cover up to 300 users. They're annual and renew automatically, with a 7-day window to cancel for a prorated refund. Some advanced AI features have usage-based billing on top of the license. Microsoft also sells plans for individuals; [see pricing](https://www.microsoft.com/en-us/copilot/solutions/business) for those.
 
-Morning Telos has two plans and a free trial:
+Morning Telos has one plan and a free trial:
 
 - **Free trial:** 14 days, no card
-- **Starter:** $49/month
-- **Pro:** $149/month, with a larger monthly AI allowance, and Theseus tracks 40 AI questions instead of 15
+- **The plan:** $59/month with 4,000 AI credits a month
+- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
 
-Both paid plans include all 8 AI employees and bill monthly.
+Every size includes all 8 AI employees and bills monthly.
 
 **Who it suits:** Copilot costs less for one or two people. Morning Telos stays the same price as you add people, and it bills month to month.
 

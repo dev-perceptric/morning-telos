@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Meetings page showing booking links and a list of upcoming visits (example data)"
     known_for: "Quote replies and calendar booking"
     best_for_short: "Turning inquiries into booked cleans"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for cleaning businesses that need faster replies to quote requests and more booked first visits. Midas, the AI sales rep, replies to people asking for a quote. Cleo, the AI scheduling assistant, puts walkthroughs and first cleans in Google Calendar or Calendly. Irene answers client questions by email. It isn't a crew dispatch or time clock app, so companies with several crews will also need one of the tools below.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-cleaning-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-cleaning-business)
+      - 10,000 credits: $149/month
     best_for: "Cleaning business owners who want a reply to every inquiry and help with booking first visits."
 
   - name: "ZenMaid"

@@ -10,7 +10,7 @@ faqs:
   - q: "Is Morning Telos better than Sprout Social?"
     a: "Morning Telos and Sprout Social suit companies of different sizes. Sprout Social is better for a marketing or customer care team that answers hundreds of social messages and presents results to leadership. Morning Telos is better for an owner-run business that needs posts written, leads answered, and follow-ups sent, with one person checking the work."
   - q: "Which is cheaper, Morning Telos or Sprout Social?"
-    a: "Morning Telos costs less in nearly every case. It's $49/month on Starter or $149/month on Pro for the whole workspace. Sprout Social is priced per seat: Essentials is $79/month and Standard is $199/month on yearly billing. Two people on Standard pay $398 a month, which is more than two Morning Telos Pro workspaces."
+    a: "Morning Telos costs less in nearly every case. It's $59/month with 4,000 AI credits for the whole workspace. Sprout Social is priced per seat: Essentials is $79/month and Standard is $199/month on yearly billing. Two people on Standard pay $398 a month, which is more than six times the price of one Morning Telos workspace."
   - q: "Can I switch from Sprout Social to Morning Telos?"
     a: "Yes, you can move the planning and writing across. Check your inbox and reviews first, because Morning Telos doesn't collect social messages or Yelp reviews in one place. If you rely on that, keep a Sprout seat for it. Download your reports before you cancel, and check when your yearly term ends."
   - q: "Does Morning Telos or Sprout Social have a free plan?"
@@ -28,7 +28,7 @@ offer:
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Sprout Social is the better tool for a social media department with several people, a high message volume, and managers who want monthly reports. It starts at [$79 per seat a month](https://sproutsocial.com/pricing/), and the inbox starts at $199. Morning Telos is the better fit for a small, owner-run business. It's $49/month for everyone, and its AI employees write the posts and answer the leads.
+> **Short answer:** Sprout Social is the better tool for a social media department with several people, a high message volume, and managers who want monthly reports. It starts at [$79 per seat a month](https://sproutsocial.com/pricing/), and the inbox starts at $199. Morning Telos is the better fit for a small, owner-run business. It's $59/month for everyone, and its AI employees write the posts and answer the leads.
 
 Morning Telos and Sprout Social both help businesses publish on social media, but they're built for different teams. [Sprout Social](https://sproutsocial.com/) is a management suite for people who work on social media full time. Morning Telos is a team of 8 AI employees for owners who have to fit marketing around other work.
 
@@ -43,7 +43,7 @@ You'll also find a list of signs that a business is ready for Sprout Social and 
 | | Morning Telos | Sprout Social |
 |---|---|---|
 | Best for | Owner-run businesses | Social and customer care teams |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-sprout-social) for everyone | [$79/month per seat](https://sproutsocial.com/pricing/) billed yearly, or $99 monthly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-sprout-social) for everyone | [$79/month per seat](https://sproutsocial.com/pricing/) billed yearly, or $99 monthly |
 | Free trial | 14 days, no card | 30 days, no card |
 | Writing posts | Leo drafts the week | You write, and AI Assist polishes from Professional |
 | Post approvals | Included | Professional, $299/month per seat |
@@ -122,12 +122,12 @@ Sprout Social's cost rises with each user, and many of its main features are des
 | Sprout Standard: adds the inbox and reviews | $199/month | $398/month |
 | Sprout Professional: adds approvals and unlimited profiles | $299/month | $598/month |
 | Sprout Advanced: adds help desk links and routing | $399/month | $798/month |
-| Morning Telos Starter: 2,400 AI credits a month | $49/month | $49/month |
-| Morning Telos Pro: 10,000 AI credits a month | $149/month | $149/month |
+| Morning Telos: 4,000 AI credits a month | $59/month | $59/month |
+| Morning Telos: 10,000 AI credits a month | $149/month | $149/month |
 
 Month-to-month billing at Sprout is higher, at $99 for Essentials and $249 for Standard. There's also an Enterprise plan by quote. The [Sprout Social pricing guide](/blog/sprout-social-pricing/) covers yearly totals and add-ons.
 
-Morning Telos costs the same for one or two people because staff share a workspace. A manager can approve posts when the owner is busy. How long the credits last depends on how much work you request, and a top-up starts at $10 if you run low.
+Morning Telos costs the same for one or two people because staff share a workspace. A manager can approve posts when the owner is busy. How long the credits last depends on how much work you request, and a top-up starts at $20 if you run low.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-sprout-social)**
 

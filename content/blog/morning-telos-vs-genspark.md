@@ -10,11 +10,11 @@ faqs:
   - q: "Is Morning Telos better than Genspark?"
     a: "Morning Telos is better for owners who need daily customer work handled in their own inbox, CRM, and social accounts. Genspark is better for people who want reports, slide decks, spreadsheets, images, or video built from a prompt, or phone calls placed for them. The right choice depends on which of those jobs you need done."
   - q: "Which is cheaper, Morning Telos or Genspark?"
-    a: "Genspark starts lower. It has a Free plan, and Plus starts at $19.99/month billed annually or $24.99/month billed monthly, with credits that reset each period. Morning Telos Starter is $49/month and Pro is $149/month, billed monthly. Both Morning Telos plans include all 8 AI employees, and you can try it free for 14 days."
+    a: "Genspark starts lower. It has a Free plan, and Plus starts at $19.99/month billed annually or $24.99/month billed monthly, with credits that reset each period. Morning Telos is $59/month with 4,000 AI credits, billed monthly. Both Morning Telos plans include all 8 AI employees, and you can try it free for 14 days."
   - q: "Can I switch from Genspark to Morning Telos?"
     a: "Yes, and some owners keep both. Sign up for the Morning Telos trial, give it your website so it learns the business, and then connect your Gmail or Outlook, calendar, and CRM. Test Midas with a week of real leads. If you cancel Genspark, your plan runs to the end of the paid period and then changes to Free."
   - q: "Does Morning Telos or Genspark have a free plan?"
-    a: "Only Genspark has a free plan. It needs no credit card and refills 100 credits daily until a lifetime cap runs out, though Free users can't download or export files, and images carry a watermark. Morning Telos offers a 14-day free trial, with no card needed. After that, you choose Starter or Pro."
+    a: "Only Genspark has a free plan. It needs no credit card and refills 100 credits daily until a lifetime cap runs out, though Free users can't download or export files, and images carry a watermark. Morning Telos offers a 14-day free trial, with no card needed. After that, it's one plan at $59 a month."
   - q: "Which is best for small businesses that need more than decks and research?"
     a: "Morning Telos is the better choice for most small businesses that need more than decks and research. It's a full AI team for one flat monthly price, and it covers lead replies, customer emails, social posts, and app automations. If you need AI to place phone calls or make video, Genspark is the better fit."
 offer:
@@ -43,7 +43,7 @@ It also covers phone calls, media, websites, and security, and names the better 
 | | Morning Telos | Genspark |
 |---|---|---|
 | Best for | Small business owners who want daily work done in their own apps | Individuals and teams who want reports, decks, media, and sites made from a prompt |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-genspark) billed monthly | [$19.99/month billed annually](https://www.genspark.ai/business/pricing) or $24.99/month billed monthly (Plus) |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-genspark) billed monthly | [$19.99/month billed annually](https://www.genspark.ai/business/pricing) or $24.99/month billed monthly (Plus) |
 | Free plan or trial | 14-day free trial, no card | Free plan: 100 daily credits until a lifetime cap |
 | How work gets done | 8 ready-made AI employees you chat with and tag with @ | Super Agent plans and runs jobs on its own cloud computer |
 | Main output | Emails, bookings, CRM updates, social posts, SEO plans, and app automations | Reports, slides, sheets, docs, images, video, music, and hosted sites |
@@ -116,7 +116,7 @@ Genspark charges by plan and credits, with annual and monthly billing. Morning T
 
 Plus and Pro add a weekly Free Quota, so Standard-mode work in Super Agent, Slides, Sheets, and Docs doesn't use credits until the quota runs out. Plan credits reset each period and don't roll over. Extra packs cost $20 for 7,500 credits. From January 1, 2027, all Plus and Pro members follow newer AI Chat and AI Image rules: core models are included up to a cap, and flagship models use credits. Most customers must request a refund within 72 hours of the charge, and you only get one. The [Genspark pricing guide](/blog/genspark-pricing/) covers every plan and fee.
 
-Morning Telos has two plans. After a 14-day free trial with no card, Starter is $49/month and Pro is $149/month. Pro raises the monthly AI allowance and lets Theseus track 40 AI questions instead of 15. Billing is monthly, both plans include all 8 AI employees, and there's no free plan once the trial ends.
+Morning Telos has one plan. After a 14-day free trial with no card, the plan is $59/month with 4,000 AI credits. You can pick 10,000 credits for $149/month, and then Theseus tracks 40 AI questions instead of 15. Billing is monthly, the price includes all 8 AI employees, and there's no free plan once the trial ends.
 
 **Who wins:** Genspark is cheaper to start and has a Free plan. Morning Telos is easier to budget for, with one monthly price for the whole team.
 

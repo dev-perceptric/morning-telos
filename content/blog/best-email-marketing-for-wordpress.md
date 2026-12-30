@@ -15,7 +15,7 @@ entries:
     shot_alt: "The contacts page in Morning Telos, showing each lead, and customer with what happens next (example data)"
     known_for: "Emails written in your voice"
     best_for_short: "Site owners who need emails written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a team of AI employees for WordPress site owners who need their marketing emails written and sent. Cyrus, the email marketer, reads your website to learn your business and writes emails that match it. Irene, the customer support rep, drafts answers when people reply. There's nothing to install, because it works outside WordPress. It has no signup form, so you keep the one you have and import the contacts.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-wordpress)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-wordpress)
+      - 10,000 credits: $149/month
     best_for: "Businesses with an established WordPress site and nobody to write the emails."
 
   - name: "MailPoet"

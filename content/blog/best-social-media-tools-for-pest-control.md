@@ -15,7 +15,7 @@ entries:
     shot_alt: "Leo's page in Morning Telos, showing next week's social posts waiting for the owner to review (example data)"
     known_for: "AI social media planning and writing"
     best_for_short: "Companies too busy to post in peak season"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for pest control companies that need regular social posts during their busiest months. Leo, the AI social media manager, drafts a week of posts around the pests you treat. Irene, the customer support employee, drafts answers to emailed questions such as "Is this a termite or an ant?" from what you've taught her. Other AI employees cover sales, scheduling, and email marketing.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-pest-control)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-social-media-tools-for-pest-control)
+      - 10,000 credits: $149/month
     best_for: "Owners who stop posting every spring, when homeowners start looking for pest advice."
 
   - name: "Hootsuite"

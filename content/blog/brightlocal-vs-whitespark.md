@@ -162,7 +162,7 @@ BrightLocal and Whitespark keep your listings accurate, track your map rank, and
 
 ![Theseus, the AI SEO specialist in Morning Telos, with a content plan waiting for approval (sample data)](/img/blog/shots/morning-telos-agent-seo.webp)
 
-Morning Telos doesn't manage listings or citations, post to your Google Business Profile, or answer reviews on Google, Yelp, or similar sites. It can draft review request emails and review replies that you post yourself. It works best alongside BrightLocal or Whitespark: the local tool handles listings and map rank, and the AI team handles content plans and lead replies. Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
+Morning Telos doesn't manage listings or citations, post to your Google Business Profile, or answer reviews on Google, Yelp, or similar sites. It can draft review request emails and review replies that you post yourself. It works best alongside BrightLocal or Whitespark: the local tool handles listings and map rank, and the AI team handles content plans and lead replies. The plan is $59/month with 4,000 AI credits, after a 14-day free trial and no card.
 
 To see how local tools compare for one trade, read the list of [SEO tools for pest control](/blog/best-seo-tools-for-pest-control/). If you're considering an enterprise listings network, the [BrightLocal vs Yext](/blog/brightlocal-vs-yext/) comparison covers that choice.
 

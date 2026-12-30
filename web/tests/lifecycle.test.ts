@@ -55,7 +55,7 @@ test("each trial email is due in its own window only, keyed by the trial's end",
 });
 
 test("no trial emails once a plan is paid for, and no paused email for a canceled plan or a payment going through", () => {
-  const paid = { ...trial, plan: "starter", status: "active", period_start: "2026-11-25T00:00:00Z" };
+  const paid = { ...trial, plan: "base", status: "active", period_start: "2026-11-25T00:00:00Z" };
   assert.deepEqual(kinds(paid, "2026-11-28T15:00:00Z"), []);
   assert.deepEqual(kinds({ ...paid, status: "canceled" }, "2026-12-01T15:00:00Z", null), []);
   assert.deepEqual(kinds({ ...trial, status: "incomplete" }, "2026-12-01T15:00:00Z", null), []);
@@ -82,13 +82,13 @@ test("ai_80 goes once per allowance period at 80% or more", () => {
 test("needsSpend: only plans with an allowance that can run out", () => {
   const now = T("2026-11-20T12:00:00Z");
   assert.equal(needsSpend(trial, now), true);
-  assert.equal(needsSpend({ ...trial, plan: "starter", status: "active" }, now), true);
+  assert.equal(needsSpend({ ...trial, plan: "base", status: "active" }, now), true);
   assert.equal(needsSpend({ ...trial, plan: "internal" }, now), false);
   assert.equal(needsSpend({ ...trial, trial_ends_at: "2026-11-01T00:00:00Z" }, now), false);
 });
 
 test("the weekly digest goes on Monday from 9 AM local, keyed by that Monday", () => {
-  const ws: LifecycleWorkspace = { id: "w3", plan: "starter", status: "active", trial_ends_at: "2026-10-01T00:00:00Z", period_start: "2026-11-10T00:00:00Z", timezone: "America/Chicago", created_at: "2026-09-01T00:00:00Z" };
+  const ws: LifecycleWorkspace = { id: "w3", plan: "base", status: "active", trial_ends_at: "2026-10-01T00:00:00Z", period_start: "2026-11-10T00:00:00Z", timezone: "America/Chicago", created_at: "2026-09-01T00:00:00Z" };
   assert.deepEqual(kinds(ws, "2026-11-23T14:59:00Z"), []);
   assert.deepEqual(dueEmails(ws, { now: T("2026-11-23T15:00:00Z"), spentUsd: 0 }), [{ kind: "weekly_digest", periodKey: "2026-11-23" }]);
   assert.deepEqual(kinds(ws, "2026-11-24T05:59:00Z"), ["weekly_digest"], "still Monday in Chicago");

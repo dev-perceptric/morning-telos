@@ -15,7 +15,7 @@ entries:
     shot_alt: "Cyrus's page in Morning Telos with a win-back segment built and a newsletter to review (example data)"
     known_for: "AI employee that writes to your site's contacts"
     best_for_short: "Studios with no time to write emails"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an email marketing option for Squarespace owners who need campaigns written for the contacts their site collects. Upload your exported contacts, and Cyrus, the AI email marketer, drafts the email, sends you a test, and mails it from your Gmail or Outlook. Leo turns the same news into social media posts, and Midas follows up on project inquiries. It doesn't add a signup form to your site, so new contacts come over by file.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-squarespace)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-email-marketing-for-squarespace)
+      - 10,000 credits: $149/month
     best_for: "Photographers, designers, and local services that collect contacts on Squarespace but don't have time to email them."
 
   - name: "Squarespace Email Campaigns"

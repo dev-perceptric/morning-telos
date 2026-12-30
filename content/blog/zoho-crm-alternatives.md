@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
     known_for: "AI sales rep for lead and quote follow-up"
     best_for_short: "Owners who want replies written"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is a Zoho CRM alternative for owners who need leads answered quickly and quotes followed up. Midas, the AI sales rep, writes the first reply to each new inquiry and follows up on open quotes. Cleo, the AI scheduling assistant, books calls on your calendar. Midas can track leads on his own list or update HubSpot, Pipedrive, or Salesforce. Morning Telos doesn't connect to Zoho CRM.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zoho-crm-alternatives)
-      - Pro: $149/month, with a larger monthly AI allowance
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zoho-crm-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want an AI sales rep to answer leads, book calls, and follow up on quotes."
 
   - name: "HubSpot"

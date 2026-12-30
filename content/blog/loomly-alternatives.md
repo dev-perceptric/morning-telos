@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Approvals page in Morning Telos, with a week of posts and a customer email waiting for the owner (example data)"
     known_for: "AI employees that write and schedule posts"
     best_for_short: "Owners without a social media team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI employee platform for small businesses that need posts written as well as reviewed. Loomly gives a team of people a place to check each other's posts, while Morning Telos suits an owner who doesn't have that team. Leo drafts and schedules the posts, and other AI employees write emails, follow up leads, and answer customers. All of the work appears on one Approvals page. One flat price covers all eight AI employees.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=loomly-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=loomly-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Owners who want to review marketing work but don't have time to write it."
 
   - name: "Capybaroar"
@@ -563,7 +563,7 @@ These monthly totals assume four people need a login and you have about ten acco
 
 Tools that charge by account cost the same when you hire, and tools that charge by person cost more. If your team is likely to grow this year, check the pricing model before you compare features.
 
-Morning Telos is another option if the fourth person would mainly write captions and emails. At $49 a month, its AI employees may cover a good part of that writing. You'd still need a person for photos, events, and judgment calls.
+Morning Telos is another option if the fourth person would mainly write captions and emails. At $59 a month, its AI employees may cover a good part of that writing. You'd still need a person for photos, events, and judgment calls.
 
 ## Which Loomly Alternatives Include Approvals?
 

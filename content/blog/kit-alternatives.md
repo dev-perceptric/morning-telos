@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page, with a newsletter, a quote follow-up, and next week's posts waiting for the owner (example data)"
     known_for: "AI email campaigns from your own inbox"
     best_for_short: "Coaches and consultants with clients"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for coaches and consultants that need regular emails and posts to win clients. Cyrus, the AI email marketer, writes the email about your new workshop, and Leo turns the same idea into a week of social posts. Midas follows up with people who ask about working with you. One flat price covers all of the AI employees, so it works best when your emails support a service business.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=kit-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=kit-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Coaches, consultants, and studio owners who use email to win clients."
 
   - name: "beehiiv"

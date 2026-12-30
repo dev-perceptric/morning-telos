@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Team page with its AI employees (sample data)"
     known_for: "Eight AI employees in one team"
     best_for_short: "Owners who need sales and support help"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need help with sales and support as well as content. Its 8 AI employees reply to leads, follow up on quotes, and answer customers in the owner's own inbox, calendar, and CRM. They also handle scheduling, email marketing, social posts, SEO planning, and app automations. All eight come at one flat price. The AI employees are ready-made, so it doesn't include a custom agent builder.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sintra-ai-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sintra-ai-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want an AI team to handle leads, customers, and bookings in their own apps."
 
   - name: "Marblism"

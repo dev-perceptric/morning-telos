@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with quote follow-ups, review requests and a morning briefing set for the week (example data)"
     known_for: "Email follow-up for door quotes"
     best_for_short: "Shops with new door quotes to follow up"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for garage door companies that need quotes followed up and customer emails answered. Midas follows up quotes for new doors and openers, Irene drafts replies to property managers and builders, and Cleo offers times for measure visits. The team can also thank builders for referrals and ask repair customers for reviews. It suits owners who want to win more door replacement jobs.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-garage-door-companies)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-garage-door-companies)
+      - 10,000 credits: $149/month
     best_for: "Garage door owners who want an AI team to follow up door replacement quotes and answer builders."
 
   - name: "RiseLocale"
@@ -497,7 +497,7 @@ faqs:
   - q: "Can AI diagnose a broken garage door over the phone?"
     a: "AI can narrow down the problem, but it can't confirm a diagnosis by phone. By asking what the customer heard, whether the door moves, and what the opener light is doing, it can help you pack the right parts. The actual diagnosis happens on site. Set the AI to say \"it sounds like\" and never \"it is,\" so customers aren't misled if you find something else."
   - q: "How much should a small garage door shop spend on AI?"
-    a: "A small garage door shop can start with AI for less than $50 a month. Rosie and Morning Telos both start at $49 a month, Jobber starts at $29 billed annually, and Google Gemini has a free version. Compare the cost with the value of one job. If a tool brings in a single opener install each month, it has usually paid for itself."
+    a: "A small garage door shop can start with AI for less than $50 a month. Rosie starts at $49 a month, Morning Telos starts at $59, Jobber starts at $29 billed annually, and Google Gemini has a free version. Compare the cost with the value of one job. If a tool brings in a single opener install each month, it has usually paid for itself."
   - q: "Should AI give prices for spring replacements?"
     a: "AI should give a price range for spring replacements, because a range is usually safer than one number. Door size, spring type, and worn cables all change the final bill. Let the AI share a typical range, state your service fee, and explain what's included. Your tech then confirms the price before starting. Many customers worry about being overcharged, so hearing the numbers early helps build trust."
   - q: "Do I need to change my job app to use AI?"

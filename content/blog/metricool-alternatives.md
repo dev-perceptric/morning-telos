@@ -15,7 +15,7 @@ entries:
     shot_alt: "Reports in Morning Telos, with new leads per week and plain-English notes on why the numbers moved (example data)"
     known_for: "Weekly reports and drafted posts"
     best_for_short: "Owners who want results acted on"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small businesses that need their social media results turned into new posts. Leo, the AI social media manager, reports each Monday on what worked and drafts next week's posts from those results. Alexander, the chief of staff, reports on leads and email as well. It suits owners who read their analytics but don't have time to update the content plan. It isn't a standalone analytics or ad management tool.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=metricool-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=metricool-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want someone to act on their social media results each week."
 
   - name: "Capybaroar"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos approvals page with a quote follow-up waiting for the owner's OK (example data)"
     known_for: "Follow-up on every lead and quote"
     best_for_short: "Remodelers with long sales cycles"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for remodelers that need steady follow-up during a long sales process. Midas (sales) replies to the first email and checks in weeks later while homeowners are still deciding. Cleo (scheduling) books home visits, and Cyrus (email marketing) drafts newsletters for past clients. It works from the Gmail or Outlook account you already use, at one flat price for the whole team. It doesn't handle selections, change orders, or job costing. It suits firms that sell a few large projects a year.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-remodelers)
-      - Pro: $149/month, with more AI credits each month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-crm-for-remodelers)
+      - 10,000 credits: $149/month
     best_for: "Remodeling firms where the owner handles sales, design, and project management."
 
   - name: "Buildertrend"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Reports page with new leads and what moved them (sample data)"
     known_for: "AI employees for email, social media, and SEO"
     best_for_short: "Owners without a marketing team"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is marketing software for small businesses that need campaigns and posts written for them. Cyrus writes and sends email campaigns, Leo plans and schedules social media posts, Theseus tracks search rankings, and Archon connects your apps. One flat price covers all of them. Someone still has to maintain your website, because it doesn't include a site builder.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-software-for-small-business)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-software-for-small-business)
+      - 10,000 credits: $149/month
     best_for: "Small businesses that want email, social media posts, SEO, and app automations handled by AI employees."
 
   - name: "HubSpot"

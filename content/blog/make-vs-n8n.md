@@ -156,7 +156,7 @@ Make and n8n both require someone to build and maintain workflows. If you don't 
 
 Morning Telos gives you 8 AI employees with set jobs. Archon, the [AI automation builder](/ai-employees/ai-automation-builder/), takes a request like "add every paid invoice to my sales sheet," links the apps, tests the automation, and turns it on. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about your business with numbers from your connected apps and suggests what each teammate should do next. Others reply to leads, answer customers, and draft your posts.
 
-The price is flat, at [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=make-vs-n8n) for Starter or $149/month for Pro, with a monthly set of AI credits included. You get less control than in Make or n8n, because there's no code step and no canvas to edit. A warehouse syncing thousands of rows is better served by Make or n8n.
+The price is flat, at [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=make-vs-n8n) with 4,000 AI credits, with a monthly set of AI credits included. You get less control than in Make or n8n, because there's no code step and no canvas to edit. A warehouse syncing thousands of rows is better served by Make or n8n.
 
 ## Make or n8n: Which Should You Pick?
 

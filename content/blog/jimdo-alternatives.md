@@ -15,7 +15,7 @@ entries:
     shot_alt: "The Routines page in Morning Telos, with a week of scheduled jobs the AI team runs on its own (example data)"
     known_for: "Automations built from a plain-language request"
     best_for_short: "Self-employed people who need office help"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for self-employed people and small businesses that need help with office work around their website. Midas follows up on quotes, Cleo finds meeting times that suit both calendars, and Archon connects your site's form to the apps you use. You describe the task, and the work runs on the days you choose. Morning Telos isn't a website builder, so you'll pair it with Jimdo or another tool on this page.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=jimdo-alternatives)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=jimdo-alternatives)
+      - 10,000 credits: $149/month
     best_for: "Businesses with one to ten people where the owner also manages the office."
 
   - name: "Squarespace"

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos view of Theseus with keywords in the top 10, AI mentions, and a December content plan to review (example data)"
     known_for: "Treatment research, page plans, and social posts"
     best_for_short: "Small, owner-led med spas"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for med spas that need local search research tied to social posts and client emails. Theseus finds which treatments people nearby search for and plans the pages to match. Leo uses the same topics in social posts, and Cyrus writes emails to past clients. You can review every caption, email, and plan before it goes out. It plans pages but doesn't write or publish them.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, card not needed
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-med-spas)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-med-spas)
+      - 10,000 credits: $149/month
     best_for: "Med spa owners who want search, social, and client emails to cover the same topics."
 
   - name: "Arrowsterr"

@@ -10,11 +10,11 @@ faqs:
   - q: "Which is better for local SEO, Morning Telos or BrightLocal?"
     a: "BrightLocal is better for local SEO on its own. It maps your Google rankings around town, keeps your listings correct, and collects reviews. Morning Telos handles a wider mix of work. Theseus plans content and tracks rankings and AI answers, while other AI employees reply to leads and email customers. It has no map grid and doesn't manage listings."
   - q: "How do the prices compare for one location?"
-    a: "BrightLocal costs $41, $54, or $65 a month depending on the plan, and paying yearly takes 25% off. Reviews are on the $65 Grow plan, which is about $49 a month when billed yearly. Morning Telos Starter is $49/month and Pro is $149/month. Those prices are for the workspace, so they don't go up by location."
+    a: "BrightLocal costs $41, $54, or $65 a month depending on the plan, and paying yearly takes 25% off. Reviews are on the $65 Grow plan, which is about $49 a month when billed yearly. Morning Telos is $59/month for the workspace, so the price doesn't go up by location."
   - q: "Does Morning Telos post to Google Business Profile?"
     a: "No. Leo can write the text for a Google post, but you paste it into your profile yourself, which takes a minute or two. BrightLocal can schedule posts to your profile on its Manage and Grow plans. If you post to Google every week or have several locations, that scheduling will save you time."
   - q: "Can I use BrightLocal and Morning Telos together?"
-    a: "Yes, and their features overlap very little. BrightLocal handles your map rankings, listings, and reviews, and Morning Telos handles leads and customers who contact you. One shop would pay $114 a month for BrightLocal Grow and Morning Telos Starter. Both have a 14-day free trial with no card, so you can test them side by side before paying."
+    a: "Yes, and their features overlap very little. BrightLocal handles your map rankings, listings, and reviews, and Morning Telos handles leads and customers who contact you. One shop would pay $124 a month for BrightLocal Grow and Morning Telos. Both have a 14-day free trial with no card, so you can test them side by side before paying."
   - q: "What if my business needs help with more than Google rankings?"
     a: "Morning Telos is the better fit if you need help with more than Google rankings. Its AI employees handle quote follow-ups, newsletters, and social posts. If you already answer every lead quickly and only want to improve your map rankings, choose BrightLocal, since that's its specialty."
 offer:
@@ -43,7 +43,7 @@ It also compares monthly prices for one location and two, and explains when it m
 | | Morning Telos | BrightLocal |
 |---|---|---|
 | Best for | Owners who need help replying to leads and customers | Local businesses that want higher map rankings |
-| Starting price | [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-brightlocal) for the workspace | [$41/month](https://www.brightlocal.com/pricing/) for one location, or about $31 billed yearly |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-brightlocal) for the workspace | [$41/month](https://www.brightlocal.com/pricing/) for one location, or about $31 billed yearly |
 | Free trial | 14 days, no card | 14 days, no card |
 | Map rankings by neighborhood | No | Yes, for up to 5 keywords |
 | Google rankings | Checked weekly | Up to 100 keywords and 4 competitors |
@@ -97,7 +97,7 @@ Morning Telos is the stronger tool after a customer finds your business. The two
 
 **Phone calls.** Neither tool answers the phone, and Morning Telos doesn't text customers. For calls, consider [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-brightlocal), from the team behind Morning Telos. Its AI phone agent answers in English or Spanish at any hour and books the appointment, and you keep your own number. It has a 14-day free trial.
 
-**AI search.** BrightLocal tracks up to 20 questions per location in ChatGPT and Google's AI, and shows which directories those answers rely on. [Theseus](/ai-employees/ai-seo-specialist/) tracks 15 questions on Starter or 40 on Pro, and he also covers Gemini, Claude, and Perplexity. BrightLocal's version is more useful for listings, because it shows you which ones you're missing.
+**AI search.** BrightLocal tracks up to 20 questions per location in ChatGPT and Google's AI, and shows which directories those answers rely on. [Theseus](/ai-employees/ai-seo-specialist/) tracks 15 questions at $59 a month (up to 80 with more credits), and he also covers Gemini, Claude, and Perplexity. BrightLocal's version is more useful for listings, because it shows you which ones you're missing.
 
 ![RiseLocale homepage, an AI phone agent for service businesses](/img/blog/shots/riselocale.webp)
 
@@ -112,12 +112,12 @@ BrightLocal charges by the number of locations, and Morning Telos charges by wor
 | BrightLocal Track | [$41](https://www.brightlocal.com/pricing/) | $62 |
 | BrightLocal Manage | $54 | $76 |
 | BrightLocal Grow | $65 | $87 |
-| Morning Telos Starter | $49 | $49, when both share one name and team |
-| Grow and Morning Telos Starter | $114 | $136 |
+| Morning Telos | $59 | $59, when both share one name and team |
+| Grow and Morning Telos | $124 | $146 |
 
 BrightLocal's two-location price covers up to five, which helps a business that's growing. Paying yearly saves 25%. That brings Grow down to about $49 a month for one shop, or about $65 for two to five. The [BrightLocal pricing guide](/blog/brightlocal-pricing/) covers larger sizes.
 
-Morning Telos Starter includes 2,400 AI credits a month, and Pro includes 10,000 for $149. Extra credits start at $10 if you need them.
+Morning Telos includes 4,000 AI credits a month, and you can pick 10,000 for $149. Extra credits start at $20 if you need them.
 
 You can also pay people to do the work. BrightLocal's [managed service](https://www.brightlocal.com/local-seo-services/) starts at $499/month per location. Its experts manage your Google profile and plan your content, and your own team writes the pages.
 

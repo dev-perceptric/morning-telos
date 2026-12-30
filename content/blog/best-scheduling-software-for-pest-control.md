@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a drafted follow-up waiting for the owner's OK (example data)"
     known_for: "Cleo, an AI scheduling assistant"
     best_for_short: "Booking inspections from email leads"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for pest control companies that need email leads answered and inspections booked. Midas, the AI sales rep, replies to new leads and follows up on open quotes. Cleo, the AI scheduling assistant, books the inspection in Google Calendar or Calendly. Other AI employees help with support and marketing, including seasonal emails. It isn't a route planner or a chemical log, so companies with many technicians will need a pest control app as well.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-pest-control)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-pest-control)
+      - 10,000 credits: $149/month
     best_for: "Pest control owners who want web and email leads turned into booked inspections."
 
   - name: "FieldRoutes"

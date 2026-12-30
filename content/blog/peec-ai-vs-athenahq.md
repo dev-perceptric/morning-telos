@@ -16,19 +16,19 @@ faqs:
   - q: "Which is better for a Shopify store, Peec AI or AthenaHQ?"
     a: "Both tools support Shopify stores in different ways. Peec AI can track individual products in ChatGPT's shopping answers, using your Shopify catalog. AthenaHQ connects to Shopify and can publish finished content to it. If you want to know which products AI recommends, start with Peec AI. If you need more store content, consider AthenaHQ first."
   - q: "What if both Peec AI and AthenaHQ cost too much for my business?"
-    a: "Morning Telos is a lower-cost option for small businesses. Theseus, its AI SEO specialist, tracks 15 customer questions from $49/month and plans topics around the gaps. The price also includes AI employees for email, sales, scheduling, and social media. If you need thousands of AI answers and charts for a marketing team, Peec AI is the better choice."
+    a: "Morning Telos is a lower-cost option for small businesses. Theseus, its AI SEO specialist, tracks 15 customer questions from $59/month and plans topics around the gaps. The price also includes AI employees for email, sales, scheduling, and social media. If you need thousands of AI answers and charts for a marketing team, Peec AI is the better choice."
 offer:
   kicker: "Morning Telos"
   title: "AI answer tracking for small businesses"
   text: "Theseus tracks the questions that matter most to your business and suggests what to write next."
   points:
-    - "From $49/month, flat"
+    - "From $59/month, flat"
     - "Your questions checked for you"
     - "Seven more AI employees included"
     - "14 days free with no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Choose Peec AI if you want the same questions checked every day at a fixed price, from $95/month. Choose AthenaHQ if you want to cover 11 AI engines, see estimated question volumes, and publish content from the same tool, from $295/month. If both are more than your business needs, Morning Telos starts at $49/month.
+> **Short answer:** Choose Peec AI if you want the same questions checked every day at a fixed price, from $95/month. Choose AthenaHQ if you want to cover 11 AI engines, see estimated question volumes, and publish content from the same tool, from $295/month. If both are more than your business needs, Morning Telos starts at $59/month.
 
 Peec AI and AthenaHQ both track AI visibility, which means how often tools like ChatGPT mention your brand when people ask for advice. They differ mainly in pricing. Peec AI checks a set list of questions every day for a fixed price. AthenaHQ gives you monthly credits to spend on the engines and questions you choose.
 

@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Routines page with weekly follow-ups and customer emails set to run (example data)"
     known_for: "Appointments booked by email"
     best_for_short: "Booking openings and new customers"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI scheduling platform for pool companies that need openings, closings, and new customers booked by email. Cyrus, the email marketing employee, writes to last year's customers about their opening date. Midas replies to new homeowners, and Cleo adds each visit to Google Calendar or Calendly. It works with the email, calendar, and CRM you already use. It has no route planning or water chemistry features, so companies with weekly routes also need a pool app.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-pool-service)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-scheduling-software-for-pool-service)
+      - 10,000 credits: $149/month
     best_for: "Pool company owners who want openings, closings, and new customers booked by email."
 
   - name: "Skimmer"

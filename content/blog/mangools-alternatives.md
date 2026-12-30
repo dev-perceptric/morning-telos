@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, sharing topics, and rankings in chat (example data)"
     known_for: "Keyword research with a content plan"
     best_for_short: "Owners who want research done for them"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small business owners that need SEO research done and explained. Theseus, the SEO specialist, researches keywords, tracks your rankings, and tells you in a chat message what changed. Seven other AI employees cover sales, support, scheduling, and marketing. It isn't a backlink checker like LinkMiner, and it doesn't write or publish pages on your site, so you may need a separate tool for links.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mangools-alternatives)
-      - Pro: $149/month, with 40 tracked AI questions instead of 15
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=mangools-alternatives)
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Owners who like how easy Mangools is and want the reports explained to them."
   - name: "Ahrefs"
     url: "https://ahrefs.com/"

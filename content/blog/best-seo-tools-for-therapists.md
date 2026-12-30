@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus in Morning Telos with a monthly content plan waiting for review and a list of search checks done this week (example data)"
     known_for: "AI-planned topics and social posts"
     best_for_short: "Private practices run by one or two people"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing and support team for therapists in private practice who need help being found online. Theseus, the SEO specialist, finds what people near you search for and plans topics each month. Leo drafts social posts that link back to your site. Irene drafts answers to general questions about fees, location, and insurance. One flat monthly price covers the team. Theseus doesn't write or publish articles, so you still write those yourself.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card required
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-therapists)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-seo-tools-for-therapists)
+      - 10,000 credits: $149/month
     best_for: "Therapists in private practice who want marketing planned and drafted for them."
 
   - name: "Arrowsterr"

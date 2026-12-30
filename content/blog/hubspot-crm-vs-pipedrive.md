@@ -141,7 +141,7 @@ Both CRMs track deals and help you send emails, but someone still has to write m
 Midas works from your Gmail or Outlook and your Google Calendar or Calendly. He connects to HubSpot or Pipedrive in one click and keeps your records current as he works. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions like "how many quotes went out this month?" with real numbers from your connected apps.
 
 Morning Telos doesn't replace a CRM. It works alongside yours, or keeps a simple Leads list if you don't have one. It doesn't answer phones or send texts.
-Starter costs $49/month and Pro costs $149/month, with a 14-day free trial and no card.
+The plan is $59/month with 4,000 AI credits, after a 14-day free trial and no card.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=hubspot-crm-vs-pipedrive)**
 

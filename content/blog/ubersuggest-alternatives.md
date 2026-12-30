@@ -15,7 +15,7 @@ entries:
     shot_alt: "Theseus, the AI SEO specialist in Morning Telos, showing keyword research turned into a plan (example data)"
     known_for: "Google and AI answer tracking"
     best_for_short: "Owners short on time"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI team for small business owners who want SEO research turned into a clear plan. Theseus, the AI SEO specialist, chooses which searches to target, explains why, and tracks where you rank each week. Midas, the AI sales rep, follows up with the leads you earn. One flat monthly price covers all eight AI employees. It isn't a keyword database, and it doesn't write or publish pages on your site.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ubersuggest-alternatives)
-      - Pro: $149/month, with 40 tracked AI questions instead of 15
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ubersuggest-alternatives)
+      - 10,000 credits and 40 tracked AI questions: $149/month
     best_for: "Busy owners who want someone else to review the keyword data and tell them what to do first."
   - name: "Semrush"
     url: "https://www.semrush.com/"

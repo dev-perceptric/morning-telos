@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page, where drafts wait for the owner to approve, edit, or skip them (example data)"
     known_for: "AI team for educational posts and SEO topics"
     best_for_short: "Surgeons who review every post"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI marketing team for plastic surgeons who need regular educational content. Leo, the AI social media manager, writes educational captions. Theseus, the SEO specialist, plans search topics that patients read about before surgery. You review each post before it's published, which matters because you're responsible for what appears under your name. Use it for educational topics, such as how a facelift differs from a deep plane lift, and keep patient photos and records out of it.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-plastic-surgeons)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-marketing-tools-for-plastic-surgeons)
+      - 10,000 credits: $149/month
     best_for: "Surgeons who want regular educational posts and prefer to read each one before it's published."
 
   - name: "PatientNow"

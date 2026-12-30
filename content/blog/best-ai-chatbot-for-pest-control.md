@@ -15,7 +15,7 @@ entries:
     shot_alt: "Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)"
     known_for: "Irene, an AI customer support employee"
     best_for_short: "Offices that get questions by email"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
       Morning Telos is an AI customer support tool for pest control companies that need faster replies to customer emails. [Irene](/ai-employees/ai-customer-support/), the AI support employee, answers questions from your own business knowledge, and [Cleo](/ai-employees/ai-scheduling-assistant/) books inspections on your calendar. [Midas](/ai-employees/ai-sales-rep/) follows up on open quotes. It doesn't add a chat widget to your website, send texts, or answer the phone, so you may need a second tool for those channels.
 
@@ -37,8 +37,8 @@ entries:
       **Pricing**
 
       - Free trial: 14 days, no card
-      - Starter: [$49/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-pest-control)
-      - Pro: $149/month
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chatbot-for-pest-control)
+      - 10,000 credits: $149/month
     best_for: "Pest control companies that want customer emails answered and inspections booked from their own inbox and calendar."
 
   - name: "Tidio"
