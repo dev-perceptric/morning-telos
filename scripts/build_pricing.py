@@ -53,7 +53,8 @@ CSS = '''
   .pr-card.main .pr-credits { background: var(--clay-bg); }
   .pr-credits b { font-weight: 600; }
   .pr-card .btn { justify-content: center; }
-  .pr-list { list-style: none; display: grid; gap: 11px; margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-2); }
+  .pr-list ul { list-style: none; display: grid; gap: 11px; } .pr-list p { margin-bottom: 13px; color: var(--ink-3); } .pr-list a { text-decoration: underline; text-underline-offset: 2px; }
+  .pr-list { margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-2); }
   .pr-list li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; }
   .pr-list svg { width: 16px; height: 16px; margin-top: 4px; fill: none; stroke: var(--clay-hover); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .pr-note { margin-top: 20px; font-size: 14.5px; color: var(--ink-3); }
@@ -97,7 +98,7 @@ CSS = '''
 FINAL = B.final(f"Hand over one job today and see what comes back. It&rsquo;s free for {DAYS} days, and all you need is an email address.")
 
 
-def card(p, art, line, credits, cta, points, main=False):
+def card(p, art, line, credits, cta, points, main=False, plus=""):
     tag = '<span class="pr-tag">Start here</span>' if main else ""
     per = f"for {DAYS} days" if not p["price"] else "a month"
     lis = "".join(f"<li>{B.CHECK}<span>{x}</span></li>" for x in points)
@@ -106,7 +107,7 @@ def card(p, art, line, credits, cta, points, main=False):
         <div class="pr-price"><b>${p["price"]}</b>{per}</div>
         <div class="pr-credits">{credits}</div>
         <a class="btn {"btn-dark" if main else "btn-ghost"} btn-lg" href="{SIGN_UP}">{cta}</a>
-        <ul class="pr-list">{lis}</ul>
+        <div class="pr-list">{f"<p>{plus}, plus:</p>" if plus else ""}<ul>{lis}</ul></div>
       </div>'''
 
 
@@ -121,11 +122,11 @@ def page():
 
     cards = "".join([
         card(TRIAL, "sprout", "Try Telos with your team.", f"<b>{num(TRIAL['credits'])} credits</b> to try it with", "Start free",
-             ["Telos, with every feature included", "Every app we connect to", "Sign up yourself in minutes", "It asks for your approval before it sends, until you choose autopilot"]),
+             ["Every feature, from day one", "650+ apps, with Gmail, Slack and HubSpot", "Your whole team, sharing one balance", "Start in minutes with just your email"]),
         card(STARTER, "table", "For teams handing off the daily work.", f"<b>{num(STARTER['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
-             ["Everything in the trial, every month", f"{STARTER['meetingNotes']} meetings a month with notes written for you", f"{STARTER['leadSearches']} searches a day for new leads", "Buy more credits when you need them"], True),
+             ["Fresh credits every month, shared by your team", f"Top up from ${SMALL['price']} when a big job comes up", "Top-up credits never expire", "Switch plans or cancel anytime"], True, "Everything in the trial"),
         card(PRO, "dominoes", "For companies with more to hand off.", f"<b>{num(PRO['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
-             ["Everything in Starter", f"{PRO['meetingNotes']} meetings a month with notes written for you", f"{PRO['leadSearches']} searches a day for new leads", f"{PRO['aiQuestions']} questions checked daily in AI search tools"]),
+             [f"Over {PRO['credits'] // STARTER['credits']} times the credits of Starter", "Room for more automations, reports and long jobs", '<a href="#limits">Higher limits</a> on meeting notes, lead searches and AI search tracking'], plus="Everything in Starter"),
     ])
     packs = "".join(f'<div class="pr-pack"><svg class="fig" data-level="coins" data-value="{level}" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>{num(k["credits"])} credits</b><span>${k["price"]}, one time</span></div>' for k, level in ((SMALL, .25), (BIG, .95)))
     rows = "".join(f'<tr><th scope="row">{name}<small>{note}</small></th>' + "".join(f"<td>{num(p[key])}</td>" for p in (TRIAL, STARTER, PRO)) + "</tr>" for name, note, key in [
@@ -146,7 +147,7 @@ def page():
   <section class="pr-hero">
     <div class="wrap">
       <div class="split"><h1>One assistant for your whole company, <span class="clay">${STARTER["price"]} a month.</span></h1>
-      <p class="lead">One price covers every team and everyone you invite. Try it free for {DAYS} days first, so you know what you&rsquo;re paying for.</p></div>
+      <p class="lead">Every plan has every feature. You pay for credits, the fuel Telos works on, and everyone you invite shares them.</p></div>
       <div class="pr-cards">{cards}</div>
       <p class="pr-note">Prices are in US dollars. Cancel anytime. Already have an account? <a href="https://chat.morningtelos.com/billing"><u>Pick a plan in Billing</u></a></p>
     </div>
@@ -160,8 +161,8 @@ def page():
       <div class="pr-packs">{packs}</div>
     </div>
   </section>
-  <section class="pr-sec wrap">
-    <h2 class="big">What changes between plans</h2>
+  <section class="pr-sec wrap" id="limits">
+    <h2 class="big">Credits and limits</h2>
     <table class="pr-table"><thead><tr><th scope="col">Plan</th><th scope="col">Trial</th><th scope="col">Starter</th><th scope="col">Pro</th></tr></thead><tbody>{rows}</tbody></table>
   </section>
   <section class="pr-sec wrap">

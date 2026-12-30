@@ -30,7 +30,8 @@
   .pr-card.main .pr-credits { background: var(--clay-bg); }
   .pr-credits b { font-weight: 600; }
   .pr-card .btn { justify-content: center; }
-  .pr-list { list-style: none; display: grid; gap: 11px; margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-2); }
+  .pr-list ul { list-style: none; display: grid; gap: 11px; } .pr-list p { margin-bottom: 13px; color: var(--ink-3); } .pr-list a { text-decoration: underline; text-underline-offset: 2px; }
+  .pr-list { margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-2); }
   .pr-list li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; }
   .pr-list svg { width: 16px; height: 16px; margin-top: 4px; fill: none; stroke: var(--clay-hover); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .pr-note { margin-top: 20px; font-size: 14.5px; color: var(--ink-3); }
@@ -102,25 +103,25 @@
   <section class="pr-hero">
     <div class="wrap">
       <div class="split"><h1>One assistant for your whole company, <span class="clay">$49 a month.</span></h1>
-      <p class="lead">One price covers every team and everyone you invite. Try it free for 14 days first, so you know what you&rsquo;re paying for.</p></div>
+      <p class="lead">Every plan has every feature. You pay for credits, the fuel Telos works on, and everyone you invite shares them.</p></div>
       <div class="pr-cards"><div class="pr-card">
         <div class="pr-top"><div><h2>Free trial</h2><p class="for">Try Telos with your team.</p></div><svg class="fig " data-fig="sprout" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
         <div class="pr-price"><b>$0</b>for 14 days</div>
         <div class="pr-credits"><b>1,000 credits</b> to try it with</div>
         <a class="btn btn-ghost btn-lg" href="https://chat.morningtelos.com/#signup">Start free</a>
-        <ul class="pr-list"><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Telos, with every feature included</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Every app we connect to</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Sign up yourself in minutes</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>It asks for your approval before it sends, until you choose autopilot</span></li></ul>
+        <div class="pr-list"><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Every feature, from day one</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>650+ apps, with Gmail, Slack and HubSpot</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Your whole team, sharing one balance</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Start in minutes with just your email</span></li></ul></div>
       </div><div class="pr-card main"><span class="pr-tag">Start here</span>
         <div class="pr-top"><div><h2>Starter</h2><p class="for">For teams handing off the daily work.</p></div><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
         <div class="pr-price"><b>$49</b>a month</div>
         <div class="pr-credits"><b>2,400 credits</b> a month</div>
         <a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Try it free for 14 days</a>
-        <ul class="pr-list"><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Everything in the trial, every month</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>30 meetings a month with notes written for you</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>10 searches a day for new leads</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Buy more credits when you need them</span></li></ul>
+        <div class="pr-list"><p>Everything in the trial, plus:</p><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Fresh credits every month, shared by your team</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Top up from $10 when a big job comes up</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Top-up credits never expire</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Switch plans or cancel anytime</span></li></ul></div>
       </div><div class="pr-card">
         <div class="pr-top"><div><h2>Pro</h2><p class="for">For companies with more to hand off.</p></div><svg class="fig " data-fig="dominoes" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg></div>
         <div class="pr-price"><b>$149</b>a month</div>
         <div class="pr-credits"><b>10,000 credits</b> a month</div>
         <a class="btn btn-ghost btn-lg" href="https://chat.morningtelos.com/#signup">Try it free for 14 days</a>
-        <ul class="pr-list"><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Everything in Starter</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>100 meetings a month with notes written for you</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>25 searches a day for new leads</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>40 questions checked daily in AI search tools</span></li></ul>
+        <div class="pr-list"><p>Everything in Starter, plus:</p><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Over 4 times the credits of Starter</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Room for more automations, reports and long jobs</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span><a href="#limits">Higher limits</a> on meeting notes, lead searches and AI search tracking</span></li></ul></div>
       </div></div>
       <p class="pr-note">Prices are in US dollars. Cancel anytime. Already have an account? <a href="https://chat.morningtelos.com/billing"><u>Pick a plan in Billing</u></a></p>
     </div>
@@ -134,8 +135,8 @@
       <div class="pr-packs"><div class="pr-pack"><svg class="fig" data-level="coins" data-value="0.25" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>1,000 credits</b><span>$10, one time</span></div><div class="pr-pack"><svg class="fig" data-level="coins" data-value="0.95" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>5,000 credits</b><span>$45, one time</span></div></div>
     </div>
   </section>
-  <section class="pr-sec wrap">
-    <h2 class="big">What changes between plans</h2>
+  <section class="pr-sec wrap" id="limits">
+    <h2 class="big">Credits and limits</h2>
     <table class="pr-table"><thead><tr><th scope="col">Plan</th><th scope="col">Trial</th><th scope="col">Starter</th><th scope="col">Pro</th></tr></thead><tbody><tr><th scope="row">AI credits<small>Each month. The trial&rsquo;s last the whole trial.</small></th><td>1,000</td><td>2,400</td><td>10,000</td></tr><tr><th scope="row">Lead searches a day<small>Telos finds up to 25 people each time.</small></th><td>3</td><td>10</td><td>25</td></tr><tr><th scope="row">Meetings with notes<small>Each month, written up with the next steps.</small></th><td>5</td><td>30</td><td>100</td></tr><tr><th scope="row">AI search questions<small>Telos checks daily if AI tools mention you.</small></th><td>15</td><td>15</td><td>40</td></tr></tbody></table>
   </section>
   <section class="pr-sec wrap">
