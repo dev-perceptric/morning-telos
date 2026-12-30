@@ -10,6 +10,7 @@ import type { Approval, NewApproval } from "../src/lib/approvals.ts";
 import { AppSetupError, forgetTools, kindOf, runTool, toolsOf, verbOf } from "../src/lib/composio/actions.ts";
 import { access, ACTION_TOOL, appToolSource, isAppApproval, missingApp, notConnected, runApproval, SEARCH_TOOL, toolkitOf, type AppToolDeps } from "../src/lib/composio/appAction.ts";
 import {
+  ALL_APPS,
   appArgs,
   appName,
   APPS,
@@ -33,6 +34,7 @@ import {
 } from "../src/lib/composio/catalog.ts";
 import { composioOn, composioUser, connectable } from "../src/lib/composio/composio.ts";
 import { accountLabel, activeAccount, authConfigFor, connectLink, dropAccount, forgetConfigs, readState, signState, STATE_TTL_MS } from "../src/lib/composio/connect.ts";
+import { MORE as ONE_CLICK } from "../src/lib/composio/more.ts";
 import { closeApps, type ConnRow } from "../src/lib/composio/store.ts";
 import type { ActivityRow } from "../src/lib/productTools.ts";
 import type { Keyring } from "../src/lib/sealing.ts";
@@ -67,12 +69,11 @@ test("catalog: the twenty-two apps Telos needs, with their Composio slugs, and t
   assert.deepEqual(APPS.filter((a) => a.scheme !== "OAUTH2").map((a) => [a.toolkit, a.scheme]), [["trello", "OAUTH1"]]);
   // The website builders were removed with website building (055_remove_site_builder.sql). No app is in a website group.
   assert.equal(GROUPS.some((g) => (g.id as string) === "website"), false);
-  // The newest migration that sets the list (048) allows every app. It still allows the removed website builders, so
-  // old connections stay valid rows.
-  const sql = readFileSync(new URL("../supabase/048_meeting_notes.sql", import.meta.url), "utf8");
-  const listed = sql.match(/toolkit in \(([^)]+)\)/)![1].split(",").map((s) => s.trim().replace(/'/g, ""));
-  assert.deepEqual(listed.filter((t) => !TOOLKITS[t]).sort(), ["framer", "shopify", "webflow", "wordpress_com"]);
-  for (const t of Object.keys(TOOLKITS)) assert.ok(listed.includes(t), t);
+  // The database checks an app id's shape (063), and that fits every app. Connections to the removed website builders
+  // stay valid rows.
+  const sql = readFileSync(new URL("../supabase/063_more_one_click_apps.sql", import.meta.url), "utf8");
+  const shape = new RegExp(sql.match(/toolkit ~ '([^']+)'/)![1]);
+  for (const t of [...Object.keys(TOOLKITS), "framer", "shopify", "webflow", "wordpress_com"]) assert.match(t, shape);
   for (const t of ["framer", "shopify", "wordpress", "wordpress_com"]) assert.equal(isAppId(t), false, t);
   assert.equal(isAppId("gmail"), true);
   assert.equal(appName("framer"), "framer", "a removed app keeps its id as its name");
@@ -84,7 +85,7 @@ test("catalog: each app's own auth config can be set in .env.example (and so in 
 });
 
 test("access: Telos may use every app in the catalog and change things in it, whoever's old key it runs under", () => {
-  assert.deepEqual(access(), { toolkits: APPS.map((a) => a.toolkit), reads: false });
+  assert.deepEqual(access(), { toolkits: ALL_APPS.map((a) => a.toolkit), reads: false });
   for (const t of access().toolkits) assert.ok(TOOLKITS[t], t);
   // Each app says which kinds of work it is for, so a list can be shown by job.
   const forWork = (k: AgentKey) => APPS.filter((a) => a.forAgents.includes(k)).map((a) => a.toolkit).sort();
@@ -604,9 +605,9 @@ test("more apps: each lists a few real Composio actions, not deprecated; every o
 test("more apps: in their own groups on the Apps page; Telos uses them when connected and never nags to connect them", () => {
   assert.deepEqual(
     GROUPS.map((g) => g.id),
-    ["mail", "calendar", "meetings", "crm", "chat", "support", "files", "projects", "books", "ads"],
+    ["mail", "calendar", "meetings", "crm", "chat", "support", "files", "projects", "books", "sell", "marketing", "ads", "data", "code", "design", "forms", "people"],
   );
-  assert.deepEqual(GROUPS.filter((g) => g.extra).map((g) => g.label), ["Meeting notes", "Notes and files", "Projects and tasks", "Bookkeeping", "Ads and Facebook"]);
+  assert.deepEqual(GROUPS.filter((g) => g.extra).map((g) => g.label), ["Meeting notes", "Notes and files", "Projects and tasks", "Bookkeeping", "Payments and stores", "Marketing", "Ads and Facebook", "Reports and data", "Engineering", "Design and content", "Forms and booking", "Hiring and time"]);
   assert.deepEqual(MORE_APPS.map((t) => groupOf(t)), ["files", "files", "files", "projects", "projects", "projects", "books", "ads", "ads", "ads"]);
   MORE_APPS.forEach((t) => assert.equal(isExtra(t), true, t));
   ["gmail", "hubspot", "zendesk"].forEach((t) => assert.equal(isExtra(t), false, t));
@@ -619,6 +620,60 @@ test("more apps: in their own groups on the Apps page; Telos uses them when conn
   assert.deepEqual(notConnected([...MORE_APPS], [], true), [], "posting needs no ad app");
   assert.deepEqual(notConnected([...MORE_APPS], [], false), []);
   assert.deepEqual(notConnected(["gmail", "notion"], [], false), ["Gmail (connecting apps isn't ready yet, so do the work here in chat)"]);
+});
+
+// ─────────────── the one-click apps of more.ts ───────────────
+
+test("one-click apps: over a hundred, each once, with its own words, and connected like Gmail is", () => {
+  assert.ok(ONE_CLICK.length > 95, String(ONE_CLICK.length));
+  assert.equal(new Set(ALL_APPS.map((a) => a.toolkit)).size, ALL_APPS.length);
+  assert.equal(new Set(ALL_APPS.map((a) => a.name)).size, ALL_APPS.length);
+  for (const a of ONE_CLICK) {
+    assert.ok(a.name && a.blurb.endsWith("."), a.toolkit);
+    assert.doesNotMatch(a.blurb, /[–—]/, a.toolkit);
+    assert.ok(GROUPS.some((g) => g.id === a.group), a.toolkit);
+    assert.equal(connectable(TOOLKITS[a.toolkit], ENV), true, a.toolkit);
+    assert.equal(toolkitOf(a.name), a.toolkit);
+  }
+  // Social accounts posts to these, so they aren't offered twice.
+  for (const t of ["linkedin", "instagram", "tiktok"]) assert.equal(TOOLKITS[t], undefined, t);
+});
+
+test("one-click apps: a read is one Composio marks read-only; a change waits; money, sharing and access are blocked", () => {
+  const kind = (toolkit: string, slug: string, tags: string[] = []) => kindOf(toolkit, { slug, name: slug, description: "", tags }).kind;
+  const read = ["readOnlyHint"];
+  assert.equal(kind("attio", "ATTIO_LIST_RECORDS", read), "read");
+  assert.equal(kind("attio", "ATTIO_LIST_RECORDS"), "write", "unmarked, so it waits for the owner");
+  assert.equal(kind("googlebigquery", "GOOGLEBIGQUERY_QUERY"), "write", "a query can change data");
+  assert.equal(kind("jira", "JIRA_CREATE_ISSUE"), "write");
+  assert.equal(kind("mailchimp", "MAILCHIMP_ADD_MEMBER_TO_LIST"), "write", "a mailing list's members are fine");
+  assert.equal(kind("stripe", "STRIPE_CREATE_INVOICE"), "write");
+  assert.equal(kind("stripe", "STRIPE_CREATE_PAYMENT_LINK"), "write");
+  assert.equal(kind("share_point", "SHARE_POINT_CREATE_LIST_ITEM"), "write", "the app's own name doesn't count");
+  const blocked: [string, string][] = [
+    ["stripe", "STRIPE_CREATE_REFUND"],
+    ["stripe", "STRIPE_CREATE_PAYMENT_INTENT"],
+    ["square", "SQUARE_CREATE_PAYMENT"],
+    ["one_drive", "ONE_DRIVE_CREATE_ITEM_PERMISSION"],
+    ["dropbox", "DROPBOX_SHARE_FOLDER"],
+    ["github", "GITHUB_ADD_A_REPOSITORY_COLLABORATOR"],
+    ["github", "GITHUB_MERGE_A_PULL_REQUEST"],
+    ["github", "GITHUB_CREATE_A_DEPLOY_KEY"],
+    ["github", "GITHUB_TRANSFER_A_REPOSITORY"],
+    ["gitlab", "GITLAB_ADD_GROUP_MEMBER"],
+    ["microsoft_teams", "MICROSOFT_TEAMS_ADD_TEAM_MEMBER"],
+    ["jira", "JIRA_DELETE_ISSUE"],
+  ];
+  blocked.forEach(([toolkit, slug]) => assert.equal(kind(toolkit, slug), "blocked", slug));
+  // The apps in catalog.ts keep their own rules.
+  assert.equal(kind("hubspot", "HUBSPOT_LIST_CONTACTS"), "read");
+});
+
+test("one-click apps: one connected covers its kind, and none is ever asked for", () => {
+  const all = access().toolkits;
+  assert.ok(notConnected(all, [], true).every((l) => ONE_CLICK.every((a) => !l.includes(a.name))));
+  assert.ok(notConnected(all, [], true).some((l) => l.startsWith("Team chat (connect Slack ")));
+  assert.ok(!notConnected(all, ["microsoft_teams"], true).some((l) => l.startsWith("Team chat")));
 });
 
 test("appArgs: a Meta change can only pause or restart, a Google Ads batch can only update, a Facebook post never goes live at once", () => {
@@ -682,4 +737,12 @@ test("more apps: an ad change and an invoice wait for the owner and run as check
   assert.match(quote.content, /quote preview is on screen/);
   // A report reads at once.
   assert.equal((await run(telos.tools, ACTION_TOOL, { app: "quickbooks", action: "QUICKBOOKS_GET_PROFIT_AND_LOSS_REPORT", arguments: {} }, ctx())).isError, undefined);
+});
+
+test("one-click apps: running a Google Analytics report is a read; a run that isn't marked read-only waits for approval", () => {
+  const run = (toolkit: string, slug: string, tags: string[]) => kindOf(toolkit, { slug, name: slug, description: "", tags }).kind;
+  assert.equal(run("google_analytics", "GOOGLE_ANALYTICS_RUN_REPORT", ["readOnlyHint"]), "read");
+  assert.equal(run("google_analytics", "GOOGLE_ANALYTICS_BATCH_RUN_REPORTS", ["readOnlyHint"]), "read");
+  assert.equal(run("google_analytics", "GOOGLE_ANALYTICS_RUN_REPORT", []), "write");
+  assert.equal(run("google_analytics", "GOOGLE_ANALYTICS_CREATE_REPORT_TASK", ["createHint"]), "write");
 });

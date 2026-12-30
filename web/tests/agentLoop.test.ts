@@ -189,19 +189,19 @@ test("the prompt covers every job: its heading and rules, its apps, where to con
     assert.match(JOBS[k].rules.join(" "), /If the one you need isn't connected, check list_integrations, then show a connect_apps card with that app and why\. Then still do the useful part here in chat/, k);
     assert.match(JOBS[k].rules.join(" "), /Never (invent|guess)/, k);
   }
-  assert.match(s, /Never send, book, post or change anything without the owner's OK, unless the owner put you on autopilot\./);
+  assert.match(s, /Never send, book, post or change anything without the owner's approval, unless the owner put you on autopilot\./);
   assert.match(s, /in the business's own voice, from Knowledge and Memory/);
   assert.match(s, /do it once, then offer to make it an automation or a schedule/);
   // Refunds, legal, medical and angry customers go to the owner.
   assert.ok(s.includes(ESCALATE));
   assert.match(ESCALATE, /refunds, legal questions, medical questions or angry customers/);
   assert.match(ESCALATE, /send nothing to the customer/);
-  // Automations: the tools by name, no logins in chat, and nothing turns on without the owner's OK.
+  // Automations: the tools by name, no logins in chat, and nothing turns on without the owner's approval.
   for (const t of ["list_apps", "connect_app", "build_flow", "save_schedule", "test_flow", "flow_runs"]) assert.ok(s.includes(t), `the prompt names ${t}`);
   assert.match(s, /Never ask for a password, key or code in chat\./);
-  assert.match(s, /Never turn on, change a live automation, turn off or delete one without the owner's OK, unless the owner put you on autopilot\./);
-  // Ads: only a pause, a restart or a budget change, and only after the owner's OK.
-  assert.ok(s.includes("only pause, restart or change the budget of a campaign, and only after the owner's OK"));
+  assert.match(s, /Never turn on, change a live automation, turn off or delete one without the owner's approval, unless the owner put you on autopilot\./);
+  // Ads: only a pause, a restart or a budget change, and only after the owner's approval.
+  assert.ok(s.includes("only pause, restart or change the budget of a campaign, and only after the owner's approval"));
   assert.doesNotMatch(s, /[\u2013\u2014]/);
 });
 

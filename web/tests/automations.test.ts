@@ -461,6 +461,6 @@ test("settings: automations are off without a plain ACTIVEPIECES_URL; the admin 
 test("Telos's prompt keeps the approval rules, in plain words", () => {
   AUTOMATION_RULES.forEach((r) => assert.ok(JOBS.web.rules.includes(r), r));
   AUTOMATION_RULES.forEach((r) => assert.ok(!r.includes("\u2013") && !r.includes("\u2014"), r));
-  has(AUTOMATION_RULES.join(" "), "Never turn on, change a live automation, turn off or delete one without the owner's OK");
+  has(AUTOMATION_RULES.join(" "), "Never turn on, change a live automation, turn off or delete one without the owner's approval");
   resetAppCacheForTests();
 });

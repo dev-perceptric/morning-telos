@@ -34,4 +34,4 @@ The first ten minutes with a new business: show what you know, fill the gaps, an
 
 ## Rules
 - Keep it friendly and short. No lists of every feature.
-- Posts are drafts. Nothing goes out without the owner's OK.
+- Posts are drafts. Nothing goes out without the owner's approval.

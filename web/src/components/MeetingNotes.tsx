@@ -71,7 +71,7 @@ export function MeetingNotesPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace
 
   return (
     <>
-      <PageHead title="Meetings" sub="Notes from your calls: a short summary, the to-dos and who does them, and a follow-up email for your OK.">
+      <PageHead title="Meetings" sub="Notes from your calls: a short summary, the to-dos and who does them, and a follow-up email for your approval.">
         {editor ? (
           <button type="button" className="btn" onClick={() => setAdding(true)}>
             <Icon name="plus" small />
@@ -234,7 +234,7 @@ function AddNotes({ sb, wsId, onDone }: { sb: SupabaseClient; wsId: string; onDo
   const audioRef = useRef<HTMLInputElement>(null);
 
   const finished = (out: { title?: string; todos?: number; followUpApproval?: number | null }) =>
-    onDone(`Notes for "${out.title ?? "your call"}" are ready, with ${out.todos ?? 0} to-dos.${out.followUpApproval ? " Telos's follow-up email is waiting for your OK." : ""}`);
+    onDone(`Notes for "${out.title ?? "your call"}" are ready, with ${out.todos ?? 0} to-dos.${out.followUpApproval ? " Telos's follow-up email is waiting for your approval." : ""}`);
 
   async function fromText() {
     setBusy(true);

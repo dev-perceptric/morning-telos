@@ -53,7 +53,7 @@ test("the answer email: subject Re:, the answer, each approval with Approve and 
   assert.equal(m.subject, "Re: posts for next week");
   assert.match(m.html, /Telos answered/);
   assert.match(m.html, /<strong[^>]*>3 posts<\/strong>/);
-  assert.match(m.html, /These 2 need your OK:/);
+  assert.match(m.html, /These 2 need your approval:/);
   assert.match(m.html, /Schedule 3 posts[\s\S]*href="https:\/\/chat.test\/api\/email\/approve\?a=7&amp;t=tok"[^>]*>Approve<\/a>[\s\S]*href="https:\/\/chat.test\/approvals\/7"[^>]*>Open<\/a>/);
   assert.match(m.html, /Post &lt;now&gt;/);
   assert.equal((m.html.match(/>Approve<\/a>/g) ?? []).length, 1, "no Approve link for the one the sender can't approve");
@@ -67,5 +67,5 @@ test("the answer email: subject Re:, the answer, each approval with Approve and 
   const one = teamReplyEmail({ agent: "chief", text: "", subject: "", approvals: [], threadUrl: "https://chat.test/chat/t2", address: "a@b.com" });
   assert.equal(one.subject, "Re: Your email");
   assert.match(one.html, /Done\./);
-  assert.doesNotMatch(one.html, /need your OK/);
+  assert.doesNotMatch(one.html, /need your approval/);
 });

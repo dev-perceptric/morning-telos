@@ -112,11 +112,11 @@ test("alertsGoBy: text only without Telegram; with it, the member's pick of text
   assert.equal(cleanVia("fax"), "both");
 });
 
-test("telegramAnswer: name first, plain words, then changes waiting for an OK", () => {
+test("telegramAnswer: name first, plain words, then changes waiting for approval", () => {
   assert.equal(telegramAnswer({ name: "Telos", text: "**Twelve** new leads.", approvals: 0, approvalsUrl: "https://app/approvals" }), "Telos: Twelve new leads.");
   assert.equal(
     telegramAnswer({ name: "Telos", text: "Drafted it.", approvals: TWO, approvalsUrl: "https://app/approvals" }),
-    "Telos: Drafted it.\n\n2 changes wait for your OK: https://app/approvals",
+    "Telos: Drafted it.\n\n2 changes wait for your approval: https://app/approvals",
   );
 });
 

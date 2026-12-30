@@ -71,7 +71,7 @@ export function ConnectedApps({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
           },
           {
             title: "Ask there, approve here",
-            text: "Telos does the work. Anything that sends or changes something waits for your OK.",
+            text: "Telos does the work. Anything that sends or changes something waits for your approval.",
             art: <ArtAsk ask="Follow up with this week's leads" result="3 emails ready" />,
           },
         ]}

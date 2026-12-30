@@ -209,7 +209,7 @@ function LeadDrawer({
     <>
       {first ? (
         <div className="dsec">
-          <h4>Telos&apos;s follow-up, waiting for your OK</h4>
+          <h4>Telos&apos;s follow-up, waiting for your approval</h4>
           <div className="po-f">
             {first.subject ? <p className="hint-s">Subject: {first.subject}</p> : null}
             <textarea aria-label="Follow-up email" value={draft} style={{ minHeight: 140 }} disabled={!editor} onChange={(e) => setDraft(e.target.value)} />

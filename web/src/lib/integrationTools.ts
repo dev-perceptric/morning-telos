@@ -4,8 +4,8 @@
 // wires the real one).
 
 import type { ToolDef } from "./agentLoop.ts";
-import { APPS, isToolkit } from "./composio/catalog.ts";
-import { integrationLines, type IntegrationState, type Use } from "./integrations.ts";
+import { ALL_APPS, isToolkit } from "./composio/catalog.ts";
+import { integrationLines, moreToConnect, type IntegrationState, type Use } from "./integrations.ts";
 import type { ToolSource } from "./toolRegistry.ts";
 
 export const LIST_INTEGRATIONS = "list_integrations";
@@ -28,7 +28,7 @@ export const accessOf = (app: string): Use => (app === "social" || isToolkit(app
 export async function integrationState(workspaceId: string, deps: IntegrationToolDeps): Promise<IntegrationState> {
   const [rows, social] = await Promise.all([deps.connections(workspaceId), deps.social(workspaceId)]);
   const connections = rows.filter((r) => r.workspace_id === workspaceId).map((r) => ({ toolkit: r.toolkit, status: r.status }));
-  const connectable = deps.on ? APPS.map((a) => a.toolkit).filter((t) => deps.connectable(t)) : [];
+  const connectable = deps.on ? ALL_APPS.map((a) => a.toolkit).filter((t) => deps.connectable(t)) : [];
   return { on: deps.on, connectable, connections, social };
 }
 
@@ -51,7 +51,8 @@ export function integrationTools(deps: IntegrationToolDeps): ToolDef[] {
       const picked = lines.filter((l) => only === "all" || (only === "connected") === (l.status === "connected"));
       const yours = lines.filter((l) => l.status === "connected" && l.you_can !== "none").map((l) => l.name);
       const head = yours.length ? `You can read from: ${yours.join(", ")}.` : "No app you can use is connected yet.";
-      return { content: `${head}\n${JSON.stringify(picked)}` };
+      const more = only === "connected" ? [] : moreToConnect(s);
+      return { content: `${head}\n${JSON.stringify(picked)}${more.length ? `\nAlso ready to connect in one click: ${more.join(", ")}.` : ""}` };
     },
   };
   return [tool];

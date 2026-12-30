@@ -73,7 +73,7 @@ test("find_people lists the people, says how many matched, and tells Telos to sa
   assert.ok(r.content.includes("1. Ava Lind | Office Manager | Ferro Dental, ferrodental.com | 11-20 people | Austin, Texas, United States | email ava@ferrodental.com"));
   assert.ok(r.content.split("\n").some((l) => l.startsWith("2. Ben Ruiz") && l.endsWith("| no email")));
   assert.ok(r.content.includes("save_lead"));
-  assert.ok(r.content.includes("waits for the owner's OK"));
+  assert.ok(r.content.includes("waits for the owner's approval"));
   assert.ok(r.content.includes("Never make up an email"));
   await people.run({ title: ["CEO"], rows: MANY }, ctx());
   assert.equal(asked[1]!.limit, MOST, "never more than a page");

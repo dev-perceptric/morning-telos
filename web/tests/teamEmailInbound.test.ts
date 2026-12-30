@@ -341,7 +341,7 @@ test("approvals: each one in the email with an Approve link for the member who e
     { type: "approval", agent: "social", id: 41, title: "Schedule 3 posts" },
     { type: "approval", agent: "social", id: 41, title: "Schedule 3 posts" },
     { type: "approval", agent: "social", id: 42, title: "Post a story" },
-    { type: "message", agent: "social", text: "I prepared 2 changes for your OK." },
+    { type: "message", agent: "social", text: "I prepared 2 changes for your approval." },
   ];
   const w = world({ events });
   w.emails.set("e1", email());
@@ -351,7 +351,7 @@ test("approvals: each one in the email with an Approve link for the member who e
     { ws: WS, approval: 42, user: "u-ana" },
   ]);
   const html = w.sent[0].mail.html;
-  assert.match(html, /These 2 need your OK/);
+  assert.match(html, /These 2 need your approval/);
   assert.match(html, /href="https:\/\/chat.test\/api\/email\/approve\?a=41&amp;t=tok41"/);
   assert.match(html, /href="https:\/\/chat.test\/approvals\/42"/);
 

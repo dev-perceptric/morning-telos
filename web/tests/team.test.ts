@@ -30,8 +30,8 @@ test("every area of work has a title and rules, in plain words that name nobody 
   for (const s of AGENTS.chief.job.split(/\. /)) assert.ok(s.split(" ").length <= 25, s);
 });
 
-test("the rules that keep the owner in charge are there: the OK before anything goes out, the hand over of hard questions, honest facts", () => {
-  assert.match(SHARED_RULES.join(" "), /Never send, book, post or change anything without the owner's OK, unless the owner put you on autopilot\./);
+test("the rules that keep the owner in charge are there: the approval before anything goes out, the hand over of hard questions, honest facts", () => {
+  assert.match(SHARED_RULES.join(" "), /Never send, book, post or change anything without the owner's approval, unless the owner put you on autopilot\./);
   assert.ok(JOBS.support.rules.includes(ESCALATE));
   assert.match(ESCALATE, /refunds, legal questions, medical questions or angry customers/);
   for (const line of CONNECT_HELP) assert.ok(JOBS.chief.rules.includes(line));
@@ -44,12 +44,12 @@ test("the rules that keep the owner in charge are there: the OK before anything 
   for (const k of ["sales", "forms", "email"] as const) assert.match(JOBS[k].rules.join(" "), /Never invent/, k);
 });
 
-test("automations: made off, the owner's OK for anything live, and no passwords in chat", () => {
+test("automations: made off, the owner's approval for anything live, and no passwords in chat", () => {
   for (const line of AUTOMATION_RULES) assert.ok(JOBS.web.rules.includes(line));
   const rules = JOBS.web.rules.join(" ");
   assert.match(rules, /A new automation is saved off/);
   assert.match(rules, /use save_schedule/);
-  assert.match(rules, /Never turn on, change a live automation, turn off or delete one without the owner's OK, unless the owner put you on autopilot\./);
+  assert.match(rules, /Never turn on, change a live automation, turn off or delete one without the owner's approval, unless the owner put you on autopilot\./);
   assert.match(rules, /Never ask for a password, key or code in chat\./);
   assert.match(rules, /Never invent/);
   assert.doesNotMatch(rules, /Framer|Webflow|Shopify|publish_site/);

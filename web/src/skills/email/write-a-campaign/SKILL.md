@@ -33,7 +33,7 @@ One email campaign, written in the business's voice and ready for the owner to a
 ## Output
 - The subject line and the email, ready to read.
 - Which list gets it and how many people.
-- One line saying it's on the Campaigns tab waiting for their OK.
+- One line saying it's on the Campaigns tab waiting for their approval.
 
 ## Rules
 - Never invent an offer, a price, a date or a result.

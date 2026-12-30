@@ -17,7 +17,7 @@ import type { Workspace } from "./Settings";
 import { Drawer, Empty, ErrorText, Notice } from "./ui";
 
 type Row = Parameters<typeof repliesOf>[0][number];
-const WORD: Record<Reply["status"], string> = { wait: "Waiting for your OK", sent: "Sent", failed: "Didn't send", denied: "Turned down" };
+const WORD: Record<Reply["status"], string> = { wait: "Waiting for your approval", sent: "Sent", failed: "Didn't send", denied: "Turned down" };
 
 export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
   const [view, setView] = useState<"wait" | "sent">("wait");
@@ -119,14 +119,14 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
               <small>{r.body.length > 140 ? `${r.body.slice(0, 140).replace(/\s+\S*$/, "")}...` : r.body}</small>
             </span>
             <span className="goal-r">
-              {r.status === "wait" ? <span className="tag clay wt">Waiting for your OK</span> : r.status === "sent" ? <span className="tag green ok">Sent</span> : <span className="tag">{WORD[r.status]}</span>}
+              {r.status === "wait" ? <span className="tag clay wt">Waiting for your approval</span> : r.status === "sent" ? <span className="tag green ok">Sent</span> : <span className="tag">{WORD[r.status]}</span>}
               <span className="hint-s">{ago(r.at)}</span>
             </span>
           </button>
         ))}
         {rows && !list.length ? (
           view === "wait" ? (
-            <Empty art="mailbox" title="All caught up">Telos writes replies from your Knowledge and waits for your OK before anything goes to a customer.</Empty>
+            <Empty art="mailbox" title="All caught up">Telos writes replies from your Knowledge and waits for your approval before anything goes to a customer.</Empty>
           ) : (
             <Empty art="plane" title="Nothing sent yet">Replies you approve show up here.</Empty>
           )

@@ -195,7 +195,7 @@ test("the handshake, notifications, unknown methods and batches", async () => {
   const init = (await rpc(ED, "initialize", { protocolVersion: "2025-06-18" })).result as { protocolVersion: string; serverInfo: { name: string }; instructions: string };
   assert.equal(init.protocolVersion, "2025-06-18");
   assert.equal(init.serverInfo.name, "morningtelos");
-  assert.ok(init.instructions.includes("waits for the owner's OK") && init.instructions.includes("ask_telos"));
+  assert.ok(init.instructions.includes("waits for the owner's approval") && init.instructions.includes("ask_telos"));
   assert.equal((await post(ED, { jsonrpc: "2.0", method: "notifications/initialized" })).status, ACCEPTED);
   assert.equal((await rpc(ED, "nope")).error?.code, NO_METHOD);
   const batch = (await (await post(ED, [{ jsonrpc: "2.0", id: 1, method: "ping" }, { jsonrpc: "2.0", id: ID2, method: "ping" }])).json()) as unknown[];

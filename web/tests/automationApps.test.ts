@@ -165,6 +165,14 @@ test("kitFor: both spellings work; an app with its own login, one not set up her
   assert.equal(kitFor("gmail", link, [{ app: "gmail" } as never]), null);
 });
 
+test("kitFor: Activepieces' name for a one-click app finds it; an app whose own login does more keeps it", () => {
+  const link = { connectable: () => true } as unknown as AppLink;
+  assert.equal(kitFor("microsoft-excel-365", link, []), "excel");
+  assert.equal(kitFor("zoho-crm", link, []), "zoho");
+  assert.equal(kitFor("clickup", link, []), "clickup");
+  assert.equal(kitFor("intercom", link, []), null);
+});
+
 test("list_apps: connected apps come first, and another business's connection never counts", async () => {
   const w = world();
   w.conns.push({ ...w.conns[0], workspace_id: OTHER, toolkit: "googlesheets" });

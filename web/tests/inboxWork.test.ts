@@ -40,7 +40,7 @@ test("repliesOf: Irene's replies with who, subject and words, from her support a
 
 test("inboxSummary: this week's answers and what waits", () => {
   const r = repliesOf([row({ id: 1 }), row({ id: 2, status: "done", created_at: "2027-01-06T10:00:00Z" }), row({ id: 3, status: "done", created_at: "2026-12-01T10:00:00Z" })]);
-  assert.equal(inboxSummary(r, NOW), "I answered 1 customer this week, and 1 reply waits for your OK.");
+  assert.equal(inboxSummary(r, NOW), "I answered 1 customer this week, and 1 reply waits for your approval.");
   assert.equal(inboxSummary([], NOW), null);
 });
 

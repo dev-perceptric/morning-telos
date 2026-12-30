@@ -15,7 +15,7 @@
 //   welcome           right after a workspace is made: meet Telos.
 //   tip_<topic>       on most mornings of the trial, the next tip the workspace hasn't had and hasn't already done.
 //   nudge_first_chat  a day after signup with no chat yet.
-//   nudge_approvals   a morning when work has waited more than a day for the owner's OK.
+//   nudge_approvals   a morning when work has waited more than a day for the owner's approval.
 //   weekly_tip        Thursday morning on a paid plan: one thing the workspace hasn't tried yet.
 //   winback_<n>       n days after a trial ended with no plan (4, 7, 14 and 30). The 30th is the last.
 //   payment_failed    Stripe couldn't take a payment (past_due) and is trying again.

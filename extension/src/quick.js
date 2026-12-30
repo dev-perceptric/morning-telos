@@ -1,5 +1,5 @@
 // The quick actions for the open page. Each one only starts a chat with the page attached. Telos does the work in the
-// app, where every change waits for the owner's OK.
+// app, where every change waits for the owner's approval.
 
 /** The site's domain from a page address, without "www.". */
 export function domainOf(url) {
@@ -16,7 +16,7 @@ export function quickMessage(id, page) {
   if (id === "check")
     return `Check this site: ${domain}. Use domain_overview on ${domain} to see its Google traffic and best keywords. Then tell me in a few short points what stands out and what to do next.`;
   if (id === "lead")
-    return "Save this as a lead. From the attached page, pull the business name, its contact details and any person shown. Then save it to my CRM with your CRM tools, so it waits for my OK. If no CRM is connected, list the lead here and tell me which app to connect.";
+    return "Save this as a lead. From the attached page, pull the business name, its contact details and any person shown. Then save it to my CRM with your CRM tools, so it waits for my approval. If no CRM is connected, list the lead here and tell me which app to connect.";
   if (id === "summary") return "Summarize this page in a few short points.";
   throw new Error(`Unknown quick action: ${id}`);
 }

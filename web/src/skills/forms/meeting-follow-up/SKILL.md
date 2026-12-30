@@ -36,4 +36,4 @@ A short, true recap of the call, sent to the people who were on it once the owne
 - Send only to guests on the call who have an email in the notes. Never guess an address.
 - Never send it to the business's own team.
 - Say only what the notes say was agreed. Never add a price, a date or a promise.
-- Never send it without the owner's OK, and never send it twice.
+- Never send it without the owner's approval, and never send it twice.

@@ -349,7 +349,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
 
   return (
     <>
-      <PageHead title="Needs your OK" sub="Changes Telos prepared. Nothing runs until you approve it.">
+      <PageHead title="Needs your approval" sub="Changes Telos prepared. Nothing runs until you approve it.">
         <span className="seg" role="tablist" aria-label="Approvals">
           {(
             [

@@ -32,7 +32,7 @@ export function followUpState(m: Pick<Meeting, "follow_up" | "follow_up_approval
 export const FOLLOW_UP_WORDS: Record<FollowUpState, string> = {
   none: "No follow-up email for this call.",
   draft: "Telos drafted a follow-up. Connect Gmail or Outlook in Settings, Apps to send it.",
-  waiting: "Telos's follow-up email is waiting for your OK.",
+  waiting: "Telos's follow-up email is waiting for your approval.",
   sent: "The follow-up email was sent.",
   not_sent: "The follow-up email wasn't sent.",
 };

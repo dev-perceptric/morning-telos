@@ -244,7 +244,7 @@ def pane(p, i):
     r = p["rows"]
     rows = "".join(f'<li{"" if x["app"] else " class=\"no\""}>{U.logo(x["app"], 22) if x["app"] else ""}<span><b>{esc(x["name"])}</b><small>{esc(x["why"])}</small></span><em>{esc(x["value"])}</em></li>' for x in r)
     sends = p["label"].startswith("Draft") and p["sends"]
-    pill = '<span class="ag-pill">Needs your OK</span>' if sends else '<span class="ag-pill read">For you to read</span>'
+    pill = '<span class="ag-pill">Needs your approval</span>' if sends else '<span class="ag-pill read">For you to read</span>'
     act = f'<div class="a"><button type="button" data-say="Approved. This is only a sample, so nothing was sent.">Approve</button><button type="button" data-say="{esc(p["skip"])}">Skip</button></div>' if sends else ""
     return f'''<div class="ag-pane" role="tabpanel" id="ag-pane-{i}" aria-labelledby="ag-tab-{i}"{" hidden" if i else ""}>
           <div class="ag-you">{esc(p["asked"])}</div>
@@ -283,7 +283,7 @@ def window(rows):
     item = lambda t, s: f'{bs.CK}<span><b>{esc(t)}</b><small>{esc(s)}</small></span>'
     lis = "".join(f'<li><a href="{u}">{item(t, s)}</a></li>' if u else f"<li>{item(t, s)}</li>" for t, s, u in rows)
     return f'''<div class="askwin"><div class="win-h">{U.face(28)}<b>Telos</b><span>Sample</span></div>
-        <div class="ask-in"><p class="td-me">What did you finish today?</p><p>Here&rsquo;s what&rsquo;s ready for you.</p><ul>{lis}</ul><p class="ask-ok">Each one is ready for your OK.</p></div></div>'''
+        <div class="ask-in"><p class="td-me">What did you finish today?</p><p>Here&rsquo;s what&rsquo;s ready for you.</p><ul>{lis}</ul><p class="ask-ok">Each one is ready for your approval.</p></div></div>'''
 
 
 def page(a):
@@ -367,7 +367,7 @@ def page(a):
 HUB_FAQS = [
     ("Is this one assistant or several?", "One. You talk to Telos in one chat, and it picks the right way to do each job. You explain your business once, and every job uses what it learned."),
     ("Which job should I start with?", "Try one that comes up every week. For most teams that&rsquo;s email or follow-ups, because the time you save shows up the same day."),
-    ("Do I approve what Telos does?", "Yes. Drafts come to you for an OK, and you switch on each new automation yourself, until you choose autopilot."),
+    ("Do I approve what Telos does?", "Yes. Drafts come to you for approval, and you switch on each new automation yourself, until you choose autopilot."),
     ("Which apps does it work with?", "You can connect Gmail, Outlook, Google Calendar, Slack, HubSpot, QuickBooks and more. Start with one, since most first jobs only need your email."),
 ]
 
@@ -380,7 +380,7 @@ def hub():
     rows = "".join(f'''<section class="sec{" tint" if i % 2 else ""}"><div class="wrap duo{" flip" if i % 2 else ""}"><div><h2 class="big">{n}</h2><p class="lead">{line}</p>
       <ul class="ticks">{"".join(f'<li>{CHECK}<span><a href="/use-cases/{p["slug"]}/">{esc(p["name"])}</a></span></li>' for p in [U.BY_SLUG[x] for x in next(a["demo"] for a in AGENTS if a["key"] == k)])}</ul>
       <p class="more"><a class="btn btn-ghost" href="/{SECTION}/{s}/">See how it works</a></p></div>{U.figure(art)}</div></section>''' for i, (k, n, line, s, art, _) in enumerate(JOBS))
-    done = window([("6 emails answered", "Drafts ready for you to send", None), ("Demo booked with Dana", "Thursday at 2 PM", None), ("3 invoice reminders written", "Ready for your OK", None), ("New automation built", "Ready for you to turn on", None)])
+    done = window([("6 emails answered", "Drafts ready for you to send", None), ("Demo booked with Dana", "Thursday at 2 PM", None), ("3 invoice reminders written", "Ready for your approval", None), ("New automation built", "Ready for you to turn on", None)])
     return head + f"""<main id="top" class="hub">
   <section class="hero svc"><div class="wrap two"><div>{crumb}
       <h1>One assistant <span class="clay">for every kind of work.</span></h1>

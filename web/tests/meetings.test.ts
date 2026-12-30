@@ -63,7 +63,7 @@ test("meeting apps: Google Meet and Zoom in their own group, read only, each act
     [["googlemeet", "Google Meet"], ["zoom", "Zoom"]],
   );
   assert.equal(groupOf("zoom"), "meetings");
-  assert.ok(!("microsoft_teams" in TOOLKITS), "Teams needs a tenant admin's grant for transcripts, so it isn't offered");
+  assert.equal(groupOf("microsoft_teams"), "chat", "Teams needs a tenant admin's grant for transcripts, so it is for chat only");
   // Meet's managed app only sees meetings it made itself, so it needs our own Google app with meetings.space.readonly.
   assert.equal(TOOLKITS.googlemeet.managed, false);
   assert.equal(TOOLKITS.zoom.managed, true);

@@ -2,7 +2,7 @@ import "server-only";
 import type { TeamWorkspace, ToolContext, ToolDef } from "../agentLoop.ts";
 import { workspaceAlertDeps } from "../alertsServer.ts";
 import { approvalId, clip, decide, STATUS_LABEL, type Approval, type Decision } from "../approvals.ts";
-import { APPS } from "../composio/catalog.ts";
+import { appName } from "../composio/catalog.ts";
 import { connectionsOf } from "../composio/store.ts";
 import { leadTools } from "../leadTools.ts";
 import { meetingTools } from "../meetingTools.ts";
@@ -58,7 +58,7 @@ const chatUrl = (ctx: McpCtx, threadId: string) => `${ctx.origin}/chat/${threadI
 /** A turn's answer as the AI app reads it. */
 function turnResult(ctx: McpCtx, a: TurnAnswer): ToolResult {
   const who = a.agent ? AGENTS[a.agent].god : null;
-  const waits = a.approvals ? ` ${a.approvals === 1 ? "One change waits" : `${a.approvals} changes wait`} in Approvals for an OK. Nothing was sent or changed outside Morning Telos yet.` : "";
+  const waits = a.approvals ? ` ${a.approvals === 1 ? "One change waits" : `${a.approvals} changes wait`} for your approval. Nothing was sent or changed outside Morning Telos yet.` : "";
   const data = { answered_by: who, answer: a.text, approvals_waiting: a.approvals, chat_url: chatUrl(ctx, a.threadId) };
   return textResult(data, `${who ?? AGENTS[LEAD].god} said:\n\n${a.text || "(no answer)"}${waits ? `\n\n${waits.trim()}` : ""}`);
 }
@@ -84,7 +84,7 @@ const telosStatus: Tool = {
       connectionsOf(ctx.db, ctx.ws),
     ]);
     const pref = prefs?.[0];
-    const nameOf = (t: string) => APPS.find((a) => a.toolkit === t)?.name ?? t;
+    const nameOf = appName;
     return textResult(
       {
         name: AGENTS[LEAD].god,
@@ -103,7 +103,7 @@ const askTelosTool: Tool = {
   title: "Ask Telos",
   need: "chat",
   description:
-    "Send a message to Telos, the business's AI assistant, the same as typing it in the Morning Telos chat, and get the answer. Telos uses the business's own apps and knowledge. Anything that would send, post, book or change something outside Morning Telos waits in Approvals for the owner's OK. It can take a minute.",
+    "Send a message to Telos, the business's AI assistant, the same as typing it in the Morning Telos chat, and get the answer. Telos uses the business's own apps and knowledge. Anything that would send, post, book or change something outside Morning Telos waits in Approvals for the owner's approval. It can take a minute.",
   inputSchema: {
     type: "object",
     properties: { message: { type: "string", description: "What to say to Telos, in the person's own words." } },
@@ -144,14 +144,14 @@ const listApprovals: Tool = {
   name: "list_approvals",
   title: "List approvals",
   need: "readChats",
-  description: "The changes Telos prepared that wait for an OK, with their exact details. Show these to the person before you approve or skip any of them.",
+  description: "The changes Telos prepared that wait for approval, with their exact details. Show these to the person before you approve or skip any of them.",
   inputSchema: { type: "object", properties: { include_done: { type: "boolean", description: "Also list the last ones already approved, skipped or done." } }, additionalProperties: false },
   annotations: READ,
   async run(ctx, args) {
     const q = ctx.db.from("approvals").select(APPROVAL_COLUMNS).eq("workspace_id", ctx.ws);
     const rows = await one<Approval[]>((args.include_done === true ? q : q.eq("status", "pending")).order("id", { ascending: false }).limit(MAX_LIST), "Approvals weren't read");
     const list = (rows ?? []).filter((a) => a.workspace_id === ctx.ws).map((a) => approvalOut(ctx, a));
-    return textResult({ approvals: list }, list.length ? undefined : "Nothing waits for an OK.");
+    return textResult({ approvals: list }, list.length ? undefined : "Nothing waits for approval.");
   },
 };
 
@@ -213,7 +213,7 @@ const morningSummary: Tool = {
   name: "get_morning_summary",
   title: "Get the morning summary",
   need: "readChats",
-  description: "What Telos did in the last 24 hours, how many changes wait for an OK, and which meetings got new notes. The same summary members can get by text each morning.",
+  description: "What Telos did in the last 24 hours, how many changes wait for approval, and which meetings got new notes. The same summary members can get by text each morning.",
   inputSchema: { type: "object", properties: {}, additionalProperties: false },
   annotations: READ,
   async run(ctx) {
@@ -229,7 +229,7 @@ const morningSummary: Tool = {
         "Activity wasn't read",
       ),
     ]);
-    const summary = morningText({ ...counts, approvals: waiting.total }, ctx.origin) ?? "A quiet day. Telos did nothing new since yesterday, and nothing waits for an OK.";
+    const summary = morningText({ ...counts, approvals: waiting.total }, ctx.origin) ?? "A quiet day. Telos did nothing new since yesterday, and nothing waits for approval.";
     return textResult(
       {
         done: counts.done,

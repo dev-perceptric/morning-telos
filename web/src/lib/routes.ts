@@ -32,9 +32,9 @@ export const WORK = {
   goals: { title: "Goals", sub: "What you're working toward, and how it's going." },
   leads: { title: "Leads", sub: "People who might buy, and the next step with each one." },
   replies: { title: "Customer replies", sub: "Answers Telos wrote for you. Nothing goes out until you say yes." },
-  calendar: { title: "Calendar", sub: "Your meetings, and invites waiting for your OK." },
+  calendar: { title: "Calendar", sub: "Your meetings, and invites waiting for your approval." },
   campaigns: { title: "Campaigns", sub: "Emails to your list. Telos writes them, and you press send." },
-  posts: { title: "Posts", sub: "Your social calendar, with posts waiting for your OK." },
+  posts: { title: "Posts", sub: "Your social calendar, with posts waiting for your approval." },
   visibility: { title: "Visibility", sub: "How people find you on Google and in AI answers." },
 } as const;
 export type WorkPage = keyof typeof WORK;

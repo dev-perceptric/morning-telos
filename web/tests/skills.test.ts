@@ -95,7 +95,7 @@ test("the skills for email, calendar, leads and customers; app skills say where 
     // A campaign is saved for the Campaigns tab, which sends it; it only checks the inbox with app_search_actions.
     assert.ok(s.tools.includes("app_search_actions") && (s.tools.includes("app_action") || s.tools.includes("save_campaign")), `${s.key} works through the apps`);
     assert.match(s.body, /in Settings, Apps/, `${s.key} says where to connect an app`);
-    assert.match(s.body, /approv|Read only\./, `${s.key} says what waits for the owner's OK, or that it only reads`);
+    assert.match(s.body, /approv|Read only\./, `${s.key} says what waits for the owner's approval, or that it only reads`);
     assert.ok(!/delete/i.test(s.body) || /Never delete|never.*delete/i.test(s.body) || /close, delete or merge/.test(s.body), `${s.key} never deletes`);
   }
   // The skills that answer customers hand refunds, legal and medical questions and angry customers to the owner.
@@ -119,8 +119,8 @@ test("there are four automation skills and none of the old site skills", () => {
 
 test("the automation skills: logins happen on the Automations tab, nothing goes live without the owner, and the check only reads", () => {
   for (const n of ["build-an-automation", "connect-an-app", "fix-a-broken-flow"]) assert.match(body(n), /Never ask for a password, key or code in chat/, n);
-  assert.match(body("build-an-automation"), /Never turn on an automation without the owner's OK/);
-  assert.match(body("fix-a-broken-flow"), /Never change, turn off or delete an automation without the owner's OK/);
+  assert.match(body("build-an-automation"), /Never turn on an automation without the owner's approval/);
+  assert.match(body("fix-a-broken-flow"), /Never change, turn off or delete an automation without the owner's approval/);
   // Build: check what exists first, test before turning it on.
   const build = steps("build-an-automation");
   assert.ok(build.indexOf("list_flows") < build.indexOf("build_flow"), "looks for a match before building");

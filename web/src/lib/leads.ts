@@ -74,11 +74,11 @@ export function leadsSummary(leads: readonly Pick<Lead, "stage" | "value">[], wa
   if (!open.length && !waiting) return null;
   const worth = open.reduce((s, l) => s + (l.value ?? 0), 0);
   const parts = [`${open.length === 1 ? "1 open deal" : `${open.length} open deals`}${worth ? ` worth $${worth.toLocaleString("en-US", { maximumFractionDigits: 0 })}` : ""}`];
-  if (waiting) parts.push(`${waiting === 1 ? "1 follow-up waits" : `${waiting} follow-ups wait`} for your OK`);
+  if (waiting) parts.push(`${waiting === 1 ? "1 follow-up waits" : `${waiting} follow-ups wait`} for your approval`);
   return `${parts.join(", and ")}.`;
 }
 
-/** Telos's emails waiting for the person's OK, by the address they go to. */
+/** Telos's emails waiting for the person's approval, by the address they go to. */
 export function followupsByEmail(rows: readonly { id: number; product: string; input: Record<string, unknown> | null; status: string }[]): Map<string, { approvalId: number; to: string; subject: string | null; body: string | null; input: Record<string, unknown> }[]> {
   const out = new Map<string, { approvalId: number; to: string; subject: string | null; body: string | null; input: Record<string, unknown> }[]>();
   for (const r of rows) {

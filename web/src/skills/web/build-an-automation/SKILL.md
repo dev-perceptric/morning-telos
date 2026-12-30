@@ -5,7 +5,7 @@ tools: list_apps, connect_app, build_flow, test_flow, turn_on_flow, list_flows
 ---
 # Build an automation
 
-One automation: a trigger, then the steps that run each time it happens. Tested, then turned on after the owner's OK.
+One automation: a trigger, then the steps that run each time it happens. Tested, then turned on after the owner's approval.
 
 ## When to use
 - The owner describes a job that repeats: when this happens, do that.
@@ -19,8 +19,8 @@ One automation: a trigger, then the steps that run each time it happens. Tested,
 - list_apps: finds the apps. With one app, it lists its triggers and actions, each field, and the logins the business has.
 - connect_app: the link to log in to an app on the Automations tab.
 - build_flow: saves the automation as a draft that is off.
-- test_flow: runs each step once, for real, with a sample. It waits for the owner's OK.
-- turn_on_flow: turns it on. It waits for the owner's OK.
+- test_flow: runs each step once, for real, with a sample. It waits for the owner's approval.
+- turn_on_flow: turns it on. It waits for the owner's approval.
 - list_flows: what is already built, so nothing is built twice.
 
 ## Steps
@@ -39,6 +39,6 @@ One automation: a trigger, then the steps that run each time it happens. Tested,
 
 ## Rules
 - Never ask for a password, key or code in chat. Logins happen on the Automations tab.
-- Never turn on an automation without the owner's OK, unless they put you on autopilot.
+- Never turn on an automation without the owner's approval, unless they put you on autopilot.
 - Never invent an app, a field, an email address or a result.
 - Keep it to the fewest steps that do the job.

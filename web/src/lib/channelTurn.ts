@@ -1,6 +1,6 @@
 // One turn of the team for a message that came from outside the app (a text, or a Telegram message): find or start
 // the member's chat, save their words, run the team's turn, and hand back the last answer and how many changes wait
-// for an OK. Shared by src/lib/smsInbound.ts and src/lib/telegramInbound.ts. Pure: the database and the turn come in
+// for approval. Shared by src/lib/smsInbound.ts and src/lib/telegramInbound.ts. Pure: the database and the turn come in
 // as deps.
 import type { ChatEvent } from "./agentLoop.ts";
 import type { AgentKey } from "./team.ts";

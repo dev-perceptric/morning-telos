@@ -99,7 +99,7 @@ export function calendlyMeetings(data: unknown, now: number): Meeting[] {
 
 type ApprovalRow = { id: number; product: string; tool: string; input: Record<string, unknown> | null; status: string };
 
-/** Telos's invites waiting for the person's OK: pending GOOGLECALENDAR_CREATE_EVENT approvals. */
+/** Telos's invites waiting for the person's approval: pending GOOGLECALENDAR_CREATE_EVENT approvals. */
 export function waitingMeetings(rows: readonly ApprovalRow[]): Meeting[] {
   const out: Meeting[] = [];
   for (const r of rows) {
@@ -128,7 +128,7 @@ export function formsSummary(meetings: readonly Meeting[], now: number): string 
   const waiting = meetings.filter((m) => m.status === "wait").length;
   if (!coming.length && !waiting) return null;
   const parts = [`${coming.length === 1 ? "1 meeting" : `${coming.length} meetings`} coming up`];
-  if (waiting) parts.push(`${waiting === 1 ? "1 invite waits" : `${waiting} invites wait`} for your OK`);
+  if (waiting) parts.push(`${waiting === 1 ? "1 invite waits" : `${waiting} invites wait`} for your approval`);
   return `${parts.join(", and ")}.`;
 }
 

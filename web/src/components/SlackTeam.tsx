@@ -232,7 +232,7 @@ function SlackCard({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
             <ArtChat
               lines={[
                 { me: true, text: "Any new leads today?" },
-                { telos: true, text: "3 new ones. Replies wait for your OK." },
+                { telos: true, text: "3 new ones. Replies wait for your approval." },
               ]}
             />
           </div>

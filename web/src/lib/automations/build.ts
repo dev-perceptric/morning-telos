@@ -2,7 +2,7 @@
 // checkSpec cleans what Telos sent, resolveSpec checks it against the apps (each app, trigger and action exists, each
 // login is this workspace's own and for that app, and every required field is filled), and buildFlow writes it to the
 // flow's draft with Activepieces' flow operations (UPDATE_TRIGGER, ADD_ACTION). A draft never runs on its own: only
-// turnOn (flows.ts) puts it live, after the owner's OK.
+// turnOn (flows.ts) puts it live, after the owner's approval.
 // A step in an app connected on the Integrations page is checked and written by apps.ts.
 // Pure: the session and the network come in as deps. Not "server-only".
 

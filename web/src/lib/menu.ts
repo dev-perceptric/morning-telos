@@ -17,7 +17,7 @@ const PLACES: MenuItem[] = [
     tabs: [
       { page: "home", label: "New chat", path: "/" },
       { page: "chats", label: "All chats", path: "/chats" },
-      { page: "approvals", label: "Needs your OK", path: "/approvals", count: true },
+      { page: "approvals", label: "Needs your approval", path: "/approvals", count: true },
     ],
   },
   { id: "inbox", label: "Inbox", path: "/inbox", icon: "mail", tabs: [{ page: "inbox", label: "Inbox", path: "/inbox" }] },

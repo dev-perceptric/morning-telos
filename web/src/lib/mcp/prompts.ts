@@ -23,16 +23,16 @@ export const PROMPTS: Prompt[] = [
   {
     name: "follow-up-last-call",
     title: "Follow up on my last call",
-    description: "Reads your last meeting's notes and has Telos write the follow-up email for your OK.",
+    description: "Reads your last meeting's notes and has Telos write the follow-up email for your approval.",
     tools: ["find_meetings", "ask_telos", "list_approvals"],
     text: (r) => `Follow up on my last call. Call find_meetings with no query and read the newest meeting's summary and to-dos. Show them to me. Then call ask_telos and ask it to write the follow-up email to the people on that call. The email waits in Approvals: call list_approvals and show it to me. Never send it without my yes. ${RULES}${extra(r)}`,
   },
   {
     name: "review-approvals",
     title: "Go through my approvals",
-    description: "Shows each change that waits for your OK, one at a time, and approves or skips it as you say.",
+    description: "Shows each change that waits for your approval, one at a time, and approves or skips it as you say.",
     tools: ["list_approvals", "approve", "skip"],
-    text: (r) => `Go through what waits for my OK in Morning Telos. Call list_approvals. For each one, show me who made it, what it does and its details, then ask me: approve, skip or leave it. Call approve or skip only for the ones I answer. ${RULES}${extra(r)}`,
+    text: (r) => `Go through what waits for my approval in Morning Telos. Call list_approvals. For each one, show me who made it, what it does and its details, then ask me: approve, skip or leave it. Call approve or skip only for the ones I answer. ${RULES}${extra(r)}`,
   },
   {
     name: "find-new-leads",

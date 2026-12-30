@@ -121,7 +121,7 @@ def page():
 
     cards = "".join([
         card(TRIAL, "sprout", "Try Telos with your team.", f"<b>{num(TRIAL['credits'])} credits</b> to try it with", "Start free",
-             ["Telos, with every feature included", "Every app we connect to", "Sign up yourself in minutes", "It asks for your OK before it sends, until you choose autopilot"]),
+             ["Telos, with every feature included", "Every app we connect to", "Sign up yourself in minutes", "It asks for your approval before it sends, until you choose autopilot"]),
         card(STARTER, "table", "For teams handing off the daily work.", f"<b>{num(STARTER['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
              ["Everything in the trial, every month", f"{STARTER['meetingNotes']} meetings a month with notes written for you", f"{STARTER['leadSearches']} searches a day for new leads", "Buy more credits when you need them"], True),
         card(PRO, "dominoes", "For companies with more to hand off.", f"<b>{num(PRO['credits'])} credits</b> a month", f"Try it free for {DAYS} days",
@@ -138,7 +138,7 @@ def page():
         ("bubbles", "Every team", "Sales, marketing, support, finance and operations, on every plan."),
         ("plug", "Your apps", "Connect Gmail, Slack, HubSpot, QuickBooks and the others at no extra cost."),
         ("dominoes", "Automations", "Jobs that run by themselves, on a schedule or when something happens."),
-        ("stamp", "Your OK first", "Telos drafts and you approve. Turn on autopilot if you come to trust it."),
+        ("stamp", "Your approval first", "Telos drafts and you approve. Turn on autopilot if you come to trust it."),
         ("mailbox", "Slack", "Message Telos where you already talk."),
         ("book", "A good memory", "Teach Telos your business once, and it remembers in every chat."),
     ])

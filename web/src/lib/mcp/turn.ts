@@ -15,7 +15,7 @@ import { ToolError } from "./protocol.ts";
 
 // One turn of the team for an AI app, the same way a Telegram message runs one (src/lib/telegramServer.ts): the
 // person's words go into a chat in the app, the team answers there with the app's own tools, and the last answer comes
-// back. Like a text or a Telegram message, every change waits in Approvals for the owner's OK, even on autopilot: the
+// back. Like a text or a Telegram message, every change waits in Approvals for the owner's approval, even on autopilot: the
 // words came from another AI app, not from someone at the keyboard in Morning Telos.
 
 /** Turns an AI app may start in one workspace in an hour, the same as chats in the app (POST /api/chat). */

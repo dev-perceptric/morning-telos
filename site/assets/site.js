@@ -57,7 +57,7 @@
   let leaving = 0, touch = false;
   dds.forEach(dd => {
     dd.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { clearTimeout(leaving); openDd(dd); } });
-    dd.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') leaving = setTimeout(openDd, 180); });
+    dd.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !dd.contains(document.activeElement?.closest('input'))) leaving = setTimeout(openDd, 180); });
     dd.addEventListener('focusout', e => { if (e.relatedTarget && !dd.contains(e.relatedTarget)) openDd(); });
     const b = $('.dd-btn', dd);
     b.addEventListener('pointerdown', e => { touch = e.pointerType !== 'mouse'; });

@@ -15,7 +15,7 @@ import { ErrorText, Section, Switch } from "./ui";
 
 const AUTOPILOT = 2;
 const TRUST = [
-  { v: 0, t: "Ask me first", s: "Emails, posts and other changes wait for your OK. Reading and research run right away." },
+  { v: 0, t: "Ask me first", s: "Emails, posts and other changes wait for your approval. Reading and research run right away." },
   { v: AUTOPILOT, t: "Autopilot", s: "Changes run right away and show up in your chats. It's best once you trust how Telos works." },
 ];
 

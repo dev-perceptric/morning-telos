@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Builds the website's top menu and writes it into every page, with the homepage's footer, so they all stay the same.
-The jobs come from scripts/use_cases/, and the industries' icons from the menu already in site/index.html.
-The drawings go to site/img/menu. Run it after adding jobs: the menu says how many
+The jobs come from scripts/use_cases/, and the solutions and integrations from scripts/pages/. The drawings go to site/img/menu. Run it after adding jobs: the menu says how many
 there are. Usage: python3 scripts/build_menu.py"""
 import html
 import pathlib
@@ -10,8 +9,10 @@ import subprocess
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import build_solutions as S  # noqa: E402
 import build_use_case as U  # noqa: E402
 from agents import JOBS  # noqa: E402
+from pages.icons import icon  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -23,22 +24,9 @@ HEADER = re.compile(r'<header class="nav".*?</header>', re.S)
 # The footer. https://regex101.com/?flavor=python&regex=%3Cfooter%3E.%2A%3F%3C%2Ffooter%3E&flags=s&testString=%3Cfooter%3Ehi%3C%2Ffooter%3E
 FOOTER = re.compile(r"<footer>.*?</footer>", re.S)
 
-# What each department's line promises is a job on its page.
-DEPTS = {
-    "sales": "Every call, already briefed", "marketing": "A week of posts, planned", "finance": "Kind invoice reminders, ready to send",
-    "customer-success": "Replies ready for your OK", "engineering": "The standup page, ready early", "operations": "Your day in one short brief",
-}
-POPULAR = ["weekly-business-report", "sort-the-inbox-every-morning", "brief-me-before-every-call", "plan-a-week-of-posts"]
-INDUSTRIES = [
-    ("Dental & medical clinics", "Your front desk, with backup", "clinics"), ("Home services", "Every lead answered while you work", "home-services"),
-    ("Real estate", "Every buyer hears back fast", "real-estate"), ("Law firms", "More consultations, more billable time", "law-firms"),
-    ("E-commerce", "Support that answers while you ship", "ecommerce"), ("Accounting firms", "Documents in on time", "accounting"),
-    ("Fitness studios & gyms", "More members, more time to coach", "fitness"), ("Logistics & distribution", "An inbox that keeps up with freight", "logistics"),
-    ("Marketing agencies", "More clients, same team", "agencies"), ("SaaS & startups", "Run lean, grow like a big team", "saas"),
-    ("Insurance agencies", "Quotes out fast, renewals on time", "insurance"), ("Recruiting & staffing", "Fill roles faster, answer everyone", "recruiting"),
-]
-
-ICONS = dict(re.findall(r'href="/solutions/([a-z-]+)/">(<svg class="dd-ic".*?</svg>)', (SITE / "index.html").read_text(), re.S))
+READ = [("Blog", "/blog/"), ("Comparisons", "/blog/category/comparisons/"), ("Best tools", "/blog/category/best-tools/"), ("Templates", "/blog/category/templates/"), ("How-to guides", "/blog/category/how-to-automate/")]
+LEARN = [("How it works", "/#how"), ("Use-case library", "/use-cases/"), ("What Telos does", "/ai-employees/"), ("All solutions", "/solutions/")]
+HELP = [("Common questions", "/#faq"), ("Book a demo", "/book/"), ("Contact us", "mailto:meet@morningtelos.com"), ("Privacy", "/privacy/")]
 
 DRAW = """
 import { drawAny } from './web/src/lib/figures/pages.ts';
@@ -60,7 +48,7 @@ def draw():
     """The menu's drawings, still, from the same code as the moving ones (web/src/lib/figures/pages.ts)."""
     import json
     (SITE / "img/menu").mkdir(exist_ok=True)
-    wanted = [[k, U.DEPTS[k]["figure"]] for k in DEPTS] + [[f"job-{k}", art] for k, _, _, _, art, _ in JOBS]
+    wanted = [[k, U.DEPTS[k]["figure"]] for k in U.DEPTS] + [[f"job-{k}", art] for k, _, _, _, art, _ in JOBS]
     subprocess.run(["node", "--no-warnings", "--input-type=module", "-e", DRAW, json.dumps(wanted)], cwd=ROOT, check=True)
 
 
@@ -79,20 +67,31 @@ def drop(label, cls, inside):
 def menu():
     count = len(U.PAGES)
     jobs = "".join(item(f"/ai-employees/{s}/", pic(f"job-{k}", 44), n, short) for k, n, _, s, _, short in JOBS)
-    slack = f'''<a class="dd-slack" href="{APP}#signup"><small class="dd-h">Works in Slack too</small><span class="sl" aria-hidden="true"><span class="sl-top"><img src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy">Slack</span><span class="sl-me"><i>@Morning Telos</i> what did we earn this week?</span><span class="sl-it"><img class="dd-face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy"><span><b>Telos</b>Two people. I drafted a reminder for each one.</span></span><span class="sl-ok">2 waiting for your OK</span></span><span class="dd-go">Try it free <span class="arr">→</span></span></a>'''
-    depts = "".join(item(f"/use-cases/{k}/", pic(k, 56), U.DEPTS[k]["name"], line, "dd-item dd-dept") for k, line in DEPTS.items())
-    popular = "".join(f'<a class="dd-job" href="/use-cases/{s}/"><span>{esc(U.BY_SLUG[s]["name"])}</span>{U.mini(U.BY_SLUG[s]["apps"][:2]).replace("uc-mini", "dd-apps")}</a>' for s in POPULAR)
-    trades = "".join(item(f"/solutions/{s}/", ICONS[s], n, line) for n, line, s in INDUSTRIES)
+    slack = f'''<a class="dd-slack" href="{APP}#signup"><small class="dd-h">Works in Slack too</small><span class="sl" aria-hidden="true"><span class="sl-top"><img src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy">Slack</span><span class="sl-me"><i>@Morning Telos</i> what did we earn this week?</span><span class="sl-it"><img class="dd-face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy"><span><b>Telos</b>Two people. I drafted a reminder for each one.</span></span><span class="sl-ok">2 waiting for your approval</span></span><span class="dd-go">Try it free <span class="arr">→</span></span></a>'''
+    teams = "".join(item(f"/solutions/{p['slug']}/", pic(p["slug"], 52), p["name"], p["short"], "dd-item dd-dept") for p in S.TEAMS)
+    pills = lambda head, items: f'<div><small class="dd-h">{head}</small><div class="dd-pills">' + "".join(f'<a href="/solutions/{s}/">{icon(s)}{esc(n)}</a>' for s, n in items) + "</div></div>"
+    named = lambda items: [(p["slug"], p["name"]) for p in items]
+    local = [(s, n) for s, n, _ in S.LOCAL]
+    solutions = f'''<div class="dd-in"><small class="dd-h">Telos for your team</small><div class="dd-grid trio">{teams}</div>
+      <div class="dd-by">{pills("By industry", named(S.INDUSTRIES))}<div class="dd-two">{pills("By company size", named(S.SIZES))}{pills("Local business", local)}</div></div>
+      <div class="dd-more"><a href="/use-cases/"><span><b>Browse all {count} jobs</b><small>Try any of them free</small></span><span class="arr">→</span></a><a href="/solutions/"><span><b>See every solution</b><small>Teams, industries and sizes</small></span><span class="arr">→</span></a></div></div>'''
+    column = lambda head, links: f'<div class="dd-col"><small class="dd-h">{head}</small>' + "".join(f'<a href="{u}">{n}</a>' for n, u in links) + "</div>"
+    apps = "".join(f'<div class="dd-col"><small class="dd-h">{g}</small>' + "".join(f'<a class="dd-app" href="/integrations/{S.slug_of(a["name"])}/">{S.logo(a["name"], 20)}{a["name"]}</a>' for a in [a for a in S.APPS if a["group"] == g][:6]) + "</div>" for g in S.GROUPS)
+    reach = "".join(f"<span>{S.reach_mark(k, 20)}{n}</span>" for k, n, _ in S.REACH)
+    resources = f'''<div class="dd-in"><div class="dd-res">{column("Read", READ)}{column("Learn", LEARN)}{column("Help", HELP)}<a class="dd-feat" href="/integrations/"><span class="dd-wall" aria-hidden="true">{"".join(f"<i>{U.logo(n, 24)}</i>" for n in ["Slack", "Gmail", "HubSpot", "Notion", "QuickBooks", "Salesforce", "Linear", "Zoom"])}</span><b>One assistant. All your apps.</b><small>See what Telos can do in each one <span class="arr">→</span></small></a></div>
+      <div class="dd-int"><div class="dd-int-h"><b>Integrations</b><a href="/integrations/">See all {len(S.ALL)} apps <span class="arr">→</span></a><form action="/integrations/#apps" role="search"><input type="search" name="q" placeholder="Search {len(S.ALL)} apps" aria-label="Search the apps"></form></div>
+      <a class="dd-reach" href="/integrations/#reach"><small>Reach Telos in</small>{reach}</a><div class="dd-apps6">{apps}</div></div></div>'''
     nav = (drop("What Telos does", "split", f'<div><small class="dd-h">One assistant, every job</small><div class="dd-grid">{jobs}</div></div>{slack}')
-           + drop("Use cases", "split", f'<div><small class="dd-h">By department</small><div class="dd-grid">{depts}</div></div><div class="dd-side"><small class="dd-h">Popular jobs</small>{popular}<a class="dd-browse" href="/use-cases/"><b>Browse all {count} jobs <span class="arr">→</span></b><small>Try any of them free</small></a></div>')
-           + drop("Industries", "", f'<div class="dd-grid three">{trades}</div><a class="dd-all" href="/#services">Every kind of business is welcome. See what Telos does →</a>')
-           + '<a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/#how">How it works</a>')
+           + drop("Solutions", "wide", solutions) + drop("Resources", "wide", resources)
+           + '<a href="/pricing/">Pricing</a><a href="/book/">Book a demo</a>')
     fold = lambda label, inside, on="": f'<details{on}><summary>{label}</summary>{inside}</details>'
     mi = lambda url, pic_, name: f'<a class="mi" href="{url}">{pic_}<span>{esc(name)}</span></a>'
     phone = (fold("What Telos does", "".join(mi(f"/ai-employees/{s}/", pic(f"job-{k}", 34), n) for k, n, _, s, _, _ in JOBS) + '<a class="mi all" href="/ai-employees/">See it all in one place →</a>')
-             + fold("Use cases", "".join(mi(f"/use-cases/{k}/", pic(k, 34), U.DEPTS[k]["name"]) for k in DEPTS) + f'<a class="mi all" href="/use-cases/">Browse all {count} jobs →</a>', " open")
-             + fold("Industries", "".join(mi(f"/solutions/{s}/", ICONS[s], n) for n, _, s in INDUSTRIES))
-             + f'<a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/#how">How it works</a><a href="{APP}">Log in</a><a class="btn btn-dark" href="{APP}#signup">Start free</a>')
+             + fold("Solutions", "".join(mi(f"/solutions/{p['slug']}/", pic(p["slug"], 34), p["name"]) for p in S.TEAMS) + '<a class="mi all" href="/solutions/">See every solution →</a>', " open")
+             + fold("Industries", "".join(mi(f"/solutions/{s}/", icon(s), n) for s, n in named(S.INDUSTRIES) + local))
+             + fold("Integrations", "".join(mi(f"/integrations/{S.slug_of(n)}/", U.logo(n, 26), n) for n in ["Slack", "Gmail", "Outlook", "HubSpot", "Salesforce", "Notion", "QuickBooks"]) + '<a class="mi all" href="/integrations/">See all integrations →</a>')
+             + fold("Resources", "".join(f'<a class="mi" href="{u}">{n}</a>' for n, u in READ[:3] + LEARN[:2] + HELP[:2]))
+             + f'<a href="/pricing/">Pricing</a><a href="/book/">Book a demo</a><a href="{APP}">Log in</a><a class="btn btn-dark" href="{APP}#signup">Start free</a>')
     return nav, phone
 
 

@@ -55,7 +55,7 @@ export function inboxSummary(replies: readonly Reply[], now = Date.now()): strin
   if (!week && !waiting) return null;
   const parts: string[] = [];
   if (week) parts.push(`I answered ${week === 1 ? "1 customer" : `${week} customers`} this week`);
-  if (waiting) parts.push(`${waiting === 1 ? "1 reply waits" : `${waiting} replies wait`} for your OK`);
+  if (waiting) parts.push(`${waiting === 1 ? "1 reply waits" : `${waiting} replies wait`} for your approval`);
   return `${parts.join(", and ")}.`;
 }
 

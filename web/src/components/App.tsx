@@ -416,7 +416,7 @@ function Frame2({
 
   const at = menuAt(menu, route.page);
   const narrow = route.page === "home" || route.page === "thread";
-  const waiting = (n: MenuItem) => (chrome.pending && n.tabs.some((t) => t.count) ? <span className="count" aria-label={`${chrome.pending} waiting for your OK`}>{chrome.pending}</span> : null);
+  const waiting = (n: MenuItem) => (chrome.pending && n.tabs.some((t) => t.count) ? <span className="count" aria-label={`${chrome.pending} waiting for your approval`}>{chrome.pending}</span> : null);
   const current = (n: MenuItem) => (at.place === n.id ? "page" : undefined);
 
   return (
@@ -729,7 +729,7 @@ function planLabel(ws: Workspace) {
 
 const PAGES: PaletteItem[] = [
   { label: "Ideas", group: "Pages", path: "/use-cases", keywords: "ideas results start" },
-  { label: "Needs your OK", group: "Pages", path: "/approvals", keywords: "approvals waiting" },
+  { label: "Needs your approval", group: "Pages", path: "/approvals", keywords: "approvals waiting" },
   { label: "Chats", group: "Pages", path: "/chats", keywords: "history conversations messages" },
   { label: "How Telos works", group: "Pages", path: "/settings/telos", keywords: "trust autopilot pause booking settings" },
   { label: "Automations", group: "Pages", path: "/automations", keywords: "jobs routines schedules connect apps zapier flows workflows" },
