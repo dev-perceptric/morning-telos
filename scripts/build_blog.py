@@ -347,7 +347,7 @@ def build_post(p, posts):
       {side_cta(p)}
     </aside>
   </div>
-  <section class="post-cta wrap"><div><h2>Stop doing it all yourself. <span class="clay">Just ask Telos.</span></h2><p>Telos is one AI assistant for your email, leads, meetings and posts. Nothing goes out until you say yes.</p></div><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Start free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="/ai-employees/">See what it does</a></span></section>
+  <section class="post-cta wrap"><div><h2>Your busywork, <span class="clay">done before coffee.</span></h2><p>Telos is one AI assistant for your email, leads, meetings and posts. Nothing goes out until you say yes.</p></div><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Start free <span class="arr">→</span></a><a class="btn btn-ghost btn-lg" href="/ai-employees/">See what it does</a></span></section>
   {f'<section class="istrip wrap"><h2 class="big">How Telos <span class="clay">helps with this.</span></h2><div class="igrid">{related_team}</div></section>' if related_team else ''}
   {f'<section class="more wrap"><h2 class="big">More from <span class="clay">the blog.</span></h2><div class="pgrid">{related_posts}</div></section>' if related_posts else ''}
 </main>

@@ -19,15 +19,15 @@ def cut(a, b):
 
 HEAD = H[:H.index("<main")]
 P = (pathlib.Path(__file__).resolve().parent / "shared_parts.html").read_text()
-LOGOS = cut("  <!-- LOGOS -->", "  <!-- 2. JOBS -->")
+LOGOS = cut("  <!-- LOGOS -->", "  <!-- 2. HOW -->")
 HOW = P[P.index("  <!-- HOW -->"):P.index("<!-- VIZ -->")]
 FOOTER = H[H.index("</main>"):]
 FACE = '<img src="/img/telos.webp" alt="" width="{0}" height="{0}">'
 
 
 def final(line):
-    """The last call to action from the homepage, with this page's own line in it."""
-    part = cut("  <!-- 10. FINAL -->", '  <script src="/assets/figures.js"')
+    """The last call to action, with this page's own line in it."""
+    part = P[P.index("  <!-- FINAL -->"):]
     return re.sub(r'<p class="lead">.*?</p>', lambda _: f'<p class="lead">{line}</p>', part, count=1, flags=re.S)
 
 
