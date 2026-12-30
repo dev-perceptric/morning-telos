@@ -26,6 +26,7 @@ extra = f'''<link rel="canonical" href="{BASE}/book/">
 <style>
   .book {{ padding: 48px 0 110px; }}
   .book-grid {{ display: grid; grid-template-columns: 1fr 1.15fr; gap: 64px; align-items: start; }}
+  .book-grid > * {{ min-width: 0; }}
   .book-copy {{ position: sticky; top: 110px; }}
   .book-copy h1 {{ font-family: var(--serif); font-weight: 300; font-size: clamp(42px, 5vw, 68px); line-height: 1.04; letter-spacing: -.045em; margin: 14px 0 18px; text-wrap: balance; }}
   .book-copy .lead {{ margin-bottom: 30px; }}
