@@ -116,3 +116,10 @@
     io.observe(scene);
   });
 })();
+
+/* A Copy button beside a message or an address. */
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-copy]');
+  if (!b) return;
+  navigator.clipboard.writeText(b.previousElementSibling.textContent).then(() => { b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy'; }, 1600); }, () => getSelection().selectAllChildren(b.previousElementSibling));
+});
