@@ -58,6 +58,18 @@
   .pr-talk h2 { font-size: 24px; font-weight: 600; letter-spacing: -.01em; }
   .pr-talk p { margin-top: 5px; color: var(--ink-3); }
   .pr-talk .btn { flex: none; }
+  #credits .lead { margin-top: 16px; }
+  .pr-jobs { list-style: none; margin-top: 38px; border-top: 1px solid var(--line); }
+  .pr-jobs li { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.2fr) 110px 110px; gap: 28px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .pr-jobs h3 { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 600; }
+  .pr-jobs h3 span { display: inline-flex; gap: 5px; }
+  .pr-jobs p { margin-top: 4px; color: var(--ink-3); font-size: 15px; }
+  .pr-use b { font-weight: 500; font-size: 16px; }
+  .pr-use i { display: block; height: 8px; margin-top: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--clay) var(--n), var(--ivory-2) 0); clip-path: inset(0 round 99px); }
+  .pr-n { color: var(--ink-3); font-size: 14px; }
+  .pr-n b { display: block; font-size: 26px; font-weight: 300; letter-spacing: -.03em; color: var(--ink); }
+  @media (prefers-reduced-motion: no-preference) and (scripting: enabled) { .pr-jobs li:not(.in) .pr-use i { clip-path: inset(0 100% 0 0 round 99px); } .pr-use i { transition: clip-path 1.1s cubic-bezier(.2, 0, 0, 1) .15s; } }
+  @media (max-width: 760px) { .pr-jobs li { grid-template-columns: 1fr 1fr; gap: 14px 20px; } .pr-jobs .job, .pr-use { grid-column: 1 / -1; } }
   @media (max-width: 1000px) { .pr-cards { grid-template-columns: minmax(0, 1fr); gap: 30px; max-width: 520px; margin-left: auto; margin-right: auto; } .pr-more { grid-template-columns: minmax(0, 1fr); gap: 20px; } .pr-more .copy { order: -1; padding: 0; } .pr-more > img { max-width: 300px; } .pr-all { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 640px) { .pr-hero { padding-top: 40px; } .pr-sec { padding-top: 76px; } .pr-table { font-size: 14.5px; } .pr-table th, .pr-table td { padding: 13px 6px; } .pr-table tbody th small { font-size: 13px; } .pr-packs { gap: 10px; } .pr-pack { padding: 12px 14px 16px; } .pr-pack b { font-size: 17px; } .pr-all { gap: 26px 20px; } .pr-talk { flex-direction: column; align-items: flex-start; padding: 24px; } }
   .pr-hero { text-align: left; padding: 72px 0 96px; background: var(--dots); }
@@ -125,6 +137,22 @@
       </div></div>
       <p class="pr-note">Prices are in US dollars. Cancel anytime. Already have an account? <a href="https://chat.morningtelos.com/billing"><u>Pick a plan in Billing</u></a></p>
     </div>
+  </section>
+  <section class="pr-sec wrap" id="credits">
+    <h2 class="big">What credits get you</h2>
+    <p class="lead">Bigger jobs use more credits. Here&rsquo;s about how many of each one a month covers, if you used all your credits on that job.</p>
+    <ul class="pr-jobs"><li class="rv"><div class="job"><h3>A quick question</h3><p>&ldquo;Turn these notes into three bullet points.&rdquo;</p></div>
+        <div class="pr-use"><b>About 1 to 15 credits</b><i style="--n:15%"></i></div>
+        <div class="pr-n"><b>160</b>on Starter</div><div class="pr-n"><b>660</b>on Pro</div></li><li class="rv"><div class="job"><h3>Look something up<span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="20" height="20" loading="lazy"></span></h3><p>&ldquo;Which deals went quiet this week?&rdquo;</p></div>
+        <div class="pr-use"><b>About 10 to 25 credits</b><i style="--n:25%"></i></div>
+        <div class="pr-n"><b>90</b>on Starter</div><div class="pr-n"><b>400</b>on Pro</div></li><li class="rv"><div class="job"><h3>Draft an email<span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="20" height="20" loading="lazy"></span></h3><p>&ldquo;Reply to Rosa with two times that work.&rdquo;</p></div>
+        <div class="pr-use"><b>About 10 to 30 credits</b><i style="--n:30%"></i></div>
+        <div class="pr-n"><b>80</b>on Starter</div><div class="pr-n"><b>330</b>on Pro</div></li><li class="rv"><div class="job"><h3>Write a weekly report<span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="20" height="20" loading="lazy"></span></h3><p>&ldquo;Sum up sales, invoices and what&rsquo;s late.&rdquo;</p></div>
+        <div class="pr-use"><b>About 40 to 60 credits</b><i style="--n:60%"></i></div>
+        <div class="pr-n"><b>40</b>on Starter</div><div class="pr-n"><b>160</b>on Pro</div></li><li class="rv"><div class="job"><h3>A long research job<span><img class="app-logo" src="/img/apps/googledrive.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/notion.svg" alt="" width="20" height="20" loading="lazy"></span></h3><p>&ldquo;Compare our five closest competitors.&rdquo;</p></div>
+        <div class="pr-use"><b>About 80 to 100 credits</b><i style="--n:100%"></i></div>
+        <div class="pr-n"><b>24</b>on Starter</div><div class="pr-n"><b>100</b>on Pro</div></li></ul>
+    <p class="pr-note">These are estimates, and your own jobs may use more or less. The first message in a chat uses a little extra, and choosing the Opus model uses about twice as many. You can see what each chat used in its menu.</p>
   </section>
   <section class="pr-sec wrap">
     <div class="pr-more">
