@@ -357,6 +357,6 @@ These are easy to slip into during a busy week, and each one has a simple fix.
 
 You've already done the visit, the measuring, and the math. A follow-up takes a minute, and it gives all that work a fair chance. Start with a text on the day you send the quote, check in on day 2, and write again on day 7.
 
-If email follow-ups are the part that slips, Morning Telos can help. Telos finds the quotes with no answer and drafts a note for each, and you approve them before they go. It doesn't send texts, so keep the text templates handy. If missed calls cost you jobs as well, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=quote-follow-up-templates), from the team behind Morning Telos, answers the phone.
+If email follow-ups are the part that slips, Morning Telos can help. Telos finds the quotes with no answer and drafts a note for each, and you approve them before they go. It doesn't send texts, so keep the text templates handy. If missed calls cost you jobs as well, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=quote-follow-up-templates) answers the phone.
 
 You can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=quote-follow-up-templates), or pick one template above and send it to the last customer who went silent. They may be glad you wrote.

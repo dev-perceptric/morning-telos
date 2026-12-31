@@ -575,7 +575,7 @@ It's common to use two of these together. A good rule is one tool per job, so no
 - **Email drafts:** Fyxer AI, Superhuman, Shortwave, Lindy, and Morning Telos can all draft replies. If you run two, turn drafting off in one of them.
 - **Protected time:** Reclaim.ai and Motion are strong at defending focus hours, and they sit well beside an assistant that handles email.
 - **Meeting notes:** pick one notetaker for the whole company, so everyone knows where to look.
-- **Phone calls:** most tools here don't answer the phone. If missed calls are your bigger worry, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-executive-assistant), from the team behind Morning Telos, is made for that.
+- **Phone calls:** most tools here don't answer the phone. If missed calls are your bigger worry, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-executive-assistant) is made for that.
 
 [[OFFER]]
 

@@ -579,7 +579,7 @@ Here's how the pieces could fit for a manager at a made-up design studio with ni
 - **1:30, writing:** Claude or ChatGPT helps with a first draft, and Grammarly catches the typos.
 - **4:30, wrap-up:** the action items are in the task list, and tomorrow has a plan.
 
-Nobody needs all of these. One planner or one assistant, plus a notetaker, covers most of that day. If social posts are on your list too, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-productivity-tools), from the team behind Morning Telos, lets you schedule a week of them in one sitting.
+Nobody needs all of these. One planner or one assistant, plus a notetaker, covers most of that day. If social posts are on your list too, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-productivity-tools) lets you schedule a week of them in one sitting.
 
 [[OFFER]]
 

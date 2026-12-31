@@ -148,7 +148,7 @@ Yes, and it's a comfortable way to begin, because nothing that already works has
 - **Move to Morning Telos:** lead replies, quote follow-ups, and any message where you keep editing the template.
 - **Check for overlap:** if a Zap already emails new leads, pause it before Telos starts, so people get one message.
 
-For copying social posts between networks, a social tool is often easier than either. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-zapier), from the team behind Morning Telos, plans and schedules them from one calendar.
+For copying social posts between networks, a social tool is often easier than either. [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-zapier) plans and schedules them from one calendar.
 
 ## Morning Telos or Zapier: Which Should You Pick?
 

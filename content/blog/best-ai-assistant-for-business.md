@@ -460,7 +460,7 @@ A demo shows you the tool's best day. This shows you one of yours. We'll use a m
 - **Thursday:** give it something messy, such as a long email from an unhappy customer. See if it knows when to bring in a person.
 - **Friday:** add up what was used as it was, what needed edits, and what was thrown away.
 
-If more than half the drafts needed only a light edit, you've found something worth keeping. If chat on your website is where most questions arrive, test a tool made for that too. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-assistant-for-business), from the team behind Morning Telos, is one option.
+If more than half the drafts needed only a light edit, you've found something worth keeping. If chat on your website is where most questions arrive, test a tool made for that too. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-assistant-for-business) is one option.
 
 [[OFFER]]
 

@@ -550,7 +550,7 @@ Going slowly helps the new habit stick, so there's no need to rush this.
 - **Week 3: write down your facts.** Put prices, hours, and policies in one document. Every AI tool gives better answers when it has these.
 - **Week 4: keep or cancel.** Ask what you'd miss if the tool vanished tomorrow. If you can't think of anything, cancel it with a clear conscience.
 
-If website visitors ask you a lot of questions, a chat tool may be your second pick. Tidio is on this list, and [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-small-business), from the team behind Morning Telos, is another option.
+If website visitors ask you a lot of questions, a chat tool may be your second pick. Tidio is on this list, and [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-small-business) is another option.
 
 [[OFFER]]
 
