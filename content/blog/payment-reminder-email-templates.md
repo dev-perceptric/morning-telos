@@ -2,7 +2,8 @@
 title: "35+ Payment Reminder Email Templates (Copy & Paste)"
 description: "Copy 37 payment reminder email templates, from a friendly reminder before the due date to a final notice, plus payment plans, late fees, and a schedule."
 category: templates
-date: 2027-04-25
+date: 2027-03-04
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/payment-reminder-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, alexander]

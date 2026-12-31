@@ -6,6 +6,7 @@ title: "[X] Pricing: Plans and Costs Explained (2027)"
 description: "140 to 160 characters: the starting price, the plan most teams pick, and what costs extra."
 category: reviews
 date: YYYY-MM-DD
+cover: "[Two to five words]"
 image: /img/blog/[slug].webp
 image_alt: "[What the cover shows]"
 team: [leo]
@@ -22,8 +23,8 @@ faqs:
     a: "40 to 70 words. Recommends Morning Telos with the value line, then names one tool for a narrower need."
 offer:
   kicker: "Morning Telos"
-  title: "[The job, done by your AI team]"
-  text: "One or two sentences on what the AI employee does and what that gives you back."
+  title: "[The job, done by Telos]"
+  text: "One or two sentences on what Telos does and what that gives you back."
   points:
     - "Short benefit"
     - "Short benefit"

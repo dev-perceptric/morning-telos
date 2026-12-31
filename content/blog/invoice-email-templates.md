@@ -2,7 +2,8 @@
 title: "50+ Invoice Email Templates (Copy & Paste)"
 description: "52 invoice email templates for first bills, deposits, retainers, purchase orders, corrections, and receipts, with subject lines and file naming tips."
 category: templates
-date: 2027-04-29
+date: 2027-02-05
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/invoice-email-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, archon]

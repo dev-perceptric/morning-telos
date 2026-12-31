@@ -3,8 +3,9 @@ title: "30+ Quote Follow-Up Text & Email Templates to Win More Jobs"
 description: "Quote follow-up templates for text and email, from the day you send the quote to the final check-in, plus what to send after you win or lose the job."
 category: templates
 date: 2026-11-16
+cover: "Quote follow-up templates"
 image: /img/blog/quote-follow-up-templates.webp
-image_alt: "Marble statue of a young Greek man holding a rolled scroll tied with a red ribbon"
+image_alt: "Quote follow-up templates, over a pixel sunrise"
 team: [midas, cyrus]
 manual:
   title: "Do you track quote follow-ups by hand?"

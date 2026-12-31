@@ -2,7 +2,8 @@
 title: "14 Best AI Tools for HubSpot Users (2027)"
 description: "Compare the 14 best AI tools for HubSpot users in 2027, including Morning Telos, Breeze, Fathom, and Clay, with HubSpot connections, pros, cons, and prices."
 category: best-tools
-date: 2027-03-24
+date: 2027-03-29
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/best-ai-tools-for-hubspot.webp
 image_alt: "Statue of Midas beside screenshots of HubSpot Breeze, ChatGPT, and Claude"
 team: [midas, alexander]

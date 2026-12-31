@@ -37,7 +37,7 @@ BASE = "https://morningtelos.com"
 TODAY = dt.date.fromisoformat(os.environ["BLOG_TODAY"]) if os.environ.get("BLOG_TODAY") else dt.datetime.now(dt.timezone.utc).date()
 # Posts go out gradually: at most MAX_PER_DAY go live on any day from PACE_FROM on. When more share a date, the extra
 # ones move to the next day with room, in slug order. A post whose page is already live never moves back to scheduled.
-MAX_PER_DAY = 5
+MAX_PER_DAY = 2
 PACE_FROM = dt.date(2026, 12, 21)
 
 
@@ -124,6 +124,13 @@ def load_posts():
         m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
         meta, body = yaml.safe_load(m.group(1)), m.group(2)
         meta["date"] = meta["date"] if isinstance(meta["date"], dt.date) else dt.date.fromisoformat(str(meta["date"]))
+        # `draft: true` keeps a post off the site whatever its date, and links to it become plain text.
+        if meta.get("draft"):
+            page = SITE / "blog" / f.stem
+            if page.is_dir():
+                shutil.rmtree(page)
+            scheduled.add(f.stem)
+            continue
         files.append((f, meta, body))
     days = {meta.get("slug", f.stem): meta["date"] for f, meta, _ in files}
     live = {s for s, d in days.items() if d <= TODAY and (SITE / "blog" / s).is_dir()}
@@ -370,7 +377,7 @@ def build_index(posts, cat=None):
         title, h1, url = f"{name} | Morning Telos Blog", name, f"{BASE}/blog/category/{cat}/"
         listed = [p for p in posts if p["category"] == cat]
     else:
-        title, h1, url, blurb = "The Morning Telos Blog | AI Tools, Guides & Templates", "The Morning Telos Blog", f"{BASE}/blog/", "Plain-English guides to AI tools for small business: what to use, what it costs, and how to get the work done."
+        title, h1, url, blurb = "The Morning Telos Blog | AI Tools, Guides & Templates", "The Morning Telos Blog", f"{BASE}/blog/", "Plain-English guides to working with an AI assistant: what to hand off, which tools fit, and what they cost."
         listed = posts
     used = [c for c in CATEGORIES if any(p["category"] == c for p in posts)]
     chips = f'<a class="bchip{"" if cat else " on"}" href="/blog/">All</a>' + "".join(f'<a class="bchip{" on" if c == cat else ""}" href="/blog/category/{c}/">{esc(CATEGORIES[c][0])}</a>' for c in used)
@@ -396,7 +403,7 @@ def build_index(posts, cat=None):
 def build_rss(posts):
     items = "".join(f'<item><title>{esc(p["title"])}</title><link>{BASE}/blog/{p["slug"]}/</link><guid>{BASE}/blog/{p["slug"]}/</guid>'
                     f'<pubDate>{dt.datetime.combine(dt.date.fromisoformat(str(p["date"])), dt.time(9)).strftime("%a, %d %b %Y %H:%M:%S +0000")}</pubDate><description>{esc(p["description"])}</description></item>' for p in posts)
-    (SITE / "blog" / "rss.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Morning Telos Blog</title><link>{BASE}/blog/</link><description>AI tool guides, costs and templates for small business.</description>{items}</channel></rss>\n')
+    (SITE / "blog" / "rss.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Morning Telos Blog</title><link>{BASE}/blog/</link><description>Guides, comparisons and templates for working with an AI assistant.</description>{items}</channel></rss>\n')
 
 
 def build_sitemap():
@@ -417,6 +424,11 @@ if __name__ == "__main__":
     for p in posts:
         build_post(p, posts)
         print("post", p["slug"], f'{p["read"]} min')
+    # A deleted post's page goes too.
+    keep = {p["slug"] for p in posts} | {"category"}
+    for page in (SITE / "blog").iterdir():
+        if page.is_dir() and page.name not in keep:
+            shutil.rmtree(page)
     build_index(posts)
     for c in CATEGORIES:
         if any(p["category"] == c for p in posts):

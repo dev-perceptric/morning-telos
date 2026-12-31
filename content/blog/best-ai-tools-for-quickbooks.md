@@ -2,7 +2,8 @@
 title: "14 Best AI Tools for QuickBooks Users (2027)"
 description: "Compare the 14 best AI tools for QuickBooks in 2027, including Morning Telos, Intuit AI, Claude, and Dext, with pros, cons, prices, and what each can change."
 category: best-tools
-date: 2027-01-20
+date: 2027-03-11
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/best-ai-tools-for-quickbooks.webp
 image_alt: "Statue of Alexander beside screenshots of Intuit AI in QuickBooks, Claude, and ChatGPT"
 team: [alexander, midas]

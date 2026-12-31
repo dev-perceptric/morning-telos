@@ -2,7 +2,8 @@
 title: "ChatGPT vs Microsoft Copilot: Which AI Assistant Is Best? (2027)"
 description: "ChatGPT vs Microsoft Copilot in 2027: compare free plans, team pricing, Office features, research, and privacy to choose the right AI assistant for work."
 category: comparisons
-date: 2027-01-14
+date: 2027-02-04
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/chatgpt-vs-microsoft-copilot.webp
 image_alt: "Statue of Alexander beside screenshots of ChatGPT and Microsoft Copilot"
 team: [alexander, irene, midas]

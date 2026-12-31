@@ -2,7 +2,8 @@
 title: "16 Best Manus Alternatives in 2027"
 description: "Compare the 16 best Manus alternatives in 2027, including ChatGPT, Claude, and Genspark, with current prices, pros, cons, and the best use for each tool."
 category: alternatives
-date: 2027-03-20
+date: 2027-03-05
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/manus-alternatives.webp
 image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude, and Genspark"
 team: [alexander, archon]

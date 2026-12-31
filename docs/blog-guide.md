@@ -1,6 +1,8 @@
 # Morning Telos blog guide
 
-How every post in `docs/blog-queue.csv` gets written. When a post is written and checked, set its row's `status` to `written`. When it goes live, set it to `published` and fill `published_url`. Built from Perceptric's Listicle Content Structure Guideline (https://claude.ai/artifact/ArhYY4bMAvD4VxzqzoRkkJ) and the Omniscient blog skills (`blog-voice`, `blog-alternatives-post`, `blog-tool-review`, `docs/blog-title-guide.md` in perceptric/omniscient-site), changed for Morning Telos. `content/blog/_TEMPLATE_SPEC.md` still holds the file format and the shortcodes.
+How every post in `docs/blog-queue.csv` gets written. The queue holds 122 posts, two each weekday from January 4 to March 29, 2027. Statuses: `queued` (not written), `rewrite` (live with old text, to be rewritten), `written` (checked, waiting for its day) and `published` (live, with `published_url` filled). `content/blog/_TEMPLATE_SPEC.md` still holds the file format and the shortcodes.
+
+A post with `draft: true` never goes live. Those files hold old text from before Telos was one assistant: use them for research, write the post fresh, then delete the `draft` line. For a live post you rewrite, keep `date` and add `updated: YYYY-MM-DD`.
 
 ## 0. Start from a template
 
@@ -14,28 +16,31 @@ Copy the template for the post's type from `content/blog/_templates/` to `conten
 | review | `review.md` | `reviews` |
 | pricing | `pricing.md` | `reviews` |
 | templates | `templates.md` | `templates` |
+| guide | none: short answer, intro, plain H2s, one worked example, `## Conclusion`, 5 FAQs, `[[OFFER]]` | `how-to-automate` |
 
 Run `python3 scripts/build_blog.py` and open the post before you merge.
 
-Morning Telos's message: **an AI team for sales, support, scheduling and marketing, so your business starts every day ahead.**
+Morning Telos's message: **one AI assistant for your whole company. Telos learns your business, connects to your apps and gets work done for every team. You approve what goes out.**
 
-State it plainly and adapt it to the post: name the AI employee, the task, and the result. "Midas, the AI sales rep, replies to new leads and follows up on open quotes." Don't paste the same pitch sentence into two posts.
+State it plainly and adapt it to the post: name the job and the result. "Telos finds the quotes nobody answered and drafts a follow-up for each one." Don't paste the same pitch sentence into two posts.
 
-Don't pitch the owner's approval. People expect the last word on anything sent in their name, so "with your OK", "waits for your approval" and "nothing goes out until you approve it" sell nothing. Say it once, plainly, only when a reader asks ("Will AI send without me?") or when their job calls for sign-off (lawyers, lenders, health practices). `scripts/check_blog.py` fails posts that slip back.
+Say once, near the top of the Morning Telos part, that people approve work before it goes out. Then get back to the work it does.
 
-Facts we may state: 8 AI employees (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon), 14-day free trial with no card, one plan at $59/month. The price is flat for the whole workspace and includes 4,000 AI credits a month. Teams that need more can pick 10,000 for $149/month or 20,000 for $295/month, and optional top-ups start at $20. There are no Starter or Pro plans any more, so never say there are no credits or limits. The team works in email, calendar, CRM, help desk, social posts and search. Archon the Connector builds automations that link hundreds of apps, and nothing turns on without the owner's OK. Owners see each automation and its runs. Morning Telos doesn't build, write or host websites or site pages. No phone answering or texting. Sign-up link: `https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=<slug>`.
+Names: "Morning Telos" is the product and company. "Telos" is the assistant. Never name the old teammates (Alexander, Midas, Irene, Cleo, Cyrus, Leo, Theseus, Archon), and never say "AI team", "AI employee" or "hire" about Morning Telos. Those words are fine when they describe another company's product.
+
+Facts we may state (check `site/pricing/index.html` if in doubt): one AI assistant for every team, 14-day free trial with no card and 1,000 credits, one plan at $59/month. The price is flat for the whole workspace, with every feature and the whole team included, and it has 4,000 AI credits a month. Teams that need more can pick 10,000 for $149/month or 20,000 for $295/month, and optional top-ups start at $20. Never say there are no credits or limits. Telos connects to 650+ apps, sorts Gmail and Outlook and drafts replies, books meetings, writes up meeting notes, follows up with leads, keeps a Space for each client, and builds automations from a chat. A new automation stays off until someone turns it on. Morning Telos doesn't build, write or host websites. No phone answering. Sign-up link: `https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=<slug>`.
 
 Health practices (dentists, doctors, therapists, chiropractors, physical therapists, optometrists, med spas): we haven't confirmed that Morning Telos or its sister products sign a HIPAA business associate agreement. So pitch them for topics, social posts, general questions (hours, location, plans accepted) and marketing to the public. Don't say they handle patient emails, records, reminders or medical messages. List "Ask us about a HIPAA agreement before you share patient details" as a con for Morning Telos, and say the same for a sister product if patients would type or speak to it.
 
-Networks: Leo publishes through Capybaroar, so both post to the same places: Instagram, Facebook Pages, LinkedIn profiles and Pages, X, TikTok, YouTube, Threads and Pinterest for Leo, and Capybaroar adds Bluesky, Mastodon, Discord, Telegram and WordPress. Neither one posts to Google Business Profile. When a post is about Google posts, say that Leo drafts the text and the owner pastes it in.
+Networks: Telos drafts and schedules posts for Instagram, Facebook Pages, LinkedIn profiles and Pages, X, TikTok, YouTube, Threads and Pinterest. Capybaroar adds Bluesky, Mastodon, Discord, Telegram and WordPress. Neither one posts to Google Business Profile.
 
 Fin and Intercom: the company behind both is called Fin, and Salesforce finished buying it on September 10, 2026. Call it "part of Salesforce" and avoid "from Intercom".
 
-AI answer checks: Arrowsterr and Theseus ask ChatGPT, Gemini, Google AI Overviews and AI Mode every day, and Claude and Perplexity every week. "Checks AI answers daily" is fine on its own, but never say Claude or Perplexity are checked daily.
+AI answer checks: Arrowsterr and Telos ask ChatGPT, Gemini, Google AI Overviews and AI Mode every day, and Claude and Perplexity every week. "Checks AI answers daily" is fine on its own, but never say Claude or Perplexity are checked daily.
 
-Slack: Morning Telos can read Slack channels and post updates the owner approves. Nobody can hand it work from Slack or tag a teammate there, so never say that. Work starts in the app.
+Slack: people can mention Telos in a Slack channel, ask a question or hand it work, and the whole channel sees the answer. It works from the apps they connected.
 
-Websites: the app no longer builds pages or connects to Framer, Webflow, WordPress or Shopify, so never list them as Morning Telos connections or call Archon a website builder. It connects to Gmail, Outlook, Google Calendar, Calendly, Google Meet, Zoom, HubSpot, Pipedrive, Salesforce, Slack, Zendesk, Help Scout, Notion, Google Drive, Google Sheets, Asana, Trello, Linear, QuickBooks, Meta Ads, Google Ads and the social networks (see `web/src/lib/composio/catalog.ts`).
+Websites: the app doesn't build pages, so never call Telos a website builder. For which apps it connects to, check `site/integrations/`.
 
 ## 1. Titles
 
@@ -66,10 +71,14 @@ Rules:
 The builder puts a screenshot in a browser frame under each tool heading (`shot` on each item in `entries`). In other posts, add screenshots as Markdown images.
 
 - **Every tool in a list post gets a screenshot.** Take the homepage or main screen at 1440x900, save it as `site/img/blog/shots/<tool-slug>.webp` (1200x750, linked as `/img/blog/shots/<tool-slug>.webp`), and reuse it across posts. Refresh it when the site changes.
-- **Morning Telos gets an app screenshot,** with its own alt text in `shot_alt` (the builder's default alt says "website homepage"), never the homepage: the screen that does the post's job (Leo's post calendar for social posts, Theseus's Visibility tab for SEO, Irene's Inbox for support, and so on). Use a demo workspace with made-up data, and say "Example data" in the alt text.
+- **Morning Telos gets an app screenshot,** never the homepage: the screen that does the post's job, taken from the current app with one assistant. Older `morning-telos-*.webp` shots show the eight teammates, so don't reuse them without looking. Use a demo workspace with made-up data, and say "Example data" in `shot_alt`.
 - **Versus, review and pricing posts:** a screenshot of each product named in the title, plus one of the plans page shown as a chart or table.
 - **Templates posts:** one screenshot of a template as a draft waiting for approval in Morning Telos.
 - Alt text on every image: "[Tool] homepage" or what the screen shows.
+
+## 2b. Covers
+
+Every post has the same cover: dotted paper, a pixel sunrise and a short title. Add `cover: "AI email assistants"` (two to five words) to the front matter, then run `python3 scripts/build_covers.py <slug>`. Don't design a different one.
 
 ## 3. List posts (alternatives and best-of)
 
@@ -103,12 +112,12 @@ Same fields in the same order, inside the entry's `body`: Rating (only with a re
 Morning Telos's #1 entry:
 
 ```
-Morning Telos is a [category keyword] for [reader] that need [result]. [AI employee], the AI [role], [does job A]. [AI employee], the AI [role], [does job B]. [Pricing model or who it suits.]
+Morning Telos is a [category keyword] for [reader] that need [result]. Telos [does job A]. It also [does job B]. [Pricing model or who it suits.]
 ```
 
 Adapt the reader and the result to each post, so no two entries read the same.
 
-Pros: 2 for the category job, then 3 that only Morning Telos does (one team across many jobs, it learns the business from its website, it works in the apps they already use). Each links to its `/ai-employees/` page. Cons: 1 or 2, written as scope ("No phone answering or texting", "Not a standalone [narrow category] tool"). Pricing: Free trial: 14 days, no card · Starter: $49/month · Pro: $149/month.
+Pros: 2 for the category job, then 3 that only Morning Telos does (one assistant across many jobs, it learns the business from its website, it works in the apps they already use). Each links to its `/ai-employees/` page. Cons: 1 or 2, written as scope ("No phone answering or texting", "Not a standalone [narrow category] tool"). Pricing: Free trial: 14 days, no card · $59/month with 4,000 credits · $149/month with 10,000.
 
 ## 5. Versus, review and pricing posts
 
@@ -121,7 +130,7 @@ Pros: 2 for the category job, then 3 that only Morning Telos does (one team acro
 
 ## 6. Templates posts
 
-Follow `content/blog/_TEMPLATE_SPEC.md`: short answer, "What makes a good [type]?", 6 to 9 template groups with `[[TPL key]]`, `[[PROMO]]` in the middle, `[[MANUAL]]` after the last group, a timing table, tips, `[[OFFER]]`. Templates use [Name], [Business], [Date], [Link] and so on. Show which AI employee would draft each type, and add the screenshot from section 2.
+Follow `content/blog/_TEMPLATE_SPEC.md`: short answer, "What makes a good [type]?", 6 to 9 template groups with `[[TPL key]]`, `[[PROMO]]` in the middle, `[[MANUAL]]` after the last group, a timing table, tips, `[[OFFER]]`. Templates use [Name], [Business], [Date], [Link] and so on. Say how Telos would draft each type, and add the screenshot from section 2.
 
 ## 7. Voice
 
@@ -187,4 +196,4 @@ Rules:
 5. Never invent customers, ratings, results or features for them. No star rating without a real score.
 6. Screenshots: `/img/blog/shots/<product>.webp`.
 
-Up to 5 posts go live each day (`MAX_PER_DAY` in `scripts/build_blog.py`). Before you commit, run `python3 scripts/check_blog.py <slug> ...`.
+Up to 2 posts go live each day (`MAX_PER_DAY` in `scripts/build_blog.py`). Before you commit, run `python3 scripts/check_blog.py <slug> ...`.

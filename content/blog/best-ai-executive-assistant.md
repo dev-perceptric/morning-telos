@@ -3,8 +3,9 @@ title: "16 Best AI Executive Assistants in 2027"
 description: "Compare the 16 best AI executive assistants in 2027 for inbox, calendar, and meetings, from Morning Telos to Superhuman and Granola, with current prices."
 category: best-tools
 date: 2026-12-02
+cover: "AI executive assistants"
 image: /img/blog/best-ai-executive-assistant.webp
-image_alt: "Statue of Alexander beside screenshots of Lindy, Fyxer AI, and Superhuman"
+image_alt: "AI executive assistants, over a pixel sunrise"
 team: [alexander, cleo]
 list_heading: "16 Best AI Executive Assistants in 2027!"
 entry_label: "Tool"
@@ -605,7 +606,7 @@ Once the tools are set up, a normal workday can follow these steps:
 5. **Send the follow-up.** The notetaker lists who agreed to do what, and a follow-up email with the next steps is ready in your drafts.
 6. **Plan the week on Monday.** In Morning Telos, [Alexander](/ai-employees/ai-chief-of-staff/) plans the week with you, using real numbers from your connected apps, and assigns each task to the right AI employee.
 
-If your assistant needs to do more than manage your own day, such as replying to leads or answering customers, read the [best AI assistants for business owners](/blog/best-ai-assistant-for-business-owners/). For help with smaller individual tasks, see the [best AI virtual assistants](/blog/best-ai-virtual-assistant/).
+If your assistant needs to do more than manage your own day, such as replying to leads or answering customers, read the best AI assistants for business owners. For help with smaller individual tasks, see the best AI virtual assistants.
 
 [[OFFER]]
 

@@ -2,7 +2,8 @@
 title: "40+ Out of Office Message Templates (Copy & Paste)"
 description: "Copy 45 out of office message templates for vacations, holidays, sick days, parental leave, and small businesses, with setup steps for Gmail and Outlook."
 category: templates
-date: 2027-05-04
+date: 2027-01-14
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/out-of-office-message-templates.webp
 image_alt: "Statue of Cyrus beside sample templates from this post"
 team: [cyrus, irene, cleo]

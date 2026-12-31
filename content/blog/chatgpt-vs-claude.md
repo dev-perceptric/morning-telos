@@ -2,7 +2,8 @@
 title: "ChatGPT vs Claude: Which AI Assistant Is Best? (2027)"
 description: "ChatGPT vs Claude in 2027: compare free plans, paid prices, team plans, file tools, and app integrations to see which AI assistant fits your business best."
 category: comparisons
-date: 2027-01-03
+date: 2027-01-18
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/chatgpt-vs-claude.webp
 image_alt: "Statue of Alexander beside screenshots of ChatGPT and Claude"
 team: [alexander, cleo]

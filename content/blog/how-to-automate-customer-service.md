@@ -3,8 +3,9 @@ title: "How to Automate Customer Service Without Losing the Human Touch"
 description: "Learn how to automate customer service in 7 steps: what to automate first, which tools to use, what it costs, and when a growing business should get help."
 category: how-to-automate
 date: 2026-11-16
-image: /img/blog/automate-customer-service.webp
-image_alt: "Marble statue of a young Greek woman wearing a modern headset"
+cover: "Automate customer service"
+image: /img/blog/how-to-automate-customer-service.webp
+image_alt: "Automate customer service, over a pixel sunrise"
 team: [irene, alexander]
 faqs:
   - q: "Can you fully automate customer service?"
@@ -104,7 +105,7 @@ Read a sample of AI conversations every week. Fix wrong answers in your source o
 |---|---|---|---|
 | Help desk with built-in AI | Zendesk AI, Intercom Fin, Gorgias AI, Help Scout AI | Teams that already use that help desk | Usually priced per AI resolution or per seat |
 | AI chat for websites | Tidio, Chatbase, Crisp | Small sites that need an AI chat widget fast | Monthly plans, often with a free tier |
-| AI receptionist (phone) | Smith.ai, Goodcall, Rosie, Upfirst | Businesses that get a lot of calls | About $25 to $500 a month ([full price breakdown](/blog/ai-receptionist-cost/)) |
+| AI receptionist (phone) | Smith.ai, Goodcall, Rosie, Upfirst | Businesses that get a lot of calls | About $25 to $500 a month (full price breakdown) |
 | Automation platforms | Zapier, Make, n8n | Connecting tools and moving data between them | Free tiers, then monthly plans by usage |
 | Custom AI support agent | Built by a developer or agency | Unique rules, many systems, high volume | $5,000 to $25,000 to build, plus a monthly fee |
 

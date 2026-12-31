@@ -7,25 +7,26 @@ title: "[N]+ [Thing] Templates (Copy & Paste)"
 description: "One or two plain sentences, under 160 characters."
 category: templates
 date: YYYY-MM-DD
+cover: "[Two to five words]"
 image: /img/blog/[slug].webp
 image_alt: "[What the cover shows]"
 team: [cyrus]
 manual:
   title: "Writing these by hand?"
-  text: "One or two sentences on the time it takes by hand, and that your AI team can draft them."
-  link_text: "See how [AI employee] works"
+  text: "One or two sentences on the time it takes by hand, and that Telos can draft them."
+  link_text: "See how Telos does it"
   link: "/ai-employees/[page]/"
 offer:
   kicker: "Morning Telos"
   title: "[Thing], drafted for you"
-  text: "One or two sentences on what the AI employee does and what that gives you back."
+  text: "One or two sentences on what Telos does and what that gives you back."
   points:
     - "Short benefit"
     - "Short benefit"
     - "Short benefit"
     - "Short benefit"
   cta: "Start your free trial"
-promo: "One sentence with a Markdown link, e.g. [Cyrus](/ai-employees/ai-email-marketing/) drafts these from your own notes."
+promo: "One sentence with a Markdown link, e.g. [Telos](/ai-employees/ai-email-marketing/) drafts these from your own notes."
 templates:
   group1:
     - title: "Short label"
