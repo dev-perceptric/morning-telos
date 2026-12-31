@@ -12,7 +12,7 @@ from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE, CONTENT = ROOT / "site", ROOT / "content" / "blog"
-MARK = (SITE / "img" / "telos-stand.svg").read_text().replace('viewBox="0 0 247 262"', 'viewBox="51 82 130 130"')
+NAME = (SITE / "img" / "morningtelos.svg").read_text()
 
 PAGE = """<!doctype html><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,500&display=swap" rel="stylesheet">
@@ -20,10 +20,10 @@ PAGE = """<!doctype html><meta charset="utf-8">
 *{margin:0;box-sizing:border-box}
 body{width:1200px;height:900px;overflow:hidden;position:relative;font-family:Inter,system-ui,sans-serif;color:#2e2926;background:radial-gradient(rgba(46,41,38,.16) 1.1px,transparent 1.3px) 0 0/24px 24px,#fcfbf9}
 canvas{position:absolute;inset:0}
-.brand{position:absolute;left:72px;top:66px;display:flex;align-items:center;gap:14px;font-size:32px;font-weight:500;letter-spacing:-.02em}
-.brand svg{width:56px;height:56px}
+.brand{position:absolute;left:72px;top:72px}
+.brand svg{display:block;height:46px}
 h1{position:absolute;left:72px;top:170px;width:1056px;font-weight:300;font-size:118px;line-height:1.03;letter-spacing:-.055em;text-wrap:balance}
-</style><canvas id="sun" width="1200" height="900"></canvas><div class="brand">MARK Morning Telos</div><h1>TITLE</h1>
+</style><canvas id="sun" width="1200" height="900"></canvas><div class="brand">NAME</div><h1>TITLE</h1>
 <script>
 // The sun is the same on every cover, so the random numbers start from a fixed seed.
 let seed = 7; const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
@@ -58,7 +58,7 @@ def main(slugs):
     tmp = pathlib.Path(tempfile.mkdtemp())
     jobs = []
     for s in slugs:
-        (tmp / f"{s}.html").write_text(PAGE.replace("MARK", MARK).replace("TITLE", html.escape(front(s)[1]["cover"])))
+        (tmp / f"{s}.html").write_text(PAGE.replace("NAME", NAME).replace("TITLE", html.escape(front(s)[1]["cover"])))
         jobs.append({"html": str(tmp / f"{s}.html"), "png": str(tmp / f"{s}.png")})
     (tmp / "jobs.json").write_text(json.dumps(jobs)); (tmp / "render.js").write_text(RENDER)
     subprocess.run(["node", str(tmp / "render.js"), str(tmp / "jobs.json")], check=True, cwd=tmp)

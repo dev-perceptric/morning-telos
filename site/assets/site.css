@@ -47,9 +47,8 @@
   .mark { display: inline-flex; flex: none; }
   .mark svg { display: block; width: auto; height: 23px; overflow: visible; fill: currentColor; }
   .mark .mk-sun { fill: var(--clay); transition: transform .4s var(--ease); }
-  .mark .mk-hd { fill: none; stroke: currentColor; stroke-width: 8; }
+  .wordmark { display: block; width: auto; height: 24px; }
   .brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--serif); font-weight: 500; font-size: 25px; letter-spacing: -.01em; }
-  .brand:hover .mk-sun { transform: translateY(-4px); }
 
   /* nav */
   .nav { position: sticky; top: 12px; z-index: 50; padding: 0 16px; }

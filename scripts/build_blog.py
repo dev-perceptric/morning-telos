@@ -86,7 +86,8 @@ TEAM = {
 HOME = (SITE / "index.html").read_text()
 HEAD_TPL = HOME[:HOME.index("<main")]
 FOOTER = HOME[HOME.index("</main>"):]
-MARK = re.search(r'<span class="mark" aria-hidden="true">.*?</span>', HOME, re.S).group(0)
+# The small icon. The header and footer use the name as a logo instead (site/img/morningtelos.svg).
+MARK = '<span class="mark" aria-hidden="true"><svg viewBox="10 10 80 80"><path class="mk-sun" d="M10.81 42A40 40 0 0 1 89.19 42Z"/><path d="M10.01 51H45.5V89.75A40 40 0 0 1 10.01 51ZM89.99 51H54.5V89.75A40 40 0 0 0 89.99 51Z"/></svg></span>'
 
 
 def esc(s):

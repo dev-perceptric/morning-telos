@@ -310,7 +310,7 @@ def page(a):
     pills += f'<a class="all" href="/use-cases/">Browse all {len(U.PAGES)} jobs →</a>'
     q = U.BY_SLUG[a["slack"]]
     lines = "".join(f'<li><b>{esc(r["name"])}</b>: {esc(r["value"])}</li>' for r in q["rows"])
-    mk = re.search(r'<span class="mark".*?</span>', head, re.S)[0]
+    mk = '<span class="mark" aria-hidden="true"><svg viewBox="10 10 80 80"><path class="mk-sun" d="M10.81 42A40 40 0 0 1 89.19 42Z"/><path d="M10.01 51H45.5V89.75A40 40 0 0 1 10.01 51ZM89.99 51H54.5V89.75A40 40 0 0 0 89.99 51Z"/></svg></span>'
     PILL = {"ask": '<span class="ag-pill" data-ask="Asks you first" data-auto="Does it for you">Asks you first</span>', "read": '<span class="ag-pill read">Only reads</span>', "you": '<span class="ag-pill">Always goes to you</span>', "draft": '<span class="ag-pill read">Writes a draft</span>', "never": '<span class="ag-pill read">Never</span>', "always": '<span class="ag-pill">Always asks you first</span>'}
     rules = "".join(f"<li>{mark(i)}<span>{t}</span>{PILL[k]}</li>" for i, t, k in a["rules"])
     switch = '<div class="ag-sw"><button type="button" aria-pressed="true">Ask me first</button><button type="button" aria-pressed="false">Autopilot</button></div>' if any(k == "ask" for *_, k in a["rules"]) else ""

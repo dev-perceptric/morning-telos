@@ -41,10 +41,10 @@
 .morning li.ok .yes { opacity: 0; visibility: hidden; }
 .morning li.ok .did { opacity: 1; transform: none; }
 .m-f { display: flex; align-items: center; justify-content: space-between; min-height: 62px; padding: 0 24px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-3); }
-.cup { width: 34px; fill: var(--ink); opacity: 0; transform: translateY(8px); transition: opacity .4s, transform .6s var(--ease); }
-.cup .mk-hd { fill: none; stroke: var(--ink); stroke-width: 8; }
+.m-sun { width: 28px; fill: var(--ink); opacity: 0; transform: translateY(8px); transition: opacity .4s, transform .6s var(--ease); }
+.m-sun .mk-sun { fill: var(--clay); }
 .morning.all .m-f { color: var(--ink); font-weight: 500; }
-.morning.all .cup { opacity: 1; transform: none; }
+.morning.all .m-sun { opacity: 1; transform: none; }
 
 /* 2. three steps */
 .three { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 56px; }

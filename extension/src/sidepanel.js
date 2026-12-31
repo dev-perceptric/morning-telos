@@ -140,15 +140,14 @@ const ICONS = {
 
 function logo() {
   const s = document.createElementNS(SVG, "svg");
-  s.setAttribute("viewBox", "8 16 82.5 69");
+  s.setAttribute("viewBox", "10 10 80 80");
   const add = (d, look) => {
     const p = document.createElementNS(SVG, "path");
     for (const [k, v] of Object.entries({ d, ...look })) p.setAttribute(k, v);
     s.append(p);
   };
-  add("M19 38A22 22 0 0 1 63 38Z", { fill: "#d97757" });
-  add("M12 45H70A3 3 0 0 1 73 48V57A28 28 0 0 1 45 85H37A28 28 0 0 1 9 57V48A3 3 0 0 1 12 45Z", { fill: "#fcfbf9" });
-  add("M71 51H76A9.5 9.5 0 0 1 76 70H67", { fill: "none", stroke: "#fcfbf9", "stroke-width": "8" });
+  add("M10.81 42A40 40 0 0 1 89.19 42Z", { fill: "#d97757" });
+  add("M10.01 51H45.5V89.75A40 40 0 0 1 10.01 51ZM89.99 51H54.5V89.75A40 40 0 0 0 89.99 51Z", { fill: "#fcfbf9" });
   return h("span", { class: "logo", "aria-hidden": "true" }, s);
 }
 

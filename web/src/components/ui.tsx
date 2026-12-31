@@ -6,7 +6,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { FigureName } from "@/lib/figures/figures";
 import { Figure } from "./Figure";
-import { Icon, Mark, type IconName } from "./icons";
+import { Icon, Mark, Wordmark, type IconName } from "./icons";
 import { plainError } from "@/lib/plainError";
 
 export const input = "inp";
@@ -23,8 +23,7 @@ export const card = "card pad flex flex-col gap-4";
 export function Logo() {
   return (
     <span className="brand">
-      <Mark />
-      <b>Morning Telos</b>
+      <Wordmark />
     </span>
   );
 }

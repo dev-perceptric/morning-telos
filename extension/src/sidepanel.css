@@ -249,7 +249,7 @@ kbd{font:500 12px/1 var(--sans);height:24px;padding:0 8px;display:inline-grid;pl
 /* signed out */
 .welcome{flex:1;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:24px}
 .logo{width:44px;height:44px;border-radius:13px;background:var(--ink);display:grid;place-items:center;margin-bottom:8px}
-.logo svg{width:31px;height:26px}
+.logo svg{width:28px;height:28px}
 .welcome .btn{margin-top:8px}
 
 /* Less motion: nothing slides or grows. The spinners stay, slower, because they say it's working. */

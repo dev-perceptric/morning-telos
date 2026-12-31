@@ -6,7 +6,7 @@
 import { useEffect, useRef, useState } from "react";
 import { FRAGMENT, VERTEX } from "@/lib/sunriseShader";
 import { dotGap, points, riseAt } from "@/lib/sunrise";
-import { Mark } from "./icons";
+import { Wordmark } from "./icons";
 
 function start(canvas: HTMLCanvasElement, glow: HTMLElement | null, risen: boolean): (() => void) | null {
   const gl = canvas.getContext("webgl", { antialias: false, powerPreference: "low-power" });
@@ -129,8 +129,7 @@ export function SunriseLayout({ risen = false, foot, children }: { /** Start wit
     <div className="dawn">
       <section className="dawn-form">
         <div className="dawn-brand">
-          <Mark />
-          <span>Morning Telos</span>
+          <Wordmark />
         </div>
         <div className="auth-card dawn-card">{children}</div>
         <div className="dawn-foot">{foot}</div>
