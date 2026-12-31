@@ -1,171 +1,186 @@
 ---
-title: "Morning Telos vs Microsoft Copilot: Which Is Best? (2027)"
-description: "Morning Telos vs Microsoft Copilot in 2027: compare an AI assistant in Word, Excel, and Outlook with an AI team for sales, support, and marketing work."
+title: "Morning Telos vs Microsoft Copilot (2027)"
+description: "Morning Telos vs Microsoft Copilot for small companies in 2027: Office files, Outlook email, Teams meetings, automations, and flat pricing next to per-seat."
 category: comparisons
-date: 2027-01-13
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: "2027-01-13"
+cover: "Morning Telos vs Copilot"
 image: /img/blog/morning-telos-vs-microsoft-copilot.webp
-image_alt: "Statue of Alexander beside screenshots of Morning Telos and Microsoft Copilot"
-team: [alexander, cleo]
+image_alt: "Morning Telos vs Copilot, over a pixel sunrise"
+team: [alexander, archon]
 faqs:
   - q: "Is Morning Telos better than Microsoft Copilot?"
-    a: "Morning Telos and Microsoft Copilot do different kinds of work. Microsoft Copilot is better for documents, spreadsheets, slides, and meetings inside Microsoft 365. Morning Telos is better for owners who want 8 AI employees to answer leads, help customers, book meetings, send campaigns, post on social media, and connect apps."
+    a: "They're good at different parts of the day. Copilot is better inside Word, Excel, PowerPoint, and Teams, where it works on the file in front of you. Morning Telos is better for customer work that crosses several apps, such as lead follow-up, quotes, and replies. A company that writes long documents may enjoy having both."
   - q: "Which is cheaper, Morning Telos or Microsoft Copilot?"
-    a: "Copilot is cheaper for one person, while the price of Morning Telos doesn't rise with each user you add. Microsoft 365 Copilot Business costs $21/user/month paid yearly, and Business Standard with Copilot costs $23.50/user/month paid yearly. Morning Telos costs $59/month with 4,000 AI credits, billed monthly, for the whole workspace."
-  - q: "Does Morning Telos work with Outlook?"
-    a: "Yes, Morning Telos connects to Outlook in one click. Midas answers leads and follows up on quotes from your Outlook account. Irene replies to customers, Cyrus sends email campaigns a few at a time, and Cleo sends meeting invites and reminders. By default you approve each email before it's sent, and you can turn on Autopilot for any teammate."
-  - q: "Does Morning Telos or Microsoft Copilot have a free trial?"
-    a: "Both have a free trial. Microsoft offers a one-month free trial on its business plans, and it asks for a credit card. Morning Telos has a 14-day free trial with no card, then it's $59/month. Neither one has a free plan after the trial ends."
-  - q: "Which is best for small businesses that need more than an office assistant?"
-    a: "Morning Telos is the better choice for most small businesses that need more than an office assistant. Its AI employees cover leads, support, booking, campaigns, social posts, SEO, and app automations. If you mainly want help writing documents and analyzing spreadsheets, Microsoft Copilot is the better fit."
+    a: "For one or two people, Copilot is. The Copilot Business add-on is $21 per user a month paid yearly, or $25.20 paid monthly, on top of Microsoft 365. Morning Telos is $59 a month for the whole team. From three people up, the Morning Telos bill is lower, although Copilot brings the Office features that it doesn't have."
+  - q: "Does Morning Telos work with Outlook and Microsoft Teams?"
+    a: "Yes. Morning Telos connects to Outlook, where it sorts new mail and drafts replies for you to approve. It also connects to Microsoft Teams, Word, Excel, OneDrive, and SharePoint, among 650+ apps. Your files stay where they are, so a Microsoft 365 company can add it without moving anything."
+  - q: "Does Microsoft Copilot have a free version?"
+    a: "Copilot Chat is included with eligible Microsoft 365 plans at no extra cost, along with Copilot in Outlook. It answers from the web and from files you give it. Copilot in Word, Excel, PowerPoint, and Teams needs a paid plan, which has a one-month trial that requires a credit card."
+  - q: "Which is best for a small business that needs more than help with documents?"
+    a: "Morning Telos is a strong choice for that, because it handles the follow-up around the document: the customer's reply, the meeting, the reminder, and the next quote. Everyone shares it for one price. If your work is mostly reports, spreadsheets, and slide decks in Office, Microsoft Copilot is the better fit."
 offer:
   kicker: "Morning Telos"
-  title: "AI Employees for Sales, Support, and Marketing"
-  text: "Eight AI employees answer leads, help customers, book meetings, and run your marketing from your Outlook or Gmail."
+  title: "The follow-up after the document"
+  text: "Telos drafts the customer reply, books the meeting, and keeps track of open quotes. You approve what goes out."
   points:
-    - "Works from your Outlook or Gmail"
-    - "One price for the whole team"
-    - "Learns your tone from your edits"
+    - "Works with Outlook and Gmail"
+    - "One price for the team"
+    - "Automations built from a chat"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Pick Microsoft Copilot if you want AI help inside Word, Excel, PowerPoint, Outlook, and Teams for documents, spreadsheets, slides, and meetings. Pick Morning Telos if you want 8 AI employees who handle recurring work such as lead replies, customer email, bookings, campaigns, and social posts. For owners who need that work done for them, Morning Telos is the better match.
+> **Short answer:** Choose Microsoft Copilot if your team spends its day in Word, Excel, PowerPoint, and Teams, because it works right inside those files. Choose Morning Telos if you need help with leads, customer email, and follow-ups across many apps, for one price that covers everyone.
 
-Morning Telos and Microsoft Copilot both bring AI to small businesses, but they cover different work. Microsoft Copilot is the AI assistant built into the Office apps and Teams. Morning Telos is a team of 8 AI employees who work in your email, calendar, CRM, and social accounts.
+Morning Telos vs Microsoft Copilot is a choice between two places to put your help. Copilot sits inside the Office apps and improves what you make there. Morning Telos works across your business apps and looks after what happens with customers.
 
-Many small businesses already pay for Microsoft 365, so Copilot is an obvious option to consider. This guide helps owners decide whether it covers the work they need, or whether an AI team is a better use of the budget.
+If you pick the wrong one, you'll feel it by the second invoice. A sales team can end up with lovely slides and unanswered leads, or a report-writing team with a tidy inbox and no help on page 40.
 
-It compares documents, email, scheduling, marketing, security, and pricing, and explains when it makes sense to use both.
+This guide compares documents, email, meetings, automations, and cost, using one small architecture firm as the example.
 
-**Microsoft Copilot is an AI assistant that helps you write, analyze, and summarize inside the Microsoft 365 apps, while Morning Telos is an AI team that does a small business's sales, support, and marketing jobs.**
+**Microsoft Copilot is an AI assistant built into Microsoft 365 and priced per user, while Morning Telos is an AI assistant for daily customer and office work that a whole team shares for a flat price.**
 
-## Morning Telos vs Microsoft Copilot at a Glance
+## Morning Telos vs Microsoft Copilot Comparison
 
-| | Morning Telos | Microsoft 365 Copilot |
+| | Morning Telos | Microsoft Copilot |
 |---|---|---|
-| Best for | Small businesses that need help with sales, support, and marketing | People and teams who work in Word, Excel, PowerPoint, Outlook, and Teams |
-| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-microsoft-copilot) for the workspace | [$21/user/month paid yearly](https://www.microsoft.com/en-us/copilot/solutions/business) (Copilot Business) |
-| Free plan or trial | 14-day free trial, no card | One-month free trial on business plans, card required |
-| Documents and spreadsheets | No | Drafts documents, analyzes spreadsheets, and builds slides |
-| Meetings | Books meetings and sends invites | Summarizes meetings and works in Teams |
-| Marketing work | Social posts, email campaigns, and SEO | Drafts on request in the Office apps |
-| AI that completes tasks | Yes, with 8 AI employees | Yes, with Cowork for multi-step tasks |
+| Best for | Leads, customer email, and follow-up | Documents, spreadsheets, slides, and Teams |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-microsoft-copilot) for the whole team | [$21/user/month](https://www.microsoft.com/en-us/copilot/pricing/business) paid yearly, plus Microsoft 365 |
+| Free option | 14-day trial, no card | Copilot Chat with eligible plans, and a one-month trial of paid plans |
+| Works inside Office files | No | Yes |
+| Email | Outlook and Gmail | Outlook |
+| Follows up on quotes and leads | Yes | With agents you set up |
+| Extra usage charges | Only if you add credits | Cowork, Code, and Autopilot are billed by use |
+| Company size | Small and growing teams | Business plans go up to 300 users |
 
-![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
+## What Is Microsoft Copilot?
+
+Microsoft Copilot is an AI assistant built into Word, Excel, PowerPoint, Outlook, and Teams. It drafts documents, finds patterns in a spreadsheet, designs slides, and recaps meetings, using the emails and files your account can already open. It also includes ready-made agents for research and data analysis.
 
 ![Microsoft Copilot homepage](/img/blog/shots/copilot.webp)
 
-## AI Assistant vs AI Employees: How They Work
+**Pros**
 
-Copilot works inside Word, Excel, PowerPoint, Outlook, and Teams. It uses your work files and email to answer questions and draft content, and you can choose from several AI models in chat. You open an app, ask for help, and get a draft, a summary, or an answer. Microsoft's site now calls it Microsoft Copilot, while the business plans still use the Microsoft 365 Copilot name.
+- Works on the file you already have open
+- Follows your Microsoft 365 permissions and security settings
+- Meeting recaps with action items in Teams
+- Researcher and Analyst agents included
 
-Morning Telos divides the work among 8 AI employees, and each one has its own role, from sales rep to automation builder. You chat with the team and tag one with @ to assign a task. At sign-up, Morning Telos reads your website to learn your services, area, prices, and tone. Knowledge stores what it learns about the business, and Memory stores facts from your chats. You can see and edit both.
+**Cons**
 
-**Who it suits:** Copilot, if you want an assistant while you do the work yourself. Morning Telos, if you want to delegate the work.
+- Priced per person, and the add-on doesn't include the Office apps
+- Longer tasks in Cowork cost extra, so budgets need a limit
+- Less useful if your customer work lives outside Microsoft
 
-## Documents, Spreadsheets, and Meetings
+**Pricing**
 
-Copilot is the clear choice for office documents and meetings. Morning Telos doesn't cover this work.
+- Copilot Business add-on: $21/user/month billed annually or $25.20 billed monthly
+- Business Standard with Copilot: $23.50/user/month billed annually or $28.20 billed monthly
+- Business Premium with Copilot: $32/user/month billed annually or $38.40 billed monthly
 
-Copilot drafts documents in Word, analyzes spreadsheets in Excel, and builds presentations in PowerPoint. In Teams, you can chat with Copilot, call it, and catch up on what you missed, and it summarizes meetings. Pre-built agents help with research and data analysis. This can save real time for people who work in Office files all day.
+## What Is Morning Telos?
 
-Morning Telos doesn't write Word documents, build slide decks, or summarize Teams meetings. It can report on your business instead. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions with real numbers from every connected service, plans the week with you, and assigns each task to the right teammate. He has read-only access, so he doesn't change anything himself.
+Morning Telos is an AI assistant for companies that want customer work done across every app they use. It sorts email, drafts answers, chases open quotes, books meetings, and builds automations. It learns your services from your website, and people approve messages before they're sent.
 
-**Who it suits:** Copilot, for office work and meetings. Morning Telos, for owners who want business numbers and a weekly plan.
+![A plan for the day in the Morning Telos app (example data)](/img/blog/shots/app-morning-brief.webp)
 
-## Email in Outlook
+**Pros**
 
-Both tools help with email, in different ways.
+- One flat price, so adding a coworker costs nothing extra
+- [Answers customer email](/ai-employees/ai-customer-support/) in Outlook or Gmail
+- Follows up on quotes nobody has replied to
+- Connects to 650+ apps, Microsoft's included
 
-Copilot works inside Outlook. It drafts emails and answers questions from your mail and files, which helps you get through a busy inbox faster. You still decide what to write, open each thread, and press send.
+**Cons**
 
-Morning Telos connects to your Outlook or Gmail and assigns each kind of email to a teammate. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call, and follows up on every quote. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge, and she passes refunds, legal questions, and upset customers to you. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails, and win-back emails, then sends them from your inbox a few at a time. For more options, see the guide to the [best AI tools for Outlook](/blog/best-ai-tools-for-outlook/).
+- Doesn't work inside a Word or PowerPoint file as you type
+- No phone answering or texting
 
-**Who it suits:** Copilot, if you want to write your own emails faster. Morning Telos, if you want lead replies, support answers, and campaigns written for you.
+**Pricing**
 
-## Booking Meetings
+- Free trial: 14 days, no card
+- The plan: $59/month with 4,000 credits
+- More credits: $149/month for 10,000, or $295/month for 20,000
 
-Morning Telos has an AI employee for scheduling. [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in Google Calendar or Calendly and books meetings. She sends invites and reminders from Gmail or Outlook, and she follows up on form replies that arrive in your inbox. She never double-books a meeting.
+## Morning Telos vs Copilot for Documents
 
-Copilot helps with the meetings themselves. In Teams, it supports chats, calls, and catch-ups, and it can summarize what was said. Its Cowork feature takes on multi-step work across your apps when you ask it to.
+Copilot wins this part comfortably. Let's use a made-up firm, Alder Architects, with six people. Nina has a 30-page feasibility report due and a spreadsheet of costs. She can ask Copilot in Word to turn her notes into a first draft, ask Copilot in Excel why the total went up, then have PowerPoint build the client slides.
 
-**Who it suits:** Morning Telos, if booking calls with leads and customers takes too much time. Copilot, if you need summaries and notes from meetings.
+Morning Telos can read connected files and write a short summary or update. It won't sit beside Nina in the document, and we wouldn't suggest it for that job.
 
-## Sales, Support, and Marketing Tasks
+**Better fit:** Microsoft Copilot.
 
-Copilot can draft almost anything you ask for, and Agent Builder creates basic agents from plain-language instructions. Cowork can run multi-step tasks across your Microsoft apps. You start each job and set up each agent yourself.
+## Morning Telos vs Copilot for Customer Email
 
-Morning Telos comes with roles for recurring small business work. [Leo](/ai-employees/ai-social-media-manager/) plans and writes social posts, schedules them on Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X, and YouTube, and reports which ones perform well. [Theseus](/ai-employees/ai-seo-specialist/) covers SEO. He researches keywords, builds a content plan, and tracks rankings. He also runs a daily check on what AI tools like ChatGPT and Google AI Overviews say when people ask about your trade. [Archon](/ai-employees/ai-automation-builder/) connects the apps you already use into automations and turns each one on. Routines let any teammate repeat a job on a schedule, like a weekly post plan or a Monday report.
+Now the report is finished and sent. Three days pass. The client is thinking, "It looks good, but can we do the extension first? And who do I ask?" Often nobody writes that down. The project goes silent.
 
-**Who it suits:** Morning Telos, for owners who want social posts, SEO work, and app automations to run without a new prompt each week. Copilot, for people who want to build small agents of their own.
+Copilot in Outlook is helpful once Nina opens the thread. It can summarize 20 messages and draft a reply in seconds. She does need to notice that the thread went cold.
 
-## Security, Approvals, and Control
+Morning Telos works from the other end. It looks for people waiting on you and [quotes with no answer](/ai-employees/ai-sales-rep/), then writes the follow-up:
 
-Copilot runs inside Microsoft 365 with Microsoft's security controls, and it works with the company data you already keep there, including SharePoint. Business Premium with Copilot adds advanced device management and threat protection. This is a strong advantage for a business that already stores its files with Microsoft.
+> Hi Tom, I wanted to check whether the report raised any questions. If you'd like to start with the extension, I can send a revised schedule this week. Would Thursday at 10 suit you?
 
-Morning Telos lets the owner approve anything that leaves the business. You can turn on Autopilot for one teammate and keep approvals on for the rest.
+Nina reads it, changes a word, and approves it.
 
-**Who it suits:** Copilot, for teams that need device management and Microsoft's security tools. Morning Telos, for owners who want to choose which AI employees need approval.
+**Better fit:** Copilot for long threads you're already reading. Morning Telos for the ones you'd forget.
 
-## Morning Telos vs Microsoft Copilot Pricing
+## Morning Telos vs Copilot for Meetings
 
-Copilot is priced per user and paid yearly. Morning Telos has one price for the workspace, paid monthly.
+If your calls happen in Teams, Copilot is the natural choice. It recaps the discussion and lists action items in the app you're already in.
 
-![Microsoft Copilot business plans page](/img/blog/shots/copilot-pricing.webp)
+Morning Telos writes up meeting notes too, with 50 meetings a month on the $59 plan. Then it carries the actions into other apps, such as your CRM or project tool. At Alder, half the calls happen on a client's Zoom link, so notes that aren't tied to Teams would be handy.
 
-Current [Microsoft Copilot business prices](https://www.microsoft.com/en-us/copilot/solutions/business):
+**Better fit:** Copilot for a Teams company. Morning Telos for mixed calls that lead to customer follow-up.
 
-- **Microsoft 365 Copilot Business:** $21/user/month paid yearly
-- **Microsoft 365 Business Standard with Copilot:** $23.50/user/month paid yearly, with Office apps, business email, and Teams
-- **Microsoft 365 Business Premium with Copilot:** $32/user/month paid yearly, adding advanced device management and threat protection
-- **For enterprise:** From $30/user/month paid yearly, with Copilot, the productivity apps, and Copilot Studio
+## Morning Telos vs Copilot for Automations
 
-Business plans cover up to 300 users. They're annual and renew automatically, with a 7-day window to cancel for a prorated refund. Some advanced AI features have usage-based billing on top of the license. Microsoft also sells plans for individuals; [see pricing](https://www.microsoft.com/en-us/copilot/solutions/business) for those.
+Copilot includes Agent Builder and Copilot Studio, so you can make agents that answer questions from company files or carry out set steps. They can go a long way, especially when someone in IT enjoys building. Cowork can take on longer tasks, and it's billed in Copilot Credits as you use it.
 
-Morning Telos has one plan and a free trial:
+With Morning Telos, you describe the job in a chat: "When someone fills in the enquiry form, add them to our CRM and draft a reply." [It builds the automation](/ai-employees/ai-automation-builder/), and it stays off until you turn it on. An office manager can do this between other jobs.
 
-- **Free trial:** 14 days, no card
-- **The plan:** $59/month with 4,000 AI credits a month
-- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
+**Better fit:** Copilot for larger companies with IT help. Morning Telos for a small office that wants to describe it and move on.
 
-Every size includes all 8 AI employees and bills monthly.
+## Morning Telos vs Copilot Pricing
 
-**Who it suits:** Copilot costs less for one or two people. Morning Telos stays the same price as you add people, and it bills month to month.
+The monthly prices look alike until you multiply. Here's the Copilot Business add-on, paid monthly, beside Morning Telos.
 
-## Limits of Each Tool
+| Team size | Copilot Business add-on | Morning Telos |
+|---|---|---|
+| 1 person | $25.20/month | $59/month |
+| 2 people | $50.40/month | $59/month |
+| 6 people | $151.20/month | $59/month |
+| 12 people | $302.40/month | $59/month |
 
-Copilot is an assistant, so a person still has to manage each job from start to finish. Business plans are paid yearly, and the trial asks for a card.
+![Microsoft Copilot for business page](/img/blog/shots/copilot-pricing.webp)
 
-Morning Telos has these limits:
+Paying yearly brings Alder's six seats down to $126 a month. If the firm still needed Office, Business Standard with Copilot would be $141 a month on yearly billing, with Word, Excel, and Outlook included. That's good value, and Morning Telos doesn't replace any of those apps.
 
-- No Word documents, spreadsheets, slides, or meeting notes
-- No Microsoft Teams connection; it works with Slack instead
-- No phone answering, texting, or website live chat
-- Bulk email goes out from your own inbox a few at a time, which suits small lists better than very large ones
-- No free plan after the 14-day trial
+Two details can change the sum. Copilot's advanced features have usage charges, though an admin can cap them. Morning Telos has a monthly credit allowance, and a busy 12-person team may want the 10,000-credit size at $149.
 
-Neither tool answers your phone line. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-microsoft-copilot), from the team behind Morning Telos, covers that for local businesses. Its AI phone agent answers calls around the clock, books the customer, and texts a confirmation.
-
-## Can You Use Morning Telos and Copilot Together?
-
-Yes, you can use both. Copilot helps with documents, spreadsheets, and Teams meetings. Morning Telos connects to the same Outlook and handles leads, customers, bookings, and marketing. The guide to the [best AI tools for Microsoft 365](/blog/best-ai-tools-for-microsoft-365/) covers more tools that work alongside Copilot. If your customer records are in Salesforce, read the [Morning Telos vs Agentforce comparison](/blog/morning-telos-vs-agentforce/).
+**Tip:** You don't have to buy Copilot for everyone. Try it with the two people who write the most, since they'll save the most.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-microsoft-copilot)**
 
-## Which Should You Pick?
+## Can You Use Morning Telos and Copilot Together?
 
-- **Pick Microsoft Copilot if:** your team spends the day in Word, Excel, PowerPoint, and Teams and wants help with writing, analysis, and meeting summaries.
-- **Pick Microsoft Copilot if:** you need Microsoft's security tools and device management for a growing team.
-- **Pick Morning Telos if:** you want leads answered, quotes followed up, customers helped, and meetings booked from your Outlook or Gmail.
-- **Pick Morning Telos if:** you want a whole AI team for one flat monthly price that doesn't grow with each user.
-- **Pick both if:** you want Copilot for office work and AI employees for sales, support, and marketing.
+You can, and it's often the sensible answer for a Microsoft company. Buy Copilot for the few people who live in documents, then share Morning Telos across the whole office for email, leads, and reminders. Alder could give Copilot to two report writers for $42 a month on yearly billing and add Morning Telos for $59. That's $101 for both, less than six Copilot seats.
+
+Morning Telos connects to [Outlook](/integrations/outlook/), [Microsoft Teams](/integrations/microsoft-teams/), and [SharePoint](/integrations/sharepoint/), so nothing has to move. If a client newsletter is also on your list, [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-microsoft-copilot) is a marketing platform that plans a campaign and drafts the emails for review. It's more than you'd need for one email a quarter.
+
+## Which Should You Choose: Morning Telos or Microsoft Copilot?
+
+- **Pick Copilot if** your work ends in a document, a spreadsheet, or a deck.
+- **Pick Copilot if** you need AI that follows Microsoft 365 permissions and compliance settings.
+- **Pick Morning Telos if** leads and customer questions get stuck between apps.
+- **Pick Morning Telos if** you want everyone to have access without paying per seat.
+
+Still comparing assistants? Our guides to [ChatGPT vs Microsoft Copilot](/blog/chatgpt-vs-microsoft-copilot/) and [Microsoft Copilot alternatives](/blog/microsoft-copilot-alternatives/) cover more options.
 
 [[OFFER]]
 
 ## Conclusion
 
-Microsoft Copilot is the better choice for teams that work in Microsoft 365 and want help with documents, spreadsheets, and meetings. Morning Telos is the better choice for small businesses that need sales, support, and marketing work done.
+Microsoft Copilot helps people make better documents in the apps they already know. [Morning Telos](/) helps a team keep its promises to customers, from the first reply to the third follow-up.
 
-[Morning Telos](/) learns your business from your website, and its eight AI employees reply to leads, answer customers, book meetings, and run campaigns from the inbox you already use.
+To decide, look at last Friday. If the unfinished work was a report, start with Copilot's one-month trial. If it was a list of people waiting to hear from you, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-microsoft-copilot) and ask it who's still waiting.
 
-The price is flat for the whole workspace, and the 14-day free trial doesn't need a card.
+Either way, you'll have one fewer thing to remember by next Friday, and we hope it's the one that's been bothering you.

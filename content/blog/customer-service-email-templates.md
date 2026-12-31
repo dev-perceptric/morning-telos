@@ -1,762 +1,476 @@
 ---
-title: "50+ Customer Service Email Templates (Copy & Paste)"
-description: "Copy-and-paste customer service email templates for small businesses: first replies, delays, apologies, refunds, upset customers, follow-ups, and feedback."
+title: "21+ Customer Service Email Templates (Copy & Paste)"
+description: "Customer service emails for late orders, refunds, complaints, billing questions and saying no kindly, plus how to turn them into saved replies."
 category: templates
-date: 2027-03-03
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-03-03'
+cover: Customer service emails
 image: /img/blog/customer-service-email-templates.webp
-image_alt: "Statue of Irene beside sample templates from this post"
-team: [irene, midas]
+image_alt: "Customer service emails, over a pixel sunrise"
+team:
+- irene
+- cleo
 manual:
-  title: "Draft Customer Replies With AI"
-  text: "Typing the same answers to the same questions can take an hour or more a day, and replies are delayed when you're on a job. Your AI team can draft each reply from your own policies."
-  link_text: "See how Irene works"
-  link: "/ai-employees/ai-customer-support/"
+  title: Answering the same question all week?
+  text: Telos can learn your policies and past answers, then draft a reply for each customer email. You read it, change what you like and send.
+  link_text: See Telos for customer support
+  link: /ai-employees/ai-customer-support/
 offer:
-  kicker: "Morning Telos"
-  title: "Get Customer Emails Answered"
-  text: "Irene drafts replies to customer emails from your own policies and prices, and passes refunds and upset customers to you."
+  kicker: Morning Telos
+  title: Replies drafted from your own answers
+  text: Share your prices and policies once. Telos uses them to draft each customer reply, and you approve it before it's sent.
   points:
-    - "Replies drafted in your voice"
-    - "Answers from your own policies"
-    - "Complex cases passed to you"
-    - "Works in Gmail, Outlook, and help desks"
-  cta: "Start your free trial"
-promo: "Do you answer the same questions every week? At Morning Telos, [Irene](/ai-employees/ai-customer-support/) drafts replies like these from your own policies."
+  - Drafts based on your own policies
+  - Gmail and Outlook sorted for you
+  - Works with help desks such as Zendesk
+  - A person approves every reply
+  cta: Start your free trial
+  side_title: Answer customers sooner
+  side_text: Telos drafts the reply. You add the final touch.
+promo: Teach [Telos](/ai-employees/ai-customer-support/) your policies once, and it can draft answers like these for the emails already sitting in your inbox.
 templates:
-  first_reply:
-    - title: "We got your message"
-      text: |
-        Subject: We got your message, [Name]
+  first:
+  - title: We've got your message
+    text: |
+      Subject: We've got your message
 
-        Hi [Name],
+      Hi [Name],
 
-        Thanks for reaching out to [Business]. We got your message and a real person will reply by [Day or Time].
+      Thanks for writing to [Business]. Your question about [topic] is with [Staff name], who'll reply by [Day] at [Time].
 
-        If it's urgent, call us at [Phone].
+      If anything changes before then, reply to this email so it all stays together.
 
-        Thanks,
-        [Your name]
-        [Business]
-    - title: "Need more details"
-      text: |
-        Subject: A few quick questions so we can help
+      Kind regards,
+      [Business]
+  - title: A straight answer to a common question
+    text: |
+      Subject: Re: [Their question]
 
-        Hi [Name],
+      Hi [Name],
 
-        Thanks for writing in. So we can sort this out fast, could you send:
+      Yes, we do. [One sentence with the detail they need.]
 
-        - Your order or account number
-        - A photo of the issue, if you have one
-        - The best time to reach you
+      Here's how to go ahead: [Link or next step]
 
-        Once we have those, we'll get right on it.
+      If your situation is a little different, tell me about it and I'll check for you.
 
-        [Your name]
-        [Business]
-    - title: "Passing you to the right person"
-      text: |
-        Subject: [Staff name] will take it from here
+      [Staff name]
+      [Business]
+  - title: Asking for more detail
+    text: |
+      Subject: Two quick questions so I can help
 
-        Hi [Name],
+      Hi [Name],
 
-        Thanks for your note. [Staff name] handles [topic] at [Business], so I've passed your message along. [He/She/They] will reach out by [Day].
+      Thank you for telling us about this. To find the cause, could you send me:
 
-        I've copied [him/her/them] here so you have their email too.
+      1. [Order number or account email]
+      2. [A photo, or the words you see on the screen]
 
-        [Your name]
-    - title: "After hours"
-      text: |
-        Subject: Thanks for your email
+      While I wait, I'm checking [what you can already look into], so we don't lose time.
 
-        Hi [Name],
+      [Staff name]
+  - title: Passing them to the right person
+    text: |
+      Subject: I've asked [Colleague] to help you
 
-        Thanks for contacting [Business]. Our team is offline right now. We'll reply when we open at [Time] on [Day].
+      Hi [Name],
 
-        In the meantime, our FAQ may have your answer: [Link]
+      [Colleague] looks after [area] here and will give you a better answer than I could. They're copied on this email and have read your message, so you won't need to explain it again.
 
-        [Business]
-    - title: "Busy season delay"
-      text: |
-        Subject: We're a little slower than usual
+      You'll hear from them by [Day].
 
-        Hi [Name],
+      [Staff name]
+  orders:
+  - title: An order is running late
+    text: |
+      Subject: Your order [Number] is going to be late
 
-        Thanks for your patience. It's our busy season, so replies are taking about [time frame] right now. Your message is in line and we haven't forgotten you.
+      Hi [Name],
 
-        [Your name]
-        [Business]
-    - title: "First message from a new customer"
-      text: |
-        Subject: Welcome to [Business]
+      Your order won't arrive on [Original date] as we promised. [Short reason.] I'm sorry, especially if you had plans for it.
 
-        Hi [Name],
+      The new date is [Date]. You can:
+      - Keep the order, and I'll email you when it leaves
+      - Swap [Item] for something in stock
+      - Cancel for a full refund
 
-        Welcome, and thanks for choosing us. I'm [Your name], and I'll be your contact here.
+      Tell me which you'd prefer. If I don't hear from you, I'll send it on [Date].
 
-        If you ever have a question about [Service or Product], just reply to this email. It comes straight to me.
+      [Staff name]
+  - title: Tracking says delivered, but it isn't there
+    text: |
+      Subject: Let's find order [Number]
 
-        [Your name]
-        [Business]
-  questions:
-    - title: "Hours and location"
-      text: |
-        Subject: Our hours and address
+      Hi [Name],
 
-        Hi [Name],
+      How frustrating. The courier marked it delivered on [Date] at [Time], [location noted by the courier].
 
-        Great question. We're open [Days] from [Hours], and you'll find us at [Address]. Parking is [parking details].
+      Could you check with a neighbor and any safe spot near the door? I've opened a search with the courier as well.
 
-        See you soon,
-        [Business]
-    - title: "Price question"
-      text: |
-        Subject: Pricing for [Service]
+      If it hasn't turned up by [Date], I'll send a new one or refund you, whichever you like.
 
-        Hi [Name],
+      [Staff name]
+  - title: The wrong item arrived
+    text: |
+      Subject: We sent you the wrong [Item]
 
-        Thanks for asking. [Service] starts at [Price]. The final cost depends on [factor], and we'll always confirm it with you before we start.
+      Hi [Name],
 
-        Want to book or get a quote? Reply here or use this link: [Link]
+      You ordered [Item] and we sent [Other item]. That's our mistake, and I'm sorry.
 
-        [Your name]
-    - title: "How do I"
-      text: |
-        Subject: How to [task]
+      The right one leaves today and should reach you by [Date]. [Keep the other one with our thanks. / A prepaid label is attached for the other one.]
 
-        Hi [Name],
+      [Staff name]
+  - title: It arrived damaged
+    text: |
+      Subject: Sorry about your [Item]
 
-        Here's how to [task]:
+      Hi [Name],
 
-        1. [Step]
-        2. [Step]
-        3. [Step]
+      Thank you for the photo. It shouldn't have reached you like that.
 
-        If you get stuck, reply with a screenshot and we'll walk you through it.
+      I can send a replacement today or refund [Amount] to your card. Which would you like?
 
-        [Your name]
-        [Business]
-    - title: "Do you offer this"
-      text: |
-        Subject: About [service they asked for]
+      You don't need to return the damaged one. I've passed your photo to our packing team so we can protect the next one better.
 
-        Hi [Name],
-
-        Thanks for asking. We don't offer [service] right now. For that, [suggestion, like a type of business or a partner] may be a better fit.
-
-        We do offer [related service], if that helps. Happy to tell you more.
-
-        [Your name]
-    - title: "Point to the FAQ"
-      text: |
-        Subject: Re: [their subject]
-
-        Hi [Name],
-
-        Good news, this one has a quick answer: [answer in one or two sentences].
-
-        We keep more answers like this on our FAQ page: [Link]
-
-        [Business]
-    - title: "Policy question"
-      text: |
-        Subject: Our [cancellation, return or warranty] policy
-
-        Hi [Name],
-
-        Here's how our [policy] works: [short summary]. You can read the full policy here: [Link]
-
-        If your situation is different, reply and tell us more. We'll do our best to help.
-
-        [Your name]
-  updates:
-    - title: "Order or booking confirmed"
-      text: |
-        Subject: You're booked for [Date]
-
-        Hi [Name],
-
-        You're all set. Here are the details:
-
-        What: [Service or Order]
-        When: [Date] at [Time]
-        Where: [Address]
-
-        Need to change it? Reply to this email or use [Link].
-
-        [Business]
-    - title: "Order shipped"
-      text: |
-        Subject: Your order is on the way
-
-        Hi [Name],
-
-        Your order has shipped. You can track it here: [Link]
-
-        It should arrive by [Date]. If anything looks off when it arrives, just reply and let us know.
-
-        [Business]
-    - title: "Running behind"
-      text: |
-        Subject: Update on your [order or appointment]
-
-        Hi [Name],
-
-        I wanted to let you know we're running behind on your [order or job]. The new date is [Date].
-
-        I'm sorry for the wait. If the new date doesn't work, reply and we'll find another option.
-
-        [Your name]
-    - title: "Item out of stock"
-      text: |
-        Subject: About [Product] in your order
-
-        Hi [Name],
-
-        [Product] is out of stock right now. We expect more by [Date].
-
-        You can wait for it, switch to [similar product], or get a full refund for that item. Just reply with what you'd like.
-
-        [Your name]
-        [Business]
-    - title: "Appointment moved"
-      text: |
-        Subject: Your appointment has a new time
-
-        Hi [Name],
-
-        We had to move your appointment to [Date] at [Time]. I'm sorry for the change.
-
-        If that time doesn't work, pick another one here: [Link]
-
-        [Business]
-    - title: "Job finished"
-      text: |
-        Subject: Your [Service] is done
-
-        Hi [Name],
-
-        Your [Service] is finished. Here's a quick summary of what we did: [summary].
-
-        Your invoice is attached. If you have any questions about the work, reply here.
-
-        Thank you,
-        [Your name]
-  apologies:
-    - title: "We made a mistake"
-      text: |
-        Subject: We got this wrong, and we're fixing it
-
-        Hi [Name],
-
-        You're right, and I'm sorry. We [what went wrong]. That's on us.
-
-        Here's what we're doing to fix it: [fix]. You'll have it by [Date].
-
-        Thank you for telling us.
-        [Your name]
-        [Business]
-    - title: "Wrong item sent"
-      text: |
-        Subject: Your replacement is on the way
-
-        Hi [Name],
-
-        I'm sorry we sent the wrong item. The right one ships today, and here's the tracking link: [Link]
-
-        You can keep the wrong one or send it back with this free label: [Link]
-
-        [Your name]
-    - title: "Missed appointment on our side"
-      text: |
-        Subject: I'm sorry we missed you
-
-        Hi [Name],
-
-        We didn't make it to your appointment on [Date], and I'm truly sorry. You took time out of your day and we let you down.
-
-        I'd like to put you first on the schedule. Do any of these times work? [Time options]
-
-        [Your name]
-        [Business]
-    - title: "Billing error"
-      text: |
-        Subject: Fixing the charge on your account
-
-        Hi [Name],
-
-        Thanks for catching this. We charged you [Amount] by mistake. I've sent the refund, and it should show up in [time frame].
-
-        I'm sorry for the trouble.
-
-        [Your name]
-    - title: "Service outage or closure"
-      text: |
-        Subject: We're [closed or down] today
-
-        Hi [Name],
-
-        [Business] is [closed or offline] today because of [reason]. We expect to be back by [Time or Date].
-
-        If you had a booking today, we'll reach out to reschedule. Thank you for your patience.
-
-        [Business]
-    - title: "Slow reply"
-      text: |
-        Subject: Sorry for the slow reply
-
-        Hi [Name],
-
-        I'm sorry it took us so long to get back to you. Your message deserved a faster answer.
-
-        To your question: [answer].
-
-        [Your name]
+      [Staff name]
   refunds:
-    - title: "Refund approved"
-      text: |
-        Subject: Your refund is on the way
+  - title: Your refund is on its way
+    text: |
+      Subject: Refund of [Amount] for order [Number]
 
-        Hi [Name],
+      Hi [Name],
 
-        Your refund of [Amount] has been sent to your [card or account]. It usually shows up in [time frame].
+      I've refunded [Amount] to the card you paid with. Banks usually take [Number] working days to show it.
 
-        Thanks for giving us a try. If you ever want to come back, we'll be here.
+      If you don't see it by [Date], send me a quick reply and I'll follow it up.
 
-        [Business]
-    - title: "Return instructions"
-      text: |
-        Subject: How to return your order
+      Thank you for giving us a try,
+      [Staff name]
+  - title: How to return something
+    text: |
+      Subject: Returning your [Item]
 
-        Hi [Name],
+      Hi [Name],
 
-        No problem. Here's how to send it back:
+      Of course, you can send it back. Here's how:
 
-        1. Pack the item in its box.
-        2. Print this label: [Link]
-        3. Drop it off at [carrier or location] by [Date].
+      1. Pack [Item] with [what to include]
+      2. Print this label: [Link]
+      3. Drop it at [Location] by [Date]
 
-        We'll send your refund once it arrives.
+      Your refund goes out within [Number] days of it arriving here. If printing is a problem, reply and I'll send a code you can show on your phone.
 
-        [Business]
-    - title: "Refund outside the policy"
-      text: |
-        Subject: About your refund request
+      [Staff name]
+  - title: Outside the refund period
+    text: |
+      Subject: Your return request for [Item]
 
-        Hi [Name],
+      Hi [Name],
 
-        Thanks for asking. Our policy covers refunds within [time frame], and your [order or visit] was on [Date].
+      Thank you for asking. Our return period is [Number] days, and your order is from [Date], so I'm not able to refund it.
 
-        I can't offer a refund this time, but I can offer [store credit, a redo or another option]. Would that help?
+      I'd still like to help. I can offer [store credit, repair or exchange]. If the item was faulty from the start, tell me what happened, because that's a different matter and I'll look into it.
 
-        [Your name]
-    - title: "Explaining a charge"
-      text: |
-        Subject: About the charge from [Business]
+      [Staff name]
+  complaints:
+  - title: Reply to an angry email
+    text: |
+      Subject: You're right to be upset
 
-        Hi [Name],
+      Hi [Name],
 
-        Happy to explain. The charge of [Amount] on [Date] is for [what it covers]. Your receipt is attached.
+      I've read your message carefully. You [what happened to them], and after that [what made it worse]. I'd be upset too.
 
-        If it still doesn't look right, reply and I'll look into it.
+      Here's what I'm doing now: [Action], finished by [Time].
 
-        [Your name]
-    - title: "Cancel a subscription or plan"
-      text: |
-        Subject: Your plan is cancelled
+      I'll write to you at [Time] to tell you how it went. My direct line is [Phone], if you'd rather talk.
 
-        Hi [Name],
+      [Staff name], [Role]
+  - title: An apology when it was your fault
+    text: |
+      Subject: I'm sorry, [Name]
 
-        Your [plan] is cancelled. You won't be charged again, and you'll have access until [Date].
+      Hi [Name],
 
-        If you have a minute, I'd love to know why you're leaving. Just reply with a sentence or two.
+      We got this wrong. [One plain sentence saying what you did.]
 
-        [Your name]
-    - title: "Payment failed"
-      text: |
-        Subject: Your payment didn't go through
+      It cost you [time, money or trouble], and I'm sorry for that.
 
-        Hi [Name],
+      I've put it right by [fix]. To stop it happening again, we've [change]. I've also [refund or credit], which you'll see by [Date].
 
-        We tried to charge your card for [Service or Plan], but the payment didn't go through. You can update your card here: [Link]
+      Thank you for telling us.
 
-        If you think this is a mistake, reply and we'll help.
+      [Staff name], [Role]
+  - title: A complaint you need to look into
+    text: |
+      Subject: What happened on [Date]
 
-        [Business]
-  upset:
-    - title: "Calm first reply"
-      text: |
-        Subject: Re: [their subject]
+      Hi [Name],
 
-        Hi [Name],
+      Thank you for taking the time to write this down. I wasn't there on [Date], so I want to speak with [person or team] before I answer.
 
-        Thank you for writing, and I'm sorry this happened. I can tell it's been frustrating.
+      I'll reply with what I found by [Date], even if I need more time to finish.
 
-        I want to fix it. Could you tell me [one detail you need]? I'll get back to you by [Time].
+      If you remember anything else, such as a name or a time, it would help.
 
-        [Your name]
-        [Business]
-    - title: "Offer a call"
-      text: |
-        Subject: Can we talk?
+      [Staff name]
+  - title: Service outage or closure
+    text: |
+      Subject: [Service] is down, and we're on it
 
-        Hi [Name],
+      Hi [Name],
 
-        I read your email, and I'd like to make this right. It might be faster to talk it through.
+      [Service] stopped working at [Time]. You may notice [what they'll see]. Your [data, booking or order] is safe.
 
-        Could I call you at [Time] on [Day]? Or pick a time that works for you here: [Link]
+      We expect to have it back by [Time]. Until then, you can [workaround].
 
-        [Your name], [role]
-    - title: "Owner steps in"
-      text: |
-        Subject: A note from the owner of [Business]
+      I'll send another update at [Time], whether it's fixed or still in progress.
 
-        Hi [Name],
+      [Business]
+  billing:
+  - title: Why is my bill different?
+    text: |
+      Subject: Your [Month] bill, explained
 
-        I'm [Owner name], the owner of [Business]. My team shared your message with me.
+      Hi [Name],
 
-        I'm sorry. This isn't how we want anyone to feel. I'm looking into it myself and will reach out by [Day].
+      Your bill went from [Amount] to [Amount], a difference of [Amount]. Here's where it comes from:
 
-        [Owner name]
-    - title: "Saying no kindly"
-      text: |
-        Subject: Re: your request
+      - [Change 1]: [Amount]
+      - [Change 2]: [Amount]
 
-        Hi [Name],
+      If you didn't expect one of these, tell me and I'll review it with you.
 
-        I understand why you're asking, and I wish I had a better answer. We can't [request] because [short reason].
+      [Staff name]
+  - title: They were charged twice
+    text: |
+      Subject: The double charge on [Date]
 
-        What I can do is [alternative]. Would that work for you?
+      Hi [Name],
 
-        [Your name]
-    - title: "Rude or abusive message"
-      text: |
-        Subject: Re: [their subject]
+      You're right, we charged you twice. I've refunded the second payment of [Amount] today, and your bank should show it within [Number] working days.
 
-        Hi [Name],
+      If the extra charge caused a bank fee, send me a copy and we'll cover it.
 
-        I want to help you sort this out. To do that, I need us to keep the conversation respectful.
+      I'm sorry for the worry,
+      [Staff name]
+  - title: They want to cancel
+    text: |
+      Subject: Your cancellation is done
 
-        When you're ready, reply with [detail you need] and I'll take it from there.
+      Hi [Name],
 
-        [Your name]
-    - title: "Issue resolved after a complaint"
-      text: |
-        Subject: All fixed, [Name]
+      I've canceled your [Plan]. You won't be charged again, and you can use it until [Date].
 
-        Hi [Name],
+      Before then, you may want to download [data or files] here: [Link]
 
-        Good news: [problem] is fixed. Thank you for sticking with us while we sorted it out.
+      If there's something we could have done better, I'd be glad to hear it. And if you come back one day, your account will be easy to restart.
 
-        We've also [change you made so it won't happen again]. Your feedback helped.
+      [Staff name]
+  decline:
+  - title: No to a discount
+    text: |
+      Subject: Re: Your discount request
 
-        [Your name]
-  follow_up:
-    - title: "Checking it worked"
-      text: |
-        Subject: Did that fix it?
+      Hi [Name],
 
-        Hi [Name],
+      Thanks for asking. We keep the same price for everyone, so I can't take anything off this one.
 
-        I wanted to check in. Is [issue] working now?
+      Two things that may help: [smaller size or option] costs [Amount], and we have a sale planned in [Month]. Want me to let you know when it starts?
 
-        If not, reply here and I'll pick it right back up.
+      [Staff name]
+  - title: No to something you don't offer
+    text: |
+      Subject: Re: Do you do [Request]?
 
-        [Your name]
-    - title: "No reply from the customer"
-      text: |
-        Subject: Still need help?
+      Hi [Name],
 
-        Hi [Name],
+      We don't offer [Request], and I'd rather tell you now than have you wait.
 
-        I haven't heard back, so I'm guessing things are sorted. If you still need help with [issue], just reply and we'll keep going.
+      [Other business] does it well, and people have been happy with them: [Link]
 
-        [Your name]
-        [Business]
-    - title: "Closing the ticket"
-      text: |
-        Subject: We're closing your request
+      If you need [what you do offer] along the way, we'd love to help with that part.
 
-        Hi [Name],
+      [Staff name]
+  - title: No to a feature request, for now
+    text: |
+      Subject: Your idea about [Feature]
 
-        Since we haven't heard back, we're closing this request for now. If anything comes up, reply to this email and it will reopen.
+      Hi [Name],
 
-        Thanks for choosing [Business].
-    - title: "Quote follow-up"
-      text: |
-        Subject: Your quote for [Service]
+      Thank you for this. You explained the problem clearly, and I've added your message to our list so the people who plan [Product] can read it in your words.
 
-        Hi [Name],
+      It isn't in our plans for the next few months, so please don't wait for it. For now, [workaround] gets you part of the way.
 
-        I wanted to follow up on the quote we sent on [Date] for [Service]. Do you have any questions I can answer?
+      [Staff name]
+  after:
+  - title: Did we fix it?
+    text: |
+      Subject: Is [Problem] still behaving?
 
-        If you're ready, you can book here: [Link]
+      Hi [Name],
 
-        [Your name]
-    - title: "Check in after a big job"
-      text: |
-        Subject: How's everything holding up?
+      We sorted out [Problem] on [Date], and I wanted to check that it's stayed fixed.
 
-        Hi [Name],
+      If all is well, there's nothing to do. If it isn't, reply here and it'll come straight to me.
 
-        It's been [time] since we finished your [Service]. I wanted to make sure everything is still working the way it should.
+      [Staff name]
+  - title: Thank you for a kind message
+    text: |
+      Subject: You made our day
 
-        If anything needs a second look, reply and we'll come back out.
+      Hi [Name],
 
-        [Your name]
-        [Business]
-    - title: "Update while you work on it"
-      text: |
-        Subject: Quick update on your request
+      Thank you for writing this. I read it out to [Colleague], who packed your order, and there was a very big smile.
 
-        Hi [Name],
+      If you'd be happy for us to share your words, or to post them as a review, here's the link: [Link]. If not, please know they've been enjoyed already.
 
-        A quick update: we're still working on [issue]. So far we've [progress]. I expect to have an answer by [Day].
+      [Staff name]
+  - title: Closing a conversation with no reply
+    text: |
+      Subject: I'll close this for now
 
-        Thanks for your patience.
+      Hi [Name],
 
-        [Your name]
-  feedback:
-    - title: "Thank you after a visit"
-      text: |
-        Subject: Thanks for visiting [Business]
+      I haven't heard back since [Date], so I'm hoping everything is working. I'll close your request today.
 
-        Hi [Name],
+      If you still need a hand, reply to this email at any time. It opens again with all your details in place.
 
-        Thanks for coming in on [Day]. It was great to see you.
-
-        If you have a minute, we'd love a quick Google review: [Link]
-
-        [Business]
-    - title: "Quick survey"
-      text: |
-        Subject: One quick question
-
-        Hi [Name],
-
-        How did we do with your [Service]? Reply with a number from 1 to 10, and tell us one thing we could do better.
-
-        Every answer gets read by [Owner name or the team].
-
-        [Business]
-    - title: "Reply to praise"
-      text: |
-        Subject: Re: thank you
-
-        Hi [Name],
-
-        Thank you for the kind words. I've shared them with [Staff name], and it made [his/her/their] day.
-
-        We're glad you're happy with [Service]. See you next time.
-
-        [Your name]
-    - title: "Thanks for a suggestion"
-      text: |
-        Subject: Thanks for the idea
-
-        Hi [Name],
-
-        Thanks for the suggestion about [idea]. We've shared it with the team.
-
-        We can't promise a change right away, but we read every idea like this. I'll let you know if we add it.
-
-        [Your name]
-    - title: "Welcome back"
-      text: |
-        Subject: Good to see you again, [Name]
-
-        Hi [Name],
-
-        It's been a while since your last [visit or order], and we're glad you're back.
-
-        If anything has changed since last time, like your address or your preferences, just reply and let us know.
-
-        [Business]
-  industry:
-    - title: "Home services: estimate and arrival window"
-      text: |
-        Subject: Your [Service] visit on [Date]
-
-        Hi [Name],
-
-        Thanks for booking with [Business]. [Staff name] will arrive between [Time] and [Time] on [Date].
-
-        Please make sure we can reach the [area, like the water heater or panel]. If you have pets, keep them in another room during the visit.
-
-        [Business]
-    - title: "Clinic: forms before a visit"
-      text: |
-        Subject: Forms for your visit on [Date]
-
-        Hi [Name],
-
-        We're looking forward to seeing you on [Date] at [Time]. Please fill out your forms before you arrive: [Link]
-
-        Bring your insurance card and a photo ID. If you need to reschedule, reply or call us at [Phone].
-
-        [Business]
-    - title: "Salon: running late policy"
-      text: |
-        Subject: Running late to your appointment?
-
-        Hi [Name],
-
-        We know life happens. If you're more than [minutes] minutes late, we may need to shorten or move your [Service] so the next guest isn't kept waiting.
-
-        Just reply or call [Phone] and we'll do our best to fit you in.
-
-        [Business]
-    - title: "Agency: project status"
-      text: |
-        Subject: [Project] update for the week of [Date]
-
-        Hi [Name],
-
-        Here's where things stand on [Project]:
-
-        Done: [items]
-        In progress: [items]
-        Waiting on you: [items]
-
-        Next check-in is [Day]. Reply with any questions before then.
-
-        [Your name]
-    - title: "Online shop: where is my order"
-      text: |
-        Subject: Re: where is my order
-
-        Hi [Name],
-
-        Thanks for checking in. Your order [order number] shipped on [Date], and the latest tracking update says [status]: [Link]
-
-        If it hasn't arrived by [Date], reply and we'll send a replacement or a refund.
-
-        [Business]
+      [Staff name]
 faqs:
-  - q: "How fast should I reply to a customer service email?"
-    a: "Reply to a customer service email the same business day. If you can't solve the problem that quickly, send a short note so the customer knows you received the message and when to expect a full answer. For a new email, even a one-line confirmation within an hour or two helps."
-  - q: "What should a customer service email include?"
-    a: "A customer service email should include the customer's name, an answer in the first two lines, and what happens next. Close with your own name so they know who wrote it. If you need something from the customer, ask for one thing at a time, and give a specific date instead of \"soon.\""
-  - q: "How do I reply to an angry customer by email?"
-    a: "Thank the customer, apologize for the trouble, and ask for the one detail you need to fix the problem. Keep the reply short and calm, and avoid arguing in writing. Once you know the facts, offer a fix with a date. If the exchange becomes heated, offer a phone call."
-  - q: "Should I use the same template for every customer?"
-    a: "Use templates as a starting point and change one or two lines for each customer. Mention their order, their service, or the problem they raised, so the email doesn't look copied. The structure can stay the same: the answer first, then the details, then the next step."
-  - q: "Can AI write customer service emails for my business?"
-    a: "Yes, AI can write customer service emails for your business. Tools like Morning Telos draft replies from your own policies and prices. Its AI customer support employee, Irene, works in Gmail, Outlook, Zendesk, or Help Scout. Refunds, legal questions, and upset customers go to you."
+- q: "How do you start a customer service email?"
+  a: "Use the person's name, then go straight to the thing they care about. \"Hi Marta, your order left this morning\" is a better opening than \"Thank you for contacting us\". If they're upset, name the problem in your own words first, so they can tell that someone has read the message."
+- q: "What is a good response time for customer service emails?"
+  a: "Aim to reply within one working day, and sooner for late orders, outages or anything with money at stake. If you need longer to solve it, send a short note that says when they'll hear from you. People wait more patiently when they know how long it'll be."
+- q: "Are templates bad for customer service?"
+  a: "They're a good starting point when you edit them. Problems begin when a reply answers a question nobody asked. Change the first sentence to fit the person, delete lines that don't apply and read it once from their side. That takes about thirty seconds and keeps the email human."
+- q: "How do I reply to a rude customer?"
+  a: "Answer the problem and let the tone pass. A calm summary of what went wrong, plus what you'll do and by when, settles most conversations. If messages turn abusive or threatening, you can say you'll continue once the language changes, and bring in a manager. Nobody on your team should have to put up with threats."
+- q: "Can AI answer customer emails for a small business?"
+  a: "Yes, it can draft replies from your policies and past answers, and some tools can answer simple questions alone. Start with drafts that a person approves, so you can see where it's right and where it guesses. Keep refunds, complaints and anything sensitive with a person."
 ---
-> **Short answer:** A good customer service email answers the question in the first two lines, uses the customer's name, and says what happens next. For example: "Hi [Name], thanks for reaching out. We got your message and a real person will reply by [Time]. If it's urgent, call us at [Phone]."
 
-Customer service email templates help you answer common messages quickly and consistently. Small businesses get many of the same emails, such as a late delivery, a billing question, or a request to move an appointment. Each one takes a few minutes to answer well, and the time adds up.
+> **Short answer:** A good customer service email answers the question in the first line, says what happens next and gives a date. For example: "Hi Marta, your fern was damaged on the way, and I'm sorry. I can send a new one today or refund $38. Which would you like?" Save your best replies as templates, then change the first sentence each time.
 
-This guide includes 52 customer service email templates in 9 groups. It's for owners and front desk teams at home service companies, clinics, salons, agencies, and shops. Every template is short and easy to change for your business.
+A customer who writes to you is usually a little worried. They want to know if a real person read their message, and when it'll be sorted. The right customer service email settles both questions in a few lines.
 
-The groups cover first replies, common questions, order updates, apologies, refunds, upset customers, follow-ups, feedback, and specific industries. You'll also find a table that shows when to send each type.
+You'll find 24 of them here, for late orders, refunds, complaints, bills and the awkward moments when the answer is no. After that, we'll show you how to turn your own best replies into a set your whole team can use.
+
+The example is Fern & Clay, a made-up online plant shop with four people. Plants are alive and couriers are busy, so their inbox gets interesting every Monday.
 
 ## What Makes a Good Customer Service Email?
 
-- **Answer first:** Put the answer or the next step in the first two lines. Many people read only that far.
-- **Use their name and details:** Mention their order, booking, or service so the email feels written for them.
-- **Take responsibility:** If you made a mistake, say so directly. "That's on us" works better than a long explanation.
-- **Give a date:** "We'll reply by Thursday" is more helpful than "We'll get back to you soon."
-- **Make one request:** If you need something from the customer, ask for one thing at a time.
-- **Sign with your name:** A person's name gets more replies and fewer angry responses than "The Team."
+Read this message from a customer: "My order still isn't here and it was a gift." What are they really asking? Probably something like: "Will it arrive in time? Do I need to buy something else? Does anybody there care?"
 
-## 52 Customer Service Email Templates
+Here's how the reply can answer all of that:
 
-Replace anything in square brackets with your own details. Change a line or two in each template so it fits the customer.
+- **Put the answer first.** "It'll arrive on Thursday" comes before the story about the courier.
+- **Say what you'll do, and when.** "I'll check" leaves them waiting. "I'll write again by 3 PM" lets them get on with their day.
+- **Apologize once, for something specific.** "I'm sorry it missed the birthday" lands better than three general apologies.
+- **Offer a choice when you can.** A person who's been let down gets a little control back by choosing between a refund and a replacement.
+- **Leave the policy until last.** Quote the rule only after you've said how you can help.
 
-### First Replies and "We Got Your Message"
+## 24 Customer Service Email Templates
 
-Send one of these as soon as a message arrives, even if the full answer will take longer.
+### First reply emails
 
-[[TPL first_reply]]
+[[TPL first]]
 
-### Answering Common Questions
+### Order and delivery emails
 
-Most customer emails repeat a few common questions. Save these templates and fill in the details once. If you get the same questions on WhatsApp and website chat, [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-service-email-templates), from the team behind Morning Telos, can answer them there from your own help content.
+If you spot a delay before the customer does, write first. It feels very different from having to chase you.
 
-[[TPL questions]]
+[[TPL orders]]
 
-### Order, Booking, and Delivery Updates
+### Refund and return emails
 
-Use these to tell customers about changes before they have to ask.
-
-[[TPL updates]]
-
-### Apologies and Fixing Mistakes
-
-Keep apologies short and pair each one with a fix and a date.
-
-[[TPL apologies]]
-
-[[PROMO]]
-
-### Refunds, Returns, and Billing
-
-Billing questions need clear amounts and dates. Check the amount twice before you send.
+Many places give shoppers legal rights to return goods, especially when something is faulty or was bought online. Check the rules where your customers live before you turn a refund down.
 
 [[TPL refunds]]
 
-### Upset Customers
+[[PROMO]]
 
-Read an angry email twice before you reply, then answer the specific problem.
+### Complaint and apology emails
 
-[[TPL upset]]
+[[TPL complaints]]
 
-### Follow-Ups and Closing a Request
+### Billing and cancellation emails
 
-A short follow-up confirms that the problem is solved and gives the customer a chance to tell you if it isn't.
+Make leaving easy. Someone who cancels without a fight may come back, and may tell their friends you were decent about it.
 
-[[TPL follow_up]]
+[[TPL billing]]
 
-### Thank You and Feedback Requests
+### Emails that say no
 
-Use these to thank satisfied customers and learn what to improve.
+[[TPL decline]]
 
-[[TPL feedback]]
+### Follow-up and thank you emails
 
-### By Industry
-
-These versions cover common types of small business.
-
-[[TPL industry]]
-
-## How Morning Telos Drafts Customer Service Emails
-
-[Irene](/ai-employees/ai-customer-support/), the AI customer support employee in Morning Telos, drafts replies in Gmail, Outlook, Zendesk, or Help Scout. She uses what she knows about your business, such as your hours, prices, and policies. Refunds, legal questions, and upset customers go to you. When the same question comes up repeatedly, she turns it into an FAQ.
-
-[Midas](/ai-employees/ai-sales-rep/), the AI sales rep, handles quote follow-ups and new leads. He replies and follows up from your own inbox.
-
-![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
+[[TPL after]]
 
 [[MANUAL]]
 
-## When to Send Each Customer Service Email
+![A customer's question next to a reply that Telos drafted, ready to edit and send, in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
-| Situation | When to reply | Template group |
-|---|---|---|
-| A new email arrives | Within an hour or two, even if it's only a confirmation | First Replies |
-| A simple question | Same business day | Answering Common Questions |
-| A delay or change on your side | As soon as you know, before the customer asks | Order, Booking and Delivery Updates |
-| A mistake you made | Same day, with the fix and a date | Apologies |
-| A refund or billing question | Same day, after you check the numbers | Refunds, Returns and Billing |
-| An angry email | After you've read it twice and know the facts | Upset Customers |
-| No reply from the customer | 2 to 3 days later, then close it after a week | Follow-Ups |
-| A job or order is done | 1 to 3 days after | Thank You and Feedback |
+## Customer Service Phrases to Swap
 
-To learn how to answer customers faster without hiring, see this guide on [how to automate customer service](/blog/how-to-automate-customer-service/).
+Some lines sound cold even when you mean well. These swaps keep the meaning and change how it feels to read.
 
-## Customer Service Email Mistakes to Avoid
+| Instead of | Try |
+|---|---|
+| "We apologize for any inconvenience." | "I'm sorry your weekend plans were spoiled." |
+| "Per our policy, we cannot..." | "I can't do that one, and here's what I can do." |
+| "Your ticket has been received." | "Amir is reading your message now." |
+| "You should have..." | "The setting is easy to miss. It's under Account." |
+| "Please be patient." | "This will take until Thursday." |
 
-- **Hiding the answer.** If the reply starts with three lines of thanks, the answer is hard to find. Put it first.
-- **Making vague promises.** "Soon" means different things to different people. Give a day.
-- **Copying the template word for word.** Customers often notice. Add one detail about their order or visit.
-- **Arguing in writing.** If an email thread becomes heated, offer a call.
-- **Leaving out the next step.** Every email should say what happens next and who does it.
-- **Forgetting nights and weekends.** Set an email auto reply for when you're closed, and see these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) for calls that come in after hours.
+## How to Build Your Own Saved Replies
+
+Templates from a blog get you started. The replies your customers already liked are better, and you have a pile of them in your sent folder.
+
+### 1. Find your ten most common questions
+
+Look through the last month of email and keep a tally. At Fern & Clay, "Where's my order?" and "Why is my plant drooping?" made up about half the list.
+
+### 2. Copy your best answer to each
+
+Pick the reply that solved it in one go. Take out the customer's name and order details, then put brackets where they were.
+
+### 3. Save them where you write
+
+In Gmail on a computer, turn on **Templates** under **Settings**, **See all settings**, **Advanced**. Then use the three dots in a new message to save and insert them. [Google's guide](https://support.google.com/a/users/answer/11339703?hl=en) shows each step, and notes that templates aren't in the mobile app.
+
+### 4. Review them every few months
+
+A saved reply with last year's price in it creates a second problem while it solves the first. Put one person in charge of keeping them up to date.
+
+## When to Move From Email to a Help Desk
+
+A shared inbox is fine for a few messages a day. The signs that you've outgrown it are easy to spot: two people answer the same customer, or nobody does.
+
+[MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=customer-service-email-templates) is an AI helpdesk for small support teams. It answers on chat, email and WhatsApp from your own help content, checks each answer against its source and hands the harder ones to a person in a shared inbox.
+
+- **Good points:** unlimited teammates, a help center is included, and conversations your team answers are free
+- **Drawbacks:** the number of AI conversations is capped each month, and the answers depend on you writing decent help pages first
+- **Pricing:** [from $49 a month](https://magpiereply.com/pricing/) with 300 credits, or $44 on yearly billing, after a 14-day free trial with no card. One credit covers one AI conversation
+
+If support is only one of many jobs on your list, a general assistant that drafts replies in your normal inbox may be all you need. Our guide on [how to automate customer service](/blog/how-to-automate-customer-service/) compares the two routes.
+
+## Common Customer Service Email Mistakes
+
+- **Answering half of the question.** When someone asks two things, it's easy to reply to the first. Count the question marks before you send.
+- **Sending a template with the brackets still in it.** "Hi [Name]" undoes all your kindness. A quick search for "[" catches it.
+- **Asking for details they already gave.** Scroll up first. Making people repeat themselves is one of the quickest ways to lose them.
+- **Promising what another team has to deliver.** Check with the warehouse before you write "tomorrow".
+- **Matching their anger.** Save your first draft, walk around the room, then write the one you'll send.
 
 [[OFFER]]
 
-## Get Help With Customer Emails
+## A Better Inbox by Friday
 
-Good customer service depends on quick, clear answers. If you don't have time to write each reply, Morning Telos can draft them for you. [Start a free Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=customer-service-email-templates) and see Irene's first drafts in a few minutes. If you run a trade business, see how it works for [home services](/solutions/home-services/).
+Pick the three questions you answered most this week. Copy a template for each, put it in your own words and save it. That's already a good chunk of next week's email.
+
+[Morning Telos](/) can go a step further by drafting replies to your Gmail or Outlook messages from your own policies, for you to approve. If you sell online, the [ecommerce page](/solutions/ecommerce/) has more examples, and you can [try it free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=customer-service-email-templates).
+
+Behind every email is someone hoping for a kind answer. You're about to give them one.

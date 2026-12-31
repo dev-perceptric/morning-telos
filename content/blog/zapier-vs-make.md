@@ -1,168 +1,168 @@
 ---
 title: "Zapier vs Make: Which Automation Tool Is Best? (2027)"
-description: "Zapier vs Make in 2027: compare app connections, pricing, AI features, and ease of use to choose an automation tool, plus an option with no workflows to build."
+description: "Zapier vs Make compared for 2027: how each one builds the same workflow, what it costs in tasks and credits, and a third option if you'd rather just ask."
 category: comparisons
-date: 2027-02-19
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-02-19'
+cover: Zapier vs Make
 image: /img/blog/zapier-vs-make.webp
-image_alt: "Statue of Alexander beside screenshots of Zapier and Make"
-team: [alexander, midas]
+image_alt: "Zapier vs Make, over a pixel sunrise"
+team:
+- archon
+- alexander
 faqs:
-  - q: "Is Zapier better than Make?"
-    a: "It depends on who builds the automations. Zapier is better for owners who want simple, step-by-step workflows and the widest choice of apps, with 10,000+ connections. Make is better for people who prefer a visual canvas, need branching logic or code steps, and want more actions per month for the money."
-  - q: "Which is cheaper, Zapier or Make?"
-    a: "Make is usually cheaper. Its Core plan costs $12/month billed annually for 10,000 credits. Zapier Professional starts at $19.99/month billed yearly for 750 tasks. The two count usage a little differently, but Make's entry plan includes far more credits than Zapier's has tasks. Both have free plans, and prices on each rise as you need more volume."
-  - q: "Can I switch from Zapier to Make?"
-    a: "Yes, but you have to rebuild each workflow by hand, since the two tools use different builders. List your Zaps and what each one does first. Rebuild the most important one in Make, run it next to the Zap for a week, then turn the Zap off. Move the rest one at a time."
-  - q: "Does Zapier or Make have a free plan?"
-    a: "Yes, both have a free plan. Zapier's gives you 100 tasks a month with two-step Zaps and Zapier MCP, and new accounts get a 14-day trial of Professional with no card. Make's gives you 1,000 credits a month and 2 active scenarios, with no time limit and no card needed."
-  - q: "Which is best for small businesses that need more than automation?"
-    a: "Morning Telos is the best fit for most small businesses that need more than automation. Its AI employees handle lead replies, social posts, and email campaigns, with no workflows to build. If you need to connect a niche app outside its list, Zapier is the better choice."
+- q: Is Make better than Zapier?
+  a: Make is better for detailed workflows with many branches, and for getting more steps per dollar. Zapier is better for a quick start, a less common app, or a workflow your whole team can read at a glance. If you've never built an automation, Zapier usually feels friendlier in the first hour, and Make often feels more rewarding by the third week.
+- q: Is Make cheaper than Zapier?
+  a: Usually, yes. Make's Core plan is $12 a month billed yearly with 10,000 credits, while Zapier Professional starts at $19.99 with 750 tasks. Zapier doesn't charge for triggers or formatting steps, so the gap is a little smaller than those numbers suggest. For most multi-step workflows, Make still comes out well ahead.
+- q: Do Zapier and Make both have free plans?
+  a: Yes. Zapier's free plan includes 100 tasks a month and unlimited Zaps with two steps each. Make's includes 1,000 credits a month, workflows of any length, and two active scenarios that can run every 15 minutes. Zapier suits a few tiny jobs, and Make suits one or two longer ones.
+- q: Can I move my Zaps to Make?
+  a: You can, although there's no button that copies them across. You rebuild each workflow by hand and reconnect your apps. Start with a list of your live Zaps, move the one that uses the most tasks, and run both side by side for a few days before turning the old one off.
+- q: Which is best for a small business that doesn't want to build automations?
+  a: Morning Telos fits that well. You describe the job in a chat, and it builds the automation, drafts the customer messages, and waits for your approval. It costs $59 a month for the whole team. If you enjoy building, or need a rare app connected, Zapier or Make will give you more control for less money.
 offer:
-  kicker: "Morning Telos"
-  title: "Automate Your Work Without Building Workflows"
-  text: "Morning Telos gives you AI employees that reply to leads, update your CRM, and run weekly jobs on a schedule, with no Zaps or scenarios to build."
+  kicker: Morning Telos
+  title: Skip the builder and ask
+  text: Tell Telos what should happen and when. It builds the automation and drafts the messages, and you approve them.
   points:
-    - "8 ready-made AI employees"
-    - "Routines run jobs on a schedule"
-    - "Works in Gmail, Outlook, and your CRM"
-    - "14-day free trial, no card"
-  cta: "Start your free trial"
+  - Automations from a sentence
+  - Replies and quotes followed up
+  - Nothing runs until you say yes
+  - 14-day free trial, no card
+  cta: Start your free trial
 ---
-> **Short answer:** Pick Zapier if you want simple workflows and the widest choice of apps. Pick Make if you want a visual builder, complex logic, and more actions for your money. For small businesses that want the work done without building workflows, Morning Telos is the stronger choice.
 
-Zapier and Make are automation tools that connect the apps you already use, so you don't have to copy data between them by hand. Zapier uses step-by-step workflows called Zaps. Make lets you build workflows, called scenarios, on a visual canvas.
+> **Short answer:** Pick Zapier if you want the easiest start and the longest app list. Pick Make if your workflows have lots of steps or branches and you'd like to pay less for them. If you don't want to build workflows at all, Morning Telos sets them up from a chat message.
 
-This guide compares the two for business owners and office managers. It covers ease of use, app connections, pricing, AI features, code, and security.
+Zapier and Make both move information between your apps, so nobody has to retype it. They'll each do the job well. What differs is how it feels to build with them, and what you pay once a workflow gets busy.
 
-It also includes a third option for businesses that don't want to build workflows, and a list of the jobs to automate first.
+This guide builds the same workflow in both, so you can picture yourself doing it. Then it compares prices, apps, AI, and what happens when something breaks.
 
-**Zapier is an automation tool that connects 10,000+ apps with simple step-by-step Zaps, while Make is a visual builder that maps workflows on a drag-and-drop canvas and prices by credits.**
+It's written for owners and office managers rather than developers. You'll also find a third choice near the end, for people who would sooner hand the whole thing over.
 
-## Zapier vs Make at a Glance
+**Zapier is a step-by-step automation tool that connects more than 10,000 apps, while Make is a visual automation tool where you lay out workflows on a canvas and pay by the step.**
+
+## Zapier vs Make Comparison
 
 | | Zapier | Make |
 |---|---|---|
-| Best for | Solo builders and teams that want simple workflows and many apps | Small to large businesses that want visual, detailed workflows |
-| Starting price | [From $19.99/month billed yearly](https://zapier.com/pricing) | [$12/month billed annually](https://www.make.com/pricing) |
-| Free plan or trial | Free plan with 100 tasks a month; 14-day Professional trial | Free plan with 1,000 credits a month, no time limit |
-| App connections | 10,000+ apps | 3,500+ apps |
-| How it counts usage | Tasks | Credits |
-| AI building help | AI assistants can build Zaps from a chat prompt | Maia builds automations from a prompt |
-| AI that does the work | You design each workflow | You design each workflow |
+| Best for | First automations and unusual apps | Long or branching workflows |
+| Starting price, billed yearly | [$19.99/month](https://zapier.com/pricing) for 750 tasks | [$12/month](https://www.make.com/en/pricing) for 10,000 credits |
+| Free plan | 100 tasks, two-step Zaps | 1,000 credits, 2 active scenarios |
+| How you build | A list, top to bottom | A map you drag around |
+| Connected apps | 10,000+ | 3,500+ |
+| What you pay for | Finished actions | Nearly every step |
+| Users | 1 on Professional, 25 on Team | Teams and roles on the Teams plan |
 
 ![Zapier homepage](/img/blog/shots/zapier.webp)
 
 ![Make homepage](/img/blog/shots/make.webp)
 
-## Ease of Use
+## The Same Workflow in Zapier and Make
 
-Zapier builds workflows as a list. When something happens in one app, like a new form entry, Zapier runs the steps you picked in order. Paid plans add multi-step Zaps, webhooks, and premium apps. For most owners, a list of steps is the easiest format to learn.
+Let's use a made-up restaurant called Cedar & Salt, which hosts private events. When someone asks for a quote online, the owner wants small parties to get a friendly reply with the menu. Events over 80 guests should go straight to her phone through Slack, because those are the ones worth calling.
 
-Make shows your workflow as a map on a canvas. You drag modules into place and connect them with lines. Routers split one workflow into several paths, and filters stop a run when it doesn't meet a rule. You can watch each run move through the map in real time.
+### Building It in Zapier
 
-**Who wins:** Zapier, for owners who want to finish a first automation in an afternoon. Make, for people who want to see the whole workflow and need branches and rules.
+You read a Zap like a recipe. The form is step one, and a Paths step splits it in two. Under the first path you add the email, and under the second you add the Slack message. Each step opens a tidy panel, asks for what it needs, and lets you test it before you go on.
 
-## App Connections
+You can also describe the workflow to an AI assistant such as Claude or ChatGPT, connected to Zapier, and let it build the Zap. Paths need a paid plan.
 
-Zapier connects 10,000+ apps, including Gmail, Slack, Salesforce, and HubSpot.
+### Building It in Make
 
-Make connects 3,500+ apps, including Salesforce, HubSpot CRM, Slack, OpenAI, and Perplexity AI. You can also build a custom app for anything with an API, which helps with tools that have no ready-made connection.
+In Make, you place a circle for the form, then a router, then two branches. The whole thing sits in front of you like a small subway map, and when it runs, you can watch which branch each quote took.
 
-**Who wins:** Zapier, for the number of apps. Make covers the popular ones, and you can build custom apps for the rest if you're able to do some setup.
+That picture is the reason people fall for Make. It does ask more of you at first. Data moves in "bundles", fields are mapped by hand, and it's normal to need an afternoon before it clicks.
 
-## Zapier vs Make Pricing: Tasks vs Credits
+**Better fit:** Zapier for the first workflow. Make for the fifth, when they start to have exceptions.
 
-Both tools charge by how much work your automations do, but they count that work differently.
+## Zapier vs Make Pricing
 
-Zapier counts tasks. Zaps, AI steps, Zapier MCP, and the SDK all use one shared pool of tasks. Prices rise as you pick more tasks, and yearly billing saves 33%.
+Zapier counts tasks, and Make counts credits. They sound alike, and they add up differently.
 
 ![Zapier plans page](/img/blog/shots/zapier-pricing.webp)
 
-- **Free:** $0 with 100 tasks a month, two-step Zaps, and Zapier MCP
-- **Professional:** From $19.99/month billed yearly or from $29.99/month billed monthly, with 750 tasks a month
-- **Team:** From $69/month billed yearly or from $103.50/month billed monthly, with 2,000 tasks a month, 25 users, shared Zaps, and SAML SSO
-- **Enterprise:** Custom pricing, contact sales
+**Zapier plans**
 
-Make counts credits. Most actions use 1 credit, and some AI features use more. The prices below are for 10,000 credits a month, and a slider shows higher prices for more. You can also buy extra credits in bundles of 1,000 or 10,000.
+- **Free:** [$0](https://zapier.com/pricing) with 100 tasks a month
+- **Professional:** From $19.99/month billed yearly or $29.99/month billed monthly, with 750 tasks
+- **Team:** From $69/month billed yearly or $103.50/month billed monthly, with 2,000 tasks and 25 users
+- **Enterprise:** Custom pricing, contact sales
 
 ![Make plans page](/img/blog/shots/make-pricing.webp)
 
-- **Free:** $0 with 1,000 credits a month, 2 active scenarios, and at least 15 minutes between runs
-- **Core:** $12/month billed annually or $16/month billed monthly, with unlimited active scenarios, runs as often as every minute, and Make API access
-- **Pro:** $21/month billed annually or $28/month billed monthly, adding priority execution, custom variables, and full-text log search
-- **Teams:** $38/month billed annually or $51/month billed monthly, adding teams, team roles, and shared scenario templates
+**Make plans, at 10,000 credits a month**
+
+- **Free:** [$0](https://www.make.com/en/pricing) with 1,000 credits a month
+- **Core:** $12/month billed yearly or $16/month billed monthly
+- **Pro:** $21/month billed yearly or $28/month billed monthly
+- **Teams:** $38/month billed yearly or $51/month billed monthly
 - **Enterprise:** Custom pricing, contact sales
 
-**Who wins:** Make, for most budgets. Its Core plan includes 10,000 credits for less than Zapier's 750-task plan. Zapier's free plan works well for one or two simple Zaps, while Make's free plan gives you more actions but only 2 active scenarios.
+### What the Restaurant's Workflow Costs
 
-## AI Features
+Say Cedar & Salt gets 200 quote requests a month, and each ends in one message. We'll add a step that saves the contact, so every request takes two actions.
 
-Both tools use AI in two ways: to help you build workflows and to do work inside them.
+On Zapier, the trigger and the Paths step are free. That's **400 tasks**, which fits the 750-task plan. On Make, the form trigger uses a credit each time it finds a request, and the router is free. That's **600 credits**, which even fits the free plan.
 
-In Zapier, you can describe a workflow to your AI assistant, such as Claude or ChatGPT, and it builds a Zap that keeps running on Zapier. AI by Zapier steps can read and write data inside a Zap. Zapier MCP lets AI agents take actions across your apps. When a run fails, Workflow Manager shows each step and prepares a fix.
+You may have read that Make charges every time it checks for new data. That was a real worry once, and older comparisons still mention it. Make's [current rules](https://help.make.com/how-features-use-credits) say a trigger uses a credit only when it returns something new.
 
-Make's AI assistant, Maia, builds and debugs automations from a chat prompt. AI Agents, still in beta, work toward goals using the tools and limits you set. Built-in AI tools pull content from text and search the web, using Make's AI Provider or your own model key. Make's MCP server lets you build and run automations from Claude, ChatGPT, or Gemini.
+**Better fit:** Make, for most budgets. Look at our [Zapier pricing guide](/blog/zapier-pricing/) before you choose a task size, though, because a few free steps can shrink your count.
 
-**Who wins:** Neither has a clear lead. Zapier's failed-run fixes help owners who don't want to debug. Make gives builders more control, including their own AI model key.
+## Zapier vs Make App Connections
 
-## Advanced Logic and Code
+Zapier wins on numbers, with 10,000+ apps to Make's 3,500+. You'll feel that most if your business runs on a niche booking system or an older trade tool.
 
-Make lets you add custom JavaScript or Python steps on paid plans. Routers, filters, and custom variables on Pro help you handle inconsistent data. Full-text log search on Pro makes it easier to find why a run went wrong.
+For the popular ones, the count matters less than the detail. Make often exposes more of what an app can do, while Zapier tends to offer the common actions neatly labeled. So search both sites for your two most important apps, then check that the exact action you need is there. "Connects to QuickBooks" may or may not mean "can create an estimate".
 
-Zapier offers webhooks and multi-step Zaps on paid plans, and Zapier Tables gives you a place to store data between runs.
+**Better fit:** Zapier, unless Make has every app you use. Then it's a tie.
 
-**Who wins:** Make, for anyone who writes some code or needs complex branching.
+## Zapier vs Make AI Features
 
-## Teams and Security
+Both have moved quickly here. Zapier offers AI steps inside a Zap that can read, sort, or draft text, at 1, 3, or 5 tasks each. It can also suggest a fix when a run fails, or repair it for you if you allow that.
 
-Zapier's Team plan includes 25 users, shared Zaps, and SAML SSO. Enterprise adds unlimited users and admin controls.
+Make has an AI helper named Maia that builds and explains scenarios, plus AI agents you give a goal and a set of tools. If you use Make's own AI connection, credits depend on how much text goes through. On paid plans you can plug in your own AI account and pay that company directly.
 
-Make's Teams plan adds teams, team roles, and shared scenario templates, and it prices by credits instead of by user. Make is GDPR compliant and holds SOC 2 Type II and SOC 3 reports.
+**Better fit:** Zapier for predictable costs. Make for control over the model and the bill.
 
-**Who wins:** Make, for growing teams that don't want costs tied to the number of users. Zapier, for teams that need SSO on a mid-tier plan.
+## When Something Breaks
+
+Every automation breaks eventually. A form field gets renamed, a password changes, and quotes stop arriving without any fuss. How would you find out?
+
+Zapier emails you about errors and shows each run step by step in plain language. Make shows the failure on the map and lets you attach an error route, which is a plan B for one step, such as "if the email bounces, message me instead". That's lovely to have, once you know how to set it up.
+
+**Tip:** With either tool, add one daily message that says how many quotes came through. A zero on a normal Tuesday is the earliest warning you'll get.
+
+## A Third Option if You'd Rather Ask
+
+Morning Telos is an AI assistant for the whole company that builds automations from a conversation. The owner of Cedar & Salt could write, "When a quote request comes in for more than 80 guests, message me in Slack. For smaller ones, draft a reply with the spring menu." Telos [builds it](/ai-employees/ai-automation-builder/), and it stays off until she turns it on.
+
+![An automation built from a chat, with its steps listed, in the Morning Telos app (example data)](/img/blog/shots/app-automation.webp)
+
+The bigger difference shows up in the reply itself. A guest who asks "Can you do gluten free for twelve of them?" needs an answer, and a fixed template won't have one. Telos can draft it from your notes, and you approve it before it goes.
+
+There are limits. Morning Telos connects to 650+ apps, fewer than either of these, and it doesn't answer phones or send texts. It costs [$59 a month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-make) for the whole team, so it earns its price when you use it for email and follow-ups as well.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-make)**
 
-## A Third Option: Morning Telos
+One more thought before you connect anything. If your workflow is mostly "sign-up form, then three welcome emails", a tool with both parts built in saves you the wiring. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zapier-vs-make) does forms and email together, and it has a free plan for small lists.
 
-Zapier and Make can automate almost anything, but someone has to design, test, and fix each workflow. Many small businesses want the result, like a fast reply to every lead, without building it.
+## Which Should You Choose: Zapier or Make?
 
-![Morning Telos Routines page with the jobs the team runs on a schedule (sample data)](/img/blog/shots/morning-telos-routines.webp)
+- **Pick Zapier if** this is your first automation, or you depend on an app that few tools support.
+- **Pick Zapier if** several coworkers need to understand a workflow they didn't build.
+- **Pick Make if** your process has "unless" and "except when" in it, and you like seeing the whole picture.
+- **Pick Make if** you run thousands of steps a month and the bill matters.
+- **Pick Morning Telos if** you know what you want done and would rather not build it.
 
-Morning Telos gives a small business 8 AI employees with set jobs. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call, and follows up on every quote from your Gmail or Outlook, and keeps HubSpot, Pipedrive, or Salesforce up to date. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your posts. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), answers questions about the business with real numbers from your connected apps and assigns tasks to the other AI employees.
-
-Routines repeat the same job on a schedule, like a weekly post plan or a Monday report. Skills contain the instructions for each job, and you can copy and change them. You connect apps in one click.
-
-Morning Telos is not a builder for custom workflows or AI agents. It works with a set list of apps, including Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, and the main social networks. If you need to move data between two niche apps, Zapier or Make is the right tool. Plans cost $59/month with 4,000 AI credits, after a 14-day free trial with no card.
-
-## What Should Small Businesses Automate First?
-
-These jobs save most owners time quickly, whichever tool you choose:
-
-1. **New lead replies.** A form entry or email should get a quick, friendly answer and be added to your CRM.
-2. **Quote follow-ups.** A reminder a few days after you send a quote can win jobs you'd otherwise lose.
-3. **Weekly reports.** Collect last week's sales, leads, and bookings in one place every Monday.
-4. **Social posts.** Plan a week of posts at once and publish them on a schedule.
-5. **Rank tracking.** If you check your Google rankings by hand, an SEO tool can do it for you. The [Ahrefs alternatives](/blog/ahrefs-alternatives/) list has options at lower prices.
-
-Before you connect anything, check whether one tool already covers both parts of the job. For example, you may want a sign-up form that starts a few emails. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zapier-vs-make), from the team behind Morning Telos, includes the form and the email workflow together, so you don't need to connect two apps.
-
-Some jobs don't need automation. For example, a clear voicemail message can tell callers what to expect after hours.
-
-## Which Should You Pick?
-
-- **Pick Zapier if:** you want simple step-by-step workflows, need the widest choice of apps, or want AI to build and fix Zaps for you.
-- **Pick Make if:** you prefer a visual canvas, need branching logic or code, and want more actions per month for less money.
-- **Pick Make's free plan if:** you want to test automation with no time limit and only need a couple of workflows.
-- **Pick Morning Telos if:** you want AI employees to handle lead replies, posts, and weekly jobs without building workflows.
+Still unsure? Build the same small workflow on both free plans this week. Whichever one you'd be happy to open again on Monday is your answer, and that feeling is a better guide than any table.
 
 [[OFFER]]
 
 ## Conclusion
 
-Zapier is easier to use and connects more apps, and Make is the more flexible builder with better value per action. Both are strong choices if you have time to build and maintain workflows.
+Zapier is the easier teacher, and Make is the better bargain once you know what you're doing. Neither choice is a mistake, and plenty of companies happily use both.
 
-If you don't have that time, choose a tool that does the work without a workflow builder.
+If the building itself is what's been stopping you, [Morning Telos](/) can take that part on and help with the customer replies too. The [free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-make) lasts 14 days and doesn't need a card.
 
-Morning Telos is the best fit in that case. Its 8 AI employees reply to leads, follow up on quotes, and run weekly jobs in the apps you already use. You can test it free for 14 days without a card.
+Pick one small, annoying job and start there. You'll learn more from that than from a month of comparing, and you'll have one less thing to retype.

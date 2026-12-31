@@ -1,159 +1,176 @@
 ---
 title: "ChatGPT vs Claude: Which AI Assistant Is Best? (2027)"
-description: "ChatGPT vs Claude in 2027: compare free plans, paid prices, team plans, file tools, and app integrations to see which AI assistant fits your business best."
+description: "ChatGPT vs Claude for work in 2027: how they compare on writing, images, documents, email, teamwork, usage limits and price, and who each one suits best."
 category: comparisons
-date: 2027-01-18
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-01-18'
+cover: ChatGPT vs Claude
 image: /img/blog/chatgpt-vs-claude.webp
-image_alt: "Statue of Alexander beside screenshots of ChatGPT and Claude"
-team: [alexander, cleo]
+image_alt: "ChatGPT vs Claude, over a pixel sunrise"
+team:
+- leo
+- irene
 faqs:
-  - q: "Is ChatGPT better than Claude?"
-    a: "It depends on how you work. ChatGPT suits people who want a generous free plan, image creation, voice chats, and add-ons for Excel, Word, and PowerPoint. Claude suits people who build documents, slides, and spreadsheets, write code, or want Claude inside Chrome, Outlook, and Google Workspace. Try both free plans on the same real task before you pay."
-  - q: "Which is cheaper, ChatGPT or Claude?"
-    a: "Claude Pro is slightly cheaper for one person who pays yearly. It costs $17/month with an annual subscription or $20/month billed monthly. ChatGPT Plus costs $20/month billed monthly, with no annual option. ChatGPT also has a Go plan below Plus. Team plan prices match: both charge $20 per seat billed annually or $25 billed monthly for a Standard seat."
-  - q: "Can I switch from ChatGPT to Claude?"
-    a: "Yes. Both run in your web browser, and you can sign up for either free plan in a few minutes. Before you switch, copy the instructions, prompts, and files you reuse most, then set them up again in the new app. You can also keep a free plan on both and use each one for different tasks."
-  - q: "Does ChatGPT or Claude have a free plan?"
-    a: "Both do. ChatGPT's free plan has unlimited text chats with GPT-6, within abuse guardrails, plus limited uploads, images, voice, and deep research. Claude's free plan costs $0 with limited usage that resets every 5 hours and every week. Frequent users will reach Claude's free limits sooner."
-  - q: "Which is best for small businesses that need more than a chat assistant?"
-    a: "Morning Telos is the better fit when you want work done in your own apps. Its AI employees handle lead replies, support, email, social posts, SEO, and app automations. If you mainly need web research with sources, Perplexity is a good choice."
+- q: Is ChatGPT or Claude better for writing?
+  a: Both write well, so the better pick depends on the piece. Claude suits long documents that need a steady tone and careful edits, because it can take in a lot of source material at once. ChatGPT suits mixed work, where the words, a picture, and some web research belong together. Try the same brief in both free plans and keep the draft you'd edit least.
+- q: Can Claude make images like ChatGPT?
+  a: No, Claude doesn't generate photos or illustrations. It can build charts, diagrams, and interactive visuals, and it can look at images you upload and talk about them. If you need pictures for menus, ads, or social posts, ChatGPT is the easier choice, and even its free plan includes a limited number of images.
+- q: Which is cheaper for a team, ChatGPT or Claude?
+  a: They cost the same at the entry level. A Standard seat on ChatGPT Business or Claude Team is $20 a month billed yearly, or $25 billed monthly. A Premium seat is $100 or $125 on both. Claude Team needs at least two people, while ChatGPT Business starts at one, so a solo owner has slightly more choice with ChatGPT.
+- q: Do ChatGPT and Claude train on my business data?
+  a: The team plans don't by default. ChatGPT Business and Enterprise, and Claude Team and Enterprise, all leave your content out of training unless you decide otherwise. On personal plans, both offer an opt-out in the settings, so it's worth checking that switch before anyone pastes in a client contract.
+- q: Which AI assistant is best for a small team that needs more than chat?
+  a: Morning Telos suits small teams who want everyday work kept moving. Telos sorts email, drafts replies, follows up on quotes, and books meetings in the apps you connect, for $59 a month for everyone. You approve what goes out. If your main need is long, careful documents, Claude is the better fit.
 offer:
-  kicker: "Morning Telos"
-  title: "AI employees that work in your own apps"
-  text: "Morning Telos's AI employees write lead replies, customer answers, emails, and posts inside the apps you already use."
+  kicker: Morning Telos
+  title: Let Telos keep up with the replies
+  text: Telos reads the day's email, finds the quotes nobody answered, and drafts the next message for each one. You check it and press send.
   points:
-    - "8 ready-made AI employees"
-    - "Learns your business from your website"
-    - "Runs on a schedule you choose"
-    - "14-day free trial, no card"
-  cta: "Start your free trial"
+  - Gmail and Outlook sorted
+  - Follow-ups drafted for you
+  - Works inside ChatGPT and Claude
+  - 14-day free trial, no card
+  cta: Start your free trial
 ---
-> **Short answer:** Choose ChatGPT if you want the most generous free plan, image creation, voice chats, and add-ons for Excel, Word, and PowerPoint. Choose Claude if you build documents, slides, and spreadsheets, write code, or want an assistant inside Chrome, Outlook, and Google Workspace. For small businesses that want lead replies, support emails, and posts done in their own apps, Morning Telos is the stronger choice.
 
-ChatGPT and Claude are two of the best-known AI assistants. Both write, research, and analyze files, and both cost about $20 a month for one person. They differ in free limits, creative tools, and the apps they work inside.
+> **Short answer:** Pick ChatGPT if you want one assistant for a bit of everything, including images, voice, and quick research. Pick Claude if most of your work is long documents, careful writing, or code. For a small team that wants email and follow-ups handled in its own apps, Morning Telos is a good third option, and it works inside both.
 
-ChatGPT is OpenAI's AI chat assistant, and Claude is Anthropic's AI assistant. This guide compares their free plans, paid plans, team plans, and main features for owners, freelancers, and small teams that use AI every day.
+ChatGPT vs Claude is a much closer race than it used to be. Both can write, search the web, read your files, connect to your email, and take on longer jobs while you do something else. Their team seats even cost the same.
 
-It also explains what a general assistant doesn't do for a small business and which tools cover that work.
+So the useful question is which one fits the work already on your desk. This guide is for owners and small teams choosing one subscription to pay for, and we'll follow a single made-up business through both tools to make the differences easy to see.
 
-**ChatGPT is a general AI assistant built around chat, images, voice, and longer tasks, while Claude is a general AI assistant built around writing, research, coding, and creating files such as documents, slides, and spreadsheets.**
+You'll find a side-by-side table, the current plans, and a clear pick for each kind of work. Prices and features were checked on each company's site on December 31, 2026.
 
-## ChatGPT vs Claude at a Glance
+**ChatGPT is a general AI assistant that covers text, images, voice, and research in one place, while Claude is an AI assistant that's especially strong with long documents, careful writing, and code.**
+
+## ChatGPT vs Claude Comparison
 
 | | ChatGPT | Claude |
 |---|---|---|
-| Best for | Everyday questions, images, voice, and Office add-ons | Writing, research, coding, and building files |
-| Starting paid price | [$20/month](https://chatgpt.com/pricing/) (Plus, billed monthly) | [$17/month](https://claude.com/pricing) (Pro, annual) or $20/month monthly |
-| Free plan or trial | Free plan with unlimited text chats | Free plan with usage limits every 5 hours and every week |
-| Files and research | Deep research, file uploads, data analysis | Web search, file creation, code running |
-| Creative tools | Image creation and voice chats | Artifacts, plus Claude Design, Slides, and Docs |
-| Longer tasks | Scheduled tasks, ChatGPT Work, and Codex | Hand off and schedule tasks, Claude Code |
-| Works inside | Excel, Word, PowerPoint, Google Sheets | Chrome, Microsoft 365, Outlook, Google Workspace |
-| Team plan | Business, from $20/user/month billed annually | Team, from $20/seat/month billed annually |
+| Best for | Mixed everyday work, with images and voice | Long documents, writing, and code |
+| Free plan | Yes, with unlimited text chats and limited uploads | Yes, with limits every 5 hours and every week |
+| Main paid plan | [Plus, $20/month](https://chatgpt.com/pricing/) | [Pro, $20/month](https://claude.com/pricing) or $17 billed yearly |
+| Team seat | [$20/month billed yearly](https://openai.com/business/pricing/) or $25 monthly | $20/month billed yearly or $25 monthly |
+| Makes images | Yes | Charts and diagrams only |
+| Works ahead on its own | Dots, on Plus and up | Claude Duet, on Pro, Max, Ultra, and Team |
+| Slack | Yes, by connecting your account | Yes, with Claude Tag on Team and Enterprise |
+| Coding tool | Codex | Claude Code |
 
 ![ChatGPT homepage](/img/blog/shots/chatgpt.webp)
 
 ![Claude homepage](/img/blog/shots/claude.webp)
 
-## ChatGPT vs Claude Free Plans
+## What Is ChatGPT?
 
-The free plans show the clearest difference between the two.
+ChatGPT is an AI assistant from OpenAI that answers questions, writes, researches the web, makes images, and talks with you out loud. You type or speak, and it replies in seconds.
 
-ChatGPT's free plan gives you unlimited text chats with GPT-6, within abuse guardrails. You also get a limited number of file uploads, images, voice chats, and deep research runs. If you ask many short questions each day, the free plan may be all you need.
+Paid plans add stronger reasoning models, scheduled tasks, and dots. A dot is a helper with its own cloud computer that keeps working on a goal between your chats, then brings the result back for you to review.
 
-Claude's free plan also costs $0 and includes web, desktop, and mobile apps. Usage is limited, and the limits reset every 5 hours and every week. If you use it heavily in one session, you may need to wait for the next reset or upgrade.
+It's the more playful of the two, in a good way. You can go from a spreadsheet question to a poster idea without changing apps.
 
-**Who wins:** ChatGPT, for anyone who wants to stay on a free plan. Claude's free plan is still a good way to test it on real work before you pay.
+## What Is Claude?
 
-## Paid Plans for Individuals
+Claude is an AI assistant from Anthropic that helps you write, study long documents, analyze data, and build software. It can create documents, slides, spreadsheets, and small web tools beside the chat, and you can keep editing them together.
 
-Both tools have several paid plans for individuals. The top plans differ more than the entry plans do.
+Claude also has a helper that works ahead, called Claude Duet. It sends a morning brief, checks your connected apps every few hours, and is designed to ask before important steps such as sending an email.
 
-**ChatGPT:**
+## ChatGPT vs Claude for Writing and Images
 
-- **Go:** A lower-priced plan, billed monthly, that may include ads. [See pricing](https://chatgpt.com/pricing/) for the current price.
-- **Plus:** $20/month billed monthly, with no annual option. Adds Projects, scheduled tasks, and custom GPTs.
-- **Pro 100:** $100/month, with monthly API credits included.
-- **Pro 200:** $200/month.
-- **Pro 500:** $500/month, with the highest usage and Ultrafast.
+Claude has the edge for long writing, and ChatGPT wins as soon as you need a picture. Let's see how that plays out in a real week.
 
-**Claude:**
+Imagine Juniper Table, a made-up catering company with six people. A museum has asked for a proposal for a 180-guest dinner, and it sent a 34-page vendor handbook along with the request.
 
-- **Pro:** $17/month with an annual subscription ($200 billed up front) or $20/month billed monthly. Adds handing off and scheduling tasks, Claude Code, and Claude in Chrome, Microsoft 365, Outlook, and Google Workspace.
-- **Max:** $100/month, with 5x Pro usage and $100 a month in API credits.
-- **Ultra:** $200/month, with 10x Pro usage each week, no 5-hour limit for verified accounts, and $200 a month in API credits.
+Nadia, who runs the office, gives Claude the handbook and her menu notes. She asks for a proposal that follows the museum's rules on open flames and delivery times. Claude is a natural fit here, because it can hold the whole handbook in view while it writes, and it can point back to the page each rule came from.
 
-Prices for Claude exclude tax. Both tools apply usage limits on paid plans, so higher tiers mainly give you more usage.
+Then the museum asks what the dessert table might look like. Claude can sketch a floor plan, though it doesn't make photo-style images. ChatGPT can create a picture of the table in the museum's colors, and Nadia can ask for warmer lighting until it feels right.
 
-![ChatGPT plans page](/img/blog/shots/chatgpt-pricing.webp)
+**Tip:** Whichever tool you choose, paste in one proposal you're proud of before asking for a new one. The draft will sound far more like you, because it has something real to copy.
+
+**Better fit:** Claude for the 12-page proposal. ChatGPT for the picture that sells it.
+
+## ChatGPT vs Claude for Email and Apps
+
+Both can connect to Gmail, Outlook, calendars, and Slack, so this one is close to a tie. The differences are in who sets it up and how much it does without being asked.
+
+ChatGPT can draft and send Gmail or Outlook messages from the chat on Plus and higher plans. In a company workspace, an admin has to turn on actions such as sending, which takes a few minutes and is easy to miss.
+
+Claude can search, draft, reply to, and send Gmail messages, and it asks for your approval by default. There's also an Outlook add-in that sorts your inbox and leaves drafts waiting for you.
+
+At Juniper Table, either one can answer the museum's question about vegan options. The harder part is remembering the four other clients who went silent last week. You can ask a dot or Claude Duet to watch for that, and it helps to spell out exactly which messages count.
+
+**Better fit:** A tie. Choose the one your team will actually open.
+
+## ChatGPT vs Claude for Research and Data
+
+ChatGPT is a little broader for research, and Claude is a little deeper with material you already have. Both offer a research mode that reads many web pages and returns a report with sources.
+
+If Nadia wants to know what other caterers in her city charge per guest, ChatGPT is a comfortable place to start. If she has two years of invoices and wants to know which events made money, Claude is a lovely fit, because it can work through the files and build the spreadsheet with her.
+
+Please check the numbers either way. Both tools can state something wrong in a very confident voice, so open the source before a figure goes into a quote.
+
+## ChatGPT vs Claude Usage Limits
+
+Neither paid plan is endless, and this surprises people more than the price does. Claude limits your use over each 5-hour window and each week. Long chats and big files use the allowance faster.
+
+ChatGPT offers unlimited everyday text chats, within its fair use rules, even on the free plan. The stronger models, file uploads, images, and research have their own limits, which grow with each plan.
+
+What does that mean on a busy Thursday? Someone who sends dozens of short questions will rarely notice ChatGPT's limits. Someone who feeds Claude a stack of contracts all afternoon might meet the 5-hour one, and can wait, move up a plan, or pay for extra usage.
+
+## ChatGPT vs Claude Pricing
+
+The two companies now charge nearly the same for the plans most people buy.
 
 ![Claude plans page](/img/blog/shots/claude-pricing.webp)
 
-**Who wins:** Claude, by a small margin, if you pay for a year, since Pro drops to $17/month. ChatGPT, if you want a step below $20 with the Go plan or a step above $200 with Pro 500.
+**ChatGPT plans**
 
-## Team and Business Plans
+- **Free:** [$0](https://chatgpt.com/pricing/), with limited uploads, images, and research
+- **Go:** $8/month, and it may include ads
+- **Plus:** $20/month
+- **Pro:** from $100/month
+- **Business:** [$20/seat/month billed yearly](https://openai.com/business/pricing/) or $25 billed monthly, with Premium seats at $100 or $125
+- **Enterprise:** Custom pricing
 
-For a small business with a few users, the team plans cost almost the same.
+**Claude plans**
 
-ChatGPT Business costs $20 per user per month billed annually or $25 billed monthly for a Standard seat. It starts at 2 users. A Premium seat costs $100 per user per month billed annually or $125 billed monthly, with higher Work and Codex usage and no five-hour limit. You can mix Standard and Premium seats on one plan. Nonprofits can get up to 75% off Business or Enterprise. Enterprise has custom pricing and annual billing.
+- **Free:** [$0](https://claude.com/pricing), with usage limits
+- **Pro:** $17/month billed yearly ($200 up front) or $20 billed monthly
+- **Max:** $100/month
+- **Ultra:** $200/month
+- **Team:** $20/seat/month billed yearly or $25 billed monthly, with Premium seats at $100 or $125
+- **Enterprise:** $20/seat/month plus usage, with a 20-seat minimum
 
-Claude Team costs $20 per seat per month billed annually or $25 billed monthly for a Standard seat, for teams of 2 to 150. A Premium seat costs $100 per seat per month billed annually or $125 billed monthly, with 5x the usage of a Standard seat. You can mix both seat types too. The Team plan includes SSO, central billing, no model training on your content by default, and up to $500 a month in pooled API credits. Claude also offers a self-serve Enterprise plan at $20 per seat per month plus usage at API rates, billed annually with a 20 seat minimum, and a sales-assisted Enterprise plan with custom pricing.
-
-**Who wins:** The two are nearly tied on price. Claude Team includes SSO and no training on your content by default, and its pooled API credits help teams that also build with AI. ChatGPT Business is the better deal for nonprofits because of its discount.
-
-## Writing, Research, and Files
-
-Both assistants write, research, and work with files, but their strengths differ.
-
-ChatGPT offers deep research, file uploads, and data analysis. It makes images and holds voice chats, which helps if you need a social graphic or prefer to discuss an idea out loud. On Plus and up, Projects keep related chats and files together, and custom GPTs let you save a set of instructions for a job you repeat.
-
-Claude offers web search, file creation, and code running in chat. It creates documents, slides, spreadsheets, and other files, and Artifacts let you see and edit what it builds next to the chat. Claude Design, Slides, and Docs give those files their own space. Claude also keeps a memory across conversations and uses connectors to reach your apps and tools.
-
-For small business writing, either one can draft an email, a blog post, or a web page. You'll get better results if you start from a proven template, such as an About Us page or a voicemail greeting, and ask the assistant to adapt it to your business.
-
-Blog posts take more preparation, because you also need to know what people search for. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatgpt-vs-claude), from the team behind Morning Telos, works from both ChatGPT and Claude. It finds searches you're missing and writes the article in your brand's voice.
-
-**Who wins:** ChatGPT, if you need images and voice. Claude, if you mostly create finished documents, slides, and spreadsheets.
-
-## Longer Tasks, Coding, and App Integrations
-
-Both tools can also handle longer tasks and work inside other apps.
-
-ChatGPT runs scheduled tasks on Plus and up, and ChatGPT Work and Codex handle longer jobs and coding. Its extensions put ChatGPT inside Excel, Word, PowerPoint, and Google Sheets. It also connects to Google Drive, Slack, and Microsoft Teams.
-
-Claude lets paid users hand off and schedule tasks. Claude Code is its coding tool on paid plans. Claude in Chrome, Microsoft 365, Outlook, and Google Workspace lets you use the assistant in your browser, your email, and your files.
-
-**Who wins:** ChatGPT, if you work mostly in Excel and PowerPoint. Claude, if you work in Chrome, Outlook, or Google Workspace.
-
-## What a General AI Assistant Doesn't Do
-
-ChatGPT and Claude are strong at answering questions and drafting, but many tasks still need manual steps. For example, you paste in a customer email, get a reply, copy it into Gmail, and then repeat the process for the next one.
-
-Morning Telos handles that work inside your own apps. It gives a small business a team of 8 AI employees. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call, and follows up on every quote from your Gmail or Outlook. [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in Google Calendar or Calendly, books meetings, and sends reminders. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge. [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, answers questions about your business with real numbers from every connected app and assigns each task to the right AI employee.
-
-Morning Telos can also show you how these assistants describe your business. [Theseus](/ai-employees/ai-seo-specialist/) checks what ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews say when people ask about your type of business.
-
-Morning Telos is built for business work, so it won't replace a general assistant for every question. It has no phone answering or texting, and its 8 AI employees are ready-made, with no builder for custom agents. It costs $59/month with 4,000 AI credits, after a 14-day free trial and no card.
-
-![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
+For Juniper Table's six people, either team plan comes to $150 a month on monthly billing. ChatGPT's $8 Go plan is the cheapest paid step, so it's handy for someone who only wants a bit more room. If you're weighing up seats for a larger group, our guide to [Claude Team and Enterprise pricing](/blog/claude-pricing-for-teams/) works through the details.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=chatgpt-vs-claude)**
 
-## Which Should You Choose?
+## A Third Option That Works Inside Both
 
-- **Choose ChatGPT if:** you want to stay on a free plan, you make images or like voice chats, or you work in Excel, Word, and PowerPoint all day.
-- **Choose ChatGPT if:** you run a nonprofit and want a team plan, since Business offers up to 75% off.
-- **Choose Claude if:** you create documents, slides, and spreadsheets, or you write code.
-- **Choose Claude if:** you work in Chrome, Outlook, or Google Workspace and want the assistant built in, or you want to pay for a year at $17/month.
-- **Choose Morning Telos if:** you want an AI team that works inside your inbox, calendar, CRM, and social accounts for one flat monthly price.
+Morning Telos is an AI assistant for a whole company that handles the everyday work around customers. Telos sorts Gmail or Outlook, drafts replies, follows up on quotes, books meetings, and builds automations from a chat. Nothing goes out until a person approves it.
+
+![Open quotes and a drafted follow-up in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
+
+It connects to your chat tool as well, so you don't have to choose. Nadia could ask, "Ask Telos: which event quotes are still open?" from [ChatGPT](/how-to/use-telos-in-chatgpt/) or [Claude](/how-to/use-telos-in-claude/), and get the list from Juniper Table's own apps.
+
+The price is $59 a month for the whole team, with 4,000 AI credits. It has honest limits, too. Telos doesn't answer phones or send texts, and it won't write a 40-page report as nicely as Claude will.
+
+If your writing is mostly blog articles, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatgpt-vs-claude) is worth a look beside either one. It shows what ChatGPT, Claude, and Google's AI say about your brand, then drafts articles for the searches you're missing. It starts at $39 a month, and the entry plan covers one person and one site.
+
+## Which Should You Choose: ChatGPT or Claude?
+
+- **Pick ChatGPT if** your week jumps between questions, images, voice chats, and research.
+- **Pick ChatGPT if** you want a generous free plan before you pay for anything.
+- **Pick Claude if** you write proposals, reports, or policies that run past a few pages.
+- **Pick Claude if** you or a coworker writes code most days.
+- **Pick Morning Telos if** the thing that slips is the reply, the reminder, or the follow-up.
+
+Still unsure? Use both free plans for three days on the same real tasks. Notice which answer you copy without fixing, because that's the one that will save you time in March.
 
 [[OFFER]]
 
 ## Conclusion
 
-ChatGPT and Claude are close on price, and both are strong at writing and research. Choose ChatGPT for its free plan, images, voice, and Office add-ons. Choose Claude for building files, coding, and working inside Chrome, Outlook, and Google Workspace.
+ChatGPT is the broader assistant, and Claude is the more patient one with long, careful work. At the same price per seat, you can let the job decide, and either can serve you well.
 
-Neither one replaces a tool that replies to leads, answers customers, and books meetings in your own apps.
+A good assistant should also fit the way your team already works, so test it with your own files and your own inbox. If you find that writing is fine and following up is the struggle, [Morning Telos](/) can carry that part for the whole team, with a 14-day free trial and no card.
 
-If you need that kind of help, [Morning Telos](/) gives you a team of eight AI employees for sales, support, scheduling, and marketing. You can try it free for 14 days, with no card.
+Start with one task you'd love to stop doing by hand. You'll know within a week which tool deserves a place in your day.

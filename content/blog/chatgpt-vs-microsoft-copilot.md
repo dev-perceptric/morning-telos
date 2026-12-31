@@ -1,170 +1,176 @@
 ---
-title: "ChatGPT vs Microsoft Copilot: Which AI Assistant Is Best? (2027)"
-description: "ChatGPT vs Microsoft Copilot in 2027: compare free plans, team pricing, Office features, research, and privacy to choose the right AI assistant for work."
+title: "ChatGPT vs Microsoft Copilot: Which Is Best? (2027)"
+description: "ChatGPT vs Microsoft Copilot for a Microsoft 365 company in 2027: work files, Excel, Outlook, privacy, usage billing and the real price for each person."
 category: comparisons
-date: 2027-02-04
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-02-04'
+cover: ChatGPT vs Microsoft Copilot
 image: /img/blog/chatgpt-vs-microsoft-copilot.webp
-image_alt: "Statue of Alexander beside screenshots of ChatGPT and Microsoft Copilot"
-team: [alexander, irene, midas]
+image_alt: "ChatGPT vs Microsoft Copilot, over a pixel sunrise"
+team:
+- theseus
+- leo
 faqs:
-  - q: "Is ChatGPT better than Microsoft Copilot?"
-    a: "ChatGPT is better for open-ended work such as brainstorming, research, images, and building small custom assistants. Microsoft Copilot is better when the answer depends on your own files, because it can read your Outlook mail, Teams chats, and SharePoint documents. If your company already uses Microsoft 365, Copilot usually saves more copying and pasting."
-  - q: "Which is cheaper, ChatGPT or Microsoft Copilot?"
-    a: "Microsoft Copilot is cheaper for one person. Microsoft 365 Personal with Copilot costs $9.99/month, and ChatGPT Plus costs $20/month. Team prices are close. ChatGPT Business starts at $20 per user each month billed annually. Copilot Business costs $21 per user each month paid yearly, on top of a Microsoft 365 business plan."
-  - q: "Can I switch from ChatGPT to Microsoft Copilot?"
-    a: "Yes, and your documents stay where they are. Save the prompts you use most into a Word file first, because they don't transfer automatically. Custom GPTs need to be rebuilt as agents in Copilot. Test it with two or three people for a month before you move everyone."
-  - q: "Are ChatGPT and Microsoft Copilot free?"
-    a: "Yes, both ChatGPT and Microsoft Copilot have a free version. ChatGPT Free includes unlimited text chats, with smaller limits on uploads, images, voice, and deep research. Copilot's free chat works with a signed-in Microsoft account. Answers that use your company's own files and email require a paid Copilot plan, and that's the main reason most businesses choose it."
-  - q: "Which is best for small businesses that need more than an AI assistant?"
-    a: "Morning Telos is a good fit for small businesses that want complete tasks handled, such as lead replies, support emails, and bookings. It's an AI team that covers sales, support, scheduling, and marketing. If you mainly want help with Word files and spreadsheets, choose Microsoft Copilot."
+- q: Is Microsoft Copilot the same as ChatGPT?
+  a: No, though they're related. Microsoft Copilot uses OpenAI models among others, so some answers can feel alike. The difference is what's around the model. Copilot sits inside Word, Excel, Outlook, and Teams and can use your work files as background. ChatGPT is its own app, with more freedom and fewer ties to one office suite.
+- q: Can ChatGPT read my Outlook email and SharePoint files?
+  a: It can read Outlook email and connect to Microsoft 365 once you or your administrator allow it. Some Microsoft permissions need approval from your company's admin, and each action, such as sending, is switched on separately. Plan a short session with IT for the first setup, and the rest of the team can follow quickly.
+- q: Is Copilot worth paying for if I already have ChatGPT?
+  a: It can be, for people who spend hours in Excel, Outlook, and Teams. For everyone else, ChatGPT plus the free Copilot Chat in eligible Microsoft 365 plans may be plenty. Give the paid Copilot to two or three heavy users for its one-month trial, then ask how often they reached for it.
+- q: Which one is safer for a company to use?
+  a: Both have business versions that keep your data out of model training by default. Copilot keeps work inside your Microsoft 365 setup and follows its permissions, which many IT teams like. ChatGPT Business has single sign-on and admin controls of its own. The riskiest option is staff using personal accounts without anyone knowing.
+- q: Which assistant helps a small company keep up with candidates and clients?
+  a: Morning Telos does this well. Telos sorts Outlook or Gmail, drafts the replies, follows up when people go silent, and books meetings, and you approve what's sent. It costs $59 a month for the whole team. For building a complex Excel model, Copilot is the one to choose.
 offer:
-  kicker: "Morning Telos"
-  title: "AI Help for Leads and Customer Email"
-  text: "Midas replies to leads, Irene answers customers, and Alexander reports on your week with real numbers."
+  kicker: Morning Telos
+  title: Follow-ups that don't depend on memory
+  text: Telos works with Outlook, Teams, and your other apps to prepare replies and reminders for the whole team. You approve each one.
   points:
-    - "Works in Outlook and Gmail"
-    - "Learns your business from your website"
-    - "One price for the workspace"
-    - "14-day free trial, no card"
-  cta: "Start your free trial"
+  - Outlook and Gmail sorted
+  - Meetings booked and noted
+  - One price for the whole team
+  - 14-day free trial, no card
+  cta: Start your free trial
 ---
-> **Short answer:** Microsoft Copilot is the better choice if your team already works in Outlook, Word, Excel, and Teams, because it can use what's in those files. ChatGPT is the better general assistant for research, ideas, images, and custom assistants, and its free plan includes unlimited text chats. If you want leads and customers answered for you, consider Morning Telos, since neither assistant was built for that.
 
-ChatGPT and Microsoft Copilot are both AI assistants for writing, research, and analysis, but they work in different places. [ChatGPT](https://chatgpt.com/) is a separate app with add-ins for popular office tools. [Microsoft Copilot](https://www.microsoft.com/en-us/copilot/solutions/business) is built into the Microsoft 365 apps and can use the files, emails, and meetings you keep there.
+> **Short answer:** Choose Microsoft Copilot if your team spends the day in Excel, Outlook, and Teams and wants help inside those apps. Choose ChatGPT if people want a stronger all-round assistant for ideas, writing, research, and images. A Microsoft 365 company can start with the Copilot Chat it may already have, then pay for whichever one people miss.
 
-This guide compares ChatGPT vs Microsoft Copilot for small businesses and teams. It covers file access, documents and meetings, research, custom assistants, privacy, and price. AI model choice matters less than it did, since Copilot now lets you choose between several models.
+ChatGPT vs Microsoft Copilot is a choice many Microsoft 365 companies face twice. First the staff ask for ChatGPT, because they use it at home. Then IT points out that Copilot already comes with Outlook.
 
-You'll also find costs for one person and for a team of five, along with recommendations by situation.
+Both sides have a fair point. This guide helps you settle it with a real set of tasks, the monthly cost per person, and a small trial you can run without upsetting anyone.
 
-**ChatGPT is a general AI assistant from OpenAI for writing, research, images, and custom helpers, while Microsoft Copilot is an AI assistant built into Microsoft 365 that works with your company's own files and email.**
+We'll follow one company through the decision, from the first "can we use this?" email to the final seat count.
 
-## ChatGPT vs Microsoft Copilot at a Glance
+**ChatGPT is a general AI assistant that works in its own app and connects to others, while Microsoft Copilot is an AI assistant built into Microsoft 365 that works with your company's own files, email, and meetings.**
+
+## ChatGPT vs Microsoft Copilot Comparison
 
 | | ChatGPT | Microsoft Copilot |
 |---|---|---|
-| Best for | Research, ideas, images, and custom assistants | Teams that work in Outlook, Word, Excel, and Teams |
-| Starting price | [$20/month](https://chatgpt.com/pricing/) for Plus | [$9.99/month](https://www.microsoft.com/en-us/copilot/solutions/individuals) with Microsoft 365 Personal |
-| Team price | $20/user/month billed annually, from 2 users | [$21/user/month paid yearly](https://www.microsoft.com/en-us/copilot/solutions/business), added to a Microsoft 365 plan |
-| Free version | Unlimited text chats, limited extras | Chat with a Microsoft account |
-| Ways to test it | Start on the free plan | One-month free trial, card needed |
-| Reads your work files | Through connected apps and uploads | Built in for Microsoft 365 files, mail, and meetings |
-| Build your own helpers | Custom GPTs | Agent Builder and Copilot Studio |
-| AI that does the work | Scheduled tasks, ChatGPT Work, and Codex | Cowork for multi-step jobs |
+| Best for | Ideas, writing, research, and images | Work inside Microsoft 365 apps |
+| Where you use it | Web, desktop, and phone apps | Word, Excel, PowerPoint, Outlook, Teams, and its own app |
+| Free option | Free plan for anyone | Copilot Chat with eligible Microsoft 365 plans |
+| Team price | [$20/seat/month billed yearly](https://openai.com/business/pricing/) or $25 monthly | [$21/user/month billed yearly](https://www.microsoft.com/en-us/copilot/pricing/business) or $25.20 monthly |
+| Office apps included | No | In the bundles, from $23.50/user/month billed yearly |
+| Knows your work files | When you connect or upload them | Yes, following your Microsoft permissions |
+| Longer jobs on its own | Dots, included on Business | Cowork, billed by use |
+| Team size | 1 to 200 on Business | Up to 300 on business plans |
 
 ![ChatGPT homepage](/img/blog/shots/chatgpt.webp)
 
 ![Microsoft Copilot homepage](/img/blog/shots/copilot.webp)
 
-## Access to Your Work Files
+## What Is the Difference Between ChatGPT and Copilot?
 
-Where you store your files is often the deciding factor between these two tools.
+The main difference is where the help happens. ChatGPT is a place you go. Copilot is a button in the app you're already using.
 
-Copilot can search your Microsoft 365 data directly. For example, if a client asks what you agreed on in October, you can ask Copilot in Outlook. It looks through your mail, the Teams meeting, and the proposal in SharePoint, then answers with the context it found. Microsoft calls the technology behind this Work IQ. People [only see files they already have permission to view](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy), so review your SharePoint sharing settings before you turn it on.
+Think of ChatGPT as a clever friend at the next desk. You turn, explain what's going on, and get a thoughtful answer. Copilot is closer to a colleague who's read the shared drive, so you explain less, and their suggestions stay nearer to what's in the files.
 
-ChatGPT can do the same with more setup. You connect Google Drive, Slack, or Teams, or you upload the proposal yourself. Once it has the material, it's excellent at reading and explaining it.
+Neither style is better in general. It depends on whether your hard part is thinking of something new or finding what's already there.
 
-If your business uses Google Drive and Slack, ChatGPT is the better fit. Copilot has little to work with outside Microsoft's apps.
+## ChatGPT vs Copilot for Writing and Ideas
 
-**Who wins:** Copilot for Microsoft 365 teams. ChatGPT for everyone else.
+ChatGPT is the better thinking partner for most people. It's easy to go back and forth with, it handles unusual requests well, and it makes images when words aren't enough.
 
-## Documents, Spreadsheets, and Meetings
+Our example is Brightwater Staffing, a made-up agency with twenty people that finds warehouse and office workers for local employers. Everyone has Microsoft 365, and half the team already uses ChatGPT on personal accounts.
 
-Copilot works inside the Microsoft apps you already use. It drafts in Word, builds slides in PowerPoint, explains data in Excel, and summarizes long threads in Outlook. In Teams, it summarizes a meeting you missed, including what was decided.
+Marcus, a recruiter, needs a job ad for a night-shift supervisor. Night shifts are hard to sell, so he asks ChatGPT for five honest angles. One of them starts with the question a parent might be asking: "Could I be home for the school run?" That's the ad he uses.
 
-ChatGPT now offers extensions for Excel, Word, PowerPoint, and Google Sheets, so you can work on an open file without switching windows. You may still prefer the main ChatGPT screen for a first draft, because a full chat has more space for revisions than a sidebar.
+Copilot can write the ad as well, right in Word. Its version would likely lean on the agency's previous ads, which is helpful for consistency and less helpful for a fresh idea.
 
-To compare them, take one document you wrote last week and ask each tool to make a second version for a different client. Within ten minutes, you'll see which one fits the way you work.
+**Better fit:** ChatGPT.
 
-**Who wins:** Copilot, because of its meeting and email features. The two are closer for documents.
+## ChatGPT vs Copilot in Excel, Word, and Outlook
 
-## Research, Ideas, and Images
+Copilot is the easier choice inside Microsoft's own apps. It reads the open file, the email thread, and the meeting, and it puts the result where you need it.
 
-ChatGPT is strong at open-ended questions, such as "Should I add a maintenance plan to my cleaning business?" Deep research reads many web pages and returns a report with sources. Voice chat lets you discuss an idea out loud. It also creates images, so you can make a rough flyer or a product mock-up from a few sentences.
+Brightwater's finance lead, Dee, has a workbook with every placement since January. In Excel, she can ask Copilot which clients pay late and see the answer beside her data. In Outlook, she can have a nine-message thread boiled down to two lines before a call.
 
-Copilot does research as well. Its paid plans include ready-made agents for research and data analysis, along with image creation. Its answers tend to draw on your work data, which helps with a sales report but is less useful for a new idea.
+ChatGPT has extensions for Excel, Word, and PowerPoint, so it's no longer locked out of those files. You can also upload a workbook and get an excellent explanation of it. It just takes an extra step, and people tend to skip extra steps by Wednesday.
 
-**Who wins:** ChatGPT, especially for early-stage research and ideas.
+**Better fit:** Copilot.
 
-## Longer Tasks and Custom Assistants
+## ChatGPT vs Copilot for Meetings
 
-Both tools can handle multi-step tasks as well as single questions.
+Copilot is the simple answer if you meet in Teams. It can recap a call you joined late, list who agreed to do what, and draft the follow-up.
 
-ChatGPT Plus includes Projects for keeping a job's files and chats together, scheduled tasks that run a prompt at a set time, and custom GPTs that use your own notes. ChatGPT Work and Codex take on longer jobs and coding.
+ChatGPT's dots can take notes through a Mac's microphone and audio without joining the call. That feature is still rolling out to Business and Enterprise users in the Mac app, so a Windows office shouldn't count on it yet.
 
-Copilot's Cowork plans and carries out multi-step tasks across Microsoft apps while you monitor it. Agent Builder creates simple agents from a description, and Copilot Studio has more options for companies with IT help. Some of these advanced features bill by usage on top of your seat price, so ask whoever manages your Microsoft account to monitor usage in the first month.
+**Better fit:** Copilot for Teams calls.
 
-Neither assistant runs a full marketing campaign, since someone still has to send the emails and publish the posts. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatgpt-vs-microsoft-copilot), from the team behind Morning Telos, plans and sends campaigns, and you can use it from inside your ChatGPT chat.
+## Privacy and Personal Accounts
 
-**Who wins:** ChatGPT for quick personal helpers. Copilot for company-wide agents that IT can manage.
+The biggest risk at Brightwater is already happening. Ten people are pasting candidates' phone numbers into personal accounts that nobody manages.
 
-## Privacy and Admin
+Paid business versions fix most of this. ChatGPT Business and Copilot's business plans both leave company data out of model training by default, and both let an admin add and remove people. That last part matters on the day someone leaves for a competitor.
 
-Copilot's business plans include Enterprise Data Protection and use the same admin center your IT staff already manage. Business Premium adds device management and phishing protection. These controls matter most for law firms, clinics, and other businesses with strict file rules.
-
-ChatGPT Business gives a company its own workspace with admin controls. On personal plans of either tool, check the data settings before you paste in any client information.
-
-**Who wins:** Copilot, for companies that already manage Microsoft 365.
+Banning everything rarely works, because the helpful tool is one browser tab away. It's kinder and safer to offer an approved option and write down what can't be shared. Our [AI policy template](/blog/ai-policy-template/) gives you a starting page, and [this guide to shadow AI](/blog/shadow-ai/) explains how to bring personal use into the open without blaming anyone.
 
 ## ChatGPT vs Microsoft Copilot Pricing
 
-The table below shows what you'd pay in three common situations, using regular prices.
+For a team, the two cost almost the same per person. The extras are what set them apart.
 
-| Your situation | ChatGPT | Microsoft Copilot |
-|---|---|---|
-| Just you | $20/month for Plus | $9.99/month for Microsoft 365 Personal |
-| Team of 5 already on Microsoft 365 | $100/month | $105/month on top of your current plan |
-| Team of 5 with no office apps yet | $100/month plus office apps | $117.50/month for Business Standard with Copilot |
+![Microsoft Copilot plans page](/img/blog/shots/copilot-pricing.webp)
 
-ChatGPT plans:
+**ChatGPT plans**
 
-- **Free:** $0, unlimited text chats with limits on uploads, images, voice, and deep research
-- **Plus:** [$20/month](https://chatgpt.com/pricing/), billed monthly
-- **Pro:** From $100/month for heavy use
-- **Business:** $20/user/month billed annually or $25/user/month billed monthly, from 2 users
+- **Free:** [$0](https://chatgpt.com/pricing/)
+- **Go:** $8/month
+- **Plus:** $20/month
+- **Pro:** from $100/month
+- **Business:** [$20/seat/month billed yearly](https://openai.com/business/pricing/) or $25 billed monthly, with a $100 or $125 Premium seat for heavy users
 - **Enterprise:** Custom pricing
 
-![Microsoft Copilot plans page](/img/blog/shots/copilot-plans.webp)
+**Microsoft Copilot plans**
 
-Microsoft Copilot plans:
+- **Copilot Chat:** Included with eligible Microsoft 365 plans
+- **Microsoft 365 Personal:** [$9.99/month](https://www.microsoft.com/en-us/copilot/pricing/individuals), for one person
+- **Microsoft 365 Premium:** $19.99/month
+- **Copilot Business:** [$21/user/month billed yearly](https://www.microsoft.com/en-us/copilot/pricing/business) or $25.20 billed monthly
+- **Business Standard with Copilot:** $23.50/user/month billed yearly or $28.20 billed monthly
+- **Business Premium with Copilot:** $32/user/month billed yearly or $38.40 billed monthly
+- **Enterprise:** [$30/user/month billed yearly](https://www.microsoft.com/en-us/copilot/pricing/enterprise)
 
-- **Microsoft 365 Personal:** [$9.99/month](https://www.microsoft.com/en-us/copilot/solutions/individuals) for one person
-- **Microsoft 365 Premium:** $19.99/month, with higher AI limits and Cowork
-- **Copilot Business:** [$21/user/month paid yearly](https://www.microsoft.com/en-us/copilot/solutions/business), added to a business plan you already have
-- **Business Standard with Copilot:** $23.50/user/month paid yearly, with the Office apps and business email
-- **Business Premium with Copilot:** $32/user/month paid yearly, with stronger security
+Watch for two things. Copilot's $21 plan is an add-on, so you still need Microsoft 365 underneath it. And its most advanced features, including Cowork, are billed by use on top of the seat, though an admin can set the limit or turn them off.
 
-Microsoft sometimes runs discounts, so you may see a lower price at checkout. Business plans renew each year, and you have 7 days after the paid plan starts to cancel for a prorated refund. For that reason, buy a few seats first and add more once people are using them.
+If Brightwater gave all twenty people the $21 add-on, that would be $420 a month. Giving it only to the six people who live in Excel and Teams would cost $126. The other fourteen could use Copilot Chat, and see whether they ever ask for more.
 
-**Who wins:** Copilot for one person, and for teams that also need Office apps. ChatGPT for teams that want to pay month to month.
+## A Two-Week Trial Plan
+
+A short trial with real work will settle this better than any feature list. Here's a version that doesn't need a project manager.
+
+1. **Pick four people with different jobs.** Include one skeptic, because their complaints will be the most useful.
+2. **Give two of them ChatGPT Business and two of them paid Copilot.** Copilot has a one-month trial that needs a card, so put the end date in your calendar.
+3. **Swap after a week.** People often prefer the first tool they learn, and swapping evens that out.
+4. **Ask one question at the end:** "Which one would you be annoyed to lose?" It gets a clearer answer than a survey.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=chatgpt-vs-microsoft-copilot)**
 
-## An Alternative for Lead and Customer Replies: Morning Telos
+## When Neither One Is Quite the Right Fit
 
-An AI assistant helps you work faster, but you still handle each step. You open the email, ask for a draft, edit it, and send it. On a day with 40 emails, you repeat that process 40 times.
+Recruiting has a problem that good writing alone won't fix. A candidate says yes on Monday, waits for the shift details, hears nothing, and takes another job on Thursday.
 
-![Morning Telos Contacts page with a lead's history and a follow-up ready to approve (Example data)](/img/blog/shots/morning-telos-contacts.webp)
+Morning Telos is an AI assistant for whole teams that helps with that waiting. Telos reads new mail in Outlook, drafts the reply, books the interview, and lists who hasn't heard back. It connects to [Microsoft Teams](/integrations/microsoft-teams/), Excel, and more than 650 other apps, and every message waits for your approval.
 
-Morning Telos is a team of AI employees for small businesses that want those tasks handled. Midas replies to new leads from your Outlook or Gmail and follows up on quotes. [Irene](/ai-employees/ai-customer-support/) answers customer questions using information about your business and passes refunds and upset customers to you. [Alexander](/ai-employees/ai-chief-of-staff/) answers questions such as "How did we do this week?" with real numbers from your connected apps, then assigns the next tasks to the team.
+![A sorted inbox with a drafted reply in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
-Morning Telos doesn't write Word files, build decks, or summarize Teams calls, so many owners use an assistant as well. The plan is [$59/month](https://chat.morningtelos.com/#signup) for the workspace. For more detail, read [Morning Telos vs Microsoft Copilot](/blog/morning-telos-vs-microsoft-copilot/).
+For Brightwater, all twenty people would share one $59 plan with 4,000 AI credits a month. A busy team that size may need the $149 plan with 10,000 credits. It won't build Dee's Excel model or phone a candidate, so it pairs well with whichever assistant you choose here.
 
-## Which AI Assistant Should You Choose?
+On the client side, agencies that win new employers through outreach might also look at [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=chatgpt-vs-microsoft-copilot). It's a CRM for B2B sales teams that finds contacts and updates deals from calls and email. At $59 a seat each month billed yearly, it's best kept for the people who sell.
 
-- **Choose Microsoft Copilot if:** your mail, files, and meetings are in Microsoft 365 and you want answers that use them.
-- **Choose ChatGPT if:** you want one flexible tool for research, writing, images, and voice, or your company uses Google and Slack.
-- **Stay on a free plan if:** you only ask a few questions a week. Both free versions are good enough to learn with.
-- **Choose Morning Telos if:** your main problem is unanswered messages and unbooked calls, and you want an AI team to handle them.
+## Which Should You Choose: ChatGPT or Microsoft Copilot?
 
-If you're considering other assistants, read [ChatGPT vs Claude](/blog/chatgpt-vs-claude/). The list of [AI tools for Microsoft 365](/blog/best-ai-tools-for-microsoft-365/) covers other tools that work with Outlook and Teams.
+- **Pick ChatGPT if** your team wants help with ideas, research, and first drafts more than with office files.
+- **Pick ChatGPT if** you use a mix of apps, or expect to change them.
+- **Pick Copilot if** Excel, Outlook, and Teams take up most of the day.
+- **Pick Copilot if** IT wants everything to stay under your Microsoft settings.
+- **Pick Morning Telos if** people are waiting for replies and nobody can see who.
 
 [[OFFER]]
 
 ## Conclusion
 
-Microsoft Copilot is the better choice for teams that already pay for Microsoft 365, because it can use your files and meetings. ChatGPT is the better choice for research, creative work, and anyone who doesn't want a yearly contract.
+A Microsoft 365 company doesn't have to pick one tool for everyone. Copilot earns its price for people who work in Office files all day, and ChatGPT is a joy for people who write, plan, and imagine.
 
-Before you buy seats for everyone, run a one-month test. Give each tool to two people, ask them to record the time they save, and compare the results.
+After that, check on the everyday follow-up, because it belongs to everyone and so it often belongs to no one. [Morning Telos](/) can prepare those messages for the whole team, and you can try it for 14 days without a card.
 
-If you spend most of your time answering leads and customers, Morning Telos is the strongest option. Midas and Irene write those replies from your own inbox, for one flat monthly price. The free trial lasts 14 days.
+Send one email today: ask your team which assistant they already use. The answers might surprise you, and they'll make the next step much easier.

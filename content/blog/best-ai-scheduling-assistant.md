@@ -1,536 +1,414 @@
 ---
-title: "15 Best AI Scheduling Assistants in 2027"
-description: "Compare the 15 best AI scheduling assistants in 2027: which ones email guests for you, answer the phone, or protect your focus time, and what each one costs."
+title: "11 Best AI Scheduling Assistants in 2027"
+description: "Compare the 11 best AI scheduling assistants in 2027: tools that book by email, answer the phone, or plan your day, with real prices, pros, and cons."
 category: best-tools
 date: 2027-02-10
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+cover: "AI Scheduling Assistants"
 image: /img/blog/best-ai-scheduling-assistant.webp
-image_alt: "Statue of Cleo beside screenshots of Reclaim.ai, RiseLocale, and Howie"
-team: [cleo, midas]
-list_heading: "15 Best AI Scheduling Assistants in 2027"
+image_alt: "AI Scheduling Assistants, over a pixel sunrise"
+team: [cleo]
+list_heading: "11 Best AI Scheduling Assistants in 2027"
 entry_label: "Assistant"
 entries:
   - name: "Morning Telos"
-    url: "https://morningtelos.com/demo/app/"
-    shot: /img/blog/shots/morning-telos-meetings.webp
-    shot_alt: "Morning Telos Meetings page where the owner asks Cleo to make a booking link (example data)"
-    known_for: "Scheduling plus sales and support help"
-    best_for_short: "Small businesses that book clients"
-    price_short: "From $59/month"
+    url: "https://morningtelos.com/"
+    shot: /img/blog/shots/morning-telos.webp
+    shot_alt: "Morning Telos homepage"
+    known_for: "Booking from an email thread"
+    best_for_short: "Small businesses that meet customers"
+    price_short: "$59/month for the team"
     body: |
-      Morning Telos is an AI scheduling assistant for small businesses that book meetings with clients. You can type "find Dana 30 minutes this week," and Cleo checks your calendar and writes the message. Midas, the sales rep, can also find a lead who stopped replying and ask for a time to meet. Once you trust Cleo's messages, you can let her send them on her own.
+      Morning Telos is an AI assistant for small businesses that can turn a "when are you free?" email into a booked meeting. It reads the thread, checks your calendar, and drafts a reply with times that work. Once you approve and the customer answers, the invite can go out. It can also prepare a reminder the day before, which helps with no-shows. Scheduling is only one of its jobs, so the same assistant can write up a recorded call or chase a quote afterward.
+
+      ![Tomorrow's visits and a reminder email waiting for approval in Morning Telos (example data)](/img/blog/shots/app-visit-reminders.webp)
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-scheduling-assistant)**
 
       **Pros**
 
-      - Ask [Cleo](/ai-employees/ai-scheduling-assistant/) for a meeting in plain language
-      - [Midas](/ai-employees/ai-sales-rep/) finds leads worth a meeting
-      - You decide when Cleo can send without asking
-      - Works with Google Calendar and Calendly
-      - 14-day free trial, no card needed
+      - Finds open times and [drafts the reply](/ai-employees/ai-scheduling-assistant/)
+      - Prepares reminders before visits
+      - Works with [Google Calendar](/integrations/google-calendar/), Outlook, and Calendly
+      - Handles email and [follow-up](/ai-employees/ai-sales-rep/) too
+      - One price for the whole team
 
       **Cons**
 
-      - Doesn't join your calls to take notes
-      - Clients can't call or text it
+      - It works by email and chat, so phone and text bookings need another tool
+      - It won't rearrange your whole task list each time a meeting moves, as Motion does
 
       **Pricing**
 
-      - Free trial: 14 days, no card
-      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-scheduling-assistant)
-      - 10,000 credits: $149/month
-    best_for: "Small businesses that want help with client meetings, from the first reply to the reminder."
+      - Free trial: 14 days, no card, 1,000 credits
+      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-scheduling-assistant) with 4,000 credits for the whole team
+      - More credits: $149/month for 10,000 or $295/month for 20,000
+    best_for: "Small businesses that book customers by email and want help before and after the meeting."
 
   - name: "Reclaim.ai"
     url: "https://reclaim.ai/"
     shot: /img/blog/shots/reclaim-home.webp
-    known_for: "Protects your focus time"
-    best_for_short: "Teams with too many meetings"
+    known_for: "Protecting time for real work"
+    best_for_short: "Teams with crowded calendars"
     price_short: "Free, or $10/seat/month"
     body: |
-      [Reclaim.ai](https://reclaim.ai/) is an AI scheduler for people who need to protect their work time from meetings. You tell it what you need, such as two hours for writing and a lunch break. It finds the time, blocks it, and moves things when a new call is booked. Weekly team calls can move to a better slot automatically, and you can resolve conflicts through chat. It manages only your side of the calendar, so clients see just a booking link.
+      [Reclaim.ai](https://reclaim.ai/) is a calendar app from Dropbox that defends time for focus, habits, and breaks. Tell it you want six hours a week for deep work, and it finds the space, then moves the block when a meeting lands on top. It also makes booking links and finds times for repeat team meetings. Compared with Morning Telos, it looks inward at your own week. It won't write to a customer for you.
 
       **Pros**
 
-      - Protects lunch, focus time, and habits
-      - Moves flexible team meetings automatically
-      - Chat to resolve scheduling conflicts
-      - Works with Google Calendar and Outlook
-      - Free Lite plan for one person
-
-      **Cons**
-
-      - Planning further ahead requires a paid seat
-      - Doesn't email clients to agree on a time
-      - Your calendar may change more often than you're used to
-
-      **Pricing**
-
-      - Lite: [$0](https://reclaim.ai/pricing), plans 1 week ahead
-      - Starter: $10/seat/month billed yearly or $12/seat/month billed monthly
-      - Business: $15/seat/month billed yearly or $18/seat/month billed monthly
-      - Enterprise: $22/seat/month billed yearly
-    best_for: "Managers and small teams on Google or Outlook who want to protect time for focused work."
-
-  - name: "RiseLocale"
-    url: "https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-scheduling-assistant"
-    shot: /img/blog/shots/riselocale.webp
-    known_for: "AI scheduling by phone"
-    best_for_short: "Businesses that book by phone"
-    price_short: "14-day free trial"
-    body: |
-      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-scheduling-assistant), from the team behind Morning Telos, is an AI phone agent that schedules visits during the call. Callers don't need a link or a form, which older customers often appreciate. It speaks English and Spanish, books the visit, and texts the details to the caller. It takes about 15 minutes to go live. Most assistants on this list work from email, so RiseLocale suits businesses whose customers prefer to call.
-
-      **Pros**
-
-      - Callers book by talking, with no link or form
-      - Understands English and Spanish
-      - Texts the details after the call
-      - Live in about 15 minutes
-      - 14-day free trial
-
-      **Cons**
-
-      - You may need to ask for a quote on the plans
-      - Doesn't manage meetings that start by email
-      - Medical offices should check privacy rules before starting
-
-      **Pricing**
-
-      - Free trial: [14 days](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-scheduling-assistant)
-      - Single: 1 location, monthly price
-      - Multi-location: 2 to 19 locations, monthly price for each
-      - Enterprise: 20 or more locations, contact sales
-    best_for: "Clinics, garages, and home services whose customers prefer to book by phone."
-
-  - name: "Howie"
-    url: "https://howie.com/"
-    shot: /img/blog/shots/howie.webp
-    known_for: "An assistant you copy on emails"
-    best_for_short: "Founders and dealmakers"
-    price_short: "$25/month"
-    body: |
-      [Howie](https://howie.com/) is an AI scheduling assistant that you copy on an email thread. Say "Howie can find us a time," and it offers slots, handles replies such as "actually, could we do Thursday?", and reminds guests who don't answer. You can give it a name and an address at your own company. Howie is now part of Google Labs. One workspace price covers the whole team, with each task using shared credits.
-
-      **Pros**
-
-      - Handles long group threads
-      - Follows up with people who don't reply
-      - Can use your own company address
-      - Unlimited teammates on one price
-      - $25 in free credits to start
-
-      **Cons**
-
-      - Busy months use up credits faster
-      - Schedules only, so you handle the sales follow-up
-      - Needs clear rules about your week to work well
-
-      **Pricing**
-
-      - Free credits: [$25](https://howie.com/) to start
-      - Team: $25/month per workspace, 1,250 shared credits
-      - Larger credit pools: Up to $2,500/month
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Founders, investors, and recruiters who set up a lot of outside meetings by email."
-
-  - name: "Skej"
-    url: "https://skej.com/"
-    shot: /img/blog/shots/skej.webp
-    known_for: "Choice of assistant personalities"
-    best_for_short: "Solo professionals who care about tone"
-    price_short: "Free, or $15/user/month"
-    body: |
-      [Skej](https://skej.com/) is an AI scheduler for people who care about the tone of their assistant's messages. You choose a character, from formal to playful, and that persona writes to your guests. It works over email, text, WhatsApp, or Slack, and it can reschedule and cancel meetings. The booking link also has a chat box, so a guest can ask "Is this in person?" before picking a time. The email assistant is free for a week and then needs the Pro plan.
-
-      **Pros**
-
-      - Choose the tone your guests see
-      - Reschedules and cancels meetings
-      - Booking page can answer questions
-      - Works in Slack, WhatsApp, and text
-      - Free plan with a booking link
-
-      **Cons**
-
-      - The email assistant is a paid feature after the first week
-      - Covers scheduling only, with no other admin
-      - A playful persona may not suit every client
-
-      **Pricing**
-
-      - Free: [$0](https://skej.com/pricing), 1 booking link
-      - Pro: $15/user/month billed yearly
-      - Premium: $23/user/month billed yearly
-      - Enterprise: Contact sales
-    best_for: "Consultants, creators, and recruiters who want a scheduling assistant with a friendly tone."
-
-  - name: "Motion"
-    url: "https://www.usemotion.com/"
-    shot: /img/blog/shots/motion.webp
-    known_for: "Schedules tasks as well as meetings"
-    best_for_short: "Agencies with deadlines"
-    price_short: "$19/seat/month"
-    body: |
-      [Motion](https://www.usemotion.com/) is a scheduling tool for teams that need to plan work as well as meetings. Give it a task, a deadline, and a time estimate, and it finds the hours. When a client call is added, it rearranges the day, and you can see early if a deadline is at risk. It also has a booking page and takes meeting notes. It has more features than a plain scheduler, so setup takes longer.
-
-      **Pros**
-
-      - Finds and protects time for work
-      - Warns you when a deadline looks tight
-      - Notes from meetings turn into tasks
-      - Whole team's workload in one view
-      - Free trial to see it in action
-
-      **Cons**
-
-      - The trial requires card details
-      - Doesn't reply to leads or book them by email
-      - Only works well if you add tasks regularly
-
-      **Pricing**
-
-      - Free trial: Yes, with billing details
-      - Pro AI: [$19/seat/month billed yearly](https://www.usemotion.com/pricing) or $29/seat/month billed monthly
-      - Business AI: $29/seat/month billed yearly or $49/seat/month billed monthly
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Agencies and project teams that need to see whether they can meet their deadlines."
-
-  - name: "Lindy"
-    url: "https://www.lindy.ai/"
-    shot: /img/blog/shots/lindy.webp
-    known_for: "Help before, during, and after meetings"
-    best_for_short: "Busy executives"
-    price_short: "$49.99/user/month"
-    body: |
-      [Lindy](https://www.lindy.ai/) is an AI assistant that covers a meeting from the first email to the recap. It suggests a time, briefs you beforehand, listens in, and writes up what was agreed. You can also text it over iMessage. It asks before it contacts another person. The price is per active user, and it runs on credits, so check how much a normal week uses during the free trial.
-
-      **Pros**
-
-      - Covers prep, notes, and follow-up
-      - Asks before it contacts anyone
-      - Accepts requests by text message
-      - Works across several inboxes
-      - $50 of free credits for seven days
-
-      **Cons**
-
-      - Each active user is a separate charge
-      - May not plan marketing or social posts for you
-      - Credit use can be hard to predict at first
-
-      **Pricing**
-
-      - Free: [$0 with $50 in credits](https://www.lindy.ai/pricing) for 7 days
-      - Team: $49.99/month per active user, 5,000 credits
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Executives and consultants who want one assistant for email, meetings, and notes."
-
-  - name: "Cal.com"
-    url: "https://cal.com/"
-    shot: /img/blog/shots/cal-com.webp
-    known_for: "Cal.ai, an agent on top of booking links"
-    best_for_short: "People who want links and an AI agent"
-    price_short: "Free, or $12/user/month"
-    body: |
-      [Cal.com](https://cal.com/) is a booking platform with its own AI agent, called Cal.ai. You can message the agent in Slack or Telegram, or by text, to move a meeting or check tomorrow's schedule. Before it changes most things, it shows you a card to confirm. It can also phone guests to confirm or rebook, for a fee by the minute. Booking links still handle most of the scheduling, and the agent manages changes.
-
-      **Pros**
-
-      - Message Cal.ai from Slack, Telegram, or text
-      - Confirmation card before most changes
-      - AI calls that confirm guests are coming
-      - Works with Claude and ChatGPT
+      - Moves focus time when plans change
+      - Adds breaks and travel buffers
+      - Finds times for repeat team meetings
+      - Works with Google and Outlook calendars
       - Free plan for one person
 
       **Cons**
 
-      - AI phone calls are charged by the minute
-      - Doesn't manage your inbox or your leads
-      - Setting up phone calls and workflows takes some testing
+      - The free plan looks only one week ahead, so it's best for a trial
+      - It protects your calendar and leaves the emails to you
+      - Starter stops at 10 seats, so bigger teams need Business
 
       **Pricing**
 
-      - Free: [$0](https://cal.com/pricing) for 1 user
-      - Teams: $12/user/month billed yearly or $16/user/month billed monthly
-      - Organizations: $28/user/month billed yearly or $37/user/month billed monthly
-      - AI phone calls: $0.29/minute
-    best_for: "Freelancers and small teams who already like booking links and want an agent to manage them."
+      - Lite: Free for one person
+      - Starter: [$10/seat/month billed annually](https://reclaim.ai/pricing) or $12 billed monthly
+      - Business: $15/seat/month billed annually or $18 billed monthly
+      - Enterprise: $22/seat/month billed annually
+    best_for: "People whose own work keeps getting pushed out by meetings."
 
-  - name: "Martin"
-    url: "https://www.trymartin.com/"
-    shot: /img/blog/shots/martin.webp
-    known_for: "An assistant you can call"
-    best_for_short: "People who travel often"
-    price_short: "$21/month"
+  - name: "RiseLocale"
+    url: "https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-scheduling-assistant"
+    shot: /img/blog/shots/riselocale.webp
+    known_for: "Booking callers over the phone"
+    best_for_short: "Salons, trades, and restaurants"
+    price_short: "14-day free trial"
     body: |
-      [Martin](https://www.trymartin.com/) is a personal AI assistant for people who prefer talking to typing. You can call it and ask it to book an appointment or set a reminder. If you copy it on an email, it adds the meeting to your calendar. It also keeps a to-do list, sorts your inbox, and can place wake-up calls. It's designed for one person, so a business with staff will need a tool the team can share.
+      [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-scheduling-assistant) is an AI phone receptionist that answers calls day and night and books the appointment while the caller is still on the line. It learns your services and hours from your website, and it can pass urgent calls to a person. Most tools on this list assume your customers write or click a link. Plenty of them would rather ring, often while you're up a ladder or holding scissors. You can keep your current number by forwarding calls.
 
       **Pros**
 
-      - Works by call, text, email, or Slack
-      - Copy it on an email to book
-      - Keeps your to-do list and reminders
-      - Morning wake-up calls
-      - 7-day free trial
+      - Answers the phone around the clock
+      - Books while the caller is talking
+      - Sends urgent calls to a person
+      - Learns from your own website
+      - Free 14-day trial, no card
 
       **Cons**
 
-      - Monthly billing costs much more than yearly
-      - Built for one person, with few team features
-      - Needs access to your inbox and calendar
+      - Prices aren't public, so ask before you build your budget
+      - Made for calls, so email threads need a different assistant
+      - Some callers prefer a person, so keep the transfer option on
 
       **Pricing**
 
-      - Free trial: 7 days
-      - Basic: [$21/month billed yearly](https://www.trymartin.com/pricing) or $35/month billed monthly
-      - Pro: $30/month billed yearly or $49/month billed monthly
-      - Business: $36/month billed yearly or $59/month billed monthly
-    best_for: "Solo owners, parents, and salespeople who travel often and want to delegate by voice."
-
-  - name: "OnceHub"
-    url: "https://www.oncehub.com/"
-    shot: /img/blog/shots/oncehub-pricing.webp
-    known_for: "Chat and phone agents that qualify first"
-    best_for_short: "Firms with many inquiries"
-    price_short: "Free, or $10/seat/month"
-    body: |
-      [OnceHub](https://www.oncehub.com/) is an AI scheduling platform for firms that need to qualify inquiries before they book a meeting. Its agents ask a few questions, by phone or in a web chat, and then offer a time with the right person. A mortgage office might send first-time buyers to one adviser and refinancers to another. You write the rules once, and they apply everywhere. Setup takes planning, but it reduces calls with people you can't help.
-
-      **Pros**
-
-      - Asks questions before giving out a slot
-      - Same rules on the web and the phone
-      - Sends each person to the right adviser
-      - Chatbot for your website on Engage
-      - Free plan for one user
-
-      **Cons**
-
-      - The chatbot requires the most expensive standard plan
-      - Doesn't follow up with people who aren't ready
-      - You need to plan your questions first
-
-      **Pricing**
-
-      - Basic: [$0](https://www.oncehub.com/pricing), 1 user
-      - Schedule: $10/seat/month billed yearly or $12/seat/month billed monthly
-      - Route: $19/seat/month billed yearly or $23/seat/month billed monthly
-      - Engage: $39/seat/month billed yearly or $47/seat/month billed monthly
-    best_for: "Lenders, law firms, and colleges that need to qualify people before a meeting."
+      - Free trial: [14 days, no card](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-scheduling-assistant)
+      - Paid plans: Ask the company for a current price
+      - Call forwarding: Your phone company may charge for it
+    best_for: "Local businesses that lose bookings to missed calls."
 
   - name: "Calendly"
     url: "https://calendly.com/"
     shot: /img/blog/shots/calendly-home.webp
-    known_for: "Booking links with an AI helper"
-    best_for_short: "Teams already on Calendly"
+    known_for: "Simple booking links"
+    best_for_short: "Anyone who books strangers often"
     price_short: "Free, or $10/seat/month"
     body: |
-      [Calendly](https://calendly.com/) is a widely used booking tool that has added AI features around its links. Callie, its assistant, is included in the app on the Plus plans. You can ask what's coming up, who you're meeting, and what was said last time, since those plans also take meeting notes. Guests still book through a link. It suits teams that already know Calendly and want AI help without learning a new tool.
+      [Calendly](https://calendly.com/) is a booking app that lets people choose a time from a page you share. Your guest clicks, picks, and gets a confirmation, and you never trade a single email. It's the easiest tool here to explain to a customer, because many of them have used it. On the Teams plan, it can share new bookings around the group or send visitors to the right person. It waits for the click, though, so people who ignore links still need a message.
 
       **Pros**
 
-      - Ask Callie about your day and your contacts
-      - Meeting notes and recaps on Plus plans
-      - Familiar to many guests
+      - Guests book in under a minute
+      - Collects answers before the call
       - Shares meetings across a team
-      - Free plan to start
+      - Works with common video apps
+      - Free plan with one meeting type
 
       **Cons**
 
-      - AI help requires a Plus plan
-      - Guests still book by link, with no outreach to leads
-      - Notes and contacts work best when the whole team uses them
+      - The free plan covers one event type and one calendar
+      - Some customers find a link less personal than a reply
+      - Routing and Salesforce need the Teams plan
 
       **Pricing**
 
-      - Free: [$0](https://calendly.com/pricing), 1 event type
-      - Standard: $10/seat/month billed yearly or $12/seat/month billed monthly
-      - Standard Plus: $18/seat/month billed monthly
-      - Teams Plus: $24/seat/month billed monthly
-    best_for: "Teams that like their Calendly links and want meeting notes and AI answers too."
+      - Free: $0 with one event type
+      - Standard: [$10/seat/month billed annually](https://calendly.com/pricing) or $12 billed monthly
+      - Teams: $16/seat/month billed annually or $20 billed monthly
+      - Enterprise: From $15,000/year
+    best_for: "Coaches, recruiters, and sellers who book lots of first calls."
 
-  - name: "Google Calendar"
-    url: "https://workspace.google.com/products/calendar/"
-    shot: /img/blog/shots/google-calendar.webp
-    known_for: "Gemini suggests times inside Gmail"
-    best_for_short: "Teams that use Gmail"
-    price_short: "$14/user/month"
+  - name: "Motion"
+    url: "https://www.usemotion.com/"
+    shot: /img/blog/shots/motion.webp
+    known_for: "Fitting tasks around meetings"
+    best_for_short: "Project-heavy teams"
+    price_short: "$19/seat/month"
     body: |
-      [Google Calendar](https://workspace.google.com/products/calendar/) works with Gemini to suggest meeting times inside Gmail. When a message asks to meet, Gemini reads the thread, checks your calendar, and adds a few open times to your reply. The guest picks one, and the invite is sent. It works for groups as well as pairs. You still start each email yourself, so it speeds up scheduling but doesn't take over the whole job.
+      [Motion](https://www.usemotion.com/) is a planning app that puts your tasks and meetings on one calendar and arranges them for you. Give each task a length and a due date, and it builds the day. When a call runs late, the rest shuffles along. That's a deeper kind of planning than Reclaim.ai offers, with project tools to match. It asks for commitment in return, because the plan is only as good as the tasks you put into it.
 
       **Pros**
 
-      - Offers times without leaving your reply
-      - Reads the thread before it suggests a time
-      - Handles group meetings
-      - Adds events it finds in an email
-      - 14-day Workspace trial
+      - Plans tasks by deadline and length
+      - Reshuffles the day when things slip
+      - Projects, notes, and calendar together
+      - Helps schedule meetings too
+      - Free trial available
 
       **Cons**
 
-      - The AI requires a paid Google plan
-      - Doesn't follow up with people who don't answer
-      - Conflicts are easiest to see when everyone uses Google
+      - No free plan after the trial
+      - Monthly billing costs $10 more a seat on Pro
+      - Everyone needs to log their tasks for the plan to be right
 
       **Pricing**
 
-      - Free: [$0](https://workspace.google.com/pricing) for the calendar itself
-      - Business Standard: $14/user/month billed yearly or $16.80/user/month on the flexible plan
-      - Free trial: 14 days on Workspace plans
-    best_for: "Teams that work in Gmail all day and want scheduling to take fewer clicks."
+      - Pro AI: [$19/seat/month billed annually](https://www.usemotion.com/pricing) or $29 billed monthly, 7,500 credits
+      - Business AI: $29/seat/month billed annually or $49 billed monthly, 15,000 credits
+      - Free trial: Offered on the site before you pay
+    best_for: "People with many deadlines who want the day planned for them."
 
-  - name: "Microsoft Outlook"
-    url: "https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook"
-    shot: /img/blog/shots/outlook.webp
-    known_for: "Copilot moves conflicting one-on-ones"
-    best_for_short: "Offices on Microsoft 365"
-    price_short: "$23.50/user/month"
+  - name: "Howie"
+    url: "https://howie.com/"
+    shot: /img/blog/shots/howie.webp
+    known_for: "Scheduling when you copy it in"
+    best_for_short: "Executives and dealmakers"
+    price_short: "From $25/month"
     body: |
-      [Microsoft Outlook](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook) can act as a scheduling assistant when you add Copilot. If a weekly one-on-one conflicts with another meeting, Copilot can find a new slot and move it, within the days and hours you allow. You can also ask it to block time or set up a meeting from chat. It's designed for meetings inside a company, so it does little for outside guests.
+      [Howie](https://howie.com/) is an email scheduling assistant that you add to a thread like a colleague. Write "Howie, please find us 30 minutes," and it offers times, follows up if nobody answers, and sends the invite. It's now part of Google Labs. You can also reach it by text message. One plan covers unlimited teammates, who share a pool of credits, so the price depends on how much you schedule. For pure email booking, it's a very natural way to work.
 
       **Pros**
 
-      - Moves flexible one-on-ones when plans conflict
-      - You set the hours it may use
-      - Sets up a meeting from a chat request
-      - Works in Teams as well as Outlook
-      - One-month trial of business plans
+      - Works inside ordinary email threads
+      - Follows up when guests go silent
+      - Reschedules when plans change
+      - Unlimited teammates share one plan
+      - $25 in free credits to start
 
       **Cons**
 
-      - Copilot adds to the cost of your Microsoft plan
-      - Group meetings may still need moving manually
-      - Doesn't write to leads or arrange client visits
+      - The team shares 1,250 credits, so heavy months can cost more
+      - An address of its own is $20 more a month
+      - It focuses on scheduling, so notes and quotes sit elsewhere
 
       **Pricing**
 
-      - Outlook account: [Free](https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook), without Copilot
-      - Business Basic: $7.00/user/month paid yearly, without Copilot
-      - Business Standard with Copilot: $23.50/user/month paid yearly
-      - Business Premium with Copilot: $32.00/user/month paid yearly
-    best_for: "Offices on Microsoft 365 where most meetings are with colleagues."
-
-  - name: "Zapier Agents"
-    url: "https://zapier.com/agents"
-    shot: /img/blog/shots/zapier-agents.webp
-    known_for: "Custom scheduling agents"
-    best_for_short: "Owners with unusual booking needs"
-    price_short: "Free, or from $19.99/month"
-    body: |
-      [Zapier Agents](https://zapier.com/agents) is a tool for building your own scheduling agent when no ready-made assistant fits. For example, a form submission could create a hold, text a driver, and add a row to a spreadsheet. You describe the process in plain language, and Zapier helps you build an agent for it, using the thousands of apps it connects to. You can make it ask before it acts. Allow time for testing, because you decide how it handles each situation.
-
-      **Pros**
-
-      - Connects scheduling to thousands of apps
-      - Describe the job in plain language
-      - Can ask for approval before acting
-      - Keeps a log of each step
-      - Free plan to experiment with
-
-      **Cons**
-
-      - Frequent runs may use up your monthly tasks
-      - No built-in scheduling rules until you add them
-      - Agents may need fixing when a connected app changes
-
-      **Pricing**
-
-      - Free: [$0](https://zapier.com/pricing), 100 tasks a month
-      - Professional: From $19.99/month billed yearly or $29.99/month billed monthly
-      - Team: From $69/month billed yearly or $103.50/month billed monthly
+      - Free credits: $25 to try it
+      - Team: [From $25/month](https://howie.com/) with 1,250 shared credits
+      - Custom assistant email: $20/month extra
       - Enterprise: Custom pricing, contact sales
-    best_for: "Owners who like building automations and have an unusual booking process."
+    best_for: "Busy leaders who already arrange everything over email."
 
-  - name: "Vimcal"
-    url: "https://www.vimcal.com/"
-    shot: /img/blog/shots/vimcal.webp
-    known_for: "Fast calendar for manual scheduling"
-    best_for_short: "Executive assistants"
-    price_short: "$24/month"
+  - name: "Skej"
+    url: "https://skej.com/"
+    shot: /img/blog/shots/skej.webp
+    known_for: "Booking over WhatsApp and text"
+    best_for_short: "People who live in their messages"
+    price_short: "Free, or $15/user/month"
     body: |
-      [Vimcal](https://www.vimcal.com/) is a fast calendar app with AI features and a special version for executive assistants. Drag across a few open slots, and it writes them as a list you can paste into an email. Its AI can turn a sentence or a PDF into events. It speeds up scheduling for people who do it themselves. If you want to hand off scheduling completely, choose one of the email assistants above.
+      [Skej](https://skej.com/) is an AI scheduling assistant that works by email, text, WhatsApp, and Slack. You add it to the conversation, and it sorts out times and time zones with everyone there. It's similar to Howie, with a different bill: a fixed price per person, so there's no pool of credits to share. Premium lets it act without checking with you first. That's convenient, though we'd suggest a few supervised weeks before you hand over the keys.
 
       **Pros**
 
-      - Lists your open times in one drag
-      - Converts time zones for you
-      - Turns a PDF or a sentence into events
-      - Polls for finding a group time
-      - Free iPhone app
+      - Works in WhatsApp, Slack, and text
+      - Handles time zones for groups
+      - Nudges people who haven't replied
+      - Booking links included on Pro
+      - Free plan with a 7-day assistant trial
 
       **Cons**
 
-      - Priced for people with many meetings
-      - You still send and follow up yourself
-      - Shortcuts take a week or so to learn
+      - After the trial, free users keep one booking link only
+      - A price per person adds up for bigger teams
+      - Microsoft Teams chat was still marked as coming soon
 
       **Pricing**
 
-      - iPhone app: [Free](https://www.vimcal.com/pricing)
-      - Standard: $24/month billed yearly or $30/month billed monthly
-      - Business: $32/month billed yearly or $40/month billed monthly
-      - Enterprise: Contact sales
-    best_for: "Executive assistants and founders who schedule meetings themselves and want to do it faster."
+      - Free: $0 with one booking link
+      - Pro: [$15/user/month billed annually](https://skej.com/pricing) or $19 billed monthly
+      - Premium: $23/user/month billed annually or $29 billed monthly
+      - Enterprise: Custom pricing, contact sales
+    best_for: "People who arrange meetings in chats as often as in email."
+
+  - name: "Lindy"
+    url: "https://www.lindy.ai/"
+    shot: /img/blog/shots/lindy.webp
+    known_for: "A broad assistant with many skills"
+    best_for_short: "Teams that like to tinker"
+    price_short: "$49.99/user/month"
+    body: |
+      [Lindy](https://www.lindy.ai/) is an AI work assistant that can handle meetings, email, and routines you set up. Scheduling is one piece of a much bigger kit, as it is with Morning Telos. You can reach it from Slack, Teams, or iMessage, and it asks before doing anything that affects other people. The main difference is the bill, since Lindy charges for each active user. Our [Lindy pricing guide](/blog/lindy-pricing/) shows what that means for a growing team.
+
+      **Pros**
+
+      - Covers meetings, inbox, and routines
+      - More than 3,000 connections
+      - Works in Slack, Teams, and iMessage
+      - Lets you choose the AI model
+      - $50 in trial credits
+
+      **Cons**
+
+      - Five active users come to about $250 a month
+      - Bigger requests use more credits, so costs take watching
+      - More to set up than a booking link
+
+      **Pricing**
+
+      - Free trial: $50 in credits for 7 days
+      - Team: [$49.99/month per active user](https://www.lindy.ai/pricing) with 5,000 credits
+      - More credits: From $59.99/month for 6,000
+      - Enterprise: Custom pricing, contact sales
+    best_for: "Hands-on teams that want a flexible assistant with room to customize."
+
+  - name: "SavvyCal"
+    url: "https://savvycal.com/"
+    shot: /img/blog/shots/savvycal.webp
+    known_for: "Links that feel polite"
+    best_for_short: "Consultants and podcasters"
+    price_short: "$10/user/month"
+    body: |
+      [SavvyCal](https://savvycal.com/) is a booking link tool that lets guests lay their own calendar over yours. They can see at once which times suit both of you, which is kinder than flipping between two tabs. You can also mark the times you'd prefer, and it will guide people there. It does the same basic job as Calendly with more care for the guest. There's less AI here than elsewhere on the list, and some people will like it for that.
+
+      **Pros**
+
+      - Guests compare calendars side by side
+      - Suggests the times you prefer
+      - Takes payments on Premium
+      - 25% off for schools and nonprofits
+      - 30-day money-back guarantee
+
+      **Cons**
+
+      - No free plan for sharing links
+      - Your own domain needs Premium
+      - It doesn't write to guests or chase replies by itself
+
+      **Pricing**
+
+      - Basic: [$10/user/month billed annually](https://savvycal.com/pricing) or $12 billed monthly
+      - Premium: $17/user/month billed annually or $20 billed monthly
+      - Refunds: 30-day money-back guarantee
+    best_for: "Consultants who want booking to feel like a courtesy."
+
+  - name: "FlowSavvy"
+    url: "https://flowsavvy.app/"
+    shot: /img/blog/shots/flowsavvy.webp
+    known_for: "One-click day rebuilding"
+    best_for_short: "Students and solo workers"
+    price_short: "Free, or $10/month"
+    body: |
+      [FlowSavvy](https://flowsavvy.app/) is a time-blocking planner for one person that rebuilds your schedule when life gets in the way. Overslept? Press recalculate, and the unfinished tasks find new slots. It does the part of Motion that many solo workers care about, for around half the price. The free plan includes unlimited rescheduling and looks two weeks ahead, which is enough for a proper try. It's for planning your own time, so it won't arrange meetings with others.
+
+      **Pros**
+
+      - Rebuilds your day with one click
+      - Free plan you could keep using
+      - Works with Google, Outlook, and iCloud
+      - Breaks long tasks into smaller blocks
+      - Costs far less than Motion
+
+      **Cons**
+
+      - No assistant to email your guests
+      - Free planning ends two weeks out
+      - Built for one person more than a team
+
+      **Pricing**
+
+      - Free: $0 with two weeks of planning
+      - Pro: [$10/month billed annually](https://flowsavvy.app/pricing) or $14 billed monthly
+      - Upgrade adds: Eight weeks of planning, priorities, and Zapier
+    best_for: "Solo workers and students who want a realistic plan each day."
+
+  - name: "Trevor AI"
+    url: "https://www.trevorai.com/"
+    shot: /img/blog/shots/trevor-ai.webp
+    known_for: "Dragging tasks into a calendar"
+    best_for_short: "People new to time blocking"
+    price_short: "Free, or $5/month"
+    body: |
+      [Trevor AI](https://www.trevorai.com/) is a light daily planner that puts your to-do list next to your calendar. You drag a task into an open space, or accept the time it suggests. That keeps you in charge, which some people prefer to FlowSavvy's automatic approach. It's the lowest-priced paid tool in this guide, and the free plan covers one calendar account. Think of it as a calm place to plan your morning, with a little help.
+
+      **Pros**
+
+      - Easy to learn in one sitting
+      - Suggests times for each task
+      - Focus mode for one job at a time
+      - Paid plan costs $60 a year
+      - Free plan with no end date
+
+      **Cons**
+
+      - It doesn't contact guests or fix clashes for you
+      - More calendar accounts need Pro
+      - Few features for teams
+
+      **Pricing**
+
+      - Free: $0 with one calendar account
+      - Pro: [$5/month billed annually](https://www.trevorai.com/pricing) or $6 billed monthly
+      - Yearly total: $60, paid up front
+    best_for: "Anyone who wants a gentle, low-cost start with time blocking."
 faqs:
-  - q: "What does an AI scheduling assistant actually do?"
-    a: "An AI scheduling assistant handles the messages and calendar changes that come with meetings. Depending on the tool, it might email your guest to agree on a time, answer a phone call and book the visit, or move your own tasks when the day changes. The better ones also send reminders and follow up when someone doesn't reply."
-  - q: "Can I trust an AI to email my clients?"
-    a: "Yes, as long as you start with approvals switched on. Read every message for the first couple of weeks, and correct the ones that don't match your voice. Once you stop finding things to fix, you could let it send simple messages by itself, such as reminders, and keep approving the rest."
+  - q: "What does an AI scheduling assistant do?"
+    a: "It handles some or all of the work of finding a time. A booking tool lets guests choose from a page. An email assistant like Howie or Morning Telos suggests times in the conversation. A planner such as Motion or FlowSavvy arranges your own tasks. Many people need only one of these, so start with the job that takes longest."
+  - q: "Can an AI assistant schedule meetings by email?"
+    a: "Yes. Morning Telos drafts a reply with open times for you to approve, while Howie and Skej can be copied into the thread and talk to guests directly. Before you switch one on, set your working hours, your usual meeting length, and a gap between calls. Those three settings prevent most awkward bookings."
   - q: "Is there a free AI scheduling assistant?"
-    a: "Yes. Reclaim.ai has a free plan for protecting your own time, and Cal.com is free for one person. Skej gives you a free booking link plus a short trial of its email assistant. An assistant that writes to clients every day usually costs money, though most offer a trial, so you can test before you pay."
-  - q: "How is an AI scheduling assistant different from a booking link?"
-    a: "A booking link asks your guest to choose a time. An AI scheduling assistant arranges the time for them, in the email, chat, or call they're already using. Links work well for people who are ready to book, and an assistant helps with everyone else. Many businesses use both together."
-  - q: "What is the best AI scheduling assistant in 2027?"
-    a: "Morning Telos is our pick for small businesses. Its AI employees share what they know about your business, so Cleo, who handles scheduling, works with the AI employees for sales and support. If you only want help with long email threads, Howie is the better choice."
+    a: "FlowSavvy, Trevor AI, and Reclaim.ai have free plans for organizing your own time, and Calendly's free plan gives you one booking page. Assistants that write emails for you usually offer a trial instead. Skej includes seven days, and Howie starts you with $25 in credits, so save those for a busy week."
+  - q: "Will clients mind if AI books the meeting?"
+    a: "Most care more about a quick, clear reply than about who typed it. Be open if somebody asks, keep the message short, and always give them a way to reach you. For a sensitive talk, such as a complaint or a first meeting with a big client, write the message yourself. It takes two minutes and people remember it."
+  - q: "Which scheduling assistant is best for a small business?"
+    a: "Morning Telos is our pick for most small businesses, since it offers times by email, prepares reminders, and helps with the notes and follow-up for $59 a month for the team. If nearly all your bookings come through a web link and you're happy with that, Calendly is simpler and has a free plan."
 offer:
   kicker: "Morning Telos"
-  title: "Ask Cleo to find a time"
-  text: "Type what you need in plain language. Cleo checks the calendar and writes to your guest."
+  title: "Get the meeting booked in one reply"
+  text: "Telos reads the thread, checks your calendar, and drafts an answer with times that suit you both."
   points:
-    - "Plain-language requests, with no forms to fill in"
-    - "Learns your business from your website"
-    - "Midas passes along leads who are ready to talk"
-    - "Free for 14 days, no card needed"
+    - "Open times drafted into your reply"
+    - "Reminders ready the day before"
+    - "Notes and follow-up after recorded calls"
+    - "Try it free for 14 days, no card"
   cta: "Start your free trial"
 ---
+> **Short answer:** The best AI scheduling assistant for most small businesses is Morning Telos, because it books from the email thread and helps with the reminder and follow-up too. If your customers prefer to phone, RiseLocale can answer and book them on the call.
 
-> **Short answer:** The best AI scheduling assistant for small businesses in 2027 is Morning Telos. Cleo arranges the meetings, and she works with the AI employees for sales and support, so a new lead can go straight to a booked call. Howie is excellent for email threads, and Reclaim.ai is the better choice if you mostly want to protect your own time.
+An AI scheduling assistant can save you from the five-email conversation that ends with "sorry, Thursday's gone now." It finds the time, tells everyone, and keeps your calendar honest.
 
-An AI scheduling assistant arranges meetings for you, so you spend less time exchanging messages about dates. The name covers several different kinds of tools, though. Some write to your clients, some answer your phone, and some only rearrange your own calendar.
+The catch is that "scheduling" means three different jobs. Some tools book other people, some answer the phone, and some plan your own day. We've compared 11 of them for small businesses, consultants, and solo workers, using prices checked on December 31, 2026.
 
-This guide compares 15 AI scheduling assistants for small businesses, teams, and executives, and groups them by the kind of scheduling they handle.
-
-It also includes three test messages you can copy to check any assistant during a free trial, and advice on when to let it send messages without your review.
+By the end, you'll know which kind you need, what it should cost, and how to set it up so nobody ends up booked at 7 a.m. on a Sunday.
 
 ## What Is an AI Scheduling Assistant?
 
-**An AI scheduling assistant** is software that understands a request like "find us an hour next week" and carries it out by checking calendars, talking to the other person, and booking the time. Unlike a booking form, it reads and writes ordinary language.
+**An AI scheduling assistant is software that finds, books, or rearranges time on your calendar with little input from you.** You might write to it, copy it into an email, or let it work in the background.
 
 Most tools include:
 
-- ✅ Plain-language requests
-- ✅ Access to your live calendar
-- ✅ Messages written to guests, or tasks moved for you
-- ✅ Rules about when you prefer to meet
+- ✅ A live view of your calendar
+- ✅ Suggested or bookable times
+- ✅ Time zone handling
+- ✅ Changes when plans move
+
+It sits on top of the calendar you have. Google Calendar or Outlook stays where it is, and the assistant does the fiddly part.
 
 ## Why Do You Need an AI Scheduling Assistant?
 
-A single meeting can take five or six messages to set up, and those messages interrupt other work. An AI scheduling assistant helps in several ways:
+Let's use a made-up business called Maple Street Piano. It has one owner, two teachers, and 60 students. Every lesson that moves takes about four messages, and a dozen move each week. That's nearly 50 messages about time, and none of them are about music.
 
-- **Fewer messages:** After the first "yes, let's talk", the assistant can arrange the rest, and the meeting appears on your calendar.
-- **Reliable follow-up:** Some people mean to reply and forget. An assistant checks back politely and on time.
-- **Protected working hours:** If you tell it you don't meet before ten, it applies that rule to every request.
-- **Connected sales and support:** In Morning Telos, one team of AI employees can answer a lead, offer a time, and follow up.
+An assistant can help you:
 
-## 15 Best AI Scheduling Assistants in 2027
+- **Reply faster:** People often book with whoever answers first, especially when they've written to three businesses.
+- **Avoid double bookings:** It checks the real calendar, so a forgotten dentist visit doesn't clash with a lesson.
+- **Cut down on no-shows:** A friendly reminder the day before gives people a chance to move the time instead of missing it.
+- **Look after the whole visit:** With Morning Telos, one assistant can book the time, prepare the reminder, and draft the thank-you afterward.
 
-The list includes email assistants, phone agents, and calendar tools, so check the "Known for" line to see which type each one is.
+## 11 Best AI Scheduling Assistants in 2027
+
+You'll find tools for booking other people near the top, and planners for your own day toward the end.
 
 [[ENTRIES]]
 
-## 15 Best AI Scheduling Assistants in 2027: Recap Table
+## 11 Best AI Scheduling Assistants in 2027: Recap Table
 
 [[TABLE]]
 
@@ -538,66 +416,54 @@ The list includes email assistants, phone agents, and calendar tools, so check t
 
 ## How to Choose an AI Scheduling Assistant
 
-1. **Find the slowest part.** Decide whether you need help agreeing on a time, answering the phone, or finding time for your own work. Each kind of assistant handles one of those, so you won't need to try all 15.
-2. **Check what it can read.** An assistant needs your calendar, and often your inbox. Make sure you're comfortable with that, and confirm that you can disconnect it easily.
-3. **Look for an approval step.** Early mistakes matter less if you see them before the client does.
-4. **Check the pricing unit.** Some charge per person, and others by credits or minutes. Run a normal week in the trial, then multiply by four to estimate the month.
-5. **Read its messages as a guest would.** If a message would annoy you, it would annoy your clients too. Tone matters as much as accuracy.
+Start by looking at how your last ten bookings happened. The answer is usually clear within a minute.
 
-## Three Types of AI Scheduling Assistants
+1. **Mostly email?** Choose Morning Telos, Howie, or Skej. They work in the conversation, so customers don't have to learn anything.
+2. **Mostly phone calls?** Choose RiseLocale. A booking link won't help somebody who has already dialed.
+3. **Mostly strangers from your website?** Choose Calendly or SavvyCal, and put the link where people can see it.
+4. **Mostly your own work slipping?** Choose Reclaim.ai, Motion, FlowSavvy, or Trevor AI.
+5. **A bit of everything?** Pick the tool for your busiest channel first. You can add another once that one runs well.
 
-Nearly every tool above belongs to one of three groups. Decide which group you need first to shorten the list.
+Maple Street Piano gets most of its changes by email, so the first group fits. If parents started phoning during lessons, a receptionist for calls would be the next thing to add.
 
-**Email and chat assistants.** Howie, Skej, Lindy, and Martin write to other people for you. Cleo in Morning Telos also belongs here, and the other AI employees can send her leads. Choose this group if your meetings are mostly with clients, partners, or candidates.
+## How to Set Up an AI Scheduling Assistant
 
-**Phone agents.** RiseLocale and OnceHub can answer the phone and book the caller. Cal.com works in the other direction, by calling guests to check they're still coming. Choose this group if people call you more than they write.
+A good setup takes about 20 minutes, and it prevents nearly every horror story you've heard.
 
-**Personal calendar tools.** Reclaim.ai and Motion protect and rearrange your own time, and Copilot in Outlook does some of that for one-on-ones. Choose this group if your calendar is full and you don't have enough time for focused work.
+- **Set your real hours.** Leave out lunch and the school run. If you don't tell it, it'll assume you're free.
+- **Add a gap between meetings.** Fifteen minutes gives you time to finish a thought and fill a glass of water.
+- **Protect one block a week.** Mark it busy now, before anyone can book it.
+- **Connect every calendar.** Personal ones matter too, since that's where the clashes hide.
+- **Approve the first 20 messages.** You'll see how it writes, and you can correct small things early.
 
-You can combine two groups. For example, a shop might use a phone agent and an email assistant, since they handle different messages.
+**Tip:** Ask a friend to book you before a customer does. They'll tell you honestly if the message is confusing.
 
-## Three Messages for Testing an AI Scheduling Assistant
+For your own planning, our [time blocking template](/blog/time-blocking-template/) is a nice partner to any of these tools.
 
-Demos rarely show difficult requests. Try these three realistic messages on each assistant and compare the replies.
+## Emails to Use with a Scheduling Assistant
 
-**A vague request:**
+A clear message helps the assistant and the guest. You can borrow these and change the details.
 
-> "Hey, it would be great to catch up sometime soon. Mornings are usually better for me, but not Mondays."
+**To offer times**
 
-A good assistant offers two or three real times on the right days. A weaker one only sends a link.
+> Hi Dana, it'd be lovely to talk. I'm free on Tuesday at 10 a.m. or Thursday at 2 p.m. Eastern. Does one of those suit you? If not, send me a time that does.
 
-**A change to an existing meeting:**
+**To move a lesson or visit**
 
-> "So sorry, something came up. Can we push Thursday to the week after, and make it 45 minutes instead of 30?"
+> Hi Sam, something's come up on Wednesday, and I'm sorry to move you. Could we do Friday at 4 p.m. instead? If that's tricky, I'll find another time next week.
 
-Check two things. The old slot should open up again, and the new one should have the right length.
+**To remind someone**
 
-**A question about price:**
+> Hi Priya, just a friendly reminder that we're meeting tomorrow at 11 a.m. If you need to change it, reply here and we'll sort it out.
 
-> "Before we meet, can you tell me roughly what this will cost?"
-
-This message needs business knowledge as well as scheduling. Many assistants will skip the question or pass it back to you. Morning Telos can draft an answer from the prices you've given it, next to the suggested time.
-
-For more examples to test with, use our [meeting request email templates](/blog/meeting-request-email-templates/).
-
-## When to Let an AI Assistant Send Without Review
-
-Reduce your review in stages as the assistant proves accurate.
-
-**Week one: review everything.** Leave approvals on for every message. Your edits teach the assistant your voice, so small corrections now save time later.
-
-**Weeks two and three: automate reminders.** They say the same thing every time, so the risk is low.
-
-**After a month: set a rule.** You may be comfortable letting it book any 15-minute call but want to see anything with a new client or a price in it. Write that rule down and give it to the assistant. In Morning Telos, each AI employee has its own trust setting, so you can automate one and keep reviewing another.
-
-If something goes wrong, apologize briefly and fix it quickly.
+Two choices work better than an open "when suits you?" because the other person only has to say yes to one. And if you'd like the call to go smoothly once it's booked, send a [short agenda](/blog/meeting-agenda-template/) along with the invite.
 
 [[OFFER]]
 
 ## Conclusion
 
-The best AI scheduling assistant depends on how you book meetings. Choose Howie or Skej for email threads, RiseLocale for phone calls, and Reclaim.ai to protect your own time. Test your choice with the three messages above, and review its replies for a week or two.
+The right scheduling assistant depends on where your bookings begin. Calendly is lovely for links, RiseLocale looks after the phone, and Reclaim.ai or FlowSavvy can protect your own hours.
 
-For a small business that books client meetings, choose [Morning Telos](/). Cleo offers times, sends invites, and sends reminders, and she shares business details with the AI employees for sales and support.
+If your bookings start in the inbox, an assistant that can read the thread will save you the most typing. Give it your real hours, approve its first few messages, and let it earn your trust.
 
-The free trial lasts 14 days and doesn't need a card, so you can test it on your next three bookings.
+[Morning Telos](/) can offer the times, prepare the reminder, and help with the follow-up for $59 a month for your whole team. You can [try it free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-scheduling-assistant), starting with the next person who asks when you're free. We hope you get to spend the saved hour on something you love.

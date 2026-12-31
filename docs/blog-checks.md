@@ -2875,3 +2875,235 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - MagpieReply changed its plans: unlimited teammates, and credits in place of seats.
 - Left out of the lists: Serif (now sells itself as a builder), Gumloop and Relevance AI (their plan pages only show Enterprise now), Canary Mail, Otter.ai and ClickUp.
 - "Reads Slack, sorts email, builds automations" for Telos matches the integration and product pages.
+
+## morning-telos-vs-microsoft-copilot
+- Uses $21/user/month yearly for Copilot Business. The $18 price on Microsoft's page is a promo that ends December 31, 2026. Recheck on January 13. The saved shot copilot-plans.webp shows $18, so it isn't used.
+
+## chatgpt-alternatives
+- DeepSeek API prices not listed; the privacy line comes from its own policy page.
+- Recheck Grok, Gemini and Mistral prices near publish date.
+
+## chatgpt-vs-claude
+- Claude Duet and ChatGPT dots availability is changing; recheck near the publish date.
+
+## claude-pricing-for-teams
+- Tamarack's token counts and usage totals are our own estimates, labeled as rough in the post. API and seat prices are from Anthropic's pages.
+- Microsoft has a new-customer free credits offer until 2027-03-31; left out.
+
+## claude-vs-gemini
+- The Gemini agent rollout to existing Workspace Business companies runs through January 2027; recheck the opt-in line.
+- RiseLocale has no confirmed price, so none is given.
+
+## zapier-pricing
+- Overage rates (1.25x yearly, 2.5x monthly) come from Zapier's blog post on tasks; recheck before publishing.
+- The free MCP promotion ends January 5, 2027, before the publish date. The post says to check the rate.
+
+## sales-follow-up-email-templates
+- Omniscient's live prices ($59 a seat yearly, $71 monthly) differ from docs/blog-guide.md section 9. The post uses the live ones.
+
+## chatgpt-vs-gemini
+- No video generation is confirmed for ChatGPT, so the table lists live video chats only.
+- Dots meeting notes were still rolling out on 2026-12-31.
+
+## n8n-pricing
+- The self-hosting cost uses an assumed 2 hours a month at $60 an hour, labelled as the reader's own number. No server price is given.
+- Overage rates for Business aren't public.
+
+## ai-for-product-managers
+- Sister price used is the live one (checked 2026-12-31). docs/blog-guide.md section 9 is out of date: Claritia now has a free plan (100 form submissions, one person), Growth is $59.
+
+## shadow-ai
+- The PagerDuty survey covers companies with $500M+ revenue, and Deloitte covers the UK. Both limits are stated in the post.
+
+## granola-pricing
+- The 50 meetings with notes a month limit comes from the Morning Telos pricing page. It also appears in otter-ai-pricing, best-ai-note-taker, otter-ai-alternatives and granola-alternatives. Update all five if the plan changes.
+
+## ai-for-startups
+- Sister price used is the live one (checked 2026-12-31). docs/blog-guide.md section 9 is out of date: Omniscient is one plan, $59/seat billed yearly (guide says $39 to $155).
+
+## claude-alternatives
+- Langdock prices are in euros, yearly billing, without VAT.
+- DeepSeek API prices not listed.
+
+## gemini-vs-microsoft-copilot
+- Uses regular Copilot prices; the $18 promo ended 2026-12-31.
+- Recheck the Gemini agent rollout near publish date.
+
+## ai-for-manufacturing
+- Sister price used is the live one (checked 2026-12-31). docs/blog-guide.md section 9 is out of date: Arrowsterr Starter is $39/month (guide says $29).
+
+## ai-for-nonprofits
+- Sister price used is the live one (checked 2026-12-31). docs/blog-guide.md section 9 is out of date: Capybaroar starts at Creator $29, no Solo plan (guide says Solo $15).
+
+## marblism-review
+- Price of extra hours isn't public. Marblism's own "AI Employee Index" was left out because it grades itself first.
+
+## chatgpt-vs-microsoft-copilot
+- Uses regular Copilot prices; the $18 promo ended 2026-12-31.
+- Dots meeting notes were Mac only and still rolling out.
+
+## otter-ai-pricing
+- The 40% off New Year sale is worded as dated December 31, 2026. Re-check before February 8, 2027.
+- RiseLocale has no public price, so the post says to ask.
+
+## n8n-alternatives
+- Pabbly's $14 and $59 prices need a 3-year plan, so they're left out.
+- Pipedream Workflows (closed December 2026), Relay.app (closed September 2026) and Gumloop (enterprise only) were left out.
+
+## ai-for-accountants
+- US tax privacy section (section 7216, Safeguards Rule) is a plain summary from the regulations. Worth a CPA or lawyer reading it once.
+- We have not confirmed how Morning Telos fits section 7216 or a firm security plan, so the post tells readers to ask first.
+
+## best-ai-scheduling-assistant
+- RiseLocale has no public price. Add one when it is published.
+- Calendly's Notetaker add-on price was not confirmed, so it is left out.
+- The old draft listed 15 assistants. The new post has 11, matching the queue title.
+
+## zapier-alternatives
+- Gumloop now shows custom pricing only. Consider dropping it if no small plan returns.
+- Integrately was showing a $5 first-month promotion; left out.
+
+## ai-for-logistics
+- Sister price used is the live one (checked 2026-12-31). docs/blog-guide.md section 9 is out of date: Omniscient is one plan, $59/seat billed yearly.
+- The FMCSA fraud advice page blocked us (403), so the post links SAFER Company Snapshot and the FBI page.
+
+## virtual-assistant-cost
+- BELAY publishes no prices and Upwork blocked access, so both are left out.
+- BLS pages were read through WebFetch (curl gets a 403). $69,000 is $48,310 divided by the all-industry 70% wage share, and the post says so.
+
+## ai-for-law-firms
+- americanbar.org blocks automated visits, so ABA Formal Opinion 512 was read in the PDF copy hosted by LawSites (lawnext.com), and the post links that copy. ABA's own URL, not opened: https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf
+- The post says Morning Telos doesn't train AI models on customer data. Source: site/privacy. Nothing says it meets any bar's rules.
+
+## sintra-ai-review
+- Sale prices ($48.50, $23.60, $15.60) checked Dec 31, 2026. Recheck before Feb 16. Sintra doesn't say what a renewal costs; the post says to check it at checkout.
+
+## speed-to-lead
+- hbr.org was offline on Dec 31, 2026 (its own maintenance notice), so "The Short Life of Online Sales Leads" (2011) couldn't be opened. Its figures (7 times, 60 times, 42 hours) are left out of the post. Add them if someone opens the article before Feb 18.
+- The "21 times" 5-minute figure sits on leadresponsemanagement.org, which now carries casino links. Left out and not linked.
+- Workato's study page now shows March 19, 2026, but its old address was /2020/08/ and its charts were uploaded in August 2020. The post says "around 2020".
+
+## zapier-vs-make
+- Make's rule that triggers use a credit only when they return data is from help.make.com. Some rival pages still say otherwise.
+
+## zapier-vs-n8n
+- $39 Zapier tier is 1,500 tasks billed yearly. $60 an hour is an example rate.
+
+## ai-for-insurance-agents
+- The NAIC task guidelines date from August 2000 and carry a disclaimer that they aren't a regulator's opinion. The post gives the date and sends readers to their state department.
+
+## action-items-template
+- "Telos adds call tasks to Asana, Trello or Linear after approval" comes from the queue's telos_angle plus the site's direct connections. The site only shows call notes and to-dos. Confirm it.
+
+## microsoft-copilot-alternatives
+- Glean publishes no prices.
+- The screenshot for ZoomMate has a thin cookie strip at the bottom.
+- Slack isn't confirmed in Microsoft's connector gallery, so the post doesn't say either way.
+
+## ai-roi
+- We have no public figure for credits per job, so the post tells readers to measure it in the trial. The extra $20 pack in the example is made up.
+
+## cash-flow-forecast-template
+- Spreadsheet formulas were checked in LibreOffice. Excel and Google Sheets import weren't run.
+
+## slack-google-calendar-integration
+- Slack's help pages don't say if the Google Calendar app counts toward the free plan's 10-app limit. Left out.
+
+## slack-ai
+- US pricing page shows monthly prices with a 50% promo. Yearly prices ($7.25, $15) were confirmed on Slack's en-gb page.
+- Slackbot's 15 messages a week and which features sit on which plan change often. Recheck before publishing.
+
+## glean-pricing (also glean-alternatives)
+- Glean publishes no prices. All dollar figures are secondhand, from eesel and Activepieces, which sell other products. Vendr's own pages returned 403, so its $98,890 median is cited through eesel.
+- Left out: eesel's $60,000 minimum and $70,000 paid pilot figures (single source).
+- Onyx is joining Zoom, and Dropbox Dash retires February 12, 2027. Recheck both before publishing.
+
+## payment-reminder-email-templates
+- Late fee, collections and court wording is general guidance; a lawyer hasn't reviewed it.
+
+## gmail-automation
+- The 12 example requests come from Telos's listed jobs and app connections. Nobody ran them in the app. Job 11 (a Gmail label starting a Trello card) and job 12 (booking form to welcome email) are the ones to try before March 4.
+- Gmail AI Inbox and Workspace Studio change often. Recheck plan limits before publishing.
+
+## manus-alternatives
+- Genspark, Gumloop, Perplexity and Relevance AI left out: no public self-serve price could be read on their sites.
+- Manus Pro and Max yearly dollar prices weren't captured, so the post says "saves 17%".
+
+## best-ai-tools-for-quickbooks
+- QuickBooks was running 50% off for 3 months; the post gives list prices.
+- Intuit's old Claude connector retires January 2027. By the March publish date, that sentence can go to past tense.
+- RiseLocale has no public price, so none is given.
+
+## fireflies-alternatives
+- Avoma's monthly-billing prices were not confirmed. Only yearly prices are given.
+
+## fyxer-ai-pricing (also fyxer-ai-review)
+- A chat question is 20 credits on Fyxer's pricing page and 10 in its help center (Sept 29). The posts use 20.
+- Free viewer seats: the pricing page has them, the help center (Dec 8) says they were discontinued. Left out.
+- "Unlimited credits for the first three months" is a late-2026 offer. Recheck before publishing.
+
+## ai-policy-template
+- The policy text hasn't been reviewed by a lawyer; the post says so to readers.
+- It invites readers to send Morning Telos the ten vendor questions, so have answers ready.
+
+## ai-for-real-estate-agents
+- HUD withdrew its 2024 digital advertising guidance (notice of April 2026), so the post relies on 24 CFR 100.75 and HUD's April 24, 2026 letter. Recheck both before March 15, 2027.
+- The CFPB wire fraud page is in the CFPB's archive.
+
+## client-management-system
+- Pipedrive pricing blocked our tools (403), so it is not in the tool list.
+- HoneyBook free trial length was not confirmed. The post only says there is one.
+
+## ai-for-marketing-agencies
+- The fake review rule is cited from Cornell's copy of 16 CFR 465.2 because the FTC pages returned errors.
+
+## superhuman-pricing (also superhuman-alternatives)
+- The "no free trial" statement in Superhuman's help center is about the suite. No Mail trial was found on the Mail plans page.
+- "Save 4 hours a week" is Superhuman's own claim and is worded that way.
+- Shortwave: an FAQ on Outlook exists but its answer didn't load, so the posts call it "made for Gmail". Recheck.
+
+## ai-agent-cost
+- ChatGPT Business and the Copilot Studio pay-as-you-go rate were not confirmed, so they are left out. Recheck all prices before March 18, 2027.
+
+## viktor-ai-review
+- Viktor's site shows 4.8 on G2. G2 itself wasn't opened, so no rating is in the post.
+
+## slack-hubspot-integration
+- HubSpot Starter shows $7/seat as a new-customer discount (list $20). The posts use $20. Re-check before publishing.
+- HubSpot menu names and slash commands are from knowledge.hubspot.com pages updated Nov 30 and Dec 10, 2026. Re-check before March 19.
+- Telos answering from HubSpot inside Slack is based on site/integrations/slack and /hubspot. Nobody ran it.
+
+## customer-success-plan-template
+- "Telos drafts a success plan from a customer's emails and call notes" comes from the queue's telos_angle. The site shows account reviews and renewal talks, but no success plan job by name. Confirm it.
+
+## best-slack-apps
+- Donut's page doesn't make clear whether $74 and $119 need yearly billing; written as 'from'.
+- Asana and Geekbot Slack listings didn't load; features come from their own sites.
+- Zoom has no monthly price captured, so only yearly prices are shown.
+
+## how-to-automate-accounts-receivable
+- Intuit's recurring transactions page (checked Dec 31, 2026) says recurring invoices are saved as drafts to finalize, even for Scheduled templates with automatic emails on. The post says so. Worth a check in a real QuickBooks account before March 23.
+- QuickBooks steps were read through a web reader, because Intuit's site blocked direct page loads. Button names can differ between the classic and new views.
+
+## slack-automation
+- Slack had a 50%-off-for-3-months offer for new teams on Dec 31, 2026. The post uses regular prices.
+- Slack does not say if the weekly Slackbot limits affect workflows, so the post leaves it out.
+
+## workflow-automation-examples
+- Prices for Make and n8n were not checked for this post, so none are given.
+- RiseLocale has no public price.
+
+## ai-for-sales-teams
+- CAN-SPAM is cited from Cornell's copy of 15 USC 7704 because the FTC guide returned an error.
+- Omniscient price ($59 a seat, billed yearly) comes from the shared facts file and differs from the blog guide.
+
+## lindy-pricing
+- Monthly fee for a Lindy phone number isn't public. Help docs still picture an older $29.99 seat; the live price is $49.99.
+- Lindy's 7-day seat trial, credit sizes and top-up price checked Dec 31, 2026. Recheck before March 26.
+
+## human-in-the-loop-ai
+- Autopilot details come from the app code and site: changes asked for in Slack wait even on Autopilot, deleting and moving money are blocked, refunds and delicate cases go to a person. Recheck if the app changes before March 29, 2027.
+
+## best-ai-tools-for-hubspot
+- HubSpot shows a lower Starter price to new customers; the post gives the $20 list price.
+- Insycle and Seventh Sense prices are 'from' prices that rise with record or contact count.

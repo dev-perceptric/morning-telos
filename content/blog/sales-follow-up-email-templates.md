@@ -1,770 +1,462 @@
 ---
-title: "50+ Sales Follow-Up Email Templates (Copy & Paste)"
-description: "54 sales follow-up email templates for small businesses, covering new leads, calls, proposals, objections, and the thank-you after the sale. Copy and paste."
+title: "21+ Sales Follow-Up Email Templates (Copy & Paste)"
+description: "Sales follow-up emails for new leads, demos, proposals, objections and deals gone silent, with subject lines and a schedule your small team can keep up."
 category: templates
-date: 2027-01-21
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-01-21'
+cover: Sales follow-up emails
 image: /img/blog/sales-follow-up-email-templates.webp
-image_alt: "Statue of Midas beside sample templates from this post"
-team: [midas, cyrus]
+image_alt: "Sales follow-up emails, over a pixel sunrise"
+team:
+- midas
 manual:
-  title: "Do you track every lead by hand?"
-  text: "Remembering who to email, and when, takes hours each week, and it's easy to miss a good lead. Midas can draft each follow-up on time."
-  link_text: "See how Midas works"
-  link: "/ai-employees/ai-sales-rep/"
+  title: Checking for stalled deals by hand?
+  text: Reading through every open deal takes time you'd rather spend talking to buyers. Telos looks for the ones with no recent reply and drafts a note that fits where each deal stands.
+  link_text: See how Telos follows up
+  link: /ai-employees/ai-sales-rep/
 offer:
-  kicker: "Morning Telos"
-  title: "Get sales follow-ups drafted on time"
-  text: "Midas replies to new leads, books the call, and follows up from your own Gmail or Outlook. He also keeps your CRM or leads list current."
+  kicker: Morning Telos
+  title: The next email for every open deal
+  text: Telos finds deals that have stopped moving and drafts a follow-up based on your last conversation. You check it, and it goes from your own address.
   points:
-    - "Fast replies to new leads"
-    - "Follow-ups drafted on schedule"
-    - "Works with HubSpot, Pipedrive, or Salesforce"
-    - "All eight AI employees included"
-  cta: "Start your free trial"
-promo: "Leads can lose interest when follow-ups are late. [Midas](/ai-employees/ai-sales-rep/), the Morning Telos sales rep, drafts each follow-up on time from your own inbox."
+  - Spots deals with no recent reply
+  - Drafts written from past emails
+  - Works with your CRM
+  - Sent after you approve
+  cta: Start your free trial
+  side_title: Keep every deal moving
+  side_text: Telos drafts the follow-ups. You decide what goes out.
+promo: If you'd like the first draft done for you, [Telos](/ai-employees/ai-sales-rep/) can find the deals that have stalled and write each follow-up from your past emails.
 templates:
-  inquiry:
-    - title: "Reply to a website inquiry"
-      text: |
-        Subject: Thanks for reaching out, [Name]
+  new_lead:
+  - title: Reply to a website inquiry
+    text: |
+      Subject: Your question about [Product]
 
-        Hi [Name],
+      Hi [Name],
 
-        Thanks for your message about [Service]. I'd be glad to help.
+      Thanks for writing in about [Product]. The short answer to your question is [one-sentence answer].
 
-        To give you a clear answer, could you tell me:
-        - [Question, like the size of the job]
-        - [Question, like your ideal start date]
+      To give you a useful price, I need two details:
+      1. Roughly how many [units, people, locations] is this for?
+      2. When would you like it in place?
 
-        Or if it's easier to talk, pick a time here: [Link]
+      Reply here, or pick a 15-minute slot if talking is easier: [Link]
 
-        [Your name]
-        [Business]
-    - title: "Reply when they asked for a price"
-      text: |
-        Subject: Pricing for [Service]
+      [Your name]
+      [Business], [Phone]
+  - title: After they download something
+    text: |
+      Subject: The [Guide name], and one page to start with
 
-        Hi [Name],
+      Hi [Name],
 
-        Thanks for asking. Most [Service] jobs like yours fall between [Price] and [Price], depending on [main factor].
+      I hope the [Guide name] is useful. If you only have five minutes, go to page [Number]. It covers [problem], which is where most of our customers begin.
 
-        If you share [detail], I can give you an exact number. Or we can talk it through in a 10-minute call: [Link]
+      Is [problem] something you're working on now, or were you reading ahead? Either is fine. It helps me send you the right things.
 
-        [Your name]
-    - title: "Next-day follow-up to an inquiry"
-      text: |
-        Subject: Following up on your [Service] question
+      [Your name]
+  - title: After a trade show or event
+    text: |
+      Subject: From the [Event] coffee line
 
-        Hi [Name],
+      Hi [Name],
 
-        I wanted to make sure you saw my reply from yesterday about [Service].
+      It was good to meet you at [Event]. You mentioned that [problem they described] has been taking up a lot of your week.
 
-        I have openings on [Day] and [Day] if you'd like to chat or book. Just reply with what works.
+      I've attached a one-page example of how a similar company handled it. Would 20 minutes on [Day] suit you to go through how it might work at [Their company]?
 
-        [Your name]
-    - title: "After a missed call from a lead"
-      text: |
-        Subject: Sorry I missed your call
-
-        Hi [Name],
-
-        Sorry I missed your call today. I was [on a job or with a client].
-
-        How can I help? Reply here with a few details, or book a time for me to call you back: [Link]
-
-        [Your name]
-        [Business]
-    - title: "Lead from a directory or marketplace"
-      text: |
-        Subject: Your request on [Site name]
-
-        Hi [Name],
-
-        I saw your request for [Service] on [Site name]. We do this kind of work every week in [City].
-
-        Here are a few recent jobs: [Link]
-
-        Would you like a free estimate? I can come out as soon as [Day].
-
-        [Your name]
-    - title: "Lead who downloaded a guide"
-      text: |
-        Subject: Did the [guide name] help?
-
-        Hi [Name],
-
-        You grabbed our [guide name] a few days ago. I hope it was useful.
-
-        If you're thinking about [Service] for your [home or business], I'd be glad to answer questions. No pressure. Here's my calendar: [Link]
-
-        [Your name]
+      [Your name]
   after_call:
-    - title: "Thanks for the call, with a recap"
-      text: |
-        Subject: Great talking today, [Name]
+  - title: Same-day recap
+    text: |
+      Subject: Notes from today, and what happens next
 
-        Hi [Name],
+      Hi [Name],
 
-        Thanks for your time today. Here's what I heard:
+      Thanks for your time today. Here's what I heard:
 
-        - You need [goal]
-        - Your timeline is [timeline]
-        - Your budget is around [Price]
+      - What you want: [Goal]
+      - What's in the way: [Problem]
+      - When it matters by: [Date]
 
-        Next step: I'll send a written proposal by [Date]. Did I miss anything?
+      Next steps
+      - I'll send [item] by [Day]
+      - You'll check [item] with [Colleague]
+      - We'll talk again on [Date] at [Time]
 
-        [Your name]
-    - title: "Short thank-you after a consult"
-      text: |
-        Subject: Thanks for coming in
+      Did I miss or misread anything?
 
-        Hi [Name],
+      [Your name]
+  - title: After a product demo
+    text: |
+      Subject: The part of the demo you asked about
 
-        It was good to meet you today. As promised, here's the info we talked about: [Link]
+      Hi [Name],
 
-        If you have questions, just reply. I'm happy to help.
+      You asked how [Product] handles [specific task], so I recorded a two-minute walkthrough: [Link]
 
-        [Your name]
-        [Business]
-    - title: "Send the answer you promised"
-      text: |
-        Subject: The answer to your question about [topic]
+      The two other things you raised:
+      - [Question 1]: [Answer]
+      - [Question 2]: [Answer]
 
-        Hi [Name],
+      Who else should see this before you decide? I'm glad to run a shorter version for them.
 
-        On our call you asked about [topic]. Here's the answer: [short answer].
+      [Your name]
+  - title: Help your contact explain it to their boss
+    text: |
+      Subject: A summary you can forward
 
-        Let me know if that changes anything. I'm still on track to send your proposal by [Date].
+      Hi [Name],
 
-        [Your name]
-    - title: "After a site visit"
-      text: |
-        Subject: Thanks for showing me around
+      You said [Boss or team] will want to know the cost and the reason. Here's a version you can copy:
 
-        Hi [Name],
+      "We're looking at [Product] to fix [problem]. Today it costs us about [hours or money] a month. [Product] would cost [Amount], and setup takes [length of time]. The main risk is [honest risk], and the plan for that is [plan]."
 
-        Thanks for walking me through your [space or property] today. I took notes on [main issue] and [second issue].
+      Change anything you like. I can also join the conversation if that would help.
 
-        Your estimate will be in your inbox by [Day]. If you think of anything else, reply here so I can include it.
+      [Your name]
+  - title: After a call they missed
+    text: |
+      Subject: Shall we find another time?
 
-        [Your name]
-    - title: "After a demo"
-      text: |
-        Subject: Your [Business] demo, plus next steps
+      Hi [Name],
 
-        Hi [Name],
+      I was on the line at [Time] and I'm guessing the day got away from you. It happens to all of us.
 
-        Thanks for joining the demo today. Here's the recording: [Link]
+      Would [Day] at [Time] or [Day] at [Time] be better? You can also choose your own time here: [Link]
 
-        The two parts you liked most were [feature] and [feature]. A good next step would be [trial, pilot or second call]. Does [Day] work?
-
-        [Your name]
-    - title: "Introduce the next person"
-      text: |
-        Subject: Meet [Staff name]
-
-        Hi [Name],
-
-        Thanks again for today. I'd like you to meet [Staff name], our [role]. They'll [what they'll do, like put together your design].
-
-        [Staff name] will reach out by [Day]. I'll stay in the loop too.
-
-        [Your name]
+      [Your name]
   proposal:
-    - title: "Proposal sent"
-      text: |
-        Subject: Your proposal from [Business]
+  - title: Sending the proposal
+    text: |
+      Subject: Your proposal: [Project], [Amount]
 
-        Hi [Name],
+      Hi [Name],
 
-        Your proposal for [project] is here: [Link]
+      Your proposal is attached. The three lines that matter most:
 
-        Quick summary:
-        - What's included: [short list]
-        - Investment: [Price]
-        - Start date: [Date]
+      - Price: [Amount], including [what's included]
+      - Start: [Date], if we have a yes by [Date]
+      - Not included: [Item], which you told me you'd handle in-house
 
-        Happy to walk you through it on a short call. Here's my calendar: [Link]
+      Could we take 15 minutes on [Day] to go through it? Page [Number] usually raises a question or two.
 
-        [Your name]
-    - title: "Two days after the proposal"
-      text: |
-        Subject: Any questions on the proposal?
+      [Your name]
+  - title: Two days after the proposal
+    text: |
+      Subject: Page [Number] of the proposal
 
-        Hi [Name],
+      Hi [Name],
 
-        Just checking that the proposal came through OK. Any questions I can answer?
+      I've been rereading the proposal and wanted to add something about [section]. If [situation] happens, you wouldn't pay extra, because [reason]. I should have written that more clearly.
 
-        Some clients like to go through it together. If that would help, reply with a time.
+      Is there anything else you'd want spelled out before you share it?
 
-        [Your name]
-    - title: "Offer options"
-      text: |
-        Subject: A couple of options for [project]
+      [Your name]
+  - title: Before the price expires
+    text: |
+      Subject: Your price is held until [Date]
 
-        Hi [Name],
+      Hi [Name],
 
-        I know every budget is different, so here are two ways we could do this:
+      A quick note so this doesn't catch you out. The price in your proposal is good until [Date]. After that I'd need to requote, because [true reason, such as supplier costs].
 
-        Option A: [scope] for [Price]
-        Option B: [smaller scope] for [Price]
+      If you need more time, tell me and I'll ask whether we can extend it. No need to rush a decision this size.
 
-        Either way, you get [key benefit]. Which feels closer to what you need?
+      [Your name]
+  objection:
+  - title: "\"It's too expensive\""
+    text: |
+      Subject: Re: The price
 
-        [Your name]
-    - title: "Answer a likely question"
-      text: |
-        Subject: One thing people often ask
+      Hi [Name],
 
-        Hi [Name],
+      Thank you for telling me plainly. Can I ask which of these is closer?
 
-        A common question about proposals like yours is [question]. The answer: [short answer].
+      a) The total is more than you've budgeted
+      b) The total is fine, but you're unsure it's worth it
+      c) Another quote came in lower
 
-        If anything else is on your mind, just ask. I'd rather answer it now than have it hold you up.
+      If it's (a), we could start with [smaller scope] at [Amount]. If it's (b) or (c), I'd like to understand more before I suggest anything.
 
-        [Your name]
-    - title: "Start date reminder"
-      text: |
-        Subject: Holding [Date] for you
+      [Your name]
+  - title: "\"We're happy with our current supplier\""
+    text: |
+      Subject: Re: Happy where you are
 
-        Hi [Name],
+      Hi [Name],
 
-        I'm holding [Date] as your start date for now. To keep it, I'll need your go-ahead by [Date].
+      That's good to hear, and I won't try to talk you out of a supplier who treats you well.
 
-        After that I may have to give the slot to another client. Just reply "yes" to lock it in.
+      Would it be useful to have us as a backup? I can put your details and pricing on file now, so you'd have a second option if a delivery ever falls through. It costs nothing to set up.
 
-        [Your name]
-    - title: "Ready to sign"
-      text: |
-        Subject: Ready when you are
+      [Your name]
+  - title: "\"Now isn't a good time\""
+    text: |
+      Subject: Re: Timing
 
-        Hi [Name],
+      Hi [Name],
 
-        If everything looks good, you can sign here in a minute: [Link]
+      Understood, and thanks for letting me know. When would be a better moment to pick this up: after [Event or busy season], or next [Quarter]?
 
-        Once it's signed, we'll [first step, like send your kickoff form] within one business day.
+      I'll make a note and stay out of your inbox until then.
 
-        [Your name]
-  no_reply:
-    - title: "A friendly bump"
-      text: |
-        Subject: Re: [Original subject]
+      [Your name]
+  - title: "\"I need to ask my partner\""
+    text: |
+      Subject: Something for you and [Partner's name]
 
-        Hi [Name],
+      Hi [Name],
 
-        Just bringing this back up in case it got buried. Still interested in [Service]?
+      Of course. In case it helps the conversation, here are the questions partners usually ask us:
 
-        [Your name]
-    - title: "Ask a yes-or-no question"
-      text: |
-        Subject: Quick yes or no?
+      - Can we cancel? [Answer]
+      - What happens in the first month? [Answer]
+      - Who do we call when something breaks? [Answer]
 
-        Hi [Name],
+      Would you both like a short call on [Day]? I'm happy to do it early or late.
 
-        Are you still planning to move ahead with [project] this [season or month]?
+      [Your name]
+  silent:
+  - title: One useful thing, no question
+    text: |
+      Subject: Thought of you when I read this
 
-        A one-word reply is perfect. It helps me plan my schedule.
+      Hi [Name],
 
-        [Your name]
-    - title: "Share something helpful"
-      text: |
-        Subject: Thought this might help
+      I came across [article, change or idea] and remembered what you said about [their problem]: [Link]
 
-        Hi [Name],
+      The part on [topic] is worth two minutes. No reply needed.
 
-        I came across [article, tip or example] and thought of your [project]: [Link]
+      [Your name]
+  - title: Name the likely reason
+    text: |
+      Subject: Is it the [timeline]?
 
-        No need to reply. If you want to pick our conversation back up, I'm here.
+      Hi [Name],
 
-        [Your name]
-    - title: "Check if something changed"
-      text: |
-        Subject: Did plans change?
+      When things slow down at this stage, it's often because of [common reason, such as the setup work]. If that's it, we've found a way to make it lighter: [one sentence].
 
-        Hi [Name],
+      If it's something else, a one-line reply would help me stop guessing.
 
-        I haven't heard back, which usually means plans changed or things got busy. Both are fine.
+      [Your name]
+  - title: Try a different person
+    text: |
+      Subject: Who looks after [area] at [Company]?
 
-        Should I keep your proposal open, or close it out for now?
+      Hi [Name],
 
-        [Your name]
-    - title: "Switch to a different channel"
-      text: |
-        Subject: Easier to talk?
+      I've been in touch with [Contact] about [Project], and I think they may have their hands full. Are you the right person to ask whether it's still on the list for this [Quarter]?
 
-        Hi [Name],
+      If someone else owns it, a name would be a great help.
 
-        Email isn't always the best way to reach busy people. Would a quick call be easier? You can pick a time here: [Link]
+      Thank you,
+      [Your name]
+  - title: Pick a number
+    text: |
+      Subject: 1, 2 or 3?
 
-        Or just reply with the best number to reach you.
+      Hi [Name],
 
-        [Your name]
-    - title: "Close the file"
-      text: |
-        Subject: Closing your file for now
+      Could you send back one number, so I know how to help?
 
-        Hi [Name],
+      1. Still interested, just busy
+      2. Interested later, ask me in [Month]
+      3. We've decided against it
 
-        I haven't heard back, so I'll close your file for now. This is my last email about [project].
+      All three are useful to me, and 3 won't hurt my feelings.
 
-        If you'd like to pick it back up later, just reply. I'd be glad to help.
+      [Your name]
+  reason:
+  - title: Something they asked for now exists
+    text: |
+      Subject: You asked for [feature or product]
 
-        [Your name]
-        [Business]
-  objections:
-    - title: "\"It's too expensive\""
-      text: |
-        Subject: Re: the price
+      Hi [Name],
 
-        Hi [Name],
+      Back in [Month], you told me [Product] wouldn't work for you without [feature]. We added it last week.
 
-        Thanks for being honest about the price. That helps.
+      Here's what it looks like: [Link]
 
-        Here's what's included for [Price]: [short list]. If that's more than you planned, we could [smaller option] for [Price] instead.
+      Is it worth another look, or have you solved it a different way by now?
 
-        Would that work better for you?
+      [Your name]
+  - title: They have news
+    text: |
+      Subject: Congratulations on [News]
 
-        [Your name]
-    - title: "\"Now isn't a good time\""
-      text: |
-        Subject: Re: timing
+      Hi [Name],
 
-        Hi [Name],
+      I saw that [Company] is [opening a second location, hiring, launching]. That's a big step.
 
-        Totally understand. When would be a better time to talk about [project]?
+      When we last spoke, [need] was going to matter once you reached that point. If it's on your list now, I can send an updated quote this week.
 
-        I'll make a note and check back then. Until then, here's a short guide you might find useful: [Link]
+      [Your name]
+  - title: Before the renewal with their current provider
+    text: |
+      Subject: Your [Provider] contract in [Month]
 
-        [Your name]
-    - title: "\"We're talking to other companies\""
-      text: |
-        Subject: Comparing options
+      Hi [Name],
 
-        Hi [Name],
+      You mentioned your current contract renews in [Month]. If you'd like to compare before it rolls over, now's a comfortable time to start, since switching takes about [length of time].
 
-        Smart move to compare. A few things to ask every company you're talking to:
+      Want me to update the numbers from last time?
 
-        - [Question, like is the price fixed?]
-        - [Question, like who does the work?]
-        - [Question, like what's the warranty?]
+      [Your name]
+  ending:
+  - title: The last email
+    text: |
+      Subject: Closing this one for now
 
-        Here's how we'd answer them: [Link]
+      Hi [Name],
 
-        [Your name]
-    - title: "\"I need to check with my partner or boss\""
-      text: |
-        Subject: Something to share with [Partner or boss]
+      I haven't heard back, so I'll assume the timing isn't right and close this on my side.
 
-        Hi [Name],
+      Your proposal and notes are saved. If things change, reply to this email and we'll carry on from there. You won't need to start again.
 
-        Of course. To make it easy, here's a one-page summary you can pass along: [Link]
+      Wishing you a good [season],
+      [Your name]
+  - title: When they choose someone else
+    text: |
+      Subject: Thank you for telling me
 
-        I'm also happy to join a quick call with both of you to answer questions.
+      Hi [Name],
 
-        [Your name]
-    - title: "\"Let me think about it\""
-      text: |
-        Subject: Take your time
+      I appreciate you letting me know, and I hope it goes well with [Provider].
 
-        Hi [Name],
+      May I ask one thing? What tipped the decision? I read every answer, and a single sentence is plenty.
 
-        No rush at all. Is there one thing you're still unsure about? Sometimes a quick answer helps.
+      If you ever need a second option, I'm here.
 
-        I'll check in on [Day] unless I hear from you first.
+      [Your name]
+  - title: After they say yes
+    text: |
+      Subject: Welcome, and your first week
 
-        [Your name]
-    - title: "\"We can do it ourselves\""
-      text: |
-        Subject: Good luck with [project]
+      Hi [Name],
 
-        Hi [Name],
+      I'm really glad we're doing this. Here's your first week:
 
-        Doing it yourself can work well. Here are a few tips to help: [Link]
+      - [Day]: agreement to sign, here: [Link]
+      - [Day]: kickoff call with [Name], who'll be your main contact
+      - [Day]: [First result they'll see]
 
-        If it turns out to be more than you want to take on, we're here. Just reply.
+      I'll stay in touch through the handover, so nothing you told me gets lost.
 
-        [Your name]
-  networking:
-    - title: "After a trade show"
-      text: |
-        Subject: Great meeting you at [Event name]
-
-        Hi [Name],
-
-        It was great chatting at [Event name] about [topic]. As promised, here's [what you promised]: [Link]
-
-        Would you like to continue the conversation next week? Here's my calendar: [Link]
-
-        [Your name]
-    - title: "After a networking event"
-      text: |
-        Subject: Nice to meet you, [Name]
-
-        Hi [Name],
-
-        Good to meet you at [Event name] last night. I enjoyed hearing about [something they said].
-
-        If I can ever help with [Service], just let me know. And if I hear of someone who needs [their service], I'll send them your way.
-
-        [Your name]
-    - title: "Thank a referral partner"
-      text: |
-        Subject: Thanks for the intro
-
-        Hi [Name],
-
-        Thanks for introducing me to [Referred person]. We have a call set for [Day].
-
-        I really appreciate you thinking of us. If there's ever anything I can do for you, just ask.
-
-        [Your name]
-    - title: "Follow up with a referred lead"
-      text: |
-        Subject: [Referrer name] mentioned you
-
-        Hi [Name],
-
-        [Referrer name] said you might need help with [Service]. I'd be glad to talk.
-
-        Here's my calendar if you'd like to set up a quick call: [Link]
-
-        [Your name]
-        [Business]
-    - title: "After a business card swap"
-      text: |
-        Subject: From [Event or place]
-
-        Hi [Name],
-
-        We swapped cards at [Event or place] on [Day]. I wanted to say hello by email so you have my details.
-
-        If you ever need [Service], I'm at [Phone]. Hope to cross paths again soon.
-
-        [Your name]
-    - title: "After a free workshop or webinar"
-      text: |
-        Subject: Thanks for joining [Workshop name]
-
-        Hi [Name],
-
-        Thanks for coming to [Workshop name]. Here's the recording and slides: [Link]
-
-        If you'd like help putting any of it into practice, I offer a free 20-minute call: [Link]
-
-        [Your name]
-  reengage:
-    - title: "Old lead, new reason"
-      text: |
-        Subject: Something new since we last talked
-
-        Hi [Name],
-
-        We spoke about [project] back in [Month]. Since then, we've [new thing, like added a payment plan or a new service].
-
-        Is [project] still on your list? If so, I'd be happy to pick up where we left off.
-
-        [Your name]
-    - title: "Seasonal check-in"
-      text: |
-        Subject: Planning for [season]?
-
-        Hi [Name],
-
-        Last [season], you asked about [Service]. Our [season] calendar opens on [Date], and it tends to fill up.
-
-        Want me to hold a spot for you? Just reply.
-
-        [Your name]
-    - title: "After a lost deal"
-      text: |
-        Subject: Checking in, [Name]
-
-        Hi [Name],
-
-        You went another way on [project] a few months ago. I hope it's going well.
-
-        If anything comes up, or you need a second opinion, I'm glad to help.
-
-        [Your name]
-    - title: "Ask why they didn't buy"
-      text: |
-        Subject: Can I ask a quick question?
-
-        Hi [Name],
-
-        You decided not to go ahead with [project], and that's completely fine. Could I ask what made the difference?
-
-        A one-line reply would help me get better. Thanks.
-
-        [Your name]
-    - title: "Price or offer update"
-      text: |
-        Subject: An update on [Service] pricing
-
-        Hi [Name],
-
-        When we talked, the price for [Service] was a sticking point. We now offer [new option] starting at [Price].
-
-        Would that make it work for you?
-
-        [Your name]
-    - title: "Anniversary of the inquiry"
-      text: |
-        Subject: It's been a year
-
-        Hi [Name],
-
-        About a year ago, you asked us about [Service]. Is that still something you're thinking about?
-
-        If so, I'd be glad to put together a fresh quote. If not, no worries at all.
-
-        [Your name]
-  after_sale:
-    - title: "Thank you for your business"
-      text: |
-        Subject: Thank you, [Name]
-
-        Hi [Name],
-
-        Thanks for choosing [Business]. We're excited to get started on [project].
-
-        Here's what happens next: [first step] on [Date]. If you have questions before then, reply here.
-
-        [Your name]
-    - title: "Check in after the first week"
-      text: |
-        Subject: How's everything going?
-
-        Hi [Name],
-
-        It's been about a week since we [finished the job or started working together]. How is everything?
-
-        If something isn't right, tell me and we'll fix it.
-
-        [Your name]
-    - title: "Ask for a referral"
-      text: |
-        Subject: Know anyone who needs [Service]?
-
-        Hi [Name],
-
-        I'm so glad [project] went well. Referrals from customers like you mean a lot to us.
-
-        If you know someone who could use [Service], feel free to share my email or this link: [Link]
-
-        [Your name]
-    - title: "Ask for a review"
-      text: |
-        Subject: Would you share your experience?
-
-        Hi [Name],
-
-        If you were happy with [project], a short review would mean a lot to a small business like ours: [Link]
-
-        Thanks again for trusting us.
-
-        [Your name]
-    - title: "Suggest the next service"
-      text: |
-        Subject: An idea for next time
-
-        Hi [Name],
-
-        Now that [project] is done, many customers also look at [related service]. It [one-sentence benefit].
-
-        Want me to send details? Just reply.
-
-        [Your name]
-    - title: "Renewal coming up"
-      text: |
-        Subject: Your [plan or contract] renews on [Date]
-
-        Hi [Name],
-
-        A quick heads-up: your [plan or contract] renews on [Date] at [Price].
-
-        Would you like to keep it the same, or make any changes? Reply and I'll take care of it.
-
-        [Your name]
-  industry:
-    - title: "HVAC or plumbing estimate"
-      text: |
-        Subject: Your [Service] estimate
-
-        Hi [Name],
-
-        Thanks for having [Staff name] out. Your estimate for [Service] is here: [Link]
-
-        If your [system] is still working, you have time to decide. If it's getting worse, let us know and we'll fit you in sooner.
-
-        [Your name]
-        [Business]
-    - title: "Clinic consult follow-up"
-      text: |
-        Subject: Following up on your consultation
-
-        Hi [Name],
-
-        Thanks for coming in to talk about [general treatment name]. Your treatment plan and cost estimate are in your patient portal: [Link]
-
-        When you're ready, call [Phone] or book online. We're happy to answer questions.
-
-        The team at [Business]
-    - title: "Salon or spa package"
-      text: |
-        Subject: About the [Package name] package
-
-        Hi [Name],
-
-        You asked about our [Package name] package last week. It includes [list] for [Price].
-
-        We have openings on [days] this month. Want me to hold one for you?
-
-        [Staff name]
-    - title: "Agency proposal"
-      text: |
-        Subject: Next steps on your [project type]
-
-        Hi [Name],
-
-        Following up on the proposal for your [project type]. I put together a short timeline so you can see how the first month would look: [Link]
-
-        Would a 15-minute call on [Day] help you decide?
-
-        [Your name]
-    - title: "Wholesale buyer"
-      text: |
-        Subject: Your [Business] sample box
-
-        Hi [Name],
-
-        Your sample box should have arrived by now. What did you think?
-
-        If you'd like to place a first order, the minimum is [Price] and we ship within [number] days. Order here: [Link]
-
-        [Your name]
-    - title: "Gym trial member"
-      text: |
-        Subject: How was your trial week?
-
-        Hi [Name],
-
-        Your free trial at [Business] ends on [Date]. How did you like it?
-
-        If you'd like to keep going, you can pick a membership here: [Link]. And if you have questions, [Staff name] is happy to help.
-
-        [Business]
+      [Your name]
 faqs:
-  - q: "How soon should I follow up after a sales call?"
-    a: "Follow up the same day as the sales call. Send a short thank-you with a recap and the next step while the conversation is still recent. If you promised a proposal or an answer, give a date and keep it."
-  - q: "How many times should I follow up with a lead?"
-    a: "Four to six follow-ups over a few weeks is common for a warm lead. Space them out and add something useful each time. If there's still no reply, send a polite last email and close the file."
-  - q: "What's the difference between a sales follow-up and a quote follow-up?"
-    a: "A quote follow-up checks on a price you already sent. A sales follow-up covers every stage, from a new inquiry to the call, the proposal, objections, and the thank-you after the sale."
-  - q: "How do I follow up without being pushy?"
-    a: "Add something useful in each email, and give the person an easy way to say no. Ask simple yes-or-no questions. Stop when they ask you to, and thank them either way."
-  - q: "Should I follow up by email or phone?"
-    a: "Use both if the lead is comfortable with both. The lead can read an email at any time, and it leaves a record. A call can help when a deal is close or the lead has stopped replying to emails."
+- q: "How soon should I follow up after a sales call?"
+  a: "Send the recap the same day, while both of you remember the details. A short list of what they want, what's in the way and who does what next is enough. It also gives your contact something to forward, which matters when several people share the decision."
+- q: "How many sales follow-ups are too many?"
+  a: "There's no fixed number. Four to six over about a month is reasonable for someone who has talked with you, as long as each one adds something. For someone who has never replied, stop sooner. If a person asks you to stop, that's the end of it straight away."
+- q: "What subject line works for a sales follow-up?"
+  a: "Use a few plain words about their situation, such as \"Your price is held until June 4\" or \"The part of the demo you asked about\". Replying in the same thread is often better still, because the earlier conversation is right there. Avoid a fake \"Re:\" on a first email, since it costs you trust."
+- q: "Should I automate sales follow-ups?"
+  a: "Automate the remembering and the first draft, and keep a person on the final read. A scheduled email that goes out an hour after the buyer called you looks careless. Tools that wait for your approval, or stop when someone replies, avoid most of those awkward moments."
+- q: "Do sales follow-up emails need an unsubscribe option?"
+  a: "In the US, commercial email needs a clear way to opt out and a valid postal address, and opt-out requests must be honored within 10 business days. Rules differ in other countries, and some are stricter about cold email. Check the ones that apply where your buyers live, or ask a lawyer."
 ---
 
-> **Short answer:** A good sales follow-up is short, arrives at the right time, and gives the person one easy next step. For example: "Hi [Name], thanks for your time today. As promised, your proposal will be in your inbox by [Date]. Any questions before then? Just reply."
+> **Short answer:** A good sales follow-up email picks up the last conversation, adds one useful thing and asks one easy question. For example: "You asked how setup works, so I recorded a two-minute walkthrough. Who else should see it before you decide?" Send a recap the same day, then space the next notes over about a month.
 
-Sales follow-up email templates help you contact leads on time at every stage, from the first inquiry to the thank-you after the sale. Most sales don't close on the first call. A clear recap or a helpful answer to a question often comes first, so regular follow-up can decide who wins the job.
+You had a good call. They said it looked great. Then nothing. A thoughtful sales follow-up email gives that buyer an easy way back into the conversation, and it saves you from writing "just checking in" again.
 
-This guide includes 54 sales follow-up email templates for small businesses. They cover new inquiries, calls, proposals, leads who stop replying, common objections, and messages to send after the sale.
+Here you'll find 24 templates, arranged by where the deal stands: a new lead, a demo, a proposal, an objection or a long silence. After them comes a schedule and some guidance on which deals to let go.
 
-There are also versions for home services, clinics, salons, agencies, wholesale shops, and gyms, plus a sending schedule and a list of common mistakes. Copy the template that fits and fill in the brackets.
+Our example is Brightwell Packaging, a made-up company with two salespeople that sells printed boxes to food brands. Their buyers aren't rude. They're running a bakery, and the box decision keeps sliding to Friday.
 
 ## What Makes a Good Sales Follow-Up Email?
 
-- **Good timing:** Follow up the same day after a call, and every few days after that.
-- **A reason to write:** Include a recap, an answer, a resource, or a deadline. Don't write "just checking in" with nothing new.
-- **One next step:** Ask for a call, a reply, or a signature, and make it easy to say yes.
-- **An easy way to say no:** People reply more often when they don't feel pressured.
-- **Short and clear:** Most of these templates are under 100 words.
-- **A clear end:** After several tries with no reply, close the file politely.
+Think about what the buyer is asking when your name pops up: "Do I need to do something? Will this take long? Is this person going to push me?" A good email answers all of that in the first two lines.
 
-## 54 Sales Follow-Up Email Templates
+- **It starts from their words.** "You mentioned the lids pop off in delivery" shows you listened, and it reminds them why they called.
+- **It brings something.** That could be an answer, a sample, a shorter summary or a date they need to know about.
+- **It asks one thing.** With several questions to answer, people save the email for later. Later rarely comes.
+- **It makes "no" easy.** Buyers often go silent because declining feels awkward. Give them a graceful way to do it, and you'll learn where you stand.
 
-Replace the brackets with your own details. [Price] is your actual price or price range.
+## 24 Sales Follow-Up Email Templates
 
-### Following up on a new lead or inquiry
+Before you paste one, find the last thing the buyer said and work it into the first sentence. It takes a minute, and it's what makes the email yours.
 
-Reply to new leads the same day if you can, because a fast response matters most at this stage. If leads often call after you close, these [after-hours voicemail scripts](/blog/after-hours-voicemail-scripts/) can help you capture their details.
+### Follow-up emails for new leads
 
-[[TPL inquiry]]
+[[TPL new_lead]]
 
-### After a call, consult, or demo
+### Follow-up emails after a call or demo
 
 [[TPL after_call]]
 
-### After you send a proposal
+### Follow-up emails after a proposal
 
-If you work from written quotes, these [quote follow-up templates](/blog/quote-follow-up-templates/) cover that stage in more detail.
+If you send simple quotes for local jobs, our [quote follow-up templates](/blog/quote-follow-up-templates/) are a closer fit, and they include texts.
 
 [[TPL proposal]]
 
-### When a lead stops replying
+### Follow-up emails for common objections
 
-[[TPL no_reply]]
+An objection is good news in a way, because the buyer is still talking to you. Try to understand it before you offer a discount.
+
+[[TPL objection]]
 
 [[PROMO]]
 
-### Answering common objections
+### Follow-up emails when a deal goes silent
 
-[[TPL objections]]
+[[TPL silent]]
 
-### After events, networking, and referrals
+### Follow-up emails with a new reason to write
 
-[[TPL networking]]
+These work well for deals that ended months ago.
 
-### Re-engaging old leads and lost deals
+[[TPL reason]]
 
-[[TPL reengage]]
+### Last emails, lost deals and new customers
 
-### After the sale
-
-Following up after the sale can lead to repeat purchases and referrals from satisfied customers.
-
-[[TPL after_sale]]
-
-### Sales follow-ups by industry
-
-[[TPL industry]]
-
-![Morning Telos Approvals page with a follow-up email waiting for the owner's OK (sample data)](/img/blog/shots/morning-telos-approvals.webp)
-
-In Morning Telos, [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, handles sales follow-ups. He replies to new leads, books calls on Google Calendar or Calendly, and follows up from your Gmail or Outlook. He also keeps HubSpot, Pipedrive, Salesforce, or his own leads list up to date.
+[[TPL ending]]
 
 [[MANUAL]]
 
+![Telos lists three open quotes with the days each has waited, next to a drafted follow-up, in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
+
 ## When to Send Sales Follow-Up Emails
 
-| Moment | When | What to send |
+This is the schedule Brightwell uses after a proposal. It's a guide, so stretch it for bigger decisions.
+
+| Day | Email | What it adds |
 |---|---|---|
-| New inquiry | Within an hour or two | A reply with questions or a booking link |
-| After a call or demo | Same day | Thanks, a recap, and the next step |
-| After the proposal | 2 days later | Check it arrived and offer to walk through it |
-| No reply | Every 3 to 5 days | A reminder, a useful link, a yes-or-no question |
-| Final email | About 3 weeks in | Close the file politely |
-| After the sale | Day 1 and day 7 | Thanks, what's next, and a check-in |
-| Old leads | Each season or after a change | A new reason to talk |
+| 0 | Proposal, with a call offered | The price and the start date |
+| 2 | Page of the proposal | A clearer answer to a likely worry |
+| 7 | Summary to forward | Help with the boss or partner |
+| 14 | Name the likely reason | A chance to say what's wrong |
+| 21 | 1, 2 or 3 | A reply that takes five seconds |
+| 30 | The last email | A kind ending, with the door open |
 
-New inquiries are the hardest to answer on time, especially when they come by phone. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=sales-follow-up-email-templates), from the team behind Morning Telos, can answer the call for you and book the caller right away. You can then use email to follow up with everyone else.
+The gaps get longer on purpose. Early on, the buyer is still thinking about you. By week three, a daily email would only add pressure.
 
-## Sales Follow-Up Mistakes to Avoid
+New leads are a different case, since they may be writing to several companies at once. Our guide to [speed to lead](/blog/speed-to-lead/) covers those first few minutes.
 
-- **Waiting too long.** A lead who waits a few days for a reply often books someone else.
-- **"Just checking in" with nothing new.** Include a recap, a tip, or a question every time.
-- **Writing long emails.** If the email doesn't fit on a phone screen, shorten it.
-- **Hiding the next step.** Put the link or the question near the end, on its own line.
-- **Sounding annoyed.** Never write "as I said before" or "I've emailed you three times."
-- **Never stopping.** After your last email, close the file. You can contact the lead again next season.
-- **Not tracking leads.** Log every lead and every follow-up in one place, such as a CRM or a simple list.
+## Tools for Sales Follow-Up
+
+A spreadsheet with a "next step" date is enough for ten open deals. Beyond that, follow-ups start slipping, and a CRM (a shared record of your customers and deals) begins to pay for itself.
+
+[Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=sales-follow-up-email-templates) is an agentic CRM for B2B sales teams. It fills in deal records from your email and calls, finds new contacts and runs outreach steps. The [price is $71 a seat each month](https://tryomniscient.com/pricing/), or $59 on yearly billing, with a 14-day free trial. Because you pay per seat, the bill grows with your team, and it's more than you need if most of your sales come from walk-ins.
+
+If your trouble is the writing and remembering, an assistant may be enough. Many teams also find that tidying their records helps first, and our [CRM hygiene guide](/blog/crm-hygiene/) shows how.
+
+## Common Sales Follow-Up Mistakes
+
+- **Writing about yourself.** "I wanted to follow up on my email" gives the buyer nothing. Swap it for the problem they told you about.
+- **Discounting into silence.** If nobody has mentioned price, a surprise discount may answer a question they weren't asking, and it teaches them to wait.
+- **Making up a deadline.** Buyers can usually tell. Real dates, like a supplier's price change, are fair to share.
+- **Following up on everyone equally.** Brightwell puts its effort into buyers with a problem, a date and a budget. The rest get a light note every few months.
+- **Keeping the history in one person's inbox.** When that person is away, the deal stops. Shared notes fix it.
 
 [[OFFER]]
 
-## Follow Up With Every Lead on Time
+## Your Next Follow-Up
 
-Good sales follow-up depends on contacting every lead on schedule, so choose one template for each stage and use it every time. If you'd like help drafting replies and follow-ups for every lead, [start a free 14-day Morning Telos trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sales-follow-up-email-templates). You can also see how it works for [home service businesses](/solutions/home-services/).
+Look at your open deals and pick the one that went silent most recently. Choose a template from the matching group, add one thing the buyer told you and send it today.
+
+If you'd rather have those drafts waiting for you, [Morning Telos](/) can find stalled deals and write the follow-ups for you to approve. There's more for revenue teams on our [sales page](/solutions/sales/), and the [free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=sales-follow-up-email-templates) lasts 14 days.
+
+One friendly email can restart a good conversation. We hope yours does.

@@ -1,172 +1,171 @@
 ---
 title: "Claude vs Gemini: Which AI Assistant Is Best? (2027)"
-description: "Claude vs Gemini in 2027: compare writing, images, Google and Microsoft add-ons, usage limits, storage, and team prices to choose the right AI assistant."
+description: "Claude vs Gemini compared on real office jobs in 2027: contracts, spreadsheets, inbox work, meetings and price, with a clear pick for each kind of team."
 category: comparisons
-date: 2027-01-20
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-01-20'
+cover: Claude vs Gemini
 image: /img/blog/claude-vs-gemini.webp
-image_alt: "Statue of Alexander beside screenshots of Claude and Gemini"
-team: [alexander, theseus, cleo]
+image_alt: "Claude vs Gemini, over a pixel sunrise"
+team:
+- irene
+- cleo
 faqs:
-  - q: "Is Claude better than Gemini?"
-    a: "Claude is better for finished written work, such as proposals, reports, and spreadsheets, and for running repeating office jobs in tools like QuickBooks and HubSpot. Gemini is better if you work mainly in Gmail and Google Docs, or you need pictures, video, and music. Both have good free plans, so you can test them on the same task."
-  - q: "Which is cheaper, Claude or Gemini?"
-    a: "Gemini has the cheapest paid plan, with Google AI Plus at $4.99/month. Claude Pro is $17/month billed yearly or $20/month billed monthly, which is close to Google AI Pro at $19.99/month. For small teams, both charge $20 per seat each month billed yearly for a standard seat, so compare features instead."
-  - q: "Can I switch from Gemini to Claude?"
-    a: "Yes. Your files can stay in Google Drive, and you can connect Claude to them. Copy your saved instructions and favorite prompts across first. Google's paid plan may also include your extra storage, so check how many gigabytes you're using before you cancel, and move anything that won't fit in the free 15 GB."
-  - q: "Do Claude and Gemini have free plans?"
-    a: "Yes, both do. Claude Free includes web search, file creation, memory, and up to 5 projects. Gemini Free comes with any Google Account and 15 GB of storage. Each one has a usage limit that refreshes every five hours, plus a weekly limit, so you may have to wait after heavy use. Light users may never need to pay."
-  - q: "Which is best for small businesses that need more than an AI assistant?"
-    a: "Morning Telos is made for owners who want tasks completed in their own apps. Its AI team handles work such as replying to leads, booking calls, answering customers, and writing marketing. If you mostly need help inside Gmail and Docs, Gemini covers that for less."
+- q: Is Claude better than Gemini?
+  a: Claude is the better pick for close reading, long writing, and code. Gemini is the better pick when your work already lives in Gmail, Docs, and Meet, because it sits inside those apps and comes with the Google Workspace plan. Many offices would be happy with either, so let your existing software break the tie.
+- q: Can I use Claude with Google Workspace?
+  a: Yes. Claude connects to Gmail, Google Calendar, and Google Drive, so it can search your messages and files. Paid plans also include Claude for Google Workspace, a beta add-on for Docs, Sheets, and Slides. Claude only sees what the connected Google account can see, so your existing sharing settings still apply.
+- q: Is Gemini free with Google Workspace?
+  a: Gemini is included in the price of Google Workspace plans. Business Starter, at $7 per user a month billed yearly, has Gemini in Gmail and the Gemini app. Business Standard, at $14, adds it to Docs, Sheets, Slides, Drive, and Meet. If you already pay for Standard, try what you have before buying another tool.
+- q: Which is safer for client documents, Claude or Gemini?
+  a: Both offer business plans that keep your content out of model training by default. Claude Team and Enterprise work this way, and so does Gemini in Google Workspace. Personal accounts have different rules, so the safest habit is to give staff a company account and ask them to keep client files there.
+- q: What's a good choice if I want the office work done for me?
+  a: Morning Telos fits that well. Telos reads new email in Gmail or Outlook, drafts replies, books meetings, and writes up notes, and your team approves each message before it goes. It costs $59 a month for everyone. If you mostly need help with long contracts, choose Claude for that job.
 offer:
-  kicker: "Morning Telos"
-  title: "An AI Chief of Staff for Your Business"
-  text: "Ask Alexander how the week is going, and he answers with data from your connected apps. Then he assigns the next tasks to seven other AI employees."
+  kicker: Morning Telos
+  title: Give the office a helper that keeps track
+  text: Telos sorts the inbox, prepares replies, and reminds you who's still waiting. Your whole team shares it for one price.
   points:
-    - "Answers from your own data"
-    - "Weekly planning"
-    - "Leads, support, and bookings covered"
-    - "14-day free trial, no card"
-  cta: "Start your free trial"
+  - Replies ready to check
+  - Meetings booked and written up
+  - 650+ apps to connect
+  - 14-day free trial, no card
+  cta: Start your free trial
 ---
-> **Short answer:** Claude is the better assistant for careful writing, polished documents, and repeating office tasks across tools like QuickBooks, HubSpot, and Microsoft 365. Gemini is the better one for people who work in Gmail, Docs, and Drive all day, or who want images and video from the same app. If you want AI employees that complete the work for you, consider Morning Telos.
 
-Claude and Gemini are AI assistants that can write, research, and analyze files for your business. [Claude](https://claude.ai/) comes from Anthropic, a company that focuses on AI, and it's known for clear writing and careful work with documents. [Gemini](https://gemini.google/) comes from Google and is built into Gmail, Docs, and other Google apps.
+> **Short answer:** Choose Claude for work that needs close reading and careful writing, such as contracts, reports, and code. Choose Gemini if your office runs on Gmail, Docs, and Meet, because it's built into those apps and included in Google Workspace. Teams that want help keeping up with the inbox itself can add Morning Telos to either.
 
-This comparison is for small business owners choosing between them. It follows a normal workday and compares each tool on email, proposals, social media, and repeating office jobs.
+When you compare Claude vs Gemini on paper, the lists look almost identical. Both write, research, read files, and take on longer tasks. The gap shows up when you hand them an ordinary office job at 4 p.m. on a Friday.
 
-You'll also find usage limits, privacy settings, storage, and prices for individual and team plans.
+That's what this guide does. It walks through five jobs that land on almost every desk: reading a contract, building a spreadsheet, answering email, handling a meeting, and planning a week. For each one, you'll see which assistant fits better and why.
 
-**Claude is an AI assistant from Anthropic for writing, analysis, and multi-step work across your business tools, while Gemini is Google's AI assistant, built into Gmail, Docs, Drive, and Chrome.**
+You'll also see what each costs for one person and for a small office, plus the catch that comes with each plan.
 
-## Claude vs Gemini at a Glance
+**Claude is an AI assistant for writing, analysis, and code that works alongside many apps, while Gemini is Google's AI assistant that's built into Gmail, Docs, Sheets, Meet, and Chrome.**
+
+## Claude vs Gemini Comparison
 
 | | Claude | Gemini |
 |---|---|---|
-| Best for | Documents, analysis, and repeating office jobs | Google users and anyone making images or video |
-| Starting price | [$17/month billed yearly](https://claude.com/pricing) | [$4.99/month](https://gemini.google/subscriptions/) |
-| Free plan | Yes | Yes, with 15 GB of storage |
-| Team plan | $20/seat/month billed yearly, 2 to 150 people | $20/seat/month billed yearly, up to 200 seats |
-| Works inside | Google Docs, Sheets, and Slides, Microsoft 365, Outlook, Chrome | Gmail, Docs, Sheets, Slides, Drive, Meet, Chrome |
-| Images and video | Designs, slides, and diagrams | Photos, video clips, and music |
-| Included storage | No cloud storage plan | 400 GB to 20 TB on paid plans |
-| AI that does the work | Scheduled tasks and small business workflows | Tasks, Daily Brief, and browser actions |
+| Best for | Careful documents, analysis, and code | Offices that use Google Workspace |
+| Free plan | Yes, with usage limits | Yes, with a Google account |
+| Personal paid plan | [Pro, $20/month](https://claude.com/pricing) or $17 billed yearly | [Google AI Pro, $19.99/month](https://gemini.google/subscriptions/) |
+| Team price | $20/seat/month billed yearly, or $25 monthly | Included in [Google Workspace from $7/user/month](https://workspace.google.com/pricing) billed yearly |
+| Images and video | Charts and diagrams | Images, video, and music |
+| Meeting notes | Works from a transcript you add | Built into Google Meet on Standard and up |
+| Microsoft files | Add-ins for Word, Excel, PowerPoint, and Outlook | Separate Gemini for business plan connects to Microsoft 365 |
 
 ![Claude homepage](/img/blog/shots/claude.webp)
 
 ![Gemini homepage](/img/blog/shots/gemini.webp)
 
-## Claude vs Gemini for Email
+## Reading a Contract
 
-Gemini has the advantage for email if you use Gmail. It can summarize a long thread, draft a reply, and answer questions like "Did Karen ever send the measurements?" On paid plans in the U.S., an AI Inbox lists your to-dos. Daily Brief, also U.S. only, reads your mail, calendar, and tasks and tells you what matters today.
+Claude is the stronger choice for reading something long where a missed sentence costs money.
 
-Claude helps with email through its connectors, and it has an add-on for Outlook. If your company uses Microsoft, Claude is the better fit. For Gmail, you ask in the Claude window and copy the answer back, or use its Chrome add-on on a paid plan.
+Our example office is Bellweather Property, a made-up company that manages 90 apartments with five staff. A new roofing contractor has sent a 48-page service agreement. Theo, the office manager, wants to know three things in plain words: who pays if work runs late, how to cancel, and whether anything renews by itself.
 
-**Who wins:** Gemini for Gmail. Claude for Outlook.
+In Claude, he uploads the file and asks for each answer with the clause quoted underneath. He can then ask for a polite email that requests two changes. If he works in Word, Claude's add-in can put the edits in as tracked changes, so the contractor sees exactly what moved.
 
-## Claude vs Gemini for Proposals and Documents
+Gemini can read the agreement too, and it handles very long files well. It's especially handy if the contract sits in Drive beside the old one, because Theo can ask about both without uploading anything.
 
-Claude is strongest at finished documents such as proposals. Give it your call notes and last year's proposal, and it creates a new document with a logical structure and wording that needs less editing. It makes slides, sheets, and basic designs in the same way. You can also keep a client's files together in a project so it remembers the background.
+A lawyer should still look at anything you're about to sign. What the assistant gives you is a better list of questions, which usually makes that call shorter.
 
-Claude also works inside Google Docs, Sheets, and Slides through an add-on that's in beta. It shows each edit as a suggestion that you accept or skip.
+**Better fit:** Claude.
 
-Gemini writes in Docs without any setup and can pull facts from other files in your Drive. Deep Research helps when the proposal needs market data, and Gemini Notebook, formerly NotebookLM, answers questions using only the sources you give it.
+## Building a Spreadsheet
 
-To test both, take one proposal you were happy with, remove the client's name, and ask each tool to adapt it for a new job. Then count how many lines you'd have to change. The result will be more useful than general benchmark scores.
+Gemini wins when the spreadsheet will live in Google Sheets. It works inside the sheet, so Theo can ask for a rent tracker with a column for late fees and watch it appear.
 
-**Who wins:** Claude for the finished document. Gemini for finding facts to include in it.
+Claude can also build a full spreadsheet, and it's very good at explaining a messy one. It has an Excel add-in on paid plans, and its Google Sheets add-on is in beta. If Bellweather's accountant sends an Excel file full of broken formulas, Claude is the one to ask.
 
-## Claude vs Gemini for Social Media Content
+**Better fit:** Gemini for new Google Sheets. Claude for untangling an old Excel file.
 
-Gemini is the better choice for social media images and video. For example, it can create a picture of your new patio set at sunset and a short clip for Instagram. Its image tool is good at editing real product photos, its video tool turns a prompt or picture into a clip, and it can also create background music.
+## Answering Email
 
-Claude is stronger at designs built from text and shapes, like a flyer layout, a one-page guide, or a chart. For lifelike photos and video, use Gemini or a separate tool.
+Gemini is the easier choice inside Gmail, since there's nothing to install. It can summarize a long thread, find a detail from last spring, and draft a reply right where you'd type it.
 
-**Who wins:** Gemini, by a clear margin.
+Claude connects to Gmail and can search, draft, and send with your approval. On paid plans in many countries, Claude Duet goes a step further. It looks at your connected apps through the day, sends a morning brief, and prepares replies for you to check.
 
-## Claude vs Gemini for Repeating Tasks
+Now picture Bellweather's inbox on a rainy Monday. Eleven tenants have written, and each one is silently asking the same things: "Did anyone see my message? Is someone coming today?" A good draft helps, and knowing that all eleven got an answer helps more.
 
-Both assistants can now handle repeating office tasks such as invoices, follow-ups, and reports.
+**Better fit:** Gemini for a Gmail office. Claude if you want its helper to work ahead of you.
 
-Claude has a small business plugin with ready-made workflows. It can write a Monday briefing on your cash and sales, follow up on overdue invoices, or prepare payroll for you to submit. It connects to QuickBooks, HubSpot, Shopify, Stripe, and Gusto, among others, and you decide how often it should ask before acting. Pro and higher plans can run tasks on a schedule. Allow about an hour for setup, since the results depend on the accounts you connect.
+## Handling a Meeting
 
-Gemini's Tasks can track unpaid invoices, draft follow-ups, and sort your email in the background. In Chrome, it can click through websites to complete a task. Higher plans include more of these features, and some are only available in the U.S. for now.
+Gemini is the simpler option for calls in Google Meet. On Business Standard and higher, it can take notes during the call, so the summary is ready when you hang up.
 
-Checking your visibility in AI answers is another repeating task to consider. People now ask Claude and Gemini to recommend a local business or a product, and the answers change over time. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=claude-vs-gemini), from the team behind Morning Telos, checks what these assistants say about your brand and helps you write pages that give them better answers.
+Claude works from what you give it. Add a transcript or rough notes, and it writes a sharp summary with owners and dates. That's a fine setup if you already record calls with another tool, and our list of the [best AI note takers](/blog/best-ai-note-taker/) covers the popular ones.
 
-**Who wins:** Claude, for owners who use QuickBooks, HubSpot, or Shopify. Gemini, if the job stays inside Google.
+**Better fit:** Gemini, if you meet in Google Meet.
 
-## Claude and Gemini Usage Limits
+## Planning the Week
 
-Both services limit your usage, even on paid plans. Longer, more complex chats use more of your allowance. The limit refreshes every five hours, and there's a weekly cap as well.
+This one depends on your account more than the assistant. Both companies now offer a helper that looks at your calendar and tasks and tells you what matters.
 
-On Claude, large files count toward the limit too, so start a new chat for each topic. Max gives you five times Pro's usage. On Gemini, Google AI Pro gives you four times the free limit, and you can buy AI credits when you run short.
+Gemini's Daily Brief is available to US users in English on personal accounts. The newer Gemini agent began reaching Workspace Business plans in December 2026, and an existing company has to switch it on in its admin settings. If you can't see it yet, that's probably why.
 
-If you reach a limit twice in one week, consider moving up a plan. If you never reach one, stay on your current plan.
+Claude Duet needs a paid plan and isn't offered yet on plans billed in the UK, Switzerland, or the European Economic Area.
 
-**Who wins:** Gemini, since you can top up without changing plans, and there's a low-cost step at $4.99.
-
-## Privacy for Business Files
-
-Privacy for client work depends more on the plan than on the company. Claude's Team plan doesn't train on your content by default, and neither does Gemini's Team plan or Google Workspace. On personal plans, each company gives you a setting for how your chats may be used. Check that setting before you upload anything with a client's name on it.
-
-**Who wins:** A tie on team plans.
+**Tip:** Before you compare helpers, check that your account can use them. It's a two-minute look in the settings, and it can save you from buying a plan for a feature you won't get.
 
 ## Claude vs Gemini Pricing
 
-![Claude pricing page](/img/blog/shots/claude-pricing.webp)
+Gemini costs less if you're already paying for Google Workspace. Claude costs about the same as Gemini for one person.
 
-Claude plans:
+![Gemini plans page](/img/blog/shots/gemini-pricing.webp)
 
-- **Free:** [$0](https://claude.com/pricing), with memory, file creation, and up to 5 projects
-- **Pro:** $17/month billed yearly ($200 upfront) or $20/month billed monthly
-- **Max:** $100/month, with five times Pro's usage
-- **Ultra:** $200/month, with ten times Pro's weekly usage
-- **Team:** $20/seat/month billed yearly or $25/seat/month billed monthly, from 2 people
+**Claude plans**
 
-![Gemini plans page](/img/blog/shots/gemini-plans.webp)
+- **Free:** [$0](https://claude.com/pricing)
+- **Pro:** $17/month billed yearly or $20 billed monthly
+- **Max:** $100/month
+- **Ultra:** $200/month
+- **Team:** $20/seat/month billed yearly or $25 billed monthly, for 2 to 150 people
 
-Gemini plans:
+**Gemini plans**
 
-- **Free:** [$0](https://gemini.google/subscriptions/) with a Google Account
-- **Google AI Plus:** $4.99/month, with twice the free usage and 400 GB
-- **Google AI Pro:** $19.99/month, with Gemini in Docs, Sheets, and Slides and 5 TB
-- **Google AI Ultra:** From $99.99/month, with 20 TB
-- **Gemini Team:** $20/seat/month billed yearly or $25/seat/month billed monthly
+- **Free:** [$0](https://gemini.google/subscriptions/) with a Google account
+- **Google AI Plus:** $4.99/month
+- **Google AI Pro:** $19.99/month, with Gemini in Gmail, Docs, and Sheets
+- **Google AI Ultra:** from $99.99/month
+- **Workspace Business Starter:** [$7/user/month billed yearly](https://workspace.google.com/pricing) or $8.40 billed monthly
+- **Workspace Business Standard:** $14/user/month billed yearly or $16.80 billed monthly
+- **Workspace Business Plus:** $22/user/month billed yearly or $26.40 billed monthly
 
-Companies already on Google Workspace may not need to buy anything new. [Business Standard](https://workspace.google.com/pricing) is $14 per user each month with a one-year commitment, and it includes Gemini in Gmail, Docs, and Meet along with your business email. For five people, that's $70 a month, compared with $100 for five standard Claude Team seats.
+Here's what that means for Bellweather's five people on monthly billing. Google Workspace Business Standard is $84 a month, and it includes their email, storage, and Gemini. Claude Team is $125 a month, and they'd still need email.
 
-When you buy Gemini's Team plan online, you can also choose Claude models inside it, so a team can try both on one bill.
-
-**Who wins:** Gemini on price, mainly because storage and email can come with it. At around $20 a month for one person, the prices are close, so choose by the type of work you do.
+So Claude is an extra bill for most offices. It's one that can pay for itself if you read contracts or write reports every week, and a harder one to justify if you mostly answer short emails.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=claude-vs-gemini)**
 
-## Morning Telos: An Option for Lead Replies and Bookings
+## When the Inbox Is the Real Job
 
-Claude and Gemini work when you ask them to, so tasks such as lead replies and booking confirmations can still be left at the end of the day.
+In some offices, the writing is fine and the noticing is hard. Apartment 14 wrote on Tuesday, and nobody replied.
 
-![Morning Telos Approvals page with the day's drafts ready to review (Example data)](/img/blog/shots/morning-telos-approvals.webp)
+Morning Telos is an AI assistant for small companies that looks after that everyday follow-through. Telos sorts new messages in Gmail or Outlook, drafts the replies, books meetings, and turns meeting notes into next steps. A person approves each message, so tenants hear only what you've read.
 
-Morning Telos handles those tasks without a prompt each time. Midas drafts a reply when a lead writes in, and [Cleo](/ai-employees/ai-scheduling-assistant/) books the visit in Google Calendar or Calendly and sends the reminder. [Theseus](/ai-employees/ai-seo-specialist/) tracks your search rankings and what AI assistants say about you. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), reports your daily numbers and plans the next day.
+![A sorted inbox with a drafted reply in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
-Morning Telos isn't a general assistant, so you'd still use Claude or Gemini for a long document or a picture. The free trial runs for 14 days with no card, and the plan is [$59/month](https://chat.morningtelos.com/#signup) after that.
+One plan covers the whole office for $59 a month with 4,000 AI credits. For Bellweather, that's less than five Claude seats. The trade-off is clear, though: Telos won't review a 48-page contract with Claude's depth, and it doesn't pick up the phone.
 
-## Claude or Gemini: Which Should You Choose?
+Phones matter in property work, where a leak rarely arrives by email. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=claude-vs-gemini) is a 24/7 AI phone agent that answers in English or Spanish and books visits. It's built for calls, so you'd still use another tool for the inbox.
 
-- **Choose Claude if:** you often write proposals, reports, or contracts, or your business uses Microsoft 365, QuickBooks, or HubSpot.
-- **Choose Gemini if:** you work mainly in Gmail and Drive, you want images and video, or you need more storage.
-- **Use both free plans if:** you want to write in one and make images in the other.
-- **Choose Morning Telos if:** you need help with replies and bookings that you don't have time to finish each day.
+## Which Should You Choose: Claude or Gemini?
 
-To compare a third assistant, read [ChatGPT vs Claude](/blog/chatgpt-vs-claude/) and [ChatGPT vs Gemini](/blog/chatgpt-vs-gemini/). For add-ons that work with Google's apps, see the [best AI tools for Google Workspace](/blog/best-ai-tools-for-google-workspace/).
+- **Pick Claude if** you read or write long documents and small errors are expensive.
+- **Pick Claude if** your files are a mix of Word, Excel, and Google formats.
+- **Pick Gemini if** your team already opens Gmail first thing every morning.
+- **Pick Gemini if** you want images, video, and meeting notes from the same subscription.
+- **Pick Morning Telos if** you want replies and follow-ups prepared without having to ask each time.
+
+You can also mix them. Keep Gemini for everyone through Workspace, then buy two Claude Team seats for the people who handle contracts. That's $50 a month on monthly billing, which is easier to say yes to than five seats.
 
 [[OFFER]]
 
 ## Conclusion
 
-Claude is the better choice for polished writing and for office tasks that involve several tools. Gemini is the better choice if your business already uses Google, and it includes more for a lower price.
+Claude is a careful reader and writer, and Gemini is a helpful presence in the Google apps you already have open. If you pay for Workspace, spend a week with Gemini first, since it's already in the price.
 
-To decide, pick one real task, run it through both free plans, and compare which version you'd send to a client.
+Then look at what's still undone on Friday. If it's a stack of documents, add Claude. If it's a row of unanswered messages, [Morning Telos](/) can help the whole office for one flat price, and you can try it free for 14 days without a card.
 
-If you want help with lead replies, customer questions, and bookings, Morning Telos is the strongest option. Its AI employees handle that work for one flat monthly price, and the 14-day free trial doesn't need a card.
+Pick one job from this page and hand it over tomorrow morning. It's a small test, and it tells you more than any comparison table can.
