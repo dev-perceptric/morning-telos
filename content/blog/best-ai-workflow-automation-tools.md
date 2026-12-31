@@ -9,18 +9,19 @@ image_alt: AI workflow automation, over a pixel sunrise
 team:
 - alexander
 - midas
-list_heading: 15 Best AI Workflow Automation Tools in 2027!
+list_heading: 15 Best AI Workflow Automation Tools in 2027
 entry_label: Tool
 entries:
 - name: Morning Telos
   url: https://morningtelos.com/
-  shot: /img/blog/shots/telos-automation.webp
-  shot_alt: Telos plans, builds and tests a new automation, which stays off until approved (example data)
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
   known_for: Automations built from a sentence
   best_for_short: Teams without a technical person
   price_short: $59/month
   body: |
     Morning Telos is an AI workflow automation tool for small companies that need automations without building them. You write something like "Put new inquiries in HubSpot and email me." Telos lists the steps, builds them, and runs a test, and the automation stays off until you turn it on. Because the same assistant also handles email, quotes, and meetings, it can write the message as well as move the data. One flat price covers the whole team.
+    ![An automation Telos built in the Morning Telos app, off until it's turned on (example data)](/img/blog/shots/app-automation.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-workflow-automation-tools)**
 
@@ -513,7 +514,7 @@ Copying details between apps is dull, and it's where small mistakes creep in. A 
 - **Room for messy input:** AI steps can read free text, so you don't need a perfect form.
 - **The writing is covered too:** with Morning Telos, the assistant that builds the automation can also draft the email it triggers.
 
-## 15 Best AI Workflow Automation Tools in 2027!
+## 15 Best AI Workflow Automation Tools in 2027
 
 The list runs from tools that build the workflow for you to platforms made for technical teams.
 

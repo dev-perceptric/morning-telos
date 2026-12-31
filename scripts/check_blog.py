@@ -59,6 +59,9 @@ def check(slug, typ):
     prose = re.sub(r"\(https?://[^)]*\)|`[^`]*`", "", text)
     if len(title) > 70: out.append(f"title is {len(title)} characters")
     if not 130 <= len(desc) <= 165: out.append(f"description is {len(desc)} characters (140 to 160)")
+    if re.search(r"!(?!\[)", re.sub(r"https?://\S+", "", raw)): out.append("exclamation mark")
+    if re.search(r"/shots/(?:telos-|morning-telos-)", raw): out.append("Morning Telos picture that isn't the homepage or the real app")
+    if typ in ("best-of", "alternatives") and "/shots/app-" not in raw: out.append("no picture of the real app")
     if "—" in raw or "–" in raw: out.append("em or en dash")
     # Customer templates may say "our product".
     sourcey = SOURCEY.replace(r"|\bour product", "") if typ == "templates" else SOURCEY

@@ -9,18 +9,19 @@ image_alt: AI tools for small business, over a pixel sunrise
 team:
 - alexander
 - leo
-list_heading: 15 Best AI Tools for Small Business in 2027!
+list_heading: 15 Best AI Tools for Small Business in 2027
 entry_label: Tool
 entries:
 - name: Morning Telos
   url: https://morningtelos.com/
-  shot: /img/blog/shots/telos-inbox.webp
-  shot_alt: Telos sorts a weekend's customer emails and drafts a reply for approval (example data)
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
   known_for: One assistant for every department
   best_for_short: Teams of 2 to 50
   price_short: $59/month
   body: |
     Morning Telos is an AI tool for small businesses that need everyday office work done across the whole company. Telos learns your business from your website, then works in the apps you connect. It sorts your inbox, drafts replies, follows up on quotes, books meetings, and writes invoice reminders. You read and approve what goes out. The plan has one flat price with every feature included, so adding a person doesn't add a bill.
+    ![The Morning Telos inbox with sorted email and a reply ready to send (example data)](/img/blog/shots/app-inbox.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-small-business)**
 
@@ -516,7 +517,7 @@ In a small business, the same few people do the work, sell the work, and send th
 - **Skills you don't have in-house:** design, video, and bookkeeping help cost less than they used to.
 - **One assistant for many jobs:** Morning Telos covers sales, support, and scheduling together, so you have fewer apps to learn and pay for.
 
-## 15 Best AI Tools for Small Business in 2027!
+## 15 Best AI Tools for Small Business in 2027
 
 You won't need all of these. Look for the two or three that match the jobs on your own list.
 

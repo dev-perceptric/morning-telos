@@ -10,7 +10,7 @@ cover: "[Two to five words]"
 image: /img/blog/[slug].webp
 image_alt: "[What the cover shows]"
 team: [leo, cyrus]          # the jobs this post links to (keys in scripts/build_blog.py TEAM)
-list_heading: "[N] Best [Category] in 2027!"
+list_heading: "[N] Best [Category] in 2027"
 entry_label: "Tool"
 entries:
   # Entry 1 is always Morning Telos. Its screenshot is the app screen that does this job, with example data.
@@ -131,7 +131,7 @@ Most tools include:
 - **[Lead-in]:** [One sentence.]
 - **[Lead-in]:** [The thing Morning Telos does best.]
 
-## [N] Best [Category] in 2027!
+## [N] Best [Category] in 2027
 
 [One line.]
 

@@ -77,7 +77,7 @@ You can also describe the workflow to an AI assistant connected to Zapier and re
 
 You type the job into the chat: "When someone fills in our quote form, add them to HubSpot and email me." Telos writes out the plan, [builds the automation](/ai-employees/ai-automation-builder/), and runs a test. It stays off until you say yes.
 
-![Telos plans, builds and tests a new automation, which stays off until approved (example data)](/img/blog/shots/telos-automation.webp)
+![An automation Telos built in the Morning Telos app, off until it's turned on (example data)](/img/blog/shots/app-automation.webp)
 
 Then there's the reply. Telos can look up your own notes on tile floors, find an open time next week, and draft an answer to the homeowner's actual question. You read it, change a word if you like, and approve it.
 

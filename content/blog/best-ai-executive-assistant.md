@@ -9,18 +9,19 @@ image_alt: AI executive assistants, over a pixel sunrise
 team:
 - alexander
 - cleo
-list_heading: 16 Best AI Executive Assistants in 2027!
+list_heading: 16 Best AI Executive Assistants in 2027
 entry_label: Tool
 entries:
 - name: Morning Telos
   url: https://morningtelos.com/
-  shot: /img/blog/shots/telos-meetings.webp
-  shot_alt: Telos lists the bookings that need a reminder and drafts one for approval (example data)
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
   known_for: Morning brief, inbox and booking in one place
   best_for_short: Small teams sharing one assistant
   price_short: $59/month
   body: |
     Morning Telos is an AI executive assistant for small companies that need the whole team's admin handled, along with the boss's calendar. Telos reads your calendar and inbox, sends a short morning brief, and drafts the replies that are waiting. It finds open times, writes reminders, and turns recorded Zoom calls into notes with a follow-up email. You approve each message before it goes out, and one flat price covers everyone.
+    ![Telos lists tomorrow's visits and drafts a reminder in the Morning Telos app (example data)](/img/blog/shots/app-visit-reminders.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-executive-assistant)**
 
@@ -543,7 +544,7 @@ Small admin jobs rarely look expensive, because each one takes only a few minute
 - **Promises that get kept:** action items from a call land somewhere you'll see them.
 - **Help beyond your own desk:** with Morning Telos, the same assistant can also chase a quote, answer a customer, or remind someone about an invoice.
 
-## 16 Best AI Executive Assistants in 2027!
+## 16 Best AI Executive Assistants in 2027
 
 Each tool below includes its strengths, its limits, and its current price.
 
