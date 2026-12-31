@@ -64,8 +64,9 @@ def logo(name, size=26):
     return f'<img class="app-logo" src="{LOGO[name]}" alt="" width="{size}" height="{size}" loading="lazy">'
 
 
-def ctas(second=("Book a demo", "/book/")):
-    return f'<div class="hero-ctas"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Start free</a><a class="btn btn-ghost btn-lg" href="{second[1]}">{second[0]}</a></div>'
+def ctas(second=None):
+    other = f'<a class="btn btn-ghost btn-lg" href="{second[1]}">{second[0]}</a>' if second else ""
+    return f'<div class="hero-ctas"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Start free</a>{other}</div>'
 
 
 def head(title, desc, path, trail, faqs=()):

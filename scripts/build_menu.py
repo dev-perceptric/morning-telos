@@ -26,7 +26,7 @@ FOOTER = re.compile(r"<footer>.*?</footer>", re.S)
 
 READ = [("Blog", "/blog/"), ("Comparisons", "/blog/category/comparisons/"), ("Best tools", "/blog/category/best-tools/"), ("Templates", "/blog/category/templates/"), ("How-to articles", "/blog/category/how-to-automate/")]
 LEARN = [("How it works", "/#how"), ("Use-case library", "/use-cases/"), ("How-to guides", "/how-to/"), ("Use Telos in Claude", "/how-to/use-telos-in-claude/"), ("Use Telos in ChatGPT", "/how-to/use-telos-in-chatgpt/"), ("What Telos does", "/ai-employees/"), ("All solutions", "/solutions/")]
-HELP = [("Common questions", "/#faq"), ("Book a demo", "/book/"), ("Contact us", "mailto:meet@morningtelos.com"), ("Privacy", "/privacy/")]
+HELP = [("Common questions", "/#faq"), ("Contact us", "mailto:meet@morningtelos.com"), ("Privacy", "/privacy/")]
 
 DRAW = """
 import { drawAny } from './web/src/lib/figures/pages.ts';
@@ -83,15 +83,15 @@ def menu():
       <a class="dd-reach" href="/integrations/#reach"><small>Reach Telos in</small>{reach}</a><div class="dd-apps6">{apps}</div></div></div>'''
     nav = (drop("What Telos does", "split", f'<div><small class="dd-h">One assistant, every job</small><div class="dd-grid">{jobs}</div></div>{slack}')
            + drop("Solutions", "wide", solutions) + drop("Resources", "wide", resources)
-           + '<a href="/pricing/">Pricing</a><a href="/book/">Book a demo</a>')
+           + '<a href="/pricing/">Pricing</a>')
     fold = lambda label, inside, on="": f'<details{on}><summary>{label}</summary>{inside}</details>'
     mi = lambda url, pic_, name: f'<a class="mi" href="{url}">{pic_}<span>{esc(name)}</span></a>'
     phone = (fold("What Telos does", "".join(mi(f"/ai-employees/{s}/", pic(f"job-{k}", 34), n) for k, n, _, s, _, _ in JOBS) + '<a class="mi all" href="/ai-employees/">See it all in one place →</a>')
              + fold("Solutions", "".join(mi(f"/solutions/{p['slug']}/", pic(p["slug"], 34), p["name"]) for p in S.TEAMS) + '<a class="mi all" href="/solutions/">See every solution →</a>', " open")
              + fold("Industries", "".join(mi(f"/solutions/{s}/", icon(s), n) for s, n in named(S.INDUSTRIES) + local))
              + fold("Integrations", "".join(mi(f"/integrations/{S.slug_of(n)}/", U.logo(n, 26), n) for n in ["Slack", "Gmail", "Outlook", "HubSpot", "Salesforce", "Notion", "QuickBooks"]) + '<a class="mi all" href="/integrations/">See all integrations →</a>')
-             + fold("Resources", "".join(f'<a class="mi" href="{u}">{n}</a>' for n, u in READ[:3] + LEARN[:3] + HELP[:2]))
-             + f'<a href="/pricing/">Pricing</a><a href="/book/">Book a demo</a><a href="{APP}">Log in</a><a class="btn btn-dark" href="{APP}#signup">Start free</a>')
+             + fold("Resources", "".join(f'<a class="mi" href="{u}">{n}</a>' for n, u in READ[:3] + LEARN[:3] + HELP[:1]))
+             + f'<a href="/pricing/">Pricing</a><a href="{APP}">Log in</a><a class="btn btn-dark" href="{APP}#signup">Start free</a>')
     return nav, phone
 
 
