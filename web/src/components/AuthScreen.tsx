@@ -1,15 +1,16 @@
 "use client";
 
 // Sign in, create an account, get an email code, or reset a password. Copied from Arrowsterr's AuthScreen and
-// trimmed: no passkeys or 2-step codes yet. Sign-up also asks for the business, so the database makes the
-// workspace right away (handle_new_user in supabase/schema.sql).
+// trimmed: no passkeys or 2-step codes yet. Sign-up starts short, like Omniscient's: Google, or an email address that
+// gets a code. The welcome screen (SetUpBusiness in App.tsx) then asks for the business. Sign-up with a password asks
+// for it here, so the database makes the workspace right away (handle_new_user in supabase/schema.sql).
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { passwordProblem, strength } from "@/lib/passwordCheck";
 import { signupMeta } from "@/lib/signup";
 import { Turnstile } from "./Turnstile";
-import { Mark } from "./icons";
+import { SunriseLayout } from "./Sunrise";
 import { btnPrimary, btnSecondary, ErrorText, Frame, input, label, Notice, textLink } from "./ui";
 
 type Mode = "signin" | "signup" | "forgot" | "code";
@@ -117,6 +118,8 @@ export function AuthScreen({
   notice?: string;
 }) {
   const [mode, setMode] = useState<Mode>(invited || signup ? "signup" : "signin");
+  // Sign-up with only an email address. Invited people get the longer form, because it asks for their name.
+  const [short, setShort] = useState(!invited);
   const [name, setName] = useState("");
   const [business, setBusiness] = useState("");
   const [website, setWebsite] = useState("");
@@ -164,7 +167,7 @@ export function AuthScreen({
         if (!res.ok) throw new Error(out.error || "Sign-in failed. Try again.");
         const { error } = await sb.auth.setSession({ access_token: out.access_token, refresh_token: out.refresh_token });
         if (error) throw error;
-      } else if (mode === "signup") {
+      } else if (mode === "signup" && !short) {
         const problem = await passwordProblem(password);
         if (problem) throw new Error(problem);
         // Invited people send no business, so the database doesn't make them a workspace of their own.
@@ -174,7 +177,7 @@ export function AuthScreen({
         const { data, error } = await sb.auth.signUp({ email, password, options: { emailRedirectTo: redirect + window.location.pathname, captchaToken, data: meta } });
         if (error) throw error;
         if (!data.session) setSent(`We sent a link to ${email}. Click it, or enter the code from the email below.`);
-      } else if (mode === "code") {
+      } else if (mode === "code" || mode === "signup") {
         // Signs in, or makes the account on a first visit. Comes back to this page, so invite links keep working.
         const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: redirect + window.location.pathname, captchaToken } });
         if (error) throw error;
@@ -206,8 +209,9 @@ export function AuthScreen({
     }
   }
 
-  function switchTo(m: Mode) {
+  function switchTo(m: Mode, withPassword = invited) {
     setMode(m);
+    setShort(!withPassword);
     setError("");
     setSent("");
     setCode("");
@@ -217,17 +221,31 @@ export function AuthScreen({
   // A new account's email is on its way: only the code box and a way back stay, so the form can't be sent twice.
   const waiting = Boolean(sent) && mode === "signup";
   return (
-    <div className="auth">
-      <section className="auth-card">
+    <SunriseLayout
+      foot={
+        mode === "signup" || mode === "code" ? (
+          <>
+            {mode === "code" ? "New here? The code also creates your account. " : null}By creating an account you agree to the{" "}
+            <a className={textLink} href="https://morningtelos.com/terms/" target="_blank" rel="noopener noreferrer">
+              Terms
+            </a>{" "}
+            and{" "}
+            <a className={textLink} href="https://morningtelos.com/privacy/" target="_blank" rel="noopener noreferrer">
+              Privacy Policy
+            </a>
+            .
+          </>
+        ) : null
+      }
+    >
         <div className="flex w-full flex-col gap-5">
-          <Mark />
           <div className="flex flex-col gap-1.5">
             <h1>{title}</h1>
             <p className="text-[14px] text-ink-3">{sub}</p>
           </div>
           {notice ? <Notice>{notice}</Notice> : null}
           {invited ? <Notice>You were invited to a team. Use the email address the invite was sent to.</Notice> : null}
-          {googleOn && (mode === "signin" || mode === "signup") ? (
+          {googleOn && !waiting && (mode === "signin" || mode === "signup") ? (
             <>
               <button type="button" className={btnSecondary} onClick={google} disabled={busy}>
                 <GoogleIcon />
@@ -243,7 +261,7 @@ export function AuthScreen({
           {waiting ? <Notice>{sent}</Notice> : null}
           {waiting ? null : (
           <form onSubmit={submit} className="flex flex-col gap-4">
-            {mode === "signup" ? (
+            {mode === "signup" && !short ? (
               <>
                 <div>
                   <label className={label} htmlFor="name">
@@ -274,9 +292,9 @@ export function AuthScreen({
               <label className={label} htmlFor="email">
                 Email
               </label>
-              <input id="email" type="email" autoComplete="email" autoCapitalize="none" spellCheck={false} value={email} onChange={(e) => setEmail(e.target.value)} required autoFocus={mode !== "signup"} className={input} />
+              <input id="email" type="email" placeholder="you@yourbusiness.com" autoComplete="email" autoCapitalize="none" spellCheck={false} value={email} onChange={(e) => setEmail(e.target.value)} required autoFocus={mode !== "signup"} className={input} />
             </div>
-            {mode === "signin" || mode === "signup" ? (
+            {mode === "signin" || (mode === "signup" && !short) ? (
               <div className="flex flex-col gap-1.5">
                 <PasswordField id="password" text="Password" value={password} onChange={setPassword} autoComplete={mode === "signup" ? "new-password" : "current-password"} meter={mode === "signup"} />
                 {mode === "signin" ? (
@@ -290,7 +308,7 @@ export function AuthScreen({
             {error ? <ErrorText>{error}</ErrorText> : null}
             {sent ? <Notice>{sent}</Notice> : null}
             <button type="submit" className={`${btnPrimary} mt-1`} disabled={busy}>
-              {busy ? "Please wait..." : mode === "signin" ? "Log in" : mode === "signup" ? "Start free trial" : mode === "code" ? "Email me a code" : "Send reset link"}
+              {busy ? "Please wait..." : mode === "signin" ? "Log in" : mode === "signup" ? (short ? "Continue with email" : "Start free trial") : mode === "code" ? "Email me a code" : "Send reset link"}
             </button>
           </form>
           )}
@@ -301,6 +319,7 @@ export function AuthScreen({
               </label>
               <input
                 id="email-code"
+                autoFocus={waiting}
                 inputMode="numeric"
                 autoComplete="one-time-code"
                 pattern="[0-9]{6,10}"
@@ -314,7 +333,7 @@ export function AuthScreen({
                 {busy ? "Checking..." : "Continue"}
               </button>
               {waiting ? (
-                <button type="button" className={`${textLink} self-start text-[13px]`} onClick={() => switchTo("signup")}>
+                <button type="button" className={`${textLink} self-start text-[13px]`} onClick={() => switchTo("signup", !short)}>
                   Use a different email
                 </button>
               ) : null}
@@ -334,34 +353,27 @@ export function AuthScreen({
                 </button>
               </>
             ) : mode === "signup" ? (
-              <span>
-                Already have an account?{" "}
-                <button type="button" className={textLink} onClick={() => switchTo("signin")}>
-                  Log in
-                </button>
-              </span>
+              <>
+                <span>
+                  Already have an account?{" "}
+                  <button type="button" className={textLink} onClick={() => switchTo("signin")}>
+                    Log in
+                  </button>
+                </span>
+                {invited || waiting ? null : (
+                  <button type="button" className={`${textLink} self-start`} onClick={() => switchTo("signup", short)}>
+                    {short ? "Sign up with a password" : "Sign up with just your email"}
+                  </button>
+                )}
+              </>
             ) : (
               <button type="button" className={`${textLink} self-start`} onClick={() => switchTo("signin")}>
                 Back to log in
               </button>
             )}
-            {mode === "signup" || mode === "code" ? (
-              <p className="text-[12px] text-ink-4">
-                {mode === "code" ? "New here? The code also creates your account. " : null}By creating an account you agree to the{" "}
-                <a className={textLink} href="https://morningtelos.com/terms/" target="_blank" rel="noopener noreferrer">
-                  Terms
-                </a>{" "}
-                and{" "}
-                <a className={textLink} href="https://morningtelos.com/privacy/" target="_blank" rel="noopener noreferrer">
-                  Privacy Policy
-                </a>
-                .
-              </p>
-            ) : null}
           </div>
         </div>
-      </section>
-    </div>
+    </SunriseLayout>
   );
 }
 

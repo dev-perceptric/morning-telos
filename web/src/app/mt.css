@@ -1555,3 +1555,27 @@ div.ks-found{display:grid;gap:6px;align-content:center}
 .card.list:empty{visibility:hidden}
 .loading{animation:late 0s .4s both}
 @keyframes late{from{visibility:hidden}to{visibility:visible}}
+
+/* Log in, sign-up and first setup: the form beside a live sunrise (components/Sunrise.tsx) */
+.dawn{min-height:100dvh;display:grid;grid-template-columns:minmax(440px,46fr) 54fr;background:var(--bg)}
+.dawn-form{display:flex;flex-direction:column;min-height:100dvh;padding:28px 40px}
+.dawn-brand{display:flex;align-items:center;gap:10px;font:600 17px/1 var(--sans);letter-spacing:-.02em;color:var(--ink)}
+.dawn-brand .logo{width:32px;height:32px;border-radius:9px}
+.dawn-brand .logo svg{width:22px;height:18px}
+.dawn-card{max-width:384px;margin:auto;padding:36px 0}
+.dawn-card .btn.full{height:44px;font-size:14px}
+.dawn-foot{font-size:12px;line-height:1.5;color:var(--ink-4);min-height:18px}
+.dawn-scene{position:sticky;top:12px;height:calc(100dvh - 24px);margin:12px 12px 12px 0;border-radius:20px;overflow:hidden;background:var(--ink)}
+.sun-live,.sun-flat{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* No WebGL: the same sun as one still shape, seen through a grid of dots. */
+.sun-flat{background:linear-gradient(transparent 60%,var(--ink) 60%),radial-gradient(circle at 57% 52%,#fff1e2,#d97757 15%,rgba(217,119,87,.34) 15.4%,rgba(217,119,87,.1) 60%);-webkit-mask:radial-gradient(circle,#000 2.6px,transparent 3.2px) 0 0/8px 8px;mask:radial-gradient(circle,#000 2.6px,transparent 3.2px) 0 0/8px 8px}
+.dawn-words{position:absolute;left:36px;right:36px;top:36px;margin:0;color:#fff;font:500 clamp(30px,3vw,42px)/1.12 var(--serif);letter-spacing:-.03em}
+.dawn-words span{display:block;margin-top:10px;max-width:24ch;font:400 17px/1.4 var(--sans);letter-spacing:-.01em;color:rgba(255,255,255,.88)}
+@media (max-width:900px){
+  .dawn{display:flex;flex-direction:column}
+  .dawn-scene{order:-1;position:relative;top:0;flex:none;height:clamp(170px,27dvh,250px);margin:10px 10px 0;border-radius:18px}
+  .dawn-words{display:none}
+  .dawn-form{flex:1;min-height:0;padding:20px 20px 24px}
+  .dawn-card{margin:0 auto;padding:26px 0}
+  .dawn-foot{text-align:center;max-width:384px;margin:auto auto 0}
+}

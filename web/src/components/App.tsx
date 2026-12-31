@@ -36,6 +36,7 @@ import { message, navigate, readLocal, useRoute, writeLocal } from "./nav";
 import { AutomationsPage } from "./Automations";
 import { SettingsPage, type Workspace } from "./Settings";
 import { SpacesPage } from "./Spaces";
+import { SunriseLayout } from "./Sunrise";
 import { ChatLists, useThreadsChanged } from "./ThreadMenu";
 import { StaffPage, useIsStaff } from "./Staff";
 import { ConnectSocialCard, SocialReturn } from "./Social";
@@ -827,16 +828,24 @@ function Palette({ ws, staff, threads, onClose, onNew }: { ws: Workspace; staff:
 
 /** For people who signed up with Google or an email code, or who left or deleted their only workspace: tell us about the business, then make the workspace. */
 function SetUpBusiness({ sb, name, notice, onDone }: { sb: SupabaseClient; name: string; notice?: string; onDone: () => void }) {
+  // An email sign-up doesn't ask for a name, so ask here. Telos greets people and signs emails with it.
+  const [askName] = useState(!name.trim());
+  const [person, setPerson] = useState("");
   const [business, setBusiness] = useState("");
   const [website, setWebsite] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   async function submit(e: React.FormEvent) {
     e.preventDefault();
+    if (askName && !person.trim()) return setError("Enter your name.");
     if (!business.trim()) return setError("Enter your business name.");
     setBusy(true);
     setError("");
     try {
+      if (askName) {
+        const { error } = await sb.auth.updateUser({ data: { name: person.trim().slice(0, 80) } });
+        if (error) throw error;
+      }
       const { error } = await sb.rpc("create_workspace", { p_name: business.trim(), p_website: cleanWebsite(website) || null, p_timezone: Intl.DateTimeFormat().resolvedOptions().timeZone });
       if (error) throw error;
       onDone();
@@ -846,18 +855,27 @@ function SetUpBusiness({ sb, name, notice, onDone }: { sb: SupabaseClient; name:
     }
   }
   return (
-    <Frame>
+    <SunriseLayout risen>
+      <div className="flex w-full flex-col gap-5">
       {notice ? <Notice>{notice}</Notice> : null}
       <div>
-        <h1 className="font-serif text-[26px] leading-tight">{name ? `Welcome, ${name.split(" ")[0]}` : "Welcome"}</h1>
+        <h1 className="font-serif text-[26px] leading-tight">{askName ? "Welcome" : `Welcome, ${name.trim().split(" ")[0]}`}</h1>
         <p className="mt-1 text-[15px] text-ink-3">Tell us about your business so Telos can get to work.</p>
       </div>
       <form onSubmit={submit} className="flex flex-col gap-4">
+        {askName ? (
+          <div>
+            <label className={label} htmlFor="person">
+              Your name
+            </label>
+            <input id="person" autoComplete="name" value={person} onChange={(e) => setPerson(e.target.value)} required autoFocus className={input} />
+          </div>
+        ) : null}
         <div>
           <label className={label} htmlFor="biz">
             Business name
           </label>
-          <input id="biz" autoComplete="organization" value={business} onChange={(e) => setBusiness(e.target.value)} required autoFocus className={input} />
+          <input id="biz" autoComplete="organization" value={business} onChange={(e) => setBusiness(e.target.value)} required autoFocus={!askName} className={input} />
         </div>
         <div>
           <label className={label} htmlFor="site">
@@ -871,6 +889,7 @@ function SetUpBusiness({ sb, name, notice, onDone }: { sb: SupabaseClient; name:
           {busy ? "Setting up..." : "Start my free trial"}
         </button>
       </form>
-    </Frame>
+      </div>
+    </SunriseLayout>
   );
 }
