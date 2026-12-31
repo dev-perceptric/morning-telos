@@ -22,7 +22,6 @@
   .pr-buy, .pr-in { padding: 40px; }
   .pr-in { position: relative; background: var(--ivory-2); }
   .pr-one h2 { font-size: 21px; font-weight: 600; }
-  .pr-in .fig { position: absolute; top: 22px; right: 26px; width: 128px; }
   .pr-buy fieldset { border: 0; padding: 0; margin: 0 0 22px; min-width: 0; }
   .pr-buy legend { margin-bottom: 12px; font-size: 16px; font-weight: 600; }
   .pr-size { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 5px; border-radius: 999px; background: var(--ivory-2); }
@@ -33,60 +32,53 @@
   .pr-size label:has(:focus-visible) { outline: 2px solid var(--clay); outline-offset: 2px; }
   .pr-v { display: none; }
   .pr-one:has(#cr-base:checked) .v-base, .pr-one:has(#cr-pro:checked) .v-pro, .pr-one:has(#cr-max:checked) .v-max { display: block; }
-  .pr-v p { color: var(--ink-3); font-size: 15px; min-height: 3em; }
-  .pr-one .btn { width: 100%; justify-content: center; margin-top: 22px; }
+  .pr-v { margin-bottom: 28px; } .pr-v p { color: var(--ink-3); font-size: 15px; }
+  .pr-one .btn { width: 100%; justify-content: center; }
   .pr-free { margin-top: 14px; text-align: center; color: var(--ink-3); font-size: 14.5px; }
   @media (prefers-reduced-motion: no-preference) { .pr-v b { animation: pr-in .4s cubic-bezier(.2, 0, 0, 1); } @keyframes pr-in { from { opacity: 0; transform: translateY(10px); } } }
-  .pr-list ul { list-style: none; display: grid; gap: 14px; } 
-  .pr-list { margin-top: 22px; font-size: 16px; color: var(--ink-2); }
-  .pr-list li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; }
-  .pr-list svg { width: 16px; height: 16px; margin-top: 4px; fill: none; stroke: var(--clay-hover); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .pr-note { margin-top: 20px; font-size: 14.5px; color: var(--ink-3); }
   .pr-sec { padding-top: 110px; }
-  .pr-more { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 56px; align-items: end; }
-  .pr-more > img { display: block; width: 100%; max-width: 400px; height: auto; margin: 0 auto; }
-  .pr-more .copy { align-self: center; padding-bottom: 40px; }
-  .pr-more .lead { margin: 16px 0 28px; }
-  .pr-packs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .pr-pack { padding: 18px 22px 22px; border-radius: 20px; background: var(--ivory-2); --surface: var(--white); }
-  .pr-pack .fig { max-width: 200px; margin: 0 auto 6px; }
-  .pr-pack b { display: block; font-size: 20px; font-weight: 600; }
-  .pr-pack span { color: var(--ink-3); font-size: 15.5px; }
-  .pr-table { width: 100%; margin-top: 34px; border-collapse: collapse; font-size: 16px; }
-  .pr-table th, .pr-table td { padding: 17px 14px; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; vertical-align: top; }
-  .pr-table thead th { font-weight: 600; }
-  .pr-table tbody th small { display: block; margin-top: 3px; font-size: 14px; color: var(--ink-3); }
-  .pr-table td { width: 19%; font-weight: 500; }
-  .pr-all { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px 40px; margin-top: 38px; }
-  .pr-all .fig { max-width: 130px; margin-bottom: 10px; }
-  .pr-all h3 { font-size: 18px; font-weight: 600; }
-  .pr-all p { margin-top: 5px; color: var(--ink-3); }
-  .pr-talk { display: flex; justify-content: space-between; align-items: center; gap: 30px; padding: 30px 34px; border-radius: 24px; background: var(--ivory-2); }
-  .pr-talk h2 { font-size: 24px; font-weight: 600; letter-spacing: -.01em; }
-  .pr-talk p { margin-top: 5px; color: var(--ink-3); }
-  .pr-talk .btn { flex: none; }
-  #credits .lead { margin-top: 16px; }
-  .pr-jobs { list-style: none; margin-top: 38px; border-top: 1px solid var(--line); }
-  .pr-jobs li { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.1fr) 84px 84px 84px; gap: 28px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
-  .pr-jobs h3 { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 600; }
-  .pr-jobs h3 span { display: inline-flex; gap: 5px; }
-  .pr-jobs p { margin-top: 4px; color: var(--ink-3); font-size: 15px; }
-  .pr-use b { font-weight: 500; font-size: 16px; }
-  .pr-use i { display: block; height: 8px; margin-top: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--clay) var(--n), var(--ivory-2) 0); clip-path: inset(0 round 99px); }
-  .pr-n { color: var(--ink-3); font-size: 14px; }
-  .pr-n b { display: block; font-size: 26px; font-weight: 300; letter-spacing: -.03em; color: var(--ink); }
-  @media (prefers-reduced-motion: no-preference) and (scripting: enabled) { .pr-jobs li:not(.in) .pr-use i { clip-path: inset(0 100% 0 0 round 99px); } .pr-use i { transition: clip-path 1.1s cubic-bezier(.2, 0, 0, 1) .15s; } }
-  @media (max-width: 760px) { .pr-jobs li { grid-template-columns: repeat(3, 1fr); gap: 14px 20px; } .pr-jobs .job, .pr-use { grid-column: 1 / -1; } }
-  @media (max-width: 1000px) { .pr-one { grid-template-columns: minmax(0, 1fr); } .pr-more { grid-template-columns: minmax(0, 1fr); gap: 20px; } .pr-more .copy { order: -1; padding: 0; } .pr-more > img { max-width: 300px; } .pr-all { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 640px) { .pr-buy, .pr-in { padding: 26px 22px; } .pr-in .fig { width: 92px; top: 14px; right: 12px; } .pr-hero { padding-top: 40px; } .pr-sec { padding-top: 76px; } .pr-table { font-size: 14.5px; } .pr-table th, .pr-table td { padding: 13px 6px; } .pr-table tbody th small { font-size: 13px; } .pr-packs { gap: 10px; } .pr-pack { padding: 12px 14px 16px; } .pr-pack b { font-size: 17px; } .pr-all { gap: 26px 20px; } .pr-talk { flex-direction: column; align-items: flex-start; padding: 24px; } }
+  @media (max-width: 1000px) { .pr-one { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 640px) { .pr-buy, .pr-in { padding: 26px 22px; } }
   .pr-hero { text-align: left; padding: 72px 0 96px; background: var(--dots); }
   .pr-hero h1 { font-weight: 300; letter-spacing: -.045em; line-height: 1.04; }
   .pr-hero h1, .pr-hero .lead { margin: 0; max-width: none; }
   .pr-price b { font-weight: 300; }
   .pr-sec { padding-top: 96px; padding-bottom: 96px; }
-  .pr-more { align-items: center; } .pr-more .copy { padding: 0; }
-  .pr-pack { background: var(--white); box-shadow: var(--ring); }
   @media (max-width: 760px) { .pr-hero { padding: 40px 0 72px; } .pr-sec { padding-top: 72px; padding-bottom: 72px; } }
+  .pr-grows { list-style: none; display: grid; gap: 14px; margin-top: 22px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 16px; color: var(--ink-2); }
+  .pr-grows li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; align-items: center; }
+  .pr-grows svg { width: 22px; height: 22px; fill: none; stroke: var(--clay-hover); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .pr-v .pr-grows b { font-weight: 600; animation: none; }
+  .pr-buy { display: flex; flex-direction: column; } .pr-buy .btn { margin-top: auto; }
+  .pr-list { margin-top: 24px; }
+  .pr-list ul { list-style: none; display: grid; gap: 20px; }
+  .pr-list li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; }
+  .pr-list li > svg { width: 44px; height: 44px; padding: 11px; border-radius: 12px; background: var(--white); box-shadow: var(--ring); fill: none; stroke: var(--clay-hover); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .pr-list b { font-size: 16px; font-weight: 600; }
+  .pr-list p { margin-top: 2px; color: var(--ink-3); font-size: 15px; line-height: 1.45; }
+  .pr-works { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 44px; }
+  .pr-work { display: flex; flex-direction: column; padding: 24px; border-radius: 20px; background: var(--white); box-shadow: var(--ring); transition: box-shadow .2s; }
+  .pr-work:hover { box-shadow: inset 0 0 0 1.5px var(--clay); }
+  .pr-work .pic { width: 76px; height: 76px; }
+  .pr-work h3 { margin: 18px 0 14px; font-size: 18px; font-weight: 600; }
+  .pr-work ul { list-style: none; display: grid; gap: 9px; margin-bottom: 10px; color: var(--ink-3); font-size: 15px; line-height: 1.4; }
+  .pr-work li { display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 9px; }
+  .pr-work li svg { width: 13px; height: 13px; margin-top: 4px; fill: none; stroke: var(--clay-hover); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .pr-work .pr-apps { margin-top: auto; padding-top: 12px; }
+  @media (max-width: 1000px) { .pr-works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .pr-works { grid-template-columns: minmax(0, 1fr); } }
+  .pr-jobs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 44px; }
+  .pr-job { display: flex; flex-direction: column; padding: 28px; border-radius: 24px; background: var(--ivory-2); }
+  .pr-job h3 { margin-bottom: 18px; font-size: 26px; font-weight: 300; letter-spacing: -.03em; }
+  .pr-chat { flex: 1; display: grid; align-content: start; gap: 20px; padding: 20px; border-radius: 16px; background: var(--white); box-shadow: var(--ring); }
+  .pr-say { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+  .pr-say > img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
+  .pr-say b { display: block; font-size: 15px; font-weight: 600; color: var(--ink); }
+  .pr-say p + p { margin-top: 8px; }
+  .pr-apps { display: flex; gap: 6px; margin-top: 12px; }
+  @media (max-width: 1000px) { .pr-jobs { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 760px) { .pr-job { padding: 22px 16px 16px; } }
 
 </style>
 
@@ -118,67 +110,43 @@
 <main id="top" class="pr">
   <section class="pr-hero">
     <div class="wrap">
-      <div class="split"><h1>One assistant for your whole company, <span class="clay">$59 a month.</span></h1>
-      <p class="lead">Every feature and your whole team are included. You only choose how many credits you want, the fuel Telos works on.</p></div>
+      <div class="split"><h1>Simple pricing for <span class="clay">your whole team.</span></h1>
+      <p class="lead">Try Telos free for 14 days. After that, plans start at $59 a month, and that covers everyone you work with.</p></div>
       <div class="pr-one">
         <div class="pr-buy">
-          <fieldset><legend>How many credits a month?</legend><div class="pr-size"><label><input type="radio" name="credits" id="cr-base" checked>4,000</label><label><input type="radio" name="credits" id="cr-pro">10,000</label><label><input type="radio" name="credits" id="cr-max">20,000</label></div></fieldset>
-          <div class="pr-v v-base"><div class="pr-price"><b>$59</b>a month</div><p>Plenty for a small team&rsquo;s everyday work and a few automations.</p></div><div class="pr-v v-pro"><div class="pr-price"><b>$149</b>a month</div><p>For busy teams with daily reports and automations.</p></div><div class="pr-v v-max"><div class="pr-price"><b>$295</b>a month</div><p>For whole companies that hand off a lot.</p></div>
+          <fieldset><legend>Choose your monthly credits</legend><div class="pr-size"><label><input type="radio" name="credits" id="cr-base" checked>4,000</label><label><input type="radio" name="credits" id="cr-pro">10,000</label><label><input type="radio" name="credits" id="cr-max">20,000</label></div></fieldset>
+          <div class="pr-v v-base"><div class="pr-price"><b>$59</b>a month</div><p>Plenty for a small team&rsquo;s everyday work and a few automations.</p><ul class="pr-grows"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span><b>15</b> lead searches a day</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21"/></svg><span><b>50</b> meetings with notes a month</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l5-6 4 3 7-9M15 6h5v5"/></svg><span><b>15</b> questions tracked in tools like ChatGPT</span></li></ul></div><div class="pr-v v-pro"><div class="pr-price"><b>$149</b>a month</div><p>For busy teams with daily reports and automations.</p><ul class="pr-grows"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span><b>25</b> lead searches a day</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21"/></svg><span><b>100</b> meetings with notes a month</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l5-6 4 3 7-9M15 6h5v5"/></svg><span><b>40</b> questions tracked in tools like ChatGPT</span></li></ul></div><div class="pr-v v-max"><div class="pr-price"><b>$295</b>a month</div><p>For larger teams that use Telos throughout the day.</p><ul class="pr-grows"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span><b>50</b> lead searches a day</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21"/></svg><span><b>200</b> meetings with notes a month</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l5-6 4 3 7-9M15 6h5v5"/></svg><span><b>80</b> questions tracked in tools like ChatGPT</span></li></ul></div>
           <a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Try it free for 14 days</a>
-          <p class="pr-free">Includes 1,000 credits. All you need is an email address.</p>
+          <p class="pr-free">1,000 credits included. No card needed.</p>
         </div>
-        <div class="pr-in"><h2>What you get</h2><svg class="fig " data-fig="table" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><div class="pr-list"><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Every feature, from day one</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>650+ apps, with Gmail, Slack and HubSpot</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Your whole team, sharing one balance</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Fresh credits every month</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Top-ups from $20 that never expire</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Change size or cancel anytime</span></li></ul></div></div>
+        <div class="pr-in"><h2>What&rsquo;s included</h2><div class="pr-list"><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.8a3.5 3.5 0 010 6.4M18 14.6c2.1.8 3.5 2.7 3.5 5.4"/></svg><div><b>Your whole team</b><p>Invite everyone you work with. There&rsquo;s no charge per person.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4"/></svg><div><b>650+ connected apps</b><p>Telos works with the tools you already use.</p><div class="pr-apps"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/notion.svg" alt="" width="20" height="20" loading="lazy"></div></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 13.5h6L10 21l9-11h-6.5z"/></svg><div><b>Automations</b><p>Regular tasks run on your schedule, or when something happens.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><b>Your approval first</b><p>Emails and posts wait for your okay before they go out.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11h-9l-4 4v-4H4z"/><path d="M8 9h8M8 12h5"/></svg><div><b>Chat in the app or in Slack</b><p>Ask for help wherever your team already talks.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14"/></svg><div><b>A memory of your business</b><p>Share your prices, policies and tone once, and Telos keeps them in mind.</p></div></li></ul></div></div>
       </div>
-      <p class="pr-note">Prices are in US dollars. Cancel anytime. Already have an account? <a href="https://chat.morningtelos.com/billing"><u>Pick your credits in Billing</u></a></p>
+      <p class="pr-note">Prices are in US dollars. Would you like some help getting started? <a href="/book/"><u>Book a free 30-minute call</u></a></p>
     </div>
+  </section>
+  <section class="pr-sec wrap" id="features">
+    <div class="split"><h2 class="big">What Telos can do for you</h2>
+    <p class="lead">Your plan includes all eight kinds of work, whichever size you choose.</p></div>
+    <div class="pr-works"><a class="pr-work rv" href="/ai-employees/ai-chief-of-staff/"><img class="pic" src="/img/menu/job-planning.svg" alt="" width="76" height="76" loading="lazy"><h3>Plans your day</h3><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>A short morning brief</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Answers with your real numbers</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>A weekly report on one page</span></li></ul><div class="pr-apps"><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy"></div></a><a class="pr-work rv" href="/ai-employees/ai-sales-rep/"><img class="pic" src="/img/menu/job-sales.svg" alt="" width="76" height="76" loading="lazy"><h3>Follows up with leads</h3><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>New leads that fit your business</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Follow-ups on open quotes</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Friendly invoice reminders</span></li></ul><div class="pr-apps"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/salesforce.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/pipedrive.svg" alt="" width="20" height="20" loading="lazy"></div></a><a class="pr-work rv" href="/ai-employees/ai-customer-support/"><img class="pic" src="/img/menu/job-support.svg" alt="" width="76" height="76" loading="lazy"><h3>Answers customer email</h3><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>An inbox sorted for you</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Replies based on your policies</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Drafts for help desk tickets</span></li></ul><div class="pr-apps"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/zendesk.svg" alt="" width="20" height="20" loading="lazy"></div></a><a class="pr-work rv" href="/ai-employees/ai-scheduling-assistant/"><img class="pic" src="/img/menu/job-scheduling.svg" alt="" width="76" height="76" loading="lazy"><h3>Books your meetings</h3><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Open times and invites</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Reminders before each visit</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Notes from recorded Zoom calls</span></li></ul><div class="pr-apps"><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/calendly.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/zoom.svg" alt="" width="20" height="20" loading="lazy"></div></a><a class="pr-work rv" href="/ai-employees/ai-email-marketing/"><img class="pic" src="/img/menu/job-email.svg" alt="" width="76" height="76" loading="lazy"><h3>Sends email campaigns</h3><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Offers, news and welcome emails</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>A test to your own inbox</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Sent from your own address</span></li></ul><div class="pr-apps"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/outlook.svg" alt="" width="20" height="20" loading="lazy"></div></a><a class="pr-work rv" href="/ai-employees/ai-social-media-manager/"><img class="pic" src="/img/menu/job-social.svg" alt="" width="76" height="76" loading="lazy"><h3>Plans your posts</h3><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>A week of posts in your voice</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Posts scheduled for you</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>A daily check on your ads</span></li></ul><div class="pr-apps"><img class="app-logo" src="/img/apps/instagram.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/linkedin.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/metaads.svg" alt="" width="20" height="20" loading="lazy"></div></a><a class="pr-work rv" href="/ai-employees/ai-seo-specialist/"><img class="pic" src="/img/menu/job-seo.svg" alt="" width="76" height="76" loading="lazy"><h3>Gets you found</h3><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>What your customers search for</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Whether AI tools mention you</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>What to write next, with a draft</span></li></ul><div class="pr-apps"><img class="app-logo" src="/img/apps/google.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/chatgpt.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/gemini.svg" alt="" width="20" height="20" loading="lazy"></div></a><a class="pr-work rv" href="/ai-employees/ai-automation-builder/"><img class="pic" src="/img/menu/job-automations.svg" alt="" width="76" height="76" loading="lazy"><h3>Builds automations</h3><ul><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Built from a chat, in your words</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Tested before it goes live</span></li><li><svg viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3"/></svg><span>Help when a step needs attention</span></li></ul><div class="pr-apps"><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="20" height="20" loading="lazy"></div></a></div>
   </section>
   <section class="pr-sec wrap" id="credits">
-    <h2 class="big">What credits get you</h2>
-    <p class="lead">Bigger jobs use more credits. Here&rsquo;s about how many of each one a month covers, if you used all your credits on that job.</p>
-    <ul class="pr-jobs"><li class="rv"><div class="job"><h3>A quick question</h3><p>&ldquo;Turn these notes into three bullet points.&rdquo;</p></div>
-        <div class="pr-use"><b>About 1 to 15 credits</b><i style="--n:15%"></i></div>
-        <div class="pr-n"><b>260</b>with 4,000</div><div class="pr-n"><b>660</b>with 10,000</div><div class="pr-n"><b>1,330</b>with 20,000</div></li><li class="rv"><div class="job"><h3>Look something up<span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/slack.svg" alt="" width="20" height="20" loading="lazy"></span></h3><p>&ldquo;Which deals went quiet this week?&rdquo;</p></div>
-        <div class="pr-use"><b>About 10 to 25 credits</b><i style="--n:25%"></i></div>
-        <div class="pr-n"><b>160</b>with 4,000</div><div class="pr-n"><b>400</b>with 10,000</div><div class="pr-n"><b>800</b>with 20,000</div></li><li class="rv"><div class="job"><h3>Draft an email<span><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="20" height="20" loading="lazy"></span></h3><p>&ldquo;Reply to Rosa with two times that work.&rdquo;</p></div>
-        <div class="pr-use"><b>About 10 to 30 credits</b><i style="--n:30%"></i></div>
-        <div class="pr-n"><b>130</b>with 4,000</div><div class="pr-n"><b>330</b>with 10,000</div><div class="pr-n"><b>660</b>with 20,000</div></li><li class="rv"><div class="job"><h3>Write a weekly report<span><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/googlesheets.svg" alt="" width="20" height="20" loading="lazy"></span></h3><p>&ldquo;Sum up sales, invoices and what&rsquo;s late.&rdquo;</p></div>
-        <div class="pr-use"><b>About 40 to 60 credits</b><i style="--n:60%"></i></div>
-        <div class="pr-n"><b>60</b>with 4,000</div><div class="pr-n"><b>160</b>with 10,000</div><div class="pr-n"><b>330</b>with 20,000</div></li><li class="rv"><div class="job"><h3>A long research job<span><img class="app-logo" src="/img/apps/googledrive.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/notion.svg" alt="" width="20" height="20" loading="lazy"></span></h3><p>&ldquo;Compare our five closest competitors.&rdquo;</p></div>
-        <div class="pr-use"><b>About 80 to 100 credits</b><i style="--n:100%"></i></div>
-        <div class="pr-n"><b>40</b>with 4,000</div><div class="pr-n"><b>100</b>with 10,000</div><div class="pr-n"><b>200</b>with 20,000</div></li></ul>
-    <p class="pr-note">These are estimates, and your own jobs may use more or less. The first message in a chat uses a little extra, and choosing the Opus model uses about twice as many. You can see what each chat used in its menu.</p>
-  </section>
-  <section class="pr-sec wrap">
-    <div class="pr-more">
-      <div class="copy">
-        <h2 class="big">Busy month? Add credits.</h2>
-        <p class="lead">Buy a pack when a big job comes up. These credits are yours to keep, and Telos uses your monthly ones first. They&rsquo;re there for you once your trial turns into a paid plan. If you need more every month, a bigger size costs less per credit.</p>
-      </div>
-      <div class="pr-packs"><div class="pr-pack"><svg class="fig" data-level="coins" data-value="0.25" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>1,000 credits</b><span>$20, one time</span></div><div class="pr-pack"><svg class="fig" data-level="coins" data-value="0.95" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><b>5,000 credits</b><span>$90, one time</span></div></div>
-    </div>
-  </section>
-  <section class="pr-sec wrap" id="limits">
-    <h2 class="big">Credits and limits</h2>
-    <table class="pr-table"><thead><tr><th scope="col">Price a month</th><th scope="col">Trial</th><th scope="col">$59</th><th scope="col">$149</th><th scope="col">$295</th></tr></thead><tbody><tr><th scope="row">AI credits<small>The trial&rsquo;s last the whole trial.</small></th><td>1,000</td><td>4,000</td><td>10,000</td><td>20,000</td></tr><tr><th scope="row">Lead searches a day<small>Telos finds up to 25 people each time.</small></th><td>3</td><td>15</td><td>25</td><td>50</td></tr><tr><th scope="row">Meetings with notes<small>Written up for you, with the next steps.</small></th><td>5</td><td>50</td><td>100</td><td>200</td></tr><tr><th scope="row">AI search questions<small>Telos checks daily if AI tools mention you.</small></th><td>15</td><td>15</td><td>40</td><td>80</td></tr></tbody></table>
-  </section>
-  <section class="pr-sec wrap">
-    <h2 class="big">Everything that&rsquo;s included</h2>
-    <div class="pr-all"><div><svg class="fig " data-fig="bubbles" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Every team</h3><p>Sales, marketing, support, finance and operations.</p></div><div><svg class="fig " data-fig="plug" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Your apps</h3><p>Connect Gmail, Slack, HubSpot, QuickBooks and the others at no extra cost.</p></div><div><svg class="fig " data-fig="dominoes" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Automations</h3><p>Jobs that run by themselves, on a schedule or when something happens.</p></div><div><svg class="fig " data-fig="stamp" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Your approval first</h3><p>Telos drafts and you approve. Turn on autopilot if you come to trust it.</p></div><div><svg class="fig " data-fig="mailbox" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>Slack</h3><p>Message Telos where you already talk.</p></div><div><svg class="fig " data-fig="book" viewBox="46 37 308 246" aria-hidden="true" focusable="false"></svg><h3>A good memory</h3><p>Teach Telos your business once, and it remembers in every chat.</p></div></div>
-  </section>
-  <section class="pr-sec wrap">
-    <div class="pr-talk"><div><h2>Want a hand getting started?</h2><p>Book a free 30-minute call and we&rsquo;ll work out what to hand off first.</p></div><a class="btn btn-dark btn-lg" href="/book/">Book a free call</a></div>
+    <div class="split"><h2 class="big">A few examples</h2>
+    <p class="lead">Ask in your own words, and Telos will take care of it using the apps you already have.</p></div>
+    <div class="pr-jobs"><div class="pr-job rv"><h3>Email</h3><div class="pr-chat"><div class="pr-say"><img src="/img/av1.webp" alt="" width="34" height="34" loading="lazy"><div><b>Maya</b><p>Could you reply to Rosa with two times that work for me?</p></div></div><div class="pr-say"><img src="/img/telos.webp" alt="" width="34" height="34" loading="lazy"><div><b>Telos</b><p>You&rsquo;re free Thursday at 10:30 and Friday at 2:00. I&rsquo;ve drafted a reply to Rosa with both times.</p><p>Would you like me to send it?</p><div class="pr-apps"><img class="app-logo" src="/img/apps/gmail.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/googlecalendar.svg" alt="" width="20" height="20" loading="lazy"></div></div></div></div></div><div class="pr-job rv"><h3>Reports</h3><div class="pr-chat"><div class="pr-say"><img src="/img/av3.webp" alt="" width="34" height="34" loading="lazy"><div><b>Tom</b><p>Could you summarize how we did this week?</p></div></div><div class="pr-say"><img src="/img/telos.webp" alt="" width="34" height="34" loading="lazy"><div><b>Telos</b><p>You won 4 deals worth $18,200, up from 2 last week. Invoice 1042 is 6 days late, so I&rsquo;ve drafted a friendly reminder.</p><p>Would you like this summary every Friday?</p><div class="pr-apps"><img class="app-logo" src="/img/apps/hubspot.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/quickbooks.svg" alt="" width="20" height="20" loading="lazy"></div></div></div></div></div><div class="pr-job rv"><h3>Research</h3><div class="pr-chat"><div class="pr-say"><img src="/img/av5.webp" alt="" width="34" height="34" loading="lazy"><div><b>Ben</b><p>Could you compare our three closest competitors for Monday&rsquo;s meeting?</p></div></div><div class="pr-say"><img src="/img/telos.webp" alt="" width="34" height="34" loading="lazy"><div><b>Telos</b><p>Your comparison is ready in Notion, with a link to every source. Two of them raised their prices this year, and one offers a free trial.</p><div class="pr-apps"><img class="app-logo" src="/img/apps/googledrive.svg" alt="" width="20" height="20" loading="lazy"><img class="app-logo" src="/img/apps/notion.svg" alt="" width="20" height="20" loading="lazy"></div></div></div></div></div></div>
+    <p class="pr-note">These conversations are examples.</p>
   </section>
   <section class="faq" id="faq">
     <div class="wrap">
       <div class="faq-side rv"><h2 class="big">Questions about pricing</h2><a href="mailto:meet@morningtelos.com">Ask us directly <span>→</span></a></div>
       <div class="faq-list">
-      <div class="qa rv"><button aria-expanded="false">What&rsquo;s a credit?<span class="pm"></span></button><div class="ans"><div><p>Credits pay for the thinking Telos does. A quick question uses a few, and a long job with lots to read uses more. Automations use them too. The menu on each chat shows how many credits that chat has used.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">What happens when my credits run out?<span class="pm"></span></button><div class="ans"><div><p>Telos pauses until your credits reset. You can also buy more credits or pick a bigger monthly size right away. That&rsquo;s always your choice, so your bill stays what you expect.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">Do unused credits roll over?<span class="pm"></span></button><div class="ans"><div><p>Your plan&rsquo;s monthly credits start fresh each month, and any left over end with the month. Credits you buy on top are yours to keep, and Telos only touches them once the monthly ones are gone.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">Does the price cover my whole team?<span class="pm"></span></button><div class="ans"><div><p>Yes, it covers your whole workspace. Invite the people you work with, and everyone shares the same credits.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">What do I need to try it?<span class="pm"></span></button><div class="ans"><div><p>Just your email. You get 14 days and 1,000 credits, and you can add a card later. If you add a card during the trial, you still keep your free days, and your card is charged after they end.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">Can I cancel or change my credits?<span class="pm"></span></button><div class="ans"><div><p>Yes, anytime, from Billing in the app. If you cancel, Telos keeps working until the end of the month you paid for. If you pick a different size, we charge or credit the difference right away.</p></div></div></div>
-      <div class="qa rv"><button aria-expanded="false">What happens after the trial?<span class="pm"></span></button><div class="ans"><div><p>Pick your credits and Telos keeps going. Until you do, it pauses when the trial ends. Your chats, knowledge and settings stay saved. After 30 days we delete the SEO work and the social media posts and channels, so it helps to start the plan before then if you want to keep those.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">What&rsquo;s a credit?<span class="pm"></span></button><div class="ans"><div><p>Credits are what Telos runs on. Small jobs use a few and big jobs use more. If you&rsquo;re not sure which size to pick, start with the smallest, because you can change it anytime.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">What do I need to start?<span class="pm"></span></button><div class="ans"><div><p>All you need is your email address. You&rsquo;ll have 14 days and 1,000 credits to try everything. If you add a card early, you still keep your free days.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">What happens after the trial?<span class="pm"></span></button><div class="ans"><div><p>You can choose a plan whenever you&rsquo;re ready, and Telos will carry on from there. Until then it pauses, and your chats, knowledge and settings stay saved. After 30 days we delete the SEO work and the social media posts and channels, so it helps to start before then if you want to keep those.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">What if I run out of credits?<span class="pm"></span></button><div class="ans"><div><p>Telos pauses until your credits reset. If you can&rsquo;t wait, you can move to a bigger size, or add a one-time pack of 1,000 credits for $20 or 5,000 for $90 on any paid plan. Nothing is added without your say, so your bill stays predictable.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">Do unused credits roll over?<span class="pm"></span></button><div class="ans"><div><p>Your monthly credits start fresh each month, so leftovers don&rsquo;t carry over. Credits you buy in a pack never expire.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">Is there a charge for each person?<span class="pm"></span></button><div class="ans"><div><p>There isn&rsquo;t. One price covers your whole team, and everyone shares the same credits.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">Are there any other limits?<span class="pm"></span></button><div class="ans"><div><p>A few, and they grow with your size. With 4,000, 10,000 or 20,000 credits, you get 15, 25 or 50 lead searches a day, notes for 50, 100 or 200 meetings, and 15, 40 or 80 questions that Telos checks daily to see if AI tools mention you. The trial has 3 lead searches a day, 5 meetings and 15 questions.</p></div></div></div>
+      <div class="qa rv"><button aria-expanded="false">Can I cancel or change my size?<span class="pm"></span></button><div class="ans"><div><p>Yes, anytime, from Billing in the app. If you cancel, Telos keeps working until the end of the month you paid for. If you change size, we charge or credit the difference right away.</p></div></div></div>
       </div>
     </div>
   </section>
@@ -187,7 +155,7 @@
   <section class="final" id="book">
     <div class="wrap split">
       <h2 class="big">Give your team a head start.</h2>
-      <div><p class="lead">Hand over one job today and see what comes back. It&rsquo;s free for 14 days, and all you need is an email address.</p>
+      <div><p class="lead">Start with one task and see how Telos fits your team. Your first 14 days are free.</p>
         <div class="hero-ctas"><a class="btn btn-dark btn-lg" href="https://chat.morningtelos.com/#signup">Start free</a><a class="btn btn-ghost btn-lg" href="/use-cases/">Browse the jobs</a></div></div>
     </div>
   </section>
