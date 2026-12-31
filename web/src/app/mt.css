@@ -1568,7 +1568,12 @@ div.ks-found{display:grid;gap:6px;align-content:center}
 .dawn-scene{position:sticky;top:12px;height:calc(100dvh - 24px);margin:12px 12px 12px 0;border-radius:20px;overflow:hidden;background:var(--ink)}
 .sun-live,.sun-flat{position:absolute;inset:0;width:100%;height:100%;display:block}
 /* No WebGL: the same sun as one still shape, seen through a grid of dots. */
-.sun-flat{background:linear-gradient(transparent 60%,var(--ink) 60%),radial-gradient(circle at 57% 52%,#fff1e2,#d97757 15%,rgba(217,119,87,.34) 15.4%,rgba(217,119,87,.1) 60%);-webkit-mask:radial-gradient(circle,#000 2.6px,transparent 3.2px) 0 0/8px 8px;mask:radial-gradient(circle,#000 2.6px,transparent 3.2px) 0 0/8px 8px}
+.sun-flat{background:linear-gradient(transparent 60%,#3e7d8c 60%,#2f6270 84%,#a87f63 84%),radial-gradient(circle at 57% 43%,#fff7e9 9%,#ffca85 15%,rgba(217,119,87,.4) 15.4%,rgba(217,119,87,.08) 62%);-webkit-mask:radial-gradient(circle,#000 2.6px,transparent 3.2px) 0 0/8px 8px;mask:radial-gradient(circle,#000 2.6px,transparent 3.2px) 0 0/8px 8px}
+/* Sized by the panel's height, like the scene. --rise goes from 0 to 1 with the sun (Sunrise.tsx). */
+.dawn-scene{container-type:size}
+/* Deep water under the dots, from the horizon down to the sand. It hides the glow below the horizon. */
+.sun-sea{position:absolute;inset:60% 0 0;background:radial-gradient(60% 46% at 57% 0,rgba(255,196,130,.30),transparent),linear-gradient(190deg,#1d4a57 8%,#15363f 44%,#1a3238 68%,#352b26 82%,#3a2f28)}
+.sun-glow{--rise:0;position:absolute;width:130cqh;height:130cqh;left:calc(50% + 7cqh - 65cqh);top:calc((77 - 34.2*var(--rise))*1cqh - 65cqh);opacity:calc(.35 + .65*var(--rise));border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,160,.62) 0,rgba(255,176,120,.40) 22%,rgba(217,119,87,.20) 42%,rgba(217,119,87,.06) 70%,transparent)}
 .dawn-words{position:absolute;left:36px;right:36px;top:36px;margin:0;color:#fff;font:500 clamp(30px,3vw,42px)/1.12 var(--serif);letter-spacing:-.03em}
 .dawn-words span{display:block;margin-top:10px;max-width:24ch;font:400 17px/1.4 var(--sans);letter-spacing:-.01em;color:rgba(255,255,255,.88)}
 @media (max-width:900px){

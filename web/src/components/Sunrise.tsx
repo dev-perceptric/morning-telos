@@ -8,7 +8,7 @@ import { FRAGMENT, VERTEX } from "@/lib/sunriseShader";
 import { dotGap, points, riseAt } from "@/lib/sunrise";
 import { Mark } from "./icons";
 
-function start(canvas: HTMLCanvasElement, risen: boolean): (() => void) | null {
+function start(canvas: HTMLCanvasElement, glow: HTMLElement | null, risen: boolean): (() => void) | null {
   const gl = canvas.getContext("webgl", { antialias: false, powerPreference: "low-power" });
   if (!gl) return null;
   const program = gl.createProgram();
@@ -56,7 +56,10 @@ function start(canvas: HTMLCanvasElement, risen: boolean): (() => void) | null {
     }
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.uniform1f(at.time, clock);
-    gl.uniform1f(at.rise, risen || still.matches ? 1 : riseAt(clock));
+    const rise = risen || still.matches ? 1 : riseAt(clock);
+    gl.uniform1f(at.rise, rise);
+    // The soft light behind the dots comes up with the sun.
+    glow?.style.setProperty("--rise", rise.toFixed(3));
     gl.drawArrays(gl.POINTS, 0, count);
   };
   const tick = (now: number) => {
@@ -90,11 +93,12 @@ function start(canvas: HTMLCanvasElement, risen: boolean): (() => void) | null {
 
 function Scene({ risen }: { risen: boolean }) {
   const canvas = useRef<HTMLCanvasElement>(null);
+  const glow = useRef<HTMLDivElement>(null);
   const [flat, setFlat] = useState(false);
   useEffect(() => {
     if (!canvas.current) return;
     const el = canvas.current;
-    const stop = start(el, risen);
+    const stop = start(el, glow.current, risen);
     if (!stop) {
       setFlat(true);
       return;
@@ -110,7 +114,14 @@ function Scene({ risen }: { risen: boolean }) {
       stop();
     };
   }, [risen]);
-  return flat ? <div className="sun-flat" /> : <canvas ref={canvas} className="sun-live" />;
+  if (flat) return <div className="sun-flat" />;
+  return (
+    <>
+      <div ref={glow} className="sun-glow" />
+      <div className="sun-sea" />
+      <canvas ref={canvas} className="sun-live" />
+    </>
+  );
 }
 
 export function SunriseLayout({ risen = false, foot, children }: { /** Start with the sun already up, on the screen after sign-up. */ risen?: boolean; foot?: React.ReactNode; children: React.ReactNode }) {
