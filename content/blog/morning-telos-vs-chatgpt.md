@@ -144,7 +144,7 @@ Many teams won't need to choose. A comfortable split is to keep ChatGPT for thin
 
 You can also reach one from the other. On ChatGPT Business, Enterprise, and Edu, you can [add Telos as a connector](/how-to/use-telos-in-chatgpt/) and ask about your leads without leaving the chat. Changes still wait for your approval in Telos.
 
-There's one more reason to keep an eye on ChatGPT: customers now ask it to recommend businesses. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-chatgpt), from the team behind Morning Telos, shows you whether AI assistants mention yours.
+There's one more reason to keep an eye on ChatGPT: customers now ask it to recommend businesses. [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-chatgpt) shows you whether AI assistants mention yours.
 
 ## Morning Telos or ChatGPT: Which Should You Pick?
 

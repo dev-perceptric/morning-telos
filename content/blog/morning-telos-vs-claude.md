@@ -146,7 +146,7 @@ If your team already loves Claude, you can keep it as your main screen. Telos wo
 
 It works on every Claude plan, including Free. When Claude asks Telos to change something, the request waits in Telos until a person approves it, so you keep the final say.
 
-This pairing suits teams who write in Claude all day. You could draft a proposal, then ask Telos who should receive it and when you last spoke, all in the same chat. If blog articles are part of that writing, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-claude), from the team behind Morning Telos, finds topics your customers search for and helps you publish them.
+This pairing suits teams who write in Claude all day. You could draft a proposal, then ask Telos who should receive it and when you last spoke, all in the same chat. If blog articles are part of that writing, [Arrowsterr](https://arrowsterr.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-claude) finds topics your customers search for and helps you publish them.
 
 ## Morning Telos or Claude: Which Should You Pick?
 

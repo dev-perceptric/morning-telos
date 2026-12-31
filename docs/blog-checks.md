@@ -3107,3 +3107,8 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 ## best-ai-tools-for-hubspot
 - HubSpot shows a lower Starter price to new customers; the post gives the $20 list price.
 - Insycle and Seventh Sense prices are 'from' prices that rise with record or contact count.
+
+## best-ai-workflow-automation-tools and best-ai-agents-for-small-business (updated Dec 31, 2026)
+- Relevance AI: relevanceai.com/pricing shows only Enterprise, while its help docs still list Pro ($19) and Team ($234). The posts link the docs and suggest asking. Recheck.
+- Gumloop: the pricing page shows only Enterprise, and its docs call other plans grandfathered. Now "Custom" in both posts.
+- Pipedream's workflow product closed in December 2026. Zoho Flow took its place in the automation list.

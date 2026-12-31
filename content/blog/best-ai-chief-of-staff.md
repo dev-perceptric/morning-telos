@@ -548,7 +548,7 @@ You can use this with any tool on the list. It takes about an hour across the we
 - **Wednesday, 10 minutes:** ask what's behind. Midweek leaves you time to fix it.
 - **Friday, 15 minutes:** note what got done and which customers need a check-in next week.
 
-If part of your week goes to planning social posts, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chief-of-staff), from the team behind Morning Telos, keeps them on one calendar.
+If part of your week goes to planning social posts, [Capybaroar](https://capybaroar.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-chief-of-staff) keeps them on one calendar.
 
 [[OFFER]]
 

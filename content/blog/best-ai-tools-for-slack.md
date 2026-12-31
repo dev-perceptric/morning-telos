@@ -457,7 +457,7 @@ Try to choose for one job, because a tool that does one thing people need gets u
 4. **Add up the seats.** For ten people, Lindy is about $500 a month and Slack Business+ is $180. Morning Telos is $59 and Viktor is $100 for the whole workspace, before any extra credits.
 5. **Ask about approval.** Any tool that can email a customer should check with you first, at least until it has earned your trust.
 
-For customer questions on your website or WhatsApp, a helpdesk is usually a better fit than a Slack tool. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-slack), from the team behind Morning Telos, answers those from your own help pages and passes the hard ones to your team.
+For customer questions on your website or WhatsApp, a helpdesk is usually a better fit than a Slack tool. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-slack) answers those from your own help pages and passes the hard ones to your team.
 
 ## How to Add AI Without Filling Your Channels
 

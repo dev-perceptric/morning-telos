@@ -52,7 +52,7 @@ entries:
   best_for_short: Shared support inboxes
   price_short: $49/month
   body: |
-    If most of your email comes from customers asking the same twenty questions, a helpdesk may suit you better than a personal assistant. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-email-assistant), from the team behind Morning Telos, learns from your help pages and checks each answer against them before anyone sees it. In Draft mode, your team approves every reply. In Auto mode, it answers directly and passes the difficult ones to a person, with a short note about what has happened so far.
+    If most of your email comes from customers asking the same twenty questions, a helpdesk may suit you better than a personal assistant. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-email-assistant) learns from your help pages and checks each answer against them before anyone sees it. In Draft mode, your team approves every reply. In Auto mode, it answers directly and passes the difficult ones to a person, with a short note about what has happened so far.
 
     **Pros**
 

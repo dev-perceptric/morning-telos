@@ -198,31 +198,29 @@ entries:
   url: https://www.gumloop.com/
   shot: /img/blog/shots/gumloop.webp
   known_for: Shared agents with spend tracking
-  best_for_short: Growing teams sharing agents
-  price_short: $37/month
+  best_for_short: Larger teams sharing agents
+  price_short: Custom
   body: |
-    [Gumloop](https://www.gumloop.com/) is an AI agent platform for teams that want to share agents across the whole company. You build agents that use 35+ AI models and connect to Slack, HubSpot, Gmail, and Salesforce. Ready use cases cover lead generation, SEO, support triage, CRM updates, and Shopify stores. The Pro plan includes unlimited agents and seats, and a dashboard shows each team's AI spend. You can also bring your own AI keys.
+    [Gumloop](https://www.gumloop.com/) is an AI agent platform for teams that want to share agents across the whole company. You build agents that use 35+ AI models and connect to Slack, HubSpot, Gmail, and Salesforce. Ready use cases cover lead generation, SEO, support triage, CRM updates, and Shopify stores. A dashboard shows each team's AI spend, and you can bring your own AI keys. It now sells on custom contracts, so the first step is a demo call.
 
     **Pros**
 
     - Agents for leads, support, SEO, and CRM updates
     - Works with Slack, HubSpot, Gmail, and Salesforce
-    - Unlimited agents and seats on Pro
+    - Unlimited agents and seats
     - Tracks AI spend and use by team
     - Bring your own AI keys
 
     **Cons**
 
-    - No free plan, and unused credits expire
+    - Prices aren't public, so you'll need a demo before you can budget
     - You design each agent before it can do any work
     - Designed for bigger companies, so it can be more than a small team needs
 
     **Pricing**
 
-    - Free plan: None
-    - Pro: [$37/month](https://www.gumloop.com/pricing), 20k credits a month, unlimited agents and seats
-    - Enterprise: Custom pricing, contact sales
-  best_for: Growing teams that want to build AI agents once and share them with everyone, with spend tracking.
+    - Enterprise: [Custom pricing](https://www.gumloop.com/pricing), contact sales
+  best_for: Larger teams that want to build AI agents once and share them with everyone, with spend tracking.
 - name: Relevance AI
   url: https://relevanceai.com/
   shot: /img/blog/shots/relevance.webp
@@ -242,14 +240,13 @@ entries:
 
     **Cons**
 
-    - No free plan for new accounts
+    - No free plan, and it's worth asking if the smaller plans are still open before you budget
     - Sales focus, with no social or website help
     - Building a good agent takes testing and time
 
     **Pricing**
 
-    - Free: Retired for new signups
-    - Pro: [$19/month billed annually](https://relevanceai.com/pricing) or $29/month billed monthly, 2 build users
+    - Pro: [$19/month billed annually](https://relevanceai.com/docs/get-started/pricing) or $29/month billed monthly, 2 build users
     - Team: $234/month billed annually or $349/month billed monthly, 5 build users
     - Enterprise: Custom pricing, contact sales
   best_for: Small sales teams that want agents to score leads and book meetings, with clear rules on what they may do.
@@ -429,7 +426,7 @@ Agents do best when a job comes up often and has a clear finish.
 - **Sorting the inbox:** a mistake here is easy to spot and easy to fix.
 - **Weekly reports:** the agent gathers, and you do the thinking.
 
-Some jobs are better with a person. Angry customers, staff matters, and unusual refunds need judgment, and an agent's most helpful move is to bring them to you quickly. Phone calls need a tool built for voice, such as [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-agents-for-small-business), from the team behind Morning Telos.
+Some jobs are better with a person. Angry customers, staff matters, and unusual refunds need judgment, and an agent's most helpful move is to bring them to you quickly. Phone calls need a tool built for voice, such as [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-agents-for-small-business).
 
 [[OFFER]]
 

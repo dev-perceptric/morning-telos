@@ -140,29 +140,27 @@ entries:
   shot: /img/blog/shots/gumloop.webp
   known_for: Shared agents with spend tracking
   best_for_short: Teams sharing AI agents
-  price_short: $37/month
+  price_short: Custom
   body: |
-    [Gumloop](https://www.gumloop.com/) is an AI agent platform for teams that want to share agents across company tools. Agents can use 35+ AI models and connect to Slack, HubSpot, Gong, Gmail, and Salesforce. Common uses include lead generation, support tickets, CRM updates, and meeting prep. Gumloop also shows each team's AI spend and model use in one place. There's no free plan, and unused credits don't roll over.
+    [Gumloop](https://www.gumloop.com/) is an AI agent platform for teams that want to share agents across company tools. Agents can use 35+ AI models and connect to Slack, HubSpot, Gong, Gmail, and Salesforce. Common uses include lead generation, support tickets, CRM updates, and meeting prep. Gumloop also shows each team's AI spend and model use in one place. It now sells on custom contracts, so the first step is a demo call.
 
     **Pros**
 
     - Agents work across Slack, HubSpot, Gmail, and Salesforce
     - Choice of 35+ AI models
-    - Unlimited agents and seats on Pro
+    - Unlimited agents and seats
     - Tracks AI spend and adoption by team
     - Bring your own AI API keys
 
     **Cons**
 
-    - No free plan, and unused credits don't roll over
+    - Prices aren't public, so you'll need a demo before you can budget
     - You build every agent yourself
     - Built for larger teams, so setup can take time
 
     **Pricing**
 
-    - Free: No free plan
-    - Pro: [$37/month](https://www.gumloop.com/pricing), 20k credits a month, unlimited agents and seats
-    - Enterprise: Custom pricing, contact sales
+    - Enterprise: [Custom pricing](https://www.gumloop.com/pricing), contact sales
   best_for: Companies that want many employees to build, share, and track AI agents across their tools.
 - name: Tray.ai
   url: https://tray.ai/
@@ -313,35 +311,35 @@ entries:
     - Team: $166/month billed yearly or $200/month billed monthly, 25 users
     - Ultimate: Custom pricing, contact sales
   best_for: Teams that want open-source AI flows with approval steps at a flat monthly price.
-- name: Pipedream
-  url: https://pipedream.com/
-  shot: /img/blog/shots/pipedream.webp
-  known_for: App logins for AI agents
-  best_for_short: Developers building agents
-  price_short: $99/month
+- name: Zoho Flow
+  url: https://www.zoho.com/flow/
+  shot: /img/blog/shots/zoho-flow.webp
+  known_for: Connecting the Zoho family of apps
+  best_for_short: Zoho users
+  price_short: $25/month
   body: |
-    [Pipedream](https://pipedream.com/) is an integration platform for developers who build AI agents and apps. It manages each user's app sign-in for 3,000+ APIs and offers 10,000+ prebuilt tools and triggers. One MCP server endpoint gives an agent access to those tools, and SDKs cover TypeScript, Python, and Java. Pipedream works behind your own product, so it suits software teams rather than most small business owners.
+    [Zoho Flow](https://www.zoho.com/flow/) is an automation builder from Zoho, the company behind Zoho CRM and Zoho Books. It connects those products to each other and to popular outside tools, so a won deal can create an invoice and tell your team in Slack. An AI helper named Zia can get a flow started for you. If you don't use other Zoho products, it still works well, though you'll have less reason to pick it over Make or Zapier.
 
     **Pros**
 
-    - Managed app sign-in for 3,000+ APIs
-    - 10,000+ prebuilt tools and triggers
-    - One MCP endpoint for all your agent's tools
-    - SDKs for TypeScript, Python, and Java
-    - Free plan for building and testing
+    - 5,000 tasks a month on the first paid plan
+    - Close links with Zoho's own apps
+    - Failed runs can be retried
+    - AI help with building flows
+    - Free plan with 100 tasks a month
 
     **Cons**
 
-    - Production use needs a paid plan
-    - No built-in assistant for business tasks
-    - Needs a developer to set up and run
+    - Checks can take up to 15 minutes on lower plans, so new leads may wait
+    - Premium apps need the higher plan
+    - Works best when you already use Zoho
 
     **Pricing**
 
-    - Free: [$0](https://pipedream.com/pricing), every feature in development
-    - Startup: $99/month billed yearly or $150/month billed monthly, for production use
-    - Business: Custom pricing, contact sales
-  best_for: Developers who want ready-made app connections and logins for the AI agents they build.
+    - Free: [$0](https://www.zoho.com/flow/pricing.html) with 100 tasks a month
+    - Standard: $25/month billed yearly or $29/month billed monthly, 5,000 tasks
+    - Professional: $41/month billed yearly or $49/month billed monthly, 10,000 tasks
+  best_for: Small businesses that already run sales or accounting in Zoho.
 - name: Workato
   url: https://www.workato.com/
   shot: /img/blog/shots/workato.webp
@@ -450,14 +448,13 @@ entries:
 
     **Cons**
 
-    - Free plan retired for new signups
+    - No free plan, and it's worth asking if the smaller plans are still open before you budget
     - Focused on sales, with limited support or social features
     - Each agent needs design and tuning
 
     **Pricing**
 
-    - Free: No longer offered
-    - Pro: [$19/month billed annually](https://relevanceai.com/pricing) or $29/month billed monthly
+    - Pro: [$19/month billed annually](https://relevanceai.com/docs/get-started/pricing) or $29/month billed monthly
     - Team: $234/month billed annually or $349/month billed monthly
     - Enterprise: Custom pricing, contact sales
   best_for: Sales and revenue teams that want to build AI agents and measure their effect on pipeline.
@@ -469,7 +466,7 @@ faqs:
 - q: Can automation tools make mistakes?
   a: Yes, and they'll repeat a mistake until someone notices. The usual causes are a renamed form field, an expired password, or an app that changed. Turn on failure alerts, and send a test through your most important workflow once a month. For AI steps, read a sample of the results, since those errors are harder to spot.
 - q: Is there free AI workflow automation software?
-  a: Yes. Zapier, Make, Activepieces, Pabbly Connect, Pipedream, and IFTTT have free plans with monthly limits, and n8n has a free edition you run on your own server. They're great for learning and light use. Check how many runs you'd need in a busy month, because that's usually what moves people to a paid plan.
+  a: Yes. Zapier, Make, Activepieces, Pabbly Connect, Zoho Flow, and IFTTT have free plans with monthly limits, and n8n has a free edition you run on your own server. They're great for learning and light use. Check how many runs you'd need in a busy month, because that's usually what moves people to a paid plan.
 - q: Which AI workflow automation tool suits a company without a technical team?
   a: Morning Telos is a good fit, because you explain the job in a sentence and approve the result after a test. It also drafts the emails and follow-ups around the automation. If you enjoy building things yourself or depend on an unusual app, Zapier has the longest list of connections and plenty of help guides.
 offer:
@@ -532,7 +529,7 @@ The list runs from tools that build the workflow for you to platforms made for t
 It's easy to choose by the number of apps. How it feels to fix something on a busy Tuesday is just as important, so these steps cover both.
 
 1. **Write the workflow as one sentence.** "When someone books, add them to the CRM and send a welcome email." If it takes a paragraph, split it into two workflows.
-2. **Choose who will build it.** Morning Telos builds from your description. Zapier, Make, and Pabbly Connect have visual editors. n8n and Pipedream reward someone who's happy with code.
+2. **Choose who will build it.** Morning Telos builds from your description. Zapier, Make, and Pabbly Connect have visual editors. n8n rewards someone who's happy with code.
 3. **Check your least common app.** The big names connect to everything popular. It's the old booking system that decides which tool you can use.
 4. **See how usage is counted.** Some charge per task, some per run, and some per credit. One workflow with five steps, run 100 times, could be 100 runs or 500 tasks.
 5. **Break it on purpose.** During the trial, send in a form with a missing field. You'll learn how the tool tells you, and whether you can understand the message.
@@ -547,7 +544,7 @@ You can mix all of these, and most teams do. To keep costs and surprises low, us
 - **AI agents** choose their own steps to reach a goal. They cope well with variety and need more checking, so start them with approval switched on.
 - **An assistant** such as Morning Telos hides most of this. You describe the result, and it decides which kind of automation to build.
 
-If the messages you want to automate arrive through chat on your website, a chat tool may solve it faster. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-workflow-automation-tools), from the team behind Morning Telos, answers visitors there.
+If the messages you want to automate arrive through chat on your website, a chat tool may solve it faster. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-workflow-automation-tools) answers visitors there.
 
 [[OFFER]]
 
