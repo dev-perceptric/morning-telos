@@ -2864,3 +2864,14 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - Changed: IFTTT Starter is $4.99/month and Pro $7.99/month billed monthly. Tidio shows Starter with Lyro AI at $33/month and Growth from $63/month, both billed annually.
 - Microsoft 365 Copilot Business showed a limited offer of $18 (list price $21). Posts use the list price.
 - n8n shows euros to some visitors with the same numbers.
+
+## January batch 2 (checked December 31, 2026)
+
+- Posts: best-ai-email-assistant, best-ai-tools-for-slack, morning-telos-vs-chatgpt, morning-telos-vs-claude.
+- ChatGPT's pricing and help pages still block scripts. Plus ($20) is backed by OpenAI's January 2026 post and Pro (from $100) by search results. Business ($20 yearly, $25 monthly, from 2 users) comes from the earlier fact file. That ChatGPT can send Gmail messages on paid plans and react to new mail comes from eesel's guide of November 17, 2026. That its Slack app needs Business or Enterprise is on the Slack Marketplace.
+- Claude's Gmail connector can send email on every plan, and asks first by default (claude.com/docs and support.claude.com). Older text saying it can't is out of date.
+- Claude Team seat prices ($20 yearly, $25 monthly) come from the earlier check, because the page opens on the Individual tab.
+- Slack prices are the monthly rates. Slack is showing 50% off for 3 months, which the post leaves out.
+- MagpieReply changed its plans: unlimited teammates, and credits in place of seats.
+- Left out of the lists: Serif (now sells itself as a builder), Gumloop and Relevance AI (their plan pages only show Enterprise now), Canary Mail, Otter.ai and ClickUp.
+- "Reads Slack, sorts email, builds automations" for Telos matches the integration and product pages.

@@ -43,6 +43,7 @@ const CHATS = {
   2: { title: "Open quotes", ask: "Which quotes are still open?", say: "Three quotes have had no answer for four days or more. I'd start with Maria, because she has a deadline.", cards: [card(3, { kind: "table", columns: ["Customer", "Job", "Quote", "Waiting"], numeric: [false, false, false, false], rows: [["Maria Ortiz", "Kitchen floor", "$8,400", "5 days"], ["Park Dental", "Waiting room", "$4,050", "4 days"], ["Tom Becker", "Stairs", "$1,900", "9 days"]].map((cells) => ({ cells, action: null })), actions: [] }), email(4, 2, "Follow-up for Maria")] },
   3: { title: "Tomorrow's visits", ask: "Who needs a reminder for tomorrow?", say: "You have two visits tomorrow. Priya has already confirmed, so only Owen needs a reminder.", cards: [card(5, { kind: "table", columns: ["Time", "Customer", "Visit", "Status"], numeric: [false, false, false, false], rows: [["9:00 AM", "Owen Hartley", "Measure the hallway", "No reply yet"], ["1:30 PM", "Priya Nair", "Choose samples", "Confirmed"]].map((cells) => ({ cells, action: null })), actions: [] }), email(6, 3, "Reminder for Owen")] },
   4: { title: "Quote form to HubSpot", ask: "When someone fills in our quote form, add them to HubSpot and email me.", say: "It's built, and it's off until you turn it on. Run a test first if you'd like to see it work.", cards: [card(7, { kind: "automation", ref: "flow", item: FLOW, title: "Quote form to HubSpot" })] },
+  5: { title: "Missed in #jobs", ask: "What did I miss in #jobs on Slack yesterday?", say: "Four things came up in #jobs yesterday, Sam. Two of them still need an answer from you.", cards: [card(8, { kind: "table", columns: ["From", "What they said", "Where it stands"], numeric: [false, false, false], rows: [["Luis", "Can we start Park Dental on a Saturday?", "Needs you"], ["Priya", "The oak samples are two days late", "Needs you"], ["Luis", "Hartley hallway needs 14 boxes", "Ordered by Priya"], ["Ana", "Invoice 1042 went out again", "Done"]].map((cells) => ({ cells, action: null })), actions: [] }), card(9, { kind: "quick_replies", replies: ["Tell Luis Saturday is fine", "Email the supplier about the samples", "Do this every morning at 8"] })] },
 };
 const threads = Object.entries(CHATS).map(([n, c]) => ({ id: THREAD(n), workspace_id: WS, title: c.title, updated_at: ago(n * 50), created_at: ago(n * 60), created_by: USER, title_smart_at: ago(n * 50) }));
 const messages = Object.entries(CHATS).flatMap(([n, c]) => [
@@ -80,6 +81,7 @@ const SCREENS = {
   "app-open-quotes": { path: `/chat/${THREAD(2)}`, wait: "Follow-up for Maria", height: 1010 },
   "app-visit-reminders": { path: `/chat/${THREAD(3)}`, wait: "Reminder for Owen", height: 980 },
   "app-automation": { path: `/chat/${THREAD(4)}`, wait: "It's built", press: "Open" },
+  "app-slack-recap": { path: `/chat/${THREAD(5)}`, wait: "Hartley hallway needs" },
   "app-inbox": { path: "/inbox", wait: "Do you install over tile?", press: "Dana Reyes" },
 };
 
