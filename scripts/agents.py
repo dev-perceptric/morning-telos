@@ -28,7 +28,7 @@ AGENTS = [
         safe="Every change gets your approval",
         works=["Gmail", "Google Calendar", "HubSpot", "QuickBooks", "Slack", "Zendesk", "Notion", "Asana", "Google Sheets", "Google Ads"], works_line="Telos reads the apps you already use",
         demo=["morning-brief", "plan-my-week", "spot-customers-who-may-leave", "weekly-business-report"],
-        news=[("Got your morning ready", "4 meetings, and 2 emails to read first"), ("Found time for the hiring plan", "Two blocks of 2 hours, Tuesday and Thursday"), ("Three customers would love a call", "Keystone Legal renews in 40 days"), ("Last week is on one page", "$14,200 won, $6,100 paid")],
+        news=[("Got your morning ready", "4 meetings, and 2 emails to read first"), ("Found time for the hiring plan", "Two blocks of 2 hours, Tuesday and Thursday"), ("Three customers would love a call", "Keystone Legal renews in 40 days"), ("Last week is on one page", "$38,400 won, $16,100 paid")],
         work_head="Ask how things are going. Get a straight answer.", work_lead="Pick a job to see what Telos brings back and which apps it looked in.",
         does_head="The things you keep in your head, handled.",
         does=[
@@ -64,8 +64,8 @@ AGENTS = [
         safe="Everything sends with your approval",
         works=["Gmail", "Outlook", "HubSpot", "Pipedrive", "Salesforce", "QuickBooks", "Google Calendar", "Calendly", "Google Sheets"], works_line="Telos works in the apps you already sell with",
         demo=["follow-up-on-quiet-quotes", "brief-me-before-every-call", "chase-overdue-invoices", "find-new-leads-that-fit"],
-        news=[("Drafted 3 quote follow-ups", "The first is for a quote from last week"), ("Read up on your 10 o'clock", "Dana asked if her teachers can log in too"), ("Found $4,720 to collect", "3 friendly reminders are ready for your approval"), ("Found 3 clinics that fit", "The best one is 6 miles away")],
-        work_head="Watch a quote turn into a job.", work_lead="Pick a job to see what Telos finds, what it writes and where it asks for your approval.",
+        news=[("Drafted 3 quote follow-ups", "The first is for a quote from last week"), ("Read up on your 10 o'clock", "Dana wants to start with one team"), ("Found $14,720 to collect", "3 friendly reminders are ready for your approval"), ("Found 3 accounting firms that fit", "The best one has two offices")],
+        work_head="Watch a quote turn into a project.", work_lead="Pick a job to see what Telos finds, what it writes and where it asks for your approval.",
         does_head="All the follow-up, taken care of.",
         does=[
             ("search", "Finds new leads", "Describe who you want to sell to. It finds people who fit and tells you why it picked each one.", []),
@@ -100,7 +100,7 @@ AGENTS = [
         safe="Everything sends with your approval",
         works=["Gmail", "Outlook", "Zendesk", "Slack", "Notion", "Google Drive"], works_line="Telos answers from the apps you already use",
         demo=["sort-the-inbox-every-morning", "find-unanswered-emails", "reply-to-reviews", "write-a-how-to-guide"],
-        news=[("Sorted 31 emails", "9 replies are drafted, and 3 need you"), ("Found 4 people to answer", "The first one wrote on Tuesday"), ("Wrote 3 review replies", "Check the facts in the two-star one"), ("Wrote your descaling guide", "7 steps, with 2 questions for you")],
+        news=[("Sorted 31 emails", "9 replies are drafted, and 3 need you"), ("Found 4 people to answer", "The first one wrote on Tuesday"), ("Wrote 3 review replies", "Check the facts in the two-star one"), ("Wrote your contact import guide", "7 steps, with 2 questions for you")],
         work_head="Open your inbox and find it sorted.", work_lead="Pick a job to see what Telos reads, what it writes and what it leaves for you.",
         does_head="A clear inbox, every day.",
         does=[
@@ -136,7 +136,7 @@ AGENTS = [
         safe="Everything sends with your approval",
         works=["Google Calendar", "Calendly", "Gmail", "Outlook", "Zoom", "Asana", "Trello", "Linear"], works_line="Telos works in your calendar and your task list",
         demo=["cut-down-on-no-shows", "reschedule-a-busy-day", "chase-late-tasks", "prepare-the-standup"],
-        news=[("3 reminders are ready", "For Tuesday's bookings"), ("Cleared your morning", "2 emails to send, 1 meeting to keep"), ("Found 5 tasks to finish", "2 would help the whole team"), ("Got the standup ready", "6 issues moved and 2 need a hand")],
+        news=[("3 reminders are ready", "For this week's demos and onboarding calls"), ("Cleared your morning", "2 emails to send, 1 meeting to keep"), ("Found 5 tasks to finish", "2 would help the whole team"), ("Got the standup ready", "6 issues moved and 2 need a hand")],
         work_head="Plans change. Telos moves your morning.", work_lead="Pick a job to see how Telos reads your calendar, sorts out what matters and writes the notes.",
         does_head="Your calendar, taken care of.",
         does=[
@@ -161,7 +161,7 @@ AGENTS = [
             ("Does it handle time zones?", "Yes. Each time it offers comes with its time zone."),
             ("Do I approve invites first?", "Yes. Invites and reminders come to you for approval until you choose autopilot."),
         ],
-        final="Ask Telos who&rsquo;s coming in this week. It&rsquo;ll check your bookings and write the reminders.",
+        final="Ask Telos who&rsquo;s booked a call this week. It&rsquo;ll check your calendar and write the reminders.",
     ),
     dict(
         key="email", service_type="AI email marketing",
@@ -172,7 +172,7 @@ AGENTS = [
         safe="Everything sends with your approval",
         works=["Gmail", "Outlook"], works_line="Telos sends from the inbox your customers already know",
         demo=["promote-a-seasonal-offer", "welcome-new-subscribers", "email-people-about-an-event", "improve-email-subject-lines"],
-        news=[("Planned your November offer", "3 emails and a social post"), ("Wrote your welcome emails", "3 short ones over a week"), ("Your author night is ready to announce", "Invitation, reminder and thank-you"), ("Found a better subject line", "It mentions the free filter guide")],
+        news=[("Planned your November offer", "3 emails and a social post"), ("Wrote your welcome emails", "3 short ones over a week"), ("Your webinar is ready to announce", "Invitation, reminder and thank-you"), ("Found a better subject line", "It mentions the 20 ready-made replies")],
         work_head="Say what&rsquo;s new. Get the whole campaign.", work_lead="Pick a job to see what Telos writes, when it&rsquo;d send it and why.",
         does_head="Emails people are glad to get.",
         does=[
@@ -185,7 +185,7 @@ AGENTS = [
         ],
         week_label="A sample campaign", week_head="From an idea on Monday to inboxes by Thursday.", week_lead="Here&rsquo;s how a campaign can go. You say what&rsquo;s new, check a test email and give your approval. Telos does the writing and the sending.",
         week=[
-            ("You tell Telos the news", "2 minutes in chat", ["Tune-ups for $59", "", "", "", ""], []),
+            ("You tell Telos the news", "2 minutes in chat", ["Two months free", "", "", "", ""], []),
             ("Telos writes the emails", "Subject lines too", ["3 drafts", "Your edits", "", "", ""], []),
             ("You send yourself a test", "One click", ["", "Test email", "", "", ""], ["Gmail"]),
             ("You approve it", "One tap, and it goes out", ["", "", "Your approval", "", ""], []),
@@ -214,7 +214,7 @@ AGENTS = [
         safe="Every post gets your approval",
         works=["Instagram", "Facebook", "LinkedIn", "TikTok", "Meta Ads", "Google Ads"], works_line="Telos posts where your customers already scroll",
         demo=["plan-a-week-of-posts", "check-ad-spend-every-morning", "answer-comments-on-your-page", "turn-a-review-into-a-post"],
-        news=[("Planned 5 posts for the bakery", "The first one is for Tuesday at 8:10"), ("Checked yesterday's ads", "$184 spent, and one needs a look"), ("Wrote 3 comment replies", "Greg's cold pool comes first"), ("Turned a review into 3 posts", "The china cabinet is the story")],
+        news=[("Planned 5 posts for the week", "The first one is for Tuesday at 8:10"), ("Checked yesterday's ads", "$184 spent, and one needs a look"), ("Wrote 3 comment replies", "Greg's note about the outage comes first"), ("Turned a review into 3 posts", "The 64 desktop folders are the story")],
         work_head="Planned over one cup of coffee.", work_lead="Pick a job to see what Telos writes, where it goes and why it chose it.",
         does_head="Show up online every week.",
         does=[
@@ -275,7 +275,7 @@ AGENTS = [
             ("How long until I see results?", "SEO takes time, often a few months. Telos tracks your progress so you can see what moves."),
             ("Do I need to know SEO?", "You can start fresh. It explains things in plain English and tells you what to do next."),
         ],
-        final="Tell Telos what you sell and where. It&rsquo;ll show you what people nearby are searching for.",
+        final="Tell Telos what you sell and who it&rsquo;s for. It&rsquo;ll show you what those people are searching for.",
     ),
     dict(
         key="automations", service_type="AI automation builder",
@@ -300,8 +300,8 @@ AGENTS = [
         week_label="A sample week", week_head="Work moves while you enjoy your day.", week_lead="These run the moment something happens. Once a week, Telos checks how they all did.",
         week=[
             ("New inquiry to HubSpot", "When a row is added", ["3 runs", "1 run", "", "4 runs", "2 runs"], ["Google Sheets", "HubSpot"]),
-            ("Order emails to your sheet", "When an email arrives", ["2 runs", "1 run", "2 runs", "", "2 runs"], ["Gmail", "Google Sheets"]),
-            ("Big order alert", "When an order is over $500", ["", "", "1 run", "", ""], ["Gmail", "Slack"]),
+            ("Sign-ups to your sheet", "When an email arrives", ["2 runs", "1 run", "2 runs", "", "2 runs"], ["Gmail", "Google Sheets"]),
+            ("Big deal alert", "When a deal is over $5,000", ["", "", "1 run", "", ""], ["Gmail", "Slack"]),
             "check-your-automations-weekly",
         ],
         channel="ops", slack="check-your-automations-weekly",
