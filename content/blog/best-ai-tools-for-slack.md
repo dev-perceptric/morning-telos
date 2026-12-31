@@ -1,590 +1,482 @@
 ---
-title: "15 Best AI Tools for Slack Users (2027)"
-description: "Compare the 15 best AI tools for Slack users in 2027, including Slack AI, Dust, Lindy, and Morning Telos, with what each one does for your team and its price."
+title: 12 Best AI Tools for Slack in 2027
+description: Compare the 12 best AI tools for Slack in 2027, from built-in summaries to assistants that finish the work, with honest pros, cons, and current prices.
 category: best-tools
-date: 2027-01-11
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-01-11'
+cover: Best AI Tools for Slack
 image: /img/blog/best-ai-tools-for-slack.webp
-image_alt: "Statue of Alexander beside screenshots of Slack AI, Claude, and ChatGPT"
-team: [alexander, irene]
-list_heading: "15 Best AI Tools for Slack Users in 2027"
-entry_label: "Tool"
+image_alt: "Best AI Tools for Slack, over a pixel sunrise"
+team:
+- alexander
+- archon
+list_heading: 12 Best AI Tools for Slack in 2027
+entry_label: Tool
 entries:
-  - name: "Morning Telos"
-    url: "https://morningtelos.com/demo/app/"
-    shot: /img/blog/shots/morning-telos-team.webp
-    shot_alt: "Morning Telos Team page with its AI employees (sample data)"
-    known_for: "Eight AI employees in one team"
-    best_for_short: "Teams that need tasks completed"
-    price_short: "From $59/month"
-    body: |
-      Morning Telos is an AI team for small businesses that need customer, sales, and marketing work completed outside Slack. When you connect Slack, the AI employees can read your channels and post updates. They then handle tasks such as answering customers, replying to leads, and planning posts in your other apps. You assign the work in Morning Telos itself, because its Slack connection only covers reading and updates. Plans are one flat monthly price for the full team.
-
-      👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack)**
-
-      **Pros**
-
-      - Works in the apps you already use
-      - [Alexander](/ai-employees/ai-chief-of-staff/) answers business questions with real numbers
-      - Runs recurring tasks on the days you choose
-      - One team of 8, from [support](/ai-employees/ai-customer-support/) to [sales](/ai-employees/ai-sales-rep/)
-      - Learns your business from your website
-
-      **Cons**
-
-      - You assign work in Morning Telos, not in Slack
-      - Ready-made teammates, with no custom agent builder
-      - No phone answering or texting
-
-      **Pricing**
-
-      - Free trial: 14 days, no card
-      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack)
-      - 10,000 credits: $149/month
-    best_for: "Small businesses that want an AI team to complete the work discussed in their Slack channels."
-
-  - name: "Slack AI"
-    url: "https://slack.com/features/ai"
-    shot: /img/blog/shots/slack-ai.webp
-    known_for: "Built-in summaries and Slackbot"
-    best_for_short: "Teams on paid Slack plans"
-    price_short: "$7.25/user/month"
-    body: |
-      [Slack AI](https://slack.com/features/ai) is the set of AI features built into Slack, and paid Slack plans include it with no separate add-on. On Pro, it summarizes long threads and channels and takes notes in huddles. Business+ adds Slackbot, a personal AI agent that prepares for meetings and answers questions from your workspace, plus daily recaps, file summaries, translations, and AI search. Enterprise+ searches connected apps like Google Drive and Salesforce. The Free plan has no AI features.
-
-      **Pros**
-
-      - Thread and channel summaries on Pro
-      - Huddle notes with no extra app
-      - Slackbot answers questions from your workspace
-      - Builds workflows from a plain-language request on Business+
-      - Doesn't train LLMs on customer data
-
-      **Cons**
-
-      - The Free plan has no AI features
-      - Works on team messages, not customer email
-      - Slackbot has weekly message limits below Enterprise+
-
-      **Pricing**
-
-      - Free: [$0](https://slack.com/pricing), no AI features
-      - Pro: $7.25/month per user billed yearly or $8.75/month per user billed monthly, with basic AI
-      - Business+: $15/month per user billed yearly or $18/month per user billed monthly, with Slackbot and advanced AI
-      - Enterprise+: Custom pricing, contact sales
-    best_for: "Teams already paying for Slack that want summaries, recaps, and AI search on their own messages."
-
-  - name: "Claude"
-    url: "https://claude.ai/"
-    shot: /img/blog/shots/claude.webp
-    known_for: "Clear writing from rough notes"
-    best_for_short: "Updates, plans, and long replies"
-    price_short: "$17/month"
-    body: |
-      [Claude](https://claude.ai/) is a general AI assistant that helps Slack teams write and plan. You can paste in a long thread or rough meeting notes, and it drafts a clear update, a reply, or a plan. It also builds docs, slides, and sheets, and remembers context across chats. On the Team plan, you can give frequent users Premium seats and everyone else Standard ones. Usage limits apply on every plan, and it doesn't send replies to customers for you.
-
-      **Pros**
-
-      - Turns long threads into clear updates
-      - Builds docs, slides, and spreadsheets
-      - Memory carries context across chats
-      - Mix Standard and Premium seats on Team
-      - Free plan available
-
-      **Cons**
-
-      - Usage limits apply on every plan
-      - Doesn't send replies to customers for you
-      - Detailed prompts get the best results
-
-      **Pricing**
-
-      - Free: [$0](https://claude.com/pricing), limited usage every 5 hours and every week
-      - Pro: $17/month with an annual subscription or $20/month billed monthly
-      - Team: $20/seat/month billed annually or $25/seat/month billed monthly
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Teams that want help turning long threads and notes into clear updates, plans, and replies."
-
-  - name: "ChatGPT"
-    url: "https://chatgpt.com/"
-    shot: /img/blog/shots/chatgpt.webp
-    known_for: "Connects to Slack and Teams"
-    best_for_short: "Many small tasks"
-    price_short: "$20/month"
-    body: |
-      [ChatGPT](https://chatgpt.com/) is a general AI assistant that connects to Slack and Microsoft Teams. It can draft an announcement, summarize a long document, or check a spreadsheet in seconds. Deep research builds longer reports, and file uploads let it read your documents. The Business plan starts at 2 users and lets you mix Standard and Premium seats. It suits teams that want one assistant for many small tasks, but it doesn't follow up with leads or customers for you.
-
-      **Pros**
-
-      - Connects to Slack and Microsoft Teams
-      - Drafts announcements and replies fast
-      - Deep research and file analysis
-      - Standard and Premium seats on Business
-      - Free plan with unlimited text chats
-
-      **Cons**
-
-      - Team seats add up as you grow
-      - Doesn't follow up with leads or customers for you
-      - Answer quality depends on your prompts
-
-      **Pricing**
-
-      - Free: [$0](https://chatgpt.com/pricing/), unlimited text chats
-      - Plus: $20/month billed monthly
-      - Business: $20/user/month billed annually or $25/user/month billed monthly, from 2 users
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Teams that want one flexible AI assistant connected to Slack for writing, research, and files."
-
-  - name: "Dust"
-    url: "https://dust.tt/"
-    shot: /img/blog/shots/dust.webp
-    known_for: "AI agents that use company data"
-    best_for_short: "Teams building shared agents"
-    price_short: "$24/seat/month"
-    body: |
-      [Dust](https://dust.tt/) is an AI agent platform for companies that want shared agents based on their own documents and chats. It connects to company data in Slack, Notion, Google Drive, GitHub, Salesforce, and Zendesk, and agents use it to answer questions or take actions. You choose from 20+ AI models for each agent, and multi-agent workflows run on a schedule or a trigger. You can mix Free, Pro, and Max seats in one workspace. You need to build and test each agent yourself.
-
-      **Pros**
-
-      - Uses your Slack, Notion, and Drive data
-      - 20+ AI models to choose from
-      - Agents run on schedules or triggers
-      - Mix Free, Pro, and Max seats
-      - Free seat with 500 credits
-
-      **Cons**
-
-      - Unused credits don't roll over
-      - You build and test each agent yourself
-      - The Business plan caps connected data sources
-
-      **Pricing**
-
-      - Free seat: [$0](https://dust.tt/home/pricing), 500 credits for life
-      - Pro seat: $24/month billed yearly or $30/month billed monthly
-      - Max seat: $120/month billed yearly or $150/month billed monthly
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Teams that want to build shared AI agents that answer from their Slack, Notion, and Drive data."
-
-  - name: "Notion AI"
-    url: "https://www.notion.com/product/ai"
-    shot: /img/blog/shots/notion.webp
-    known_for: "Search across Slack and docs"
-    best_for_short: "Teams that use Notion"
-    price_short: "$20/seat/month"
-    body: |
-      [Notion AI](https://www.notion.com/product/ai) is the AI built into Notion, a workspace for docs, wikis, and projects. Notion Agent writes, edits, and completes multi-step tasks using your pages, connected apps, and the web. Enterprise Search finds answers across Slack, Google Drive, and GitHub, so you can search chat and documents together. Custom Agents run recurring work on a schedule, and AI Meeting Notes capture calls without a bot. Full access to Notion AI requires the Business plan.
-
-      **Pros**
-
-      - Enterprise Search covers Slack and Drive
-      - Notion Agent works across your pages
-      - Custom Agents run on a schedule
-      - Meeting notes with no bot joining
-      - Free plan with a Notion AI trial
-
-      **Cons**
-
-      - Full Notion AI needs the Business plan
-      - Doesn't answer customers or leads for you
-      - The two types of AI credits take time to understand
-
-      **Pricing**
-
-      - Free: [$0](https://www.notion.com/pricing) per seat, with a trial of Notion AI
-      - Plus: $10/month per seat billed yearly or $12/month billed monthly, trial of Notion AI only
-      - Business: $20/month per seat billed yearly or $24/month billed monthly, with full Notion AI
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Teams that keep docs and projects in Notion and want one AI search across Notion and Slack."
-
-  - name: "Zapier Agents"
-    url: "https://zapier.com/agents"
-    shot: /img/blog/shots/zapier-agents.webp
-    known_for: "AI agents that work in 10,000+ apps"
-    best_for_short: "Teams that already use Zapier"
-    price_short: "From $19.99/month"
-    body: |
-      [Zapier Agents](https://zapier.com/agents) is an AI agent builder for teams that already use Zapier. You describe a task, and Zapier Copilot helps you build the agent. The agent can then work in 10,000+ connected apps, including Slack, on request or on a schedule. Templates cover tasks such as meeting prep, lead qualification, and content creation. Approval steps and an activity log help you control what agents do. Zapier is moving Agents into AI by Zapier, a step inside Zaps, so the interface may change.
-
-      **Pros**
-
-      - Works across 10,000+ apps, including Slack
-      - Copilot helps you build each agent
-      - Templates for lead and meeting prep
-      - Approval steps and an activity log
-      - Free plan with 100 tasks a month
-
-      **Cons**
-
-      - Busy months can use up your task limit
-      - You still design each agent yourself
-      - Agents are moving into Zaps, so screens may change
-
-      **Pricing**
-
-      - Free: [$0](https://zapier.com/pricing) with 100 tasks a month
-      - Professional: From $19.99/month billed yearly or from $29.99/month billed monthly
-      - Team: From $69/month billed yearly or from $103.50/month billed monthly
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Teams already on Zapier who want AI agents to act across Slack and the rest of their apps."
-
-  - name: "Lindy"
-    url: "https://www.lindy.ai/"
-    shot: /img/blog/shots/lindy.webp
-    known_for: "AI assistant you mention in threads"
-    best_for_short: "Agencies that work in Slack"
-    price_short: "$49.99/user/month"
-    body: |
-      [Lindy](https://www.lindy.ai/) is an AI assistant that works inside Slack threads. When you mention it, it can draft replies, take meeting notes, follow up on invoices, or write reports, using the 3,000+ apps you connect. It asks for approval before any action outside your team, and you can later allow it to run a task without asking. Routines can start from a Slack message, an email, or a meeting. Anyone who mentions it in Slack needs a paid seat, so check your costs before you add it.
-
-      **Pros**
-
-      - Works inside Slack threads
-      - Routines start from a Slack message
-      - Asks for approval before outside actions
-      - Connects to 3,000+ apps plus MCP
-      - Free plan with $50 in credits for 7 days
-
-      **Cons**
-
-      - Anyone who mentions it in Slack needs a paid seat
-      - Few built-in features for social posts or SEO
-      - Credit use per task can be hard to predict
-
-      **Pricing**
-
-      - Free: [$0 with $50 in credits](https://www.lindy.ai/pricing) that last 7 days
-      - Team: $49.99/month per active user, with 5,000 credits per user
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Agencies and small teams that want an AI assistant they can use inside Slack threads."
-
-  - name: "Relevance AI"
-    url: "https://relevanceai.com/"
-    shot: /img/blog/shots/relevance.webp
-    known_for: "Approve agent actions in Slack"
-    best_for_short: "Sales teams that build agents"
-    price_short: "$19/month"
-    body: |
-      [Relevance AI](https://relevanceai.com/) is an AI agent platform for sales and marketing teams that want to approve agent actions in Slack. Invent builds agents from a plain-language description, and they research prospects, write outreach, and book meetings. When an agent needs a decision, it sends a Slack message with Approve and Reject buttons or a short form. AI model costs have no markup, or you can use your own keys. It's designed more for sales than for support or social media.
-
-      **Pros**
-
-      - Approve or reject agent actions in Slack
-      - Builds agents from a plain description
-      - Researches prospects and books meetings
-      - 2,000+ app integrations
-      - Works with your own AI keys on any plan
-
-      **Cons**
-
-      - No free plan for new users
-      - Designed for sales more than support or social media
-      - You design and test each agent yourself
-
-      **Pricing**
-
-      - Free: No longer offered to new signups
-      - Pro: [$19/month billed annually](https://relevanceai.com/pricing) or $29/month billed monthly
-      - Team: $234/month billed annually or $349/month billed monthly
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Sales and revenue teams that want to build AI agents and approve their actions inside Slack."
-
-  - name: "Gumloop"
-    url: "https://www.gumloop.com/"
-    shot: /img/blog/shots/gumloop.webp
-    known_for: "Unlimited seats and AI spend tracking"
-    best_for_short: "Companies with many builders"
-    price_short: "$37/month"
-    body: |
-      [Gumloop](https://www.gumloop.com/) is an AI agent platform for companies that want many people to build and share agents. Agents use 35+ AI models and connect to Slack, HubSpot, Gong, Gmail, and Salesforce to research accounts, write outreach, summarize calls, and update the CRM. The Pro plan includes unlimited agents, seats, and teams, and a dashboard tracks AI spending across the company. An extra orchestration fee applies on Pro, and agent design takes time to learn.
-
-      **Pros**
-
-      - Connects to Slack, HubSpot, and Salesforce
-      - Unlimited agents and seats on Pro
-      - Tracks AI spending across your team
-      - 35+ AI models to choose from
-      - Works with your own AI API keys
-
-      **Cons**
-
-      - An extra orchestration fee applies on Pro
-      - You build the agents yourself
-      - Agent design takes time to learn
-
-      **Pricing**
-
-      - Pro: [$37/month](https://www.gumloop.com/pricing), 20k credits a month and unlimited seats
-      - Orchestration fee: 8% on Pro
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Growing companies that want many people to build AI agents and need to track AI spending."
-
-  - name: "Read AI"
-    url: "https://www.read.ai/"
-    shot: /img/blog/shots/read.webp
-    known_for: "Search across meetings and messages"
-    best_for_short: "Teams that use both calls and chat"
-    price_short: "$15/user/month"
-    body: |
-      [Read AI](https://www.read.ai/) is an AI notetaker that covers both meetings and messages. It writes summaries, transcripts, and action items for Zoom, Google Meet, and Microsoft Teams calls. Ask Read searches your meetings, email, and messages at once and cites the source of each answer. It connects to Slack, Notion, HubSpot, and Salesforce, and it works as a Claude connector and ChatGPT app. It takes notes only, so your team still completes the follow-up work.
-
-      **Pros**
-
-      - Searches meetings, email, and messages together
-      - Summaries and action items for each call
-      - Briefs before each meeting
-      - Connects to Slack, Notion, and HubSpot
-      - Free plan with 5 meetings a month
-
-      **Cons**
-
-      - No refunds on paid plans
-      - Notes only, so you handle the follow-up work
-      - Your team needs to agree to recorded calls
-
-      **Pricing**
-
-      - Free: [$0](https://www.read.ai/plans-pricing), 5 meeting transcripts a month
-      - Pro: $15/month per user billed annually or $19.75/month billed monthly
-      - Enterprise: $22.50/month per user billed annually or $29.75/month billed monthly
-      - Enterprise+: $29.75/month per user billed annually or $39.75/month billed monthly, 5+ licenses
-    best_for: "Teams that want meeting notes plus one search across their calls, email, and messages."
-
-  - name: "Fireflies.ai"
-    url: "https://fireflies.ai/"
-    shot: /img/blog/shots/fireflies.webp
-    known_for: "Unlimited free transcription"
-    best_for_short: "Small teams that meet often"
-    price_short: "$10/seat/month"
-    body: |
-      [Fireflies.ai](https://fireflies.ai/) is an AI notetaker that also helps with email and Slack. It records and transcribes Zoom, Google Meet, and Teams calls in 100+ languages, then lists decisions and action items. Fred, its AI teammate, answers questions across meetings and work apps, and also works in email and Slack. Tasks from meetings, email, and apps appear in one list. The free plan includes unlimited transcription, though free AI summaries are limited.
-
-      **Pros**
-
-      - Unlimited transcription on the free plan
-      - Fred also works in email and Slack
-      - Decisions and action items after each call
-      - Tasks from calls and email in one list
-      - Connects with 240+ apps
-
-      **Cons**
-
-      - Free AI summaries are limited
-      - Doesn't run email campaigns or social posts
-      - Storage limits vary by plan
-
-      **Pricing**
-
-      - Free: [$0](https://fireflies.ai/pricing), unlimited transcription
-      - Pro: $10/month per seat billed annually or $18/month billed monthly
-      - Business: $19/month per seat billed annually or $29/month billed monthly
-      - Enterprise: $39/month per seat billed annually
-    best_for: "Small teams that want meeting notes, task lists, and an AI teammate that works in email and Slack."
-
-  - name: "Otter.ai"
-    url: "https://otter.ai/"
-    shot: /img/blog/shots/otter.webp
-    known_for: "Live transcripts with speaker names"
-    best_for_short: "Teams on a free plan"
-    price_short: "$8.33/user/month"
-    body: |
-      [Otter.ai](https://otter.ai/) is an established AI notetaker that transcribes Zoom, Teams, and Google Meet calls live and labels each speaker. After the call, it writes a summary with action items, and Otter AI Chat answers questions across past meetings. It connects to Slack, Google Calendar, and Google Docs, and sends sales notes to Salesforce or HubSpot. A desktop app can record without a bot joining. The free plan includes 300 minutes a month and limits the length of each meeting.
-
-      **Pros**
-
-      - Live transcripts with speaker names
-      - Summaries with action items
-      - Otter AI Chat across past meetings
-      - Connects to Slack and Google Calendar
-      - Free plan with 300 minutes a month
-
-      **Cons**
-
-      - The free plan caps each meeting's length
-      - Notes only, so you handle the follow-up
-      - Workspace size depends on your plan
-
-      **Pricing**
-
-      - Basic: [Free](https://otter.ai/pricing), 300 transcription minutes a month
-      - Pro: $8.33/month per user billed annually or $16.99/month billed monthly
-      - Business: $19.99/month per user billed annually or $30/month billed monthly
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Teams that want live meeting transcripts and summaries, starting on a free plan."
-
-  - name: "ClickUp"
-    url: "https://clickup.com/"
-    shot: /img/blog/shots/clickup.webp
-    known_for: "Brain² across tasks, docs, and chat"
-    best_for_short: "Teams running projects"
-    price_short: "$9/user/month"
-    body: |
-      [ClickUp](https://clickup.com/) is a work management app that combines tasks, docs, chat, and AI, and it connects to Slack for teams that use both. ClickUp Brain² answers questions from your tasks, docs, and chats, and you can choose models such as GPT, Claude, and Gemini. Super Agents complete tasks you assign, and an AI Notetaker captures meetings. It also includes automations, dashboards, and time tracking. It's designed for internal projects, so it doesn't cover customer replies.
-
-      **Pros**
-
-      - Brain² uses your tasks, docs, and chats
-      - Choice of GPT, Claude, or Gemini models
-      - Super Agents complete assigned tasks
-      - Connects to Slack, GitHub, and Gmail
-      - Free Forever plan
-
-      **Cons**
-
-      - An upgrade applies to every member
-      - Designed for internal projects, not customer replies
-      - The large number of features takes time to set up
-
-      **Pricing**
-
-      - Free Forever: [$0](https://clickup.com/pricing), unlimited tasks and free members
-      - Core: $9/user/month billed yearly or $12/user/month billed monthly
-      - Business: $17/user/month billed yearly or $25/user/month billed monthly
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Teams that run projects in one app and want AI that uses their tasks, docs, and chats."
-
-  - name: "Granola"
-    url: "https://www.granola.ai/"
-    shot: /img/blog/shots/granola.webp
-    known_for: "Meeting notes with no bot"
-    best_for_short: "People with many meetings"
-    price_short: "$14/user/month"
-    body: |
-      [Granola](https://www.granola.ai/) is an AI notepad for people who have many meetings and don't want a bot on the call. It captures audio from your own device in Zoom, Google Meet, or Teams, then combines your typed notes with the transcript to write clear notes. Paid plans add pre-meeting briefs and follow-up emails. It connects to Slack, Notion, HubSpot, and Zapier, and audio is deleted after transcription. You need to install the app on each device.
-
-      **Pros**
-
-      - No bot joins your calls
-      - Builds on the notes you type
-      - Connects to Slack, Notion, and HubSpot
-      - Briefs and follow-ups on paid plans
-      - Free Basic plan with AI notes
-
-      **Cons**
-
-      - The free plan keeps 30 days of history
-      - Drafts follow-ups, but you send them yourself
-      - Needs its app installed on each device
-
-      **Pricing**
-
-      - Basic: [$0](https://www.granola.ai/pricing) per user per month, 30 days of history
-      - Business: $14/month per user
-      - Enterprise: $35/month per user
-    best_for: "Founders and sales staff with many meetings who want clear notes without a meeting bot."
+- name: Morning Telos
+  url: https://morningtelos.com/
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
+  known_for: Finishing work that starts in a channel
+  best_for_short: Small teams that also email customers
+  price_short: $59/month
+  body: |
+    Mention Telos in a channel, and everyone in it sees the answer. That's handy when Luis asks if a job can start on Saturday and nobody has the calendar open. Morning Telos works from your [Slack](/integrations/slack/), email, calendar, and CRM (where your customer records live), so it can also do the next part: draft the customer's email, or post the Friday update once you approve it. It doesn't answer phones or send texts.
+
+    ![A recap of a Slack channel in the Morning Telos app (example data)](/img/blog/shots/app-slack-recap.webp)
+
+    👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack)**
+
+    **Pros**
+
+    - Answers in the channel, so the whole team sees it
+    - Drafts the email or update that a thread leads to
+    - Changes wait for your approval
+    - Runs weekly recaps on a schedule
+    - One price for the team, with no charge per seat
+
+    **Cons**
+
+    - No free plan after the 14-day trial, so plan a real test early
+    - No phone answering or texting, so calls still need a person
+
+    **Pricing**
+
+    - Free trial: 14 days, no card, 1,000 credits
+    - One plan: [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack) with 4,000 credits, for the whole team
+    - More credits: $149/month for 10,000 or $295/month for 20,000
+  best_for: Small businesses that want questions answered in Slack and the customer work behind them moved along.
+- name: Slack AI
+  url: https://slack.com/features/ai
+  shot: /img/blog/shots/slack-ai.webp
+  known_for: Summaries built into Slack
+  best_for_short: Teams already paying for Slack
+  price_short: $8.75/user/month
+  body: |
+    You've been away for two days, and #general has 214 new messages. [Slack AI](https://slack.com/features/ai) was made for that moment. Pro plans summarize channels and threads and take notes in huddles, which are Slack's quick voice calls. Business+ adds daily recaps, AI search, and Slackbot, a personal assistant that knows your workspace. There's nothing to install, so it's the first thing to try if you already pay for Slack.
+
+    **Pros**
+
+    - Nothing extra to install or connect
+    - Channel and thread summaries on Pro
+    - Huddle notes written for you
+    - Slackbot answers from your workspace on Business+
+    - Answers link back to the original messages
+
+    **Cons**
+
+    - Search answers and recaps need Business+, which costs about twice as much as Pro
+    - Slackbot has a weekly message limit below Enterprise+, so heavy users may reach it
+    - It works on team messages, so customer email still needs another tool
+
+    **Pricing**
+
+    - Free: [$0](https://slack.com/pricing), with no regular AI features
+    - Pro: $8.75/user/month billed monthly
+    - Business+: $18/user/month billed monthly
+    - Enterprise+: Custom pricing, contact sales
+  best_for: Teams that mainly want to catch up faster and find old answers.
+- name: Viktor
+  url: https://viktor.com/
+  shot: /img/blog/shots/viktor.webp
+  known_for: Bigger projects from a message
+  best_for_short: Teams with lots of varied work
+  price_short: $100/month
+  body: |
+    Ask [Viktor](https://viktor.com/) which numbers moved this week, and it can come back with a chart, an explanation, and an offer to repeat it every Monday. It's one AI employee for the whole company, and it can build small apps and reports as well as answer questions. It asks before doing anything it can't undo. Compared with Morning Telos, it connects to more apps and starts at a higher monthly price.
+
+    **Pros**
+
+    - Works in Slack, Microsoft Teams, and email
+    - 9,800+ integrations
+    - Builds reports, dashboards, and small apps
+    - Priced per workspace, so everyone can join
+    - Unused monthly credits roll over for one month
+
+    **Cons**
+
+    - Starts at $100 a month, so it suits teams with plenty to hand over
+    - Work uses credits, so large projects can empty the balance sooner than expected
+    - It can do so much that the first request is hard to choose, so start small
+
+    **Pricing**
+
+    - Free: [$0](https://viktor.com/pricing) with up to $100 in credits
+    - Team: $100/month with 40,000 credits
+    - Enterprise: Custom pricing
+  best_for: Growing companies that want one assistant for reports, code fixes, and everyday requests.
+- name: Claude
+  url: https://claude.com/product/tag
+  shot: /img/blog/shots/claude.webp
+  known_for: Careful work inside a thread
+  best_for_short: Teams on Claude Team or Enterprise
+  price_short: $20/seat/month
+  body: |
+    Tag @Claude in a long, messy thread and ask for the decisions, the open questions, and who owns each one. [Claude in Slack](https://claude.com/product/tag), also called Claude Tag, reads the whole conversation and posts its answer where everyone can check it. You can also give it standing instructions, such as a weekly digest. It writes well, and engineers will like that it can look into bugs and draft code changes.
+
+    **Pros**
+
+    - Reads the full thread before it answers
+    - Remembers earlier talks in the same channel
+    - Can watch a channel and flag what's urgent
+    - Drafts documents, tickets, and code fixes
+    - No extra seat charge for using it in channels
+
+    **Cons**
+
+    - Needs a Team or Enterprise plan, so Pro users can't add it to Slack
+    - Channel work is billed by usage, so set a spend limit on the first day
+    - An owner has to set it up, so a new teammate can't switch it on alone
+
+    **Pricing**
+
+    - Team, Standard seat: [$20/seat/month billed annually](https://claude.com/pricing) or $25 billed monthly
+    - Channel use: billed by usage, with a limit you set
+    - Enterprise: $20/seat/month plus usage
+  best_for: Teams that already use Claude and want it in the conversations where decisions happen.
+- name: Lindy
+  url: https://www.lindy.ai/
+  shot: /img/blog/shots/lindy.webp
+  known_for: Follow-up after meetings
+  best_for_short: Agencies that work in Slack
+  price_short: $49.99/user/month
+  body: |
+    The client call ends, and three people each think someone else is writing the summary. [Lindy](https://www.lindy.ai/) can sit in on that call, post the notes, draft the follow-up, and take the next request right in the thread. It also manages inboxes and calendars, and you can text it when you're out. Approvals are built in, so nothing surprising goes to a client while you're learning how it works.
+
+    **Pros**
+
+    - Works in threads and by mention
+    - Joins calls and drafts the follow-up
+    - Routines that run on a schedule
+    - 3,000+ integrations
+    - Credits are pooled across the team
+
+    **Cons**
+
+    - Every active user is billed, so ten people cost ten times as much
+    - Free credits last only 7 days, so pick a busy week to test
+    - Tasks use anywhere from 2 to 2,500 credits, so the first month is a guess
+
+    **Pricing**
+
+    - Free: [$0 with $50 in credits](https://www.lindy.ai/pricing) for 7 days
+    - Team: $49.99/month per active user with 5,000 credits each
+    - Enterprise: Custom pricing, contact sales
+  best_for: Agencies and small teams that spend much of the day on calls.
+- name: ChatGPT
+  url: https://chatgpt.com/
+  shot: /img/blog/shots/chatgpt.webp
+  known_for: A familiar helper in any channel
+  best_for_short: Teams on ChatGPT Business
+  price_short: $20/user/month
+  body: |
+    Half your team probably has [ChatGPT](https://chatgpt.com/) open in another tab already. The Slack app brings it into the channel, so you can mention @ChatGPT, ask it to compare two suppliers, and let everyone build on the answer. Replies stay in the thread, which keeps the channel tidy. It's a strong all-rounder for writing and research, and there's very little to learn because people know it.
+
+    **Pros**
+
+    - Mention it in a channel or thread
+    - Turns a discussion into decisions and next steps
+    - Strong at research, writing, and files
+    - Can work on code with your team
+    - Most people already know how to use it
+
+    **Cons**
+
+    - The Slack app needs Business or Enterprise, so a Plus plan won't be enough
+    - Priced per person, so costs rise as people join
+    - It works best when asked, so someone still has to remember to ask
+
+    **Pricing**
+
+    - Free: [$0](https://chatgpt.com/pricing/), without the Slack app
+    - Business: $20/user/month billed annually or $25 billed monthly
+    - Enterprise: Custom pricing, contact sales
+  best_for: Teams that want one flexible assistant for ideas, writing, and research.
+- name: Dust
+  url: https://dust.tt/
+  shot: /img/blog/shots/dust.webp
+  known_for: Agents built on company knowledge
+  best_for_short: Teams with lots of documents
+  price_short: $24/seat/month
+  body: |
+    Where's the latest price list, and does it apply to trade customers? [Dust](https://dust.tt/) can answer that from your own Slack, Notion, and Google Drive. You build an agent for a topic, such as pricing or onboarding, then anyone can call it by mentioning @Dust. It takes more effort at the start than Slack AI. In return, the answers come from the sources you chose.
+
+    **Pros**
+
+    - Answers from Slack, Notion, and Drive
+    - Call different agents by name in Slack
+    - Agents can run on a schedule
+    - Mix Free, Pro, and Max seats
+    - Choice of AI models for each agent
+
+    **Cons**
+
+    - You build and test the agents, so someone needs to own the job
+    - Only a workspace admin can set up the Slack app, so involve them early
+    - Agents repeat what your documents say, so old files lead to old answers
+
+    **Pricing**
+
+    - Free seat: [$0](https://dust.tt/home/pricing) with 500 credits, one time
+    - Pro seat: $24/month billed yearly or $30 billed monthly
+    - Max seat: $120/month billed yearly or $150 billed monthly
+  best_for: Companies whose answers are spread across chat, documents, and shared drives.
+- name: Notion AI
+  url: https://www.notion.com/product/ai
+  shot: /img/blog/shots/notion.webp
+  known_for: One search for chat and docs
+  best_for_short: Teams that already use Notion
+  price_short: $20/seat/month
+  body: |
+    Good decisions made in Slack tend to disappear by Friday. With Notion connected, you can send a message straight to a Notion database, or create a task from the message menu. [Notion AI](https://www.notion.com/product/ai) then searches your pages and Slack together, so the answer turns up wherever it was written. It's a natural choice if your team keeps its notes in Notion, and a big move if it doesn't.
+
+    **Pros**
+
+    - Searches Slack and Notion together
+    - Turns a Slack message into a task
+    - Custom Agents handle recurring work
+    - Meeting notes included on Business
+    - Free plan with a trial of the AI
+
+    **Cons**
+
+    - Full AI needs Business, so Plus teams only get a trial
+    - You still ask from Notion, so people switch between two apps
+    - Its value depends on tidy pages, so allow time to organize them
+
+    **Pricing**
+
+    - Free: [$0](https://www.notion.com/pricing) with a trial of Notion AI
+    - Plus: $10/seat/month billed yearly, AI trial only
+    - Business: $20/seat/month billed yearly or $24 billed monthly
+    - Enterprise: Custom pricing, contact sales
+  best_for: Teams that already keep projects and documents in Notion.
+- name: Zapier Agents
+  url: https://zapier.com/agents
+  shot: /img/blog/shots/zapier-agents.webp
+  known_for: Links to unusual apps
+  best_for_short: Teams that already use Zapier
+  price_short: From $19.99/month
+  body: |
+    When a new question lands in your help channel, an agent can look up the answer and reply before anyone has put their coffee down. [Zapier Agents](https://zapier.com/agents) lets you build that kind of helper and connect it to more than 10,000 apps, which is the widest choice here. Templates give you a starting point. If you're new to it, know that Zapier is moving Agents into another product, AI by Zapier.
+
+    **Pros**
+
+    - 10,000+ connected apps
+    - Templates for common jobs
+    - Copilot helps you build in plain words
+    - Runs on request or in the background
+    - Free plan with 100 tasks a month
+
+    **Cons**
+
+    - Agents are moving into AI by Zapier, so a new one may need to be moved later
+    - Priced by tasks, so a busy channel can use up a plan
+    - You design each agent, so expect some trial and error
+
+    **Pricing**
+
+    - Free: [$0](https://zapier.com/pricing) with 100 tasks a month
+    - Professional: From $19.99/month billed yearly
+    - Team: From $69/month billed yearly
+    - Enterprise: Custom pricing, contact sales
+  best_for: Teams that already build in Zapier and rely on a less common app.
+- name: Fireflies.ai
+  url: https://fireflies.ai/
+  shot: /img/blog/shots/fireflies.webp
+  known_for: Free transcripts for calls
+  best_for_short: Small teams on a budget
+  price_short: $10/seat/month
+  body: |
+    If your team only needs better meeting notes, you can skip most of this list. [Fireflies.ai](https://fireflies.ai/) records Zoom, Google Meet, and Teams calls, writes them up, and shares the decisions and next steps. Its assistant can also answer questions in Slack about what was said. Unlimited transcription on the free plan is unusually generous, so you can try it properly before you pay.
+
+    **Pros**
+
+    - Unlimited transcription on the free plan
+    - Decisions and action items after each call
+    - Slack assistant for questions about meetings
+    - Transcribes 100+ languages
+    - One of the lowest paid prices here
+
+    **Cons**
+
+    - AI summaries are limited on Free, so regular users will want Pro
+    - Free storage is 400 minutes per team, so older calls run out of room
+    - It covers meetings, so other Slack requests need another tool
+
+    **Pricing**
+
+    - Free: [$0](https://fireflies.ai/pricing)
+    - Pro: $10/seat/month billed annually or $18 billed monthly
+    - Business: $19/seat/month billed annually or $29 billed monthly
+    - Enterprise: $39/seat/month billed annually
+  best_for: Small teams that want reliable call notes shared where everyone can see them.
+- name: Read AI
+  url: https://www.read.ai/
+  shot: /img/blog/shots/read.webp
+  known_for: Searching calls, email, and chat
+  best_for_short: Teams that talk everywhere
+  price_short: $15/user/month
+  body: |
+    Was that agreed on the call, in an email, or in a Slack message? [Read AI](https://www.read.ai/) searches all three and shows you where the answer came from. It also writes meeting summaries and prepares you for the next call. That wider search is what separates it from Fireflies.ai, and it's the reason to pay a little more. The free plan covers five meetings a month.
+
+    **Pros**
+
+    - One search across meetings, email, and messages
+    - Shows the source of each answer
+    - Notes for Zoom, Meet, and Teams
+    - Works inside Claude and ChatGPT too
+    - Free plan with 5 meetings a month
+
+    **Cons**
+
+    - Links to Notion and HubSpot start on Pro, so Free is mainly for notes
+    - Five free meetings go quickly, so most teams will outgrow it in a week or two
+    - It records people, so ask everyone on the call first
+
+    **Pricing**
+
+    - Free: [$0](https://www.read.ai/plans-pricing) with 5 meetings a month
+    - Pro: $15/user/month billed annually
+    - Enterprise: $22.50/user/month billed annually
+    - Enterprise+: $29.75/user/month billed annually, 5 or more licenses
+  best_for: Teams whose decisions are split between calls, inboxes, and channels.
+- name: Granola
+  url: https://www.granola.ai/
+  shot: /img/blog/shots/granola.webp
+  known_for: Notes without a bot on the call
+  best_for_short: People in back-to-back meetings
+  price_short: $14/user/month
+  body: |
+    Clients sometimes go a bit stiff when a recording bot joins the call. [Granola](https://www.granola.ai/) avoids that by listening from your own computer. You type a few rough notes, and it fills in the rest from the conversation. It works with Slack huddles as well as Zoom and Teams, and you can share finished notes to Slack on every plan, including the free one.
+
+    **Pros**
+
+    - No bot joins your meeting
+    - Builds on the notes you type
+    - Covers Slack huddles
+    - Slack sharing on the free plan
+    - Phone app for in-person meetings
+
+    **Cons**
+
+    - Free shows limited meeting history, so older notes need Business
+    - Each person installs the app, so setup takes a little longer for a team
+    - With no bot on screen, you should tell people yourself that it's transcribing
+
+    **Pricing**
+
+    - Basic: [$0](https://www.granola.ai/pricing)
+    - Business: $14/user/month
+    - Enterprise: From $35/user/month
+  best_for: Consultants and managers who want good notes and a natural conversation.
 faqs:
-  - q: "What is an AI tool for Slack?"
-    a: "An AI tool for Slack is software that reads, summarizes, or acts on your team's Slack conversations, or takes tasks your team assigns from Slack. Some are built into Slack. Others connect to it, so you can mention an agent in a thread, approve an action in a channel, or search messages alongside documents."
-  - q: "Is Slack AI included in my Slack plan?"
-    a: "Yes, Slack AI is included in paid plans, and Slack doesn't sell it as a separate add-on. Pro, at $7.25/month per user billed yearly, includes basic AI like thread summaries and huddle notes. Business+, at $15/month per user billed yearly, adds Slackbot, daily recaps, file summaries, and AI search. The Free plan has no AI features."
-  - q: "Are AI tools for Slack safe for company data?"
-    a: "It depends on the tool, so check each one before you connect it. Slack says it does not train LLMs on customer data, Notion says customer data isn't used to train its AI models, and Dust offers SOC 2 Type II and US or EU data hosting. Limit which channels and apps each agent can see, and tell your team which calls get recorded."
-  - q: "What features should AI tools for Slack include?"
-    a: "AI tools for Slack should include summaries, answers from your own messages and documents, clear billing per seat, and approvals before an agent acts. Check if people who only mention the tool are billed. If you also need customer replies or lead follow-up, consider Morning Telos, whose AI team can read your channels and do that work in your other apps."
-  - q: "Which AI tool is best for Slack teams that need more than summaries?"
-    a: "Morning Telos is the best AI tool for most small businesses that need more than Slack summaries. Its AI team handles customer replies, lead follow-ups, posts, and app automations. If you only want summaries and search on your own Slack messages, choose Slack AI on a paid plan."
+- q: Does Slack have its own AI?
+  a: Yes, paid Slack plans include AI at no extra charge. Pro has channel summaries, thread summaries, and huddle notes. Business+ adds Slackbot, daily recaps, AI search, and file summaries. The Free plan has no regular AI features, although Slack says some Free and Pro customers may see a limited preview of Slackbot.
+- q: Can you use ChatGPT or Claude inside Slack?
+  a: Yes, both have Slack apps you can mention in a channel. ChatGPT's app is for Business and Enterprise subscribers, and Claude's is for Team and Enterprise customers. Personal plans won't work for channel mentions. Claude bills channel work by usage, so it's a good idea to set a spend limit before you invite everyone.
+- q: Are AI tools for Slack safe for private channels?
+  a: They can be, and it depends on what you allow. Most tools only read the channels they've been added to or that the connected person can see. Check that setting first, then ask how messages are stored and whether they're used for training. It's sensible to leave HR and payroll channels out.
+- q: What is the cheapest AI tool for Slack?
+  a: Slack's own summaries cost nothing extra if you're already on Pro. For meeting notes, Fireflies.ai and Granola both have free plans that work with Slack. When you compare paid tools, look at the total for your team, because a low price per person can overtake a flat price once eight or ten people join.
+- q: Which AI tool for Slack is best for a small business?
+  a: Morning Telos is the best choice for most small businesses, because it answers in your channels and also drafts the customer emails, follow-ups, and weekly updates that come out of them. It's one price for the whole team. If all you need is a quick summary of what you missed, Slack AI is a simpler option.
 offer:
-  kicker: "Morning Telos"
-  title: "Get the work in your Slack channels done"
-  text: "Connect Slack so your AI team can read your channels. Alexander plans the week, Irene drafts customer replies, and Midas follows up with leads."
+  kicker: Morning Telos
+  title: Ask in Slack and see the work move forward
+  text: Mention Telos in a channel. It answers from your apps, drafts what comes next, and waits for your OK.
   points:
-    - "Reads your Slack channels"
-    - "8 ready-made AI employees"
-    - "Runs on the days you choose"
-    - "14-day free trial, no card"
-  cta: "Start your free trial"
+  - Answers the whole channel can see
+  - Drafts emails and updates
+  - Weekly recaps on a schedule
+  - 14-day free trial, no card
+  cta: Start your free trial
 ---
-> **Short answer:** The best AI tool for most Slack users at small businesses is Morning Telos, because its AI team can read your channels, then handle the customer replies, leads, and posts that come up. For summaries and search inside Slack itself, choose Slack AI on a paid plan.
 
-AI tools for Slack summarize conversations, answer questions, and complete tasks that your team discusses in channels. They help with a common problem in small teams. Customer questions and leads are mentioned in a thread, new messages arrive, and nobody follows up.
+> **Short answer:** The best AI tool for Slack for most small businesses is Morning Telos, because it answers in the channel and then helps finish the customer email or update behind the question. If you only want summaries, Slack's own AI is the easiest place to start.
 
-This guide compares 15 AI tools for teams that use Slack every day. Some summarize threads and huddles, some answer questions from your documents and chats, and others do the work itself, such as a customer reply or a follow-up email.
+A good AI tool for Slack should mean fewer forgotten requests. Without one, a customer question gets mentioned in a thread at 10, three more conversations start by noon, and nobody writes back.
 
-You'll also see what Slack AI includes on each plan, how to choose between ready-made tools and agent builders, and how to add AI without filling your channels with extra messages.
+This guide compares 12 tools for teams that use Slack every day. Some summarize channels, some answer from your documents, and some do the task itself. Prices come from each company's plan page where it could be read, checked on December 31, 2026.
+
+By the end, you'll know which kind you need, how Slack's own AI changes by plan, and how to add a tool without filling your channels with noise.
 
 ## What Is an AI Tool for Slack?
 
-**An AI tool for Slack is software that reads, summarizes, or acts on your team's Slack conversations, or takes tasks your team assigns from Slack.** Some tools are built into Slack itself. Others connect to it, so you can mention an agent in a thread, get an approval request in a channel, or search your messages alongside your documents.
-
-The tools on this list fall into four groups. Built-in AI, such as Slack AI, works on your own messages. Assistants and work apps, such as ChatGPT, Notion AI, and ClickUp, help you write and find information. Agent builders, such as Dust, Lindy, and Relevance AI, let you set up agents that take actions. Meeting notetakers, such as Read AI and Granola, capture your calls and connect to Slack.
+**An AI tool for Slack is software that reads, summarizes, or acts on the conversations in your Slack workspace.** Some are built in. Others you add as an app, then mention by name like a coworker.
 
 Most tools include:
 
-- ✅ Thread and channel summaries
+- ✅ Channel and thread summaries
 - ✅ Answers from your own data
-- ✅ Agents you can mention
-- ✅ Approvals inside a channel
+- ✅ Replies when you mention them
+- ✅ Approval before a big change
 
-These features reduce the time you spend reading old messages and help your team follow up on more tasks.
+You may also hear them called Slack AI agents. An agent is a tool that can take a step for you, such as sending an email, as well as answer a question.
 
 ## Why Do You Need AI Tools for Slack?
 
-Slack works well for quick conversations, but it doesn't make sure someone completes each request. Important messages get buried under new ones, and it can take an hour to catch up after a day off. AI tools for Slack help with both problems.
+Slack is wonderful for quick questions and less good at remembering them. Take a made-up flooring company with one busy #jobs channel. By Tuesday morning, two questions from Monday are still waiting. Here's where a tool can help:
 
-- **Faster catch-up:** Summaries and daily recaps show what changed while you were away or in a meeting.
-- **Quicker answers:** AI search finds answers in old threads, files, and connected apps in seconds.
-- **Fewer missed tasks:** Agents and notetakers turn a thread or a call into a clear list of next steps.
-- **Completed work:** Some tools do the task itself, such as a customer reply or a lead follow-up.
+- **Catching up takes less time:** A recap tells the owner what changed on Monday, so there's no scrolling before the first visit.
+- **Old answers are easier to find:** Search can find the thread about dental office floors from last spring.
+- **Requests keep their owner:** A tool can list who asked for what, and which ones nobody has picked up.
+- **Some of the work gets done:** Morning Telos, for example, can draft the email to the late supplier while you read the thread.
 
-## 15 Best AI Tools for Slack Users in 2027
+## 12 Best AI Tools for Slack in 2027
 
-The list starts with AI teams and assistants, followed by agent builders, then meeting notetakers and work apps that connect to Slack.
+Assistants that act come first, followed by tools for company knowledge and meeting notes.
 
 [[ENTRIES]]
 
-## 15 Best AI Tools for Slack Users in 2027: Recap Table
+## 12 Best AI Tools for Slack in 2027: Recap Table
 
 [[TABLE]]
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack)**
 
-## What Slack AI Includes on Each Plan
+## Slack AI Features by Plan
 
-If your team pays for Slack, you already have some AI features. Slack doesn't sell AI as an add-on. It comes with paid plans, and each plan adds more.
+If you pay for Slack, you already own some AI. It isn't sold as an add-on, and each plan includes a bit more.
 
-- **Free ($0):** No AI features on the plan. Slack says Free users will get a limited Slackbot trial soon.
-- **Pro:** Thread and channel summaries, huddle notes, and AI assistant apps.
-- **Business+:** Everything in Pro plus Slackbot, daily recaps, file summaries, translations, AI search, AI writing in canvas, and workflows built from a plain-language request.
-- **Enterprise+:** Slackbot with no weekly message limits, plus enterprise search across connected apps like Google Drive and Salesforce.
+| Plan | What you get |
+|---|---|
+| Free | No regular AI features, though some accounts see a limited Slackbot preview |
+| Pro | Channel and thread summaries, plus huddle notes |
+| Business+ | Slackbot, daily recaps, AI search, file summaries, translations, and workflows built from a description |
+| Enterprise+ | Everything above, search across connected apps, and Slackbot with no weekly message limit |
 
-Slack AI works best for conversations inside Slack. For work outside it, you need other tools:
+So when is that enough? If your team's main complaint is "I can't keep up," it may be all you need. If the complaint is "nobody replied to the customer," summaries will show you the problem and leave the reply to you.
 
-- **Calls:** Meeting notetakers cover Zoom, Meet, and Teams.
-- **Actions in other apps:** Agent builders such as Dust and Relevance AI can take actions in the apps you connect.
-- **Customer email and lead follow-up:** An AI team such as Morning Telos handles this work.
-- **Live customer questions:** [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-slack), from the team behind Morning Telos, answers chat, email, and WhatsApp from your own help content and passes difficult questions to your team.
+## How to Choose an AI Tool for Slack
 
-If your team also uses Gmail and Google Docs, see the list of [AI tools for Google Workspace](/blog/best-ai-tools-for-google-workspace/). If you use Slack with Outlook and Word, see the list of [AI tools for Microsoft 365](/blog/best-ai-tools-for-microsoft-365/).
+Try to choose for one job, because a tool that does one thing people need gets used.
 
-## How to Choose AI Tools for Slack
+1. **Find the request that keeps slipping.** Scroll back through last week and look for questions with no answer. Their topic tells you what to look for.
+2. **Use what you already pay for.** Spend a week with Slack's summaries, or with ChatGPT or Claude if your company has a team plan.
+3. **Decide who will build it.** Dust and Zapier Agents are flexible, and someone has to set them up. Morning Telos, Viktor, and Lindy work from plain requests on day one.
+4. **Add up the seats.** For ten people, Lindy is about $500 a month and Slack Business+ is $180. Morning Telos is $59 and Viktor is $100 for the whole workspace, before any extra credits.
+5. **Ask about approval.** Any tool that can email a customer should check with you first, at least until it has earned your trust.
 
-Most Slack teams need two AI tools: one for conversations and one for completing work. These steps help you choose both.
+For customer questions on your website or WhatsApp, a helpdesk is usually a better fit than a Slack tool. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-slack), from the team behind Morning Telos, answers those from your own help pages and passes the hard ones to your team.
 
-1. **Identify the task that gets delayed.** It may be catching up, finding old answers, taking meeting notes, or following up on requests. Each one needs a different kind of tool.
-2. **Start with what you already pay for.** If you're on Slack Pro or Business+, try the built-in AI first. It may cover summaries and search at no extra cost.
-3. **Decide if you want to build agents.** Dust, Relevance AI, Gumloop, and Zapier Agents are very flexible, but someone has to design and test each agent. If you want an option that needs less building, see the list of [Relevance AI alternatives](/blog/relevance-ai-alternatives/). Ready-made AI employees need no building.
-4. **Check how seats are billed.** Some tools bill every active user, including people who only mention the tool in Slack. Others charge per seat or per member, and some upgrades apply to the whole workspace. Count how many people will use it.
-5. **Check for approvals.** Any agent that sends email or changes data should ask first. Relevance AI puts Approve and Reject buttons in Slack, Lindy asks for approval on outside actions, and Morning Telos asks by default until you change the setting.
-6. **Run a two-week test on real threads.** Use the questions and requests your team actually posts. Keep the tool only if people use it without a reminder.
+## How to Add AI Without Filling Your Channels
 
-## How to Add AI to Slack Without Too Many Messages
+It's easy to add three helpful bots and end up with a channel nobody reads. A little planning prevents that.
 
-AI tools can fill Slack with extra messages if every agent posts in every channel. These steps help you prevent that.
+- **Give updates their own channel.** Send recaps and meeting notes to one place, so work channels stay for people.
+- **Start with one channel.** A small test shows you mistakes while only a few people can see them.
+- **Connect only what's needed.** If a tool answers questions about jobs, it probably doesn't need payroll.
+- **Tell people about recording.** Let clients and coworkers know when notes are being taken, and check the rules where you live.
+- **Review it after a month.** If nobody has mentioned the tool in two weeks, you can cancel it with a clear conscience.
 
-1. **Create a separate channel for AI output.** Send meeting notes, recaps, and agent updates there, so your other channels stay easy to read.
-2. **Connect only the data each agent needs.** Limit the channels and apps it can see. Dust's Business plan caps connected data sources, so choose them carefully.
-3. **Keep approvals on at first.** Read what each agent wants to send for the first couple of weeks. Remove approvals only for tasks it gets right every time.
-4. **Tell people what gets recorded.** Notetakers capture calls, so let clients and staff know. Granola records from your own device with no bot, and it deletes audio after transcription.
-5. **Check credits and seats each month.** Agent tools often charge in credits that don't roll over. A monthly check helps you find tools nobody uses.
-6. **Use one place for business results.** It's hard to see how the business is doing when data is spread across several tools. In Morning Telos, you can ask [Alexander](/ai-employees/ai-chief-of-staff/) how the month is going. He uses real numbers from your connected services, then assigns each task to the right teammate.
+**Tip:** Try this as your first request: "List the questions in #jobs from the last seven days that nobody answered." It's quick to check, and it usually turns up something useful.
 
 [[OFFER]]
 
 ## Conclusion
 
-The best AI tool for Slack depends on the work you need done. Choose Slack AI for summaries and search, Dust for shared agents based on company data, and Fireflies.ai or Granola for meeting notes.
+Start with what's slowing your team down. Slack AI is great for catching up, Dust is a good home for company knowledge, and Granola or Fireflies.ai will take care of meeting notes.
 
-Summaries show you what needs attention, but someone still has to answer the customer, reply to the lead, and write the post. In a small team, that work often waits.
+If requests keep getting lost between the channel and the customer, [Morning Telos](/) can help with both sides. It answers where everyone can see, prepares the message, and waits for your OK.
 
-[Morning Telos](/) handles it. Its AI team can read your Slack channels, then work on customer replies, leads, emails, and posts in your other apps for one flat monthly price. Connect Slack during the 14-day free trial and assign the first few tasks from your channels.
+You can connect Slack during the [14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-slack) and ask what your team missed yesterday. That one answer should tell you whether it belongs in your channels.
