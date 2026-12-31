@@ -28,12 +28,12 @@ DESC = f"Try Telos free for {DAYS} days with only an email address. Then it's ${
 
 # Example chats: the kind of job, who asks, their picture, what they ask, the apps Telos opens and what comes back.
 JOBS = [
-    ("Email", "Maya", "av1", "Can you reply to Rosa with two times that work?", ("Gmail", "Google Calendar"),
-              "<p>You&rsquo;re free Thursday at 10:30 and Friday at 2:00. I wrote Rosa a short reply with both.</p><p>Want me to send it?</p>"),
-    ("Reports", "Tom", "av3", "How did we do this week?", ("HubSpot", "QuickBooks"),
-               "<p>You won 4 deals worth $18,200, up from 2 last week. Invoice 1042 is 6 days late, so I drafted a reminder.</p><p>Shall I do this every Friday?</p>"),
-    ("Research", "Ben", "av5", "Compare our three closest competitors before Monday&rsquo;s meeting.", ("Google Drive", "Notion"),
-                 "<p>Done. Two of them raised their prices this year, and only one offers a free trial. The full comparison is in Notion, with a link to every source.</p>"),
+    ("Email", "Maya", "av1", "Could you reply to Rosa with two times that work for me?", ("Gmail", "Google Calendar"),
+              "<p>You&rsquo;re free Thursday at 10:30 and Friday at 2:00. I&rsquo;ve drafted a reply to Rosa with both times.</p><p>Would you like me to send it?</p>"),
+    ("Reports", "Tom", "av3", "Could you summarize how we did this week?", ("HubSpot", "QuickBooks"),
+               "<p>You won 4 deals worth $18,200, up from 2 last week. Invoice 1042 is 6 days late, so I&rsquo;ve drafted a friendly reminder.</p><p>Would you like this summary every Friday?</p>"),
+    ("Research", "Ben", "av5", "Could you compare our three closest competitors for Monday&rsquo;s meeting?", ("Google Drive", "Notion"),
+                 "<p>Your comparison is ready in Notion, with a link to every source. Two of them raised their prices this year, and one offers a free trial.</p>"),
 ]
 
 
@@ -45,11 +45,11 @@ def each(key):
 
 FAQS = [
     ("What&rsquo;s a credit?", "Credits are what Telos runs on. Small jobs use a few and big jobs use more. If you&rsquo;re not sure which size to pick, start with the smallest, because you can change it anytime."),
-    ("What do I need to start?", f"Just your email address. You get {DAYS} days and {num(TRIAL['credits'])} credits to try everything. If you add a card early, you still keep your free days."),
-    ("What happens after the trial?", "Pick your credits and Telos keeps going. Until you do, it pauses, and your chats, knowledge and settings stay saved. After 30 days we delete the SEO work and the social media posts and channels, so it helps to start before then if you want to keep those."),
-    ("What if I run out of credits?", f"Telos pauses until your credits reset. If you can&rsquo;t wait, you can move to a bigger size, or add a one-time pack of {num(SMALL['credits'])} credits for ${SMALL['price']} or {num(BIG['credits'])} for ${BIG['price']} on any paid plan. We never do that for you, so there are no surprise bills."),
+    ("What do I need to start?", f"All you need is your email address. You&rsquo;ll have {DAYS} days and {num(TRIAL['credits'])} credits to try everything. If you add a card early, you still keep your free days."),
+    ("What happens after the trial?", "You can choose a plan whenever you&rsquo;re ready, and Telos will carry on from there. Until then it pauses, and your chats, knowledge and settings stay saved. After 30 days we delete the SEO work and the social media posts and channels, so it helps to start before then if you want to keep those."),
+    ("What if I run out of credits?", f"Telos pauses until your credits reset. If you can&rsquo;t wait, you can move to a bigger size, or add a one-time pack of {num(SMALL['credits'])} credits for ${SMALL['price']} or {num(BIG['credits'])} for ${BIG['price']} on any paid plan. Nothing is added without your say, so your bill stays predictable."),
     ("Do unused credits roll over?", "Your monthly credits start fresh each month, so leftovers don&rsquo;t carry over. Credits you buy in a pack never expire."),
-    ("Do I pay for each person?", "No. One price covers your whole team, and everyone shares the same credits."),
+    ("Is there a charge for each person?", "There isn&rsquo;t. One price covers your whole team, and everyone shares the same credits."),
     ("Are there any other limits?", f"A few, and they grow with your size. With {num(SIZES[0]['credits'])}, {num(SIZES[1]['credits'])} or {num(SIZES[2]['credits'])} credits, you get {each('leadSearches')} lead searches a day, notes for {each('meetingNotes')} meetings, and {each('aiQuestions')} questions that Telos checks daily to see if AI tools mention you. The trial has {TRIAL['leadSearches']} lead searches a day, {TRIAL['meetingNotes']} meetings and {TRIAL['aiQuestions']} questions."),
     ("Can I cancel or change my size?", "Yes, anytime, from Billing in the app. If you cancel, Telos keeps working until the end of the month you paid for. If you change size, we charge or credit the difference right away."),
 ]
@@ -107,24 +107,24 @@ CSS = '''
 '''
 
 
-FINAL = B.final(f"Hand over one job today and see what comes back. It&rsquo;s free for {DAYS} days.")
+FINAL = B.final(f"Start with one task and see how Telos fits your team. Your first {DAYS} days are free.")
 
 
 def buy():
     """The one plan: pick the credits, and the price follows. Radio buttons and CSS only, so it works without scripts."""
     pick = "".join(f'<label><input type="radio" name="credits" id="cr-{p["id"]}"{" checked" if p is BASE else ""}>{num(p["credits"])}</label>' for p in SIZES)
-    line = {"base": "Plenty for a small team&rsquo;s everyday work and a few automations.", "pro": "For busy teams with daily reports and automations.", "max": "For whole companies that hand off a lot."}
+    line = {"base": "Plenty for a small team&rsquo;s everyday work and a few automations.", "pro": "For busy teams with daily reports and automations.", "max": "For larger teams that use Telos throughout the day."}
     price = "".join(f'<div class="pr-v v-{p["id"]}"><div class="pr-price"><b>${p["price"]}</b>a month</div><p>{line[p["id"]]}</p></div>' for p in SIZES)
-    points = ["Every feature, nothing held back", "Your whole team, at no extra cost", "650+ apps, like Gmail, Slack and HubSpot", "Automations that run on a schedule", "You approve what goes out", "Cancel anytime"]
+    points = ["Every feature included", "Your whole team, at no extra cost", "650+ apps, including Gmail, Slack and HubSpot", "Automations that run on your schedule", "Your approval before work goes out", "Cancel anytime"]
     lis = "".join(f"<li>{B.CHECK}<span>{x}</span></li>" for x in points)
     return f'''<div class="pr-one">
         <div class="pr-buy">
-          <fieldset><legend>How many credits a month?</legend><div class="pr-size">{pick}</div></fieldset>
+          <fieldset><legend>Choose your monthly credits</legend><div class="pr-size">{pick}</div></fieldset>
           {price}
           <a class="btn btn-dark btn-lg" href="{SIGN_UP}">Try it free for {DAYS} days</a>
           <p class="pr-free">{num(TRIAL["credits"])} credits included. No card needed.</p>
         </div>
-        <div class="pr-in"><h2>What you get</h2>{U.figure("table")}<div class="pr-list"><ul>{lis}</ul></div></div>
+        <div class="pr-in"><h2>What&rsquo;s included</h2>{U.figure("table")}<div class="pr-list"><ul>{lis}</ul></div></div>
       </div>'''
 
 
@@ -150,17 +150,17 @@ def page():
     return head + f'''<main id="top" class="pr">
   <section class="pr-hero">
     <div class="wrap">
-      <div class="split"><h1>Put Telos to work, <span class="clay">free for {DAYS} days.</span></h1>
-      <p class="lead">After that, it&rsquo;s ${BASE["price"]} a month for your whole team. Every feature is included, so all you pick is how much work you want done.</p></div>
+      <div class="split"><h1>Simple pricing for <span class="clay">your whole team.</span></h1>
+      <p class="lead">Try Telos free for {DAYS} days. After that, plans start at ${BASE["price"]} a month, with every feature and everyone on your team included.</p></div>
       {buy()}
-      <p class="pr-note">Prices are in US dollars. Would you like a hand getting started? <a href="/book/"><u>Book a free 30-minute call</u></a></p>
+      <p class="pr-note">Prices are in US dollars. Would you like some help getting started? <a href="/book/"><u>Book a free 30-minute call</u></a></p>
     </div>
   </section>
   <section class="pr-sec wrap" id="credits">
-    <div class="split"><h2 class="big">Ask for it. Get it back done.</h2>
-    <p class="lead">Tell Telos what you need, the way you&rsquo;d ask someone on your team. It opens your apps and does the work.</p></div>
+    <div class="split"><h2 class="big">How Telos can help your team</h2>
+    <p class="lead">Here are a few examples of the everyday work Telos can take care of, using the apps you already have.</p></div>
     <div class="pr-jobs">{"".join(job(*j) for j in JOBS)}</div>
-    <p class="pr-note">These chats are examples.</p>
+    <p class="pr-note">These conversations are examples.</p>
   </section>
 {B.faq_block("Questions about pricing", FAQS)}{FINAL}''' + B.FOOTER.replace("</body>", '<script src="/assets/figures.js" defer></script>\n</body>')
 
