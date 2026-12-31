@@ -7,7 +7,7 @@ draft: true  # Old text from before Telos was one assistant. Rewrite it, then de
 image: /img/blog/best-ai-tools-for-slack.webp
 image_alt: "Statue of Alexander beside screenshots of Slack AI, Claude, and ChatGPT"
 team: [alexander, irene]
-list_heading: "15 Best AI Tools for Slack Users in 2027!"
+list_heading: "15 Best AI Tools for Slack Users in 2027"
 entry_label: "Tool"
 entries:
   - name: "Morning Telos"
@@ -527,7 +527,7 @@ Slack works well for quick conversations, but it doesn't make sure someone compl
 - **Fewer missed tasks:** Agents and notetakers turn a thread or a call into a clear list of next steps.
 - **Completed work:** Some tools do the task itself, such as a customer reply or a lead follow-up.
 
-## 15 Best AI Tools for Slack Users in 2027!
+## 15 Best AI Tools for Slack Users in 2027
 
 The list starts with AI teams and assistants, followed by agent builders, then meeting notetakers and work apps that connect to Slack.
 

@@ -9,18 +9,20 @@ image_alt: AI agents for small business, over a pixel sunrise
 team:
 - alexander
 - midas
-list_heading: 11 Best AI Agents for Small Business in 2027!
+list_heading: 11 Best AI Agents for Small Business in 2027
 entry_label: Tool
 entries:
 - name: Morning Telos
   url: https://morningtelos.com/
-  shot: /img/blog/shots/telos-quotes.webp
-  shot_alt: Telos lists open quotes and drafts a follow-up for approval (example data)
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
   known_for: Finished work across everyday apps
   best_for_short: Owners who don't want to build
   price_short: $59/month
   body: |
     Morning Telos is an AI agent for small businesses that need jobs finished across sales, support, and admin. You tell Telos what you need in plain words, in the app or in Slack. It looks up the details in your connected apps, does the work, and shows you the result to approve. You don't build or manage separate agents, because one assistant covers every job for one flat price.
+
+    ![Telos lists open quotes and drafts a follow-up in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-agents-for-small-business)**
 
@@ -395,7 +397,7 @@ Small teams lose work in the gaps between apps. A lead sits in a form, the price
 - **Steady follow-up:** the fifth reminder gets the same care as the first.
 - **No building needed:** with Morning Telos, you describe the job in a chat, and one assistant handles it across teams.
 
-## 11 Best AI Agents for Small Business in 2027!
+## 11 Best AI Agents for Small Business in 2027
 
 Ready-to-use agents come first, and the ones you build yourself are further down.
 

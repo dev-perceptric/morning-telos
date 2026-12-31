@@ -9,18 +9,20 @@ image_alt: AI chief of staff, over a pixel sunrise
 team:
 - alexander
 - cleo
-list_heading: 15 Best AI Chief of Staff Tools in 2027!
+list_heading: 15 Best AI Chief of Staff Tools in 2027
 entry_label: Tool
 entries:
 - name: Morning Telos
   url: https://morningtelos.com/
-  shot: /img/blog/shots/telos-morning-brief.webp
-  shot_alt: Telos answers with a morning brief of meetings and urgent emails (example data)
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
   known_for: Briefs that lead to finished work
   best_for_short: Owners who plan and run the week
   price_short: $59/month
   body: |
     Morning Telos is an AI chief of staff for small companies that need a clear plan and help carrying it out. Telos reads your calendar, inbox, CRM, and accounts, then sends a brief with today's meetings and the emails to read first. Every Monday, it can write a one-page report on what moved and what needs attention. Pick a job from the brief and Telos starts it, with your approval before anything is sent or changed.
+
+    ![Telos answers "What does today look like?" in the Morning Telos app (example data)](/img/blog/shots/app-morning-brief.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chief-of-staff)**
 
@@ -514,7 +516,7 @@ When a company is small, the plan often lives in one person's head. That works u
 - **Answers with a source:** you ask how sales went and see which app the number came from.
 - **A start on the work:** Morning Telos also drafts the emails and updates the plan calls for, so Monday's list is shorter by lunch.
 
-## 15 Best AI Chief of Staff Tools in 2027!
+## 15 Best AI Chief of Staff Tools in 2027
 
 The list starts with full assistants, followed by tools that cover planning, meetings, or projects.
 

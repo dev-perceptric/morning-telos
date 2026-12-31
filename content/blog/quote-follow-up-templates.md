@@ -188,7 +188,7 @@ templates:
   won:
   - title: Thank-you text when they say yes
     text: |
-      Great news, [Name]! Thanks for choosing [Business]. You're booked for [Service] on [Day], [Date] at [Time]. I'll send a reminder the day before. Text me here if anything changes.
+      Great news, [Name]. Thanks for choosing [Business]. You're booked for [Service] on [Day], [Date] at [Time]. I'll send a reminder the day before. Text me here if anything changes.
   - title: Welcome email with next steps
     text: |
       Subject: You're on the schedule, [Name]
@@ -212,7 +212,7 @@ templates:
   lost:
   - title: Gracious text when they pick someone else
     text: |
-      Thanks for letting me know, [Name]. I appreciate you considering [Business]. If anything changes or you need help down the road, we're just a text away. Good luck with the project!
+      Thanks for letting me know, [Name]. I appreciate you considering [Business]. If anything changes or you need help down the road, we're just a text away. Good luck with the project.
   - title: Ask-for-feedback email
     text: |
       Subject: One quick question
@@ -323,7 +323,7 @@ Each group matches a step in the schedule. Swap anything in [brackets] for your 
 
 [[MANUAL]]
 
-![Telos lists open quotes and drafts a follow-up for approval (example data)](/img/blog/shots/telos-quotes.webp)
+![Telos lists open quotes and drafts a follow-up in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
 
 ## When to Send Quote Follow-Ups
 

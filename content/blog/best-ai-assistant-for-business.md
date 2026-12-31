@@ -9,18 +9,20 @@ image_alt: "AI assistants for business, over a pixel sunrise"
 team:
 - alexander
 - midas
-list_heading: 12 Best AI Assistants for Business in 2027!
+list_heading: 12 Best AI Assistants for Business in 2027
 entry_label: Tool
 entries:
 - name: Morning Telos
   url: https://morningtelos.com/
-  shot: /img/blog/shots/telos-quotes.webp
-  shot_alt: Telos lists open quotes and drafts a follow-up for approval (example data)
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
   known_for: One shared assistant for every team
   best_for_short: Small and growing companies
   price_short: $59/month
   body: |
     Morning Telos is an AI assistant for businesses that want one helper the whole company can share. Telos learns your business from your website and connects to 650+ apps, so it can answer questions with your own numbers. It also does the work that follows, such as drafting replies, chasing quotes, booking meetings, and building simple automations. You approve what goes out. The price is flat, so inviting your tenth teammate costs the same as your second.
+
+    ![Telos lists open quotes and drafts a follow-up in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-assistant-for-business)**
 
@@ -425,7 +427,7 @@ Most companies already have people using AI by themselves, each with a different
 - **Clearer rules:** you decide once what the assistant may read, write, and send.
 - **Help in every department:** Morning Telos can follow up on a quote in the morning and prepare the weekly report in the afternoon, with no second tool.
 
-## 12 Best AI Assistants for Business in 2027!
+## 12 Best AI Assistants for Business in 2027
 
 Morning Telos comes first, then the big general assistants, followed by assistants built around one kind of work.
 

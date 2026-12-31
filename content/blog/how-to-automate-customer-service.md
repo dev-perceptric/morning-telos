@@ -129,6 +129,8 @@ Set aside 20 minutes a week to read about ten replies. When one is off, fix the 
 
 Overnight, 31 emails came in. Telos sorts them and drafts nine replies from the shop's own delivery and returns answers. It flags three for a person: a broken pot, a refund request and a landscaper asking about a large order. Then it lists two customers who have been waiting since Friday, with a draft ready for each.
 
+![The Morning Telos inbox with sorted email and a reply ready to send (example data)](/img/blog/shots/app-inbox.webp)
+
 Someone reads the drafts over coffee, changes a line in one and sends them. The landscaper's email becomes a sales follow-up, and because it's the same assistant, nobody has to copy it into another tool.
 
 There are limits, and it's fair to know them early. Morning Telos doesn't answer the phone. For calls, [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=how-to-automate-customer-service), from the team behind Morning Telos, is built for that job. If most of your customers use live chat on your website, [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=how-to-automate-customer-service), from the same team, is a closer fit.

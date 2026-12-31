@@ -7,7 +7,7 @@ draft: true  # Old text from before Telos was one assistant. Rewrite it, then de
 image: /img/blog/manus-alternatives.webp
 image_alt: "Statue of Alexander beside screenshots of ChatGPT, Claude, and Genspark"
 team: [alexander, archon]
-list_heading: "16 Best Manus Alternatives in 2027!"
+list_heading: "16 Best Manus Alternatives in 2027"
 entry_label: "Tool"
 entries:
   - name: "Morning Telos"
@@ -555,7 +555,7 @@ Manus is a good fit for large one-off projects, such as a market study or a smal
 - **More control over the finished work:** A design tool such as Canva lets you adjust the final details by hand.
 - **Ongoing help:** Leads and support emails arrive daily. AI employees who already know your business suit that work better than a new prompt each time.
 
-## 16 Best Manus Alternatives in 2027!
+## 16 Best Manus Alternatives in 2027
 
 The list starts with general assistants, followed by agents that act in your apps, then builders and specialist tools.
 

@@ -9,18 +9,20 @@ image_alt: AI productivity tools, over a pixel sunrise
 team:
 - alexander
 - cleo
-list_heading: 16 Best AI Productivity Tools in 2027!
+list_heading: 16 Best AI Productivity Tools in 2027
 entry_label: Tool
 entries:
 - name: Morning Telos
   url: https://morningtelos.com/
-  shot: /img/blog/shots/telos-morning-brief.webp
-  shot_alt: Telos answers with a morning brief of meetings and urgent emails (example data)
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
   known_for: Repeat jobs finished on schedule
   best_for_short: Teams with too much admin
   price_short: $59/month
   body: |
     Morning Telos is an AI productivity tool for teams that need tasks finished, beyond having them listed neatly. Telos reads your calendar and inbox, tells you where to start, and drafts the replies that are waiting. You can ask it once to do a weekly job, such as a report or a round of reminders, and choose the days it should run. Everyone on the team can use it, in the app or in Slack, for one flat price.
+
+    ![Telos answers "What does today look like?" in the Morning Telos app (example data)](/img/blog/shots/app-morning-brief.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-productivity-tools)**
 
@@ -544,7 +546,7 @@ Much of a working day goes to work about work: finding a file, writing up a call
 - **Calls that need less typing:** notes and action items are captured while you listen.
 - **Jobs that leave the list:** Morning Telos can run a repeat job on the days you choose and leave the result for you to approve.
 
-## 16 Best AI Productivity Tools in 2027!
+## 16 Best AI Productivity Tools in 2027
 
 Assistants come first, followed by planners, email, notes, and writing tools.
 
