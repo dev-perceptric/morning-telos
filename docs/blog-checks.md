@@ -2857,3 +2857,10 @@ Removed 2026-12-19 because Morning Telos no longer builds or hosts websites: eve
 - These sites blocked us or showed an error, so their Black Friday pictures are still in use: jobnimbus, genspark, taskade-pricing.
 - Holiday decorations without a sale, so these can wait: leadsnap, grid-my-business.
 - Run `python3 scripts/build_covers.py <slugs>` afterwards for posts whose cover shows one of them.
+
+## January batch 1 (checked December 31, 2026)
+
+- Prices read from each vendor's live page, except these, which couldn't be read by script: ChatGPT, QuickBooks, Gamma, Canva, Genspark, Gumloop, Relevance AI, Manus, and Sintra's sale end date. The posts keep the figures from the earlier December check. Look at them by hand when you can.
+- Changed: IFTTT Starter is $4.99/month and Pro $7.99/month billed monthly. Tidio shows Starter with Lyro AI at $33/month and Growth from $63/month, both billed annually.
+- Microsoft 365 Copilot Business showed a limited offer of $18 (list price $21). Posts use the list price.
+- n8n shows euros to some visitors with the same numbers.
