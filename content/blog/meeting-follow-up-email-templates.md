@@ -1,525 +1,470 @@
 ---
-title: "25+ Meeting Follow-Up Email Templates (Copy & Paste)"
-description: "Meeting follow-up email templates to copy and paste: recaps with action items, first meetings, booking the next meeting, sending files, and polite reminders."
+title: "21+ Meeting Follow-Up Email Templates (Copy & Paste)"
+description: "Copy a follow-up email for after any meeting: recaps, sales calls, interviews, networking, missed meetings, and polite nudges, with subject lines included."
 category: templates
 date: 2027-03-10
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+cover: "Meeting follow-up emails"
 image: /img/blog/meeting-follow-up-email-templates.webp
-image_alt: "Statue of Cleo beside sample templates from this post"
-team: [cleo, midas]
+image_alt: "Meeting follow-up emails, over a pixel sunrise"
+team: [midas, cleo]
 manual:
-  title: "AI-Written Meeting Recaps"
-  text: "After each meeting, you may need to type up notes, follow up on action items, and find a time for the next call. Your AI employees can draft the recap and the next invite."
-  link_text: "See how Midas works"
+  title: "Writing the recap between two other calls?"
+  text: "It's hard to write a thoughtful email with four minutes to spare. After a recorded Zoom call, Telos drafts the follow-up from the notes, and you read it before it goes."
+  link_text: "See how Telos follows up"
   link: "/ai-employees/ai-sales-rep/"
 offer:
   kicker: "Morning Telos"
-  title: "AI Help With Meeting Follow-Ups"
-  text: "After a sales meeting, Midas writes the recap and the next step, and Cleo finds a free time for the next meeting."
+  title: "Follow-ups drafted from your call notes"
+  text: "Telos writes the email while the meeting is still fresh, with what you agreed and who does what. You change anything you like, then send."
   points:
-    - "Recaps drafted from your notes"
-    - "Next meeting times from your calendar"
+    - "Drafted from your call notes"
     - "Sent from your own Gmail or Outlook"
-    - "All eight AI employees included"
+    - "Next meeting times from your calendar"
+    - "Reminders when nobody answers"
   cta: "Start your free trial"
-promo: "Follow-ups are easy to miss when you have several meetings in a row. In Morning Telos, [Cleo](/ai-employees/ai-scheduling-assistant/) finds a free slot in your calendar and drafts the invite for the next meeting."
+  side_title: "Send the recap today"
+  side_text: "Telos drafts it from the call. You approve it."
+promo: "[Telos](/ai-employees/ai-sales-rep/) drafts the follow-up from your call notes and waits for your OK, so the recap can go out before your next meeting starts."
 templates:
   recap:
-    - title: "Recap with owners and dates"
+    - title: "Standard meeting recap"
       text: |
-        Subject: Notes from today's meeting
+        Subject: What we agreed on [Day]
 
         Hi [Name],
 
-        Thanks for meeting today. Here's what we agreed, so we're all on the same page:
+        Thanks for your time today. Here's what I took away.
 
-        - [Task]: [Person], by [Date]
-        - [Task]: [Person], by [Date]
-        - [Task]: [Person], by [Date]
+        We decided:
+        - [Decision]
+        - [Decision]
 
-        Did I miss anything? Tell me and I'll update the list.
+        Next steps:
+        - [Name]: [Task] by [Date]
+        - [Name]: [Task] by [Date]
 
-        [Your name]
-        [Business]
-    - title: "Decisions only"
-      text: |
-        Subject: What we decided on [Date]
+        Still open: [Question]
 
-        Hi all,
-
-        A quick note on the two things we settled today:
-
-        1. [Decision one]
-        2. [Decision two]
-
-        We'll pick up [open topic] at our next meeting on [Date].
+        If I've got anything wrong, just reply and I'll correct it.
 
         [Your name]
-    - title: "Short call, short recap"
+    - title: "Three-line recap"
       text: |
         Subject: Quick recap
 
-        Hi [Name],
-
-        Good to catch up. To sum up: [one-line summary]. I'll [your next step] by [Day].
+        Hi [Name], good to talk. We're going with [Decision]. I'll send [Item] by [Day], and you'll check [Thing] with [Person]. Talk again on [Date].
 
         [Your name]
-    - title: "Recap with a fix to something you said"
+    - title: "Recap for your team"
       text: |
-        Subject: One correction from today
+        Subject: [Meeting] in one minute
 
-        Hi [Name],
+        Hi all,
 
-        Thanks again for your time. One thing I said in the meeting wasn't right. I told you [what you said]. The correct answer is [correct answer].
+        For anyone who couldn't join: the main news is [News].
 
-        Everything else in our plan stays the same. Sorry for the mix-up.
+        That changes this for us: [Change]
+        That stays the same: [Thing]
+
+        Tasks: [Name], [Task], [Day]. [Name], [Task], [Day].
+
+        Full notes: [Link]
 
         [Your name]
-    - title: "Recap for people who missed it"
+    - title: "Recap when nothing was decided"
       text: |
-        Subject: What you missed at [meeting name]
+        Subject: Where we got to on [Topic]
 
-        Hi [Name],
+        Hi all,
 
-        Sorry you couldn't make it today. Here are the main points:
+        We covered a lot of ground today and we're not quite there yet. As I understood it, we're choosing between [Option A] and [Option B], and the sticking point is [Issue].
 
-        - [Point]
-        - [Point]
+        [Name] will find out [Fact] by [Date]. Once we know, [Name] will make the final call, so we won't need another full meeting.
 
-        You're down for [task] by [Date]. Does that work for you? The full notes are here: [Link]
+        Did you hear it differently? Please say so today.
 
         [Your name]
-  first_meeting:
-    - title: "After meeting someone new"
+  sales:
+    - title: "After a first sales call"
       text: |
-        Subject: Good to meet you, [Name]
-
-        Hi [Name],
-
-        I enjoyed our talk today, especially hearing about [something they shared]. It sounds like [their goal] is the big focus this year.
-
-        I'll send over [what you offered] by [Day]. In the meantime, here's my direct email if anything comes up.
-
-        [Your name]
-        [Business]
-    - title: "Thank the person who introduced you"
-      text: |
-        Subject: Thanks for connecting me with [Name]
-
-        Hi [Introducer],
-
-        I met with [Name] today. We had a good talk about [topic], and we're meeting again on [Date].
-
-        Thanks for putting us in touch. I owe you one.
-
-        [Your name]
-    - title: "After a meeting at their place"
-      text: |
-        Subject: Thanks for having me at [Company or address]
+        Subject: [Their goal], and how we could help
 
         Hi [Name],
 
-        Thanks for hosting me today. Seeing [the space, the team or the setup] in person helped a lot.
+        Thank you for telling me about [Situation]. You said the biggest headache is [Problem], and that you'd like it fixed by [Date].
 
-        I'm putting my notes together now. You'll have my thoughts on [topic] by [Day].
+        Here's how I'd suggest we start:
+        1. [Step]
+        2. [Step]
 
-        [Your name]
-    - title: "We ran out of time"
-      text: |
-        Subject: The topics we didn't get to
+        It would cost about [Amount]. This short example shows something similar: [Link]
 
-        Hi [Name],
-
-        We covered a lot today, but we didn't get to [topic] or [topic]. Could we grab 20 minutes next week to finish up?
-
-        You can also book a slot yourself: [Link]
-
-        [Your name]
-    - title: "Good talk, but not a fit right now"
-      text: |
-        Subject: Thanks for your time today
-
-        Hi [Name],
-
-        I appreciated hearing about [project]. After thinking it over, we aren't the best match for this one right now.
-
-        [Other business or option] may be a better match. If your plans change, my door is open.
-
-        [Your name]
-  next_meeting:
-    - title: "Offer two times for the next one"
-      text: |
-        Subject: Our next meeting
-
-        Hi [Name],
-
-        Let's get our next meeting on the calendar while it's fresh. I'm free at:
-
-        - [Day], [Date] at [Time]
-        - [Day], [Date] at [Time]
-
-        If those are both bad, suggest another time and I'll make it work.
-
-        [Your name]
-    - title: "Send your booking link"
-      text: |
-        Subject: Pick a time for our follow-up
-
-        Hi [Name],
-
-        As we talked about, the next step is a [length] follow-up call. Choose whatever slot fits your week: [Link]
-
-        [Your name]
-    - title: "Next meeting is booked"
-      text: |
-        Subject: Booked: [meeting name] on [Date]
-
-        Hi [Name],
-
-        You're all set for [Day], [Date] at [Time]. The invite is in your calendar, and here's the link to join: [Link]
-
-        Before then, it would help if you could [small task].
-
-        [Your name]
-    - title: "Agenda for the next meeting"
-      text: |
-        Subject: Plan for [Date]
-
-        Hi [Name],
-
-        Here's what I'd like to cover when we meet on [Date]:
-
-        1. [Topic]
-        2. [Topic]
-        3. [Topic]
-
-        Anything you want to add? Reply and I'll put it on the list.
-
-        [Your name]
-    - title: "Bring someone else to the next meeting"
-      text: |
-        Subject: Should [Staff name] join us next time?
-
-        Hi [Name],
-
-        For our next meeting, I'd like to bring [Staff name], who handles [area] for us. They can answer your questions about [topic] better than I can.
-
-        Is that OK with you? Feel free to bring anyone on your side too.
-
-        [Your name]
-  send_promised:
-    - title: "Slides and notes"
-      text: |
-        Subject: Slides from today
-
-        Hi [Name],
-
-        As promised, here are the slides and my notes from today: [Link]
-
-        Page [number] has the part you asked about.
-
-        [Your name]
-    - title: "Recording link"
-      text: |
-        Subject: Recording of our call
-
-        Hi [Name],
-
-        Here's the recording of today's call: [Link]
-
-        The part about [topic] starts at around [time]. The link works until [Date].
-
-        [Your name]
-    - title: "Price you asked for"
-      text: |
-        Subject: The cost of [Service]
-
-        Hi [Name],
-
-        During our meeting you wanted to know what [Service] would cost. For what you described, it comes to [Price]. That includes [what's included].
-
-        If you'd like it broken down by part, just say so.
+        Would [Day] at [Time] work to go through the details?
 
         [Your name]
         [Business]
-    - title: "The question we parked"
+    - title: "After a demo"
       text: |
-        Subject: Back to your question about [topic]
+        Subject: The answers I owed you
 
         Hi [Name],
 
-        In our meeting we set aside your question about [topic] so I could check. I looked into it, and [answer].
+        I enjoyed showing you [Product] today. You asked two questions I wanted to answer properly:
 
-        Does that clear it up?
+        [Question] [Answer]
+        [Question] [Answer]
+
+        If you'd like to try it with your own data, here's a link: [Link]. The part you liked, [Feature], is under [Menu].
+
+        Shall we talk on [Day], once you've had a look around?
 
         [Your name]
-    - title: "Updated plan after feedback"
+    - title: "With a proposal attached"
       text: |
-        Subject: Revised plan for [project]
+        Subject: Your proposal for [Project]
 
         Hi [Name],
 
-        Thanks for your feedback today. I've updated the plan to [change one] and [change two]. The new version is here: [Link]
+        As promised, the proposal is attached. The short version:
 
-        If it looks right to you, we can start on [Date].
+        You get: [Result]
+        Price: [Amount]
+        Start: [Date], if we have your answer by [Date]
+
+        I left out [Item] because you said it could wait. It's easy to add later.
+
+        Is there anyone else who'll need to see this? I'm glad to answer their questions, too.
 
         [Your name]
-  nudge:
-    - title: "No reply to your recap"
+    - title: "To the decision maker who wasn't there"
       text: |
-        Subject: Re: Notes from our meeting
+        Subject: Introduction from [Contact name]
 
         Hi [Name],
 
-        Following up on the notes I sent after our [Day] meeting. Do they match what you remember?
+        I met with [Contact name] on [Day] about [Problem]. They mentioned that you'd have the final word, so I wanted to save you some reading.
+
+        What it is: [One sentence]
+        What it costs: [Amount]
+        What changes for your team: [One sentence]
+
+        If you have a question, reply here and I'll answer it by email. No meeting needed.
 
         [Your name]
-    - title: "Reminder about their action item"
+        [Business]
+    - title: "When the answer is \"not now\""
       text: |
-        Subject: Quick check on [task]
+        Subject: I'll check back in [Month]
 
         Hi [Name],
 
-        In our meeting, you mentioned you'd [task] by [Date]. How is that going? Once I have it, I can start on [your next step].
+        Thanks for being open with me today. It makes sense to wait until [Event].
 
-        [Your name]
-    - title: "Deadline coming up"
-      text: |
-        Subject: [Task] due on [Date]
+        I'll get in touch in [Month], and I won't fill your inbox before then. In the meantime, this may help with [Problem]: [Link]
 
-        Hi [Name],
-
-        A friendly heads-up that [task] is due on [Date]. If you need more time, let me know and we'll move the plan.
-
-        [Your name]
-    - title: "Last nudge"
-      text: |
-        Subject: Should I close this out?
-
-        Hi [Name],
-
-        It's been a little while since we met on [Date]. My guess is other things came first, so I'll put this on hold for now.
-
-        If you want to pick things back up, just reply to this email.
+        If things move sooner, you know where I am.
 
         [Your name]
   clients:
-    - title: "Project kickoff"
+    - title: "After a client kickoff"
       text: |
-        Subject: Kickoff recap for [project]
+        Subject: We're off, here's the plan
 
         Hi [Name],
 
-        Thanks for a great kickoff. Here's how the next few weeks look:
+        What a good start. Here are the dates we settled on:
 
-        - [Date]: [milestone]
-        - [Date]: [milestone]
+        [Date]: [Milestone]
+        [Date]: [Milestone]
+        [Date]: Finished
 
-        Your main contact is [Staff name]. Questions about the schedule go to them, and anything about billing comes to me.
+        To keep to them, we need [Item] from you by [Date]. You'll get an update from me every [Day].
+
+        If you're ever unsure who to ask, ask me.
 
         [Your name]
-    - title: "Regular check-in"
+    - title: "After a client asks for a change"
       text: |
-        Subject: Notes from our [month] check-in
+        Subject: The change to [Project], for your OK
 
         Hi [Name],
 
-        Thanks for the check-in. Since last time, we've finished [work]. Next up is [work], due by [Date].
+        You asked us to [Change]. We can do that. Here's what it means:
 
-        You mentioned [concern]. We'll [what you'll do about it].
+        Extra cost: [Amount]
+        New finish date: [Date] (it was [Date])
+        What it replaces: [Item, or "nothing"]
+
+        Reply "go ahead" and we'll start on [Day]. If you'd rather keep the first plan, we carry on as we are.
 
         [Your name]
-    - title: "After a hard conversation"
+    - title: "After a difficult meeting"
       text: |
-        Subject: Following up on today
+        Subject: Thank you for being direct
 
         Hi [Name],
 
-        Thank you for being direct with me today. I heard that [problem] has been frustrating, and I agree it needs to change.
+        That wasn't an easy conversation, and I'm grateful you told us plainly. You're right that [Problem], and I'm sorry for the trouble it caused.
 
-        Here's what we'll do: [step], starting [Date]. I'll update you on [Day] either way.
+        Here's what we're doing:
+        - Today: [Action]
+        - By [Date]: [Action]
+
+        I'll call you on [Day] to tell you how it's going, even if there's still work to do.
 
         [Your name]
-    - title: "Scope changed in the meeting"
+        [Phone]
+  people:
+    - title: "After a networking event or coffee"
       text: |
-        Subject: Changes to [project] from today
+        Subject: Good to meet you at [Event]
 
         Hi [Name],
 
-        To confirm what we discussed: you'd like to add [new item]. This adds [Price] and moves the finish date to [Date].
+        I enjoyed our chat about [Topic]. You mentioned you were looking for [Thing], so here it is: [Link or name].
 
-        Reply "approved" and I'll update the plan. If you'd rather keep the original scope, that's fine too.
+        If you're ever near [Place], I'd be happy to buy the next coffee.
 
         [Your name]
-    - title: "After a renewal talk"
+    - title: "After a job interview (from the candidate)"
       text: |
-        Subject: Your renewal for [year]
+        Subject: Thank you, [Role] interview
 
         Hi [Name],
 
-        Thanks for talking through next year with me. Here's a summary of the renewal: [Plan or service], [Price], starting [Date].
+        Thank you for meeting me today. I liked hearing how the team handles [Topic], and it made me even more interested in the role.
 
-        I'll send the paperwork by [Day]. Sign whenever it suits you before [Date].
+        I kept thinking about your question on [Question]. One thing I'd add is [Short answer or example].
 
+        Please let me know if you need anything else from me. I hope we get to talk again.
+
+        Best,
         [Your name]
-  other:
-    - title: "After a job interview"
+    - title: "After a job interview (from the employer)"
       text: |
-        Subject: Thanks for interviewing with [Business]
+        Subject: What happens next with your application
 
         Hi [Name],
 
-        It was a pleasure meeting you about the [role] job. Thank you for making the time.
+        Thank you for coming in today. We enjoyed hearing about [Project or experience].
 
-        We're finishing interviews this week and will be in touch by [Date] either way.
+        We're meeting other people until [Date], and you'll hear from us by [Date] either way. The next step would be [Step].
 
-        [Your name]
-    - title: "After a supplier meeting"
-      text: |
-        Subject: Next steps on our order
-
-        Hi [Name],
-
-        Thanks for meeting with me. To confirm, we'd like [items] delivered by [Date], at the price we discussed of [Price].
-
-        Could you send a written quote so I can sign off?
+        If you think of a question before then, please write to me directly.
 
         [Your name]
         [Business]
-    - title: "After meeting a partner business"
+    - title: "After a one-on-one with a teammate"
       text: |
-        Subject: Working together on [idea]
+        Subject: Notes from our chat
 
         Hi [Name],
 
-        I liked our idea of [how you'd work together]. A simple first step could be [small test], starting [Date].
+        Thanks for being so open today. I promised to [Task] by [Day], and to talk to [Person] about [Topic].
 
-        Want to try it for a month and then compare notes?
+        You're going to try [Thing], and we'll see how it feels on [Date]. If your workload gets heavier before then, tell me early. I'd much rather move a deadline than have you working late.
 
         [Your name]
-    - title: "After meeting your accountant or advisor"
+  next:
+    - title: "Booking the next meeting"
       text: |
-        Subject: My notes from our meeting
+        Subject: Two times for our next call
 
         Hi [Name],
 
-        Thanks for your advice today. My notes say I should [task] and [task] before [Date]. Did I miss anything?
+        Let's pick up where we left off. I can do [Day] at [Time] or [Day] at [Time], both [Time zone]. Twenty minutes should be enough, and we only need to settle [Topic].
 
-        I'll send over [document] by [Day].
+        If neither works, choose any time here: [Link]
+
+        [Your name]
+    - title: "Sending the file you promised"
+      text: |
+        Subject: Here's the [File]
+
+        Hi [Name],
+
+        Here's the [File] I mentioned: [Link]
+
+        Page [n] has the part we talked about. You can skip the rest unless you're curious.
+
+        Does it answer your question about [Topic]?
+
+        [Your name]
+    - title: "When they missed the meeting"
+      text: |
+        Subject: Sorry we missed each other
+
+        Hi [Name],
+
+        I was on the call at [Time] and guessed that something came up. It happens to all of us.
+
+        Would [Day] at [Time] suit you better? If it's easier, tell me your main question and I'll answer it by email.
+
+        [Your name]
+    - title: "When you missed the meeting"
+      text: |
+        Subject: I'm sorry I missed our call
+
+        Hi [Name],
+
+        I missed our meeting at [Time], and that's on me. I'm sorry for wasting your time.
+
+        I'm free at [Time] today or any time on [Day], and I'll fit around you. I've also read [Document], so we won't need to start from the beginning.
+
+        [Your name]
+  nudge:
+    - title: "First reminder about a task"
+      text: |
+        Subject: Re: What we agreed on [Day]
+
+        Hi [Name],
+
+        A small reminder about [Task], which we'd planned for [Day]. [Name] needs it to start [Next task].
+
+        Is it on its way, or can I help with something?
+
+        [Your name]
+    - title: "Second reminder, with an easy answer"
+      text: |
+        Subject: Is [Topic] still a yes?
+
+        Hi [Name],
+
+        I know you have a lot going on, so here's a quick one. Which fits best?
+
+        A. Yes, and I'll send it by [Day]
+        B. Yes, but it'll be [Month] before I can
+        C. Plans have changed
+
+        A single letter is a perfectly good reply.
+
+        [Your name]
+    - title: "Last note before you close it"
+      text: |
+        Subject: Closing this for now
+
+        Hi [Name],
+
+        I haven't heard back about [Topic], so I'll take it off my list on [Date] to keep things tidy.
+
+        If it matters again later, reply to this email and I'll find our notes. It was good to meet you either way.
 
         [Your name]
 faqs:
-  - q: "How soon should I send a meeting follow-up email?"
-    a: "Send a meeting follow-up email the same day, ideally within a few hours. People remember the details best right after the meeting, and a fast recap helps everyone complete their action items on time. If you promised to send a file or an answer, include it in the same email or send it that day."
-  - q: "What should a meeting follow-up email include?"
-    a: "A meeting follow-up email should include a thank-you, a short list of what was agreed, who owns each task and by when, and the date of the next meeting or the next step. Keep it short enough to read on a phone in under a minute."
-  - q: "How do I follow up after a meeting with no response?"
-    a: "Wait three or four business days, then reply to your own recap with one short question. If that gets no answer, send one more polite note, and then close it out. Replying to the original email keeps the recap in the same thread, so the person can see what you agreed."
-  - q: "Should I send meeting notes to everyone who attended?"
-    a: "Yes, send one recap to everyone who was there and anyone who owns a task. Use reply-all on one email so the whole group sees the same version. Leave out private details, such as prices or personal matters, when only one person needs them."
-  - q: "Can AI write meeting follow-up emails for me?"
-    a: "Yes, AI can write meeting follow-up emails from your notes. In Morning Telos, you share your notes in chat, and Midas drafts the recap after a sales meeting. Cleo drafts the invite for the next meeting, using the free times in your calendar."
+  - q: "How do you write a follow-up email after a meeting?"
+    a: "Thank the person in a few words, then list what was decided and who does what by when. Finish with one clear next step. If you can, mention something they said, because it shows you were listening. Most follow-ups read best at under 150 words."
+  - q: "How soon should I send a follow-up email after a meeting?"
+    a: "The same day is ideal, and within 24 hours is still good. Your memory is sharpest then, and so is theirs. If a few days have already gone by, send it anyway with a short \"sorry for the delay\", since a late recap still beats two different memories."
+  - q: "What's a good subject line for a meeting follow-up?"
+    a: "Choose something the person could search for in a month, like \"What we agreed on Tuesday\" or \"Your proposal for the spring project\". \"Following up\" on its own says very little. If you're continuing an email thread, reply in it so the history stays together."
+  - q: "Who should send the follow-up email?"
+    a: "Usually the person who called the meeting, or the one who wants the next step to happen. With clients, that's nearly always you. If you're not sure, offer before the call ends by saying \"I'll send a recap\", and everybody will be glad that someone has it."
+  - q: "Can Morning Telos write my meeting follow-ups?"
+    a: "Telos can draft one from a recorded Zoom call or from notes you give it, and the email goes from your own Gmail or Outlook once you approve it. For delicate messages, such as an apology, treat the draft as a starting point and put it in your own words."
 ---
 
-> **Short answer:** A good meeting follow-up email goes out the same day, thanks the person, lists what you agreed, and names the next step. For example: "Hi [Name], thanks for meeting today. We agreed that I'll send the plan by [Date] and you'll check the budget by [Date]. Our next call is [Date] at [Time]."
+> **Short answer:** A good follow-up email after a meeting says thank you, lists what you decided, names who does what by when, and ends with one next step. For example: "We're going with option B. I'll send the contract by Thursday, and you'll confirm the headcount. Talk again on March 18."
 
-A meeting follow-up email is a short written record of what was agreed, who owns each task, and what happens next. Without one, people often remember the plan differently and tasks get missed.
+Two people can leave the same meeting with two different plans in their heads. A short email that evening brings them back together, and it's often the only written record of what was said.
 
-These templates are for owners and staff at small businesses who meet with customers, prospects, partners, and suppliers. They work for in-person meetings, video calls, and phone calls.
+Here are 23 follow-up emails for after a meeting, with subject lines, sorted by situation. You'll find recaps, sales calls, client talks, interviews, missed meetings, and reminders for when nobody answers.
 
-You'll find 33 meeting follow-up email templates below, sorted into 7 groups: recaps, first meetings, booking the next meeting, sending what you promised, reminders, client meetings, and other common meetings. You'll also find advice on when to send each one and which mistakes to avoid.
+To make them real, we'll follow Rafael, who owns a made-up translation agency with eight staff. He has five or six calls a day, and until recently his follow-ups went out on Friday, all in a row.
 
 ## What Makes a Good Meeting Follow-Up Email?
 
-- **Same-day timing:** Send it before the end of the day, while everyone still remembers the details.
-- **A clear subject line:** Name the meeting or the date, so the email is easy to find later.
-- **Names and dates on every task:** "Sam sends the plan by Friday" is clearer than "We'll look into it," because it says who is responsible and when.
-- **One next step:** End with the next meeting time or the one thing you need from them.
-- **An invitation to correct your notes:** Ask people to reply if anything is wrong, so you can fix mistakes early.
-- **Short enough to scan:** Use a few bullets for tasks, and leave out a full account of the meeting.
+Think about how the other person will read it. They're probably on a phone, between two other things, asking "Is there something I have to do?" If the answer takes more than a few seconds to find, the email waits until later.
 
-## 33 Meeting Follow-Up Email Templates
+- **The decision is near the top.** Politeness can be one line. The news is what they opened it for.
+- **Names sit next to tasks.** "We'll send the glossary" leaves room for doubt. "Rafael will send the glossary by Friday" doesn't.
+- **There's one question at most.** When you ask three things, people often answer the easiest and miss the others.
+- **Something in it is personal.** One detail from the talk is enough to show this isn't a form letter.
+- **It invites corrections.** "Did I get that right?" catches mix-ups while they're still cheap to fix.
 
-Fill in the parts in [brackets] before you send. [Link] can be your notes, a file, a recording, or your booking page.
+Here's one of Rafael's emails before and after.
 
-### Recaps and Action Items
+| Before | After |
+|---|---|
+| "Hi Jo, great meeting. As discussed, we'll move forward on the project and circle back soon with more details. Let me know if you have questions." | "Hi Jo, thanks for today. We'll translate the safety guide first, in Spanish and Polish. I'll send a quote by Wednesday. Could you send me the final PDF by Tuesday?" |
 
-Send one of these within a few hours. Use bullets for tasks so each one has an owner and a date.
+They're about the same length. Only one of them tells Jo what to do.
+
+## 23 Meeting Follow-Up Email Templates
+
+Fill in the [brackets], then add one detail from your conversation. That last part takes ten seconds, and it's what people remember.
+
+### Meeting recap emails
+
+The standard recap suits most meetings. Keep the fourth one handy for those days when an hour goes by and you're still not sure what was decided.
 
 [[TPL recap]]
 
-### After a First Meeting
+### Follow-up emails after a sales call
 
-Use these emails to build trust after a first meeting. Mention something the person said, and do what you promised on time.
+After a sales call, people wonder whether you listened, what it'll cost, and how hard it'll be to say no. These emails answer all of that without pushing.
 
-[[TPL first_meeting]]
+[[TPL sales]]
 
-### Booking the Next Meeting
-
-Suggest the next meeting in the follow-up email, before calendars fill up.
-
-[[TPL next_meeting]]
+If you have a sales team and dozens of these going out every week, a CRM can carry some of the load. [Omniscient](https://tryomniscient.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=meeting-follow-up-email-templates) is a CRM for B2B sales that writes notes from Zoom, Google Meet, and Teams calls, drafts the follow-up, and updates the deal. It's priced by the seat and made for selling to other companies, so someone like Rafael, who does most of the selling himself, may be happy with templates and a calendar reminder.
 
 [[PROMO]]
 
-### Sending What You Promised
+### Follow-up emails for clients
 
-If you said you'd send something, send it the same day. It shows that you're reliable.
-
-[[TPL send_promised]]
-
-### When They Don't Reply
-
-Wait three or four business days before the first reminder. If a prospect missed the meeting itself, use these [no-show follow-up email templates](/blog/no-show-follow-up-email-templates/) instead.
-
-[[TPL nudge]]
-
-### Meetings With Current Clients
-
-A recap after each client check-in shows that you've noted what the client asked for. It also gives you a record if plans change later.
+A change request is the one to send every single time, even when the change is tiny. Small extras are friendly on Monday and awkward on the invoice.
 
 [[TPL clients]]
 
-### Interviews, Suppliers, and Partners
+### Interview, networking, and one-on-one follow-ups
 
-[[TPL other]]
+These are about people more than tasks, so the personal detail matters most here. One line about something they told you will do more than a paragraph of thanks.
 
-## AI Employees That Draft Meeting Follow-Ups
+[[TPL people]]
 
-Two AI employees in Morning Telos help with meeting follow-ups. After a sales meeting, you can tag [Midas](/ai-employees/ai-sales-rep/), the AI sales rep, in chat and paste your notes. He turns them into a recap email in your Gmail or Outlook and logs the next step on the deal in HubSpot, Pipedrive, or Salesforce. With no CRM connected, he keeps it on his Leads list.
+### Next meeting, files, and missed meetings
 
-When the next step is another meeting, Cleo checks your Google Calendar or Calendly for a free slot and writes up the invite. She never books over another meeting.
+If someone didn't show up, assume the kindest reason. It's usually the right one, and it lets them come back without feeling embarrassed.
 
-![Morning Telos Meetings page with booking links and upcoming visits (sample data)](/img/blog/shots/morning-telos-meetings.webp)
+[[TPL next]]
+
+### Reminder emails after a meeting
+
+Leave a few working days between reminders. For more ways to restart a silent thread, see our guide to writing a [follow-up email after no response](/blog/follow-up-email-after-no-response/).
+
+[[TPL nudge]]
 
 [[MANUAL]]
 
-## When to Send Each Meeting Follow-Up
+![Telos shows a drafted follow-up email that waits for a person to approve and send it, in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
 
-| When | What to send | Template group |
+## When to Send a Follow-Up Email After a Meeting
+
+Same day is the simple answer. The table shows where a little more care with timing helps.
+
+| Situation | When to send | If there's no reply |
 |---|---|---|
-| Within a few hours | Thanks, recap, and action items | Recaps and Action Items |
-| Same day | Files, slides, or answers you promised | Sending What You Promised |
-| Same email or next day | Two times or a booking link for the next meeting | Booking the Next Meeting |
-| 3 to 4 business days later | A short reply to your own recap | When They Don't Reply |
-| A few days before a task is due | A friendly reminder of the date | When They Don't Reply |
-| About two weeks with no answer | A polite note that you're closing it out | When They Don't Reply |
+| Internal meeting | Within a couple of hours | Ask in person or in chat |
+| Sales call or demo | Same day | After 3 working days, then a week later |
+| Proposal | By the date you promised | After 3 to 5 working days |
+| Client change request | Same day, before any work starts | Call the next day |
+| Job interview | Within 24 hours | After the date they gave you |
+| Networking | Within 2 days | Let it rest |
+| Missed meeting | 10 to 15 minutes after the start time | Once more, 2 days later |
 
-If the meeting was a sales call and you've already sent a price or proposal, use these [sales follow-up email templates](/blog/sales-follow-up-email-templates/), which cover proposals and objections in more detail.
+Rafael's fix was small. He ends each call five minutes early and writes the recap before he opens anything else.
 
-B2B sales teams also need to log each meeting in their CRM. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=meeting-follow-up-email-templates), from the team behind Morning Telos, keeps your meeting notes and updates the CRM from your emails and calls, so the deal record matches what you promised in the recap.
+## Common Meeting Follow-Up Mistakes
 
-## Meeting Follow-Up Mistakes to Avoid
-
-- **Waiting until next week.** By then, people have moved on to other work and remember less of the meeting.
-- **Writing down the whole meeting.** Readers want decisions and tasks. Put long notes in a linked doc.
-- **Tasks with no owner.** Every action item needs one name and one date.
-- **Ending with "let me know."** Close with a clear question or a booked time.
-- **Sending to the wrong list.** Leave out people who weren't there unless they own a task.
-- **Including private details.** Keep prices, health details, or personal matters out of group emails when only one person needs them.
+- **Waiting until it's perfect.** A clear, plain email today does more good than a polished one on Friday.
+- **Pasting in the full transcript.** It's kind to share, but few people will read it. Put the short version in the email and link to the rest.
+- **Starting every reminder with "just checking in".** Mention the task and who's waiting, so there's a reason to answer.
+- **Copying in everyone.** People reply faster when it's clear the message is for them.
+- **Adding new things nobody discussed.** A recap with surprise tasks makes people wary of the next one. Put new ideas in a separate email.
 
 [[OFFER]]
 
-## Start With Your Next Meeting
+## Send One Before You Close This Tab
 
-Send the recap the same day, book the next step, and send a polite reminder if you don't get a reply. If you'd like help with those emails, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=meeting-follow-up-email-templates) and let its AI employees draft them. If you're a contractor or work in another trade where you meet clients on site, see how Morning Telos works for [home services](/solutions/home-services/).
+Think of your last meeting. Is there one thing you agreed on that nobody has written down? Copy the three-line recap, fill it in, and send it now. It'll take about a minute.
+
+And if your calls run back to back, you can [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=meeting-follow-up-email-templates) and let Telos write the first draft. There's no card to enter, and the [sales page](/solutions/sales/) shows how teams use it before and after calls. Somebody's going to be very glad you wrote things down.

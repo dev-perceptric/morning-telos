@@ -1,838 +1,492 @@
 ---
-title: "50+ Invoice Email Templates (Copy & Paste)"
-description: "52 invoice email templates for first bills, deposits, retainers, purchase orders, corrections, and receipts, with subject lines and file naming tips."
+title: "21+ Invoice Email Templates (Copy & Paste)"
+description: "Invoice emails for deposits, retainers, final bills, corrections and receipts, with subject lines and a checklist that helps you send it right first time."
 category: templates
-date: 2027-02-05
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-02-05'
+cover: Invoice email templates
 image: /img/blog/invoice-email-templates.webp
-image_alt: "Statue of Cyrus beside sample templates from this post"
-team: [cyrus, archon]
+image_alt: "Invoice email templates, over a pixel sunrise"
+team:
+- cyrus
 manual:
-  title: "Send each invoice email the day the job is done"
-  text: "Sending invoices in one batch often leads to rushed emails and mistakes. Tell Cyrus what you finished today, and he drafts the email that goes with each invoice, so you can bill while the job is recent."
-  link_text: "Find out about Cyrus"
-  link: "/ai-employees/ai-email-marketing/"
+  title: Writing the same invoice email again?
+  text: The details change and the message barely does. Telos can fill in the client, the job and the amount, then leave the email ready for you to send from your own inbox.
+  link_text: See how Telos works with QuickBooks
+  link: /integrations/quickbooks/
 offer:
-  kicker: "Morning Telos"
-  title: "Drafted emails for every invoice"
-  text: "Your accounting app creates the invoice. Cyrus drafts the email that goes with it, and Archon can link the apps you use so new jobs don't get missed."
+  kicker: Morning Telos
+  title: Invoice emails from your own inbox
+  text: Tell Telos which job is finished. It can draft the invoice email with the right names and dates, and it goes from your address after you approve.
   points:
-    - "Emails written from the job's details"
-    - "Clear answers to billing questions"
-    - "Learns your business from your website"
-    - "Free 14-day trial, no card"
-  cta: "Start your free trial"
-promo: "Your accounting app creates the invoice, and [Cyrus](/ai-employees/ai-email-marketing/), the email marketer at Morning Telos, can draft the email that goes with it. He writes it from what you tell him about the job, and you can change it before it's sent."
+  - Drafts for deposits, final bills and receipts
+  - Connects to QuickBooks and Gmail or Outlook
+  - Sent from your own address
+  - Nothing leaves without your OK
+  cta: Start your free trial
+  side_title: Get the invoice out today
+  side_text: Telos drafts the email, and you press send.
+promo: When a job is done, you can ask [Telos](/integrations/quickbooks/) to draft the invoice email, and it'll wait for your approval before it leaves your inbox.
 templates:
-  standard:
-    - title: "Everyday invoice email"
-      text: |
-        Subject: Invoice [Number] from [Business], due [Date]
+  basic:
+  - title: The everyday invoice email
+    text: |
+      Subject: Invoice [Number] from [Business], due [Date]
 
-        Hi [Name],
+      Hi [Name],
 
-        Here's the invoice for [Service], which we finished on [Date].
+      Your invoice for [Work] is attached.
 
-        Total: [Amount]
-        Due: [Date]
-        Pay online: [Link]
+      Invoice: [Number]
+      Amount: [Amount]
+      Due: [Date]
+      Pay online: [Link]
 
-        The full breakdown is in the attached PDF. If anything looks wrong, reply and I'll look at it today.
+      Any questions, reply here and you'll get me directly.
 
-        Thanks for your business,
-        [Your name]
-        [Business], [Phone]
-    - title: "Very short"
-      text: |
-        Subject: Invoice [Number]: [Amount]
+      Thank you,
+      [Your name]
+  - title: Short version for a regular client
+    text: |
+      Subject: [Month] invoice, [Amount]
 
-        Hi [Name], your invoice for [Service] is attached. It's [Amount], due [Date], and you can pay here: [Link]
+      Hi [Name],
 
-        Thank you! [Your name]
-    - title: "Everything in the email, no attachment"
-      text: |
-        Subject: Your bill for [Service], [Amount]
+      Here's [Month]'s invoice, due [Date] as usual: [Link]
 
-        Hi [Name],
+      Have a good week,
+      [Your name]
+  - title: First invoice to a new client
+    text: |
+      Subject: Your first invoice from [Business]
 
-        Here's what you owe for [Service] on [Date]:
+      Hi [Name],
 
-        [Item]: [Amount]
-        [Item]: [Amount]
-        Tax: [Amount]
-        Total: [Amount]
+      It's been a pleasure getting started. Your first invoice is attached, so here's how it works:
 
-        Due by [Date]. You can pay by [methods] here: [Link]
+      - What it covers: [Work], from [Date] to [Date]
+      - When it's due: [Date]
+      - How to pay: [card, bank transfer or check], using [Link]
+      - What comes next: I'll send one like this [every month, after each stage]
 
-        If you need a PDF for your records, tell me and I'll send one.
+      Is there anyone else who should get a copy, such as your bookkeeper?
 
-        [Your name]
-        [Business], [Address]
-    - title: "First invoice to a new client"
-      text: |
-        Subject: Our first invoice to you
+      Thanks,
+      [Your name]
+  - title: Invoice sent the moment the job ends
+    text: |
+      Subject: [Job] is finished, and here's your invoice
 
-        Hi [Name],
+      Hi [Name],
 
-        This is the first bill you've had from us, so here's a quick guide to it.
+      [Job] is all done. You can see the finished work here: [Photos or link]
 
-        The number to quote is [Number]. The total is [Amount], due on [Date]. You can pay by [method] or [method], and the details are at the bottom of the page.
+      The invoice for [Amount] is attached, matching the quote you approved on [Date]. It's due by [Date].
 
-        Is this the right address for invoices, or should they go to somebody else?
+      If you notice anything you'd like adjusted, tell me this week and I'll take care of it.
 
-        [Your name]
-        [Business]
-    - title: "Repeat customer"
-      text: |
-        Subject: Invoice [Number], same details as before
-
-        Hi [Name],
-
-        Lovely to see you again on [Day]. Your invoice for [Service] is attached at [Amount].
-
-        Everything's as it was last time, including the payment details. It's due on [Date].
-
-        [Your name]
-    - title: "Formal version"
-      text: |
-        Subject: Invoice [Number] for [Service], [Company]
-
-        Dear [Name],
-
-        Please find attached invoice [Number], dated [Date], for [Service] provided to [Company].
-
-        Amount due: [Amount]
-        Payment terms: [number] days
-        Due date: [Date]
-
-        Kindly quote the invoice number with your payment. I'd be glad to answer any questions.
-
-        Yours sincerely,
-        [Your name]
-        [Title], [Business]
+      It was a pleasure working with you,
+      [Your name]
   stages:
-    - title: "Deposit"
-      text: |
-        Subject: Deposit invoice to book [Date]
+  - title: Deposit invoice
+    text: |
+      Subject: Deposit to reserve [Start date]
 
-        Hi [Name],
+      Hi [Name],
 
-        We're looking forward to [Project]. Here's the invoice for your deposit, which is [Amount], or [percent] of the total.
+      Thanks for saying yes. To hold [Start date] for you, the first step is a deposit of [Amount], which is [Percent]% of the total.
 
-        Once it's paid, [Date] is yours. The deposit comes off the final bill, so you'll owe [Amount] at the end.
+      Invoice: [Link]
 
-        Pay here: [Link]
+      Once it's paid, I'll order [materials] and send you the schedule. The rest is due [when].
 
-        [Your name]
-        [Business]
-    - title: "Progress payment"
-      text: |
-        Subject: [Project]: stage [number] is done
+      [Your name]
+  - title: Milestone invoice
+    text: |
+      Subject: Stage [Number] complete: invoice [Number]
 
-        Hi [Name],
+      Hi [Name],
 
-        We've finished [stage], and photos are attached. The invoice for this stage is [Amount], as set out in our agreement.
+      Stage [Number], [what was finished], is complete, and you approved it on [Date].
 
-        So far: [Amount] billed, [Amount] paid
-        Still to come: [stage], [Amount]
+      This stage: [Amount]
+      Billed so far: [Amount] of [Total]
+      Next stage: [What], starting [Date]
 
-        We'll start on [next stage] on [Date].
+      The invoice is attached and due [Date].
 
-        [Your name]
-    - title: "Final balance"
-      text: |
-        Subject: Final invoice for [Project]
+      [Your name]
+  - title: Final invoice
+    text: |
+      Subject: Final invoice for [Project]
 
-        Hi [Name],
+      Hi [Name],
 
-        That's [Project] finished. Here's how the last bill adds up:
+      This is the last invoice for [Project].
 
-        Agreed price: [Amount]
-        Extras you approved: [Amount]
-        Less deposit and payments: [Amount]
-        Left to pay: [Amount], by [Date]
+      Project total: [Total]
+      Already paid: [Amount]
+      Balance due: [Amount], by [Date]
 
-        Thank you for having us, and for all the tea.
+      Your files are here: [Link]. They'll stay available until [Date], so please save a copy.
 
-        [Your name]
-        [Business]
-    - title: "Extra work that was agreed on the way"
-      text: |
-        Subject: Invoice for the extra [item]
+      I'd love to work with you again,
+      [Your name]
+  - title: Monthly retainer
+    text: |
+      Subject: [Month] retainer, invoice [Number]
 
-        Hi [Name],
+      Hi [Name],
 
-        On [Date], you asked us to add [item], and you OK'd the price of [Amount] by [email / text]. That message is attached, along with the invoice.
+      Your [Month] retainer invoice is attached: [Amount], due [Date].
 
-        It's separate from your main bill so it's easier to follow. Due by [Date].
+      What we finished last month:
+      - [Result]
+      - [Result]
 
-        [Your name]
-    - title: "Part of a month"
-      text: |
-        Subject: [Month] invoice, from the [day]
+      Planned for this month:
+      - [Task]
+      - [Task]
 
-        Hi [Name],
+      If priorities have changed, let me know before [Date] and I'll move things around.
 
-        You started with us on [Date], so this first bill covers [number] days instead of the whole month. It comes to [Amount].
+      [Your name]
+  - title: Hourly work with a time log
+    text: |
+      Subject: Invoice [Number]: [Hours] hours in [Month]
 
-        From [next month], it'll be the full [Amount] on the [day].
+      Hi [Name],
 
-        [Your name]
-    - title: "Payment in advance"
-      text: |
-        Subject: Invoice to get us started
+      The [Month] invoice covers [Hours] hours at [Rate], for a total of [Amount]. The attached log shows the date and task for each entry.
 
-        Hi [Name],
+      We agreed on a limit of [Hours] hours a month, so you have [Hours] left for [Next month].
 
-        As we agreed, [Project] is paid for up front. The invoice is attached at [Amount].
+      Due [Date]. Pay here: [Link]
 
-        I've set aside [Date] for you, and I'll begin as soon as it's in. If I have to cancel for any reason, you'll get all of it back.
-
-        [Link to pay]
-
-        [Your name]
-  regular:
-    - title: "Monthly retainer"
-      text: |
-        Subject: [Month] retainer, invoice [Number]
-
-        Hi [Name],
-
-        Here's the invoice for [Month], at the usual [Amount].
-
-        What it covered: [short list of what was done]
-        Hours used: [number] of [number]
-
-        There's a call on [Day] if you'd like to talk about what's next.
-
-        [Your name]
-    - title: "Paid automatically by card"
-      text: |
-        Subject: We'll charge [Amount] on [Date]
-
-        Hi [Name],
-
-        Your [Month] invoice is attached for your records. There's nothing for you to do. We'll charge the card ending [last four digits] on [Date].
-
-        If you've had a new card or you'd like to change something, do it here before then: [Link]
-
-        [Business]
-    - title: "Regular visits, billed together"
-      text: |
-        Subject: [Number] visits in [Month]
-
-        Hi [Name],
-
-        Here's one bill for all of [Month]'s visits:
-
-        [Date], [Date], [Date] and [Date], at [Amount] each
-        Total: [Amount]
-        Due: [Date]
-
-        We skipped [Date] because of the [weather], so you haven't been charged for it.
-
-        [Your name], [Business]
-    - title: "The amount has changed this month"
-      text: |
-        Subject: [Month] invoice (it's a bit different)
-
-        Hi [Name],
-
-        This month's invoice is [Amount]. It's usually [Amount], and I didn't want you to wonder why it changed.
-
-        The difference is [reason], which we talked about on [Date]. Next month, it goes back to normal.
-
-        [Your name]
-    - title: "Once a year"
-      text: |
-        Subject: Your yearly [Service] bill
-
-        Hi [Name],
-
-        It's been a year already. The invoice for [Year]'s [Service] is attached, at [Amount], due on [Date].
-
-        Over the last twelve months, we [short list of what was done]. If you'd rather pay in quarters this time, I can set that up.
-
-        [Your name]
-        [Business]
+      [Your name]
   company:
-    - title: "To an accounts department"
-      text: |
-        Subject: Invoice [Number], PO [Number], [Business]
+  - title: Invoice with a purchase order
+    text: |
+      Subject: PO [PO number]: invoice [Number], [Amount]
 
-        Hello,
+      Hello,
 
-        Please find invoice [Number] attached for payment.
+      Please find invoice [Number] attached for PO [PO number].
 
-        Vendor: [Business]
-        PO number: [Number]
-        Amount: [Amount]
-        Due: [Date]
-        Ordered by: [Name, department]
+      Supplier name: [Legal name]
+      Tax ID: [Number]
+      Cost center or contact: [Name]
+      Amount: [Amount]
+      Payment terms: [Terms]
 
-        Please let me know if anything's missing. Otherwise, a short reply to say it's been logged would be very helpful.
+      Could you confirm it has everything you need for approval? If a form is missing, I'll send it today.
 
-        Thank you,
-        [Your name], [Phone]
-    - title: "Ask how they'd like to be billed"
-      text: |
-        Subject: Before I send the invoice
+      Regards,
+      [Your name]
+  - title: Asking for billing details before you invoice
+    text: |
+      Subject: Billing details for [Project]
 
-        Hi [Name],
+      Hi [Name],
 
-        I'm about to bill you for [Project], and I'd like it to go through first time. Could you tell me:
+      I'll send the first invoice on [Date]. To get it right, could you tell me:
 
-        - Which email address should it go to?
-        - Do you need a purchase order number on it?
-        - What's the exact company name and address to use?
-        - When's your next payment run?
+      1. The company name and address to put on it
+      2. The email address it should go to
+      3. Whether you need a PO number
+      4. Any dates or rules for your payment runs
 
-        [Your name]
-    - title: "With tax form and vendor details"
-      text: |
-        Subject: Vendor paperwork and invoice [Number]
+      Thanks,
+      [Your name]
+  - title: Several invoices in one email
+    text: |
+      Subject: [Number] invoices for [Company], total [Amount]
 
-        Hi [Name],
+      Hi [Name],
 
-        As you asked, I've attached our completed [W-9 / vendor form] along with invoice [Number] for [Amount].
+      To save you opening several emails, here are this month's invoices together:
 
-        If you need to confirm our bank details, please call me on [Phone], the number that's on our website.
+      [Invoice number] | [Location or project] | [Amount] | due [Date]
+      [Invoice number] | [Location or project] | [Amount] | due [Date]
+      [Invoice number] | [Location or project] | [Amount] | due [Date]
 
-        [Your name]
-        [Business]
-    - title: "Sent through a supplier portal"
-      text: |
-        Subject: Invoice [Number] is in your portal
+      Total: [Amount]
 
-        Hi [Name],
+      One payment for the full amount is fine. Please put the invoice numbers in the reference.
 
-        I uploaded invoice [Number] to [Portal] this morning, reference [Number]. A copy is attached in case it's useful.
+      [Your name]
+  - title: Invoice to a client in another country
+    text: |
+      Subject: Invoice [Number] in [Currency]
 
-        It's showing as "[status]." Do you need to approve anything on your side?
+      Hi [Name],
 
-        [Your name]
-    - title: "Two people are splitting the bill"
-      text: |
-        Subject: Two invoices for [Project]
+      Invoice [Number] is attached for [Amount] in [Currency].
 
-        Hi [Name] and [Name],
+      For an international transfer you'll need:
+      Account name: [Name]
+      IBAN or account number: [Number]
+      SWIFT/BIC: [Code]
+      Reference: [Invoice number]
 
-        You asked me to split this between you, so there are two invoices attached.
+      Please choose the option where the sender pays the bank fees, so the full amount arrives. If a card is easier, use this link: [Link]
 
-        [Name]: [Number], [Amount]
-        [Name]: [Number], [Amount]
+      [Your name]
+  changes:
+  - title: Corrected invoice
+    text: |
+      Subject: Corrected invoice [New number], please use this one
 
-        Together they make [Amount]. Each one has its own number, so please use yours when you pay.
+      Hi [Name],
 
-        [Your name]
-    - title: "The purchase order is nearly used up"
-      text: |
-        Subject: PO [Number] has [Amount] left
+      I made a mistake on invoice [Old number]: [what was wrong]. I'm sorry about that.
 
-        Hi [Name],
+      The corrected invoice, [New number], is attached. The new total is [Amount] and the due date is now [Date], so you're not rushed by my error.
 
-        Invoice [Number] is attached at [Amount]. Once it's paid, purchase order [Number] will have [Amount] left on it.
+      Please delete the first one.
 
-        That won't stretch to next month's bill. Could you raise a new one, or add to this one, before [Date]?
+      [Your name]
+  - title: Credit note or refund
+    text: |
+      Subject: Credit of [Amount] on your account
 
-        Thanks,
-        [Your name]
-  tricky:
-    - title: "You forgot to bill them"
-      text: |
-        Subject: An invoice I should have sent in [Month]
+      Hi [Name],
 
-        Hi [Name],
+      As we agreed, I've issued a credit note for [Amount] because [reason]. It's attached for your records.
 
-        While going through my records, I found that I never billed you for [Service] on [Date]. That's my slip, and I know it's no fun to get a bill this late.
+      You can take it off your next invoice, or I can send the money back to you. Which would you like?
 
-        It's attached, at [Amount]. Please take until [later date] to pay it, or longer if you need to.
+      [Your name]
+  - title: The total is higher than the quote
+    text: |
+      Subject: Invoice [Number], and why it's changed
 
-        [Your name]
-    - title: "Higher than the estimate"
-      text: |
-        Subject: Your invoice, and why it's [Amount] more
+      Hi [Name],
 
-        Hi [Name],
+      Your invoice is attached. It comes to [Amount], which is [Difference] more than the original quote, so I want to show you why:
 
-        Your invoice is attached. It comes to [Amount], and my estimate was [Amount], so let me explain the gap.
+      Original quote: [Amount]
+      Added on [Date], approved by you: [Item], [Amount]
+      New total: [Amount]
 
-        [What was found or changed], which added [time or materials]. I called you about it on [Day].
+      Your approval is in the email below. If anything here surprises you, call me before you pay: [Phone]
 
-        If you'd like to go through it line by line, I'm free at [Time].
+      [Your name]
+  - title: New prices from next month
+    text: |
+      Subject: Your price from [Date]
 
-        [Your name]
-    - title: "Lower than the estimate"
-      text: |
-        Subject: Good news on your bill
+      Hi [Name],
 
-        Hi [Name],
+      Your [Month] invoice is attached at the usual price.
 
-        The job went faster than I thought, so your invoice is [Amount] instead of the [Amount] I quoted.
+      From [Date], the price for [Service] will be [New amount] a month instead of [Old amount]. It's the first change since [Date], and it covers [reason].
 
-        It's attached, and it's due on [Date].
+      You don't need to do anything. If you'd like to change your plan first, reply and we'll look at the options together.
 
-        [Your name]
-        [Business]
-    - title: "Hours and expenses"
-      text: |
-        Subject: [Month] hours and expenses
+      [Your name]
+  paid:
+  - title: Payment received
+    text: |
+      Subject: Paid: invoice [Number]. Thank you
 
-        Hi [Name],
+      Hi [Name],
 
-        Your invoice for [Month] is attached:
+      Your payment of [Amount] for invoice [Number] arrived on [Date], and your receipt is attached. You're all square.
 
-        [Number] hours at [Amount]: [Amount]
-        [Travel / materials]: [Amount], receipts attached
-        Total: [Amount]
+      Thank you,
+      [Your name]
+  - title: Offering automatic payments
+    text: |
+      Subject: Would autopay save you a job?
 
-        There's a list of what each hour went on, on page two.
+      Hi [Name],
 
-        [Your name]
-    - title: "Discount already taken off"
-      text: |
-        Subject: Invoice [Number], with your [Amount] off
+      Since your invoice is the same each month, you can set it to pay itself here: [Link]
 
-        Hi [Name],
+      You'll still get the invoice [Number] days before the payment is taken, and you can cancel whenever you like. If you prefer to pay by hand, nothing changes.
 
-        I've taken off the [Amount] I promised for [reason], so you'll see the full price, the discount and the new total on the invoice.
+      [Your name]
+  - title: Your bank details have changed
+    text: |
+      Subject: New bank details, please call to confirm
 
-        You owe [Amount], due on [Date].
+      Hi [Name],
 
-        Thank you,
-        [Your name]
-    - title: "To the family, after a death or illness"
-      text: |
-        Subject: [Client name]'s account
+      We've moved to a new bank, and the new account number is on the attached invoice.
 
-        Dear [Name],
+      Scammers send emails like this one, so please don't rely on it alone. Before you pay, call us on the number you already have for [Business] and we'll read the last four digits to you.
 
-        I was so sorry to hear about [Client name]. I'm writing only because I understand you're looking after [her / his / their] affairs.
-
-        There's a balance of [Amount] for [Service] in [Month]. The invoice is attached for whenever you're ready. There's no due date on it, and you're welcome to call me with questions.
-
-        With sympathy,
-        [Your name]
-  fixes:
-    - title: "Corrected invoice"
-      text: |
-        Subject: Please use this one: invoice [Number]-B
-
-        Hi [Name],
-
-        The invoice I sent on [Day] had a mistake in it. I'd put [wrong detail], and it should have been [right detail].
-
-        The right one is attached, with a new number and a total of [Amount]. Please delete the first.
-
-        Sorry for the extra email.
-
-        [Your name]
-    - title: "Sent twice by accident"
-      text: |
-        Subject: You only owe this once
-
-        Hi [Name],
-
-        You've had two copies of invoice [Number] from me today. It's the same bill, so please pay it once and ignore the other.
-
-        [Your name]
-    - title: "Canceled invoice"
-      text: |
-        Subject: Invoice [Number] is canceled
-
-        Hi [Name],
-
-        I've canceled invoice [Number] for [Amount], because [reason]. You don't need to pay it.
-
-        The attached note confirms that, in case your accountant asks.
-
-        [Your name]
-        [Business]
-    - title: "Credit note"
-      text: |
-        Subject: A credit of [Amount] on your account
-
-        Hi [Name],
-
-        Because [reason], I've put a credit of [Amount] on your account. The credit note is attached.
-
-        I can take it off your next invoice or send you the money. Which would you like?
-
-        [Your name]
-    - title: "Something's missing before you can bill"
-      text: |
-        Subject: One detail for your invoice
-
-        Hi [Name],
-
-        I've got your invoice ready, but I need [the billing address / your tax number / the name of your company] to finish it.
-
-        Send it when you can and I'll have the invoice with you the same day.
-
-        [Your name]
-    - title: "Send it again on request"
-      text: |
-        Subject: Copy of invoice [Number]
-
-        Hi [Name],
-
-        Here's another copy of invoice [Number] from [Date], as you asked. It was for [Amount], and we received your payment on [Date].
-
-        If you need the whole year's, I can send them in one file.
-
-        [Your name]
-  answers:
-    - title: "\"What's this charge for?\""
-      text: |
-        Subject: Re: Invoice [Number]
-
-        Hi [Name],
-
-        Happy to explain. The [item] for [Amount] is [plain explanation]. We needed it because [reason], and it's the [second] line on the quote you signed.
-
-        If that still doesn't seem right, let's talk. I'd like you to be comfortable with the whole bill.
-
-        [Your name]
-    - title: "\"Can you change the name on it?\""
-      text: |
-        Subject: Re: Invoice [Number]
-
-        Hi [Name],
-
-        No problem. I've changed it to [New name], and the new copy is attached. The number, date and total are the same.
-
-        Is that how you'd like all your future invoices?
-
-        [Your name]
-    - title: "\"Can I pay a different way?\""
-      text: |
-        Subject: Re: Paying invoice [Number]
-
-        Hi [Name],
-
-        You can. Here are your options:
-
-        - Card: [Link]
-        - Bank transfer: details are on the invoice
-        - Check: made out to [Business], posted to [Address]
-
-        There's [no fee / a fee of Amount] for paying by card.
-
-        [Your name]
-    - title: "\"Can I have more time?\""
-      text: |
-        Subject: Re: Invoice [Number]
-
-        Hi [Name],
-
-        Thanks for asking ahead of time. That makes it easy to say yes.
-
-        I've moved the due date to [Date] and attached an updated copy. If that's still going to be tight, tell me and we'll split it in two.
-
-        [Your name]
-    - title: "They got a strange email about bank details"
-      text: |
-        Subject: Please don't pay that one, call me
-
-        Hi [Name],
-
-        Thank you for checking. That email didn't come from us, and our bank details haven't changed.
-
-        Please don't send any money to that account. Call me on [Phone] and I'll read you the right details. If you've already paid, ring your bank now, before you ring me.
-
-        [Your name]
-        [Business]
-  receipts:
-    - title: "Paid in full"
-      text: |
-        Subject: Receipt for [Amount]
-
-        Hi [Name],
-
-        We've received your payment of [Amount] on [Date]. Invoice [Number] is paid in full, and your receipt is attached.
-
-        Thank you. It was a pleasure.
-
-        [Your name]
-        [Business]
-    - title: "They paid too much"
-      text: |
-        Subject: You've overpaid by [Amount]
-
-        Hi [Name],
-
-        Your payment came through at [Amount], and invoice [Number] was for [Amount]. That means I owe you [Amount].
-
-        Shall I send it back the way it came, or keep it toward your next visit?
-
-        [Your name]
-    - title: "They paid a little too little"
-      text: |
-        Subject: Nearly there on invoice [Number]
-
-        Hi [Name],
-
-        Thank you for your payment of [Amount]. The invoice was for [Amount], so there's [Amount] left.
-
-        It looks as if [the tax / a bank fee] may have been missed. You can add it here: [Link]
-
-        [Your name]
-    - title: "Everything for the tax year"
-      text: |
-        Subject: Your [Year] invoices, all in one place
-
-        Hi [Name],
-
-        Your accountant will be asking about [Year] soon, so I've put all your invoices from us in one PDF. There are [number], and they add up to [Amount].
-
-        Is there anything else that would help?
-
-        [Your name]
-        [Business]
+      Thanks for taking the extra minute,
+      [Your name]
   trades:
-    - title: "Plumber, electrician or HVAC"
-      text: |
-        Subject: Invoice for today's visit to [Address]
+  - title: Contractor or repair job
+    text: |
+      Subject: Invoice for [Job] at [Address]
 
-        Hi [Name],
+      Hi [Name],
 
-        Here's the bill for this afternoon. [Tech name] replaced the [part] and tested the [system] before leaving.
+      Thanks for having us at [Address]. The invoice for [Job] is attached:
 
-        Labor: [Amount]
-        Parts: [Amount], covered for [length]
-        Total: [Amount]
+      Labor: [Amount]
+      Parts: [Amount]
+      Tax: [Amount]
+      Total: [Amount], due [Date]
 
-        Keep this email for the warranty. If the problem comes back, call [Phone] and mention the invoice number.
+      Your warranty covers [what] until [Date]. Please keep this email, since it's your proof of the work.
 
-        [Business]
-    - title: "Photographer"
-      text: |
-        Subject: Your gallery's ready, and so is the invoice
+      [Your name], [Phone]
+  - title: Freelance creative work
+    text: |
+      Subject: Invoice for [Project] and your final files
 
-        Hi [Name],
+      Hi [Name],
 
-        I've finished editing [Event]. I had a hard time choosing.
+      The final [design, article, edit] is ready, and I've enjoyed this one.
 
-        The balance is [Amount], and the invoice is attached. Once it's paid, this link will open the full gallery: [Link]. There's a peek at three of them below while you wait.
+      Invoice [Number] for [Amount] is attached. As our agreement says, the full usage rights pass to you once it's paid. The high-resolution files are here: [Link]
 
-        [Your name]
-    - title: "Designer or web developer"
-      text: |
-        Subject: [Project] is live. Invoice attached
+      I'd love to see it when it goes live.
 
-        Hi [Name],
+      [Your name]
+  - title: Class, course or membership
+    text: |
+      Subject: Your place on [Course], starting [Date]
 
-        It's up, it's working, and I've sent you the logins separately.
+      Hi [Name],
 
-        The final invoice is attached at [Amount], due [Date]. I'm on hand for small fixes until [Date] at no charge. After that, it's [Amount] an hour.
+      We're happy to have you on [Course]. Your invoice for [Amount] is attached, and your place is held until [Date].
 
-        [Your name]
-    - title: "Consultant"
-      text: |
-        Subject: Invoice [Number]: [Topic] workshop, [Date]
+      Pay here: [Link]
+      First session: [Day] at [Time], [Location or link]
+      Bring: [Items]
 
-        Hi [Name],
-
-        Thank you for having me on [Day]. Your team asked better questions than I'm used to.
-
-        The invoice for the workshop and prep is attached, at [Amount]. The slides and my notes are here: [Link]
-
-        [Your name]
-    - title: "Law firm"
-      text: |
-        Subject: Statement for your matter, [Reference]
-
-        Dear [Name],
-
-        Your statement for [Month] is attached. It shows the time spent, any expenses and what remains in your trust account.
-
-        Amount due: [Amount]
-        Due date: [Date]
-
-        If any entry is unclear, please ask. You won't be billed for that conversation.
-
-        [Your name]
-        [Firm]
-    - title: "Landscaper or lawn care"
-      text: |
-        Subject: [Month] mowing, [Address]
-
-        Hi [Name],
-
-        We came by [number] times in [Month]. The bill's [Amount], due on [Date].
-
-        While we were there, we noticed [something in the yard]. Nothing urgent, and I can price it if you'd like.
-
-        Pay here: [Link]
-
-        [Your name]
-        [Business]
-    - title: "Caterer"
-      text: |
-        Subject: Final numbers for [Event]
-
-        Hi [Name],
-
-        What a lovely group. Here's how the final bill worked out:
-
-        [Number] guests at [Amount]
-        [Extra hour / rentals]: [Amount]
-        Less your deposit: [Amount]
-        To pay: [Amount] by [Date]
-
-        We left the leftover [cake] in your fridge, on the second shelf.
-
-        [Your name]
-    - title: "Tutor or coach"
-      text: |
-        Subject: Invoice for [number] sessions
-
-        Hi [Name],
-
-        Here's the invoice for this block of [number] sessions, at [Amount].
-
-        [Student name] has come a long way with [skill]. For the next block, I'd like to work on [skill]. Shall I keep the same time for you?
-
-        [Your name]
+      See you there,
+      [Business]
 faqs:
-  - q: "What do you write in an email when sending an invoice?"
-    a: "An invoice email should say what the invoice is for, how much it is, and when it's due, then give a link or instructions for paying. Attach the invoice as a PDF. You can add one friendly line about the job, but keep the whole email short enough to fit on a phone screen."
-  - q: "What's a good subject line for an invoice email?"
-    a: "A good invoice subject line includes the invoice number, your business name, and the due date, such as \"Invoice 214 from Hill Plumbing, due May 14.\" Customers search their inbox for invoices later, sometimes months later, so use plain, specific wording."
-  - q: "Should an invoice be a PDF or in the body of the email?"
-    a: "Do both. Put the total, the due date, and the payment link in the email so the customer can pay from a phone, and attach the PDF for their records. An accounts department will almost always want the PDF."
-  - q: "When should I send an invoice?"
-    a: "Send the invoice the day the work is finished, or the next morning. The customer remembers the job and is usually happy with it. For long projects, agree on billing stages at the start so you aren't waiting months for payment."
-  - q: "What's the difference between an invoice and a receipt?"
-    a: "An invoice asks for payment, and a receipt confirms it's been made. Send the invoice when the work or a stage is done, then a receipt when the money arrives. Customers often need both for their taxes."
+- q: "What should I write when I send an invoice?"
+  a: "Say what the invoice is for, how much is due, the date it's due and how to pay. Four short lines will do it. Put the invoice number and your business name in the subject line too, so the client can find the email again months later at tax time."
+- q: "Should an invoice be attached or sent as a link?"
+  a: "Sending both covers most clients. A payment link is quick for a small business owner on a phone, and a PDF is what many accounts departments need to file. If your client's system blocks attachments, the link still gets through, so neither person has to ask you for another copy."
+- q: "When is the best time to send an invoice?"
+  a: "Send it the day the work is finished, or on the same date each month for ongoing work. The value is fresh in the client's mind, and the payment clock starts sooner. An invoice sent two weeks late usually gets paid at least two weeks late."
+- q: "What do net 15 and net 30 mean?"
+  a: "They tell the client how many days they have to pay after the invoice date. Net 30 on an invoice dated March 1 means it's due March 31. Many clients find a real date easier, so write \"due March 31\" in the email even if your contract says net 30."
+- q: "Is an invoice email enough, or do I need an actual invoice?"
+  a: "You'll usually need a proper invoice as well. The email is the cover note, while the invoice is the record both of you use for tax. What it must show depends on where you are, such as a tax number or an address, so check your local tax office's rules or ask your accountant."
 ---
-> **Short answer:** A good invoice email says what the bill is for, the total, the due date, and how to pay, with the PDF attached. For example: "Hi Omar, here's invoice 214 for Tuesday's water heater repair. It's $385, due May 14, and you can pay here: [Link]. Thanks for having us out. Dana, Hill Plumbing."
 
-An invoice email tells the customer what the bill is for, how much they owe, and when to pay. The wording affects how soon you get paid. If the amount is only in an attachment, or the subject line just says "Invoice," a busy customer may leave it for later.
+> **Short answer:** An invoice email needs the invoice number, what it's for, the amount, the due date and a way to pay. A complete one can be this short: "Hi Ana, invoice 114 for your February edits is attached. It's $1,200, due March 15, and you can pay here: [Link]. Reply with any questions." Send it the day the work ends.
 
-With a template, a clear invoice email takes about a minute to write. State what the invoice is for, the amount, and the due date, then thank the customer.
+The faster your client understands an invoice, the sooner it can be paid. A clear email with the invoice attached answers their questions before they have to ask, so the bill moves straight to "approve".
 
-These 52 templates cover the bills most small businesses send in a year: deposits, monthly retainers, invoices for larger companies, corrections, replies to billing questions, and receipts. Eight are written for specific trades. The guide also explains file names, payment terms, and how to protect customers from invoice fraud.
+This page is about sending the invoice itself. You'll find 23 emails for deposits, retainers, final bills, corrections, receipts and more. If the due date has already passed, our [friendly overdue invoice emails](/blog/overdue-invoice-email/) will suit you better.
 
-## What to Put in the Email and What to Put on the Invoice
+We'll use Reel Harbor, a made-up video studio with two partners, to see how the emails work on a real-sized job. They've sold a $6,400 brand film, and the client is a company with a purchasing department.
 
-The email should contain what the customer needs to pay, and the invoice should contain the full details. Repeating the whole bill makes the email long, and writing only "see attached" makes it harder to pay.
+## What Should an Invoice Email Include?
 
-| In the email | On the invoice |
-|---|---|
-| What it's for, in a few words | Each item, with quantity and price |
-| The total | Subtotal, tax, discount, and total |
-| The due date, as a real date | Invoice number, invoice date, and due date |
-| A link to pay | All the ways to pay, with bank details |
-| A line about the job or a thank-you | Your legal business name, address, and tax details |
-| Who to ask | The customer's billing name, address, and PO number |
+Picture the person who opens it. It may be someone in finance who has never heard of you, with forty other invoices waiting. They're thinking: "Who is this? Did we approve it? When does it have to go out?"
 
-A customer who reads only the email can still pay you. The invoice has the details their bookkeeper needs.
+- **A subject line that works as a label.** "Invoice 114 from Reel Harbor, due March 15" can be found by searching any part of it.
+- **The amount and date in the email.** Don't make them open the PDF to learn the basics.
+- **The approval trail.** Mention the quote date, the purchase order (a company's official approval to buy) or the person who signed off.
+- **A way to pay with few steps.** A link is easiest for small clients, and bank details suit bigger ones.
+- **A real person for questions.** A query answered in an hour is a delay avoided.
 
-## What Makes a Good Invoice Email?
+## 23 Invoice Email Templates
 
-- **It works on a small screen.** Customers should be able to read it and pay from a phone without opening a PDF.
-- **It gives a date.** "Due May 14" is clear. "Due in 30 days" makes customers check when you sent the invoice.
-- **It goes to the person who pays.** Your contact may not know how bills get approved.
-- **It covers one bill.** If you're sending three, use three emails or list all three totals clearly.
-- **It matches your usual tone.** If you've been friendly throughout the job, keep the same tone in the invoice email.
+### Simple invoice emails
 
-## 52 Invoice Email Templates
+[[TPL basic]]
 
-"Everyday invoice email" covers most of what you'll send. Use the others when a bill needs more explanation.
+### Deposit, milestone and retainer invoice emails
 
-### Standard invoice emails
+Splitting a bigger job into stages keeps money coming in while you work. Reel Harbor bills its $6,400 film in three parts:
 
-[[TPL standard]]
+| Invoice | Share | Amount | Sent when |
+|---|---|---|---|
+| Deposit | 40% | $2,560 | The quote is approved |
+| Milestone | 30% | $1,920 | Filming is finished |
+| Final | 30% | $1,920 | The client approves the edit |
 
-### Deposits, stages, and final bills
+If the client disappears after filming, the studio already has $4,480 in hand or on the way, and only the last $1,920 is still to be billed.
 
 [[TPL stages]]
 
-### Monthly and repeat billing
+[[PROMO]]
 
-[[TPL regular]]
+### Invoice emails for companies and overseas clients
 
-### Invoices for larger companies
+Ask for the billing details before you send anything. It's the cheapest way to avoid a two-week delay.
 
 [[TPL company]]
 
-[[PROMO]]
+### Emails for corrections and price changes
 
-### Invoices that need a short explanation
+When you've made a mistake, a short and direct note is best. Clients tend to forgive an error quickly if the fix is in the same email.
 
-[[TPL tricky]]
+[[TPL changes]]
 
-### Corrections, credits, and copies
+### Receipts, autopay and new bank details
 
-[[TPL fixes]]
+Take care with the bank details email. Criminals do impersonate suppliers this way, so inviting a phone call protects your client and your money.
 
-### Replies to billing questions
+[[TPL paid]]
 
-[[TPL answers]]
-
-### After the customer pays
-
-[[TPL receipts]]
-
-### Invoice emails for eight trades and services
+### Invoice emails by type of work
 
 [[TPL trades]]
 
-![The Morning Telos team page, where Cyrus writes emails and Archon connects your apps (example data)](/img/blog/shots/morning-telos-team.webp)
-
 [[MANUAL]]
 
-## How to Name an Invoice File
+![An email with a reply drafted and a Send button, in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
-Give each invoice file a specific name, because many businesses send files called "invoice.pdf." A clear name helps your customer and their accountant find yours when they do the books.
+## Invoice Email Subject Lines
 
-Use this pattern: **your business, the invoice number, then the month.** For example, "Hill-Plumbing-214-2027-05.pdf." Use the same number in the subject line, the file name, and the payment reference, so the customer can find the invoice from any of the three.
+A subject line for an invoice has one job: being easy to find. Here are some to copy.
 
-Keep your own copies organized, too. In the US, the IRS counts invoices among the [records that support your income and expenses](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep), and suggests sorting them by year and type.
+| Situation | Subject line |
+|---|---|
+| Any invoice | Invoice [Number] from [Business], due [Date] |
+| Purchase order | PO [PO number]: invoice [Number], [Amount] |
+| Deposit | Deposit to reserve [Start date] |
+| Final bill | Final invoice for [Project] |
+| Correction | Corrected invoice [Number], please use this one |
+| Receipt | Paid: invoice [Number]. Thank you |
 
-## Invoice Payment Terms Explained
+Avoid a subject like "Quick question" or "Hello". It might get opened, but nobody will be able to find it in June.
 
-Customers don't always know what payment terms mean, and some won't ask. If you use one of these terms, put the plain-language version beside it.
+## Checks Before You Send an Invoice
 
-| On the invoice | What it means | When it suits |
-|---|---|---|
-| Due on receipt | Please pay now | Small jobs for homeowners |
-| Net 15 or Net 30 | Pay within 15 or 30 days of the invoice date | Business clients |
-| 2/10 Net 30 | Take 2% off if you pay within 10 days, or pay in full by day 30 | Large bills where you want the money sooner |
-| 50% deposit | Half before the work starts | New clients and custom work |
-| End of month | Pay by the last day of this month | Regular accounts |
+It takes about two minutes, and it can save you a corrected invoice.
 
-## How to Protect Your Customers From Fake Invoices
+1. **Match the name to the contract.** The brand you know may have a longer legal name, such as one ending in "Holdings LLC", and finance may reject anything else.
+2. **Add up the lines yourself.** Software does this well, but it can't tell that you typed 12 hours instead of 1.2.
+3. **Compare it with the quote.** If the number is different, explain why in the email.
+4. **Turn the terms into a date.** "Due March 15" leaves less room for doubt than "net 30".
+5. **Check who's getting it.** Copy your day-to-day contact, so there's someone who can vouch for the work.
 
-In a common invoice scam, a criminal gets into someone's email, or creates an address that looks almost the same, and writes to say "our bank details have changed." The customer then pays the criminal's account.
+Once the invoice is out, make a note of the due date and plan a short reminder for a few days before. Our [payment reminder templates](/blog/payment-reminder-email-templates/) include one for that.
 
-The FBI calls this [business email compromise](https://www.ic3.gov/CrimeInfo/BEC), and its first piece of advice is to confirm any change in account details through a second channel, such as a phone call. You can help your customers do that with three habits:
+## Tools for Sending Invoices
 
-- Put a line on every invoice that says, "We'll never change our bank details by email. If you get a message like that, call us."
-- Tell new customers the same thing in person or on your first call.
-- If you do change banks, phone each customer first, then follow up by email.
+Accounting software such as QuickBooks creates the invoice, records the tax and tracks what's been paid. If you send more than a few a month, it's worth having, because a folder of PDFs can't tell you who still owes you.
 
-## Add an Online Payment Page
+You may also want the request before the invoice to be tidier. [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates) is an agentic marketing platform with online forms, email campaigns and social posts. Its forms can collect a new client's billing address and PO number, and paid plans can take payments and e-signatures. There's a [free plan for one person](https://tryclaritia.com/pricing/), and paid plans start at $59 a month. It won't keep your books, so you'd still need an accounting app beside it.
 
-An online payment page makes invoices easier to pay, because customers don't have to mail a check or type in a long account number.
+## Common Invoice Email Mistakes
 
-Most accounting apps have a payment page built in, so check yours first. If it doesn't, [Claritia](https://tryclaritia.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates), from the team behind Morning Telos, has an [invoice payment form](https://tryclaritia.com/templates/general-invoice-payment?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates) with seven questions. The customer enters the invoice number and amount and pays by card, and the money goes [straight to your own Stripe account](https://tryclaritia.com/integrations/stripe?utm_source=morningtelos&utm_medium=blog&utm_campaign=invoice-email-templates). Claritia doesn't create the invoice for you, and Stripe charges its usual fees. You can try it free for 30 days.
-
-![Claritia homepage, for forms, payments, and emails](/img/blog/shots/claritia.webp)
-
-Morning Telos doesn't create invoices either, but it can help with the work around them. Cyrus drafts the emails, and [Archon](/ai-employees/ai-automation-builder/) links your apps, such as adding a row to your spreadsheet when a job is marked finished.
-
-## What to Do When an Invoice Is Overdue
-
-Wait a day or two after the due date, since payments and emails often cross. Then send a short, friendly note. Our [37 payment reminders](/blog/payment-reminder-email-templates/) range from a first reminder to a final notice.
-
-If customers are often surprised by the price, review what they received before the job. A clear [quote email](/blog/quote-email-templates/) at the start prevents most billing questions at the end.
+- **Waiting for a "billing day".** If you finish on the 3rd and bill on the 30th, you've added 27 days before the clock even starts.
+- **Sending an attachment with no message.** Some people won't open it, which is sensible of them.
+- **Adding a surprise charge.** Even a fair extra feels wrong when it first appears on the bill. Get a yes by email when the work changes.
+- **Asking for payment "when you get a chance".** It's kind, and it moves you to the bottom of the pile. A date is kinder to you both.
 
 [[OFFER]]
 
-## Send Your First Invoice Email Today
+## Send Your Next Invoice Well
 
-Start with a job you finished this week but haven't billed. Copy the first template, fill in the five brackets, and send it today.
+Save the everyday invoice email as a template in your inbox, then add the one for your most common job type. Next time, you'll only fill in a name, a number and a date.
 
-If you'd like help drafting the next ones, [start your free 14-day trial of Morning Telos](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=invoice-email-templates). Cyrus writes invoice emails from the job details you give him. Contractors and trades can see how the team works on the [home services page](/solutions/home-services/).
+If you'd like the drafting done for you, [Morning Telos](/) works with QuickBooks and your own email, and it waits for your approval each time. Agencies and studios can see more on the [agencies page](/solutions/agencies/), and the [14-day free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=invoice-email-templates) doesn't need a card.
+
+Here's to finished work and short waits.

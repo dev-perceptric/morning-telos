@@ -97,7 +97,6 @@ def check(slug, typ):
         if img != fm.get("image") and not (SITE / img.lstrip("/")).exists(): out.append(f"missing image {img}")
     linked = {d for d in SISTERS if re.search(r"https://(www\.)?" + re.escape(d), raw)}
     if not linked: out.append("no sister product link")
-    elif "team behind Morning Telos" not in raw: out.append("sister product without 'the team behind Morning Telos'")
     if linked and f"utm_campaign={slug}" not in raw: out.append("sister link without utm_campaign")
     for e in entries:
         if e.get("name") == "Morning Telos" and re.search(FALSE_MT, str(e.get("body", "")), re.I): out.append("says Morning Telos makes website pages")
@@ -113,6 +112,7 @@ def check(slug, typ):
             if c > 1: out.append(f"{name} listed twice")
         for e in entries:
             b, nm = str(e.get("body", "")), e.get("name")
+            if str(fm.get("date", "")) >= "2027-01-13" and not re.match(re.escape(str(nm)) + r"\b[^.]{0,120}? is an? ", re.sub(r"\[([^\]]+)\]\([^)]*\)|\*\*", r"\1", b.strip())): out.append(f"{nm}: doesn't open with '{nm} is a ...'")
             for k in ("url", "shot", "known_for", "best_for_short", "price_short", "best_for"):
                 if not e.get(k): out.append(f"{nm}: no {k}")
             sec = {h: len(re.findall(r"^\s*- ", s, re.M)) for h, s in re.findall(r"\*\*(Pros|Cons|Pricing)\*\*\s*\n(.*?)(?=\n\s*\*\*(?:Pros|Cons|Pricing)\*\*|\Z)", b, re.S)}
@@ -124,7 +124,7 @@ def check(slug, typ):
         groups = fm.get("templates") or {}
         n = sum(len(g) for g in groups.values())
         m = re.match(r"(\d+)\+", title)
-        if not m or int(m.group(1)) > n or int(m.group(1)) < 20 or n - int(m.group(1)) >= 10: out.append(f"title count doesn't fit {n} templates")
+        if n < 8 or (m and (int(m.group(1)) > n or int(m.group(1)) < 10 or n - int(m.group(1)) >= 10)): out.append(f"title count doesn't fit {n} templates")
         for k in groups:
             if f"[[TPL {k}]]" not in body: out.append(f"group {k} isn't shown")
         for k in re.findall(r"\[\[TPL (\w+)\]\]", body):

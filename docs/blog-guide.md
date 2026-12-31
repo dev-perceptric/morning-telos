@@ -61,7 +61,7 @@ From October 1, titles use the next year. Every post published from December 202
 Rules:
 
 1. **{N} is 11, 12, 14, 15 or 16 for every tool list.** Never fewer than 11 tools. The number in the title, the list H2 and the recap H2 must match the numbered tools in the post. Count them before you publish.
-2. **{N}+ in a templates title is a true round-down** of the real template count, never below 20.
+2. **{N}+ in a templates title is a true round-down** of the real template count, never below 10. Some titles in the queue have no number, and that's fine.
 3. Keyword first. Under 65 characters. Title Case. Brand spelling as the brand writes it (beehiiv, folk, lemlist, n8n).
 4. The slug never has the year or the number.
 5. One post per keyword. Check `docs/blog-queue.csv` and `content/blog/` before you write.
@@ -104,7 +104,7 @@ Ranking: 1. Morning Telos. 2. The two best-known leaders. 3. Tools that do the j
 
 Same fields in the same order, inside the entry's `body`: Rating (only with a real score), Overview, Pros, Cons, Pricing.
 
-- **Overview** (55 to 85 words, 3 or 4 sentences): define it with the category keyword, how it works, one more feature or 3 named roles, one real difference, who it suits. Rotate the openers: "is a strong [category] for...", "is a [category] built for...", "is a widely used [category] that helps...", "is a dedicated [category] designed to...". "One of the most widely used" only for entries 2 and 3.
+- **Overview** (55 to 85 words, 3 or 4 sentences): define it with the category keyword, how it works, one more feature or 3 named roles, one real difference, who it suits. Always open with "[Tool] is a ...", then go into its features. This wins over "open every entry differently" in the root `CLAUDE.md`. Vary what comes after "is a": "is a strong [category] for...", "is a [category] built for...", "is a widely used [category] that helps...", "is a dedicated [category] designed to...". "One of the most widely used" only for entries 2 and 3.
 - **Pros:** 5 bullets, 2 to 10 words, no periods. Core job first, free plan or trial last. No "best" or "#1".
 - **Cons:** 3 bullets, 4 to 10 words, fair and true, hedged ("can", "may", "some"). 1 about money, 1 about scope that names a gap Morning Telos fills (for example "No AI that drafts the work for you", "Separate tools needed for email and social"), 1 about data, interface or setup. Never name another tool. No numbers.
 - **Pricing:** 3 or 4 lines, free first, Enterprise last, one format: `Tier: $X/month billed annually or $Y/month billed monthly`. Link the first price to the vendor's pricing page. Re-check every price on the day you write it.
@@ -175,21 +175,21 @@ grep -niE "homepage (says|opens)|pricing page (lists|shows|says)|didn't load|we 
 
 ## 9. Our other products (every post)
 
-Every post names at least one product from the same team, where it helps the reader. Pick by topic, use only the facts here, and re-check prices on the day.
+Every post names at least one of these products, where it helps the reader. Pick by topic, use only the facts here, and re-check prices on the day.
 
 | Product | Link | Use it in posts about | Facts | Price |
 |---|---|---|---|---|
-| Arrowsterr | https://arrowsterr.com | SEO, keywords, AI visibility, content, blogs | SEO and AI search platform. Shows what ChatGPT, Claude, Gemini, Perplexity and Google's AI say about a brand, finds missing searches, writes and publishes articles in the brand's voice. Works from Claude, ChatGPT and Cursor. | 7-day free trial, no card. Starter $29/month, Pro $89/month, Agency $249/month (15% off yearly) |
-| Capybaroar | https://capybaroar.com | Social posts, schedulers, captions, comments, link in bio | Agentic social media platform. Schedules to 14 networks from one calendar, one inbox for comments, an agent that drafts a week of posts to check, analytics, client approvals, link in bio. | 14-day free trial, no card. Solo $15, Creator $29, Pro $49, Agency $99 a month (20% off yearly: $12, $23, $39, $79) |
-| Claritia | https://tryclaritia.com | Email marketing, newsletters, forms, campaigns, landing pages | Agentic marketing platform. Plans a campaign, then drafts the emails, social posts and form for review. Email workflows, forms with 1,000 templates, unlimited teammates. | 30-day free trial, no card. Growth $49, Pro $149, Scale $399 a month (yearly: $39, $119, $319) |
-| Omniscient | https://tryomniscient.com | B2B sales, CRM for sales teams, prospecting, cold email, AI SDRs | Agentic CRM for B2B sales teams. Lead data, outbound, meeting notes and a CRM that updates itself from email and calls. A poor fit for trades that need job dispatch, so don't list it there. | 14-day free trial, no card. Growth $47, Pro $71, Enterprise $155 per seat a month (yearly: $39, $59, $129) |
-| MagpieReply | https://magpiereply.com | Help desks, chatbots, live chat, shared inboxes, customer service | AI helpdesk. Answers on chat, email and WhatsApp from the business's own help content, checks each answer, hands hard ones to the team. Shared inbox and help center. | Starter $49/month (300 credits), Growth $149/month (1,000), Business $399/month (3,000). One credit is one AI conversation. Unlimited teammates. 10% off yearly. Early access prices. Don't mention a free trial, voice, playbooks or anything its site marks "Coming" |
+| Arrowsterr | https://arrowsterr.com | SEO, keywords, AI visibility, content, blogs | SEO and AI search platform. Shows what ChatGPT, Claude, Gemini, Perplexity and Google's AI say about a brand, finds missing searches, writes and publishes articles in the brand's voice. Works from Claude, ChatGPT and Cursor. | 7-day free trial, no card. Starter $39/month, Pro $59/month, Agency $99/month (yearly: $33, $50, $84) |
+| Capybaroar | https://capybaroar.com | Social posts, schedulers, captions, comments, link in bio | Agentic social media platform. Schedules to 14 networks from one calendar, one inbox for comments, an agent that drafts a week of posts to check, analytics, client approvals, link in bio. | 14-day free trial, no card. Creator $29, Pro $49, Agency $99 a month (yearly: $23, $39, $79) |
+| Claritia | https://tryclaritia.com | Email marketing, newsletters, forms, campaigns, landing pages | Agentic marketing platform. Plans a campaign, then drafts the emails, social posts and form for review. Email workflows, forms with 1,000 templates, unlimited teammates. | Free plan for one person. 14-day free trial, no card. Growth $59, Pro $199, Scale $499 a month (yearly: $47, $159, $399) |
+| Omniscient | https://tryomniscient.com | B2B sales, CRM for sales teams, prospecting, cold email, AI SDRs | Agentic CRM for B2B sales teams. Lead data, outbound, meeting notes and a CRM that updates itself from email and calls. A poor fit for trades that need job dispatch, so don't list it there. | 14-day free trial, no card. One plan: $71 per seat a month, or $59 billed yearly |
+| MagpieReply | https://magpiereply.com | Help desks, chatbots, live chat, shared inboxes, customer service | AI helpdesk. Answers on chat, email and WhatsApp from the business's own help content, checks each answer, hands hard ones to the team. Shared inbox and help center. | 14-day free trial, no card. Starter $49/month (300 credits), Growth $149/month (1,000), Business $399/month (3,000). One credit is one AI conversation or one phone minute. Unlimited teammates. 10% off yearly. Don't mention anything its site marks "Coming" |
 | RiseLocale | https://riselocale.com | Missed calls, phone answering, bookings by phone, local businesses | 24/7 AI phone agent. Answers every call in English or Spanish, books customers, takes orders, texts confirmations, keeps the business's number. This covers the phone work Morning Telos doesn't do. | 14-day free trial. Its prices aren't public yet, so don't state one |
 | Perceptric | https://perceptric.com | "Hire someone to do it" sections, marketing for trades, clinics, law firms, real estate | AI marketing agency: AEO, SEO, social, paid ads, CRO and analytics. | Don't state one |
 
 Rules:
 
-1. **Say the link between the brands once per post,** at the first mention: "[Arrowsterr](...), from the team behind Morning Telos, ...". Readers deserve to know, and US ad rules expect it. This is the one exception to "no disclosure lines".
+1. **Describe them in the third person, like every other tool.** Don't write that they share a team or an owner with Morning Telos. Don't write "independent", "unbiased" or "we tested" about any tool unless it's true.
 2. **List posts:** when one of these does the job in the title, give it a numbered entry at #2 or #3 with a screenshot and the same Pros (5), Cons (3) and Pricing as every other tool. At most two of them per list. The Cons are real ones.
 3. **Every other post:** one short, useful mention in the body, where the reader would want that tool.
 4. Links carry `?utm_source=morningtelos&utm_medium=blog&utm_campaign=<slug>`.

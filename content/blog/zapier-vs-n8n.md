@@ -1,175 +1,168 @@
 ---
 title: "Zapier vs n8n: Which Automation Tool Is Best? (2027)"
-description: "Zapier vs n8n in 2027: compare hosted Zaps with a self-hostable workflow builder on app connections, task and execution pricing, AI agents, users, and setup."
+description: "Zapier vs n8n compared for 2027: ease of use, pricing by task or by run, self-hosting, AI agents, and which tool suits a team without a developer."
 category: comparisons
-date: 2027-02-19
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-02-19'
+cover: Zapier vs n8n
 image: /img/blog/zapier-vs-n8n.webp
-image_alt: "Statue of Alexander beside screenshots of Zapier and n8n"
-team: [alexander, midas]
+image_alt: "Zapier vs n8n, over a pixel sunrise"
+team:
+- archon
+- irene
 faqs:
-  - q: "Is Zapier better than n8n?"
-    a: "It depends on who will build and run your automations. Zapier is better for owners and office teams who want simple workflows, 10,000+ apps, and nothing to host. n8n is better for technical teams who want code steps, AI agents, unlimited users, and the choice to run everything on their own server."
-  - q: "Which is cheaper, Zapier or n8n?"
-    a: "Zapier Professional starts from $19.99/month billed yearly for 750 tasks a month. n8n Starter costs $20/month billed annually for 2,500 workflow executions, and n8n counts a whole run as one execution. n8n's Community Edition is free if you host it yourself, while Zapier's Free plan includes 100 tasks a month."
-  - q: "Can I switch from Zapier to n8n?"
-    a: "Yes, but expect to rebuild your workflows one at a time. List your Zaps, start with the ones that run most, and rebuild them in n8n's visual builder. Check that each app you use has a built-in n8n node, or plan to connect it through its API over HTTP. Run both side by side for a week before you turn the old Zaps off."
-  - q: "Does Zapier or n8n have a free plan?"
-    a: "Both have a free option. Zapier's Free plan costs $0 and includes Zapier MCP, two-step Zaps, and 100 tasks a month. n8n's Community Edition is free to download and host on your own server. Zapier also offers a 14-day Professional trial, and n8n offers a free trial of its paid plans, both with no credit card."
-  - q: "Which is best for small businesses that need more than automation?"
-    a: "Morning Telos is the best fit for most small businesses that need more than automation. It's an AI team that works in the email, calendar, and CRM you already use. It handles lead replies, quote follow-ups, and weekly reports with nothing to build. For syncing data between two niche apps, Zapier is the better choice."
+- q: Is n8n better than Zapier?
+  a: It's better for technical teams that want custom code, their own server, or long workflows at a steady price. Zapier is better for people who'd like something working by lunchtime, and for its much longer app list. The clearest test is to ask who will fix it when it stops. If that person knows a little code, n8n is a good match.
+- q: Which costs less, Zapier or n8n?
+  a: They start at almost the same price, $19.99 a month for Zapier Professional and $20 for n8n Starter, both billed yearly. Zapier's covers 750 actions and n8n's covers 2,500 full runs of any length. So n8n usually costs less for long or busy workflows, and Zapier's free plan is the cheapest for a couple of tiny ones.
+- q: Can a beginner learn n8n?
+  a: Yes, with some patience. The visual editor is clear, and templates help you start. Expect to meet terms such as JSON, which is a common way of formatting data, and credentials set up in other systems. Many beginners do well by starting on n8n Cloud, so they can learn the workflows without also learning to run a server.
+- q: Does n8n have a free plan like Zapier's?
+  a: It works differently. Zapier has a free online plan with 100 tasks a month. n8n offers a free edition that you install and look after yourself, with no monthly cap on runs. n8n's own cloud service is paid after a 14-day trial, which includes 1,000 runs and doesn't need a card.
+- q: What if my team needs help with work beyond automation?
+  a: Morning Telos is worth a look in that case. It builds automations from a chat message, and it also sorts email, drafts replies, prepares meetings, and follows up on quotes for one team price. For heavy data work or anything that needs custom code, n8n is the better tool, and the two can happily sit side by side.
 offer:
-  kicker: "Morning Telos"
-  title: "Get the work done without building workflows"
-  text: "Morning Telos gives you 8 AI employees who reply to leads, follow up on quotes, and run weekly jobs in your own apps."
+  kicker: Morning Telos
+  title: One assistant for the work around the workflow
+  text: Telos builds the automation from your description, then helps with the emails, meetings, and follow-ups it creates.
   points:
-    - "No workflows to build or fix"
-    - "Routines run jobs on a schedule"
-    - "All eight AI employees included"
-    - "14-day free trial, no card"
-  cta: "Start your free trial"
+  - No canvas and no code
+  - Drafts replies for your OK
+  - Same price for the whole team
+  - 14-day free trial, no card
+  cta: Start your free trial
 ---
-> **Short answer:** Choose Zapier if you want the easiest way to connect 10,000+ apps, with nothing to install or host. Choose n8n if you have someone technical, want code steps and AI agents, and prefer to run it on your own server. For small businesses that want lead replies and follow-ups done without building anything, Morning Telos is the stronger choice.
 
-Zapier and n8n are workflow automation tools that connect your apps, but they suit different users. Zapier runs automated workflows, called Zaps, for you in the cloud. n8n lets you build workflows and AI agents in the cloud or on your own server.
+> **Short answer:** Choose Zapier if nobody on your team writes code and you'd like a workflow running today. Choose n8n if you have a technical person and want long workflows, custom code, or your own server. If you'd rather describe the job than build it, Morning Telos is a third route.
 
-This comparison is for owners and small teams deciding which one to use for daily work. It covers hosting, usage limits, pricing, app connections, AI agents, and user limits.
+Zapier and n8n are both automation tools, and they were made for different people. Zapier was made so that anyone in an office could connect two apps. n8n was made so that a technical person never hits a wall.
 
-It also explains when a small business may not need a workflow builder.
+That one difference explains almost everything else: the price, the learning curve, and who gets the message when something stops working.
 
-**Zapier is a hosted automation service that links 10,000+ apps through step-by-step Zaps and counts usage in tasks, while n8n is a visual workflow builder with code steps that you can host yourself for free and that counts usage per full workflow run.**
+Below, one made-up language school goes through both. You'll see how each handles its enrollments, what the year would cost, and when a school like that would be happier with neither.
+
+**Zapier is a hosted automation service for non-technical teams that charges per action, while n8n is a source-available workflow platform for technical teams that charges per full run or can be hosted on your own server.**
 
 ## Zapier vs n8n at a Glance
 
 | | Zapier | n8n |
 |---|---|---|
-| Best for | Owners and office teams who want easy setup and a very large app list | Technical teams who want control, code, and AI agents |
-| Starting price | [From $19.99/month billed yearly](https://zapier.com/pricing) (Professional) | [$20/month billed annually](https://n8n.io/pricing/) (Starter) |
-| Free plan or trial | Free plan (100 tasks a month) plus a 14-day Professional trial | Free self-hosted Community Edition; free trial of paid plans |
-| Hosting | Zapier runs it for you | Hosted by n8n, or on your own server |
-| App connections | 10,000+ apps | 500+ built-in integrations, plus any API over HTTP |
-| How it counts usage | Tasks, from one shared pool | Full workflow runs (executions) |
-| Users | 25 users on Team | Unlimited users on every plan |
+| Best for | Office teams without a developer | Teams with someone technical |
+| Starting price, billed yearly | [$19.99/month](https://zapier.com/pricing) for 750 tasks | [$20/month](https://n8n.io/pricing/) for 2,500 executions |
+| Free option | 100 tasks a month, online | Community Edition on your own server |
+| App connections | 10,000+ | 2,000+, plus any app with an API |
+| Custom code | Code steps, 1 task each | JavaScript and Python on every plan |
+| Users | 1 on Professional, 25 on Team | Unlimited on every cloud plan |
+| Where it runs | Zapier's servers | n8n's servers or yours |
 
 ![Zapier homepage](/img/blog/shots/zapier.webp)
 
-![n8n homepage](/img/blog/shots/n8n.webp)
+![n8n homepage](/img/blog/shots/n8n-home.webp)
 
-## Cloud Hosting vs Self-Hosting
+## Zapier vs n8n Ease of Use
 
-Zapier is available only as a hosted service, while n8n can be hosted by n8n or by you. This affects how much maintenance you'll do.
+Zapier is much quicker to learn. Harbor Language School, our made-up example, enrolls about 300 students a month through a web form. Its office manager, Inés, would like each new student added to a class list and sent a welcome email in their own language.
 
-With Zapier, you sign up, connect your apps, and build. There's nothing to install, update, or back up. When a Zap breaks, Workflow Manager shows each run step by step and prepares fixes.
+In Zapier, she picks the form, picks Google Sheets, and picks Gmail. Every screen asks one question at a time. She could reasonably have this live within an hour, including a break for coffee.
 
-n8n has two options. Its cloud plans, Starter and Pro, are hosted by n8n, so they work much like Zapier. Its Community Edition is free to download and run on your own server. Your data stays where you store it, and you pay nothing for the software. You do need someone to set up the server, keep it updated, and fix it when it goes down. The Business plan is self-hosted only, and Enterprise can be either.
+In n8n, she sees an empty canvas. She adds a node (n8n's word for a step), connects it to the next one, and looks at the data passing between them. It's more like a workshop than a form. Everything she could want is on the wall, and nobody has laid out the three tools she needs.
 
-**Better choice:** Zapier for owners who don't want to manage servers. n8n for teams with a developer, strict data rules, or a small software budget.
+If Inés has a colleague who likes that sort of thing, n8n becomes the better place quickly. If she doesn't, she'll probably get stuck at the first login screen that mentions "OAuth".
 
-## How Zapier Tasks and n8n Executions Are Counted
-
-Both tools charge by how much your automations run, but they count usage differently. This often decides the total cost.
-
-Zapier counts tasks. Everything you run, from Zaps and AI steps to Zapier MCP and the SDK, uses the same monthly pool. You choose the size of that pool, and the price rises as it grows.
-
-n8n counts executions. One execution is one full run of a workflow, no matter how many steps it has. A workflow that checks a form, looks up the customer, writes a note, and posts to Slack counts once each time it runs. n8n doesn't charge per step or per user.
-
-The longer your workflows are, the more work each n8n execution covers. For short, two-step automations, the difference is smaller.
-
-You may not need either tool for some jobs. For example, sending a new form entry to an email tool is a common first Zap. [Claritia](https://tryclaritia.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zapier-vs-n8n), from the team behind Morning Telos, has forms and email workflows in one place, so that step doesn't use a task or an execution.
-
-**Better choice:** n8n for long workflows with many steps. Zapier for simple jobs where usage is easy to predict.
+**Better fit:** Zapier, for anyone building between other duties.
 
 ## Zapier vs n8n Pricing
 
-Zapier has a free plan and three paid levels. Yearly billing saves 33%.
-
-- **Free:** $0. Two-step Zaps, Zapier MCP, and 100 tasks each month.
-- **Professional:** [From $19.99/month billed yearly](https://zapier.com/pricing) or from $29.99/month billed monthly. Multi-step Zaps, webhooks, and premium apps, starting at 750 tasks a month.
-- **Team:** From $69/month billed yearly or from $103.50/month billed monthly. Up to 25 users, shared Zaps, and SAML SSO, starting at 2,000 tasks a month.
-- **Enterprise:** Custom pricing, contact sales. No limit on users, plus admin controls and yearly task limits.
-
-New accounts get a 14-day free trial of Professional with no credit card.
+Both start near $20 a month, so the entry price tells you very little. What matters is that Zapier counts each action and n8n counts the whole run as one.
 
 ![Zapier plans page](/img/blog/shots/zapier-pricing.webp)
 
-n8n has a free self-hosted edition and four paid levels. Annual billing saves 17%.
+**Zapier plans**
 
-- **Community Edition:** [$0](https://n8n.io/pricing/), self-hosted
-- **Starter:** $20/month billed annually or $24/month billed monthly, with 2,500 workflow executions, hosted by n8n
-- **Pro:** $50/month billed annually or $60/month billed monthly, with 10,000 workflow executions, hosted by n8n
-- **Business:** $800/month billed annually or $960/month billed monthly, with 40,000 workflow executions, self-hosted only, SSO, and Git version control
-- **Enterprise:** Custom pricing, contact sales, hosted by n8n or self-hosted
+- **Free:** [$0](https://zapier.com/pricing) with 100 tasks a month and two-step Zaps
+- **Professional:** From $19.99/month billed yearly or $29.99/month billed monthly
+- **Team:** From $69/month billed yearly or $103.50/month billed monthly
+- **Enterprise:** Custom pricing, contact sales
 
-Every n8n plan includes unlimited users, workflows, and integrations. Companies with fewer than 20 employees can get 50% off Business through the startup plan. Paid plans come with a free trial and no credit card.
+![n8n plans page](/img/blog/shots/n8n-plans-usd.webp)
 
-![n8n plans page](/img/blog/shots/n8n-pricing.webp)
+**n8n plans**
 
-**Better choice:** n8n for most budgets once workflows grow, since Starter's 2,500 executions cost about the same as Zapier's 750 tasks. Zapier for anyone who wants a free hosted plan. n8n's Business plan is a large price increase, so most small teams will stay on Starter or Pro.
+- **Community Edition:** $0, on your own server
+- **Starter:** [$20/month](https://n8n.io/pricing/) billed yearly or $24/month billed monthly, with 2,500 executions
+- **Pro:** $50/month billed yearly or $60/month billed monthly, with 10,000 executions
+- **Business:** $800/month billed yearly or $960/month billed monthly, on your own server
+- **Enterprise:** Custom pricing, contact sales
 
-## App Connections
+### The School's Bill in Both Tools
 
-Zapier connects to more than 10,000 apps. Gmail, Slack, Salesforce, and HubSpot are included, along with AI assistants like Claude and ChatGPT. For a small business, that usually means every app you use already has a ready connection, including niche ones.
+Suppose Harbor's workflow grows. Each enrollment now updates the class list, creates an invoice, translates a welcome note with an AI step, sends the email, and tells the teacher. That's five actions.
 
-n8n has 500+ built-in integrations, such as Slack, Jira, and Notion. For anything else, it can call any API over HTTP. That covers almost any tool with an API, but you need someone who can work with API documentation.
+- **On Zapier:** 300 students times 5 actions is 1,500 tasks. That's the $39 size of Professional, billed yearly, with a standard AI model.
+- **On n8n:** 300 students are 300 executions. Starter at $20 covers it eight times over. The AI model is billed by its own provider if you use your own key.
 
-**Better choice:** Zapier for the number of ready-made connections. n8n works well if your apps are popular or you have a developer.
+Over a year, that's $468 against $240. The $228 difference is real money, and it's also roughly four hours of a freelance developer at $60 an hour. If n8n needs more help than that, the saving is gone.
 
-## Building Workflows
+**Better fit:** n8n, once workflows are long or busy. Zapier, while they're few and short. You'll find the fine print in our guides to [Zapier pricing](/blog/zapier-pricing/) and [n8n pricing](/blog/n8n-pricing/).
 
-Zapier builds workflows as a list of steps. A Zap runs when something happens in one app, or on a schedule, and then completes the steps you chose. You can also ask an AI assistant like Claude or ChatGPT to build a Zap from a plain description, and the finished Zap then runs on Zapier. Zapier Tables stores any data your Zaps need.
+## Self-Hosting and Your Data
 
-n8n uses a visual builder where you place steps on a canvas and connect them. When a built-in step can't do what you need, you add a code step in JavaScript or Python. Run history and logs show what each workflow did and why.
+Only n8n lets you run the software yourself. For some organizations, that settles the matter. If a contract says student records can't leave your own systems, a hosted service may be ruled out before you've compared a single feature.
 
-**Better choice:** Zapier for people who don't write code. n8n for people who do, or who want full control over every step.
+The Community Edition is free for use inside your business. In return, you look after the server, the updates, and the backups, and n8n [recommends it for experienced people](https://docs.n8n.io/hosting/installation/docker/) only. An automation server holds the keys to your email and your customer list, so it deserves proper care.
 
-## AI Agents and Approvals
+On n8n Cloud, data is stored in Frankfurt, Germany, which can please European customers. Zapier is hosted for you, with SOC 2 Type II and SOC 3 security reports, which are written by outside auditors.
 
-Both tools let AI complete tasks inside your automations.
+**Better fit:** n8n, if where the data lives is a firm rule.
 
-AI by Zapier steps can analyze and write data while a Zap runs. Through Zapier MCP and the SDK, outside agents like Claude and ChatGPT can act in any of the 10,000+ apps. When a run fails, Zapier identifies the cause and suggests a fix. To compare Zapier's own AI agents with a ready-made AI team, read [Morning Telos vs Zapier Agents](/blog/morning-telos-vs-zapier-agents/).
+## Zapier vs n8n App Connections
 
-n8n has an AI Agent node, MCP support, and human approval for tool calls, so an agent can pause and ask a person before it acts. You can connect any AI model. Paid cloud plans include Assistant credits and AI models that work without your own API keys. Evaluations and logs show every decision an agent made, which helps you find the cause of a problem.
+Zapier connects to more than 10,000 apps. n8n lists over 2,000, and then hands you a general-purpose step that can talk to almost any service with an API, which is the doorway software uses to share data.
 
-**Better choice:** n8n for building AI agents with approvals and testing. Zapier for adding an AI step to a simple workflow.
+For a developer, that step makes n8n's list close to endless. For Inés, a missing app is a missing app. So this section has two honest answers, depending on who's sitting at the desk.
 
-## Team Access and User Limits
+**Better fit:** Zapier, unless you're comfortable reading API instructions.
 
-Zapier's user limit depends on the plan. Team includes 25 users, shared Zaps, and SAML SSO, and Enterprise removes the user limit and adds admin controls.
+## Zapier vs n8n for AI Agents
 
-n8n includes unlimited users on every plan, even Starter. Business adds SSO and Git version control, which lets a team track changes to workflows the way developers track code.
+An AI agent is a step that decides what to do next, instead of following a fixed list. n8n gives you a lot of control here. You choose the model, the tools it may use, and the moments when a person has to approve something. You can also open any step afterwards and see why it did what it did.
 
-**Better choice:** n8n for teams that keep adding people. Zapier for teams that want SSO without running their own server.
+Zapier takes the opposite approach. You can stay in Claude or ChatGPT, describe what you want, and have your assistant build and run it through Zapier. AI steps inside a Zap cost 1, 3, or 5 tasks, so you'll know the price in advance.
 
-To compare Zapier with another visual builder, see the [Zapier vs Make](/blog/zapier-vs-make/) guide.
+**Better fit:** n8n, for building an agent you want to inspect closely. Zapier, for adding a little AI to ordinary work.
+
+## A Third Choice for Teams Without a Builder
+
+Both tools assume somebody will build and look after the workflows. What if that person doesn't exist?
+
+Morning Telos is an AI assistant that a whole team shares, and building automations is one of its jobs. Inés could type, "When a student enrolls, add them to the class sheet and draft a welcome email in their language." [Telos builds it](/ai-employees/ai-automation-builder/), runs a test, and keeps it off until she's happy.
+
+![An automation Telos built, ready to test or turn on, in the Morning Telos app (example data)](/img/blog/shots/app-automation.webp)
+
+What happens next is where it helps most. A parent replies to ask whether the Tuesday class has space. Telos sees the email, drafts an answer, and leaves it for Inés to approve, so the conversation keeps moving after the workflow has finished.
+
+It has no custom code and can't run on your own server, and with 650+ apps it has the shortest list of the three. The price is [$59 a month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-n8n) for everyone, with 4,000 credits included.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-n8n)**
 
-## An Alternative to Building Workflows
+If the messages you'd like to automate are mostly student or customer questions, a dedicated helpdesk may suit you better still. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=zapier-vs-n8n) answers them from your own help pages by chat and email, and passes the tricky ones to a person.
 
-With Zapier or n8n, someone has to design each workflow, test it, and fix it when an app changes. Many small businesses only need the result, such as a fast reply to every lead and a follow-up on every open quote.
+## Which Should You Choose: Zapier or n8n?
 
-Morning Telos gives a small business 8 AI employees with set jobs, so there's no workflow to build. [Midas, the AI sales rep](/ai-employees/ai-sales-rep/), answers each new lead, sets up the call, and follows up on every open quote from your own Gmail or Outlook. He updates HubSpot, Pipedrive, or Salesforce, or keeps a Leads list if you have no CRM. [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/), uses real numbers from your connected apps to answer questions about the business, then assigns each job to the right AI employee.
+Read these and notice which one sounds like your office.
 
-![Morning Telos Routines page with the jobs the team runs on a schedule (sample data)](/img/blog/shots/morning-telos-routines.webp)
+- **"I need this done by Friday, and I'm the only one doing it."** Zapier.
+- **"Our workflows have fifteen steps, and Sam enjoys JavaScript."** n8n Cloud.
+- **"The data can't leave our server."** n8n, self-hosted.
+- **"I don't mind how it works. I'd like the emails answered."** Morning Telos.
 
-Routines cover many of the jobs owners build in Zapier or n8n. A Routine repeats a job on a schedule, such as a Monday report or a weekly plan of posts. Each job follows a Skill, a playbook you can copy and edit. Apps connect in one click, with no API keys to paste.
-
-Morning Telos has limits here. It isn't a workflow builder or a custom agent builder, and its app list is fixed: Gmail, Outlook, Slack, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, and the main social networks. If you need to sync data between two niche apps, Zapier or n8n is the right tool. The plan is $59/month with 4,000 AI credits, and the 14-day free trial needs no card. For more options, see the list of [Zapier alternatives for small business](/blog/best-zapier-alternatives-for-small-business/).
-
-## Which Should You Choose, Zapier or n8n?
-
-- **Choose Zapier if:** you want fast setup, need a ready connection for almost any app, and don't want to manage a server.
-- **Choose Zapier's Free plan if:** you have one or two simple two-step jobs and want to stay at $0.
-- **Choose n8n if:** you have a developer, want code steps or AI agents with approvals, and run long workflows that would use many tasks.
-- **Choose n8n Community Edition if:** you want to host it yourself for free and keep your data on your own server.
-- **Choose Morning Telos if:** you want AI employees to reply to leads and follow up on quotes, and you don't want to build workflows.
+It's also fine to start on Zapier and move later. A good sign that it's time is a bill above $100 a month, together with somebody on the team who's curious about how things work underneath.
 
 [[OFFER]]
 
 ## Conclusion
 
-Zapier is the easier choice, because it's fully hosted and has the most app connections. n8n is the more flexible builder, with code, AI agents, unlimited users, and the option to host it yourself.
+Zapier saves you time while you're building, and n8n saves you money and gives you freedom once you know how. The right one depends less on features than on who will look after it in six months.
 
-Both need someone to build and maintain every workflow. If you want lead replies, quote follow-ups, and weekly reports done without that work, choose [Morning Telos](/). Its eight AI employees cover sales, support, scheduling, and marketing for one flat monthly price.
+If the answer is "nobody, really", that's useful to know now. [Morning Telos](/) builds and runs automations from plain requests and helps with the messages around them, and you can [try it free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-n8n).
 
-You can try it free for 14 days with no card. Connect your inbox first, and start with your newest leads and open quotes.
+Choose one workflow, give it a week, and see who ends up fixing it. That small experiment will answer the question better than we can, and it's a good week's work either way.

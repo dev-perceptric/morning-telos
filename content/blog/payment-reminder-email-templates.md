@@ -1,615 +1,456 @@
 ---
-title: "35+ Payment Reminder Email Templates (Copy & Paste)"
-description: "Copy 37 payment reminder email templates, from a friendly reminder before the due date to a final notice, plus payment plans, late fees, and a schedule."
+title: "21+ Payment Reminder Email Templates (Copy & Paste)"
+description: "Payment reminder emails for every stage, from a week before the due date to the final notice, with a schedule, phone script and late fee examples."
 category: templates
-date: 2027-03-04
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-03-04'
+cover: Payment reminder emails
 image: /img/blog/payment-reminder-email-templates.webp
-image_alt: "Statue of Cyrus beside sample templates from this post"
-team: [cyrus, alexander]
+image_alt: "Payment reminder emails, over a pixel sunrise"
+team:
+- cyrus
+- archon
 manual:
-  title: "Payment reminders, drafted for you"
-  text: "Ask Cyrus to draft a reminder for any overdue invoice. He matches the tone you want, and you can edit a line before it's sent."
-  link_text: "See how Cyrus helps"
-  link: "/ai-employees/ai-email-marketing/"
+  title: Losing track of who's at which stage?
+  text: One client needs a first nudge and another is ready for a call. Telos can check your open invoices twice a week and draft the right reminder for each.
+  link_text: See how the reminders get built
+  link: /ai-employees/ai-automation-builder/
 offer:
-  kicker: "Morning Telos"
-  title: "Follow-up on unpaid invoices"
-  text: "Alexander identifies unpaid invoices in the tools you've connected, and Cyrus drafts a reminder in the right tone."
+  kicker: Morning Telos
+  title: Reminders that go out on schedule
+  text: Choose your days and your wording once. Telos checks QuickBooks for open invoices, drafts the reminder for each stage and waits for your yes.
   points:
-    - "Overdue invoices identified for you"
-    - "Friendly, firm, and final versions"
-    - "Sent from your own Gmail or Outlook"
-    - "14-day free trial, no card"
-  cta: "Start your free trial"
-promo: "Payment reminders are easier to edit than to write. In Morning Telos, you can ask [Cyrus](/ai-employees/ai-email-marketing/) for \"something kind to the Hendersons, they're ten days late,\" and he drafts the email for you."
+  - Reminders before and after the due date
+  - Open invoices read from QuickBooks
+  - Runs on the days you choose
+  - You approve each email
+  cta: Start your free trial
+  side_title: Put reminders on a schedule
+  side_text: Telos drafts each one at the right time.
+promo: "You can describe your schedule to [Telos](/ai-employees/ai-automation-builder/) in a chat, such as \"three days before, then day 3, 7 and 14\", and it'll draft each reminder for you to approve."
 templates:
   before:
-    - title: "A week before it's due"
-      text: |
-        Subject: Invoice [Number] is due [Date]
+  - title: 7 days before the due date
+    text: |
+      Subject: Coming up: invoice [Number], due [Date]
 
-        Hi [Name],
+      Hi [Name],
 
-        A quick heads-up that invoice [Number] for [Amount] is due next [Day], [Date].
+      A heads-up that invoice [Number] for [Amount] is due next [Day], [Date].
 
-        It's attached again here, and you can pay online at [Link].
+      If it still needs someone's approval, this week is a good time to ask. The invoice is here: [Link]
 
-        If anything on it needs changing, now's a good time to tell me.
+      Thanks,
+      [Your name]
+  - title: 3 days before the due date
+    text: |
+      Subject: Invoice [Number] is due on [Day]
 
-        Thanks,
-        [Your name]
-        [Business]
-    - title: "A large bill, two weeks ahead"
-      text: |
-        Subject: [Amount] due on [Date]
+      Hi [Name],
 
-        Hi [Name],
+      Invoice [Number], [Amount], is due this [Day].
 
-        The final payment for [Project] is due on [Date]. It's a big one, so I wanted to give you time to plan for it.
+      Pay online: [Link]
+      Bank transfer: [Details], reference [Number]
 
-        If your bank has a daily limit, you may need to raise it or send it in two parts. Either is fine with me.
+      Already arranged? Then you're all set, and thank you.
 
-        Bank details are on the invoice, and they haven't changed.
+      [Your name]
+  - title: Large bill, two weeks ahead
+    text: |
+      Subject: Planning for [Amount] on [Date]
 
-        [Your name]
-    - title: "Due today"
-      text: |
-        Subject: Due today: invoice [Number]
+      Hi [Name],
 
-        Hi [Name],
+      The [Project] balance of [Amount] is due on [Date]. Since it's a bigger one, I wanted to give you plenty of notice.
 
-        Invoice [Number] for [Amount] is due today. If it's already on its way, thank you, and please ignore this.
+      Does your bank have a daily transfer limit? If so, two payments are fine. Please put [Invoice number] on both.
 
-        If not, here's the link: [Link]
+      [Your name]
+  - title: Before an automatic payment
+    text: |
+      Subject: We'll charge your card on [Date]
 
-        [Your name]
-    - title: "First payment on a new account"
-      text: |
-        Subject: How our billing works
+      Hi [Name],
 
-        Hi [Name],
+      Your [Plan or service] renews on [Date], and we'll charge [Amount] to the card ending in [Last four digits].
 
-        Your first invoice is due on [Date], so here's how we do things.
+      Need to change the card or the plan? You can do it here until [Date]: [Link]
 
-        We bill on the [day] of each month, and payment's due [number] days later. You'll get a note from me a few days before, and one more if it slips past. After that I'll call, in case something's wrong.
+      [Business]
+  due:
+  - title: On the due date
+    text: |
+      Subject: Due today: invoice [Number]
 
-        [Link to pay]
+      Hi [Name],
 
-        [Your name]
-  late:
-    - title: "One or two days late"
-      text: |
-        Subject: Did this one get buried?
+      Invoice [Number] for [Amount] is due today. This link takes you straight to payment: [Link]
 
-        Hi [Name],
+      If you've sent it already, thank you, and please ignore this.
 
-        Invoice [Number] for [Amount] was due on [Day], and I haven't seen it come in. It may well have crossed with this email.
+      [Your name]
+  - title: The card payment didn't go through
+    text: |
+      Subject: Your payment didn't go through
 
-        If it got buried, here it is again: [Link]
+      Hi [Name],
 
-        Thanks,
-        [Your name]
-    - title: "A week late"
-      text: |
-        Subject: Invoice [Number], now a week past due
+      We tried to take [Amount] today and the bank declined it. That's often an expired card or a security check.
 
-        Hi [Name],
+      You can update your card here: [Link]. We'll try again on [Date], and your service carries on as normal until then.
 
-        I'm following up on invoice [Number] for [Service], which was due on [Date]. The balance is [Amount].
+      [Business]
+  early:
+  - title: Day 3, a light nudge
+    text: |
+      Subject: Invoice [Number] was due on [Day]
 
-        Could you let me know what day to expect it? If you've sent it already, tell me the date and I'll look out for it.
+      Hi [Name],
 
-        [Your name]
-        [Business], [Phone]
-    - title: "Two lines"
-      text: |
-        Subject: [Amount] outstanding
+      Invoice [Number] ([Amount]) passed its due date on [Day]. Could you let me know when to expect it?
 
-        Hi [Name], invoice [Number] from [Date] is still open at [Amount]. Can you pay it this week, or is there something you need from me first?
+      Here it is again: [Link]
 
-        [Your name]
-    - title: "Two weeks late"
-      text: |
-        Subject: Can you update me on invoice [Number]?
+      [Your name]
+  - title: Day 7, ask for a date
+    text: |
+      Subject: When will invoice [Number] be paid?
 
-        Hi [Name],
+      Hi [Name],
 
-        I've written twice about invoice [Number], and I haven't heard back. It's now two weeks late.
+      Invoice [Number] for [Amount] is now a week late. I'm planning our own bills, so a date would really help.
 
-        I'd like to understand what's happening. Is it waiting for approval, is there a problem with the work, or is money tight at the moment? I can help with any of those if I know.
+      Could you reply with one of these?
+      - It's paid, on [Date]
+      - It'll be paid on [Date]
+      - There's a problem, and it's [Problem]
 
-        Please reply by [Day].
+      Thank you,
+      [Your name]
+  - title: Day 14, second reminder
+    text: |
+      Subject: Second reminder: invoice [Number], 14 days late
 
-        [Your name]
-    - title: "A month late"
-      text: |
-        Subject: Invoice [Number] is 30 days overdue
+      Hi [Name],
 
-        Hi [Name],
+      I wrote on [Date] and [Date] about invoice [Number] and haven't had an answer.
 
-        Invoice [Number] for [Amount] has been overdue since [Date]. I've sent reminders on [Date] and [Date].
+      Amount due: [Amount]
+      Original due date: [Date]
+      Pay here: [Link]
 
-        Please pay the full balance by [Date], or call me before then on [Phone] so we can agree on a plan.
+      Please pay it, or tell me what's holding it up, by [Date]. I'll call you on [Day] if we haven't spoken.
 
-        I've attached the invoice and our signed agreement for reference.
+      [Your name]
+      [Phone]
+  - title: Several invoices late at once
+    text: |
+      Subject: Statement for [Company]: [Total] due
 
-        [Your name]
-        [Business]
+      Hi [Name],
+
+      Here's where your account stands on [Date]:
+
+      [Invoice] | [Amount] | due [Date] | [Number] days late
+      [Invoice] | [Amount] | due [Date] | [Number] days late
+      [Invoice] | [Amount] | not due until [Date]
+
+      Late now: [Total]
+
+      Please start with the oldest one. If paying the full amount this week isn't possible, call me and we'll agree on dates.
+
+      [Your name]
+  phone:
+  - title: Call script
+    text: |
+      "Hi [Name], it's [Your name] from [Business]. Have I caught you at an okay time?
+
+      I'm calling about invoice [Number], for [Amount], which was due on [Date]. I've sent a couple of emails and wanted to make sure they reached you.
+
+      Is there anything stopping it from being paid?"
+
+      (Pause, and let them answer.)
+
+      "Thank you, that helps. So we're saying [Amount] by [Date]. I'll put that in an email now so we both have it."
+  - title: Voicemail
+    text: |
+      "Hi [Name], this is [Your name] from [Business], on [Phone]. I have a quick question about an invoice, and I'd like to help sort it out. Could you call me back by [Day]? Again, that's [Phone]. Thank you."
+  - title: Email after the call
+    text: |
+      Subject: What we agreed about invoice [Number]
+
+      Hi [Name],
+
+      Thanks for talking with me. As agreed, you'll pay [Amount] by [Date], using [Method].
+
+      If anything changes before then, please tell me early and we'll adjust it.
+
+      [Your name]
   firm:
-    - title: "Adding a late fee"
-      text: |
-        Subject: Late fee added to invoice [Number]
+  - title: Day 30, pausing work
+    text: |
+      Subject: Work on hold from [Date]
 
-        Hi [Name],
+      Hi [Name],
 
-        Our agreement of [Date] includes a late fee of [amount or percent] once an invoice is [number] days past due. Invoice [Number] reached that point on [Date], so the new balance is [Amount].
+      Invoice [Number] for [Amount] is now 30 days late. Under section [Number] of our agreement, I'll pause work on [Project or service] from [Date] unless it's paid before then.
 
-        An updated invoice is attached. If you pay the original amount by [Day], I'll take the fee off.
+      What this means for you: [What stops, and what continues]
 
-        [Your name]
-    - title: "Pausing the work"
-      text: |
-        Subject: Pausing [Project] from [Day]
+      Once the payment arrives, we'll start again within [Number] working days. I'd much prefer to keep going, so please call me if there's something I should know: [Phone]
 
-        Hi [Name],
+      [Your name]
+  - title: Late fee added
+    text: |
+      Subject: Updated balance on invoice [Number]
 
-        Invoice [Number] is [number] days overdue, so I need to stop work on [Project] from [Day].
+      Hi [Name],
 
-        Everything done so far is safe. I'll start again within [number] days of the balance being paid, though your finish date will probably move.
+      Invoice [Number] is [Number] days past due. As set out in section [Number] of our agreement, a late fee now applies:
 
-        I'd much prefer not to pause. If you can tell me when payment's coming, we may be able to avoid it.
+      Original amount: [Amount]
+      Late fee ([Rate], from [Date] to [Date]): [Amount]
+      New balance: [Amount]
 
-        [Your name]
-    - title: "Hold on new orders"
-      text: |
-        Subject: Your order for [Date]
+      If you pay the original amount by [Date], I'll remove the fee.
 
-        Hi [Name],
+      [Your name]
+  - title: Offer of a payment plan
+    text: |
+      Subject: A plan for the [Amount] balance
 
-        Thank you for the new order. Before I can ship it, I need the balance on invoice [Number], which is [Amount] and was due on [Date].
+      Hi [Name],
 
-        As soon as that's in, I'll get this one packed. Would you rather pay for both together? The total would be [Amount].
+      If the full [Amount] is hard to manage at once, I can accept [Number] payments of [Amount], on the [Day] of each month, starting [Date].
 
-        [Your name]
-        [Business]
-    - title: "Final notice"
-      text: |
-        Subject: Final notice: invoice [Number], [Amount]
+      While the payments arrive on time, I won't add fees or take further steps. If one is missed, the rest becomes due.
 
-        Dear [Name],
+      Please reply "I agree" by [Date], and I'll send the schedule.
 
-        Invoice [Number], dated [Date], remains unpaid. The balance is [Amount].
+      [Your name]
+  - title: Writing to someone more senior
+    text: |
+      Subject: Unpaid invoice [Number], [Amount], [Number] days late
 
-        I've written on [Date], [Date] and [Date], and called on [Date].
+      Dear [Name],
 
-        If I don't receive payment or a reply by [Date], my next step will be to [file in small claims court / pass this to a collection agency]. I'd like to settle it between us, and there's still time to do that.
+      I'm writing to you because I haven't been able to settle this with [Contact].
 
-        [Your name]
-        [Business]
-        [Phone]
-    - title: "What happens after the final date"
-      text: |
-        Subject: Invoice [Number]: next step
+      We completed [Work] on [Date], and [Contact] approved it on [Date]. Invoice [Number] for [Amount] was due on [Date]. I've written on [Dates] and called on [Date].
 
-        Dear [Name],
+      Could you confirm a payment date by [Date]? The invoice, the approval and my earlier emails are attached.
 
-        The deadline in my email of [Date] has passed, so I'm going ahead with [step].
+      Yours sincerely,
+      [Your name], [Business]
+  final:
+  - title: Final notice
+    text: |
+      Subject: Final notice: invoice [Number], payment needed by [Date]
 
-        You'll hear from [agency or court] about it directly. If you'd like to pay before that, the amount is [Amount], and the details are below.
+      Dear [Name],
 
-        [Payment details]
+      Invoice [Number] for [Amount] was due on [Date] and is still unpaid, after reminders on [Dates].
 
-        [Your name]
-        [Business]
-  why:
-    - title: "Is this the right person?"
-      text: |
-        Subject: Who handles bills at [Company]?
+      Please pay [Total due] by [Date].
 
-        Hi [Name],
+      If I don't receive payment or a written reply by then, I'll [the step you've truly decided on, such as sending the account to a collection agency or filing in small claims court].
 
-        I may be bothering the wrong person. I've been sending invoice [Number] to you, and I wonder if it should go to someone in accounts.
+      If you disagree with this bill, write to me before [Date] and explain why, and I'll look at it properly.
 
-        Could you give me a name and email? I'll take it from there and leave you in peace.
+      Payment details: [Link or bank details]
 
-        [Your name]
-    - title: "Missing a purchase order"
-      text: |
-        Subject: Do you need a PO number on this?
+      [Your name]
+      [Business], [Address], [Phone]
+  - title: The final date has passed
+    text: |
+      Subject: Invoice [Number]: next step taken on [Date]
 
-        Hi [Name],
+      Dear [Name],
 
-        Invoice [Number] hasn't been paid, and I've noticed there's no purchase order number on it. Could that be what's holding it up?
+      The date in my final notice, [Date], has passed without payment or a reply. I have now [step taken].
 
-        If you send me the number, I'll reissue the invoice within the hour.
+      From here, please contact [Agency, lawyer or court reference] about this account at [Contact details].
 
-        [Your name]
-    - title: "They're unhappy about part of it"
-      text: |
-        Subject: Let's separate the two
+      [Your name]
+      [Business]
+  - title: Letting a small bill go
+    text: |
+      Subject: Closing invoice [Number]
 
-        Hi [Name],
+      Hi [Name],
 
-        Thanks for explaining what's bothering you about [item]. I want to look into it properly, and I'll come back to you by [Day].
+      I've decided to stop chasing invoice [Number] for [Amount], and I won't write about it again.
 
-        The rest of the invoice, [Amount], is for work you were happy with. Could you pay that part now while we sort out the other?
+      If you'd like to work together in the future, I'll need the old balance settled and payment upfront.
 
-        I've attached a version with the disputed line taken off.
+      I wish you well,
+      [Your name]
+  thanks:
+  - title: Paid late, with a fresh start
+    text: |
+      Subject: Payment received, account up to date
 
-        [Your name]
-    - title: "They say it never arrived"
-      text: |
-        Subject: Here it is again, two ways
+      Hi [Name],
 
-        Hi [Name],
+      Your payment of [Amount] arrived today and your account is clear. [Any fee has been removed. / Work starts again on [Date].]
 
-        Sorry it didn't reach you. The invoice is attached, and it's also here in case your email blocks attachments: [Link]
+      Thank you for getting this done.
 
-        It may be worth looking in your spam folder and marking me as safe, so the next one gets through. Since you've only now received it, I've moved the due date to [Date].
+      [Your name]
+  - title: New terms after a late payment
+    text: |
+      Subject: How we'll handle payments from now on
 
-        [Your name]
-    - title: "They promised a date and it passed"
-      text: |
-        Subject: You mentioned [Day]
+      Hi [Name],
 
-        Hi [Name],
+      I'm glad we're continuing. To keep things simple for both of us, from [Date]:
 
-        On [Date], you said the payment would go out on [Day]. I've checked this morning and it hasn't reached me.
+      - [Percent]% is paid before we start
+      - The rest is due within [Number] days
+      - Work pauses if a bill is more than [Number] days late
 
-        Did something come up? If the date's changed, please give me the new one. I've got bills of my own that depend on it.
+      If that suits you, reply "agreed" and I'll book in [Next work].
 
-        [Your name]
-  plans:
-    - title: "Offer a payment plan"
-      text: |
-        Subject: We could split this up
-
-        Hi [Name],
-
-        If paying [Amount] in one go is hard right now, we could spread it out.
-
-        How about [number] payments of [Amount], starting on [Date]? There'd be no extra charge as long as they arrive on time.
-
-        If that's no good, tell me what you could manage and I'll see if I can make it work.
-
-        [Your name]
-    - title: "Confirm the plan in writing"
-      text: |
-        Subject: Our payment plan for invoice [Number]
-
-        Hi [Name],
-
-        Thanks for talking it over. Here's what we agreed:
-
-        - [Date]: [Amount]
-        - [Date]: [Amount]
-        - [Date]: [Amount], which clears it
-
-        If a payment's going to be late, tell me the day before and we'll sort it out. Please reply "agreed" so we both have a record.
-
-        [Your name]
-    - title: "Next installment coming up"
-      text: |
-        Subject: Payment [number] of [number] on [Day]
-
-        Hi [Name],
-
-        Your next installment of [Amount] is due on [Day]: [Link]
-
-        After this one, you'll have [Amount] left. You're doing well, and I appreciate it.
-
-        [Your name]
-    - title: "Missed installment"
-      text: |
-        Subject: Yesterday's payment
-
-        Hi [Name],
-
-        The installment for [Date] didn't come in. Is everything all right?
-
-        If you can pay it by [Day], we'll carry on as planned. If the amounts are too high, let's change them now, before you fall further behind.
-
-        [Your name]
-    - title: "Thanks for a part payment"
-      text: |
-        Subject: Received [Amount], thank you
-
-        Hi [Name],
-
-        Your [Amount] arrived this morning. That leaves [Amount] on invoice [Number].
-
-        When do you think you can send the rest?
-
-        [Your name]
-  people:
-    - title: "A client you've known for years"
-      text: |
-        Subject: This isn't like you
-
-        Hi [Name],
-
-        In [number] years you've hardly ever been late, so I'm writing mostly to ask if you're OK.
-
-        Invoice [Number] from [Month] is still open. If it slipped past you, here's the link: [Link]. If something else is going on, ring me. We'll figure it out.
-
-        [Your name]
-    - title: "A friend or relative"
-      text: |
-        Subject: The [job] money
-
-        Hi [Name],
-
-        I hate mixing friendship and invoices, so I'll be quick. The [Amount] for [job] is still outstanding.
-
-        Can you send it by [Day]? Then neither of us has to think about it when we're [at the barbecue].
-
-        [Your name]
-    - title: "Somebody having a hard time"
-      text: |
-        Subject: No rush on this
-
-        Hi [Name],
-
-        I heard about [what's happened], and I'm so sorry.
-
-        Please don't worry about the invoice this month. I'll move it to [Date] and I won't send reminders before then. If you need longer, tell me whenever you're ready.
-
-        Thinking of you,
-        [Your name]
-    - title: "The one who's always late"
-      text: |
-        Subject: A better way to do this?
-
-        Hi [Name],
-
-        The last [number] invoices have each needed a couple of reminders. I'd like to save us both the trouble.
-
-        From [Month], could we put a card on file and charge it on the [day]? Or I could bill you half up front. Which would you like?
-
-        Invoice [Number] is still due in the meantime: [Link]
-
-        [Your name]
-    - title: "A big company's accounts department"
-      text: |
-        Subject: Vendor [Number]: status of invoice [Number]
-
-        Hello,
-
-        Could you tell me the status of this invoice?
-
-        Vendor: [Business]
-        Invoice: [Number], dated [Date]
-        PO: [Number]
-        Amount: [Amount]
-        Due: [Date]
-
-        If it's approved, please let me know which payment run it's in. If something's missing, tell me what and I'll send it today.
-
-        Thank you,
-        [Your name]
-  trades:
-    - title: "Contractor: final payment"
-      text: |
-        Subject: Final payment for [Address]
-
-        Hi [Name],
-
-        We finished your [Project] on [Date], and the last [Amount] was due on completion.
-
-        If there's a snag you're waiting for us to fix, send me a photo and I'll book someone in. If it all looks good, you can pay here: [Link]
-
-        [Your name]
-        [Business]
-    - title: "Freelancer"
-      text: |
-        Subject: [Project] files and invoice [Number]
-
-        Hi [Name],
-
-        I hope the [design] is going down well with your team.
-
-        The invoice for it is [number] days past due, at [Amount]. I hold the final, editable files until payment's in, and I'd love to get them over to you.
-
-        Here's the link: [Link]
-
-        [Your name]
-    - title: "Card on file didn't work"
-      text: |
-        Subject: Your membership payment didn't go through
-
-        Hi [Name],
-
-        Your card ending [last four digits] was declined on [Date] for [Amount]. It's often because a card has been replaced.
-
-        You can add the new one here: [Link]
-
-        You can keep coming in the meantime. We'll try again on [Day].
-
-        [Business]
-    - title: "Tutor, music teacher or childcare"
-      text: |
-        Subject: [Month] lessons for [Child's name]
-
-        Hi [Name],
-
-        [Child's name] did really well with [topic] this week.
-
-        A small reminder that [Month]'s fees of [Amount] were due on the [day]. You can pay by [method], or hand me a check on [Day].
-
-        See you then,
-        [Your name]
-    - title: "Wholesale or trade account"
-      text: |
-        Subject: Statement for [Company], [Month]
-
-        Hi [Name],
-
-        Here's where your account stands today:
-
-        - Current: [Amount]
-        - 1 to 30 days late: [Amount]
-        - Over 30 days: [Amount]
-
-        Could you clear the oldest one this week? It's invoice [Number] for [Amount]. The others can follow on their normal dates.
-
-        [Your name]
-        [Business]
-  after:
-    - title: "Thank you, it's paid"
-      text: |
-        Subject: Paid, thank you
-
-        Hi [Name],
-
-        Your payment of [Amount] came in today, and invoice [Number] is closed. I know this one took some doing, and I appreciate you seeing it through.
-
-        [Your name]
-    - title: "You chased someone who'd already paid"
-      text: |
-        Subject: My mistake, you're paid up
-
-        Hi [Name],
-
-        You're right. Your payment arrived on [Date], and I missed it. I'm sorry for the reminder.
-
-        You owe nothing, and I've fixed our records so it won't happen again.
-
-        [Your name]
-    - title: "New terms for next time"
-      text: |
-        Subject: How we'll do billing from now on
-
-        Hi [Name],
-
-        Thanks for settling everything. I'd like to keep working together, with one change.
-
-        From now on, I'll ask for [percent] before we begin and the rest on [delivery]. It keeps things simple for both of us.
-
-        If that works for you, I'll send the next quote that way.
-
-        [Your name]
+      [Your name]
 faqs:
-  - q: "How do you politely remind someone to pay an invoice?"
-    a: "Give the invoice number, the amount, and the due date, then ask a question they can answer, such as \"What day should I expect it?\" Assume the customer missed the invoice, because that's often the case. Attach it again so they don't have to look for it."
-  - q: "When should I send the first payment reminder?"
-    a: "Send the first payment reminder a few days before the due date, which prevents many late payments. If the date passes, write within a day or two. Waiting weeks makes the email harder to write and suggests to the customer that the date wasn't important."
-  - q: "How many payment reminders should I send before a final notice?"
-    a: "Three or four reminders over about a month is reasonable, with a phone call around the middle. After that, send a final notice with a clear date and the step you'll take. Only name a step you're prepared to follow through on."
-  - q: "Can I charge a late fee on an unpaid invoice?"
-    a: "Often yes, if the customer agreed to it before the work began, so include it in your contract and on the invoice. Limits differ by state and country. Check the rules where you are, or ask an accountant or lawyer, before you add one."
-  - q: "What should I do if a customer ignores every email?"
-    a: "If a customer ignores every email, call them, then send a letter with proof of delivery. If that doesn't work, small claims court is an option for smaller amounts, and a collection agency is another. Compare the cost and effort with the amount you're owed."
+- q: "How many payment reminders should I send before a final notice?"
+  a: "Three or four written reminders and at least one phone call is a sensible number, spread over 30 to 45 days. By then, the client has had plenty of chances to explain. Keep a dated copy of each one, since you may need them if the matter goes to a collection agency or a court."
+- q: "Can I send a reminder before an invoice is due?"
+  a: "Yes, and most clients appreciate it. Keep it short and helpful, with the amount, the date and the payment link. It's especially useful for large bills and for companies that need an approval, because it gives them time to deal with any problem while the invoice is still on time."
+- q: "What should a final notice include?"
+  a: "Include the invoice number, the total, the original due date, the dates of your earlier reminders, a clear last date to pay and what you'll do after it. Only name a step you're ready to take. Invite them to reply if they dispute the bill, and have a lawyer check the wording for large amounts."
+- q: "Should payment reminders be automated?"
+  a: "The early ones are a good fit, since they're the same each time and easy to forget. Make sure the system checks for payment right before sending. From about two weeks late, have a person read each message first, because by then there's usually a story behind the delay."
+- q: "What if the client still won't pay?"
+  a: "You can usually choose between a collection agency, small claims court, a lawyer's letter or writing the amount off. Compare the likely cost and time with what you're owed. Limits and deadlines depend on where you are, so speak with a local lawyer or a small business adviser before you decide."
 ---
-> **Short answer:** A good payment reminder gives the invoice number, the amount, and the date it was due, then asks when payment will come. For example: "Hi Ruth, invoice 214 for $480 was due on Friday and I haven't seen it yet. Could you tell me what day to expect it? I've attached it again in case it got buried."
 
-Payment reminder emails help you collect unpaid invoices without damaging the customer relationship. Many owners delay them because asking for money feels uncomfortable, and an invoice that was three days late can become six weeks late.
+> **Short answer:** Send a payment reminder three to seven days before the due date, one on the day, then follow up about 3, 7, 14 and 30 days after it. Start light and get firmer in small steps. The first can be as simple as: "Hi Sam, invoice 552 for $3,200 is due this Friday. Here's the link to pay."
 
-Most late payers aren't avoiding you. The invoice may have gone to the wrong inbox, or it may be waiting for a signature. A short, clear email is often enough to get it paid.
+A payment reminder schedule takes the emotion out of getting paid. You decide the dates and the words once, on a calm afternoon, and each late invoice then follows the same path.
 
-This guide includes 37 templates, from a week before the due date to a final notice. They also cover payment plans and difficult situations, such as old clients, friends, and customers in financial trouble. You'll also find a reminder schedule and a summary of late fee rules in the US and UK.
+This page has 22 pieces to copy, in the order you'd use them: before the due date, on the day, the first weeks after, the phone call, the firm letters and the final notice. If you only need one gentle email for a client you like, go to our [friendly overdue invoice emails](/blog/overdue-invoice-email/) instead.
+
+To see how the steps fit together, we'll follow a $3,200 invoice from Lanternworks IT. It's a made-up support company with six people, and its client, Sam, runs a busy chain of gyms.
+
+## Payment Reminder Schedule
+
+Here's the full sequence. It stops the moment the client pays or agrees on a date.
+
+| When | What you send | Tone | Goal |
+|---|---|---|---|
+| 7 days before | Email | Helpful | Find approval problems early |
+| Due date | Email | Neutral | Make paying easy today |
+| 3 days late | Email | Light | Catch the honest slips |
+| 7 days late | Email | Direct | Get a date |
+| 14 days late | Email | Clear | Say when you'll call |
+| 16 to 20 days late | Phone call | Friendly | Learn the real reason |
+| 30 days late | Email | Firm | Pause work or add an agreed fee |
+| 45 days late | Letter and email | Formal | Set the final date |
+
+You don't have to use all of it. For a $150 bill, three emails and a call may be plenty. For a longtime client, you might stretch the gaps.
 
 ## What Makes a Good Payment Reminder Email?
 
-- **All the facts in one place.** Include the invoice number, the amount, the date, and a link to pay, so the customer can pay right away.
-- **A question at the end.** "What day should I expect it?" gets an answer more often than "Please advise."
-- **A polite, direct tone.** You can be friendly and still be clear that the payment is due.
-- **No apology.** "Sorry to bother you" suggests you're asking for a favor, when you're asking for the agreed payment.
-- **One topic.** Leave out newsletters, upsells, and surveys.
+- **One invoice, one amount, one date.** Sam should be able to pay from the email alone, without searching for anything.
+- **A question that needs an answer.** "When will it be paid?" brings a date. "Please advise" brings silence.
+- **Each email a small step firmer.** If the first one sounds like a threat, you've got nowhere left to go.
+- **Only promises you'll keep.** If you write "I'll call on Thursday", call on Thursday. That's how the later emails earn their weight.
+- **A door left open.** People who can't pay often hide. Give them an easy way to say so and you'll hear from them sooner.
 
-## 37 Payment Reminder Email Templates
+## 22 Payment Reminder Email Templates
 
-The templates run in order, so choose the one that matches how late the invoice is. If you haven't written for months, still begin with "A week late." It gives the customer a fair chance to pay.
-
-### Before it's due
+### Reminders before the due date
 
 [[TPL before]]
 
-### Late, from two days to a month
+### Reminders on the due date
 
-[[TPL late]]
+[[TPL due]]
 
-### Firmer steps
+### Reminders for 3 to 14 days late
 
-[[TPL firm]]
+By day 7, stop asking whether they got the invoice and start asking for a date. It's a small change that moves things along.
+
+[[TPL early]]
 
 [[PROMO]]
 
-### When the customer has a reason
+### Phone and voicemail scripts
 
-[[TPL why]]
+Many people dread this call, and it's often the step that works. Sam, for example, had been waiting for someone to resend the invoice with his new company name on it.
 
-### Payment plans and part payments
+[[TPL phone]]
 
-[[TPL plans]]
+### Firm reminders at 30 days or more
 
-### Difficult customers to remind
+Check your contract before you use these, since pausing work or adding a fee normally needs a clause that allows it.
 
-[[TPL people]]
+[[TPL firm]]
 
-### By type of business
+### Final notice and last steps
 
-[[TPL trades]]
+A final notice should sound calm and exact. Anger makes it easier to ignore.
 
-### After payment
+[[TPL final]]
 
-[[TPL after]]
+### After the payment arrives
 
-![A follow-up draft waiting on the Approvals page in Morning Telos, held for the owner because it mentions money (example data)](/img/blog/shots/morning-telos-approvals.webp)
+[[TPL thanks]]
 
 [[MANUAL]]
 
-## A Payment Reminder Email Schedule
+![An automation in Morning Telos with its three steps listed, a test button and the switch still off (example data)](/img/blog/shots/app-automation.webp)
 
-Set the dates once and use them for every customer. A consistent schedule treats everyone the same, and you don't have to decide each time.
+## Late Fee Examples
 
-| When | What to send | How it should sound |
-|---|---|---|
-| 3 to 7 days before | A heads-up | Helpful |
-| 1 to 2 days after | Did this one get buried? | Casual |
-| 7 days after | Now a week past due | Friendly and direct |
-| 14 days after | A phone call, then an email to confirm what was said | Interested in the reason |
-| 30 days after | 30 days overdue | Firm |
-| 45 days after | Final notice | Formal and calm |
+Late fees come in two common forms. Here's what each would add to Sam's $3,200 invoice when it's 30 days late.
 
-Don't skip the phone call at two weeks. Customers who haven't answered emails will often explain the real reason by phone, and you can agree on a next step during the call.
+| Type of fee | The math | Fee | New balance |
+|---|---|---|---|
+| 1.5% a month | $3,200 x 0.015 | $48.00 | $3,248.00 |
+| Flat fee of $40 | Same for any invoice | $40.00 | $3,240.00 |
+| 18% a year, counted daily | $3,200 x 0.18 / 365 x 30 | $47.34 | $3,247.34 |
 
-## Late Fee and Collection Rules in the US and UK
+These rates are only examples to show the math. What you may charge depends on your contract, where you and your client are, and whether the client is a business or a consumer. Some places cap the rate.
 
-These rules depend on where you live, so use this section as a starting point and check your local requirements.
+Others set a default. In the UK, for instance, [statutory interest on late business payments](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt) is 8% plus the Bank of England base rate, when the contract doesn't set its own rate.
 
-**In the US,** late fees generally need to be in the agreement before the work starts, and many states limit how much you can charge. A federal law called the FDCPA sets strict rules for debt collectors. It mostly covers [personal and household debts](https://www.consumerfinance.gov/ask-cfpb/what-is-the-fair-debt-collection-practices-act-fdcpa-en-329/) pursued by collection companies, so it usually doesn't apply when you're asking for your own money. There's one exception to watch for. If you collect under [a different name that sounds like a third party](https://www.law.cornell.edu/uscode/text/15/1692a), you can be treated as a debt collector yourself. Write as your own business, and don't use an invented name such as "accounts recovery department."
+So before you add a fee, read your agreement and check your local rules, or ask a lawyer. Many businesses also offer to drop the fee for quick payment, as our template does, because the $3,200 matters far more than the $48.
 
-**In the UK,** if another business is late paying you, you can charge [interest at 8% plus the Bank of England base rate](https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt), unless your contract sets a different rate. If you never agreed on a date, payment is [late after 30 days](https://www.gov.uk/late-commercial-payments-interest-debt-recovery).
+## Rules to Check Before Collections
 
-In any country, keep the final notice factual. State what's owed and what you'll do next, and leave out anything you don't intend to do.
+Once you're thinking about an agency or a court, the law matters more than the wording. A few areas to look at:
 
-## Prepare for Calls About Invoices
+- **Who you're writing to.** Rules for collecting from consumers are usually stricter than for businesses. In the US, the [federal debt collection law](https://www.law.cornell.edu/uscode/text/15/1692a) covers personal debts and mostly applies to outside collectors. States can have rules for businesses that collect their own bills too.
+- **What you say.** Never threaten a step you can't legally take or don't plan to take, and never share the debt with other people.
+- **How long you have.** There's a time limit for taking an unpaid bill to court, and it varies from place to place.
+- **What it costs.** Agencies often keep a share of what they collect, and courts charge filing fees. Ask for the numbers first.
 
-Some customers respond to a payment reminder by phone. They may ask whether you take checks, say they've lost the invoice, or want to give a card number to a person. If nobody answers, the payment may be delayed again.
+A short talk with a local lawyer is worth it before a final notice on any amount you'd really miss.
 
-If you often miss calls, consider [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=payment-reminder-email-templates), from the team behind Morning Telos. It's an AI phone agent that answers day and night, in English or Spanish. It can explain your payment options from the policies you give it and transfer the caller to someone on your team. You keep your phone number, and you can try it free for 14 days.
+## Tools for Payment Reminders
 
-![RiseLocale homepage, an AI phone agent that picks up day and night](/img/blog/shots/riselocale.webp)
+Your accounting app may already send automatic reminders, so look there first. It's the easiest way to cover the days around the due date.
 
-Morning Telos handles the written reminders and doesn't answer calls. Once you've connected a tool such as Stripe, [Alexander](/ai-employees/ai-chief-of-staff/) can tell you which invoices are overdue, and Cyrus can draft the emails.
+Phone calls are harder to keep up with. When clients call back about a bill and nobody picks up, you can lose another week. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=payment-reminder-email-templates) is an AI receptionist that answers your business line day and night, takes messages and transfers urgent calls. It has a 14-day free trial with no card. It handles calls that come in, so you'd still make the reminder call yourself.
 
-## How to Prevent Late Payments
+For a fuller setup, our guide shows [how to automate accounts receivable](/blog/how-to-automate-accounts-receivable/) step by step.
 
-A few changes at the start of a job can reduce the number of reminders you need to send:
+## Common Payment Reminder Mistakes
 
-- **Take a deposit.** It shows the customer is serious and leaves a smaller balance to collect at the end.
-- **Send the invoice the day you finish,** while the customer is still pleased with the result. Our [invoice email templates](/blog/invoice-email-templates/) can help you send it quickly.
-- **Include a specific due date.** "Due May 14" is easier to act on than "Net 30."
-- **Ask who pays the bills** before you start, and whether they need a purchase order number.
-- **Offer a card on file** to anyone you bill every month.
-
-If the delay is related to a price change, these [price increase emails](/blog/price-increase-email-templates/) can help you explain it.
+- **Starting at day 30.** By then the invoice is old news to the client. An email on day 3 feels routine to both of you.
+- **Sending the same email four times.** If it didn't work twice, change the message, the person or the channel.
+- **Carrying on with new work.** It's hard to stop when you like the people. Every extra week adds to what you could lose.
+- **Skipping the paper trail.** Save the dates of each email and call. You'll be glad of it if you ever need the final notice.
+- **Forgetting to check the bank first.** A reminder that arrives an hour after the payment is awkward. A quick look avoids it.
 
 [[OFFER]]
 
-## Start With Your Oldest Unpaid Invoice
+## Setting Up Your Reminder Schedule
 
-Open your list of unpaid invoices and find the oldest one. Choose the template that fits, fill in the details, and send it today. Then add the reminder schedule to your calendar for the rest.
+Choose four templates to begin with: seven days before, the due date, day 7 and day 14. Add your details, save them in your inbox and put the dates in your calendar whenever you send an invoice.
 
-For regular help with reminders, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=payment-reminder-email-templates). Alexander identifies the overdue invoices, and Cyrus drafts the emails. If you manage the books for other people, the [accounting page](/solutions/accounting/) shows how the team can help.
+If you'd like the schedule to run without you watching it, [Morning Telos](/) can check your open invoices and draft each reminder for your approval. The [finance page](/solutions/finance/) shows how that looks, and you can [start a free 14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=payment-reminder-email-templates) with no card.
+
+Sam paid on day 18, two days after the call. May your clients be just as easy to reach.

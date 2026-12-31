@@ -1,558 +1,481 @@
 ---
-title: "14 Best AI Tools for QuickBooks Users (2027)"
-description: "Compare the 14 best AI tools for QuickBooks in 2027, including Morning Telos, Intuit AI, Claude, and Dext, with pros, cons, prices, and what each can change."
+title: "12 Best AI Tools for QuickBooks Users (2027)"
+description: "The 12 best AI tools for QuickBooks in 2027, from receipt capture and bookkeeping to chasing late invoices, with current prices and who each one suits."
 category: best-tools
-date: 2027-03-11
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-03-11'
+cover: QuickBooks AI Tools
 image: /img/blog/best-ai-tools-for-quickbooks.webp
-image_alt: "Statue of Alexander beside screenshots of Intuit AI in QuickBooks, Claude, and ChatGPT"
-team: [alexander, midas]
-list_heading: "14 Best AI Tools for QuickBooks Users in 2027"
-entry_label: "Tool"
+image_alt: "QuickBooks AI Tools, over a pixel sunrise"
+team:
+- midas
+- alexander
+list_heading: "12 Best AI Tools for QuickBooks in 2027"
+entry_label: Tool
 entries:
-  - name: "Morning Telos"
-    url: "https://morningtelos.com/demo/app/"
-    shot: /img/blog/shots/morning-telos-reports.webp
-    shot_alt: "Morning Telos Reports page with revenue, quotes won, and new leads (example data)"
-    known_for: "AI follow-up based on your QuickBooks data"
-    best_for_short: "Following up on unpaid invoices"
-    price_short: "From $59/month"
-    body: |
-      Morning Telos is an AI team for small businesses that need someone to act on their QuickBooks numbers. Alexander, the chief of staff, reads your profit, cash flow, and overdue invoices, then writes a weekly summary in plain English. Midas, the AI sales rep, emails payment reminders and follows up on open quotes. It suits owners whose books are up to date but whose invoice follow-up is inconsistent.
-
-      👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-quickbooks)**
-
-      **Pros**
-
-      - [Alexander](/ai-employees/ai-chief-of-staff/) reads your QuickBooks reports and explains them
-      - [Midas](/ai-employees/ai-sales-rep/) follows up on unpaid invoices and open quotes
-      - Runs recurring tasks on the days you choose
-      - Also covers email, scheduling, support, and social posts
-      - One flat price for the whole workspace
-
-      **Cons**
-
-      - Doesn't categorize your bank feed or reconcile accounts
-      - No phone answering or texting
-
-      **Pricing**
-
-      - Free trial: 14 days, no card
-      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-quickbooks)
-      - 10,000 credits: $149/month
-    best_for: "Small businesses on QuickBooks that want an AI team to review the numbers weekly and follow up on payments."
-
-  - name: "Intuit AI in QuickBooks"
-    url: "https://quickbooks.intuit.com/ai-accounting/"
-    shot: /img/blog/shots/intuit-home.webp
-    shot_alt: "Intuit website homepage with the line How can I help you"
-    known_for: "AI agents built into QuickBooks Online"
-    best_for_short: "Cleaning up existing books"
-    price_short: "From $38/month"
-    body: |
-      [Intuit AI](https://quickbooks.intuit.com/ai-accounting/) is a set of agents built into QuickBooks Online, so try it first if you already pay for a plan. Accounting AI categorizes transactions and flags unusual ones. Payments AI drafts invoice reminders, and other agents help with sales tax, payroll, and finding leads in your email. You review the suggestions before they're applied. The agents you get depend on your plan, and the most capable ones require higher tiers.
-
-      **Pros**
-
-      - Works directly on your live books with nothing to connect
-      - Categorizes and cleans up transactions
-      - Invoice reminders written for you
-      - Sales tax and payroll assistance
-      - 30-day free trial and a free plan
-
-      **Cons**
-
-      - The most useful agents require a higher plan
-      - Doesn't cover support emails, social posts, or booking
-      - Suggestions need careful review, especially at first
-
-      **Pricing**
-
-      - Free: [$0](https://quickbooks.intuit.com/pricing/) for 1 user and 2 invoices a month
-      - Simple Start: $38/month at the regular price
-      - Essentials: $85/month, Plus: $140/month
-      - Advanced: $340/month for up to 25 users
-    best_for: "QuickBooks Online users on Essentials or higher who want cleaner books without adding another app."
-
-  - name: "Claude"
-    url: "https://claude.ai/"
-    shot: /img/blog/shots/claude.webp
-    known_for: "Bookkeeping through chat"
-    best_for_short: "Asking questions about your books"
-    price_short: "$17/month"
-    body: |
-      [Claude](https://claude.ai/) is an AI assistant from Anthropic, and Intuit's plugin lets it work with your QuickBooks Online account. You can type a request to see who owes you money, categorize the bank feed, reconcile an account, or create an invoice. It shows each change and waits for your approval. Claude also handles long documents well, so you can review a vendor contract or loan application in the same chat as your numbers. The QuickBooks plugin is for US customers.
-
-      **Pros**
-
-      - Categorizes, reconciles, and invoices by chat
-      - Asks before it changes your books
-      - Works with the free QuickBooks plan too
-      - Ready-made small business workflows for closing the month
-      - Free plan to try
-
-      **Cons**
-
-      - Regular use will usually need a paid plan
-      - You need to start most tasks yourself
-      - Answers payroll questions only, so you still run payroll in QuickBooks
-
-      **Pricing**
-
-      - Free: [$0](https://claude.com/pricing) with usage limits
-      - Pro: $17/month billed annually or $20/month billed monthly
-      - Team: $20/seat/month billed annually or $25/seat/month billed monthly
-    best_for: "US owners who want to ask questions about their books and approve each change."
-
-  - name: "ChatGPT"
-    url: "https://chatgpt.com/"
-    shot: /img/blog/shots/chatgpt.webp
-    known_for: "General AI chat with a QuickBooks plugin"
-    best_for_short: "Owners who already use ChatGPT"
-    price_short: "$20/month"
-    body: |
-      [ChatGPT](https://chatgpt.com/) is OpenAI's general assistant, and it has its own Intuit QuickBooks plugin. Once it's connected, you can ask why cash is tight this month, draft an estimate, or write a payment reminder to a late customer. The answers use your real QuickBooks data. It's a good choice if you already use ChatGPT for emails and ideas, because you don't need another app. Like the Claude version, the plugin is for US accounts.
-
-      **Pros**
-
-      - Explains cash flow in plain language
-      - Creates invoices and estimates after you approve
-      - Drafts payment reminders
-      - Handles tasks outside bookkeeping
-      - Free plan available
-
-      **Cons**
-
-      - Business features cost more per person
-      - Doesn't monitor late invoices unless you set it up
-      - Available actions vary with your QuickBooks plan
-
-      **Pricing**
-
-      - Free: $0 with limits on heavier features
-      - Plus: [$20/month billed monthly](https://chatgpt.com/pricing/)
-      - Business: $20/user/month billed annually or $25/user/month billed monthly
-    best_for: "Regular ChatGPT users who want quick answers from their QuickBooks data."
-
-  - name: "Dext"
-    url: "https://dext.com/us"
-    shot: /img/blog/shots/dext-home.webp
-    known_for: "Receipt and bill capture"
-    best_for_short: "Businesses with many paper receipts"
-    price_short: "$25.21/month"
-    body: |
-      [Dext](https://dext.com/us) is a document capture app that turns receipts, bills, and statements into accounting entries. You can take a photo, forward an email, or send a document through WhatsApp. Dext reads the supplier, date, and total, picks a category based on your rules, then sends the entry to QuickBooks with the original attached. It can also collect invoices directly from supplier accounts. It suits businesses that spend a lot of time sorting receipts at tax season.
-
-      **Pros**
-
-      - Accepts photos, emails, and WhatsApp messages
-      - Remembers rules for each supplier
-      - Stores the original document safely
-      - Expense claims and mileage in the same app
-      - 14-day free trial
-
-      **Cons**
-
-      - More advanced AI help and line items are paid extras
-      - Handles documents only, with no customer follow-up
-      - Supplier rules take a few weeks to set up fully
-
-      **Pricing**
-
-      - Free trial: 14 days
-      - Business plan: [$25.21/month billed yearly](https://dext.com/us/business/pricing), before tax, for 250 documents a month
-      - AI Assist add-on: $10.50/month through January 31, 2027
-    best_for: "Businesses with many receipts and supplier bills that want them in QuickBooks without manual entry."
-
-  - name: "Ramp"
-    url: "https://ramp.com/"
-    shot: /img/blog/shots/ramp.webp
-    known_for: "Company cards with automatic receipt matching"
-    best_for_short: "Teams that spend on company cards"
-    price_short: "Free, Plus from $15/user/month"
-    body: |
-      [Ramp](https://ramp.com/) is a company card and expense platform that collects receipts when someone makes a purchase. You set a limit on each card, your team buys what it needs, and Ramp matches the receipt from a text or an email. The transaction then syncs to QuickBooks Online. It also reads vendor invoices and pays bills. The free plan covers most of these basics for a small company, and the paid plan adds AI coding for every accounting field.
-
-      **Pros**
-
-      - Spending limits on every card
-      - Receipts matched from texts and emails
-      - QuickBooks Online sync on the free plan
-      - Bill pay on the same platform
-      - Free plan with unlimited cards
-
-      **Cons**
-
-      - The paid plan adds a platform fee on top of seats
-      - Covers spending only, with no sales or customer tools
-      - Works best after your team switches to its cards
-
-      **Pricing**
-
-      - Free: [$0/user](https://ramp.com/pricing)
-      - Plus: $15/user/month plus a platform fee, with a discount for annual billing
-      - Enterprise: Custom pricing
-    best_for: "Growing teams that want spending limits and receipts handled before month-end."
-
-  - name: "BILL"
-    url: "https://www.bill.com/"
-    shot: /img/blog/shots/bill.webp
-    known_for: "Vendor bill capture, approval, and payment"
-    best_for_short: "Businesses with many vendor bills"
-    price_short: "$49/user/month"
-    body: |
-      [BILL](https://www.bill.com/) is a payments platform for the bills you owe and the invoices you're owed. Its AI reads each vendor bill, fills in the details, and routes it to the right person for approval. You can then pay by bank transfer, check, or card from one screen. It also flags unusual amounts and can email vendors for their W-9, the tax form you'll need in January. Automatic two-way sync with your accounting software starts on the Team plan.
-
-      **Pros**
-
-      - Reads and codes multi-line bills
-      - Clear approval steps before money moves
-      - Flags unusual amounts
-      - Collects W-9s from vendors by email
-      - Several ways to pay each vendor
-
-      **Cons**
-
-      - Payment fees are added to the seat price
-      - Focused on payments, with little for sales or support
-      - The cheapest plan may mean more manual syncing
-
-      **Pricing**
-
-      - Essentials: [$49/user/month](https://www.bill.com/pricing)
-      - Team: $65/user/month, with automatic two-way sync
-      - Corporate: $89/user/month
-      - Enterprise: Custom pricing
-    best_for: "Businesses that pay many vendors each month and want approvals and an audit trail."
-
-  - name: "Booke AI"
-    url: "https://booke.ai/"
-    shot: /img/blog/shots/booke-ai.webp
-    known_for: "AI bookkeeping for your bank feed"
-    best_for_short: "Daily transaction categorizing"
-    price_short: "$129/month"
-    body: |
-      [Booke AI](https://booke.ai/) is an AI bookkeeper that you invite into QuickBooks Online as a user. Each day it processes the bank feed, categorizes the transactions it's confident about, and matches bills, invoices, and receipts. When something is unclear, it asks for the missing document or sets the item aside for a person. You can also add your own rules, such as requiring a receipt above a certain amount. It suits owners who want more help than software alone but don't want to hire a bookkeeper.
-
-      **Pros**
-
-      - Processes the bank feed daily
-      - Asks for missing receipts
-      - Follows the rules you set
-      - Keeps an audit trail of its changes
-      - Works inside QuickBooks Online and Xero
-
-      **Cons**
-
-      - Priced per business, so costs rise if you own several
-      - Covers bookkeeping only
-      - Needs an organized chart of accounts to work well
-
-      **Pricing**
-
-      - AI Bookkeeper: [$129/month per business](https://booke.ai/pricing)
-      - Accounting firms: Custom pricing
-    best_for: "Owners who are behind on categorizing and want the bank feed processed every day."
-
-  - name: "Expensify"
-    url: "https://www.expensify.com/"
-    shot: /img/blog/shots/expensify-use.webp
-    known_for: "Expense reports for small teams"
-    best_for_short: "Reimbursing employees"
-    price_short: "$5/member/month"
-    body: |
-      [Expensify](https://www.expensify.com/) is an expense app for reimbursing employees. An employee texts or photographs a receipt, SmartScan reads it, and Concierge AI picks a category and flags anything outside your policy. You approve the report, send the money, and pass the expense to QuickBooks. You can keep the business cards you already have, including their rewards. Submitting a receipt by text takes little training, which helps with field crews.
-
-      **Pros**
-
-      - Receipts by photo, email, or text
-      - AI sorts expenses and flags problems
-      - Pays employees back directly
-      - Tracks mileage
-      - Free plan for submitting expenses
-
-      **Cons**
-
-      - The QuickBooks integration needs a paid plan
-      - Covers expenses only
-      - Custom approval rules cost more and take setup
-
-      **Pricing**
-
-      - Submit: [$0](https://use.expensify.com/pricing)
-      - Collect: $5/member/month, with QuickBooks Online and Xero
-      - Control: Custom, from $9/member/month
-    best_for: "Small teams whose employees buy things for work and need quick reimbursement."
-
-  - name: "Method"
-    url: "https://www.method.me/"
-    shot: /img/blog/shots/method-crm.webp
-    known_for: "A CRM built around QuickBooks"
-    best_for_short: "QuickBooks Desktop users"
-    price_short: "$35/user/month"
-    body: |
-      [Method](https://www.method.me/) is a customer relationship management (CRM) tool made for QuickBooks users, and it's one of the few here that supports QuickBooks Desktop as well as Online. Leads, estimates, orders, and payments sync both ways in real time, so you enter a customer's details once. Method AI lets you change the screens by describing what you want, and you can undo a step. Its main users are manufacturers, distributors, and field service teams.
-
-      **Pros**
-
-      - Real-time two-way sync with QuickBooks
-      - Supports both Desktop and Online
-      - Customers can approve estimates online
-      - Method AI customizes screens from plain-language requests
-      - 10-day free trial, no card
-
-      **Cons**
-
-      - Per-seat pricing rises as your team grows
-      - You still write most messages yourself
-      - Custom workflows can take a while to plan
-
-      **Pricing**
-
-      - Quick Start: [$35/user/month](https://www.method.me/pricing/)
-      - Pro: $59/user/month
-      - Enterprise: $97/user/month
-    best_for: "Product and field service companies that need sales records to match QuickBooks."
-
-  - name: "Knowify"
-    url: "https://knowify.com/"
-    shot: /img/blog/shots/knowify.webp
-    known_for: "Job costing that syncs to QuickBooks"
-    best_for_short: "Trade contractors"
-    price_short: "$99/month"
-    body: |
-      [Knowify](https://knowify.com/) is job management software for trade contractors, with two-way QuickBooks sync. Your crew logs hours, you send a change order, and the cost is recorded on the right job. That way you can see which projects are profitable before the final invoice goes out. It also handles AIA billing, the payment form many general contractors require. An AI connector lets Claude or ChatGPT answer questions about your jobs and budgets.
-
-      **Pros**
-
-      - Shows profit on each job
-      - Change orders and AIA billing
-      - Crew hours tied to projects
-      - Answers job questions through Claude or ChatGPT
-      - 14-day free trial
-
-      **Cons**
-
-      - High price for a solo operator
-      - Lead replies and marketing need another tool
-      - QuickBooks Desktop support is on the top plan only
-
-      **Pricing**
-
-      - Core: [$99/month billed yearly or $149/month billed monthly](https://knowify.com/pricing/), 1 user
-      - Advanced: $329/month billed yearly or $399/month billed monthly, 10 users
-      - Enterprise: Custom pricing
-    best_for: "Electrical, mechanical, and other trade contractors who want job costs alongside their books."
-
-  - name: "Fathom"
-    url: "https://www.fathomhq.com/"
-    shot: /img/blog/shots/fathom-reporting.webp
-    known_for: "Reports and forecasts with AI commentary"
-    best_for_short: "Reporting to partners and lenders"
-    price_short: "$59/month"
-    body: |
-      [Fathom](https://www.fathomhq.com/) is a reporting and forecasting tool for QuickBooks Online and Desktop. It isn't related to the meeting notetaker of the same name. It imports your QuickBooks figures and builds monthly reports with charts, goals, and a cash flow forecast. Its Commentary Writer drafts the paragraph under each chart, so a partner or lender can see what changed and why. You can also connect it to Claude or ChatGPT and ask questions there.
-
-      **Pros**
-
-      - Professional reports in a repeatable layout
-      - AI drafts the written explanation
-      - Forecasts cash flow, profit, and balance sheet together
-      - Unlimited users
-      - 14-day free trial, no card
-
-      **Cons**
-
-      - Each extra company adds to the bill
-      - Explains the numbers but doesn't follow up with customers
-      - Report accuracy depends on your books
-
-      **Pricing**
-
-      - Pro: [$59/month](https://www.fathomhq.com/pricing) for 1 company
-      - Portfolio: $67/month for accounting firms with many clients
-      - Premium: Custom pricing
-    best_for: "Owners with partners, investors, or a lender who expect a clear report every month."
-
-  - name: "LivePlan"
-    url: "https://www.liveplan.com/"
-    shot: /img/blog/shots/liveplan.webp
-    known_for: "Forecasts and business plans"
-    best_for_short: "Planning for a hire or a loan"
-    price_short: "$15/month"
-    body: |
-      [LivePlan](https://www.liveplan.com/) is planning software for questions about the future, such as whether you can afford a second van. You describe your plans, and its AI builds a forecast you can edit. On the Premium plan it links to QuickBooks Online, so you can compare your budget with actual results. It also includes a review that checks whether a plan is ready for a lender. It suits major decisions that come up once or twice a year.
-
-      **Pros**
-
-      - Builds a forecast from your description
-      - Compares budget with actual results
-      - Tests "what if" scenarios
-      - Checks a plan before you show a lender
-      - 35-day money-back guarantee
-
-      **Cons**
-
-      - The QuickBooks integration needs the higher plan
-      - Covers planning, with no help for daily tasks
-      - Your forecast will need regular updates to stay useful
-
-      **Pricing**
-
-      - Standard: [$15/month billed yearly or $20/month billed monthly](https://www.liveplan.com/pricing)
-      - Premium: $30/month billed yearly or $40/month billed monthly, with QuickBooks Online
-    best_for: "Owners preparing for a loan, a new location, or a first hire."
-
-  - name: "Zapier"
-    url: "https://zapier.com/"
-    shot: /img/blog/shots/zapier.webp
-    known_for: "Connecting QuickBooks to other apps"
-    best_for_short: "Moving data between apps"
-    price_short: "$19.99/month"
-    body: |
-      [Zapier](https://zapier.com/) is an automation service that passes data between QuickBooks Online and thousands of other apps. A Stripe payment can become a sales receipt, a signed form can become an estimate, and a new customer in your CRM can be added to QuickBooks without retyping. You can add an AI step to clean up or categorize the details. Each workflow, called a Zap, takes some setup but needs little attention once it's running.
-
-      **Pros**
-
-      - Connects QuickBooks with thousands of apps
-      - Turns payments into sales receipts
-      - AI steps can clean up data before it's saved
-      - Shows a history of each run
-      - Free plan for learning the tool
-
-      **Cons**
-
-      - QuickBooks needs a paid plan, and busy workflows use more tasks
-      - You design and build every step
-      - An incorrect rule can create duplicate records, so test with one entry
-
-      **Pricing**
-
-      - Free: [$0](https://zapier.com/pricing) with 100 tasks a month
-      - Professional: From $19.99/month billed yearly or $29.99/month billed monthly
-      - Team: From $69/month billed yearly or $103.50/month billed monthly
-    best_for: "Owners who copy the same details from another app into QuickBooks every day."
+- name: Morning Telos
+  url: https://morningtelos.com/
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
+  known_for: Chasing invoices and answering money questions
+  best_for_short: Owners who do their own invoicing
+  price_short: $59/month
+  body: |
+    Morning Telos is an AI assistant that works with your QuickBooks, email, and calendar together. Ask "Who owes us money, and who's the latest?" and you'll get an answer you can act on, with a reminder drafted for each customer. It can also prepare quotes and invoices, and nothing is sent until you approve it. Because it reads the email thread too, it can point out that a customer promised to pay on Friday, so you can wait before nudging them.
+
+    ![A morning plan that includes a late invoice, in the Morning Telos app (example data)](/img/blog/shots/app-morning-brief.webp)
+
+    👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-quickbooks)**
+
+    **Pros**
+
+    - [Answers QuickBooks questions](/integrations/quickbooks/) in plain English
+    - Writes payment reminders in your tone
+    - Makes quotes and invoices for you to approve
+    - Handles the emails around each job as well
+    - One price for the whole team
+
+    **Cons**
+
+    - It isn't a bookkeeper, so categorizing and reconciling need another tool or a person
+    - No phone calls or texts to late payers
+
+    **Pricing**
+
+    - Free trial: 14 days, no card, 1,000 credits
+    - One plan: [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-quickbooks) with 4,000 credits, for the whole team
+    - More credits: $149/month for 10,000 or $295/month for 20,000
+  best_for: Small companies whose money is mostly stuck in unsent quotes and unpaid invoices.
+- name: Intuit AI in QuickBooks
+  url: https://quickbooks.intuit.com/
+  shot: /img/blog/shots/intuit-home.webp
+  shot_alt: Intuit QuickBooks homepage
+  known_for: Help that's already in your account
+  best_for_short: Every QuickBooks Online user
+  price_short: From $38/month
+  body: |
+    Intuit AI in QuickBooks is a group of built-in helpers that categorize transactions, suggest matches, and flag odd ones. How much you get depends on your plan. Payment help begins on Essentials, and following up with leads begins on Plus. It's a sensible place to start, because you may be paying for it already. Spend a morning reviewing what it suggests before you buy anything else, since you could find that one missing piece is all you need.
+
+    **Pros**
+
+    - Already inside QuickBooks Online
+    - Suggests categories and matches
+    - Points out unusual transactions
+    - Drafts reminders on some plans
+    - Nothing extra to connect
+
+    **Cons**
+
+    - The most useful helpers may need a higher plan
+    - Suggested categories still need a careful look
+    - Stays inside QuickBooks, away from your inbox
+
+    **Pricing**
+
+    - Simple Start: [$38/month](https://quickbooks.intuit.com/pricing/) for 1 user
+    - Essentials: $85/month for up to 3 users
+    - Plus: $140/month for up to 5 users
+    - Advanced: $340/month for up to 25 users
+  best_for: Anyone on QuickBooks Online who hasn't explored what's included.
+- name: Claude
+  url: https://claude.com/
+  shot: /img/blog/shots/claude.webp
+  known_for: Explaining what your numbers mean
+  best_for_short: Monthly reviews
+  price_short: $17/month
+  body: |
+    Claude is an AI assistant that can read your QuickBooks reports through an official Intuit connector and talk them over with you. It might explain why profit fell in a month when sales rose, or list the customers who usually pay late. It can also create invoices and estimates. The connector is for US accounts, and an older version of it retires in January 2027, so choose the one named "Intuit QuickBooks" when you connect.
+
+    **Pros**
+
+    - Patient with "explain this to me" questions
+    - Reads profit, cash flow, and overdue reports
+    - Can create and send invoices
+    - Compares your figures with similar businesses
+    - Free plan to try first
+
+    **Cons**
+
+    - The QuickBooks connector is only for US companies
+    - You have to open it and ask each time
+    - It can misread figures, so check anything you'll act on
+
+    **Pricing**
+
+    - Free: $0 with limits
+    - Pro: [$17/month billed annually](https://claude.com/pricing) or $20/month billed monthly
+    - Max: From $100/month
+    - Team: $20/seat/month billed annually or $25/seat/month billed monthly
+  best_for: Owners who'd like someone to walk them through the month's numbers.
+- name: ChatGPT
+  url: https://chatgpt.com/
+  shot: /img/blog/shots/chatgpt.webp
+  known_for: Quick invoices from a sentence
+  best_for_short: On-the-go money admin
+  price_short: $8/month
+  body: |
+    ChatGPT is an AI chat assistant with a QuickBooks plugin from Intuit for customers in the US. You can type "Invoice Greenway Dental $640 for the repair" and send it from the chat, or ask which bills are due this week. It can also prepare estimates and reminders, and answer payroll questions. Since millions of people already have it on their phones, there's very little to learn. Read the customer name and total twice before you say yes.
+
+    **Pros**
+
+    - Creates invoices and estimates from a sentence
+    - Prepares payment reminders
+    - Answers payroll questions
+    - Good phone app
+    - Free plan available
+
+    **Cons**
+
+    - The QuickBooks plugin is limited to the US
+    - It won't notice an overdue invoice unless you ask
+    - Similar customer names may cause mix-ups
+
+    **Pricing**
+
+    - Free: $0 with limits
+    - Go: [$8/month](https://chatgpt.com/pricing)
+    - Plus: $20/month
+    - Pro: From $100/month
+  best_for: People who'd rather type one line than open QuickBooks on a phone.
+- name: Dext
+  url: https://dext.com/
+  shot: /img/blog/shots/dext-home.webp
+  known_for: Turning receipts into records
+  best_for_short: Shoebox-of-receipts businesses
+  price_short: $25.21/month
+  body: |
+    Dext is a receipt and bill capture tool that reads a photo, pulls out the supplier, date, and total, and sends it to QuickBooks. Snap the lunch receipt at the table and you're done with it. It can also collect bills by email, which saves a lot of downloading. Many bookkeepers know it well, so yours may already have an account for you. Plans go by the number of documents, so count last month's before you choose.
+
+    **Pros**
+
+    - Reads receipts from a phone photo
+    - Collects bills sent by email
+    - Keeps a copy of every document
+    - Widely used by bookkeepers
+    - 14-day free trial
+
+    **Cons**
+
+    - Each plan has a monthly document limit
+    - AI help and item-by-item detail cost extra
+    - It won't chase the money you're owed
+
+    **Pricing**
+
+    - Free trial: 14 days
+    - Business: [$25.21/month billed annually](https://dext.com/us/business/pricing) with 250 documents a month
+    - Add-ons: $10.50/month for AI Assist or $20.50/month for line items
+  best_for: Businesses that buy lots of small things and lose the paperwork.
+- name: Booke AI
+  url: https://booke.ai/
+  shot: /img/blog/shots/booke-ai.webp
+  known_for: Daily bookkeeping in the background
+  best_for_short: Busy bank feeds
+  price_short: $116/month
+  body: |
+    Booke AI is an AI bookkeeper that works through your QuickBooks bank feed each day and leaves you the ones it isn't sure about. It sorts transactions, reads invoices and receipts, and asks questions when something looks odd. That suits a shop with hundreds of small transactions a month. A person should still review the results, ideally someone who knows bookkeeping. With only 40 transactions a month, you'd finish them yourself in less time than the setup takes.
+
+    **Pros**
+
+    - Works through the bank feed daily
+    - Sends you only the unclear items
+    - Reads bills and receipts too
+    - Works with QuickBooks Online and Xero
+    - Priced per business, with a rate for accounting firms
+
+    **Cons**
+
+    - More than a low-volume business needs
+    - Mistakes may slip by if nobody reviews
+    - Costs a good deal more than receipt tools
+
+    **Pricing**
+
+    - AI Bookkeeper: [$116/month per business billed annually](https://booke.ai/pricing) or $129/month billed monthly
+    - Accounting firms: Custom pricing on request
+  best_for: Companies with a busy bank feed and somebody who can check the exceptions.
+- name: Ramp
+  url: https://ramp.com/
+  shot: /img/blog/shots/ramp.webp
+  known_for: Company cards with built-in checks
+  best_for_short: Teams that spend on cards
+  price_short: Free
+  body: |
+    Ramp is a company card and spending platform that collects receipts, checks purchases against your rules, and syncs them to QuickBooks. An employee buys something, gets a message, and replies with a photo. You can set limits for each card, so a surprise is caught before the statement arrives. The basic plan costs nothing. You do need to qualify as a US business, and it asks you to move spending onto its cards, which is a bigger change than adding an app.
+
+    **Pros**
+
+    - Free plan with real features
+    - Collects and matches receipts
+    - Spending limits for each card
+    - Pays bills too
+    - Close sync with QuickBooks Online
+
+    **Cons**
+
+    - You'll need to switch company cards
+    - Only syncs with QuickBooks Online for US companies
+    - Approval is required, so new businesses may not qualify
+
+    **Pricing**
+
+    - Free: [$0](https://ramp.com/pricing)
+    - Plus: $15/user/month plus a platform fee
+    - Enterprise: Custom pricing, contact sales
+  best_for: US companies with several people buying things for work.
+- name: BILL
+  url: https://www.bill.com/
+  shot: /img/blog/shots/bill.webp
+  known_for: Paying suppliers with approvals
+  best_for_short: Lots of incoming bills
+  price_short: $49/user/month
+  body: |
+    BILL is a bill payment service that reads supplier invoices, sends them to the right person for approval, and pays them. AI fills in the details and warns you when a bill looks different from usual, which can catch both typing errors and fraud. The step where a second person says yes is the real value here. If you pay eight bills a month, your bank's website is fine. If you pay eighty, this can give you a day back.
+
+    **Pros**
+
+    - Reads and enters bills for you
+    - Clear approval steps
+    - Warns about unusual bills
+    - Pays by bank transfer, card, or check
+    - Helps collect supplier tax forms
+
+    **Cons**
+
+    - Full two-way QuickBooks sync starts on the Team plan
+    - Charged for each user
+    - Payments carry small fees as well
+
+    **Pricing**
+
+    - Essentials: [$49/user/month](https://www.bill.com/product/pricing)
+    - Team: $65/user/month
+    - Corporate: $89/user/month
+    - Enterprise: Custom pricing, contact sales
+  best_for: Companies where more than one person should see a bill before it's paid.
+- name: Expensify
+  url: https://use.expensify.com/
+  shot: /img/blog/shots/expensify-use.webp
+  known_for: Paying people back quickly
+  best_for_short: Staff who spend their own money
+  price_short: $5/member/month
+  body: |
+    Expensify is an expense reporting app for people who pay for work things themselves and need the money back. They photograph a receipt, the details fill in, and a manager approves it before it reaches QuickBooks. It's especially good for travel, mileage, and crews on the road. Compared with Ramp, nobody has to change cards, so it's quicker to roll out. The screens hold a lot, so give new people a five-minute tour.
+
+    **Pros**
+
+    - Simple receipt photos
+    - Tracks mileage
+    - Quick repayments to staff
+    - Low price per person
+    - 30-day free trial
+
+    **Cons**
+
+    - So many options may confuse occasional users
+    - The better controls sit on the higher plan
+    - Only covers expenses, so billing happens elsewhere
+
+    **Pricing**
+
+    - Free: $0 for submitting your own expenses
+    - Collect: [$5/member/month](https://www.expensify.com/pricing)
+    - Control: From $9/member/month
+  best_for: Teams that travel or buy supplies out of their own pockets.
+- name: Method
+  url: https://www.method.me/
+  shot: /img/blog/shots/method-crm.webp
+  known_for: A CRM that grows out of QuickBooks
+  best_for_short: Quote-to-invoice businesses
+  price_short: $35/user/month
+  body: |
+    Method is a customer management system built around QuickBooks, so a lead can become an estimate, a job, and an invoice without being typed again. Changes go both ways in real time. Its AI lets you reshape screens by asking, for example "Add a territory manager to my estimates". It works with QuickBooks Desktop as well as Online, which is rare on this list. If you only need a contact list, it'll feel like a lot.
+
+    **Pros**
+
+    - Two-way sync with QuickBooks
+    - Works with Desktop and Online
+    - Change forms by describing what you want
+    - Customers can approve estimates online
+    - 10-day free trial with no card
+
+    **Cons**
+
+    - Costs add up with several users
+    - Customizing it may take some patience
+    - Too much for a business with few repeat customers
+
+    **Pricing**
+
+    - Free trial: 10 days, no card
+    - CRM Quick Start: [$35/user/month](https://www.method.me/pricing/)
+    - CRM Pro: $59/user/month
+    - CRM Enterprise: $97/user/month
+  best_for: Trades, wholesalers, and makers who quote before they invoice.
+- name: Fathom
+  url: https://www.fathomhq.com/
+  shot: /img/blog/shots/fathom-reporting.webp
+  known_for: Reports people want to read
+  best_for_short: Sharing results with partners or lenders
+  price_short: From $59/month
+  body: |
+    Fathom is a financial reporting tool that turns QuickBooks data into clear charts, forecasts, and written commentary. (There's also a meeting notetaker called Fathom, and the two are unrelated.) It earns its place when someone else reads your numbers, such as a partner, a bank, or a board. The AI commentary gives you a first draft of "what happened and why", which you then correct with what you know. For your eyes only, the reports inside QuickBooks may be plenty.
+
+    **Pros**
+
+    - Attractive, easy-to-read reports
+    - Forecasts and cash flow planning
+    - AI commentary to start from
+    - Unlimited users
+    - 14-day free trial
+
+    **Cons**
+
+    - Priced per company, so groups pay more
+    - Reports are only as good as your bookkeeping
+    - You may not need it if nobody else sees the results
+
+    **Pricing**
+
+    - Free trial: 14 days
+    - Pro: [From $59/month per company](https://www.fathomhq.com/pricing)
+    - Portfolio: From $67/month, for accounting firms
+  best_for: Owners who present their numbers to partners, lenders, or advisers.
+- name: Zapier
+  url: https://zapier.com/
+  shot: /img/blog/shots/zapier.webp
+  known_for: Linking QuickBooks to other apps
+  best_for_short: Online orders and booking systems
+  price_short: From $19.99/month
+  body: |
+    Zapier is a connector that lets QuickBooks trade information with thousands of apps it doesn't know on its own. A paid order in your shop can become a sales receipt, or a signed proposal can start an invoice. QuickBooks counts as a premium app there, so you'll need a paid plan. Money workflows deserve extra care. Send new entries in as drafts for the first two weeks, and check them against your bank before you trust the setup.
+
+    **Pros**
+
+    - 10,000+ apps to connect with
+    - Many ready-made QuickBooks templates
+    - Filters can stop duplicates
+    - Emails you when something fails
+    - Free trial of the paid plan
+
+    **Cons**
+
+    - QuickBooks isn't available on the free plan
+    - A wrong setting may repeat the same error many times
+    - You build and maintain the links yourself
+
+    **Pricing**
+
+    - Professional: [From $19.99/month billed annually](https://zapier.com/pricing) or $29.99/month billed monthly
+    - Team: From $69/month billed annually or $103.50/month billed monthly
+    - Enterprise: Custom pricing, contact sales
+  best_for: Businesses retyping orders from another system into QuickBooks.
 faqs:
-  - q: "Does QuickBooks have its own AI?"
-    a: "Yes. QuickBooks Online includes AI agents from Intuit that sort transactions, draft invoice reminders, and help with sales tax, payroll, and projects. The agents you get depend on your plan: the clean-up and payment agents start on Essentials, and the finance and project agents are on Advanced. Try the ones included in your plan before you add another tool."
-  - q: "Can I connect ChatGPT or Claude to QuickBooks?"
-    a: "Yes, you can connect ChatGPT or Claude to QuickBooks if your QuickBooks Online account is in the US. Both assistants have an Intuit plugin that can answer questions about your books, sort transactions, and create invoices or estimates. Each change waits for your approval, and you can disconnect at any time. Neither one runs payroll, although they can answer questions about it."
-  - q: "Is it safe to let AI work in my books?"
-    a: "AI can be safe to use in your books as long as a person checks the work. Start with a tool that only reads your data, or one that shows each change before saving it. Ask your bookkeeper or accountant before you give anything permission to edit, because they may have rules for certain accounts. A monthly review of the changes will catch most mistakes early."
-  - q: "Will AI tools replace my bookkeeper or accountant?"
-    a: "No, AI tools won't replace a bookkeeper or accountant for most small businesses. AI is good at repeat work such as reading receipts, matching payments, and writing reminders. A bookkeeper still resolves unusual entries, and an accountant gives tax advice you can rely on. Many owners use AI for the routine work and pay professionals for questions that need judgment."
-  - q: "Which AI tool is best for QuickBooks users who want more than tidy books?"
-    a: "Morning Telos is the best choice for QuickBooks users who want more than organized books. Alexander explains the week's numbers, and Midas follows up on late invoices and open quotes from your own inbox. Other AI employees cover email, scheduling, support, and social posts. If your main problem is a large number of receipts, Dext is a more focused choice."
+- q: What is the best AI tool for QuickBooks?
+  a: It depends on where your time goes. Morning Telos is our pick for owners who spend it on quotes, invoices, and reminders. Dext is great if receipts are the trouble, and Booke AI suits a busy bank feed. Before you buy any of them, look at the AI already included in your QuickBooks plan, because it covers more than many people realize.
+- q: Can AI do my bookkeeping?
+  a: It can do a large part of it, such as sorting transactions, reading receipts, and suggesting matches. A person still needs to check the results and handle unusual items, like loans or owner payments. Most small businesses do well with AI for the daily work and a bookkeeper or accountant for a monthly review and taxes.
+- q: Is it safe to let AI into QuickBooks?
+  a: It can be, if you're careful about access. Connect through a separate user where possible, choose tools that ask before sending or paying, and read how each company stores your data. Turn on two-step login for QuickBooks as well. Never paste bank logins into a chat, because a proper connection won't ask you for them there.
+- q: Does ChatGPT work with QuickBooks?
+  a: Yes, for customers in the US. Intuit has a QuickBooks plugin for ChatGPT that can create invoices and estimates, prepare reminders, and answer questions about your books. It's handy for quick jobs. It only acts when you ask, though, so it won't tell you by itself that an invoice went unpaid last Tuesday.
+- q: Which AI tool helps me get invoices paid?
+  a: Morning Telos can check who's overdue, read what you last discussed, and draft a friendly reminder for you to approve. That context helps you avoid nudging someone who already promised to pay. If your harder problem is paying your own suppliers, BILL is made for that side of the work and does it well.
 offer:
-  kicker: "Morning Telos"
-  title: "Follow up on every unpaid invoice"
-  text: "Alexander reads your QuickBooks reports and tells you what changed. Midas writes the reminder for each late invoice."
+  kicker: Morning Telos
+  title: Know who owes you, with the reminder ready
+  text: Telos checks QuickBooks and your email, tells you who's late, and drafts a polite nudge for each one.
   points:
-    - "Connects to QuickBooks in a few clicks"
-    - "Weekly summary in plain English"
-    - "Follow-up on late invoices from your inbox"
-    - "14-day free trial, no card"
-  cta: "Start your free trial"
+  - Plain answers about your money
+  - Reminders in your own tone
+  - Quotes and invoices to approve
+  - 14-day free trial, no card
+  cta: Start your free trial
 ---
-> **Short answer:** The best AI tool for most QuickBooks users is Morning Telos, because it reads your QuickBooks numbers and then helps you act on them, from late invoice reminders to quote follow-ups. If you mainly need receipts turned into entries, Dext is a good choice.
 
-AI tools for QuickBooks reduce the manual work around your books, such as categorizing transactions, entering receipts, and reminding customers about unpaid invoices. QuickBooks stores the records well, but someone still has to enter the data and act on what it shows.
+> **Short answer:** Morning Telos is the best AI tool for QuickBooks if you're an owner who sends your own quotes and invoices, because it finds who's late and drafts the reminder. Dext is best for receipts, Booke AI for a busy bank feed, and Intuit's own AI is worth exploring first since it's already in your account.
 
-This guide compares 14 AI tools for small businesses that use QuickBooks. Some read receipts or categorize the bank feed, some build reports and forecasts, and a few contact customers who haven't paid.
+QuickBooks holds the answer to most money questions a small business has. Getting that answer, and doing something about it, is the part that eats an evening.
 
-Each entry covers features, pros, cons, and prices. You'll also find which tools can change your books, what AI your QuickBooks plan already includes, and how to choose.
+AI tools can help with different slices of the work, from reading receipts to asking a customer kindly for a late payment. This guide covers 12 of them and tells you plainly which slice each one handles.
 
-## What Is an AI Tool for QuickBooks?
+Prices and features were checked on each company's site at the end of December 2026. You'll also find a safe way to connect AI to your books, and a short list of jobs we'd still give to a person.
 
-**An AI tool for QuickBooks is software that uses AI to enter, explain, or act on the financial records in your QuickBooks account.** There are three main types. The first works on the books by sorting transactions and matching receipts. The second turns the numbers into a report or a plain-language answer. The third uses the numbers to complete a task, such as reminding a customer about an overdue invoice.
+## What Is QuickBooks AI?
 
-Most owners need one from the first group and one from the third. Bookkeeping tools keep your records accurate, and follow-up tools help you collect the money those records say you're owed.
+**QuickBooks AI is software that uses artificial intelligence to read, sort, or act on the financial records in your QuickBooks account.** Some of it is built in by Intuit, the company that makes QuickBooks. The rest comes from other companies and connects to your account with your permission.
 
 Most tools include:
 
-- ✅ Transaction and receipt sorting
-- ✅ Answers in plain English
-- ✅ Invoice or bill help
-- ✅ A review step before changes are saved
+- ✅ Reading receipts, bills, or bank lines
+- ✅ Suggesting where each one belongs
+- ✅ Answering questions about your numbers
+- ✅ Drafting invoices or reminders
 
-Identify which type a tool belongs to before you compare prices.
+You can think of it as a careful assistant with a pencil. It fills in the page, and you go over it in pen.
 
-## Why Do You Need AI Tools for QuickBooks?
+## Why Do You Need AI for QuickBooks?
 
-QuickBooks can list your overdue invoices, but someone has to write to each customer. Receipts build up in the same way, and by tax time it's hard to remember what they were for. AI tools for QuickBooks help with both.
+Take Hollis Cabinetry, a made-up kitchen cabinet maker with five people. On the last Sunday of the month, the owner sits down with a pile of receipts and $23,400 in unpaid invoices. Here's what could be different:
 
-- **Less data entry:** Capture apps read a receipt when you get it, so you don't have a backlog at month-end.
-- **Faster answers:** You can ask why cash dipped on the 12th and adjust that week, before your accountant's report arrives.
-- **Earlier error detection:** AI reviews flag a double payment or an odd amount while it's still easy to fix.
-- **Faster payments:** An AI team can find the invoice that's 30 days late, write a reminder, and send it.
+- **Receipts filed the day they happen:** A photo at the lumber yard takes ten seconds. Working out a faded slip four weeks later takes much longer.
+- **Fewer slips:** A tool that says "this bill is double the usual" can catch what tired eyes miss.
+- **Answers during the month:** Knowing on the 12th that cash will be tight leaves time to do something about it.
+- **Money that comes in sooner:** Morning Telos sees who's late, checks the email thread, and drafts the reminder, so a slightly awkward job becomes a quick yes.
 
-## 14 Best AI Tools for QuickBooks Users in 2027
+## 12 Best AI Tools for QuickBooks in 2027
 
-Each tool below works with QuickBooks in some way. Prices were checked in December 2026.
+The first four can answer questions about your books, and the others each take on a particular job.
 
 [[ENTRIES]]
 
-## 14 Best AI Tools for QuickBooks Users in 2027: Recap Table
+## 12 Best AI Tools for QuickBooks in 2027: Recap Table
 
 [[TABLE]]
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-quickbooks)**
 
-## Which AI Tools Can Change Your QuickBooks Data?
+## How to Choose an AI Tool for QuickBooks
 
-The tools here have four levels of access to your books. Your accountant will probably ask about this, so check it before you connect anything.
+Start from the task you put off, because that's usually where the money leaks.
 
-**They read your numbers but can't edit entries.** Fathom and LivePlan use your figures to build reports and forecasts. Alexander in Morning Telos works this way too: he can see profit and loss, cash flow, and who owes you, and he has no way to edit them. This is the lowest-risk place to start.
+1. **Write down what you avoid.** For the owner of Hollis Cabinetry, it's asking customers to pay. For you, it may be receipts or matching the bank feed.
+2. **Look in QuickBooks first.** Check which AI features your plan already has, and try them for one month.
+3. **Check your country and version.** The Claude and ChatGPT connections are for the US, and several tools don't support QuickBooks Desktop.
+4. **Count your volume.** Receipts, bills, and transactions each month decide which plan you need. They also tell you whether a tool is worth it at all.
+5. **Ask your accountant.** They'll be working with the results, and they may have a favorite with a discount.
 
-**They add or change records.** Claude and ChatGPT show each change before they save it. Midas can add a quote or an invoice to QuickBooks, then email it from your Gmail or Outlook. Intuit's own agents make suggestions that you review.
+**Tip:** Weigh the price against one late invoice. If $4,000 arrives three weeks sooner because somebody finally asked, a $59 tool has had a good month.
 
-**They send completed items to QuickBooks.** Dext, Ramp, BILL, and Expensify collect receipts, card charges, and bills in their own app first. You check them there, and the finished entry moves to QuickBooks. Method and Knowify sync customers, estimates, and invoices in both directions, so a change on one side appears on the other.
+## How to Connect AI to QuickBooks Safely
 
-**They work on a rule.** Booke AI handles the bank feed daily and holds back anything it's unsure about. Zapier creates a record each time its trigger fires. Both save a lot of time, but an incorrect rule repeats the same mistake, so check the first week's entries closely.
+Your books deserve more caution than your calendar, and it only takes an hour to do this well.
 
-If a bookkeeper closes your books each month, tell them before you connect anything from the last two groups. They can tell you which accounts to exclude, and they'll be able to explain any entries they don't recognize.
+- **Give it its own user** where your plan allows, so you can see what the tool changed and remove it in one step.
+- **Keep sending and paying on approval.** A wrong category is easy to fix. A payment to the wrong supplier may never come back.
+- **Compare against the bank at the end of month one.** If the totals agree, you can relax the checks a little.
+- **Remove what you stop using.** Old connections still have access until you disconnect them, and QuickBooks lists them all in one place.
 
-## Which AI Features Does Your QuickBooks Plan Include?
+Fraud is worth a mention as well. If an email says a supplier's bank details have changed, call them on a number you already have. No AI tool should be the last line of defense for that, and one phone call is cheap insurance.
 
-Your QuickBooks Online plan may already include AI features you haven't turned on. Here's what each plan offers.
+## QuickBooks Jobs to Keep with a Person
 
-- **Free:** One user, two invoices a month, and one bank connection. The Claude plugin works with it, so it's a low-cost option for a side business.
-- **Simple Start:** Expense sorting and a limited amount of AI chat. For many solo owners, adding a receipt app is better value than upgrading.
-- **Essentials:** Accounting AI and Payments AI start here, so transaction clean-up and invoice reminders are built in. Check this plan before you pay for a separate reminder tool.
-- **Plus:** Adds help with reconciling, sales tax, and finding leads in your email. It suits businesses that charge sales tax or track projects.
-- **Advanced:** Finance and project agents, plus support for a larger team. The price increase is large, so a smaller plan with one or two outside tools often costs less.
+Some work is better left to someone who knows your business. We'd keep these with you, your bookkeeper, or your accountant:
 
-If you use QuickBooks Desktop, Method and Fathom both support it, and Knowify does on its top plan. Most of the newer AI features are made for QuickBooks Online, so check before you buy.
+- Tax filings and anything you sign
+- Loans, equipment purchases, and owner payments, which are easy to record the wrong way
+- Decisions about late payers you've known for years
+- The final review before you close the month
 
-## How to Recover Revenue QuickBooks Doesn't Track
+A [month-end close checklist](/blog/month-end-close-checklist/) makes that last one much calmer. And if late payments are your main worry, our guide to [automating accounts receivable](/blog/how-to-automate-accounts-receivable/) shows how to set up reminders that still sound like you.
 
-QuickBooks can only track a sale after someone enters it. An estimate you never sent, or a call you missed, won't appear in any report. Tools that work from your books can't see that revenue either.
-
-Three regular habits help you recover it.
-
-**Follow up on every open quote.** Customers who stop replying are often busy, and a short note can restart the conversation. Our [quote follow-up templates](/blog/quote-follow-up-templates/) give you wording for each stage. Midas can also send these for you on schedule.
-
-**Answer the calls you miss.** Someone who reaches voicemail may call the next business on the list. [RiseLocale](https://riselocale.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-quickbooks), from the team behind Morning Telos, is an AI phone agent that answers day or night in English or Spanish, books the customer, and texts a confirmation. It covers phone work, which Morning Telos doesn't do.
-
-**Review one short summary a week.** Ask for sales against last month, who's more than 30 days late, and what cash is due in or out. Alexander can write this for you from QuickBooks, along with a suggestion for who should handle each item. To compare tools for this kind of reporting, read the guide to the [best AI chief of staff tools](/blog/best-ai-chief-of-staff/).
-
-## How to Choose AI Tools for QuickBooks
-
-1. **Identify the task you delay most.** For receipts, consider Dext or Expensify. For vendor bills, consider BILL or Ramp. For customer payments and quotes, Morning Telos is the closest match, because it writes and sends the reminders.
-2. **Try your built-in AI for two weeks.** It's included in your plan, and you'll learn which tasks it doesn't cover. Use that list to choose another tool.
-3. **Start with read-only access.** You get useful answers right away, and there's nothing to undo if you change your mind.
-4. **Calculate the full monthly cost.** A per-seat price looks small until five people need a login. Include payment fees and add-ons, and base the total on your current team.
-5. **Test on last month.** You already know how that month ended, so a wrong category or a missed bill is easy to spot.
-6. **Assign one person to approve.** Drafts go unreviewed when nobody is responsible for them. One person and a set time each day is usually enough.
-
-To choose between the two main chat assistants, read our [ChatGPT vs Claude](/blog/chatgpt-vs-claude/) comparison for everyday business work.
+One more gap sits outside your books. If billing questions often arrive by phone while you're on a job, an AI phone receptionist such as [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-quickbooks) can answer, take a message, and book a callback. Morning Telos doesn't take calls, so the two cover different ground.
 
 [[OFFER]]
 
 ## Conclusion
 
-The best AI tool for QuickBooks depends on the task you want to hand over. Dext or Booke AI can reduce data entry, while Claude and ChatGPT let you ask questions about your numbers.
+You don't need all 12 of these. Most small companies do well with QuickBooks' own AI, one tool for the job they dread, and a good accountant.
 
-Many owners also need help acting on those numbers, because late invoices and open quotes still need someone to write to the customer.
+If the job you dread is chasing money, [Morning Telos](/) is a kind way to hand over the first draft. It finds who's late, writes the reminder, and leaves the final word with you. The [14-day trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-quickbooks) is free, with no card needed.
 
-[Morning Telos](/) covers that work. Alexander reads your QuickBooks reports and summarizes the week, and Midas follows up on late invoices and open quotes. You can connect QuickBooks and test it during the 14-day free trial, with no card needed.
+For today, open QuickBooks and send one friendly reminder to whoever's been late the longest. It takes five minutes, and it might pay for the whole experiment.

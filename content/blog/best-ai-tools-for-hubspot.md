@@ -1,565 +1,484 @@
 ---
-title: "14 Best AI Tools for HubSpot Users (2027)"
-description: "Compare the 14 best AI tools for HubSpot users in 2027, including Morning Telos, Breeze, Fathom, and Clay, with HubSpot connections, pros, cons, and prices."
+title: "12 Best AI Tools for HubSpot Users (2027)"
+description: "The 12 best AI tools for HubSpot in 2027, sorted by the job they do: updating deals, cleaning records, finding leads, and writing up calls, with prices."
 category: best-tools
-date: 2027-03-29
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: '2027-03-29'
+cover: HubSpot AI Tools
 image: /img/blog/best-ai-tools-for-hubspot.webp
-image_alt: "Statue of Midas beside screenshots of HubSpot Breeze, ChatGPT, and Claude"
-team: [midas, alexander]
-list_heading: "14 Best AI Tools for HubSpot Users in 2027"
-entry_label: "Tool"
+image_alt: "HubSpot AI Tools, over a pixel sunrise"
+team:
+- leo
+- midas
+list_heading: "12 Best AI Tools for HubSpot in 2027"
+entry_label: Tool
 entries:
-  - name: "Morning Telos"
-    url: "https://morningtelos.com/demo/app/"
-    shot: /img/blog/shots/morning-telos-contacts.webp
-    shot_alt: "Morning Telos Contacts page with leads and their next steps (sample data)"
-    known_for: "Follow-up on every lead and quote"
-    best_for_short: "Owners who want leads followed up"
-    price_short: "From $59/month"
-    body: |
-      Morning Telos is a team of AI employees for small businesses that need faster lead follow-up and an up-to-date HubSpot CRM. Midas, the AI sales rep, replies to new leads from your Gmail or Outlook, books calls, and follows up on each quote, then updates the contact and deal in HubSpot. Alexander, the chief of staff, answers questions about your pipeline. The price is flat for the whole workspace, with a monthly AI allowance.
-
-      👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hubspot)**
-
-      **Pros**
-
-      - [Midas](/ai-employees/ai-sales-rep/) answers leads and keeps HubSpot current
-      - [Alexander](/ai-employees/ai-chief-of-staff/) summarizes your pipeline from live data
-      - Runs regular jobs on the days you choose
-      - Also covers support, email campaigns, and social posts
-      - Learns your business from your website
-
-      **Cons**
-
-      - No live chat for your website
-      - No phone answering or texting
-
-      **Pricing**
-
-      - Free trial: 14 days, no card
-      - [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hubspot)
-      - 10,000 credits: $149/month
-    best_for: "Small businesses on HubSpot that want an AI sales rep to answer leads, follow up on quotes, and update the CRM."
-
-  - name: "HubSpot Breeze"
-    url: "https://www.hubspot.com/products/artificial-intelligence"
-    shot: /img/blog/shots/breeze.webp
-    known_for: "AI agents built into the CRM"
-    best_for_short: "Teams that work mainly in HubSpot"
-    price_short: "$20/seat/month"
-    body: |
-      [HubSpot Breeze](https://www.hubspot.com/products/artificial-intelligence) is the set of AI features built into HubSpot's CRM, and one of the most widely used AI tools for HubSpot users. Breeze Assistant answers questions from your records, prepares you for meetings, and helps write outreach. Customer Agent answers questions across chat, email, forms, and calls, Prospecting Agent watches for buying signals, and Content Agent drafts posts and landing pages. HubSpot now groups these agents under the name Agent Hub. It suits teams that do most of their work in HubSpot.
-
-      **Pros**
-
-      - Uses the contact history already in HubSpot
-      - Customer Agent covers chat, email, forms, and calls
-      - Agents for prospecting, content, and invoices
-      - Agent Builder makes custom agents without code
-      - Free tools for 2 users, including a free version of Breeze Assistant
-
-      **Cons**
-
-      - Agent work uses HubSpot Credits, which can add up
-      - Offers little help outside HubSpot
-      - It may take time to learn which agent fits which job
-
-      **Pricing**
-
-      - Free: [$0](https://www.hubspot.com/pricing/suite) for up to 2 users
-      - Starter Customer Platform: $20/month per seat at list price, with 500 HubSpot Credits
-      - Professional Customer Platform: $1,300/month billed annually or $1,450/month billed monthly, with 6 seats
-      - Enterprise Customer Platform: $4,700/month, with 8 seats
-    best_for: "Businesses that run marketing, sales, and service in HubSpot and want AI agents that use that data directly."
-
-  - name: "ChatGPT"
-    url: "https://chatgpt.com/"
-    shot: /img/blog/shots/chatgpt.webp
-    known_for: "All-purpose AI chat and analysis"
-    best_for_short: "Writing and data analysis"
-    price_short: "$20/month"
-    body: |
-      [ChatGPT](https://chatgpt.com/) is a general AI assistant for reps and owners who want help with writing and research. You can paste in a call note to get a deal summary, or upload a spreadsheet of last quarter's deals and ask which stage loses the most. Deep research helps you learn about a prospect before a call, and custom GPTs on Plus can store your sales scripts. It works separately from HubSpot, so you copy information in and out yourself.
-
-      **Pros**
-
-      - Drafts emails, scripts, and proposals fast
-      - Analyzes uploaded files and spreadsheets
-      - Deep research on prospects and markets
-      - Saved custom GPTs for repeat jobs
-      - Unlimited text chats at no cost
-
-      **Cons**
-
-      - Bigger usage limits cost more each month
-      - Doesn't send emails or update records for you
-      - You copy work in and out by hand
-
-      **Pricing**
-
-      - Free: [$0](https://chatgpt.com/pricing/), unlimited text chats
-      - Plus: $20/month billed monthly
-      - Business: $20/user/month billed annually or $25/user/month billed monthly, from 2 users
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Sales reps and owners who want a flexible AI for writing, research, and analyzing exported data."
-
-  - name: "Claude"
-    url: "https://claude.ai/"
-    shot: /img/blog/shots/claude.webp
-    known_for: "Careful writing and long documents"
-    best_for_short: "Proposals and research"
-    price_short: "$17/month"
-    body: |
-      [Claude](https://claude.ai/) is an AI assistant for HubSpot users who write long, detailed documents. It can turn notes into a proposal, a renewal plan, or a follow-up email, and it creates documents, slides, and spreadsheets. Paid plans can run and schedule longer tasks, and they also work inside Outlook, Microsoft 365, and Google Workspace. Memory and connectors to your apps help it keep context between chats. It doesn't follow up with leads or log activity on its own.
-
-      **Pros**
-
-      - Strong at proposals and long documents
-      - Creates docs, slides, and spreadsheets
-      - Schedules longer tasks on paid plans
-      - Works in Outlook and Google Workspace
-      - Free plan to start
-
-      **Cons**
-
-      - Usage limits apply on every plan
-      - Doesn't follow up with leads or log activity on its own
-      - Getting CRM context means sharing files or notes
-
-      **Pricing**
-
-      - Free: [$0](https://claude.com/pricing), with limited usage
-      - Pro: $17/month with an annual subscription or $20/month billed monthly
-      - Team: $20/seat/month billed annually or $25/seat/month billed monthly for a Standard seat
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Owners and sales leads who want careful AI writing for proposals, plans, and long client emails."
-
-  - name: "Clay"
-    url: "https://www.clay.com/"
-    shot: /img/blog/shots/clay.webp
-    known_for: "Enrichment from 150+ data sources"
-    best_for_short: "Teams building prospect lists"
-    price_short: "$167/month"
-    body: |
-      [Clay](https://www.clay.com/) is a sales data tool for growth teams that build prospect lists every week and want more complete contact and company records. It checks 150+ data providers one after another until a field is filled, which finds more emails and details than a single source. Claygent, its AI agent, searches the web for custom facts like a company's software or recent news. Signals flag job changes and company news. CRM sync requires the Growth plan.
-
-      **Pros**
-
-      - Pulls from 150+ data providers
-      - An AI agent that researches custom facts
-      - Alerts when a contact changes jobs
-      - Use your own data provider accounts
-      - $0 plan plus a two-week trial
-
-      **Cons**
-
-      - The first paid plan is expensive for small teams
-      - Finds and fills data, but doesn't write replies to inbound leads
-      - CRM sync requires the Growth plan
-
-      **Pricing**
-
-      - Free: [$0](https://www.clay.com/pricing), 500 actions and 100 data credits a month
-      - Launch: $167/month billed annually or $185/month billed monthly
-      - Growth: $446/month billed annually or $495/month billed monthly, with CRM sync
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Sales and growth teams that want deep contact data and AI research before they reach out."
-
-  - name: "Fathom"
-    url: "https://www.fathom.ai/"
-    shot: /img/blog/shots/fathom.webp
-    known_for: "Free call notes that sync to HubSpot"
-    best_for_short: "Reps on lots of calls"
-    price_short: "$15/user/month"
-    body: |
-      [Fathom](https://www.fathom.ai/) is an AI notetaker for sales and customer success teams that spend much of the day on calls. It records Zoom, Google Meet, and Microsoft Teams calls and provides a summary and action items as soon as the call ends. On the Business plan, it syncs fields to HubSpot or Salesforce after each meeting, so deal records stay current. Ask Fathom answers questions across your calls. Fathom is now part of Superhuman and keeps its name.
-
-      **Pros**
-
-      - Summaries ready as soon as a call ends
-      - Updates HubSpot fields after meetings on Business
-      - Ask Fathom searches across team calls
-      - Drafts follow-up emails from the call
-      - Free plan with unlimited recordings
-
-      **Cons**
-
-      - HubSpot sync needs the Business plan
-      - Only covers work related to meetings
-      - Team plans need at least 2 users
-
-      **Pricing**
-
-      - Free: [$0](https://www.fathom.ai/pricing), unlimited recordings and transcripts
-      - Team: $15/month per user billed annually or $19/month billed monthly, 2-user minimum
-      - Business: $25/month per user billed annually or $34/month billed monthly, with CRM field sync
-      - Enterprise: $35/month per user, billed annually only
-    best_for: "Sales teams that want call notes and next steps written for them and added to HubSpot."
-
-  - name: "Bardeen"
-    url: "https://www.bardeen.ai/"
-    shot: /img/blog/shots/bardeen.webp
-    known_for: "AI web scraping for leads"
-    best_for_short: "Solo sellers finding leads"
-    price_short: "$10/month"
-    body: |
-      [Bardeen](https://www.bardeen.ai/) is an AI lead finder for sales teams, solo sellers, real estate agents, and recruiters. Its web scraper and ready-made scraper templates pull leads from websites, and AI web search can find more at scale. It adds verified contact details, then scores each lead against a short description of your ideal customer. Results export to CSV, Google Sheets, Airtable, or Notion. You pay with credits per row, which suits people building lists on a small budget.
-
-      **Pros**
-
-      - Scrapes leads from websites with AI
-      - Adds verified contact info
-      - Scores leads against your ideal customer
-      - Pay per row with simple credits
-      - 100 free credits every month
-
-      **Cons**
-
-      - Enrichment uses three times the credits
-      - Finds leads but doesn't follow up with them
-      - Exports go to files and sheets, so you move them yourself
-
-      **Pricing**
-
-      - Free: [100 credits a month](https://www.bardeen.ai/pricing)
-      - Basic: $10/month billed monthly, plus 100 credits a month
-      - Premium: $480/year billed yearly or $50/month billed monthly, plus 1,000 credits a month
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Solo sellers and small teams who want to scrape and score new leads without a large data contract."
-
-  - name: "Zapier Agents"
-    url: "https://zapier.com/agents"
-    shot: /img/blog/shots/zapier-agents.webp
-    known_for: "Agents across 10,000+ apps"
-    best_for_short: "Teams that already use Zapier"
-    price_short: "From $19.99/month"
-    body: |
-      [Zapier Agents](https://zapier.com/agents) is an AI agent builder for small businesses that already connect their apps through Zapier. You describe a job, Copilot helps you set up the agent, and you give it the company information it needs. It can then take steps in the 10,000+ apps Zapier supports. An optional approval step and a log of every run let you check its work. Agents is gradually becoming part of AI by Zapier inside the Zap editor.
-
-      **Pros**
-
-      - Reaches 10,000+ apps through Zapier
-      - Copilot helps you set up each agent
-      - Templates for lead qualification and meeting prep
-      - Approval steps and an activity log
-      - $0 plan for testing
-
-      **Cons**
-
-      - Each AI step counts toward your task limit
-      - No ready-made sales rep that writes replies for you
-      - Each agent needs building and testing
-
-      **Pricing**
-
-      - Free: [$0](https://zapier.com/pricing) with 100 tasks a month
-      - Professional: From $19.99/month billed yearly or from $29.99/month billed monthly
-      - Team: From $69/month billed yearly or from $103.50/month billed monthly
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Teams already using Zapier that want AI agents to handle steps between their apps."
-
-  - name: "Relevance AI"
-    url: "https://relevanceai.com/"
-    shot: /img/blog/shots/relevance.webp
-    known_for: "Build sales agent workforces"
-    best_for_short: "Revenue teams with a builder"
-    price_short: "$19/month"
-    body: |
-      [Relevance AI](https://relevanceai.com/) is a platform for sales and marketing teams that want to design their own AI agents. You describe a job, and its Invent tool builds the agents, tools, and triggers. Agents research prospects, write personal outreach, book meetings, and flag deal risk. It connects to HubSpot, Salesforce, Gong, and Slack, with 1,000+ app triggers. You can approve work in Slack, and you pay AI model costs at the wholesale rate. It fits sales teams that have a dedicated builder.
-
-      **Pros**
-
-      - Invent builds agents from a plain description
-      - Connects to HubSpot, Salesforce, and Gong
-      - Agents research, write outreach, and book meetings
-      - Approve and Reject buttons in Slack
-      - Option to use your own AI provider account
-
-      **Cons**
-
-      - No free trial, so you pay from the first day
-      - Limited help with support inboxes and social posts
-      - Actions and Vendor Credits take time to understand
-
-      **Pricing**
-
-      - Pro: [$19/month billed annually](https://relevanceai.com/pricing) or $29/month billed monthly
-      - Team: $234/month billed annually or $349/month billed monthly, with calling and meeting agents
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Revenue teams that want to build their own agents for prospect research, outreach, and meeting booking."
-
-  - name: "Lindy"
-    url: "https://www.lindy.ai/"
-    shot: /img/blog/shots/lindy.webp
-    known_for: "Inbox and meeting assistant"
-    best_for_short: "Agencies and client teams"
-    price_short: "$49.99/user/month"
-    body: |
-      [Lindy](https://www.lindy.ai/) is an AI assistant that helps small teams keep up with email, meetings, and leads. It drafts replies in your voice, joins calls to take notes, and sends follow-ups. It connects to HubSpot and Salesforce along with 3,000+ other apps, and it works in Slack threads, by email, and in a Chrome extension. It asks for approval before sending anything until you allow a job to run on its own. It suits agencies with busy inboxes.
-
-      **Pros**
-
-      - Drafts inbox replies in your voice
-      - Meeting notes and follow-ups sent for you
-      - Connects to HubSpot and 3,000+ apps
-      - Approval required first, with an option to automate later
-      - A week of free credits to test it
-
-      **Cons**
-
-      - Every active user is billed
-      - Social posting and SEO aren't among its usual jobs
-      - The credit cost of a job is hard to predict
-
-      **Pricing**
-
-      - Free: [$0 with $50 in credits](https://www.lindy.ai/pricing) that last 7 days
-      - Team: $49.99/month per active user, with 5,000 credits
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Agencies and small teams that want help with email, meetings, and lead follow-up across their apps."
-
-  - name: "Gumloop"
-    url: "https://www.gumloop.com/"
-    shot: /img/blog/shots/gumloop.webp
-    known_for: "Shared agents with spend tracking"
-    best_for_short: "Companies rolling out AI"
-    price_short: "$37/month"
-    body: |
-      [Gumloop](https://www.gumloop.com/) is a platform for companies that want to build AI agents once and share them across teams. Agents can use 35+ AI models and work with HubSpot, Salesforce, Gong, Gmail, and Slack. Common uses include CRM updates, account research, meeting prep, and lead generation. Admins can see AI spend and adoption by team in one place. Pro includes unlimited agents and seats. It suits operations teams that manage AI across sales and support.
-
-      **Pros**
-
-      - Agents work with HubSpot and Salesforce
-      - No cap on seats or agents with Pro
-      - Shows what each team spends on AI
-      - Choose from 35+ models or plug in your own
-      - Developer tools, including an MCP server
-
-      **Cons**
-
-      - An 8% orchestration fee applies on Pro
-      - You build each agent from scratch
-      - Unused credits don't roll over
-
-      **Pricing**
-
-      - Pro: [$37/month](https://www.gumloop.com/pricing), with 20k credits a month
-      - Includes: unlimited agents, seats, and teams
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Operations and revenue teams that want shared AI agents for CRM updates and research, with spend tracking."
-
-  - name: "Fireflies.ai"
-    url: "https://fireflies.ai/"
-    shot: /img/blog/shots/fireflies.webp
-    known_for: "Notes plus an email assistant"
-    best_for_short: "Teams on many calls"
-    price_short: "$10/seat/month"
-    body: |
-      [Fireflies.ai](https://fireflies.ai/) is an AI notetaker for sales teams that want every call recorded, including calls in other languages. It covers 100+ languages on Zoom, Google Meet, and Teams and turns each call into a list of decisions and action items. AskFred searches your calls and work apps to answer questions. Paid seats from Pro add an inbox assistant that sorts mail and drafts replies. It connects to 240+ apps, so check its list for your CRM.
-
-      **Pros**
-
-      - Transcribes calls in 100+ languages
-      - Summaries with decisions and action items
-      - AskFred searches meetings and work apps
-      - Inbox sorting and reply drafts on paid seats
-      - Unlimited transcripts, including on the $0 plan
-
-      **Cons**
-
-      - Unlimited summaries need a paid seat
-      - No AI rep to follow up on quotes
-      - Check its app list for a CRM link before you buy
-
-      **Pricing**
-
-      - Free: [$0](https://fireflies.ai/pricing), unlimited transcription
-      - Pro: $10/month per seat billed annually or $18/month billed monthly
-      - Business: $19/month per seat billed annually or $29/month billed monthly
-      - Enterprise: $39/month per seat, billed annually only
-    best_for: "Teams that want searchable notes from every call, plus help drafting email replies."
-
-  - name: "Read AI"
-    url: "https://www.read.ai/"
-    shot: /img/blog/shots/read.webp
-    known_for: "Briefs from meetings, email, and CRM"
-    best_for_short: "Reps who prep before calls"
-    price_short: "$15/user/month"
-    body: |
-      [Read AI](https://www.read.ai/) is an AI notetaker for reps who manage many accounts and want to prepare before each call. Before a meeting, it gathers what it knows about the account from your calendar, inbox, earlier calls, and CRM, and it connects to HubSpot and Salesforce. After the call, you get a recap and next steps. Ask Read finds answers across calls and email and points to the source. Coaching tips show how you sound.
-
-      **Pros**
-
-      - Pre-meeting briefs that pull in CRM data
-      - Connects to HubSpot and Salesforce
-      - Ask Read searches meetings and email
-      - Coaching on how you speak
-      - $0 plan covers five meetings monthly
-
-      **Cons**
-
-      - Payments can't be refunded
-      - Doesn't write or send follow-ups for you
-      - Free meetings are limited to one hour
-
-      **Pricing**
-
-      - Free: [$0](https://www.read.ai/plans-pricing), 5 meeting transcripts a month
-      - Pro: $15/month per user billed annually or $19.75/month billed monthly
-      - Enterprise: $22.50/month per user billed annually or $29.75/month billed monthly
-      - Enterprise+: $29.75/month per user billed annually or $39.75/month billed monthly, 5+ licenses
-    best_for: "Reps and account managers who want a brief before every call and searchable notes after it."
-
-  - name: "Otter.ai"
-    url: "https://otter.ai/"
-    shot: /img/blog/shots/otter.webp
-    known_for: "Live transcripts and sales notes"
-    best_for_short: "Teams on a budget"
-    price_short: "$8.33/user/month"
-    body: |
-      [Otter.ai](https://otter.ai/) is an AI notetaker for individuals, small teams, and sales teams that want low-cost meeting notes. It transcribes Zoom, Teams, and Meet calls live, labels each speaker, and sends a recap with to-dos after the call. Otter AI Chat answers questions about earlier meetings. Sales notes can go directly to HubSpot or Salesforce, and the desktop app records calls without adding a bot to the meeting.
-
-      **Pros**
-
-      - Live transcripts with speaker labels
-      - Pushes sales notes to HubSpot
-      - AI Chat answers questions about meetings
-      - Records without a bot on desktop
-      - Free plan with 300 minutes a month
-
-      **Cons**
-
-      - Long meetings need a higher plan
-      - Notes only, with no help on lead replies
-      - Basic and Pro cap a workspace at 5 members
-
-      **Pricing**
-
-      - Basic: [Free](https://otter.ai/pricing), 300 transcription minutes a month
-      - Pro: $8.33/month per user billed annually or $16.99/month billed monthly
-      - Business: $19.99/month per user billed annually or $30/month billed monthly
-      - Enterprise: Custom pricing, contact sales
-    best_for: "Small teams that want affordable meeting transcripts with sales notes added to HubSpot."
+- name: Morning Telos
+  url: https://morningtelos.com/
+  shot: /img/blog/shots/morning-telos.webp
+  shot_alt: Morning Telos homepage
+  known_for: Keeping deals and follow-ups moving
+  best_for_short: Small teams that live in email
+  price_short: $59/month
+  body: |
+    Morning Telos is an AI assistant for the whole team that reads your HubSpot contacts and deals and helps with the work around them. Ask what changed on a deal, and it can check the record, look at recent emails, and tell you who's waiting on whom. After a call, it writes the update and drafts the follow-up, and you approve each one before it's saved or sent. It also covers jobs HubSpot doesn't, such as sorting your inbox and preparing tomorrow's meetings.
+
+    ![Open quotes that need a nudge, with a follow-up drafted, in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
+
+    👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hubspot)**
+
+    **Pros**
+
+    - [Reads and updates HubSpot](/integrations/hubspot/) with your approval
+    - Uses your email and calendar for the full story
+    - Drafts [follow-ups for quiet deals](/ai-employees/ai-sales-rep/)
+    - Builds automations from a chat
+    - One price, so the whole office can ask about customers
+
+    **Cons**
+
+    - It doesn't sell contact data, so you'll need another source for cold leads
+    - No phone answering or texting
+
+    **Pricing**
+
+    - Free trial: 14 days, no card, 1,000 credits
+    - One plan: [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hubspot) with 4,000 credits, for the whole team
+    - More credits: $149/month for 10,000 or $295/month for 20,000
+  best_for: Small businesses whose HubSpot is only as current as the last person who remembered it.
+- name: HubSpot Agent Hub
+  url: https://www.hubspot.com/products/artificial-intelligence
+  shot: /img/blog/shots/breeze.webp
+  shot_alt: HubSpot Agent Hub page
+  known_for: Agents that already know your CRM
+  best_for_short: Teams on a paid HubSpot plan
+  price_short: From $20/seat/month
+  body: |
+    HubSpot Agent Hub is a set of AI agents built into HubSpot, and you may remember it by its older name, Breeze. One agent researches accounts and writes to prospects, another answers customer questions, and others help with content, data, and campaigns. There's nothing to connect, because your records are already there. It comes with every paid edition. Many agents run on HubSpot Credits, though, so your real cost depends on how often they work.
+
+    **Pros**
+
+    - No setup between tools
+    - Uses your real contact and deal history
+    - Covers sales, service, and marketing
+    - You can build your own agents
+    - Included with every paid edition
+
+    **Cons**
+
+    - Credits make monthly costs harder to predict
+    - Work outside HubSpot may still need another tool
+    - Some of the best agents suit larger teams with lots of records
+
+    **Pricing**
+
+    - Free: $0 for HubSpot's basic CRM, up to 2 users
+    - Starter: [$20/seat/month](https://www.hubspot.com/pricing/sales/starter) with 500 HubSpot Credits
+    - Sales Hub Professional: $90/seat/month billed annually or $100/seat/month billed monthly
+    - Sales Hub Enterprise: $150/seat/month
+  best_for: Teams who already pay for HubSpot and want to begin with what's included.
+- name: Claude
+  url: https://claude.com/
+  shot: /img/blog/shots/claude.webp
+  known_for: Thoughtful answers about your pipeline
+  best_for_short: Pipeline reviews and planning
+  price_short: $17/month
+  body: |
+    Claude is an AI assistant from Anthropic that connects to HubSpot through a connector HubSpot made. You can ask for deals that slipped last month, what they had in common, and a plan for each. It's good with long, tangled questions, and it can update contacts, companies, and tickets as well as read them. It works when you open it and ask, so somebody still has to remember to do that. Look over changes with care, since the connector can do a lot.
+
+    **Pros**
+
+    - Strong at reading and comparing many records
+    - Searches and updates contacts, deals, and tickets
+    - Reviews campaign and email results
+    - Clear, natural writing
+    - Useful for plenty of work beyond sales
+
+    **Cons**
+
+    - Someone needs to start each conversation
+    - Wide access may worry a cautious admin
+    - Business plans charge for each seat
+
+    **Pricing**
+
+    - Free: $0 with limits
+    - Pro: [$17/month billed annually](https://claude.com/pricing) or $20/month billed monthly
+    - Max: From $100/month
+    - Team: $20/seat/month billed annually or $25/seat/month billed monthly
+  best_for: Owners and sales leads who want to think through the pipeline with someone.
+- name: ChatGPT
+  url: https://chatgpt.com/
+  shot: /img/blog/shots/chatgpt.webp
+  known_for: Quick CRM questions in plain words
+  best_for_short: Everyday lookups
+  price_short: $8/month
+  body: |
+    ChatGPT is a general AI assistant with a HubSpot connector that works on every HubSpot tier, including the free one. "Show me my open deals closing this month, sorted by amount" is the kind of question it handles well. It can also create or update records, up to 10 at a time, and it shows you each change to confirm first. Many people already have it open all day, which makes it the easiest first step on this list.
+
+    **Pros**
+
+    - Works with every HubSpot tier
+    - Asks before it changes a record
+    - Can analyze campaigns and segments
+    - Familiar to most coworkers
+    - Free plan to start with
+
+    **Cons**
+
+    - Updates are capped at 10 records at once
+    - An admin may have to approve the connection first
+    - It won't watch your pipeline for you
+
+    **Pricing**
+
+    - Free: $0 with limits
+    - Go: [$8/month](https://chatgpt.com/pricing)
+    - Plus: $20/month
+    - Pro: From $100/month
+  best_for: Anyone who wants quick answers from HubSpot without building a report.
+- name: Clay
+  url: https://www.clay.com/
+  shot: /img/blog/shots/clay-home.webp
+  known_for: Filling in missing company details
+  best_for_short: Growth teams with a budget
+  price_short: From $495/month for HubSpot
+  body: |
+    Clay is a research and enrichment tool, which means it fills in what you don't know about a company or person. It checks more than 200 data providers and can send an AI agent to read websites. Suppose you import 600 HubSpot companies with no size or industry. Clay can look those up and write them back. It's wonderful in skilled hands and a lot to learn. The HubSpot connection also sits on the higher plans, which rules out many small teams.
+
+    **Pros**
+
+    - 200+ data sources in one place
+    - AI agent that researches each company
+    - Creates and updates HubSpot records
+    - Can enroll contacts in HubSpot sequences
+    - Free plan for learning the basics
+
+    **Cons**
+
+    - Syncing with HubSpot requires the Growth plan or above
+    - Takes real time to learn
+    - Large lists may use credits fast
+
+    **Pricing**
+
+    - Free: $0 with 500 actions a month
+    - Flex: $50/month
+    - Launch: [$167/month billed annually](https://www.clay.com/pricing) or $185/month billed monthly
+    - Growth: From $495/month billed monthly, with HubSpot sync
+    - Enterprise: Custom pricing, contact sales
+  best_for: Companies with someone whose job is building targeted sales lists.
+- name: Apollo.io
+  url: https://www.apollo.io/
+  shot: /img/blog/shots/apollo.webp
+  known_for: Contact data plus outreach
+  best_for_short: Finding new business buyers
+  price_short: $49/user/month
+  body: |
+    Apollo.io is a sales prospecting platform where you search for business contacts, then email or call them. The HubSpot connection keeps the two in step, so a person you find in Apollo can become a HubSpot contact. AI helps to choose prospects and write first drafts. Good lists depend on narrow searches, though. "Facilities managers at hotels in Ohio" will serve you far better than "managers", and your sending reputation will stay healthier too.
+
+    **Pros**
+
+    - Large contact database
+    - Email, calls, and tasks in one tool
+    - HubSpot sync from the first paid plan
+    - AI help with research and drafts
+    - Free plan with 900 credits
+
+    **Cons**
+
+    - Contact details can be out of date, as with any database
+    - Easy to create duplicates if sync rules are loose
+    - Per-user pricing may add up for a growing team
+
+    **Pricing**
+
+    - Free: $0 with 900 credits
+    - Basic: [$49/user/month billed annually](https://www.apollo.io/pricing) or $65/user/month billed monthly
+    - Professional: $79/user/month billed annually or $99/user/month billed monthly
+    - Organization: Custom pricing, contact sales
+  best_for: Teams selling to other businesses who need more people to talk to.
+- name: Fireflies.ai
+  url: https://fireflies.ai/
+  shot: /img/blog/shots/fireflies.webp
+  known_for: Logging calls to the right deal
+  best_for_short: Call-heavy sales teams
+  price_short: $10/user/month
+  body: |
+    Fireflies.ai is a meeting assistant that records calls, writes them up, and files the notes in HubSpot. It attaches them to the matching contact, company, or deal, and can add a new contact when it meets someone unfamiliar. Action items become HubSpot tasks. It also writes up calls made with HubSpot's own dialer, so quick check-ins don't vanish. Let people know they're being recorded, since the law in some places requires everyone's agreement.
+
+    **Pros**
+
+    - Files notes under the right record
+    - Turns promises into HubSpot tasks
+    - Transcribes HubSpot dialer calls
+    - Works in 100+ languages
+    - Free plan with basic notes
+
+    **Cons**
+
+    - Automatic contact creation may clutter your CRM
+    - Some customers aren't comfortable with a recorder in the call
+    - Deeper call analysis needs the Business plan
+
+    **Pricing**
+
+    - Free: $0 with 400 minutes of storage per team
+    - Pro: [$10/user/month billed annually](https://fireflies.ai/pricing) or $18/user/month billed monthly
+    - Business: $19/user/month billed annually or $29/user/month billed monthly
+    - Enterprise: $39/user/month billed annually
+  best_for: Sales teams who talk all day and type up very little of it.
+- name: Fathom
+  url: https://www.fathom.ai/
+  shot: /img/blog/shots/fathom.webp
+  known_for: A generous free notetaker
+  best_for_short: Solo sellers and small teams
+  price_short: $15/user/month
+  body: |
+    Fathom is an AI notetaker that gives you unlimited recordings and summaries for free. For one person, that may be all you ever need: finish the call, skim the summary, and get on with the day. On the Business plan it goes further and fills in HubSpot fields after each meeting, such as budget or next step. If most of your calls are short and simple, compare it with Fireflies.ai on that one feature, because the price gap is real.
+
+    **Pros**
+
+    - Unlimited recordings on the free plan
+    - Summaries arrive soon after the call
+    - Fills in CRM fields on Business
+    - Works with Claude and ChatGPT
+    - Clean, calm screens
+
+    **Cons**
+
+    - Filling in HubSpot fields needs the pricier Business plan
+    - Shared plans require at least two people
+    - It only sees what happens in meetings
+
+    **Pricing**
+
+    - Free: $0 with unlimited recordings
+    - Premium: $16/month billed annually or $20/month billed monthly
+    - Team: [$15/user/month billed annually](https://www.fathom.ai/pricing) or $19/user/month billed monthly
+    - Business: $25/user/month billed annually or $34/user/month billed monthly
+    - Enterprise: $35/user/month billed annually
+  best_for: People who want good meeting notes today without paying for them.
+- name: Insycle
+  url: https://www.insycle.com/
+  shot: /img/blog/shots/insycle.webp
+  known_for: Cleaning up messy records
+  best_for_short: Large or untidy databases
+  price_short: From $100/month
+  body: |
+    Insycle is a data cleanup tool that finds duplicates, fixes formatting, and keeps records tidy in bulk. Think of three versions of the same hotel, or phone numbers written five ways. You set the rules, preview the result, and then let it run, once or on a schedule. This matters more than it sounds. Every other tool here reads your HubSpot data, so an AI working from duplicates will give you confident answers about the wrong record.
+
+    **Pros**
+
+    - Merges duplicates using your rules
+    - Shows a preview before it changes anything
+    - Can run on a schedule
+    - Unlimited users
+    - Free 14-day trial
+
+    **Cons**
+
+    - Price rises with the number of records
+    - The Starter plan includes only one module
+    - More tool than a small, tidy database needs
+
+    **Pricing**
+
+    - Free trial: 14 days
+    - Starter: [From $100/month billed annually](https://www.insycle.com/pricing) or $125/month billed monthly
+    - Growth: From $150/month billed annually or $188/month billed monthly
+    - Professional: From $200/month billed annually or $250/month billed monthly
+    - Enterprise: Custom pricing, contact sales
+  best_for: Teams with years of imports and more duplicates than they'd like to admit.
+- name: Seventh Sense
+  url: https://www.theseventhsense.com/
+  shot: /img/blog/shots/seventh-sense.webp
+  known_for: Choosing when each email is sent
+  best_for_short: Frequent email senders
+  price_short: From $180/month
+  body: |
+    Seventh Sense is an email timing service for HubSpot and Marketo that picks a send time for each person. It studies when someone tends to read email and delivers yours around then. It can also limit how many messages anyone gets in a week, which protects both your reader's patience and your chance of reaching the inbox. It's a specialist, and a good one. If you send one newsletter a month to 800 people, better subject lines will help you more.
+
+    **Pros**
+
+    - Send times set for each contact
+    - Limits on how often people hear from you
+    - Eases back on people who've stopped reading
+    - Works inside your HubSpot email process
+    - Free trial with no card
+
+    **Cons**
+
+    - Costs a lot for a small contact list
+    - Benefits may take time to show
+    - Does one job, so you'll need other tools as well
+
+    **Pricing**
+
+    - Free trial: no card needed
+    - Paid plans: [From $180/month billed annually](https://www.theseventhsense.com/pricing), rising with your contact count
+  best_for: Marketing teams who send often to a large HubSpot list.
+- name: Zapier
+  url: https://zapier.com/
+  shot: /img/blog/shots/zapier.webp
+  known_for: Connecting HubSpot to anything
+  best_for_short: Unusual app connections
+  price_short: From $19.99/month
+  body: |
+    Zapier is an automation service that joins HubSpot to more than 10,000 other apps. It's the helpful neighbor of this list. If your quote tool, event page, or trade app doesn't talk to HubSpot on its own, there's a good chance Zapier can pass the details along. AI steps can read a message and tag it before it reaches your CRM. Set it up with a rule to search for a contact before creating one, so you don't collect duplicates.
+
+    **Pros**
+
+    - Links HubSpot to 10,000+ apps
+    - AI steps for sorting and tagging
+    - Lots of ready-made HubSpot templates
+    - Works through Claude or ChatGPT too
+    - Free plan with 100 tasks a month
+
+    **Cons**
+
+    - Busy workflows can push you to a larger plan
+    - You'll need to maintain each connection
+    - It passes details along without judging whether they're right
+
+    **Pricing**
+
+    - Free: $0 with 100 tasks a month
+    - Professional: [From $19.99/month billed annually](https://zapier.com/pricing) or $29.99/month billed monthly
+    - Team: From $69/month billed annually or $103.50/month billed monthly
+    - Enterprise: Custom pricing, contact sales
+  best_for: Teams with one important app that HubSpot doesn't connect to.
+- name: Lindy
+  url: https://www.lindy.ai/
+  shot: /img/blog/shots/lindy.webp
+  known_for: A personal helper with CRM access
+  best_for_short: Individual sellers
+  price_short: $49.99/user/month
+  body: |
+    Lindy is a personal AI assistant that can take 39 different actions in HubSpot, from adding a note to enrolling someone in a workflow. You might message it after a visit and say, "Log this, move the deal to proposal, and remind me Tuesday." It also manages email and records meetings. It feels close to a capable helper for one salesperson. For a team of six, the per-person price is something to weigh against tools that charge one flat fee.
+
+    **Pros**
+
+    - 39 HubSpot actions
+    - Takes instructions by message
+    - Handles inbox and meetings too
+    - Asks before acting outside
+    - Free trial with $50 in credits
+
+    **Cons**
+
+    - Gets expensive when several people use it
+    - Credits run down faster on longer jobs
+    - Only a week to try it
+
+    **Pricing**
+
+    - Free trial: $50 in credits, valid for 7 days
+    - Team: [$49.99/month per active user](https://www.lindy.ai/pricing)
+    - Enterprise: Custom pricing, contact sales
+  best_for: One or two salespeople who'd like to update HubSpot from the parking lot.
 faqs:
-  - q: "What is an AI tool for HubSpot?"
-    a: "An AI tool for HubSpot is software that uses AI to write, research, or record sales and marketing work around your HubSpot CRM. Some are built in, like Breeze. Others connect to HubSpot to log calls or update deals, and some work beside it as a writing or research assistant. The best ones save time on tasks your CRM only reminds you about."
-  - q: "How do AI tools work with HubSpot?"
-    a: "Tools like Morning Telos, Fathom, Otter.ai, Read AI, Lindy, Relevance AI, and Gumloop connect to HubSpot directly. They read or update records after you link your account. Others, like ChatGPT and Claude, work beside HubSpot, so you paste in notes or upload files. Check each tool's app list before you buy if you need a direct connection."
-  - q: "Why use other AI tools if HubSpot has Breeze?"
-    a: "Other AI tools help with work outside HubSpot. Breeze is convenient because it uses your HubSpot data with no setup, but many teams also want lead replies sent from their own inbox, call notes from a dedicated notetaker, more complete contact data, or a flat price. Some also want AI for support, social posts, and SEO in the same place."
-  - q: "What features should AI tools for HubSpot include?"
-    a: "Look for a direct HubSpot connection if you want records updated for you. Then check how the tool writes and sends emails, how it handles meeting notes, and how it charges for AI. Approval settings matter when email goes out in your name. With Morning Telos, Midas writes each reply and logs it in HubSpot."
-  - q: "Which AI tool is best for HubSpot users who need more than suggestions inside the CRM?"
-    a: "Morning Telos is the top choice for most small businesses. Its AI employees do the work around your CRM, as well as updating it. Midas handles new leads and keeps HubSpot up to date, and other AI employees handle support, campaigns, and social posts. If you only need call notes added to HubSpot, Fathom is a good choice."
+- q: What is the best AI tool for HubSpot?
+  a: For a small team, Morning Telos is our first pick, since it updates deals, drafts follow-ups, and uses your email for context at one price for everyone. Try HubSpot's own Agent Hub as well if you're on a paid plan, because it's already included. Larger marketing teams may get more from Clay or Seventh Sense.
+- q: Does HubSpot have its own AI?
+  a: Yes. It's called Agent Hub, and it used to go by the name Breeze. It includes agents for prospecting, customer questions, content, data, and campaigns, and you can build your own. It comes with every paid edition. Many of the agents use HubSpot Credits, and the Starter plan includes 500 of those a month.
+- q: Is it safe to connect AI to HubSpot?
+  a: It can be, with a few sensible limits. Connect it through an account that sees only what it needs, start with reading before you allow changes, and check who approved the connection. Read how the company uses your data, too. Then review the record history after the first week, so you can catch anything odd early.
+- q: Can I use AI with the free version of HubSpot?
+  a: You can. The ChatGPT connector works on every HubSpot tier, including the free one, and general tools such as Zapier can connect as well. HubSpot's own agents come with paid editions. If you're on the free CRM, it's often best to start with an assistant that also handles your email, so you get more from it.
+- q: What if I mostly need someone to keep HubSpot up to date?
+  a: Morning Telos does that by reading your recent emails and calls, then writing the update for you to approve. It also drafts the follow-up while the details are fresh. If the trouble is years of duplicates and messy formatting, choose Insycle first, since cleaning records in bulk is exactly what it's made for.
 offer:
-  kicker: "Morning Telos"
-  title: "Add an AI sales rep to your HubSpot"
-  text: "Midas replies to new leads, books calls, follows up on quotes, and keeps HubSpot up to date."
+  kicker: Morning Telos
+  title: Keep HubSpot current without the typing
+  text: Telos reads the email thread, writes the deal update, and drafts your follow-up. You approve each one.
   points:
-    - "Works with your HubSpot account"
-    - "Replies from your own inbox"
-    - "All eight AI employees included"
-    - "14-day free trial, no card"
-  cta: "Start your free trial"
+  - Reads contacts and deals
+  - Finds the quiet quotes
+  - Every change waits for your OK
+  - 14-day free trial, no card
+  cta: Start your free trial
 ---
-> **Short answer:** The best AI tool for most HubSpot users is Morning Telos, because its AI sales rep answers leads from your own inbox, follows up on quotes, and logs the work in HubSpot. For call notes that sync to HubSpot after every meeting, Fathom is a good choice.
 
-AI tools for HubSpot help you write replies, record calls, research prospects, and update records around your CRM. HubSpot stores your contacts and deals and shows which ones need attention, but someone still has to answer the lead, take the call notes, and follow up on the quote.
+> **Short answer:** Morning Telos is the best AI tool for HubSpot if you're a small team, because it updates deals and writes the follow-ups for one flat price. HubSpot's own Agent Hub is the natural place to start if you already pay for HubSpot, and Insycle is best for a messy database.
 
-This guide compares 14 tools for small businesses and sales teams that already use HubSpot. Some are built into the CRM, some connect to it and log work for you, and some work beside it as writing or research assistants.
+AI can make HubSpot feel lighter to use, by writing the updates nobody has time for and pointing out the deals that have gone still. It can also make a mess faster than any person could, so choosing well matters.
 
-It also covers which tools connect to HubSpot directly, when to use Breeze or an outside tool, and how to choose.
+This guide sorts 12 HubSpot AI tools by the job they do. Some keep records current, some find new people, and some sit in on your calls and take notes.
 
-## What Is an AI Tool for HubSpot?
+We checked prices and features on each company's site at the end of December 2026. By the end, you'll know which job to fix first, and how to let AI into your CRM without regretting it.
 
-**An AI tool for HubSpot is software that uses AI to write, research, or record the sales and marketing work around your HubSpot CRM, often logging the results back on each contact and deal.** Some are part of HubSpot. Others link to your account and update records after a call or an email. A third group works beside HubSpot, where you bring in notes or files.
+## What Is HubSpot AI?
 
-Before you choose a tool, check whether it connects to HubSpot directly. The list below says so in each entry where it does.
+**HubSpot AI is any tool that uses artificial intelligence to read, update, or act on your HubSpot data, either built into HubSpot or connected to it.** HubSpot's own version is called Agent Hub. Most of the tools here come from other companies and link to your account.
 
 Most tools include:
 
-- ✅ Email and outreach drafts
-- ✅ Call notes and summaries
-- ✅ Contact and deal research
-- ✅ A link to your CRM
+- ✅ Answers about contacts and deals
+- ✅ Drafts of emails or notes
+- ✅ Updates to records
+- ✅ Research on companies or people
 
-The main benefit is a CRM that stays current with less manual data entry.
+A CRM, short for customer relationship management, is where your customer records live. AI can only be as good as what's in there, which is why a cleanup tool made this list.
 
-## Why Do You Need AI Tools for HubSpot?
+## Why Do You Need AI for HubSpot?
 
-HubSpot reminds you about tasks, but someone still has to do them. After a busy day, call notes don't get entered, and a lead that arrives on Friday night may wait until Monday. AI tools for HubSpot help in these ways:
+Our example is Skylark Signs, a made-up company with six people that makes signs for hotels and clinics. It has 2,300 contacts, 41 open deals, and a sales meeting every Monday where everybody updates HubSpot at once, from memory. Here's what better tools could change:
 
-- **Automatic call notes:** Notetakers like Fathom and Otter.ai turn each call into a summary and add it to HubSpot.
-- **Better data before you reach out:** Clay and Bardeen find contact details and research that a form doesn't collect.
-- **Answers about your pipeline:** Assistants answer questions like "which deals stalled this month" in plain language.
-- **Completed follow-up:** The best tools write the lead reply and the quote reminder, send them, and log each one in HubSpot.
+- **Fewer forgotten details:** A call written up while it's fresh is more accurate than one remembered four days later.
+- **Earlier warnings:** If a $9,000 deal hasn't had a reply in two weeks, someone should hear about it before Monday.
+- **Shorter preparation:** Reading a year of emails before a call takes 20 minutes. Reading a good summary takes two.
+- **Follow-ups that get written:** Morning Telos drafts the nudge as well as spotting the need for one, so the easy part is all that's left.
 
-## 14 Best AI Tools for HubSpot Users in 2027
+## 12 Best AI Tools for HubSpot in 2027
 
-Each entry covers the HubSpot connection where there is one, the main strengths, and current prices.
+You'll find assistants first, then tools for data and leads, meetings, cleanup, email timing, and connections.
 
 [[ENTRIES]]
 
-## 14 Best AI Tools for HubSpot Users in 2027: Recap Table
+## 12 Best AI Tools for HubSpot in 2027: Recap Table
 
 [[TABLE]]
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hubspot)**
 
-## Which of These Tools Connect to HubSpot?
+## HubSpot AI Tools by Job
 
-"Works with HubSpot" can mean different things. This list shows how each tool relates to your HubSpot account.
+If you can name what's bothering you, you can skip most of the list.
 
-**Built in:**
+- **"Nobody updates the deals."** Start with Morning Telos, or Lindy if it's only for you.
+- **"We have the same customer three times."** Insycle, before anything else on this page.
+- **"Our calls never get logged."** Fireflies.ai for a team, or Fathom if you'd like free notes first.
+- **"We need more leads."** Apollo.io is easier to begin with, and Clay goes deeper.
+- **"I just want to ask questions."** ChatGPT for quick lookups and Claude for longer thinking.
 
-- **HubSpot Breeze** runs inside HubSpot and uses your CRM data with no setup. Many agents spend HubSpot Credits when they work.
+There's one more case. If you've begun to feel that HubSpot is more than you need, and you mainly sell to other businesses, you could look at a sales tool with these parts built in. [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-hubspot) is a sales CRM that finds contacts, writes up calls, and updates deals itself, from $59 a seat a month billed yearly. Moving a CRM is a big job, though, so it makes sense only when several things are bothering you at once.
 
-**Connect directly and update or read HubSpot:**
+## How to Choose an AI Tool for HubSpot
 
-- **Morning Telos:** Midas keeps HubSpot up to date as he replies to leads and follows up on quotes. Alexander reads numbers from it to answer your questions.
-- **Fathom:** Syncs fields to HubSpot after each meeting on the Business plan.
-- **Otter.ai:** Pushes sales notes to HubSpot.
-- **Read AI:** Connects to HubSpot and pulls CRM data into pre-meeting briefs.
-- **Lindy, Relevance AI, and Gumloop:** List HubSpot among the apps their agents can work with. You set up what the agent does there.
+1. **Pick one job.** Skylark's biggest leak is quotes nobody chases, so that's what it should test. Better meeting notes can wait.
+2. **Check what the tool may change.** Reading is low risk. Creating contacts and moving deals deserves an approval step until you trust it.
+3. **Work out the price for your real team.** Six people at $49.99 is about $300 a month, and one flat price may be $59. The answer flips if only one person will use it.
+4. **Ask about credits.** Many tools here use them. A quick estimate is to run your busiest day in the trial and multiply.
+5. **Test it on five real deals.** Choose ones you know well, because you'll spot a wrong summary right away.
 
-**Work beside HubSpot:**
+**Tip:** Include one deal that has gone badly. A tool that says "this looks healthy" about a customer who's furious with you has told you something useful about itself.
 
-- **ChatGPT and Claude:** You paste in notes or upload files, then copy the result back.
-- **Clay:** Syncs with CRMs on the Growth plan. Confirm HubSpot is covered before you pay.
-- **Bardeen:** Exports leads to CSV, Google Sheets, Airtable, or Notion.
-- **Zapier Agents:** Acts across the 10,000+ apps on Zapier's list. Check that the HubSpot steps you need are there.
-- **Fireflies.ai:** Connects with 240+ apps. Check its list for your CRM.
+## How to Set Up AI in HubSpot Safely
 
-If you need a direct connection, test it in the free plan or trial with one real contact before you roll it out.
+A little care in the first week saves a long cleanup in the second month.
 
-## When to Use HubSpot Breeze or an Outside AI Tool
+Begin with a tidy. Merge the obvious duplicates and close the deals everyone knows are dead, so the AI isn't learning from ghosts. Our [CRM hygiene guide](/blog/crm-hygiene/) has a checklist you can follow in an afternoon.
 
-Many HubSpot teams can use Breeze along with one or two outside tools. Divide the work like this:
+Next, let the tool read and draft for a week without saving anything on its own. At Skylark, the sales lead could compare its suggested updates with her own notes each evening. If four out of five are right and the fifth is easy to fix, that's a good sign.
 
-- **Use Breeze for work inside HubSpot.** It fits questions about your records, content drafts for HubSpot pages, and website chat answers. Morning Telos has no live chat, so Breeze's Customer Agent is a sensible choice for that job.
-- **Use a tool that sends from your own email for inbox work.** Lead replies and quote follow-ups feel more personal from your Gmail or Outlook. In Morning Telos, Midas writes them, then logs the result in HubSpot. For a full comparison, see [Morning Telos vs HubSpot Breeze](/blog/morning-telos-vs-hubspot-breeze/).
-- **Choose one notetaker.** Fathom, Otter.ai, Read AI, and Fireflies.ai all write call notes. Compare them by price, CRM connection, and how many calls you have each week.
-- **Add data tools only if you prospect.** Clay and Bardeen are useful when you build outbound lists. Teams that rely on inbound leads may not need them.
-- **Keep a general assistant for one-time tasks.** ChatGPT or Claude can write a proposal, clean up a spreadsheet, or help you prepare for a difficult call.
-
-## How to Choose AI Tools for HubSpot
-
-1. **List the tasks that get missed each week.** Missing call notes, slow lead replies, outdated contact data, and forgotten quotes each point to a different tool.
-2. **Confirm the HubSpot connection.** If you want records updated for you, choose a tool that connects directly. Test it with one contact during the trial.
-3. **Check your HubSpot plan first.** Breeze agents run on HubSpot Credits, and Starter comes with 500. See what you already have before you add another subscription.
-4. **Calculate the full cost.** Notetakers charge per seat. Clay and Bardeen charge for data and actions. Relevance AI counts Actions and Vendor Credits. Morning Telos has one flat price for the whole team.
-5. **Check the approval settings for outbound email.** Email sent in your name should appear as a draft first. Look for a way to turn this off for one job once you trust it.
-6. **Test with last week's leads.** Run real leads and calls through each finalist. Keep the tool whose work needs the fewest edits.
-
-If you're still deciding on a CRM, the [HubSpot CRM vs Pipedrive](/blog/hubspot-crm-vs-pipedrive/) comparison covers that choice, and the [HubSpot CRM alternatives](/blog/hubspot-crm-alternatives/) list includes other options. B2B sales teams can also consider [Omniscient](https://tryomniscient.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=best-ai-tools-for-hubspot), from the team behind Morning Telos, a CRM that updates itself from email and calls. That helps if your reps don't have time to enter their notes.
+Then allow small changes, such as notes and next steps, and keep amounts and deal stages for a person to approve. Those two feed your forecast, so a small mistake there can travel a long way. If you'd like updates to reach the team chat too, see how to [connect Slack and HubSpot](/blog/slack-hubspot-integration/).
 
 [[OFFER]]
 
 ## Conclusion
 
-The best AI tool for HubSpot depends on which work you need done. Choose Fathom for call notes, Clay for contact data, and Breeze for help inside HubSpot itself.
+The best HubSpot AI tool is the one that fixes your most expensive habit. For some teams that's messy data, and for many it's the follow-up that never got written.
 
-For most small businesses, the larger need is follow-up. Look for a tool that sends from your own inbox, logs the work in HubSpot, and covers more than one job.
+[Morning Telos](/) helps with that second one. It reads the deal and the emails, writes the update, drafts the message, and waits for you. You can [try it free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-hubspot) with your own pipeline.
 
-[Morning Telos](/) does all three. Midas replies to new leads, follows up on quotes, and records each step in HubSpot, and Alexander reports on your numbers when you ask. You can try it free for 14 days, with no card required.
+Open HubSpot now and look for the oldest deal still marked as active. Give that customer a friendly hello today, by hand or with help. You may be pleasantly surprised by who writes back.

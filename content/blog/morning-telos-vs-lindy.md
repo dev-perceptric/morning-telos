@@ -1,159 +1,178 @@
 ---
-title: "Morning Telos vs Lindy: Which AI Team Is Best? (2027)"
-description: "Morning Telos vs Lindy in 2027: compare features, prices, integrations, and controls to see which AI tool fits a small business and which suits busy teams."
+title: "Morning Telos vs Lindy: Which AI Assistant Is Best? (2027)"
+description: "Morning Telos vs Lindy compared for 2027: email, meetings, phone calls, credits, and price per person, with a clear pick for small teams and solo owners."
 category: comparisons
-date: 2027-01-13
-draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
+date: "2027-01-13"
+cover: "Morning Telos vs Lindy"
 image: /img/blog/morning-telos-vs-lindy.webp
-image_alt: "Statue of Alexander beside screenshots of Morning Telos and Lindy"
-team: [alexander, midas]
+image_alt: "Morning Telos vs Lindy, over a pixel sunrise"
+team: [alexander, irene]
 faqs:
   - q: "Is Morning Telos better than Lindy?"
-    a: "It depends on the work you need done. Morning Telos suits owners who want 8 ready-made AI employees for leads, support, email campaigns, social posts, SEO, and app automations. Lindy suits people who spend most of their day in email and meetings and want one assistant that also makes phone calls."
+    a: "It depends on your team and your phone. Morning Telos suits a small team that shares customer email, quotes, and follow-ups, because one $59 plan covers everyone. Lindy suits people who want to text their assistant, hand it phone calls, or teach it a task by recording their screen. Both draft first and ask before they contact your customers."
   - q: "Which is cheaper, Morning Telos or Lindy?"
-    a: "Morning Telos and Lindy have similar starting prices for one person. Morning Telos is $59/month for the whole workspace, and Lindy Team is $49.99/month per active user with 5,000 credits. The difference grows with your team size, because Lindy bills every active user and Morning Telos charges one flat monthly price."
+    a: "For one person, Lindy costs $49.99 a month and Morning Telos costs $59. From two people up, Morning Telos has the lower bill, because Lindy charges for each active user. Lindy adds 5,000 credits with every seat, though, so a busy team should compare how much work each plan covers as well as the price."
   - q: "Can I switch from Lindy to Morning Telos?"
-    a: "Yes, you can switch from Lindy to Morning Telos. Start the Morning Telos free trial, let it read your website, then connect the same Gmail or Outlook, calendar, and CRM you use with Lindy. Run both for a week on real leads. When you're satisfied with the drafts, cancel Lindy in Settings, Billing. Your Lindy plan stays active until the end of the paid period."
+    a: "Yes. Write down the jobs Lindy does for you today, then rebuild the most useful one in Morning Telos during its free trial. Run both for a week, with only one of them allowed to send, so nobody gets two replies. Lindy keeps working until the end of the period you've paid for, which gives you a calm overlap."
   - q: "Does Morning Telos or Lindy have a free plan?"
-    a: "Lindy has a Free plan with $50 in credits that last 7 days, and you don't need a card to start. Morning Telos has a 14-day free trial with no card, then it's one plan at $59 a month. Neither one stays free permanently, so plan to pay once the trial ends or the credits run out."
-  - q: "Which is best for small businesses that need more than an inbox assistant?"
-    a: "Morning Telos is the better choice for most small businesses that need more than an inbox assistant. Its AI team works across sales, support, email, social posts, SEO, and app automations. If you mainly want meeting notes and an AI phone line, Lindy is the better fit."
+    a: "Neither one has a lasting free plan. Lindy gives you $50 in credits that last 7 days, and you can start without a card. Morning Telos has a 14-day trial with 1,000 credits, also without a card. Pick an ordinary week for either trial, since a holiday week won't show you much."
+  - q: "Which is best for a small business that needs more than an inbox assistant?"
+    a: "Morning Telos is our pick for most small businesses in that spot. It follows up with leads, drafts customer replies, books meetings, plans social posts, and builds automations, all for one team price. If answering the phone is the job you need help with most, Lindy is the better match, because Morning Telos doesn't take calls."
 offer:
   kicker: "Morning Telos"
-  title: "Get a Team of 8 AI Employees"
-  text: "Eight AI employees reply to leads, answer customers, plan your posts, and connect your apps."
+  title: "One assistant the whole team can ask"
+  text: "Telos sorts the inbox, follows up on open quotes, and books meetings. You approve what goes out."
   points:
-    - "8 ready-made AI employees"
-    - "One flat monthly price"
-    - "Runs on the days you choose"
+    - "One price for everyone"
+    - "Replies drafted for you"
+    - "Works with 650+ apps"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
-> **Short answer:** Choose Lindy if you spend most of your day in email and meetings and want one assistant that learns how you work. Choose Morning Telos if you want a ready-made team of 8 AI employees that covers sales, support, email campaigns, social posts, SEO, and app automations for one flat price. For most small businesses that want the work done for them, Morning Telos is the stronger choice.
+> **Short answer:** Pick Morning Telos if several people share the same customers, inbox, and quotes, because $59 a month covers the whole team. Pick Lindy if you want an assistant you can text or call, one that can also answer your phone.
 
-Morning Telos and Lindy both use AI to complete everyday business tasks, but they're organized differently. Lindy is an AI assistant that works in your email, calendar, Slack, texts, and phone. Morning Telos is a team of 8 AI employees, each with a set role in sales, support, or marketing.
+Morning Telos and Lindy are close relatives in what they do. Both connect to your apps, draft your emails, take care of meetings, and wait for your okay before something reaches a customer.
 
-This comparison is for small business owners deciding between the two. It covers inbox and meeting features, marketing work, phone calls, approvals, pricing, and integrations, and names a winner for each.
+The differences show up on ordinary days. One charges by the team and the other by the person. One takes phone calls and the other leaves them to you. This guide goes through email, meetings, calls, automations, and cost, so you can match each tool to your own week.
 
-The final section summarizes which type of business each tool suits.
+You'll also see what each one costs for a team of one, three, and five, plus how their credits compare.
 
-**Morning Telos is an AI team of 8 ready-made employees that does sales, support, and marketing work, while Lindy is an AI assistant that handles your inbox, meetings, and phone calls and learns new jobs as you teach it.**
+**Morning Telos is an AI assistant that a whole company shares for one flat price, while Lindy is an AI assistant priced per person that also handles texts and phone calls.**
 
-## Morning Telos vs Lindy at a Glance
+## Morning Telos vs Lindy Comparison
 
 | | Morning Telos | Lindy |
 |---|---|---|
-| Best for | Small businesses that want a full AI team for leads, support, email, and social posts | Busy people and agencies who work mainly in email, meetings, and Slack |
-| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-lindy) for the workspace | [$49.99/month per active user](https://www.lindy.ai/pricing) with 5,000 credits |
-| Free plan or trial | 14-day free trial, no card | Free plan with $50 in credits that last 7 days, no card |
-| Ready-made roles | 8 AI employees, from sales rep to automation builder | One assistant you teach with routines and skills |
-| Meetings and calls | Books meetings and sends invites; no phone or texting | Joins calls, takes notes, and has its own phone number |
-| Marketing work | Social posts, email campaigns, and SEO | Reports, decks, dashboards, and shareable pages |
-| AI that does the work | Yes, through 8 AI employees with set roles | Yes, with your approval until you let it run a job alone |
+| Best for | Small teams sharing customer work | Busy people who delegate by text or phone |
+| Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-lindy) for the whole team | [$49.99/month](https://www.lindy.ai/pricing) per active user |
+| Free trial | 14 days, 1,000 credits, no card | 7 days, $50 in credits, no card |
+| Monthly credits | 4,000, shared | 5,000 per seat, pooled |
+| Connected apps | 650+ | 3,000+, plus MCP servers |
+| Email and calendar | Gmail and Outlook | Gmail and Outlook |
+| Phone calls | No | Yes, on paid plans |
+| Social posts | Plans, drafts, and schedules them | Helps plan and draft them |
+| Approval before sending | On from the start | On from the start, and you can loosen it |
 
-![Morning Telos Team page with its AI employees (sample data)](/img/blog/shots/morning-telos-team.webp)
+## What Is Morning Telos?
+
+Morning Telos is an AI assistant for small companies that want one helper across sales, customer email, meetings, and marketing. It reads your website to learn your services and prices, then works in the apps you connect. You ask for things in plain sentences, and your coworkers can ask the same assistant.
+
+![Open quotes with a follow-up draft in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
+
+**Pros**
+
+- One price covers everyone you work with
+- [Follows up with leads](/ai-employees/ai-sales-rep/) and open quotes
+- Drafts replies in Gmail and Outlook
+- Plans social posts and email campaigns too
+
+**Cons**
+
+- No phone answering or texting
+- Fewer app connections than Lindy
+
+**Pricing**
+
+- Free trial: 14 days, no card
+- The plan: $59/month with 4,000 credits
+- More credits: $149/month for 10,000, or $295/month for 20,000
+
+## What Is Lindy?
+
+Lindy is an AI assistant that takes on office work through Slack, Microsoft Teams, email, and text messages. It labels your inbox, drafts replies in your voice, joins meetings, and sends a brief each morning. You can also give it a phone number of its own, or show it a task once by recording your screen.
 
 ![Lindy homepage](/img/blog/shots/lindy.webp)
 
-## Team of AI Employees vs One AI Assistant
+**Pros**
 
-Morning Telos divides the work between set roles, while Lindy is a single assistant you teach.
+- Takes requests by text, Slack, or phone call
+- Joins Zoom, Meet, and Teams calls and sends the recap
+- Learns repeat tasks from a screen recording
+- 3,000+ integrations and a choice of AI models
 
-Morning Telos gives you 8 AI employees, and each one has a specific job. [Midas](/ai-employees/ai-sales-rep/) replies to new leads, books the call, and follows up every quote. [Irene](/ai-employees/ai-customer-support/) answers customers from your own business knowledge. [Leo](/ai-employees/ai-social-media-manager/) plans and schedules your social posts. You chat with the team and tag one AI employee with @ to assign a job. At sign-up, Morning Telos reads your website to learn your services, area, prices, and tone.
+**Cons**
 
-Lindy looks at how you work and suggests jobs it can take on. You set up routines in plain English, such as a daily or weekly job, or one that starts when an email or Slack message arrives. You can also record your screen doing a task, up to an hour long, and Lindy saves it as a skill it can repeat. It comes with 40+ built-in skills, and you can pick the AI model for each task.
+- Every active user is billed, so the cost grows with the team
+- Free credits last only a week
+- HIPAA paperwork and audit logs need an Enterprise plan
 
-**Who wins:** Lindy if you want to customize your assistant and teach it new skills. Morning Telos if you want clear roles from the first day with less setup.
+**Pricing**
 
-## Inbox, Meetings, and the Daily Brief
+- Free: $50 in credits for 7 days
+- Team: $49.99/month per active user with 5,000 credits
+- Enterprise: Custom pricing, contact sales
 
-Lindy has the stronger inbox and meeting features. It labels every email as it arrives, drafts replies in your voice, flags urgent mail, and reminds you about threads nobody answered. It joins Google Meet, Zoom, and Teams calls, writes notes and action items, sends recap emails, and updates your CRM. Every meeting is stored in a searchable library. It also sends a daily brief, and its booking links let guests pick a time on your Google or Outlook calendar.
+## Morning Telos vs Lindy for Email
 
-Morning Telos focuses on leads and customer questions in the inbox. Midas works in your Gmail or Outlook to answer leads and follow up quotes. Irene answers customer emails in Gmail, Outlook, Zendesk, or Help Scout, and passes refunds, legal questions, and upset customers to you. [Cleo](/ai-employees/ai-scheduling-assistant/) finds open times in Google Calendar or Calendly, books meetings without double-booking, and sends invites and reminders. None of the 8 AI employees joins calls to take notes.
+Email is close to a tie. Both sort new messages, draft answers that sound like you, and spot the threads that nobody replied to.
 
-For a daily overview, Morning Telos has [Alexander, the AI chief of staff](/ai-employees/ai-chief-of-staff/). He answers questions about your business with numbers from every connected service, plans the week with you, and assigns each task to the right AI employee. He has read-only access and doesn't change anything himself.
+Take a made-up company, Marigold Party Rentals. On Tuesday, a bride-to-be writes: "Is the white tent free on June 12, and does the price include setup?" She has probably sent the same note to two other rental companies. She's wondering who'll answer first, and whether the price will jump later.
 
-**Who wins:** Lindy if you mainly need meeting notes and inbox sorting. Morning Telos if your inbox is mostly leads and customer questions that need a reply.
+Either assistant can draft that answer. In Lindy, it lands in the drafts folder of the person whose inbox it is, and Lindy can text you when something urgent arrives. In Morning Telos, the reply waits beside the message, and the enquiry can also go in a Space for that client. The coworker who drives the van can then see what was promised.
 
-## Sales, Support, and Marketing Work
+**Better fit:** Lindy for one person's packed inbox. Morning Telos when several people serve the same customers.
 
-Morning Telos covers more marketing work, while Lindy is stronger for reports and custom internal tools.
+## Morning Telos vs Lindy for Meetings
 
-Morning Telos has an AI employee for each marketing job. Leo writes and schedules posts to Facebook, Instagram, LinkedIn, Pinterest, Threads, TikTok, X, and YouTube, then reports what works. [Cyrus](/ai-employees/ai-email-marketing/) writes campaigns, welcome emails, and win-back emails, then sends them from your own Gmail or Outlook. [Theseus](/ai-employees/ai-seo-specialist/) handles keyword research, a content plan, rankings, and AI visibility. He regularly checks the questions people ask ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews. [Archon](/ai-employees/ai-automation-builder/) builds automations that link hundreds of apps from a plain-English request in chat.
+Lindy has the deeper meeting tools. It prepares a brief before the call, joins as a named participant, writes the notes, emails the recap, and updates your CRM. Recordings go in a library your team can search with a question.
 
-Lindy can do much of this work too, though you set it up yourself. It writes client reports and decks, builds dashboards and web pages hosted on a link, and makes talking-head videos and video ads. It adds new leads to your CRM, follows up invoices, and builds basic internal apps on top of your connected tools. Agencies use it for paid ads, account management, and client reporting.
+Morning Telos [books meetings](/ai-employees/ai-scheduling-assistant/), writes up the notes, and drafts the next step. The $59 plan includes notes for 50 meetings a month. That's plenty for Marigold, which has a handful of venue calls each week. A consultancy with six calls a day would reach it quickly.
 
-**Who wins:** Morning Telos for owners who want ready-made marketing roles. Lindy for agencies and operators who want reports, decks, and custom internal tools.
+**Better fit:** Lindy, if meetings fill your calendar.
 
-## Phone Calls and Texting
+## Morning Telos vs Lindy for Phone Calls
 
-Lindy can handle phone calls and texts. It gets its own US or Canadian number, calls businesses for you to reschedule or follow up with a vendor, and answers as your receptionist, booking callers onto your calendar. You can also text Lindy over iMessage and SMS, or reach it in Slack threads, by email, and in a Chrome extension.
+This one is simple: Lindy can use the phone and Morning Telos can't. Lindy's number can call a supplier, wait on hold, take a message, or offer callers a time from your booking link. Calls use credits, [from 25 a minute](https://docs.lindy.ai/account-billing/usage), and the number has its own monthly fee.
 
-Morning Telos doesn't offer phone answering, texting, or a chat widget for your website. You reach the team in the app, by forwarding mail to the team's own email address, or through a Chrome extension that sends any web page to the team.
+If you'd choose Morning Telos for everything else, you can still cover the phone. [RiseLocale](https://riselocale.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-lindy) is a 24/7 AI phone agent that answers in English or Spanish and books customers in. You'd have a second bill, and its prices aren't public yet, so ask for a quote before you count on it.
 
-If you need website chat, you can add it separately. [MagpieReply](https://magpiereply.com/?utm_source=morningtelos&utm_medium=blog&utm_campaign=morning-telos-vs-lindy), from the team behind Morning Telos, answers website visitors from your own help content and passes difficult questions to your team.
+**Better fit:** Lindy, clearly.
 
-**Who wins:** Lindy, clearly. If missed calls are your biggest problem, Morning Telos isn't the right tool.
+## Morning Telos vs Lindy for Automations
 
-## Approvals and Control
+Lindy calls its repeat jobs routines. They run on a schedule or when something happens, and its Watch and Learn feature can turn a screen recording of up to an hour into one. It can even build small internal tools, such as a spend tracker. That's impressive, and it's a real reason to choose it.
 
-Both tools can ask for approval before they act, which matters when AI writes in your name.
+Morning Telos [builds an automation from a chat](/ai-employees/ai-automation-builder/). You might type, "When someone fills in our tent form, add them to HubSpot and email me." It shows you the steps and leaves the automation off until you turn it on. For a small team, that pause is comforting, because a mistake in an automation repeats itself.
 
-Lindy asks for your approval before anything with outside impact. Once you trust it on a job, it can run that job on its own. Routines come with dry runs that show what the routine would do before it runs for real. Public links to pages it builds go live only after you approve them. Admins can also set a credit cap per person.
-
-Morning Telos holds emails, posts, and bookings for approval by default. You can turn on Autopilot for one AI employee and keep approvals on for the rest. Morning Telos also keeps Knowledge, which holds what it learned from your website, and Memory, which holds facts from your chats. You can see and edit both.
-
-**Who wins:** It's close. Lindy gives more detailed control for teams with an admin. Morning Telos has fewer settings, which suits an owner working alone.
+**Better fit:** Lindy for teaching by example and building tools. Morning Telos for simple jobs you want to check before they run.
 
 ## Morning Telos vs Lindy Pricing
 
-Lindy charges per active user, and Morning Telos charges one price per workspace.
+Here's where the two part ways. Lindy bills every active user, including a coworker who starts using it in Slack after a 7-day seat trial. Morning Telos charges the same amount whether two or ten people use it.
 
-![Lindy plans page](/img/blog/shots/lindy-pricing.webp)
+| Team size | Morning Telos | Lindy Team |
+|---|---|---|
+| 1 person | $59/month, 4,000 credits | $49.99/month, 5,000 credits |
+| 3 people | $59/month, 4,000 credits | $149.97/month, 15,000 credits |
+| 5 people | $59/month, 4,000 credits | $249.95/month, 25,000 credits |
 
-Lindy's plans:
+![Lindy pricing page](/img/blog/shots/lindy-pricing.webp)
 
-- **Free:** $0 with $50 in credits that last 7 days, no card needed
-- **Team:** $49.99/month per active user, with 5,000 credits per user each month, pooled across the team
-- **Enterprise:** Custom pricing, contact sales
+The credit column deserves a second look. Lindy's bill rises, and so does the pool. A credit is also each company's own unit, a bit like arcade tokens, so 1,000 of one won't buy the same work as 1,000 of the other. The fair way to compare is to run the same five jobs in both trials and note what each used.
 
-Lindy bills every active user, including people who @mention Lindy in Slack. Top-ups cost $10 per 1,000 credits and never expire, while monthly plan credits don't roll over. Phone calls start at 25 credits a minute, and a Lindy phone number has its own monthly fee. If credits run out, Lindy pauses the work that uses them, so you won't get an unexpected bill. For the full breakdown, see the [Lindy pricing guide](/blog/lindy-pricing/).
+Neither tool carries monthly credits over. Extra credits cost $10 per 1,000 at Lindy, and $20 per 1,000 or $90 per 5,000 at Morning Telos. If you expect very heavy use, Lindy's extra credits have the lower price tag. There's more detail in our guide to [Lindy pricing](/blog/lindy-pricing/).
 
-Morning Telos's plans:
-
-- **Free trial:** 14 days, no card
-- **The plan:** $59/month with 4,000 AI credits a month
-- **More credits:** $149 a month for 10,000, or $295 for 20,000. The number of AI questions Theseus can track grows with it.
-
-Morning Telos bills monthly and charges for the workspace, so adding a business partner doesn't add a seat. A three-person team on Lindy pays the Team price three times each month, which is close to the price of Morning Telos with 10,000 credits.
-
-**Who wins:** For one person, the prices are about equal. For a team, Morning Telos's flat price is easier to budget.
-
-## Apps and Integrations
-
-Lindy connects to 3,000+ apps plus any MCP server. That list includes Gmail, Outlook, Google Drive, Slack, HubSpot, Salesforce, Notion, Stripe, QuickBooks, Xero, Shopify, and WordPress. Its browser tasks can also open websites, click through steps, and fill in forms. You can also start Lindy tasks from Claude, Codex, and other MCP apps.
-
-Morning Telos connects directly to fewer apps: Gmail, Outlook, Google Calendar, Calendly, HubSpot, Pipedrive, Salesforce, Zendesk, Help Scout, Slack, Notion, Google Drive, and QuickBooks, plus the social networks Leo posts to. You connect each app in one click, with no API keys to paste. Midas keeps your CRM up to date, and if you have no CRM, he keeps a Leads list for you.
-
-**Who wins:** Lindy if you depend on less common apps. Morning Telos if your tools are on its list and you want setup to take minutes.
+**Better fit:** Lindy for one heavy user. Morning Telos for a team that wants the same bill each month.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-lindy)**
 
-## Morning Telos or Lindy: Which Should You Choose?
+## Which Should You Choose: Morning Telos or Lindy?
 
-- **Choose Lindy if:** you spend most of the day in email and meetings, you want notes from every call, or you need an AI that makes and answers phone calls. It's also a good match for agencies that build client reports and for teams that work in Slack. Read the full [Lindy review](/blog/lindy-review/) for more.
-- **Choose Lindy if you need Enterprise security:** its Enterprise plan adds a HIPAA BAA, SSO and SCIM, and audit logs.
-- **Choose Morning Telos if:** you run a small business and want one team to reply to leads, answer customers, send email campaigns, post on social media, and connect your apps, all for one flat monthly price.
-- **Choose Morning Telos if:** you want AI employees with ready-made roles, and you'd rather not build or teach the assistant yourself.
+- **Pick Lindy if** you work mostly alone, live in your calendar, and like handing over jobs by text.
+- **Pick Lindy if** you want one tool for email and phone calls.
+- **Pick Morning Telos if** two or more people answer the same customers.
+- **Pick Morning Telos if** you also want help with quotes, social posts, and campaigns, and you'd rather not count seats.
 
-If you're also considering a content-focused app, read the [Sintra AI vs Lindy comparison](/blog/sintra-ai-vs-lindy/).
+Marigold has four staff and a shared inbox, so Morning Telos would suit it. If the owner ran it alone from the driver's seat of a van, we'd point her to Lindy.
+
+**Tip:** Before you start either trial, save ten real emails in a folder. Using the same ten in both tools shows you quickly whose drafts need less fixing.
 
 [[OFFER]]
 
 ## Conclusion
 
-Lindy is the better choice for people who work mainly in email and meetings, or who need an AI that handles phone calls. Morning Telos is the better choice for small business owners who want leads, customers, posts, and app automations handled by a ready-made team.
+Lindy and Morning Telos agree on the big idea: an assistant should do the work and check with you before it goes out. Lindy adds calls, texts, and very good meeting tools. [Morning Telos](/) gives a whole team one shared helper and one steady price.
 
-With Morning Telos, Midas follows up leads and quotes, Irene answers customers, and Leo and Cyrus write your posts and email campaigns, for one flat price per workspace.
+So count two things this week: the people who'd use it and the phone calls you'd like to hand over. Many people and few calls points to Morning Telos, and you can [try it free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-lindy) with 1,000 credits.
 
-Test both with real leads before you decide. Lindy's free credits last 7 days, and the Morning Telos trial lasts 14 days with no card.
+Whichever you choose, the next bride asking about a tent gets an answer today, and that's a lovely place to start.
