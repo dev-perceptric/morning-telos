@@ -71,7 +71,7 @@ Rules:
 The builder puts a screenshot in a browser frame under each tool heading (`shot` on each item in `entries`). In other posts, add screenshots as Markdown images.
 
 - **Every tool in a list post gets a screenshot.** Take the homepage or main screen at 1440x900, save it as `site/img/blog/shots/<tool-slug>.webp` (1200x750, linked as `/img/blog/shots/<tool-slug>.webp`), and reuse it across posts. Refresh it when the site changes.
-- **Morning Telos gets an app screenshot,** never the homepage: the screen that does the post's job, taken from the current app with one assistant. Older `morning-telos-*.webp` shots show the eight teammates, so don't reuse them without looking. Use a demo workspace with made-up data, and say "Example data" in `shot_alt`.
+- **Morning Telos gets two pictures in a list post.** Its `shot` is the homepage (`morning-telos.webp`), like every other tool. Inside its `body`, right after the overview, goes one picture of the real app doing the post's job (`app-*.webp`), with "example data" in the alt text. Other posts use the real app too. Make a new one with `web/scripts/app-shots.mjs`, which runs the app with a made-up company in it. Never use the sample chats from the marketing pages, and never reuse the older `morning-telos-*.webp` shots.
 - **Versus, review and pricing posts:** a screenshot of each product named in the title, plus one of the plans page shown as a chart or table.
 - **Templates posts:** one screenshot of a template as a draft waiting for approval in Morning Telos.
 - Alt text on every image: "[Tool] homepage" or what the screen shows.
@@ -89,7 +89,7 @@ At least 2,500 words. Sections in order:
 3. **Intro, no heading, 3 short paragraphs, 100 to 150 words.** What the product or category does and the problem readers have with it, stated directly. Then what this guide compares and who it's for. Then what else the reader will find in it. No opening story and no emoji.
 4. **## What Is [a Category]?** (120 to 180 words). Starts with a **bold one-sentence definition** that can be quoted alone. Then "Most tools include:" with 4 ✅ bullets of 2 to 6 words.
 5. **## Why Do You Need [a Category] for [Job]?** (100 to 150 words). The limit of the current way, "[A category] solves this.", then 4 bullets with **bold lead-ins**. The last bullet is what Morning Telos does best.
-6. **## [N] Best [Category] in 2027!** One line under it.
+6. **## [N] Best [Category] in 2027** One line under it.
 7. **[[ENTRIES]]**: tool entries 1 to N (section 4). Each one is an item in `entries` with `name`, `url`, `shot`, `known_for`, `best_for_short`, `price_short`, `body` and `best_for`.
 8. **## [N] Best [Category] in 2027: Recap Table** as `[[TABLE]]`. The builder makes it from `entries`: Tool, Known for (the best feature), Best for, Starting price.
 9. Right under the table: `👉 **[Try Morning Telos free for 14 days](<sign-up link>)**`
@@ -148,7 +148,7 @@ Professional, clear and direct, in the style of the Microsoft Writing Style Guid
 - Never "its homepage says", "according to its pricing page", "we couldn't confirm". Put the source in a link on the fact. Unconfirmed details go in `docs/blog-checks.md`, never the post.
 - Positive framing: what each tool is great at and who it's for. "When businesses look beyond [X]", never "Why businesses leave [X]". In list posts, cons are fine inside the Cons list.
 - Never say we build or make Morning Telos. Describe it in the third person, like every other tool. No disclosure lines.
-- No "not X, but Y" or "X, not Y", no lists of exactly three for rhythm, no em dashes, no word "quietly". No exclamation marks except the list H2.
+- No "not X, but Y" or "X, not Y", no lists of exactly three for rhythm, no em dashes, no word "quietly". No exclamation marks anywhere, headings and message templates included.
 - No filler openers: Interestingly, Thankfully, Notably, Importantly, Essentially, Ultimately, In short, That said, It's worth noting.
 - No hype: revolutionary, game-changing, powerful, seamless, robust, cutting-edge, unlock, supercharge, leverage, elevate, delve.
 - Bold only for the definition, bullet lead-ins, field labels and CTA links.
@@ -163,7 +163,7 @@ grep -niE "homepage (says|opens)|pricing page (lists|shows|says)|didn't load|we 
 ## 8. Pre-publish checklist
 
 - [ ] H1, list H2 and recap H2 use the same number (11, 12, 14, 15 or 16) and 2027. The slug has neither.
-- [ ] Every tool has a screenshot, and Morning Telos has an app screenshot with "Example data" in the alt text.
+- [ ] Every tool has a screenshot, and Morning Telos has its homepage plus one real app picture with "example data" in the alt text.
 - [ ] Meta description 140 to 160 characters.
 - [ ] Short answer, 3-paragraph intro, bold definition.
 - [ ] Read only the headings. Each one plainly says what its section holds, questions appear only where a reader would ask one, and no FAQ repeats a heading.

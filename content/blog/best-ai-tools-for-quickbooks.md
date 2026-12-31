@@ -7,7 +7,7 @@ draft: true  # Old text from before Telos was one assistant. Rewrite it, then de
 image: /img/blog/best-ai-tools-for-quickbooks.webp
 image_alt: "Statue of Alexander beside screenshots of Intuit AI in QuickBooks, Claude, and ChatGPT"
 team: [alexander, midas]
-list_heading: "14 Best AI Tools for QuickBooks Users in 2027!"
+list_heading: "14 Best AI Tools for QuickBooks Users in 2027"
 entry_label: "Tool"
 entries:
   - name: "Morning Telos"
@@ -486,7 +486,7 @@ QuickBooks can list your overdue invoices, but someone has to write to each cust
 - **Earlier error detection:** AI reviews flag a double payment or an odd amount while it's still easy to fix.
 - **Faster payments:** An AI team can find the invoice that's 30 days late, write a reminder, and send it.
 
-## 14 Best AI Tools for QuickBooks Users in 2027!
+## 14 Best AI Tools for QuickBooks Users in 2027
 
 Each tool below works with QuickBooks in some way. Prices were checked in December 2026.
 

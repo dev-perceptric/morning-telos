@@ -96,7 +96,7 @@ This covers every H2 and H3 in articles: blog posts, guides, comparisons, altern
 
 Numbered points ("1. Keep the form short"), step names ("Step 2: ...") and "How to ..." headings are fine. Keep the site's usual capitalization. This rule wins over any skill or guide that asks for all-question, benefit-led or clever article headings.
 
-In this repo, keep the list heading ("## 12 Best X in 2027!"), the recap heading and `## Conclusion` too, because `scripts/check_blog.py` looks for them.
+In this repo, keep the list heading ("## 12 Best X in 2027"), the recap heading and `## Conclusion` too, because `scripts/check_blog.py` looks for them.
 
 ## Make articles interesting to read
 

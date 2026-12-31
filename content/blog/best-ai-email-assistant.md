@@ -7,7 +7,7 @@ draft: true  # Old text from before Telos was one assistant. Rewrite it, then de
 image: /img/blog/best-ai-email-assistant.webp
 image_alt: "Statue of Irene beside screenshots of Superhuman, MagpieReply, and Fyxer AI"
 team: [irene, cyrus]
-list_heading: "14 Best AI Email Assistants in 2027!"
+list_heading: "14 Best AI Email Assistants in 2027"
 entry_label: "Tool"
 entries:
   - name: "Morning Telos"
@@ -483,7 +483,7 @@ Most inboxes list every message in order of arrival, so an urgent customer compl
 - **Follow-ups are tracked:** The assistant records who hasn't replied, which is hard to do manually while you run a business.
 - **Related tasks get done:** Morning Telos also handles work outside the inbox, such as following up on a quote or booking a call.
 
-## 14 Best AI Email Assistants in 2027!
+## 14 Best AI Email Assistants in 2027
 
 The list includes mail apps, tools that work in the background of your current inbox, and AI agents that complete tasks.
 

@@ -7,7 +7,7 @@ draft: true  # Old text from before Telos was one assistant. Rewrite it, then de
 image: /img/blog/best-ai-tools-for-hubspot.webp
 image_alt: "Statue of Midas beside screenshots of HubSpot Breeze, ChatGPT, and Claude"
 team: [midas, alexander]
-list_heading: "14 Best AI Tools for HubSpot Users in 2027!"
+list_heading: "14 Best AI Tools for HubSpot Users in 2027"
 entry_label: "Tool"
 entries:
   - name: "Morning Telos"
@@ -495,7 +495,7 @@ HubSpot reminds you about tasks, but someone still has to do them. After a busy 
 - **Answers about your pipeline:** Assistants answer questions like "which deals stalled this month" in plain language.
 - **Completed follow-up:** The best tools write the lead reply and the quote reminder, send them, and log each one in HubSpot.
 
-## 14 Best AI Tools for HubSpot Users in 2027!
+## 14 Best AI Tools for HubSpot Users in 2027
 
 Each entry covers the HubSpot connection where there is one, the main strengths, and current prices.
 

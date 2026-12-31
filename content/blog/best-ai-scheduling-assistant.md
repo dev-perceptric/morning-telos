@@ -7,7 +7,7 @@ draft: true  # Old text from before Telos was one assistant. Rewrite it, then de
 image: /img/blog/best-ai-scheduling-assistant.webp
 image_alt: "Statue of Cleo beside screenshots of Reclaim.ai, RiseLocale, and Howie"
 team: [cleo, midas]
-list_heading: "15 Best AI Scheduling Assistants in 2027!"
+list_heading: "15 Best AI Scheduling Assistants in 2027"
 entry_label: "Assistant"
 entries:
   - name: "Morning Telos"
@@ -524,7 +524,7 @@ A single meeting can take five or six messages to set up, and those messages int
 - **Protected working hours:** If you tell it you don't meet before ten, it applies that rule to every request.
 - **Connected sales and support:** In Morning Telos, one team of AI employees can answer a lead, offer a time, and follow up.
 
-## 15 Best AI Scheduling Assistants in 2027!
+## 15 Best AI Scheduling Assistants in 2027
 
 The list includes email assistants, phone agents, and calendar tools, so check the "Known for" line to see which type each one is.
 
