@@ -21,6 +21,7 @@ entries:
   price_short: $59/month
   body: |
     Morning Telos is an AI chief of staff for small companies that need a clear plan and help carrying it out. Telos reads your calendar, inbox, CRM, and accounts, then sends a brief with today's meetings and the emails to read first. Every Monday, it can write a one-page report on what moved and what needs attention. Pick a job from the brief and Telos starts it, with your approval before anything is sent or changed.
+
     ![Telos answers "What does today look like?" in the Morning Telos app (example data)](/img/blog/shots/app-morning-brief.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-chief-of-staff)**

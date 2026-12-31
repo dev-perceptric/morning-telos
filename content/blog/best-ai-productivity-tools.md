@@ -21,6 +21,7 @@ entries:
   price_short: $59/month
   body: |
     Morning Telos is an AI productivity tool for teams that need tasks finished, beyond having them listed neatly. Telos reads your calendar and inbox, tells you where to start, and drafts the replies that are waiting. You can ask it once to do a weekly job, such as a report or a round of reminders, and choose the days it should run. Everyone on the team can use it, in the app or in Slack, for one flat price.
+
     ![Telos answers "What does today look like?" in the Morning Telos app (example data)](/img/blog/shots/app-morning-brief.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-productivity-tools)**

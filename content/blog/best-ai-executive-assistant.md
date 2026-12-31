@@ -21,6 +21,7 @@ entries:
   price_short: $59/month
   body: |
     Morning Telos is an AI executive assistant for small companies that need the whole team's admin handled, along with the boss's calendar. Telos reads your calendar and inbox, sends a short morning brief, and drafts the replies that are waiting. It finds open times, writes reminders, and turns recorded Zoom calls into notes with a follow-up email. You approve each message before it goes out, and one flat price covers everyone.
+
     ![Telos lists tomorrow's visits and drafts a reminder in the Morning Telos app (example data)](/img/blog/shots/app-visit-reminders.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-executive-assistant)**

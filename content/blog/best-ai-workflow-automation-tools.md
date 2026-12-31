@@ -21,6 +21,7 @@ entries:
   price_short: $59/month
   body: |
     Morning Telos is an AI workflow automation tool for small companies that need automations without building them. You write something like "Put new inquiries in HubSpot and email me." Telos lists the steps, builds them, and runs a test, and the automation stays off until you turn it on. Because the same assistant also handles email, quotes, and meetings, it can write the message as well as move the data. One flat price covers the whole team.
+
     ![An automation Telos built in the Morning Telos app, off until it's turned on (example data)](/img/blog/shots/app-automation.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-workflow-automation-tools)**

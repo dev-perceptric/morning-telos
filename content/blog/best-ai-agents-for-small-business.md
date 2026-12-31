@@ -21,6 +21,7 @@ entries:
   price_short: $59/month
   body: |
     Morning Telos is an AI agent for small businesses that need jobs finished across sales, support, and admin. You tell Telos what you need in plain words, in the app or in Slack. It looks up the details in your connected apps, does the work, and shows you the result to approve. You don't build or manage separate agents, because one assistant covers every job for one flat price.
+
     ![Telos lists open quotes and drafts a follow-up in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-agents-for-small-business)**
