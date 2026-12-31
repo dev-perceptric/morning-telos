@@ -2,7 +2,8 @@
 title: "Claude vs Gemini: Which AI Assistant Is Best? (2027)"
 description: "Claude vs Gemini in 2027: compare writing, images, Google and Microsoft add-ons, usage limits, storage, and team prices to choose the right AI assistant."
 category: comparisons
-date: 2027-02-26
+date: 2027-01-20
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/claude-vs-gemini.webp
 image_alt: "Statue of Alexander beside screenshots of Claude and Gemini"
 team: [alexander, theseus, cleo]

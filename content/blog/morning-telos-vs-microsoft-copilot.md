@@ -2,7 +2,8 @@
 title: "Morning Telos vs Microsoft Copilot: Which Is Best? (2027)"
 description: "Morning Telos vs Microsoft Copilot in 2027: compare an AI assistant in Word, Excel, and Outlook with an AI team for sales, support, and marketing work."
 category: comparisons
-date: 2027-03-27
+date: 2027-01-13
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/morning-telos-vs-microsoft-copilot.webp
 image_alt: "Statue of Alexander beside screenshots of Morning Telos and Microsoft Copilot"
 team: [alexander, cleo]

@@ -2,7 +2,8 @@
 title: "ChatGPT vs Gemini: Which AI Assistant Is Best? (2027)"
 description: "ChatGPT vs Gemini in 2027: compare free plans, paid tiers, team plans, storage, and add-ons for Microsoft Office or Google apps to see which one fits your work."
 category: comparisons
-date: 2027-03-13
+date: 2027-01-21
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/chatgpt-vs-gemini.webp
 image_alt: "Statue of Alexander beside screenshots of ChatGPT and Gemini"
 team: [alexander, cleo]

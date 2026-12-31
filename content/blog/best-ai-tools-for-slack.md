@@ -2,7 +2,8 @@
 title: "15 Best AI Tools for Slack Users (2027)"
 description: "Compare the 15 best AI tools for Slack users in 2027, including Slack AI, Dust, Lindy, and Morning Telos, with what each one does for your team and its price."
 category: best-tools
-date: 2027-03-15
+date: 2027-01-11
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/best-ai-tools-for-slack.webp
 image_alt: "Statue of Alexander beside screenshots of Slack AI, Claude, and ChatGPT"
 team: [alexander, irene]

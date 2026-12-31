@@ -3,8 +3,9 @@ title: "15 Best AI Workflow Automation Tools in 2027"
 description: "Compare the 15 best AI workflow automation tools in 2027, including Morning Telos, Zapier, Make, and n8n, with AI features, pros, cons, and current prices."
 category: best-tools
 date: 2026-12-23
+cover: "AI workflow automation"
 image: /img/blog/best-ai-workflow-automation-tools.webp
-image_alt: "Statue of Alexander beside screenshots of Zapier, Make, and n8n"
+image_alt: "AI workflow automation, over a pixel sunrise"
 team: [alexander, midas]
 list_heading: "15 Best AI Workflow Automation Tools in 2027!"
 entry_label: "Tool"
@@ -504,7 +505,7 @@ You'll also learn how rules, AI steps, and AI agents differ, and how each tool c
 
 **AI workflow automation is software that moves work between your apps and uses AI to read messages and make choices at each step.** A standard automation follows a fixed rule: when a form comes in, add a row. An AI workflow can also read the form, decide whether it's a real lead, and draft the reply. Some tools add AI as one step in a workflow you design. Others run AI agents that choose their own steps toward a goal you set.
 
-Most of these tools run in the cloud and connect to your apps through logins you approve once. If you need tools for each department more than workflows between apps, the guide to the [16 best business automation tools](/blog/best-business-automation-tools/) also covers project boards and CRMs.
+Most of these tools run in the cloud and connect to your apps through logins you approve once. If you need tools for each department more than workflows between apps, the guide to the 16 best business automation tools also covers project boards and CRMs.
 
 Most tools include:
 
@@ -556,7 +557,7 @@ AI workflow tools fall into four types: rules, AI steps, AI agents, and AI emplo
 - **AI agents:** You give the AI a goal and a set of tools, and it picks the steps. n8n, Activepieces, Gumloop, and Relevance AI build these. Agents handle varied inputs well, but they need clear limits and approval steps.
 - **AI employees:** These are ready-made roles for a specific job, like sales follow-up or support replies. You assign a task in chat instead of designing a workflow. Lindy works in a similar way, and Morning Telos gives you a full team of 8.
 
-Most small businesses need a mix. Rules handle basic data transfers, and AI covers the reading and writing. In Morning Telos, [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and assigns each task to the right AI employee. Routines then repeat a job on a schedule, like a weekly post plan or a Monday report, with no workflow to build. To compare ready-made roles, see the [11 best AI employees for small business](/blog/best-ai-employees-for-small-business/).
+Most small businesses need a mix. Rules handle basic data transfers, and AI covers the reading and writing. In Morning Telos, [Alexander](/ai-employees/ai-chief-of-staff/), the chief of staff, plans the week with you and assigns each task to the right AI employee. Routines then repeat a job on a schedule, like a weekly post plan or a Monday report, with no workflow to build. To compare ready-made roles, see the 11 best AI employees for small business.
 
 ## How AI Workflow Automation Tools Charge
 
@@ -569,7 +570,7 @@ AI workflow automation tools charge by task, credit, full run, seat, or flat fee
 - **Usage on top of a base fee:** Tray.ai includes a set amount of usage each month and sells top-ups. Gumloop adds an 8% orchestration fee on its Pro plan.
 - **One flat price:** Morning Telos charges $59/month with 4,000 AI credits, and bigger credit sizes suit busier teams.
 
-If you don't have a technical person on your team, the guide to the [11 best small business automation software](/blog/best-small-business-automation-software/) covers easier tools to start with.
+If you don't have a technical person on your team, the guide to the 11 best small business automation software covers easier tools to start with.
 
 [[OFFER]]
 

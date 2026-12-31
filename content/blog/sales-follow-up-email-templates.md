@@ -2,7 +2,8 @@
 title: "50+ Sales Follow-Up Email Templates (Copy & Paste)"
 description: "54 sales follow-up email templates for small businesses, covering new leads, calls, proposals, objections, and the thank-you after the sale. Copy and paste."
 category: templates
-date: 2027-01-28
+date: 2027-01-21
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/sales-follow-up-email-templates.webp
 image_alt: "Statue of Midas beside sample templates from this post"
 team: [midas, cyrus]

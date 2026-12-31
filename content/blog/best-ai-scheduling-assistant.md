@@ -2,7 +2,8 @@
 title: "15 Best AI Scheduling Assistants in 2027"
 description: "Compare the 15 best AI scheduling assistants in 2027: which ones email guests for you, answer the phone, or protect your focus time, and what each one costs."
 category: best-tools
-date: 2027-04-06
+date: 2027-02-10
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/best-ai-scheduling-assistant.webp
 image_alt: "Statue of Cleo beside screenshots of Reclaim.ai, RiseLocale, and Howie"
 team: [cleo, midas]

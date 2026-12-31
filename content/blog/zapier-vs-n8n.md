@@ -2,7 +2,8 @@
 title: "Zapier vs n8n: Which Automation Tool Is Best? (2027)"
 description: "Zapier vs n8n in 2027: compare hosted Zaps with a self-hostable workflow builder on app connections, task and execution pricing, AI agents, users, and setup."
 category: comparisons
-date: 2027-03-18
+date: 2027-02-19
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/zapier-vs-n8n.webp
 image_alt: "Statue of Alexander beside screenshots of Zapier and n8n"
 team: [alexander, midas]

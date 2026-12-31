@@ -2,7 +2,8 @@
 title: "Gemini vs Microsoft Copilot: Which AI Assistant Is Best? (2027)"
 description: "Gemini vs Microsoft Copilot in 2027: compare features by app, privacy, and pricing for one person or a team of five, with advice for offices that use both."
 category: comparisons
-date: 2027-05-06
+date: 2027-01-29
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/gemini-vs-microsoft-copilot.webp
 image_alt: "Statue of Alexander beside screenshots of Gemini and Microsoft Copilot"
 team: [alexander, irene]

@@ -2,7 +2,8 @@
 title: "25+ Meeting Follow-Up Email Templates (Copy & Paste)"
 description: "Meeting follow-up email templates to copy and paste: recaps with action items, first meetings, booking the next meeting, sending files, and polite reminders."
 category: templates
-date: 2027-04-01
+date: 2027-03-10
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/meeting-follow-up-email-templates.webp
 image_alt: "Statue of Cleo beside sample templates from this post"
 team: [cleo, midas]

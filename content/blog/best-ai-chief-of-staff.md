@@ -3,8 +3,9 @@ title: "15 Best AI Chief of Staff Tools in 2027"
 description: "Compare the 15 best AI chief of staff tools in 2027, from Morning Telos to Motion and ClickUp, for weekly planning, team tasks, reports, and current prices."
 category: best-tools
 date: 2026-12-02
+cover: "AI chief of staff"
 image: /img/blog/best-ai-chief-of-staff.webp
-image_alt: "Statue of Alexander beside screenshots of Lindy, Motion, and ChatGPT"
+image_alt: "AI chief of staff, over a pixel sunrise"
 team: [alexander, cleo]
 list_heading: "15 Best AI Chief of Staff Tools in 2027!"
 entry_label: "Tool"
@@ -570,7 +571,7 @@ These three types of AI tools have similar names but cover different work. Use t
 
 **An AI chief of staff** covers the whole business. It reads the numbers, sets the weekly plan, and makes sure each task has an owner. Morning Telos is built around this role, and Lindy covers parts of it.
 
-Many small businesses need parts of all three, so start with the one that fixes your biggest problem today. For AI that covers full jobs, like sales or support, read about the [best AI employees for small business](/blog/best-ai-employees-for-small-business/). For tools that suit every size of company, see the [best AI employees](/blog/best-ai-employees/) list.
+Many small businesses need parts of all three, so start with the one that fixes your biggest problem today. For AI that covers full jobs, like sales or support, read about the best AI employees for small business. For tools that suit every size of company, see the best AI employees list.
 
 [[OFFER]]
 

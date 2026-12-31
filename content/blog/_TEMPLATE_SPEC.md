@@ -6,8 +6,8 @@ This file is guidance for writers. It is NOT a post (the builder only reads file
 Morning Telos (morningtelos.com) builds software and AI automation for founders, business owners and operators. Sign-up link: `https://chat.morningtelos.com/#signup` (free 14-day trial, no card). Email: meet@morningtelos.com.
 
 Industry pages you may link: `/solutions/clinics/`, `/solutions/home-services/`, `/solutions/real-estate/`, `/solutions/law-firms/`, `/solutions/ecommerce/`, `/solutions/accounting/`, `/solutions/fitness/`, `/solutions/logistics/`, `/solutions/agencies/`, `/solutions/saas/`, `/solutions/insurance/`, `/solutions/recruiting/`.
-AI team pages: `/ai-employees/ai-chief-of-staff/`, `/ai-employees/ai-sales-rep/`, `/ai-employees/ai-customer-support/`, `/ai-employees/ai-scheduling-assistant/`, `/ai-employees/ai-email-marketing/`, `/ai-employees/ai-social-media-manager/`, `/ai-employees/ai-seo-specialist/`, `/ai-employees/ai-automation-builder/`. Only promise what the team does: email, calendar, CRM, help desk, social posts, search and app automations. The team doesn't write or publish pages on the customer's site. No phone answering or texting.
-Existing posts you may link: `/blog/ai-receptionist-cost/`, `/blog/how-to-automate-customer-service/`, and the other Cluster 1 posts by slug (list below).
+Job pages: `/ai-employees/ai-chief-of-staff/`, `/ai-employees/ai-sales-rep/`, `/ai-employees/ai-customer-support/`, `/ai-employees/ai-scheduling-assistant/`, `/ai-employees/ai-email-marketing/`, `/ai-employees/ai-social-media-manager/`, `/ai-employees/ai-seo-specialist/`, `/ai-employees/ai-automation-builder/`. Only promise what Telos does: email, calendar, CRM, help desk, social posts, search and app automations. It doesn't write or publish pages on the customer's site. No phone answering or texting.
+Posts you may link: any in `docs/blog-queue.csv`. Links to posts that aren't live yet turn into plain text until their day.
 
 ## Writing rules (strict)
 - Plain English, 9th-grade reading level. Short paragraphs (1-3 sentences). Short sentences.
@@ -35,8 +35,9 @@ title: "45+ Appointment Reminder Text Templates (Copy & Paste)"
 description: "One or two plain sentences, under ~160 characters, for search and the page subtitle."
 category: templates
 date: 2026-11-16
-image: /img/blog/<image-file>.webp
-image_alt: "Short description of the statue image"
+cover: "Two to five words"
+image: /img/blog/<slug>.webp
+image_alt: "Set by scripts/build_covers.py"
 team: [irene, cleo]   # alexander, midas, irene, cleo, cyrus, leo, theseus, archon
 manual:
   title: "Sending these by hand?"
@@ -55,7 +56,7 @@ offer:
   cta: "Book a free Telos Session"
   side_title: "Want reminders that send themselves?"
   side_text: "We set it up for you, usually in about a week."
-promo: "One sentence mentioning Morning Telos naturally, with a Markdown link, e.g. [Cleo](/ai-employees/ai-scheduling-assistant/) sends reminder emails from your calendar."
+promo: "One sentence mentioning Morning Telos naturally, with a Markdown link, e.g. [Telos](/ai-employees/ai-scheduling-assistant/) sends reminder emails from your calendar."
 stats:
   - n: "78%"
     text: "of consumers have given up on a business after an unanswered call."

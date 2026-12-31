@@ -2,7 +2,8 @@
 title: "Sintra AI Review (2027): Is It Worth It?"
 description: "Sintra AI review for 2027: what its 12 AI helpers do, how the monthly credits work, what it costs from $52/month, and which small business owners it suits."
 category: reviews
-date: 2027-01-04
+date: 2027-02-16
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/sintra-ai-review.webp
 image_alt: "Statue of Alexander beside screenshots of Sintra AI"
 team: [alexander, midas]

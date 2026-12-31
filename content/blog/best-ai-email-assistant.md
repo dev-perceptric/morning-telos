@@ -2,7 +2,8 @@
 title: "14 Best AI Email Assistants in 2027"
 description: "Compare the 14 best AI email assistants in 2027, including Morning Telos, Superhuman, Fyxer AI, and SaneBox, with pros, cons, prices, and who each one suits."
 category: best-tools
-date: 2027-03-16
+date: 2027-01-11
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/best-ai-email-assistant.webp
 image_alt: "Statue of Irene beside screenshots of Superhuman, MagpieReply, and Fyxer AI"
 team: [irene, cyrus]

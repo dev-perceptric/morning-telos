@@ -16,18 +16,10 @@ NO_CREDITS = r"\b(no|without|zero) ((seats|limits|caps) or )?(AI |usage )?(credi
 FALSE_ANYWHERE = [
     (r"Pages built on your own site|sales rep to website builder|\d site builders|Help Scout, Slack, Framer", "says Morning Telos builds or connects to websites"),
     (r"(no|No) (seats or |Actions or )?credits (or agents )?to (track|count|manage)|Flat monthly price, no credits", "says Morning Telos has no credits"),
-    (r"(reach|message|tag|send work to) the team[^.\n]{0,90}(in|or|from|and) Slack|and Slack give you more ways", "says you can hand Morning Telos work from Slack"),
 ]
 FALSE_MT = r"(website pages?|builds? (your |a )?(web)?sites?|writes? (web)?site pages?|hosts (your |a )?(web)?site)"
-# Owners take it for granted that they get the last word, so the pitch talks about the work (see "message" in section 0 of docs/blog-guide.md).
-# Posts for lawyers, lenders and health practices can say who signs off, because their rules call for it.
-RETIRED = re.compile(
-    r"AI team that does the work\b(?=[^.\n]*(?:\bOK\b|approv))|\bwith (?:your|their|the owner's) (?:OK|okay|approval)\b"
-    r"|\b(?:nothing|none of (?:it|them)) (?:goes out|is sent|sends|posts|gets sent|goes live|leaves|switches on|turns on)\b[^.\n]*\b(?:until|without|unless)\b"
-    r"|\b(?:wait|waits|waiting|asks?|holds? (?:it|them|each \w+)) for (?:your|their|the owner's) (?:OK|okay|approval|yes|sign-off)\b"
-    r"|\bfor you to approve\b|\bready to approve\b|\b(?:tap|press) approve\b")
-SIGN_OFF_OK = re.compile(r"law|dent|therap|chiro|med-spa|medical|optom|surgeon|dermat|veterin|mortgage|loomly|planable")
-OURS = re.compile(r"\b(?:Morning Telos|Alexander|Midas|Irene|Cleo|Cyrus|Leo|Theseus|Archon)\b|AI team\b")
+# Telos is one assistant now. Posts written before that name eight teammates (see "Names" in section 0 of docs/blog-guide.md).
+OLD_NAMES = re.compile(r"\b(?:Midas|Irene|Cleo|Cyrus|Theseus|Archon|Alexander the|Leo the)\b|\b(?:your|our|its|an) AI team\b|\b(?:8|[Ee]ight) AI employees\b")
 N_OK = {11, 12, 14, 15, 16}
 
 PAGES_MADE = r"(?i)\b(?:writes?|builds?|publish(?:es)?) (?:and (?:writes?|builds?) )?(?:the|your|those|a|missing|new) (?:\w+ ){0,3}pages?\b(?! (?:you|yourself))"
@@ -36,22 +28,6 @@ PAGES_MADE = r"(?i)\b(?:writes?|builds?|publish(?:es)?) (?:and (?:writes?|builds
 CHATTY = re.compile(r"(?i)\b(off your plate|shines?|closest thing here|earned the top spot|leads this list\.|eats? your (?:day|evening|week|morning|time)"
     r"|under one roof|without lifting a finger|kind place|deserve an answer|worth knowing about|(?:every|all the) hats?|night job|your future self"
     r"|a good while|in good company|breathing room|sweet spot|sounds? familiar|kitchen table|picture this|swiss army|no-brainer|think back|the trick is)\b")
-
-def retired(slug, raw):
-    """Sentences that pitch Morning Telos on the owner's approval. Screenshot captions describe the picture, so they don't count."""
-    if SIGN_OFF_OK.search(slug): return []
-    others = {str(n) for n in re.findall(r'(?m)^  - name: "?([^"\n]+)', raw)} - {"Morning Telos"}
-    out, ours = [], False
-    for line in raw.split("\n"):
-        if line == "---": ours = False
-        elif line.startswith("  - name: "): ours = "Morning Telos" in line
-        elif re.match(r"[a-z_]+:", line): ours = line.startswith(("offer", "promo", "manual"))
-        if re.match(r"\s*(?:shot|image|url)|!\[|\|", line): continue
-        for s in re.split(r'(?<=[.!?]) (?=[A-Z\["])', line):
-            m = RETIRED.search(s)
-            if m and (ours or OURS.search(s)) and not re.search(r"default|[Aa]utopilot", s) and not any(o in s for o in others): out.append(m.group(0))
-    return out
-
 
 def split(slug):
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", (CONTENT / f"{slug}.md").read_text(), re.S)
@@ -103,7 +79,8 @@ def check(slug, typ):
                 out.append("may say Claude or Perplexity answers are checked daily (it's weekly)"); break
     if typ != "templates":
         for m in sorted({m.group(0).lower() for m in CHATTY.finditer(prose)}): out.append(f"old chatty voice: {m}")
-    for m in retired(slug, raw): out.append(f"pitches Morning Telos on approval: {m}")
+    for m in sorted({m.group(0) for m in OLD_NAMES.finditer(raw)}): out.append(f"old teammate wording: {m}")
+    if not fm.get("cover"): out.append("no short cover title")
     if "**Short answer:**" not in body: out.append("no short answer")
     if len(fm.get("faqs") or []) != 5: out.append(f"{len(fm.get('faqs') or [])} FAQs, needs 5")
     if not fm.get("team"): out.append("no team")
@@ -158,7 +135,7 @@ def check(slug, typ):
 
 def main(slugs):
     rows = {r["slug"]: r for r in csv.DictReader(open(ROOT / "docs" / "blog-queue.csv"))}
-    slugs = slugs or [s for s in rows if (CONTENT / f"{s}.md").exists()]
+    slugs = slugs or [s for s in rows if (CONTENT / f"{s}.md").exists() and not split(s)[0].get("draft")]  # drafts are old text
     bad = 0
     for s in slugs:
         for p in check(s, rows.get(s, {}).get("type", "")):

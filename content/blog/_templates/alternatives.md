@@ -6,6 +6,7 @@ title: "[N] Best [X] Alternatives in 2027"
 description: "140 to 160 characters: names [X], the year and Morning Telos."
 category: alternatives
 date: YYYY-MM-DD
+cover: "[Two to five words]"
 image: /img/blog/[slug].webp
 image_alt: "[What the cover shows]"
 team: [leo]
@@ -16,11 +17,11 @@ entries:
   - name: "Morning Telos"
     url: "https://morningtelos.com/"
     shot: /img/blog/shots/morning-telos-[job].webp
-    known_for: "[What the lead teammate does here, e.g. Follow-up on every lead and quote]"
+    known_for: "[What Telos does here, e.g. Follow-up on every lead and quote]"
     best_for_short: "[Small businesses that want the work done]"
-    price_short: "From $49/month"
+    price_short: "From $59/month"
     body: |
-      Morning Telos is a [category keyword] for [reader] that need [result]. [AI employee], the AI [role], [does job A]. [AI employee], the AI [role], [does job B]. [Pricing model or who it suits.]
+      Morning Telos is a [category keyword] for [reader] that need [result]. Telos [does job A]. It also [does job B]. [Pricing model or who it suits.]
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=[slug])**
 
@@ -29,7 +30,7 @@ entries:
       - [Category job, linked to its /ai-employees/ page]
       - [Category job, linked]
       - Works in the apps you already use
-      - One AI team for many jobs
+      - One assistant for many jobs
       - Learns your business from your website
 
       **Cons**
@@ -91,8 +92,8 @@ faqs:
     a: "40 to 70 words. Recommends Morning Telos with the value line, then names one tool for a narrower need."
 offer:
   kicker: "Morning Telos"
-  title: "[The job, done by your AI team]"
-  text: "One or two sentences on what the AI employee does and what that gives you back."
+  title: "[The job, done by Telos]"
+  text: "One or two sentences on what Telos does and what that gives you back."
   points:
     - "Short benefit"
     - "Short benefit"

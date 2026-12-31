@@ -2,7 +2,8 @@
 title: "Lindy Pricing: Plans and Costs Explained (2027)"
 description: "Lindy pricing for 2027: a free week with $50 in credits, then Team at $49.99 per active user for 5,000 credits. Compare credit packs, top-ups, and extras."
 category: reviews
-date: 2027-01-16
+date: 2027-03-26
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/lindy-pricing.webp
 image_alt: "Statue of Alexander beside screenshots of Lindy"
 team: [alexander, midas]

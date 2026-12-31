@@ -2,7 +2,8 @@
 title: "Morning Telos vs Sintra AI: Which AI Team Is Best? (2027)"
 description: "Morning Telos vs Sintra AI in 2027: compare AI roles, app connections, content tools, approvals, and prices to choose the right AI team for your business."
 category: comparisons
-date: 2027-01-01
+date: 2027-01-14
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/morning-telos-vs-sintra-ai.webp
 image_alt: "Statue of Alexander beside screenshots of Morning Telos and Sintra AI"
 team: [alexander, midas]

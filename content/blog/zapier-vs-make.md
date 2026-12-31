@@ -2,7 +2,8 @@
 title: "Zapier vs Make: Which Automation Tool Is Best? (2027)"
 description: "Zapier vs Make in 2027: compare app connections, pricing, AI features, and ease of use to choose an automation tool, plus an option with no workflows to build."
 category: comparisons
-date: 2027-01-07
+date: 2027-02-19
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/zapier-vs-make.webp
 image_alt: "Statue of Alexander beside screenshots of Zapier and Make"
 team: [alexander, midas]

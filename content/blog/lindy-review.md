@@ -2,7 +2,8 @@
 title: "Lindy Review (2027): Is It Worth It?"
 description: "Our 2027 Lindy review covers its inbox tools, meeting notes, phone calls, and credits, who it suits, and what you get on the $49.99 per user Team plan."
 category: reviews
-date: 2027-01-15
+date: 2027-03-22
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/lindy-review.webp
 image_alt: "Statue of Alexander beside screenshots of Lindy"
 team: [alexander, midas]

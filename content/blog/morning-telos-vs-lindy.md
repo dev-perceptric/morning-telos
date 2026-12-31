@@ -2,7 +2,8 @@
 title: "Morning Telos vs Lindy: Which AI Team Is Best? (2027)"
 description: "Morning Telos vs Lindy in 2027: compare features, prices, integrations, and controls to see which AI tool fits a small business and which suits busy teams."
 category: comparisons
-date: 2027-01-12
+date: 2027-01-13
+draft: true  # Old text from before Telos was one assistant. Rewrite it, then delete this line.
 image: /img/blog/morning-telos-vs-lindy.webp
 image_alt: "Statue of Alexander beside screenshots of Morning Telos and Lindy"
 team: [alexander, midas]
