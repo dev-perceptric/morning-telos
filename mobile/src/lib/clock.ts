@@ -6,3 +6,9 @@ export function clock(seconds: number): string {
   const rest = `${two(Math.floor((s % HOUR) / 60))}:${two(s % 60)}`;
   return s >= HOUR ? `${Math.floor(s / HOUR)}:${rest}` : rest;
 }
+
+/** A date as the two lines of a calendar tile. */
+export function dayOf(at: string): { day: string; month: string } {
+  const d = new Date(at);
+  return { day: String(d.getDate()), month: d.toLocaleString("en-US", { month: "short" }) };
+}

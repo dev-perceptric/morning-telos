@@ -8,7 +8,9 @@ import { useApp } from "@/lib/app";
 import { say } from "@/lib/api";
 import { sb } from "@/lib/supabase";
 import { useColors } from "@/lib/theme";
-import { Btn, Field, Note, T } from "@/ui/kit";
+import { Figure } from "@/ui/Figure";
+import { Ground, Stage } from "@/ui/Stage";
+import { Btn, Field, Note } from "@/ui/kit";
 
 export default function Business() {
   const c = useColors();
@@ -31,19 +33,20 @@ export default function Business() {
     setBusy(false);
   }
   return (
-    <KeyboardAvoidingView behavior="padding" style={{ flex: 1, backgroundColor: c.bg }}>
-      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1, justifyContent: "center", padding: 24, paddingTop: pad.top + 24, paddingBottom: pad.bottom + 24, gap: 24 }}>
-        <View style={{ gap: 8 }}>
-          <T kind="title" accessibilityRole="header">What&apos;s your business called?</T>
-          <T tone="mute">Telos uses it in the replies it writes for you.</T>
-        </View>
+    <Ground tone="sand">
+    <KeyboardAvoidingView behavior="padding" style={{ flex: 1 }}>
+      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1 }}>
+        <Stage tone="sand" title="What's your business called?" sub="Telos uses it in the replies it writes for you."><View style={{ alignItems: "center" }}><Figure name="sprout" tone="sand" width={200} /></View></Stage>
+        <View style={{ flexGrow: 1, backgroundColor: c.bg, paddingHorizontal: 24, paddingBottom: pad.bottom + 24, gap: 18 }}>
         {problem ? <Note tone="bad">{problem}</Note> : null}
-        <Field label="Business name" value={name} onChangeText={setName} maxLength={120} textContentType="organizationName" autoFocus />
+        <Field label="Business name" value={name} onChangeText={setName} maxLength={120} textContentType="organizationName" />
         <Field label="Website (optional)" value={site} onChangeText={setSite} keyboardType="url" autoCapitalize="none" autoCorrect={false} placeholder="yourbusiness.com" hint="Telos reads it to learn what you do." />
         <Btn kind="main" busy={busy} disabled={!name.trim()} onPress={save}>Continue</Btn>
         <Btn kind="quiet" onPress={() => void signOut()}>Sign out</Btn>
         <Btn kind="quiet" onPress={() => router.push("/delete-account")}>Delete my account</Btn>
+        </View>
       </ScrollView>
     </KeyboardAvoidingView>
+    </Ground>
   );
 }

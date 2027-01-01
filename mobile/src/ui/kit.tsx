@@ -1,9 +1,11 @@
 // The app's small set of parts. Text grows with the person's text size, and every press target is at least 44 points.
 import { Stack, type Href, Link } from "expo-router";
 import { SymbolView, type SFSymbol, type AndroidSymbol } from "expo-symbols";
-import type { ReactNode } from "react";
+import type { ComponentProps, ReactNode } from "react";
 import { ActivityIndicator, Pressable, StyleSheet, Text, TextInput, View, type ColorValue, type TextInputProps, type TextProps, type ViewProps } from "react-native";
-import { type as size, useColors, type Colors } from "@/lib/theme";
+import { initials, tintFor } from "@/lib/people";
+import { font, type as size, useColors, type Colors } from "@/lib/theme";
+import { Figure } from "./Figure";
 
 type Tone = "ink" | "mute" | "link" | "red" | "green" | "onInk";
 export function T({ kind = "body", tone = "ink", style, ...p }: TextProps & { kind?: keyof typeof size; tone?: Tone }) {
@@ -42,7 +44,7 @@ export function Btn({ children, onPress, kind = "plain", busy, disabled, icon, s
       accessibilityState={{ disabled: off, busy }}
       disabled={off}
       onPress={onPress}
-      style={({ pressed }) => [s.btn, small && s.btnSmall, kind === "main" && { backgroundColor: c.ink }, (kind === "plain" || kind === "danger") && { backgroundColor: c.card, borderColor: c.line, borderWidth: 1 }, { opacity: off ? 0.5 : pressed ? 0.7 : 1 }]}
+      style={({ pressed }) => [s.btn, small && s.btnSmall, kind === "main" && { backgroundColor: c.ink }, (kind === "plain" || kind === "danger") && { backgroundColor: c.card, borderColor: c.line, borderWidth: 1 }, kind === "main" && !off && { boxShadow: `0 0 0 4px ${c.line}` }, { opacity: off ? 0.45 : 1, transform: [{ scale: pressed ? 0.97 : 1 }] }]}
     >
       {busy ? <ActivityIndicator size="small" color={fg} /> : icon ? <Icon name={icon} size={18} color={fg} /> : null}
       <Text style={[small ? size.sub : size.strong, s.btnText, { color: fg }]}>{children}</Text>
@@ -60,7 +62,7 @@ export function Tag({ children, tone = "plain" }: { children: string; tone?: "cl
   const [bg, fg] = { clay: [c.tint, c.link], green: [c.greenBg, c.green], red: [c.tint, c.red], plain: [c.sunk, c.mute] }[tone];
   return (
     <View style={[s.tag, { backgroundColor: bg }]}>
-      <Text style={[size.small, { color: fg, fontWeight: "600" }]}>{children}</Text>
+      <Text style={[size.small, { color: fg, fontFamily: font.medium }]}>{children}</Text>
     </View>
   );
 }
@@ -75,18 +77,21 @@ export function Note({ children, tone = "plain" }: { children: ReactNode; tone?:
   );
 }
 
-export function Empty({ title, children, icon, action }: { title: string; children?: string; icon?: IconName; action?: ReactNode }) {
-  const c = useColors();
+export function Empty({ title, children, figure, action }: { title: string; children?: string; figure?: ComponentProps<typeof Figure>["name"]; action?: ReactNode }) {
   return (
     <View style={s.empty}>
-      {icon ? (
-        <View style={[s.emptyIcon, { backgroundColor: c.tint }]}>
-          <Icon name={icon} size={26} color={c.link} />
-        </View>
-      ) : null}
+      {figure ? <Figure name={figure} tone="mint" width={220} /> : null}
       <T kind="heading" style={s.center} accessibilityRole="header">{title}</T>
       {children ? <T kind="sub" tone="mute" style={s.center}>{children}</T> : null}
       {action}
+    </View>
+  );
+}
+
+export function Face({ name, id, size: d = 42 }: { name: string; id: string; size?: number }) {
+  return (
+    <View aria-hidden style={{ width: d, height: d, borderRadius: d / 2, backgroundColor: tintFor(id), alignItems: "center", justifyContent: "center" }}>
+      <Text allowFontScaling={false} style={{ fontFamily: font.medium, fontSize: d * 0.36, color: "#2e2926" }}>{initials(name)}</Text>
     </View>
   );
 }
@@ -104,7 +109,7 @@ export function Field({ label, hint, style, ...p }: TextInputProps & { label: st
   const c = useColors();
   return (
     <View style={{ gap: 6 }}>
-      <T kind="sub" style={{ fontWeight: "600" }}>{label}</T>
+      <T kind="sub" style={{ fontFamily: font.medium }}>{label}</T>
       <TextInput accessibilityLabel={label} placeholderTextColor={c.mute} {...p} style={[size.body, s.input, { color: c.ink, backgroundColor: c.card, borderColor: c.line }, style]} />
       {hint ? <T kind="small" tone="mute">{hint}</T> : null}
     </View>
@@ -151,20 +156,19 @@ export function GoTo({ href, children }: { href: Href; children: string }) {
   );
 }
 
-/** What every tab's stack shares: a large title on the first screen, and the system's own back button and swipe. */
+/** What every tab's stack shares: our own stage on the first screen, and the system's own back button and swipe. */
 export function TabStack({ title, children }: { title: string; children?: ReactNode }) {
   const c = useColors();
   return (
     <Stack screenOptions={headers(c)}>
-      <Stack.Screen name="index" options={{ title, headerLargeTitleEnabled: true }} />
+      <Stack.Screen name="index" options={{ title, headerShown: false }} />
       {children}
     </Stack>
   );
 }
 export const headers = (c: Colors) => ({
   headerTintColor: c.link,
-  headerTitleStyle: { color: c.ink },
-  headerLargeTitleStyle: { color: c.ink },
+  headerTitleStyle: { color: c.ink, fontFamily: font.medium },
   headerShadowVisible: false,
   headerStyle: { backgroundColor: c.bg },
   contentStyle: { backgroundColor: c.bg },
@@ -173,17 +177,16 @@ export const headers = (c: Colors) => ({
 
 const s = StyleSheet.create({
   icon: { width: 44, height: 44, alignItems: "center", justifyContent: "center" },
-  btn: { minHeight: 50, borderRadius: 14, borderCurve: "continuous", paddingHorizontal: 18, paddingVertical: 12, flexDirection: "row", gap: 8, alignItems: "center", justifyContent: "center" },
-  btnSmall: { minHeight: 44, paddingVertical: 8, paddingHorizontal: 14, borderRadius: 12 },
-  btnText: { fontWeight: "600", textAlign: "center", flexShrink: 1 },
-  card: { borderRadius: 16, borderCurve: "continuous", borderWidth: 1, padding: 16, gap: 10 },
-  tag: { alignSelf: "flex-start", borderRadius: 8, paddingHorizontal: 8, paddingVertical: 3 },
-  note: { borderRadius: 12, borderCurve: "continuous", padding: 14, gap: 8 },
-  empty: { alignItems: "center", justifyContent: "center", gap: 12, paddingHorizontal: 28, paddingVertical: 48 },
-  emptyIcon: { width: 60, height: 60, borderRadius: 18, borderCurve: "continuous", alignItems: "center", justifyContent: "center" },
+  btn: { minHeight: 52, borderRadius: 999, paddingHorizontal: 18, paddingVertical: 12, flexDirection: "row", gap: 8, alignItems: "center", justifyContent: "center" },
+  btnSmall: { minHeight: 44, paddingVertical: 8, paddingHorizontal: 16 },
+  btnText: { fontFamily: font.bold, textAlign: "center", flexShrink: 1 },
+  card: { borderRadius: 22, borderCurve: "continuous", borderWidth: 1, padding: 16, gap: 10 },
+  tag: { alignSelf: "flex-start", borderRadius: 99, paddingHorizontal: 10, paddingVertical: 3 },
+  note: { borderRadius: 18, borderCurve: "continuous", padding: 14, gap: 8 },
+  empty: { alignItems: "center", justifyContent: "center", gap: 10, paddingHorizontal: 28, paddingVertical: 32 },
   center: { textAlign: "center" },
-  input: { minHeight: 48, borderWidth: 1, borderRadius: 12, borderCurve: "continuous", paddingHorizontal: 14, paddingVertical: 11 },
+  input: { minHeight: 52, borderWidth: 1, borderRadius: 16, borderCurve: "continuous", paddingHorizontal: 16, paddingVertical: 11 },
   groupHead: { paddingHorizontal: 16 },
-  group: { borderRadius: 14, borderCurve: "continuous", overflow: "hidden" },
-  row: { minHeight: 48, paddingHorizontal: 16, paddingVertical: 11, flexDirection: "row", alignItems: "center", gap: 12 },
+  group: { borderRadius: 22, borderCurve: "continuous", overflow: "hidden" },
+  row: { minHeight: 54, paddingHorizontal: 16, paddingVertical: 11, flexDirection: "row", alignItems: "center", gap: 12 },
 });

@@ -6,8 +6,9 @@ import { ScrollView, StyleSheet, TextInput, View } from "react-native";
 import { callApi, say } from "@/lib/api";
 import { useWork } from "@/lib/app";
 import { useInbox } from "@/lib/inbox";
-import { type as size, useColors } from "@/lib/theme";
-import { Btn, Card, Empty, IconButton, Loading, Note, T } from "@/ui/kit";
+import { STAGES, type as size, useColors } from "@/lib/theme";
+import { Dots, StageBtn } from "@/ui/Stage";
+import { Btn, Empty, Face, IconButton, Loading, Note, T } from "@/ui/kit";
 
 /** A long conversation opens with its newest messages. */
 const SHOWN = 2;
@@ -79,12 +80,14 @@ function Reader({ t }: { t: MailThread }) {
   const messages = mail?.messages ?? [];
   const hidden = earlier ? 0 : Math.max(0, messages.length - SHOWN);
   const url = t.url;
+  const g = STAGES.clay;
   return (
     <>
       <Stack.Screen options={{ headerRight: url ? () => <IconButton name="out" label={`Open in ${app}`} onPress={() => open(url)} color={c.link} /> : undefined }} />
-      <ScrollView contentInsetAdjustmentBehavior="automatic" automaticallyAdjustKeyboardInsets keyboardDismissMode="interactive" keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 20, paddingBottom: 48, gap: 20 }}>
+      <ScrollView contentInsetAdjustmentBehavior="automatic" automaticallyAdjustKeyboardInsets keyboardDismissMode="interactive" keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1 }}>
+        <View style={{ padding: 20, paddingTop: 4, paddingBottom: 28, gap: 24 }}>
         <View style={{ gap: 8 }}>
-          <T kind="heading" accessibilityRole="header" selectable>{t.subject || "(No subject)"}</T>
+          <T kind="title" accessibilityRole="header" selectable>{t.subject || "(No subject)"}</T>
           {t.summary ? <T kind="sub" tone="mute">{t.summary}</T> : null}
         </View>
         {failed ? (
@@ -96,12 +99,16 @@ function Reader({ t }: { t: MailThread }) {
         {!live ? <Note>Connect your inbox again to read the whole conversation.</Note> : !mail && !failed ? <Loading label="Opening the conversation" /> : null}
         {hidden ? <Btn small onPress={() => setEarlier(true)}>{hidden === 1 ? "Show 1 earlier message" : `Show ${hidden} earlier messages`}</Btn> : null}
         {messages.slice(hidden).map((m) => <Message key={m.id} m={m} />)}
+        </View>
 
         {live && mail && to && !going ? (
-          <Card>
-            <T kind="sub" style={{ fontWeight: "600" }}>{`Reply to ${to.name}`}</T>
-            {to.name === to.email ? null : <T kind="small" tone="mute">{to.email}</T>}
-            {words ? <T kind="small" tone="mute">{words}</T> : null}
+          <View style={[s.desk, { backgroundColor: g.bg }]}>
+            <Dots tone="clay" />
+            <View style={{ gap: 2 }}>
+              <T kind="heading" style={{ color: g.fg }}>{`Reply to ${to.name}`}</T>
+              {to.name === to.email ? null : <T kind="small" style={{ color: g.sub }}>{to.email}</T>}
+              {words ? <T kind="small" style={{ color: g.sub }}>{words}</T> : null}
+            </View>
             <TextInput
               accessibilityLabel={`Reply to ${to.name}`}
               multiline
@@ -114,18 +121,18 @@ function Reader({ t }: { t: MailThread }) {
                 setNotes("");
                 setText(t.id, v);
               }}
-              style={[size.body, s.reply, { color: c.ink, borderColor: c.line, backgroundColor: c.bg }]}
+              style={[size.body, s.reply, { color: c.ink, backgroundColor: c.bg }]}
             />
             {problem ? <Note tone="bad">{problem}</Note> : null}
             {notes ? <Note tone="warn">{`Telos left ${notes} for you to fill in. Change it first, or press Send anyway.`}</Note> : null}
             {over ? <Note tone="warn">{MAIL_MESSAGES.tooLong}</Note> : null}
             {!text.trim() && !mail.draftThere && messages.at(-1)?.mine === false ? <Btn icon="spark" busy={writing} onPress={() => void write()}>{writing ? "Writing" : "Write a draft"}</Btn> : null}
-            <Btn kind="main" icon="send" disabled={writing || !text.trim() || over} onPress={press}>{notes ? "Send anyway" : "Send"}</Btn>
-          </Card>
+            <StageBtn icon="send" disabled={writing || !text.trim() || over} onPress={press}>{notes ? "Send anyway" : "Send"}</StageBtn>
+          </View>
         ) : live && mail && !to ? (
-          <T kind="sub" tone="mute">{`This email can't take a reply from here. You can still answer it in ${app}.`}</T>
+          <T kind="sub" tone="mute" style={{ paddingHorizontal: 20, paddingBottom: 48 }}>{`This email can't take a reply from here. You can still answer it in ${app}.`}</T>
         ) : going ? (
-          <Note>{toast.text}</Note>
+          <View style={{ paddingHorizontal: 20 }}><Note>{toast.text}</Note></View>
         ) : null}
       </ScrollView>
     </>
@@ -137,10 +144,14 @@ function Message({ m }: { m: OpenMessage }) {
   const c = useColors();
   const [full, setFull] = useState(false);
   return (
-    <View style={[s.msg, { borderLeftColor: m.mine ? c.clay : c.line }]}>
-      <View style={{ gap: 1 }}>
-        <T kind="strong">{m.mine ? "You" : m.name || m.email}</T>
-        <T kind="small" tone="mute">{[m.mine ? `to ${m.to}` : m.name === m.email ? "" : m.email, new Date(m.at).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })].filter(Boolean).join(" · ")}</T>
+    <View style={[s.msg, m.mine && { backgroundColor: c.sunk, padding: 16, borderRadius: 22 }]}>
+      <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
+        <Face name={m.mine ? "You" : m.name || m.email} id={m.email} />
+        <View style={{ flex: 1 }}>
+          <T kind="strong">{m.mine ? "You" : m.name || m.email}</T>
+          <T kind="small" tone="mute">{m.mine ? `to ${m.to}` : m.name === m.email ? "" : m.email}</T>
+        </View>
+        <T kind="small" tone="mute">{new Date(m.at).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}</T>
       </View>
       <T selectable>
         {linkParts(full && m.full ? m.full : m.text || "(This email has no text.)").map((p, i) => (
@@ -153,6 +164,7 @@ function Message({ m }: { m: OpenMessage }) {
 }
 
 const s = StyleSheet.create({
-  msg: { gap: 10, borderLeftWidth: 3, paddingLeft: 14 },
-  reply: { minHeight: 140, borderWidth: 1, borderRadius: 12, borderCurve: "continuous", padding: 14, textAlignVertical: "top" },
+  msg: { gap: 14, borderCurve: "continuous" },
+  desk: { flexGrow: 1, padding: 20, paddingTop: 24, paddingBottom: 120, gap: 14, borderTopLeftRadius: 30, borderTopRightRadius: 30, borderCurve: "continuous", overflow: "hidden" },
+  reply: { minHeight: 150, borderRadius: 22, borderTopLeftRadius: 6, borderCurve: "continuous", padding: 18, textAlignVertical: "top" },
 });

@@ -2,7 +2,7 @@
 import { parseMarkdown, type Block, type Inline, type List } from "@web/markdown.ts";
 import * as WebBrowser from "expo-web-browser";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
-import { useColors } from "@/lib/theme";
+import { font, useColors } from "@/lib/theme";
 import { T } from "./kit";
 
 function Parts({ parts }: { parts: Inline[] }) {
@@ -83,10 +83,10 @@ export function Markdown({ text }: { text: string }) {
 }
 
 const s = StyleSheet.create({
-  bold: { fontWeight: "600" },
+  bold: { fontFamily: font.bold },
   italic: { fontStyle: "italic" },
   code: { fontFamily: "Menlo", fontSize: 15 },
-  table: { borderWidth: 1, borderRadius: 10, overflow: "hidden" },
+  table: { borderWidth: 1, borderRadius: 16, overflow: "hidden" },
   tr: { flexDirection: "row" },
   td: { width: 150, paddingHorizontal: 12, paddingVertical: 9 },
 });

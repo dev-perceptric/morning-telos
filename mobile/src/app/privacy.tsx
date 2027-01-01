@@ -4,6 +4,8 @@ import { ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useApp } from "@/lib/app";
 import { useColors } from "@/lib/theme";
+import { Figure } from "@/ui/Figure";
+import { Ground, Stage } from "@/ui/Stage";
 import { Btn, Icon, T, type IconName } from "@/ui/kit";
 
 const POINTS: { icon: IconName; title: string; text: string }[] = [
@@ -18,9 +20,10 @@ export default function Privacy() {
   const pad = useSafeAreaInsets();
   const { agree, signOut } = useApp();
   return (
-    <View style={{ flex: 1, backgroundColor: c.bg }}>
-      <ScrollView contentContainerStyle={{ padding: 24, paddingTop: pad.top + 32, gap: 24 }}>
-        <T kind="title" accessibilityRole="header">How Telos uses AI</T>
+    <Ground tone="mint">
+      <ScrollView contentContainerStyle={{ flexGrow: 1 }}>
+        <Stage tone="mint" title="How Telos uses AI"><View style={{ alignItems: "center" }}><Figure name="gate" tone="mint" width={230} zoom={1.25} /></View></Stage>
+        <View style={{ flexGrow: 1, backgroundColor: c.bg, paddingHorizontal: 24, paddingBottom: 24, gap: 24 }}>
         {POINTS.map((p) => (
           <View key={p.title} style={{ flexDirection: "row", gap: 14 }}>
             <View style={{ paddingTop: 2 }}><Icon name={p.icon} size={24} color={c.link} /></View>
@@ -31,11 +34,12 @@ export default function Privacy() {
           </View>
         ))}
         <T kind="sub" tone="link" accessibilityRole="link" onPress={() => void WebBrowser.openBrowserAsync("https://morningtelos.com/privacy/")}>Read the privacy policy</T>
+        </View>
       </ScrollView>
-      <View style={{ padding: 24, paddingTop: 12, paddingBottom: pad.bottom + 12, gap: 4 }}>
+      <View style={{ backgroundColor: c.bg, borderTopWidth: 1, borderTopColor: c.line, paddingHorizontal: 24, paddingTop: 14, paddingBottom: pad.bottom + 12, gap: 4 }}>
         <Btn kind="main" onPress={() => void agree()}>Agree and continue</Btn>
         <Btn kind="quiet" onPress={() => void signOut()}>Not now</Btn>
       </View>
-    </View>
+    </Ground>
   );
 }

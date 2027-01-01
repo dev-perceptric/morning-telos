@@ -1,20 +1,21 @@
 import { MEETING_COLUMNS, type Meeting } from "@web/meetingNotes.ts";
-import { meetingMeta, summarySnippet } from "@web/meetingView.ts";
+import { summarySnippet } from "@web/meetingView.ts";
 import { can } from "@web/workspace.ts";
 import { router, useFocusEffect } from "expo-router";
 import { useCallback, useState } from "react";
 import { FlatList, Pressable, RefreshControl, StyleSheet, View } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useWork } from "@/lib/app";
 import { waiting, type Recording } from "@/lib/recordings";
 import { sb } from "@/lib/supabase";
-import { useColors } from "@/lib/theme";
-import { Btn, Empty, Loading, Note, T } from "@/ui/kit";
+import { dayOf } from "@/lib/clock";
+import { STAGES, useColors } from "@/lib/theme";
+import { Figure } from "@/ui/Figure";
+import { Ground, Stage, StageBtn } from "@/ui/Stage";
+import { Btn, Empty, Loading, Note, T, Tag } from "@/ui/kit";
 
 const LIMIT = 100;
 export default function Meetings() {
   const c = useColors();
-  const pad = useSafeAreaInsets();
   const { ws, userId } = useWork();
   const [rows, setRows] = useState<Meeting[] | null>(null);
   const [unsent, setUnsent] = useState<Recording | null>(null);
@@ -31,19 +32,25 @@ export default function Meetings() {
   useFocusEffect(useCallback(() => void load(), [load]));
 
   return (
-    <View style={{ flex: 1, backgroundColor: c.bg }}>
+    <Ground tone="mint">
       <FlatList
         data={rows ?? []}
         keyExtractor={(m) => m.id}
-        contentInsetAdjustmentBehavior="automatic"
-        contentContainerStyle={{ paddingBottom: 180 }}
-        refreshControl={<RefreshControl refreshing={pulled} onRefresh={async () => {
+        contentContainerStyle={{ flexGrow: 1, paddingBottom: 110 }}
+        ListFooterComponentStyle={{ flex: 1, backgroundColor: c.bg }}
+        ListFooterComponent={<View />}
+        refreshControl={<RefreshControl tintColor={STAGES.mint.fg} refreshing={pulled} onRefresh={async () => {
           setPulled(true);
           await load();
           setPulled(false);
         }} />}
         ListHeaderComponent={
-          <View style={s.head}>
+          <View>
+            <Stage tone="mint" title="You talk. Telos takes notes.">
+              <View style={{ alignItems: "center" }}><Figure name="table" tone="mint" width={290} zoom={1.3} /></View>
+              {editor ? <View style={s.record}><StageBtn icon="mic" onPress={() => router.push(unsent ? { pathname: "/record", params: { saved: "1" } } : "/record")}>{unsent ? "Finish your recording" : "Record a meeting"}</StageBtn></View> : null}
+            </Stage>
+            <View style={[s.head, { backgroundColor: c.bg }]}>
             {error ? <Note tone="bad">{error}</Note> : null}
             {unsent ? (
               <Note tone="warn">
@@ -51,23 +58,37 @@ export default function Meetings() {
                 <Btn small onPress={() => router.push({ pathname: "/record", params: { saved: "1" } })}>Finish it</Btn>
               </Note>
             ) : null}
+            </View>
           </View>
         }
         renderItem={({ item }) => (
-          <Pressable accessibilityRole="button" onPress={() => router.push({ pathname: "/meetings/[id]", params: { id: item.id } })} style={({ pressed }) => [s.row, { borderTopColor: c.line, backgroundColor: pressed ? c.sunk : undefined }]}>
-            <T kind="strong">{item.title}</T>
-            <T kind="small" tone="mute">{meetingMeta(item)}</T>
-            <T kind="sub" tone="mute" numberOfLines={2}>{summarySnippet(item.summary)}</T>
+          <Pressable accessibilityRole="button" onPress={() => router.push({ pathname: "/meetings/[id]", params: { id: item.id } })} style={({ pressed }) => [s.row, { backgroundColor: pressed ? c.sunk : c.bg }]}>
+            <Day at={item.started_at ?? item.created_at} />
+            <View style={{ flex: 1, gap: 3 }}>
+              <T kind="strong">{item.title}</T>
+              <T kind="sub" tone="mute" numberOfLines={2}>{summarySnippet(item.summary)}</T>
+              {item.todos.length ? <View style={{ paddingTop: 5 }}><Tag tone="green">{item.todos.length === 1 ? "1 to-do" : `${item.todos.length} to-dos`}</Tag></View> : null}
+            </View>
           </Pressable>
         )}
-        ListEmptyComponent={rows ? <Empty icon="person" title="No meetings yet">Record one in person and Telos writes the notes, the to-dos and a follow-up email.</Empty> : error ? undefined : <Loading />}
+        ListEmptyComponent={rows ? <View style={{ backgroundColor: c.bg }}><Empty title="No meetings yet">Record one in person and Telos writes the notes, the to-dos and a follow-up email.</Empty></View> : error ? undefined : <View style={{ backgroundColor: c.bg }}><Loading /></View>}
       />
-      {editor ? <View style={[s.record, { bottom: pad.bottom + 62 }]}><Btn kind="main" icon="mic" onPress={() => router.push(unsent ? { pathname: "/record", params: { saved: "1" } } : "/record")}>{unsent ? "Finish your recording" : "Record a meeting"}</Btn></View> : null}
+    </Ground>
+  );
+}
+function Day({ at }: { at: string }) {
+  const c = useColors();
+  const { day, month } = dayOf(at);
+  return (
+    <View accessible accessibilityLabel={`${month} ${day}`} style={[s.day, { borderColor: c.line }]}>
+      <T kind="heading" maxFontSizeMultiplier={1.2}>{day}</T>
+      <T kind="small" tone="mute" maxFontSizeMultiplier={1.2}>{month}</T>
     </View>
   );
 }
 const s = StyleSheet.create({
   head: { paddingHorizontal: 20, paddingBottom: 8, gap: 12 },
-  row: { paddingHorizontal: 20, paddingVertical: 14, gap: 4, borderTopWidth: StyleSheet.hairlineWidth },
-  record: { position: "absolute", left: 20, right: 20 },
+  row: { paddingHorizontal: 20, paddingVertical: 13, gap: 14, flexDirection: "row" },
+  record: { paddingHorizontal: 20, paddingBottom: 18 },
+  day: { width: 54, height: 60, borderRadius: 18, borderCurve: "continuous", borderWidth: 1, alignItems: "center", justifyContent: "center" },
 });

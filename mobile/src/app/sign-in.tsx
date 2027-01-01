@@ -2,14 +2,15 @@ import * as Apple from "expo-apple-authentication";
 import * as Crypto from "expo-crypto";
 import * as Linking from "expo-linking";
 import * as WebBrowser from "expo-web-browser";
-import { Image } from "react-native";
 import { useEffect, useState } from "react";
-import { KeyboardAvoidingView, Platform, ScrollView, useColorScheme, View } from "react-native";
+import { KeyboardAvoidingView, Platform, ScrollView, useColorScheme, useWindowDimensions, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { callApi, say } from "@/lib/api";
 import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/env";
 import { sb } from "@/lib/supabase";
 import { useColors } from "@/lib/theme";
+import { Figure } from "@/ui/Figure";
+import { Ground, Stage } from "@/ui/Stage";
 import { Btn, Field, Note, T } from "@/ui/kit";
 
 type Ways = { google: boolean; apple: boolean };
@@ -48,6 +49,7 @@ export default function SignIn() {
   const c = useColors();
   const dark = useColorScheme() === "dark";
   const pad = useSafeAreaInsets();
+  const { height } = useWindowDimensions();
   const [ways, setWays] = useState<Ways>({ google: false, apple: false });
   const [step, setStep] = useState<"email" | "code" | "password">("email");
   const [email, setEmail] = useState("");
@@ -92,13 +94,13 @@ export default function SignIn() {
     });
 
   return (
-    <KeyboardAvoidingView behavior="padding" style={{ flex: 1, backgroundColor: c.bg }}>
-      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1, justifyContent: "center", padding: 24, paddingTop: pad.top + 24, paddingBottom: pad.bottom + 24, gap: 24 }}>
-        <View style={{ gap: 12 }}>
-          <Image source={require("../../assets/splash.png")} style={{ width: 56, height: 56 }} accessibilityIgnoresInvertColors alt="" />
-          <T kind="title" accessibilityRole="header">{step === "code" ? "Check your email" : "Your inbox, ready when you are"}</T>
-          <T tone="mute">{step === "code" ? `We sent a code to ${to}. It may take a minute to arrive.` : "Telos sorts your email and writes replies that sound like you. You check them and press Send."}</T>
-        </View>
+    <Ground tone="clay">
+    <KeyboardAvoidingView behavior="padding" style={{ flex: 1 }}>
+      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1 }}>
+        <Stage tone="clay" title={step === "code" ? "Check your email" : "Wake up to an inbox that's ready"} sub={step === "code" ? `We sent a code to ${to}. It may take a minute to arrive.` : "Telos sorts your email and writes replies that sound like you. You check them and press Send."}>
+          <View style={{ alignItems: "center" }}><Figure name={step === "code" ? "plane" : "mailbox"} width={Math.min(300, height * 0.36)} zoom={1.2} plays={4} /></View>
+        </Stage>
+        <View style={{ flexGrow: 1, backgroundColor: c.bg, paddingHorizontal: 24, paddingBottom: pad.bottom + 24, gap: 20 }}>
         {problem ? <Note tone="bad">{problem}</Note> : null}
         {step === "code" ? (
           <View style={{ gap: 14 }}>
@@ -113,7 +115,7 @@ export default function SignIn() {
             {step === "password" ? <Field label="Password" value={password} onChangeText={setPassword} secureTextEntry textContentType="password" autoComplete="current-password" onSubmitEditing={checkPassword} returnKeyType="go" /> : null}
             <Btn kind="main" busy={busy === "email" || busy === "password"} disabled={!to || (step === "password" && !password)} onPress={step === "email" ? sendCode : checkPassword}>{step === "email" ? "Email me a code" : "Sign in"}</Btn>
             <Btn kind="quiet" onPress={() => setStep(step === "email" ? "password" : "email")}>{step === "email" ? "Use a password" : "Email me a code"}</Btn>
-            {ways.apple ? <Apple.AppleAuthenticationButton buttonType={Apple.AppleAuthenticationButtonType.CONTINUE} buttonStyle={dark ? Apple.AppleAuthenticationButtonStyle.WHITE : Apple.AppleAuthenticationButtonStyle.BLACK} cornerRadius={14} style={{ height: 50 }} onPress={() => void run("apple", withApple)} /> : null}
+            {ways.apple ? <Apple.AppleAuthenticationButton buttonType={Apple.AppleAuthenticationButtonType.CONTINUE} buttonStyle={dark ? Apple.AppleAuthenticationButtonStyle.WHITE : Apple.AppleAuthenticationButtonStyle.BLACK} cornerRadius={26} style={{ height: 52 }} onPress={() => void run("apple", withApple)} /> : null}
             {ways.google ? <Btn busy={busy === "google"} onPress={() => void run("google", withGoogle)}>Continue with Google</Btn> : null}
           </View>
         )}
@@ -122,7 +124,9 @@ export default function SignIn() {
           <T kind="small" tone="link" accessibilityRole="link" onPress={() => void WebBrowser.openBrowserAsync("https://morningtelos.com/terms/")}>terms</T> and{" "}
           <T kind="small" tone="link" accessibilityRole="link" onPress={() => void WebBrowser.openBrowserAsync("https://morningtelos.com/privacy/")}>privacy policy</T>.
         </T>
+        </View>
       </ScrollView>
     </KeyboardAvoidingView>
+    </Ground>
   );
 }

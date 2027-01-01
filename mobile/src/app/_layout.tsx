@@ -1,8 +1,13 @@
+import { Inter_400Regular } from "@expo-google-fonts/inter/400Regular";
+import { Inter_500Medium } from "@expo-google-fonts/inter/500Medium";
+import { Inter_600SemiBold } from "@expo-google-fonts/inter/600SemiBold";
+import { useFonts } from "expo-font";
 import { router, Stack } from "expo-router";
 import * as Notifications from "expo-notifications";
 import { StatusBar } from "expo-status-bar";
 import { useEffect, type ReactNode } from "react";
 import { Platform, View } from "react-native";
+import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { AppProvider, useApp } from "@/lib/app";
 import { configured } from "@/lib/supabase";
 import { useColors } from "@/lib/theme";
@@ -77,10 +82,15 @@ function Shell({ children }: { children: ReactNode }) {
 }
 
 export default function Layout() {
+  // A font that can't load never holds the app back: the phone's own takes its place.
+  const [ready, failed] = useFonts({ Inter_400Regular, Inter_500Medium, Inter_600SemiBold });
+  if (!ready && !failed) return null;
   return (
-    <AppProvider>
-      <StatusBar style="auto" />
-      <Screens />
-    </AppProvider>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <AppProvider>
+        <StatusBar style="auto" />
+        <Screens />
+      </AppProvider>
+    </GestureHandlerRootView>
   );
 }

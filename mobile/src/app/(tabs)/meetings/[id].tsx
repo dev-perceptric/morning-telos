@@ -1,16 +1,17 @@
 import { MEETING_COLUMNS, type Meeting } from "@web/meetingNotes.ts";
-import { FOLLOW_UP_WORDS, followUpState, meetingMeta, todoLine } from "@web/meetingView.ts";
+import { FOLLOW_UP_WORDS, followUpState, todoLine } from "@web/meetingView.ts";
 import { Stack, useLocalSearchParams } from "expo-router";
 import { useCallback, useEffect, useState } from "react";
 import { ScrollView, Share, View } from "react-native";
 import { say } from "@/lib/api";
+import { dayOf } from "@/lib/clock";
 import { useWork } from "@/lib/app";
 import { oneAsk, type Ask } from "@/lib/approvals";
 import { sb } from "@/lib/supabase";
 import { useColors } from "@/lib/theme";
 import { Markdown } from "@/ui/Markdown";
 import { Review } from "@/ui/Review";
-import { Btn, Card, Empty, IconButton, Loading, T } from "@/ui/kit";
+import { Btn, Card, Empty, Face, IconButton, Loading, T } from "@/ui/kit";
 
 export default function Notes() {
   const c = useColors();
@@ -41,19 +42,22 @@ export default function Notes() {
   return (
     <>
       <Stack.Screen options={{ headerRight: () => <IconButton name="share" label="Share notes" color={c.link} onPress={() => void Share.share({ message: words }).catch(() => {})} /> }} />
-      <ScrollView contentInsetAdjustmentBehavior="automatic" automaticallyAdjustKeyboardInsets keyboardDismissMode="interactive" contentContainerStyle={{ padding: 20, paddingBottom: 48, gap: 24 }}>
+      <ScrollView contentInsetAdjustmentBehavior="automatic" automaticallyAdjustKeyboardInsets keyboardDismissMode="interactive" contentContainerStyle={{ padding: 20, paddingTop: 4, paddingBottom: 48, gap: 30 }}>
         <View style={{ gap: 6 }}>
           <T kind="title" accessibilityRole="header" selectable>{m.title}</T>
-          <T kind="small" tone="mute">{meetingMeta(m)}</T>
+          <T kind="small" tone="mute">{new Date(m.started_at ?? m.created_at).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}</T>
         </View>
         {m.summary ? <T selectable>{m.summary}</T> : null}
         {m.todos.length ? (
-          <View style={{ gap: 10 }}>
+          <View style={{ gap: 16 }}>
             <T kind="heading" accessibilityRole="header">To do</T>
             {m.todos.map((t, i) => (
-              <View key={i} style={{ flexDirection: "row", gap: 10 }}>
-                <T tone="link">•</T>
-                <T selectable style={{ flex: 1 }}>{todoLine(t)}</T>
+              <View key={i} style={{ flexDirection: "row", gap: 12 }}>
+                <Face name={t.who ?? t.text} id={t.who ?? "?"} size={34} />
+                <View style={{ flex: 1, paddingTop: t.who || t.due ? 0 : 5 }}>
+                  <T selectable>{t.text}</T>
+                  {t.who || t.due ? <T kind="small" tone="mute">{[t.who, t.due ? `by ${Object.values(dayOf(`${t.due}T12:00:00`)).reverse().join(" ")}` : null].filter(Boolean).join(", ")}</T> : null}
+                </View>
               </View>
             ))}
           </View>

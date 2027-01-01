@@ -2,16 +2,24 @@
 // web/src/components/Approvals.tsx. Nothing runs until the press.
 import { fieldLabel, setPath, STATUS_LABEL, type ApprovalStatus, type Path } from "@web/approvals.ts";
 import { can } from "@web/workspace.ts";
+import * as Haptics from "expo-haptics";
 import { useState } from "react";
-import { Switch, TextInput, View } from "react-native";
+import { Platform, Switch, TextInput, View } from "react-native";
+import { useReducedMotion } from "react-native-reanimated";
 import { callApi, say } from "@/lib/api";
 import { useWork } from "@/lib/app";
 import type { Ask } from "@/lib/approvals";
-import { type as size, useColors } from "@/lib/theme";
+import { STAGES, type as size, useColors } from "@/lib/theme";
+import { Figure } from "./Figure";
+import { Dots } from "./Stage";
 import { Btn, Card, Note, T, Tag } from "./kit";
 
 const TONE: Record<ApprovalStatus, "clay" | "green" | "red" | "plain"> = { pending: "clay", approved: "plain", running: "plain", done: "green", denied: "plain", failed: "red" };
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
+
+/** From the press to the stamp's tick, and until the screen moves on. */
+const STAMP_MS = 850, SEEN_MS = 2200;
+const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Any value as something a person can read, or change when `onSet` is there. Never raw JSON. */
 function Value({ v, name, path, onSet }: { v: unknown; name: string; path: Path; onSet?: (path: Path, next: unknown) => void }) {
@@ -47,7 +55,7 @@ function Value({ v, name, path, onSet }: { v: unknown; name: string; path: Path;
         if (!number) return onSet(path, v === null && !x ? null : x);
         if (x.trim() && Number.isFinite(Number(x))) onSet(path, Number(x));
       }}
-      style={[size.body, { color: c.ink, borderColor: c.line, borderWidth: 1, borderRadius: 10, padding: 12, minHeight: 44 }]}
+      style={[size.body, { color: c.ink, borderColor: c.line, borderWidth: 1, borderRadius: 16, padding: 14, minHeight: 48 }]}
     />
   );
 }
@@ -68,6 +76,8 @@ function Fields({ value, path, onSet }: { value: Record<string, unknown>; path: 
 
 export function Review({ ask, onDecided }: { ask: Ask; onDecided: () => void }) {
   const { ws } = useWork();
+  const calm = useReducedMotion();
+  const [stamped, setStamped] = useState(0);
   const [editing, setEditing] = useState(false);
   const [input, setInput] = useState<Record<string, unknown>>(ask.input ?? {});
   const [busy, setBusy] = useState<"" | "approve" | "deny">("");
@@ -81,6 +91,12 @@ export function Review({ ask, onDecided }: { ask: Ask; onDecided: () => void }) 
       const out = await callApi<{ status?: ApprovalStatus; result?: string }>(`/api/approvals/${ask.id}`, { workspaceId: ws.id, action, ...(action === "approve" && editing ? { input } : {}) });
       setNow({ status: out.status ?? (action === "deny" ? "denied" : "running"), result: out.result ?? null });
       setEditing(false);
+      if (action === "approve" && out.status !== "failed" && !calm) {
+        setStamped(1);
+        await wait(STAMP_MS);
+        if (Platform.OS !== "web") void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
+        await wait(SEEN_MS - STAMP_MS);
+      }
       onDecided();
     } catch (e) {
       setProblem(say(e));
@@ -89,9 +105,14 @@ export function Review({ ask, onDecided }: { ask: Ask; onDecided: () => void }) 
   }
 
   return (
-    <Card>
+    <Card style={{ padding: 0, gap: 0, overflow: "hidden" }}>
+      <View style={{ alignItems: "center", backgroundColor: STAGES.mint.bg, paddingVertical: 4 }}>
+        <Dots tone="mint" />
+        <Figure name="stamp" tone="mint" width={200} touch={false} from={stamped ? 0.5 : now.status === "done" ? 2.5 : 0} replay={stamped} plays={stamped ? 0.42 : 0} />
+      </View>
+      <View style={{ padding: 18, gap: 12 }}>
       <Tag tone={TONE[now.status]}>{STATUS_LABEL[now.status]}</Tag>
-      <T kind="strong">{ask.title}</T>
+      <T kind="heading">{ask.title}</T>
       {ask.why ? <T kind="sub" tone="mute">{ask.why}</T> : null}
       {editing ? <Fields value={input} path={[]} onSet={(p, v) => setInput((x) => setPath(x, p, v))} /> : <Fields value={input} path={[]} />}
       {problem ? <Note tone="bad">{problem}</Note> : null}
@@ -110,6 +131,7 @@ export function Review({ ask, onDecided }: { ask: Ask; onDecided: () => void }) 
       ) : (
         <T kind="sub" tone="mute">An editor can approve this.</T>
       )}
+      </View>
     </Card>
   );
 }
