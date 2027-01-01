@@ -126,6 +126,36 @@ test("a network failure or a timeout is a short McpError, with no key in it", as
   assert.ok(CALL_TIMEOUT_MS >= 60_000, "tool calls get a minute or more");
 });
 
+test("an answer that drops or comes back empty is an error, and a list cut short isn't kept", async () => {
+  const srv = fakeMcp({ tools: { [KEY]: ARROWSTERR_TOOLS } });
+  let body: "ok" | "drops" | "empty" = "ok";
+  const fetch = (async (i: string, init?: RequestInit) => {
+    const res = await srv.fetch(i, init);
+    const method = JSON.parse(String(init?.body)).method as string;
+    if (body === "ok" || !method.startsWith("tools/")) return res;
+    const cut = new ReadableStream({
+      start(c) {
+        c.enqueue(new TextEncoder().encode('{"jso'));
+        c.error(new TypeError("terminated"));
+      },
+    });
+    return new Response(body === "drops" ? cut : "", { status: 200, headers: { "content-type": "application/json" } });
+  }) as typeof globalThis.fetch;
+  const mcp = mcpClient({ fetch });
+  for (const b of ["drops", "empty"] as const) {
+    body = b;
+    await assert.rejects(mcp.callTool(S, "get_ai_visibility", {}), (e: McpError) => e instanceof McpError && e.unsure, b);
+    await assert.rejects(mcp.listTools(S), McpError, b);
+  }
+  body = "ok";
+  assert.equal((await mcp.listTools(S)).length, 4, "the next read asks again");
+  const none = fakeMcp({ tools: { [KEY]: [] } });
+  const mcp2 = mcpClient({ fetch: none.fetch });
+  assert.deepEqual(await mcp2.listTools(S), []);
+  await mcp2.listTools(S);
+  assert.equal(none.calls.filter((c) => c.method === "tools/list").length, 2, "an empty list is asked for again");
+});
+
 test("resultText: text parts joined, other parts by type, structured content when there is no text, isError kept", () => {
   assert.deepEqual(resultText({ content: [{ type: "text", text: "a" }, { type: "image" }, { type: "text", text: "b" }] }), { text: "a\n[image]\nb", isError: false });
   assert.deepEqual(resultText({ content: [], structuredContent: { n: 1 }, isError: true }), { text: '{"n":1}', isError: true });

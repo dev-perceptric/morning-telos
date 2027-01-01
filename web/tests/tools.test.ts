@@ -8,7 +8,7 @@ import type Anthropic from "@anthropic-ai/sdk";
 import { runTurn, type ChatEvent, type LoopClient, type NewMessage, type TeamStore, type TeamWorkspace, type ToolContext, type ToolDef, type Trust } from "../src/lib/agentLoop.ts";
 import type { NewApproval } from "../src/lib/approvals.ts";
 import { knowledgeTool, knowledgeToolSource } from "../src/lib/knowledgeTools.ts";
-import { mcpClient } from "../src/lib/mcpClient.ts";
+import { McpError, mcpClient } from "../src/lib/mcpClient.ts";
 import type { Product } from "../src/lib/partner.ts";
 import { MCP_DEFAULTS, mcpUrls, missingReason, productsFor, productToolSource, productWrite, runApproval, toolName, type ActivityRow, type ProductToolDeps, type ServiceRow } from "../src/lib/productTools.ts";
 import { openWith, sealWith, type Keyring } from "../src/lib/sealing.ts";
@@ -305,6 +305,9 @@ test("productWrite runs a person's calendar change with the brand key, and only 
   assert.deepEqual(await productWrite(WS.id, "capybaroar", "create_posts", {}, none.deps), { ok: false, text: "This service isn't set up for your business yet." });
   const throwing = { ...s.deps, mcp: { ...s.deps.mcp, callTool: async () => Promise.reject(new Error("timeout")) } };
   assert.deepEqual(await productWrite(WS.id, "capybaroar", "create_posts", {}, throwing), { ok: false, text: "We couldn't reach this service right now. Try again in a few minutes." });
+  // The answer never came, so the post may be there already.
+  const cut = { ...throwing, mcp: { ...throwing.mcp, callTool: async () => Promise.reject(new McpError("cut off", 200, true)) } };
+  assert.deepEqual(await productWrite(WS.id, "capybaroar", "create_posts", {}, cut), { ok: false, text: "The service didn't confirm this change, so it may have gone through. Check there before you try again." });
   assert.equal(s.srv.calls.filter((c) => c.method === "tools/call").length, 1, "only the first one ran");
 });
 
