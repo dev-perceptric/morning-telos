@@ -46,6 +46,10 @@ export const dynamic = "force-dynamic";
 /** How long a claimed job is held. A provision job makes at most 6 calls of 15 seconds. */
 const LEASE = "5 minutes";
 const CONCURRENCY = 4;
+/** No new batch starts after this long, so a tick ends before the cron's own limit of 280 seconds. */
+const CLAIM_FOR_MS = 120_000;
+/** Inboxes queued per tick. Other jobs wait behind them, so it stays small. */
+const MAILBOXES = 25;
 
 type ServiceRow = { product: Product; status: ServiceStatus };
 
@@ -150,8 +154,8 @@ export async function POST(request: Request) {
   const meetings = await db.rpc("queue_meeting_checks");
   if (meetings.error) warn(/queue_meeting_checks/.test(meetings.error.message) ? "Run supabase/048_meeting_notes.sql in Supabase." : `Meeting checks: ${meetings.error.message}`, "meeting_sync");
 
-  // Every 5 minutes, each connected inbox reads its new email, up to 5 inboxes a tick (supabase/058_mailboxes.sql).
-  const mailboxes = await db.rpc("queue_mailbox_syncs");
+  // Every 5 minutes, each connected inbox reads its new email, a few inboxes a tick (supabase/066_mail_sync.sql).
+  const mailboxes = await db.rpc("queue_mailbox_syncs", { p_max: MAILBOXES });
   if (mailboxes.error) warn(mailboxes.error.message.includes("queue_mailbox_syncs") ? "Run supabase/058_mailboxes.sql in Supabase." : `Inboxes: ${mailboxes.error.message}`, "mailbox_sync");
 
   // Every 5 minutes, while any member has a text alert on, one sms_alerts job (supabase/049_sms.sql).
@@ -174,19 +178,25 @@ export async function POST(request: Request) {
   }
 
   const limit = Math.min(50, Math.max(1, Number(new URL(request.url).searchParams.get("limit")) || 10));
-  const { data, error } = await db.rpc("claim_jobs", { n: limit, lease: LEASE });
-  if (error) return Response.json({ error: /claim_jobs/.test(error.message) ? "Run supabase/006_jobs.sql in Supabase." : `Queue: ${error.message}` }, { status: 500 });
-
-  const jobs = (data ?? []) as Job[];
   const run = handlers(db);
   const counts = { done: 0, retry: 0, failed: 0 };
-  await pool(jobs, CONCURRENCY, async (job) => {
-    const out = await runJob(job, run, { now: () => new Date(), alert });
-    counts[out.outcome]++;
-    if (out.error) console.error(`Job ${job.id} (${job.kind}) ${out.outcome}: ${out.error}`);
-    const { error } = await db.from("jobs").update(out.patch).eq("id", job.id);
-    // The lease runs out on its own, so a job whose row couldn't be saved comes back later.
-    if (error) console.error(`Job ${job.id} could not be saved: ${error.message}`);
-  });
-  return Response.json({ claimed: jobs.length, ...counts }, { headers: { "Cache-Control": "no-store" } });
+  const until = Date.now() + CLAIM_FOR_MS;
+  let claimed = 0;
+  // A full batch means there may be more waiting, so the next one doesn't wait for the next tick.
+  for (let full = true; full && Date.now() < until; ) {
+    const { data, error } = await db.rpc("claim_jobs", { n: limit, lease: LEASE });
+    if (error) return Response.json({ error: /claim_jobs/.test(error.message) ? "Run supabase/006_jobs.sql in Supabase." : `Queue: ${error.message}` }, { status: 500 });
+    const jobs = (data ?? []) as Job[];
+    claimed += jobs.length;
+    full = jobs.length === limit;
+    await pool(jobs, CONCURRENCY, async (job) => {
+      const out = await runJob(job, run, { now: () => new Date(), alert });
+      counts[out.outcome]++;
+      if (out.error) console.error(`Job ${job.id} (${job.kind}) ${out.outcome}: ${out.error}`);
+      const { error } = await db.from("jobs").update(out.patch).eq("id", job.id);
+      // The lease runs out on its own, so a job whose row couldn't be saved comes back later.
+      if (error) console.error(`Job ${job.id} could not be saved: ${error.message}`);
+    });
+  }
+  return Response.json({ claimed, ...counts }, { headers: { "Cache-Control": "no-store" } });
 }
