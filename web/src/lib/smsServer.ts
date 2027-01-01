@@ -6,7 +6,7 @@ import { randomUUID } from "node:crypto";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { answerMarks, messageWaits } from "./answerMarks.ts";
 import { runTurn, type LoopClient, type TeamStore } from "./agentLoop.ts";
-import { textAlertRows, workspaceAlertDeps } from "./alertsServer.ts";
+import { ALERT_PAGE, allAlertRows, markAlert, textAlertRows, workspaceAlertDeps } from "./alertsServer.ts";
 import { brainTools, teamContext } from "./brainServer.ts";
 import type { Handler } from "./jobs.ts";
 import { effectivePlan, textSegmentLimit, type PlanFields } from "./plans.ts";
@@ -39,7 +39,6 @@ const must = <T>(r: { data: T; error: { message: string } | null }, what: string
 
 const PHONE_COLUMNS = "user_id, workspace_id, phone, time_zone, welcomed_at, thread_id, thread_at";
 const ALERT_COLUMNS = `${PHONE_COLUMNS}, alert_approvals, alert_notes, alert_morning, approvals_seen_at, approvals_texted_at, notes_seen_at, morning_sent_on`;
-const MAX_ALERT_PHONES = 1000;
 const EDIT_ROLES = ["owner", "admin", "editor"];
 
 async function countDrop(db: SupabaseClient, reason: SmsDropReason, log: (m: string) => void) {
@@ -228,15 +227,18 @@ export function smsJobHandlers(db: SupabaseClient, deps: SmsServerDeps, appUrl: 
         appUrl,
         now: () => Date.now(),
         // A member who linked Telegram and picked "Telegram only" gets no alert texts.
-        phones: async () =>
-          textAlertRows(db, (must(await db.from("sms_phones").select(ALERT_COLUMNS).or("alert_approvals.eq.true,alert_notes.eq.true,alert_morning.eq.true").limit(MAX_ALERT_PHONES), "Phones weren't read") ?? []) as AlertPhone[]),
+        phones: async () => {
+          const rows = await allAlertRows(async (after) =>
+            (must(await db.from("sms_phones").select(ALERT_COLUMNS).or("alert_approvals.eq.true,alert_notes.eq.true,alert_morning.eq.true").gt("user_id", after).order("user_id").limit(ALERT_PAGE), "Phones weren't read") ?? []) as AlertPhone[]);
+          const mine: AlertPhone[] = [];
+          for (let i = 0; i < rows.length; i += ALERT_PAGE) mine.push(...(await textAlertRows(db, rows.slice(i, i + ALERT_PAGE))));
+          return mine;
+        },
         isStopped: (phone) => isStopped(db, phone),
         role: (w, userId) => roleOf(db, w, userId),
         ...workspaceAlertDeps(db),
         claimApprovals: async (userId) => Boolean(must(await db.rpc("sms_claim_approvals_alert", { p_user: userId, p_gap: "1 hour" }), "Approvals text wasn't claimed")),
-        mark: async (userId, patch) => {
-          must(await db.from("sms_phones").update(patch).eq("user_id", userId), "Alert wasn't saved");
-        },
+        mark: (userId, patch, was) => markAlert(db, "sms_phones", userId, patch, was),
         deliver: (to, body) => deliver(send, to, body),
         log,
       };

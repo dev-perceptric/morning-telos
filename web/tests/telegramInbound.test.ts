@@ -377,7 +377,7 @@ function alerts(o: { chat?: Partial<AlertChat>; at?: string; sendFails?: Error; 
     notesSince: async () => [{ title: "Pricing call", todos: TWO, created_at: "2026-12-18T14:00:00Z" }],
     dayCounts: async () => ({ done: FIVE, notes: 1 }),
     claimApprovals: async () => true,
-    mark: async () => {},
+    mark: async () => true,
     send: async (chatId, text) => {
       if (o.sendFails) throw o.sendFails;
       sent.push([chatId, text]);

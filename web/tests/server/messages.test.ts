@@ -155,3 +155,35 @@ test("team_email: a finished answer is sent again with the same key, and one Res
   assert.equal(r.mails[0].headers["Auto-Submitted"], "auto-replied");
   assert.deepEqual([db.tables.team_email_inbound[0].reply, alerts], [null, []]);
 });
+
+// ─────────────── alerts ───────────────
+
+test("alerts reach every member, past the first 1,000, and a cursor someone else moved stays", async () => {
+  const at = new Date(Date.now() - 864e5).toISOString();
+  // A time zone where it's around noon now, since alerts wait at night (Etc/GMT+5 is 5 hours behind UTC).
+  const behind = new Date().getUTCHours() - 12;
+  const alert = { workspace_id: WS, time_zone: `Etc/GMT${behind < 0 ? "" : "+"}${behind}`, alert_approvals: true, alert_notes: false, alert_morning: false, approvals_seen_at: at, notes_seen_at: at, morning_sent_on: null };
+  const people = Array.from({ length: 1100 }, (_, i) => `aaaaaaaa-2222-4333-8444-${String(i).padStart(12, "0")}`);
+  // Listed out of order, like a table.
+  const mixed = [...people].reverse();
+  db.tables.workspace_members = mixed.map((user_id) => ({ workspace_id: WS, user_id, role: "owner", email: null }));
+  db.tables.sms_phones = mixed.map((user_id, i) => ({ ...alert, user_id, phone: `+1212555${String(i).padStart(4, "0")}`, welcomed_at: at, approvals_texted_at: null }));
+  db.tables.telegram_chats = mixed.map((user_id, i) => ({ ...alert, user_id, chat_id: i, alerts_via: "both", approvals_sent_at: null }));
+  const rows: string[] = [];
+  for (const kind of ["sms_claim_approvals_alert", "telegram_claim_approvals_alert"]) db.rpcs[kind] = ({ p_user }) => (rows.push(String(p_user)), true);
+  db.tables.approvals = [{ id: 1, workspace_id: WS, status: "pending", created_at: new Date().toISOString() }];
+  for (const [kind, , handlers] of channels) {
+    sent = [];
+    rows.length = 0;
+    const alertsJob = kind === "sms_in" ? "sms_alerts" : "telegram_alerts";
+    await handlers()[alertsJob]({ id: 1, kind: alertsJob, workspace_id: null, payload: {}, attempts: 1, max_attempts: 1 });
+    assert.equal(sent.length, people.length, alertsJob);
+    assert.deepEqual([...rows].sort(), people);
+  }
+  const { markAlert } = await import("../../src/lib/alertsServer.ts");
+  const mine = db.tables.telegram_chats[0];
+  const user = String(mine.user_id);
+  assert.equal(await markAlert(client(), "telegram_chats", user, { approvals_texted_at: null, morning_sent_on: "2026-12-18" }, { morning_sent_on: null }), true);
+  assert.equal(await markAlert(client(), "telegram_chats", user, { morning_sent_on: "2026-12-19" }, { morning_sent_on: null }), false);
+  assert.deepEqual([mine.morning_sent_on, mine.approvals_sent_at], ["2026-12-18", null]);
+});

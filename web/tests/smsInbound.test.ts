@@ -491,6 +491,7 @@ function alerts(o: { phone?: Partial<AlertPhone>; at?: string; pending?: { total
     morning_sent_on: null,
     ...o.phone,
   };
+  const live = { ...phone };
   const d: AlertDeps = {
     appUrl: "https://app",
     // 10 am in New York by default.
@@ -505,8 +506,12 @@ function alerts(o: { phone?: Partial<AlertPhone>; at?: string; pending?: { total
       claims.push(u);
       return o.claim ?? true;
     },
-    mark: async (_u, patch) => {
+    // Like the database: the cursors only move while they still hold what this run read.
+    mark: async (_u, patch, was) => {
+      if (!Object.entries(was).every(([k, v]) => live[k as keyof AlertPhone] === v)) return false;
+      Object.assign(live, patch);
       marks.push(patch);
+      return true;
     },
     deliver: async (_to, body) => {
       texts.push(body);
@@ -514,7 +519,7 @@ function alerts(o: { phone?: Partial<AlertPhone>; at?: string; pending?: { total
     },
     log: () => {},
   };
-  return { d, texts, marks, claims };
+  return { d, texts, marks, claims, live };
 }
 
 test("alerts: approvals waiting, one text an hour at most, with how many wait", async () => {
@@ -563,6 +568,39 @@ test("alerts: the morning summary goes once from 8 am and covers approvals and n
   const again = alerts({ at: "2026-12-18T13:15:00Z", phone: { alert_morning: true, alert_approvals: false, alert_notes: false, morning_sent_on: "2026-12-18" } });
   await runSmsAlerts(again.d);
   assert.deepEqual(again.texts, []);
+});
+
+test("alerts: two runs at once send one morning summary and one notes text", async () => {
+  const notes = [{ title: "A", todos: 0, created_at: "2026-12-18T02:00:00Z" }];
+  for (const o of [{ at: "2026-12-18T13:10:00Z", phone: { alert_morning: true } }, { phone: { alert_approvals: false }, notes }]) {
+    const a = alerts(o);
+    await Promise.all([runSmsAlerts(a.d), runSmsAlerts(a.d)]);
+    assert.equal(a.texts.length, 1);
+  }
+});
+
+test("alerts: one that didn't go is sent by the next run; one that may have gone, or was refused, isn't", async () => {
+  const note = { title: "A", todos: 0, created_at: "2026-12-18T02:00:00Z" };
+  const kinds: Parameters<typeof alerts>[0][] = [
+    { at: "2026-12-18T13:10:00Z", phone: { alert_morning: true, alert_approvals: false, alert_notes: false } },
+    { phone: { alert_notes: false } },
+    { phone: { alert_approvals: false }, notes: [note] },
+  ];
+  for (const o of kinds) {
+    for (const [status, texts] of [[SERVER_ERROR, 1], [0, 0], [BAD_REQUEST, 0]] as const) {
+      const a = alerts(o);
+      const { deliver: real } = a.d;
+      a.d.claimApprovals = async () => (a.live.approvals_texted_at ? false : Boolean(Object.assign(a.live, { approvals_texted_at: "now", approvals_seen_at: "now" })));
+      a.d.phones = async () => [{ ...a.live }];
+      a.d.deliver = async () => {
+        throw new TelnyxError("no", status, null);
+      };
+      await runSmsAlerts(a.d);
+      a.d.deliver = real;
+      await runSmsAlerts(a.d);
+      assert.equal(a.texts.length, texts, `${JSON.stringify(o)} ${status}`);
+    }
+  }
 });
 
 test("alerts: one member's error is logged and the rest go on", async () => {

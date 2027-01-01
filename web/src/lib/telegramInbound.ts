@@ -22,6 +22,8 @@ import { AGENTS } from "./team.ts";
 const OK = 200;
 const BAD_REQUEST = 400;
 const FORBIDDEN = 403;
+const TOO_MANY = 429;
+const SERVER_ERROR = 500;
 const NOT_READY = 503;
 const HOUR = 3_600_000;
 const ERROR_CHARS = 300;
@@ -226,7 +228,7 @@ export type AlertDeps = {
   dayCounts: (workspaceId: string, since: string) => Promise<{ done: number; notes: number }>;
   /** telegram_claim_approvals_alert(). */
   claimApprovals: (userId: string) => Promise<boolean>;
-  mark: (userId: string, patch: AlertPatch) => Promise<void>;
+  mark: (userId: string, patch: AlertPatch, was: AlertPatch) => Promise<boolean>;
   send: (chatId: number, text: string) => Promise<void>;
   unlinkUser: (userId: string) => Promise<void>;
   log: (message: string) => void;
@@ -248,6 +250,7 @@ export async function runTelegramAlerts(d: AlertDeps): Promise<AlertCounts> {
         return false;
       }
     },
+    tryLater: (e) => e instanceof TelegramError && (e.status === TOO_MANY || e.status >= SERVER_ERROR),
     label: "Telegram alerts",
   });
 }

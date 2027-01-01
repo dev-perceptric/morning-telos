@@ -100,6 +100,7 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
         filters.push((r) => (key ? String((r[col] as Row | null)?.[key]) === v : r[col] === v));
         return q;
       },
+      neq: (c: string, v: unknown) => (filters.push((r) => r[c] !== v), q),
       is: (c: string, v: unknown) => (filters.push((r) => (r[c] ?? null) === v), q),
       in: (c: string, vs: unknown[]) => (filters.push((r) => vs.includes(r[c])), q),
       // Compares as strings, which is right for ISO times and same-length ids.

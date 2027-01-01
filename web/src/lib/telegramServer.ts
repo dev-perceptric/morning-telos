@@ -7,7 +7,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { answerMarks, messageWaits } from "./answerMarks.ts";
 import { runTurn, type LoopClient, type TeamStore } from "./agentLoop.ts";
 import type { Role } from "./alerts.ts";
-import { workspaceAlertDeps } from "./alertsServer.ts";
+import { ALERT_PAGE, allAlertRows, markAlert, workspaceAlertDeps } from "./alertsServer.ts";
 import { brainTools, teamContext } from "./brainServer.ts";
 import type { Handler } from "./jobs.ts";
 import type { AlertKey, Gate } from "./smsRoutes.ts";
@@ -29,7 +29,6 @@ const CHAT_COLUMNS = "user_id, workspace_id, chat_id, thread_id, thread_at";
 // approvals_sent_at is read as approvals_texted_at, the name the shared alert runner (src/lib/alerts.ts) uses.
 const ALERT_COLUMNS =
   "user_id, workspace_id, chat_id, time_zone, alert_approvals, alert_notes, alert_morning, approvals_seen_at, approvals_texted_at:approvals_sent_at, notes_seen_at, morning_sent_on";
-const MAX_ALERT_CHATS = 1000;
 const EDIT_ROLES = ["owner", "admin", "editor"];
 
 const roleOf = async (db: SupabaseClient, ws: string, userId: string) =>
@@ -167,17 +166,16 @@ export function telegramJobHandlers(db: SupabaseClient, deps: TelegramServerDeps
       const d: AlertDeps = {
         appUrl,
         now: () => Date.now(),
-        chats: async () =>
-          (must(
-            await db.from("telegram_chats").select(ALERT_COLUMNS).neq("alerts_via", "sms").or("alert_approvals.eq.true,alert_notes.eq.true,alert_morning.eq.true").limit(MAX_ALERT_CHATS),
-            "Telegram chats weren't read",
-          ) ?? []) as unknown as AlertChat[],
+        chats: () =>
+          allAlertRows(async (after) =>
+            (must(
+              await db.from("telegram_chats").select(ALERT_COLUMNS).neq("alerts_via", "sms").or("alert_approvals.eq.true,alert_notes.eq.true,alert_morning.eq.true").gt("user_id", after).order("user_id").limit(ALERT_PAGE),
+              "Telegram chats weren't read",
+            ) ?? []) as unknown as AlertChat[]),
         role: (w, userId) => roleOf(db, w, userId),
         ...workspaceAlertDeps(db),
         claimApprovals: async (userId) => Boolean(must(await db.rpc("telegram_claim_approvals_alert", { p_user: userId, p_gap: "1 hour" }), "Approvals message wasn't claimed")),
-        mark: async (userId, patch) => {
-          must(await db.from("telegram_chats").update(patch).eq("user_id", userId), "Alert wasn't saved");
-        },
+        mark: (userId, patch, was) => markAlert(db, "telegram_chats", userId, patch, was),
         send: send(config),
         unlinkUser: (userId) => unlinkUser(db, userId),
         log,

@@ -35,6 +35,8 @@ const OK = 200;
 const BAD_REQUEST = 400;
 const FORBIDDEN = 403;
 const NOT_FOUND = 404;
+const TOO_MANY = 429;
+const SERVER_ERROR = 500;
 const HOUR = 3_600_000;
 export { THREAD_GAP_MS };
 export type { AlertCounts, AlertPatch, Role };
@@ -306,7 +308,7 @@ export type AlertDeps = {
   dayCounts: (workspaceId: string, since: string) => Promise<{ done: number; notes: number }>;
   /** sms_claim_approvals_alert(): true when no approvals text went to this member in the last hour. */
   claimApprovals: (userId: string) => Promise<boolean>;
-  mark: (userId: string, patch: AlertPatch) => Promise<void>;
+  mark: (userId: string, patch: AlertPatch, was: AlertPatch) => Promise<boolean>;
   deliver: (to: Recipient, body: string) => Promise<Delivery>;
   log: (message: string) => void;
 };
@@ -318,6 +320,8 @@ export async function runSmsAlerts(d: AlertDeps): Promise<AlertCounts> {
     rows: d.phones,
     blocked: (p) => d.isStopped(p.phone),
     send: async (p, body) => (await d.deliver({ workspaceId: p.workspace_id, userId: p.user_id, phone: p.phone, welcomed: Boolean(p.welcomed_at) }, body)) === "sent",
+    // Our own database, or Telnyx being busy or away. A number Telnyx refuses isn't tried every 5 minutes.
+    tryLater: (e) => !(e instanceof TelnyxError) || e.status === TOO_MANY || e.status >= SERVER_ERROR,
     label: "Text alerts",
   });
 }

@@ -2,7 +2,7 @@
 // waiting, meeting notes and the day's counts, each for one workspace, and which members want alerts by text.
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
-import type { RunAlertDeps } from "./alerts.ts";
+import type { AlertPatch, RunAlertDeps } from "./alerts.ts";
 import { alertsGoBy, cleanVia, type AlertsVia } from "./telegram.ts";
 
 const MAX_NOTES = 20;
@@ -40,6 +40,29 @@ export function workspaceAlertDeps(db: SupabaseClient): Pick<RunAlertDeps<never>
       return { done, notes };
     },
   };
+}
+
+/** Rows read at a time. textAlertRows puts their member ids in one address, so it stays small. */
+export const ALERT_PAGE = 200;
+
+/** Every row, read in pages by user_id. page: the rows after this member, in user_id order, ALERT_PAGE at most. */
+export async function allAlertRows<R extends { user_id: string }>(page: (after: string) => Promise<R[]>): Promise<R[]> {
+  const all: R[] = [];
+  for (let after = "00000000-0000-0000-0000-000000000000"; ; ) {
+    const rows = await page(after);
+    all.push(...rows);
+    if (rows.length < ALERT_PAGE) return all;
+    after = rows[rows.length - 1].user_id;
+  }
+}
+
+/** Moves a member's alert cursors, only while the row still holds the values in `was`. False when it doesn't. */
+export async function markAlert(db: SupabaseClient, table: "sms_phones" | "telegram_chats", userId: string, patch: AlertPatch, was: AlertPatch): Promise<boolean> {
+  // telegram_chats names it approvals_sent_at.
+  const column = (c: string) => (table === "telegram_chats" && c === "approvals_texted_at" ? "approvals_sent_at" : c);
+  let q = db.from(table).update(Object.fromEntries(Object.entries(patch).map(([c, v]) => [column(c), v]))).eq("user_id", userId);
+  for (const [c, v] of Object.entries(was)) q = v === null ? q.is(column(c), null) : q.eq(column(c), v);
+  return Boolean(must(await q.select("user_id").maybeSingle(), "Alert wasn't saved"));
 }
 
 /** Each member's choice of where alerts go, for those who linked Telegram. Members not in the map text only. */
