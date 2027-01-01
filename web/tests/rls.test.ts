@@ -4694,7 +4694,7 @@ test("deleting a member's sign-in takes their memberships, inbox and phones, and
 test("068 jobs: each claim is its own run, and a job whose last try stopped with the server ends as failed, once, with a note its owner sees", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, owner } = await team("lost-jobs");
-  await db.query("update jobs set run_at = run_at + interval '100 years' where done_at is null");
+  await db.query("update jobs set run_at = run_at + interval '100 years', locked_until = null where done_at is null");
   const claim = () => asService(async (q) => (await q("select * from claim_jobs(10)")).rows);
   const lost = () => asService(async (q) => (await q("select id, kind, attempts, last_error from fail_lost_jobs()")).rows);
   const chat = (await db.query("insert into threads (workspace_id, title, created_by) values ($1, 'Goal', $2) returning id", [ws, owner.id])).rows[0].id as string;
