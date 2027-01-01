@@ -152,7 +152,7 @@ test("canCheck: a half minute between reads, never two at once, and a failed or 
 
 // ─────────────── one whole read ───────────────
 
-const box = (o: Partial<Box> = {}): Box => ({ id: "b1", workspace_id: "w", user_id: "u", toolkit: "gmail", address: "ana@bakery.test", organize: true, drafts: true, voice: "Short.", voice_at: at(60), labels: {}, synced_to: null, ...o });
+const box = (o: Partial<Box> = {}): Box => ({ id: "b1", workspace_id: "w", user_id: "u", toolkit: "gmail", address: "ana@bakery.test", organize: true, drafts: true, voice: "Short.", voice_at: at(60), labels: {}, synced_to: null, gap_from: null, gap_to: null, trash_checked_at: null, ...o });
 
 function world(o: { answers?: Record<string, (args: Record<string, unknown>) => unknown>; labels?: Record<string, string>; known?: Record<string, Known>; ask?: AskClaude } = {}) {
   const ran: { slug: string; args: Record<string, unknown> }[] = [];
@@ -171,7 +171,11 @@ function world(o: { answers?: Record<string, (args: Record<string, unknown>) => 
     },
     known: async () => new Map(Object.entries(o.known ?? {})),
     save: async (t) => void saved.push(t),
-    saveDraft: async (thread, d) => void (drafts[thread] = d),
+    saveDraft: async (thread, { draft, draft_state }) => void (drafts[thread] = { draft, draft_state }),
+    note: async () => {},
+    due: async () => [],
+    left: async () => null,
+    drop: async () => {},
     saveLabels: async () => {},
     saveVoice: async () => {},
     ask:
@@ -195,24 +199,24 @@ function world(o: { answers?: Record<string, (args: Record<string, unknown>) => 
 test("Gmail: a new question is labeled To reply, saved and gets a draft in its own thread, with no subject", async () => {
   const w = world({ answers: { GMAIL_FETCH_EMAILS: () => ({ messages: [g({})] }), GMAIL_FETCH_MESSAGE_BY_THREAD_ID: () => ({ messages: [g({})] }) } });
   const out = await syncMailbox(box(), w.deps);
-  assert.deepEqual(out, { sorted: 1, drafted: 1, syncedTo: new Date(NOW).toISOString() });
+  assert.deepEqual(out, { sorted: 1, drafted: 1, syncedTo: new Date(NOW).toISOString(), gap: null, trashCheckedAt: new Date(NOW).toISOString() });
   assert.equal(w.ran[0].args.query, `after:${(NOW - LOOK_BACK_MS) / 1000} -in:drafts -in:chats`);
   assert.deepEqual(w.ran.find((r) => r.slug === "GMAIL_MODIFY_THREAD_LABELS")!.args, { user_id: "me", thread_id: "t1", add_label_ids: ["L_To reply"] });
-  assert.deepEqual(w.ran.at(-1), { slug: "GMAIL_CREATE_EMAIL_DRAFT", args: { user_id: "me", thread_id: "t1", recipient_email: "bo@acme.com", body: "Hi Bo, it's [price]. Ana", is_html: false } });
+  assert.deepEqual(w.ran.find((r) => r.slug === "GMAIL_CREATE_EMAIL_DRAFT"), { slug: "GMAIL_CREATE_EMAIL_DRAFT", args: { user_id: "me", thread_id: "t1", recipient_email: "bo@acme.com", body: "Hi Bo, it's [price]. Ana", is_html: false } });
   assert.deepEqual([w.saved[0].label, w.saved[0].person_email, w.saved[0].summary], ["reply", "bo@acme.com", "About Cake"]);
   assert.deepEqual(w.drafts.t1, { draft: "Hi Bo, it's [price]. Ana", draft_state: "ready" });
 });
 
 test("a message already sorted costs nothing: no AI, no labels", async () => {
-  const w = world({ answers: { GMAIL_FETCH_EMAILS: () => ({ messages: [g({})] }) }, known: { t1: { message_id: "m1", label: "reply", last_at: at(5) } } });
+  const w = world({ answers: { GMAIL_FETCH_EMAILS: () => ({ messages: [g({})] }) }, known: { t1: { message_id: "m1", label: "reply", last_at: at(5), inbox_label: "reply", inbox_message: "m1" } } });
   assert.equal((await syncMailbox(box({ synced_to: at(5) }), w.deps)).sorted, 0);
-  assert.deepEqual(w.slugs(), ["GMAIL_FETCH_EMAILS"]);
+  assert.deepEqual(w.slugs(), ["GMAIL_FETCH_EMAILS", "GMAIL_FETCH_EMAILS"], "the emails, and the list that shows none was left out");
   assert.equal(w.ran[0].args.query, `after:${Date.parse(at(15)) / 1000} -in:drafts -in:chats`);
   assert.equal(w.asked.length, 0);
 });
 
 test("once the person answers, To reply comes off and Waiting goes on, with no draft", async () => {
-  const w = world({ answers: { GMAIL_FETCH_EMAILS: () => ({ messages: [g({ messageId: "m2", labelIds: ["SENT"], sender: "Ana <ana@bakery.test>", to: "Bo <bo@acme.com>" })] }) }, known: { t1: { message_id: "m1", label: "reply", last_at: at(60) } } });
+  const w = world({ answers: { GMAIL_FETCH_EMAILS: () => ({ messages: [g({ messageId: "m2", labelIds: ["SENT"], sender: "Ana <ana@bakery.test>", to: "Bo <bo@acme.com>" })] }) }, known: { t1: { message_id: "m1", label: "reply", last_at: at(60), inbox_label: "reply", inbox_message: "m1" } } });
   await syncMailbox(box({ labels: { reply: "L1", waiting: "L2" } }), w.deps);
   assert.deepEqual(w.ran.at(-1)!.args, { user_id: "me", thread_id: "t1", add_label_ids: ["L2"], remove_label_ids: ["L1"] });
   assert.deepEqual([w.saved[0].label, w.saved[0].person_email], ["waiting", "bo@acme.com"]);
@@ -276,7 +280,7 @@ test("the person's style is learned from sent mail once, and a failure there sti
 test("Outlook: our category joins theirs, the last message's comes off, and the draft answers the newest email", async () => {
   const o = (x: Record<string, unknown>) => ({ id: "o2", conversationId: "c'1", from: { emailAddress: { name: "Bo", address: "bo@acme.com" } }, toRecipients: [], subject: "Cake", bodyPreview: "Any news?", receivedDateTime: at(3), categories: ["Mine"], ...x });
   const w = world({
-    known: { "c'1": { message_id: "o1", label: "waiting", last_at: at(90) } },
+    known: { "c'1": { message_id: "o1", label: "waiting", last_at: at(90), inbox_label: "waiting", inbox_message: "o1" } },
     answers: {
       OUTLOOK_LIST_MESSAGES: (a) => ({ value: a.folder === "sentitems" ? [] : [o({})] }),
       OUTLOOK_GET_MESSAGE: () => ({ categories: ["Theirs", "Waiting"] }),
@@ -286,7 +290,7 @@ test("Outlook: our category joins theirs, the last message's comes off, and the 
   const updates = w.ran.filter((r) => r.slug === "OUTLOOK_UPDATE_EMAIL").map((r) => [r.args.message_id, r.args.categories]);
   assert.deepEqual(updates, [["o2", ["Mine", "To reply"]], ["o1", ["Theirs"]]]);
   assert.match(String(w.ran.find((r) => r.args.folder === "allfolders")!.args.filter), /conversationId eq 'c''1'$/);
-  assert.deepEqual(w.ran.at(-1), { slug: "OUTLOOK_CREATE_DRAFT_REPLY", args: { user_id: "me", message_id: "o2", comment: "Hi Bo, it's [price]. Ana" } });
+  assert.deepEqual(w.ran.find((r) => r.slug === "OUTLOOK_CREATE_DRAFT_REPLY"), { slug: "OUTLOOK_CREATE_DRAFT_REPLY", args: { user_id: "me", message_id: "o2", comment: "Hi Bo, it's [price]. Ana" } });
 });
 
 test("draftWords says how the draft stands, and the page has its own address", () => {

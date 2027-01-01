@@ -229,13 +229,16 @@ const send = (user: string, body: Record<string, unknown> = {}) =>
 const sent = () => ran.filter((r) => r.slug === SEND_ACTION.gmail);
 const says = async (res: Response) => [res.status, ((await res.json()) as { error?: string }).error];
 
+/** The emails, and the list of ids that shows none was left out. */
+const ONE_READ = 2;
+
 test("check: reads the person's own inbox once, and a second press right after waits", async () => {
   mine();
   assert.deepEqual(await (await post("check", ED, {})).json(), { ok: true, checked: true });
-  assert.ok(ran.length === 1 && ran[0].account === "ca_mine" && ran[0].user === MINE);
+  assert.ok(ran.length === ONE_READ && ran.every((r) => r.account === "ca_mine" && r.user === MINE));
   assert.ok(db.tables.mailboxes[0].synced_at);
   assert.deepEqual(await (await post("check", ED, {})).json(), { ok: true, checked: false });
-  assert.equal(ran.length, 1);
+  assert.equal(ran.length, ONE_READ);
   assert.equal((await post("check", ADMIN, {})).status, 404, "an admin has no inbox of their own here");
   assert.equal((await post("check", VIEW, {})).status, 403);
 });
@@ -244,7 +247,7 @@ test("check: two at once read the inbox once, and a signed-out inbox isn't read"
   mine();
   const both = await Promise.all([post("check", ED, {}), post("check", ED, {})]);
   assert.deepEqual((await Promise.all(both.map(async (r) => ((await r.json()) as { checked: boolean }).checked))).sort(), [false, true]);
-  assert.equal(ran.length, 1);
+  assert.equal(ran.length, ONE_READ);
   db.tables.mailboxes = [box({ status: "reconnect" })];
   assert.deepEqual(await says(await post("check", ED, {})), [400, MAIL_MESSAGES.reconnect]);
 });
@@ -352,4 +355,35 @@ test("an alert that fails never fails the sync, and Check now sends none", async
   pushed.length = 0;
   assert.equal((await post("check", ED, {})).status, 200);
   assert.equal(pushed.length, 0);
+});
+
+test("thread: one deleted for good in the inbox leaves the list", async () => {
+  mine();
+  answers = { GMAIL_FETCH_MESSAGE_BY_THREAD_ID: () => new Error("Requested entity was not found.") };
+  assert.deepEqual(await says(await post("thread", ED, { threadId: "th1" })), [404, MAIL_MESSAGES.gone]);
+  assert.equal(db.tables.mail_threads.length, 0);
+});
+
+test("mailbox_sync: what's left to read and what failed are saved, and the next read finishes them", async () => {
+  db.tables.mailboxes.push(box({ drafts: false }));
+  const all = Array.from({ length: 160 }, (_, i) => ({ ...question().messages[0], messageId: `m${i}`, threadId: `t${i}`, messageTimestamp: new Date(Date.now() - (i * 20 + 1) * 60_000).toISOString() }));
+  answers = {
+    GMAIL_FETCH_EMAILS: (a) => {
+      const until = Number(/before:(\d+)/.exec(String(a.query))?.[1] ?? 1e12) * 1000;
+      const since = Number(/after:(\d+)/.exec(String(a.query))?.[1] ?? 0) * 1000;
+      const hit = all.filter((m) => Date.parse(m.messageTimestamp) < until && Date.parse(m.messageTimestamp) >= since);
+      const from = Number(a.page_token ?? 0);
+      const size = Number(a.max_results);
+      return { messages: hit.slice(from, from + size), ...(hit.length > from + size ? { nextPageToken: String(from + size) } : {}) };
+    },
+    GMAIL_MODIFY_THREAD_LABELS: (a) => (a.thread_id === "t0" ? new Error("No.") : {}),
+  };
+  await sync();
+  const row = () => db.tables.mail_threads.find((t) => t.external_id === "t0")!;
+  assert.deepEqual([db.tables.mail_threads.length, row().retry_label, row().inbox_label], [150, true, null]);
+  assert.ok(db.tables.mailboxes[0].gap_from && db.tables.mailboxes[0].gap_to);
+  delete answers.GMAIL_MODIFY_THREAD_LABELS;
+  await sync();
+  assert.deepEqual([db.tables.mail_threads.length, row().retry_label, row().inbox_label], [160, false, row().label]);
+  assert.deepEqual([db.tables.mailboxes[0].gap_from, db.tables.mailboxes[0].gap_to], [null, null]);
 });
