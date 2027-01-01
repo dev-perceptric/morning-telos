@@ -102,8 +102,10 @@ export function seoSummary(v: Visibility | null): string | null {
   return line;
 }
 
+/** How long a saved copy is good for. */
+const MAX_AGE_MS = 20 * 3_600_000;
 /** True when the saved copy is older than a day and should be read again. */
-export const stale = (fetchedAt: string | null, now: number, maxAgeMs = 20 * 3_600_000) => !fetchedAt || now - Date.parse(fetchedAt) > maxAgeMs;
+export const stale = (fetchedAt: string | null, now: number, maxAgeMs = MAX_AGE_MS) => !fetchedAt || now - Date.parse(fetchedAt) > maxAgeMs;
 
 export const SEO_MESSAGES = {
   setup: "Telos's SEO tools are still setting up. Check back in a few minutes.",
@@ -127,7 +129,7 @@ export type SeoDeps = {
   /** Arrowsterr's status for the workspace ("ready" once its brand key works). */
   serviceStatus: () => Promise<string | null>;
   read: (tool: string, input: Record<string, unknown>) => Promise<string | null>;
-  cache: { get: () => Promise<{ data: SeoData; fetchedAt: string } | null>; set: (data: SeoData) => Promise<void>; clear: () => Promise<void> };
+  cache: { get: () => Promise<{ data: SeoData; fetchedAt: string } | null>; set: (data: SeoData, fetchedAt: string) => Promise<void>; clear: () => Promise<void> };
   approvals: () => Promise<ApprovalRow[]>;
   /** How many questions the workspace's plan allows. */
   limit: () => Promise<number>;
@@ -137,15 +139,21 @@ export type SeoDeps = {
 /**
  * Reads Arrowsterr again (3 tasks) and saves it. When every read fails, it's either a brand before its first daily
  * check (Arrowsterr answers "no data yet") or Arrowsterr is down: either way the tab is empty for now, and nothing is
- * saved, so the next visit tries again.
+ * saved, so the next visit tries again. When only some fail, those parts keep what was saved before, and the copy counts
+ * as nearly a day old, so it's read again in an hour.
  */
-async function fresh(d: SeoDeps): Promise<{ data: SeoData; saved: boolean }> {
+async function fresh(d: SeoDeps, before: SeoData | null, now: number): Promise<{ data: SeoData; fetchedAt: string } | null> {
   const [v, q, p] = await Promise.all([d.read("get_ai_visibility", { days: 30 }), d.read("get_prompts", { days: 30 }), d.read("get_content_plan", {})]);
   const vis = readJson(v), prompts = readJson(q), plan = readJson(p);
-  const data: SeoData = { visibility: visibilityOf(vis), questions: questionsOf(prompts), plan: planOf(plan) };
-  if (!vis && !prompts && !plan) return { data, saved: false };
-  await d.cache.set(data);
-  return { data, saved: true };
+  if (!vis && !prompts && !plan) return null;
+  const data: SeoData = {
+    visibility: vis || !before ? visibilityOf(vis) : before.visibility,
+    questions: prompts || !before ? questionsOf(prompts) : before.questions,
+    plan: plan || !before ? planOf(plan) : before.plan,
+  };
+  const fetchedAt = new Date(vis && prompts && plan ? now : now - MAX_AGE_MS + 3_600_000).toISOString();
+  await d.cache.set(data, fetchedAt);
+  return { data, fetchedAt };
 }
 
 /** GET: the tab (viewers and up). */
@@ -159,25 +167,9 @@ export async function seoWork(d: SeoDeps): Promise<Result> {
   if (status !== "ready") return { status: 200, body: { ...base, ready: false, questions: waiting.questions, plan: waiting.plan, summary: null, fetchedAt: null } };
   const now = (d.now ?? Date.now)();
   const saved = await d.cache.get();
-  let data: SeoData;
-  let fetchedAt: string | null;
-  if (saved && !stale(saved.fetchedAt, now)) {
-    data = saved.data;
-    fetchedAt = saved.fetchedAt;
-  } else {
-    const f = await fresh(d);
-    if (f.saved) {
-      data = f.data;
-      fetchedAt = new Date(now).toISOString();
-    } else if (saved) {
-      // A failed read keeps showing yesterday's copy rather than nothing.
-      data = saved.data;
-      fetchedAt = saved.fetchedAt;
-    } else {
-      data = f.data;
-      fetchedAt = null;
-    }
-  }
+  const read = saved && !stale(saved.fetchedAt, now) ? saved : await fresh(d, saved?.data ?? null, now);
+  // A failed read keeps showing yesterday's copy rather than nothing.
+  const { data, fetchedAt } = read ?? saved ?? { data: { visibility: null, questions: [], plan: [] }, fetchedAt: null };
   return {
     status: 200,
     body: { ...base, ready: true, questions: [...data.questions, ...waiting.questions], plan: [...data.plan, ...waiting.plan], visibility: data.visibility, summary: seoSummary(data.visibility), fetchedAt },

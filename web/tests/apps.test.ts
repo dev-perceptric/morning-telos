@@ -206,6 +206,8 @@ test("dropAccount removes the account at Composio and never throws", async () =>
   const id = c.addAccount(composioUser(WS_ID), "gmail");
   assert.equal(await dropAccount(id, { fetcher: c.fetch, env: ENV }), true);
   assert.equal(c.accounts.length, 0);
+  assert.equal(await dropAccount(id, { fetcher: c.fetch, env: ENV }), true, "already gone");
+  c.failNext.push({ path: /connected_accounts/, status: 503 });
   assert.equal(await dropAccount(id, { fetcher: c.fetch, env: ENV }), false);
   assert.equal(await dropAccount(id, { fetcher: c.fetch, env: {} }), false);
   assert.equal(await dropAccount("../x", { fetcher: c.fetch, env: ENV }), false);
@@ -535,6 +537,7 @@ test("closeApps removes every account of the workspace at Composio and here, and
   assert.equal(await closeApps(db as never, WS_ID, { fetcher: c.fetch, env: {}, log: (m) => logs.push(m) }), 0);
   assert.deepEqual(db.tables.app_connections.map((r) => r.id), ["3"]);
   assert.match(logs.join("\n"), /wasn't removed at close/);
+  assert.deepEqual(db.tables.jobs, [{ kind: "mailbox_drop", payload: { account: "ca_404" } }], "the worker tries it again");
   assert.equal(await closeApps(db as never, WS_ID, { fetcher: c.fetch, env: ENV }), 0);
 });
 

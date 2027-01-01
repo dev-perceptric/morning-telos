@@ -178,11 +178,12 @@ export function mailJobHandlers(db: SupabaseClient, o: MailServerOpts): Record<s
       await alertReady(db, box, ready, o);
       return { status: "done" };
     },
-    // A mailbox that's gone here is signed out at Composio too (the mailboxes_drop trigger queues it).
+    // A mailbox that's gone here is signed out at Composio too (the mailboxes_drop trigger queues it), and so is an app
+    // whose account couldn't be removed right away (dropOrQueue, src/lib/composio/store.ts).
     mailbox_drop: async (job) => {
       if (!composioOn(o.env)) return { status: "done" };
       const ok = await dropAccount(String(job.payload.account), { env: o.env, fetcher: o.fetch });
-      return ok ? { status: "done" } : { status: "retry", error: "Composio didn't remove a disconnected inbox's sign-in." };
+      return ok ? { status: "done" } : { status: "retry", error: "Composio didn't remove a disconnected sign-in." };
     },
   };
 }

@@ -50,6 +50,14 @@ export async function saveConnection(db: SupabaseClient, o: { ws: string; toolki
   return { old: null };
 }
 
+/** Remove an account at Composio now. When it can't be yet, the worker keeps trying (the mailbox_drop job, src/lib/mailServer.ts). */
+export async function dropOrQueue(db: SupabaseClient, account: string, o: Net & { log?: (m: string) => void } = {}): Promise<boolean> {
+  if (await dropAccount(account, o)) return true;
+  const { error } = await db.from("jobs").insert({ kind: "mailbox_drop", payload: { account } });
+  if (error) o.log?.(`Removing a Composio account couldn't be queued: ${error.message}`);
+  return false;
+}
+
 /** Remove one of the workspace's connections here. Returns the row it removed, or null when it was gone. */
 export async function removeConnection(db: SupabaseClient, ws: string, id: string): Promise<ConnRow | null> {
   const { data, error } = await db.from("app_connections").select(COLS).eq("id", id).eq("workspace_id", ws).maybeSingle();
@@ -84,7 +92,7 @@ export async function closeApps(db: SupabaseClient, ws: string, o: Net & { log?:
   }
   let dropped = 0;
   for (const r of rows) {
-    if (await dropAccount(r.composio_account, o)) dropped++;
+    if (await dropOrQueue(db, r.composio_account, o)) dropped++;
     else o.log?.(`Composio account for ${r.toolkit} in workspace ${ws} wasn't removed at close.`);
   }
   if (rows.length) {

@@ -252,7 +252,10 @@ test("mailbox_drop removes the sign-in at Composio, and tries again when that fa
   const drop = (account: string) => mailJobHandlers(client(), { log: () => {} }).mailbox_drop({ id: 1, kind: "mailbox_drop", workspace_id: null, payload: { account }, attempts: 1, max_attempts: 5 });
   assert.deepEqual(await drop(id), { status: "done" });
   assert.deepEqual(composio.deleted, [id]);
-  assert.equal((await drop("ca_gone_already")).status, "retry");
+  const other = composio.addAccount(MINE, "gmail");
+  composio.failNext.push({ path: /connected_accounts/, status: 503 });
+  assert.equal((await drop(other)).status, "retry");
+  assert.deepEqual(await drop("ca_gone_already"), { status: "done" }, "one that's already gone is done");
 });
 
 const mine = () => {

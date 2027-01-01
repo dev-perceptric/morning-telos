@@ -89,9 +89,9 @@ function deps(o: { status?: string | null; saved?: { data: SeoData; fetchedAt: s
       },
       cache: {
         get: async () => box.saved,
-        set: async (data: SeoData) => {
+        set: async (data: SeoData, fetchedAt: string) => {
           box.sets++;
-          box.saved = { data, fetchedAt: new Date(NOW).toISOString() };
+          box.saved = { data, fetchedAt };
         },
         clear: async () => void (box.saved = null),
       },
@@ -128,6 +128,17 @@ test("seoWork reads again once the copy is a day old, and keeps the old copy whe
   assert.equal(out.body.fetchedAt, "2027-01-01T08:00:00Z");
   assert.deepEqual((out.body.questions as { prompt: string }[]).map((q) => q.prompt), ["old q", "plumber seo checklist"]);
   assert.equal(down.box.sets, 0);
+});
+
+test("seoWork: when part of the read fails, that part keeps its last good copy and is read again within hours", async () => {
+  const old = { data: { visibility: null, questions: [{ prompt: "old q", topic: "", visibility: null, position: null, latest: {}, mostNamed: [] }], plan: [] }, fetchedAt: "2027-01-01T08:00:00Z" };
+  const s = deps({ saved: old, reads: { get_ai_visibility: VIS, get_content_plan: PLAN } });
+  const out = await seoWork(s.deps);
+  assert.deepEqual((out.body.questions as { prompt: string }[]).map((q) => q.prompt), ["old q", "plumber seo checklist"]);
+  assert.deepEqual((out.body.plan as { keyword: string }[]).map((t) => t.keyword), ["ai seo audit"], "the parts that came back are new");
+  assert.deepEqual(s.box.saved?.data.questions.map((q) => q.prompt), ["old q"]);
+  assert.equal(stale(s.box.saved!.fetchedAt, NOW), false, "not on the very next visit");
+  assert.equal(stale(s.box.saved!.fetchedAt, NOW + 2 * 3_600_000), true);
 });
 
 test("seoWork: a brand before its first check is empty and isn't saved; before setup only the waiting ones show", async () => {

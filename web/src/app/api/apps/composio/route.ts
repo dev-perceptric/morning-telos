@@ -2,8 +2,8 @@ import * as Sentry from "@sentry/nextjs";
 import { restartAutomations } from "@/lib/automations/server";
 import { APP_MESSAGES, appName } from "@/lib/composio/catalog";
 import { composioOn, composioUser, mailboxUser } from "@/lib/composio/composio";
-import { accountLabel, activeAccount, dropAccount, readState } from "@/lib/composio/connect";
-import { connectionFor, saveConnection } from "@/lib/composio/store";
+import { accountLabel, activeAccount, readState } from "@/lib/composio/connect";
+import { connectionFor, dropOrQueue, saveConnection } from "@/lib/composio/store";
 import { isMailApp, MAIL_MESSAGES } from "@/lib/mail";
 import { boxOf, saveMailbox } from "@/lib/mailServer";
 import { envKeyring } from "@/lib/sealing";
@@ -69,7 +69,7 @@ export async function GET(request: Request) {
       made = account.id;
       const address = await accountLabel(state.toolkit, account.id, user);
       const saved = await saveMailbox(db, { ws, userId: state.user, toolkit: state.toolkit, account: account.id, address });
-      if (saved.old) await dropAccount(saved.old);
+      if (saved.old) await dropOrQueue(db, saved.old, { log });
       return go({ app: "connected" });
     }
     if (!isRole(role) || !atLeast(role, "admin")) throw Object.assign(new Error(APP_MESSAGES.adminsOnly), { plain: true });
@@ -79,11 +79,11 @@ export async function GET(request: Request) {
     const label = await accountLabel(state.toolkit, account.id, user);
     const saved = await saveConnection(db, { ws, toolkit: state.toolkit, userId: state.user, account: account.id, label });
     await restartAutomations(db, ws, state.toolkit, log);
-    if (saved.old) await dropAccount(saved.old);
+    if (saved.old) await dropOrQueue(db, saved.old, { log });
     return go({ app: "connected", toolkit: state.toolkit });
   } catch (e) {
     // The new account that didn't make it isn't kept at Composio either (never the one in use).
-    if (made && made !== old) await dropAccount(made);
+    if (made && made !== old) await dropOrQueue(db, made, { log });
     const msg = e instanceof Error ? e.message : String(e);
     log(`Connecting ${state.toolkit} for workspace ${ws} failed: ${msg}`);
     return go({ app: "error", reason: (e as { plain?: boolean }).plain ? msg : APP_MESSAGES.failed });
