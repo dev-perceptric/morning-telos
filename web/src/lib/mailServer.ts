@@ -56,7 +56,7 @@ function mailClaude(env: Env): AskClaude | null {
 
 /** Why the workspace can't use AI right now (its plan ended, or it's out of credits), or null. */
 async function blocked(db: SupabaseClient, ws: string): Promise<string | null> {
-  const w = must(await db.from("workspaces").select("plan, status, trial_ends_at, period_start").eq("id", ws).maybeSingle(), "Plan wasn't read") as MeterWorkspace | null;
+  const w = must(await db.from("workspaces").select("plan, status, trial_ends_at, period_start, created_at").eq("id", ws).maybeSingle(), "Plan wasn't read") as MeterWorkspace | null;
   if (!w) return MAIL_MESSAGES.off;
   const spent = Number(must(await db.rpc("ai_spend", { p_ws: ws, p_since: spendWindowStart(w) }), "AI spend"));
   return aiBlock(w, spent, Date.now(), await topupBalance(db, ws))?.text ?? null;

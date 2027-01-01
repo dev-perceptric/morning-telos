@@ -276,14 +276,15 @@ export function trialEndedEmail(o: OwnerMail, removal: Removal | null = null): E
   });
 }
 
-/** 80% of this period's AI allowance is used. */
-export function aiAllowanceEmail(o: OwnerMail, u: { percent: number; trial: boolean; top: boolean }): Email {
+/** 80% of this period's AI allowance is used. picked: a plan is in place, so on trial credits it waits for its first charge. */
+export function aiAllowanceEmail(o: OwnerMail, u: { percent: number; trial: boolean; picked?: boolean; top: boolean }): Email {
   const pct = Math.max(0, Math.min(100, Math.round(u.percent)));
   const what = u.trial ? "the AI credits for your free trial" : "this month's AI credits";
-  const next = u.trial ? ["When they run out, I pause until you pick a plan."] : [
-    "When they run out, I pause until they reset next month.",
+  const pick = u.trial && !u.picked;
+  const next = pick ? ["When they run out, I pause until you pick a plan."] : [
+    u.trial ? "When they run out, I pause until your plan's own credits start with your first payment." : "When they run out, I pause until they reset next month.",
     "You can buy more credits at any time. Those never expire.",
-    ...(u.top ? [] : ["Need more every month? Pick a bigger size on the Billing page. It costs less per credit."]),
+    ...(u.trial || u.top ? [] : ["Need more every month? Pick a bigger size on the Billing page. It costs less per credit."]),
   ];
   return renderEmail({
     subject: `Telos used ${pct}% of its AI credits`,
@@ -295,7 +296,7 @@ export function aiAllowanceEmail(o: OwnerMail, u: { percent: number; trial: bool
       { t: "p", text: `I've used ${pct}% of ${what} at ${clip(o.workspace, 50)}.` },
       ...next.map((text): Block => ({ t: "p", text })),
     ],
-    button: { label: u.trial ? "Pick a plan" : "Buy more credits", url: billingUrl(o, "ai_80") },
+    button: { label: pick ? "Pick a plan" : "Buy more credits", url: billingUrl(o, "ai_80") },
     footer: ownerFooter(o),
   });
 }

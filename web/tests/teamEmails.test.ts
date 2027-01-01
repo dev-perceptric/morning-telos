@@ -288,6 +288,14 @@ test("the approvals nudge goes in the 9 AM hour when something has waited over a
   assert.deepEqual(kinds(paid, "2026-11-25T15:10:00Z", fresh({ waiting: { id: 42, at: "2026-11-25T01:00:00Z", agent: "social", count: 1 } })), [], "less than a day");
 });
 
+test("an approval the owner was already reminded about doesn't hold back the weekly tip", () => {
+  const waiting = { id: 42, at: "2026-11-20T12:00:00Z", agent: "social" as const, count: 1 };
+  const reminded = [{ kind: "nudge_approvals", key: "approval_42", at: "2026-11-21T15:00:00Z" }];
+  assert.deepEqual(kinds(paid, "2026-11-26T15:10:00Z", fresh({ waiting, sent: reminded })), ["weekly_tip"]);
+  // Another approval still gets its reminder.
+  assert.deepEqual(kinds(paid, "2026-11-26T15:10:00Z", fresh({ waiting: { ...waiting, id: 43 }, sent: reminded })), ["nudge_approvals"]);
+});
+
 test("a paid workspace gets a weekly tip on Thursday morning", () => {
   const [d] = due(paid, "2026-11-26T15:00:00Z");
   assert.equal(d.kind, "weekly_tip");

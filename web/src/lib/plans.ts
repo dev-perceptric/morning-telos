@@ -92,8 +92,11 @@ export const creditLookupKey = (pack: CreditPack) => `morningtelos_credits_${pac
 export const packCents = (pack: CreditPack) => Math.round(CREDIT_PACKS[pack].price * CENTS_PER_DOLLAR);
 /** US dollars of AI cost a pack adds to the top-up balance. */
 export const packUsd = (pack: CreditPack) => usdOfCredits(CREDIT_PACKS[pack].credits);
-/** The credits part of POST /api/billing/usage. Monthly numbers are null on the internal plan, which has no limit. */
-export type CreditsView = { monthly: number | null; monthlyLeft: number | null; topup: number; resetsAt: string | null; canBuy: boolean };
+/**
+ * The credits part of POST /api/billing/usage. Monthly numbers are null on the internal plan, which has no limit.
+ * trial: they're the free trial's credits (PlanState.trialCredits).
+ */
+export type CreditsView = { monthly: number | null; monthlyLeft: number | null; topup: number; resetsAt: string | null; canBuy: boolean; trial?: boolean };
 
 /** "Jan 5", in UTC, so the server and the browser agree. */
 const shortDate = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
@@ -103,6 +106,7 @@ export function creditsLine(plan: string, c: CreditsView): string {
   if (c.monthly === null || c.monthlyLeft === null) return "No limits for the Morning Telos team.";
   const left = `${formatCredits(c.monthlyLeft)} of ${formatCredits(c.monthly)}`;
   if (plan === "trial") return `${left} trial credits left.${c.resetsAt ? ` They last until your trial ends on ${shortDate(c.resetsAt)}.` : ""}`;
+  if (c.trial) return `${left} trial credits left. Your plan's credits start with your first payment${c.resetsAt ? ` on ${shortDate(c.resetsAt)}` : ""}.`;
   return `${left} monthly credits left.${c.resetsAt ? ` Resets ${shortDate(c.resetsAt)}.` : ""}`;
 }
 
@@ -126,6 +130,8 @@ export type PlanState = {
   status: string | null;
   /** US dollars of AI the workspace may use this month. */
   aiAllowance: number;
+  /** True while the AI credits are the free trial's: during the trial, and on a plan picked then until its first charge. */
+  trialCredits: boolean;
 };
 
 /**
@@ -133,20 +139,22 @@ export type PlanState = {
  * (tests/rls.test.ts checks they agree):
  *   the internal plan is always internal (our own workspaces, no subscription);
  *   a paid plan with a trialing, active or past_due subscription is that plan;
+ *     its own AI credits start with the first charge, so while it's trialing it has the trial's;
  *   otherwise the trial, while it lasts;
  *   otherwise expired (the trial ended, or the plan was canceled).
  */
 export function effectivePlan(ws: PlanFields, now = Date.now()): PlanState {
   const status = ws.status ?? null;
-  if (ws.plan === "internal") return { plan: "internal", trial: false, daysLeft: 0, paid: true, status, aiAllowance: PLANS.internal.aiAllowance };
+  if (ws.plan === "internal") return { plan: "internal", trial: false, daysLeft: 0, paid: true, status, aiAllowance: PLANS.internal.aiAllowance, trialCredits: false };
   if (isPaidPlan(ws.plan) && status && PAID_STATUSES.includes(status)) {
-    return { plan: ws.plan, trial: false, daysLeft: 0, paid: true, status, aiAllowance: PLANS[ws.plan].aiAllowance };
+    const trialCredits = status === "trialing";
+    return { plan: ws.plan, trial: false, daysLeft: 0, paid: true, status, aiAllowance: PLANS[trialCredits ? "trial" : ws.plan].aiAllowance, trialCredits };
   }
   const ends = ws.trial_ends_at ? Date.parse(ws.trial_ends_at) : NaN;
   if (Number.isFinite(ends) && ends > now) {
-    return { plan: "trial", trial: true, daysLeft: Math.ceil((ends - now) / 864e5), paid: false, status, aiAllowance: PLANS.trial.aiAllowance };
+    return { plan: "trial", trial: true, daysLeft: Math.ceil((ends - now) / 864e5), paid: false, status, aiAllowance: PLANS.trial.aiAllowance, trialCredits: true };
   }
-  return { plan: "expired", trial: false, daysLeft: 0, paid: false, status, aiAllowance: 0 };
+  return { plan: "expired", trial: false, daysLeft: 0, paid: false, status, aiAllowance: 0, trialCredits: false };
 }
 
 /** How often, and how many times, Billing looks for a plan that was just paid for: about a minute. */

@@ -21,6 +21,7 @@ const checkout = await import("../../src/app/api/billing/checkout/route.ts");
 const portal = await import("../../src/app/api/billing/portal/route.ts");
 const credits = await import("../../src/app/api/billing/credits/route.ts");
 const { effectivePlan } = await import("../../src/lib/plans.ts");
+const { creditsResetAt } = await import("../../src/lib/meter.ts");
 
 // ─────────────── fake Stripe ───────────────
 
@@ -403,9 +404,9 @@ test("webhook: a plan picked during the trial counts as paid, then follows Strip
     return effectivePlan(ws() as never);
   };
   const free = await step(0, "trialing");
-  assert.deepEqual([free.plan, free.paid, free.trial, free.aiAllowance], ["base", true, false, 20]);
+  assert.deepEqual([free.plan, free.paid, free.trial, free.aiAllowance], ["base", true, false, 5], "the trial's AI until the first charge");
   assert.equal(unix(ws().trial_ends_at as string), end, "the day shown is Stripe's");
-  assert.equal((await step(1, "active")).plan, "base");
+  assert.equal((await step(1, "active")).aiAllowance, 20);
   assert.equal((await step(2, "past_due")).plan, "base");
   await step(3, "canceled");
   assert.deepEqual([ws().plan, ws().status, ws().stripe_subscription_id], ["base", "canceled", null]);
@@ -549,7 +550,7 @@ test("usage: anyone in the workspace sees this period's AI use, never the Stripe
   assert.equal(out.percent, 25);
   assert.equal(out.hasBilling, true);
   // In credits: $1.234 of the trial's $5 is 246 used, so 753 of 1,000 left, until the trial ends. No top-ups on the trial.
-  assert.deepEqual(out.credits, { monthly: 1000, monthlyLeft: 753, topup: 0, resetsAt: ws().trial_ends_at, canBuy: false });
+  assert.deepEqual(out.credits, { monthly: 1000, monthlyLeft: 753, topup: 0, resetsAt: ws().trial_ends_at, canBuy: false, trial: true });
   assert.equal(JSON.stringify(out).includes("cus_1"), false);
   assert.equal(asked[0].p_ws, "ws1");
   assert.equal(db.writes.length, 0);
@@ -564,9 +565,7 @@ test("usage: a paid plan shows its monthly credits, the top-up credits left and 
   const start = new Date(Date.now() - 3 * 864e5);
   Object.assign(ws(), { plan: "base", status: "active", period_start: start.toISOString() });
   const out = await (await post(usage, "viewer1", { workspaceId: "ws1" })).json();
-  const reset = new Date(start);
-  reset.setUTCMonth(reset.getUTCMonth() + 1);
-  assert.deepEqual(out.credits, { monthly: 4000, monthlyLeft: 0, topup: 1500, resetsAt: reset.toISOString(), canBuy: true });
+  assert.deepEqual(out.credits, { monthly: 4000, monthlyLeft: 0, topup: 1500, resetsAt: creditsResetAt(ws()), canBuy: true, trial: false });
   assert.equal(out.percent, 100);
   assert.deepEqual(balance, ["ws1"]);
   // A balance that can't be read is an error, not zero.
