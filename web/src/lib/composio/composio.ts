@@ -70,7 +70,23 @@ export function failureOf(status: number, body: unknown): ComposioFailure {
 }
 
 /** A connection Composio can't use any more: the person revoked it, it expired, or it was removed. */
-export const GONE = /expired|revoked|inactive|not[ _-]?active|disabled|deleted|re-?auth|reconnect|invalid[ _-]?(state|token|grant)/i;
+export const signInGone = (words: string) => !PLACE_TOKEN.test(words) && GONE.some((r) => r.test(words));
+// A page or sync token is a place in a list, and has nothing to do with the sign-in. Accepts "Invalid pageToken" and
+// "sync token is expired"; rejects "access token".
+const PLACE_TOKEN = /(page|sync|delta|skip|cursor|continuation)[ _-]?token/i;
+// The words must be about the sign-in itself: an app says "The message was deleted" or "This label is disabled" too.
+const GONE = [
+  // "Connected account is in EXPIRED state", and anything else Composio says about one.
+  /connected.?account/i,
+  // "Token has been expired or revoked", "account_inactive". Rejects "The message was deleted".
+  /(token|account|connection|credentials?|authori[sz]ation|grant)[^.]{0,40}(expired|revoked|inactive|not[ _-]?active|disabled|deleted)/i,
+  // "expired token", "revoked access token".
+  /(expired|revoked|inactive|disabled)[ _-]?(access[ _-]?|refresh[ _-]?)?(token|account|connection|credentials?|grant)/i,
+  // "invalid_grant", "InvalidAuthenticationToken", "invalid authentication credentials".
+  /invalid[ _-]?(access[ _-]?|refresh[ _-]?|auth[ _-]?)?(token|grant|authenticat|credentials?)/i,
+  // "Please reconnect", "re-authenticate", "reauthorize". Rejects "pre-authorized".
+  /\b(reconnect|re-?auth)/i,
+];
 
 export type Net = { fetcher?: typeof fetch; env?: Env };
 

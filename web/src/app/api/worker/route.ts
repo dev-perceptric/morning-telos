@@ -46,6 +46,10 @@ export const maxDuration = 300;
 export const dynamic = "force-dynamic";
 
 const CONCURRENCY = 4;
+/** No new job starts after this long, so a tick ends before the cron's own limit of 280 seconds. */
+const CLAIM_FOR_MS = 120_000;
+/** Inboxes queued per tick. Other jobs wait behind them, so it stays small. */
+const MAILBOXES = 25;
 
 type ServiceRow = { product: Product; status: ServiceStatus };
 
@@ -143,8 +147,8 @@ export async function POST(request: Request) {
   const meetings = await db.rpc("queue_meeting_checks");
   if (meetings.error) warn(/queue_meeting_checks/.test(meetings.error.message) ? "Run supabase/048_meeting_notes.sql in Supabase." : `Meeting checks: ${meetings.error.message}`, "meeting_sync");
 
-  // Every 5 minutes, each connected inbox reads its new email, up to 5 inboxes a tick (supabase/058_mailboxes.sql).
-  const mailboxes = await db.rpc("queue_mailbox_syncs");
+  // Every 5 minutes, each connected inbox reads its new email, a few inboxes a tick (supabase/066_mail_sync.sql).
+  const mailboxes = await db.rpc("queue_mailbox_syncs", { p_max: MAILBOXES });
   if (mailboxes.error) warn(mailboxes.error.message.includes("queue_mailbox_syncs") ? "Run supabase/058_mailboxes.sql in Supabase." : `Inboxes: ${mailboxes.error.message}`, "mailbox_sync");
 
   // Every 5 minutes, while any member has a text alert on, one sms_alerts job (supabase/049_sms.sql).
@@ -171,13 +175,14 @@ export async function POST(request: Request) {
   if (lost.error) warn(lost.error.message.includes("fail_lost_jobs") ? "Run supabase/068_jobs_and_messages.sql in Supabase." : `Lost jobs: ${lost.error.message}`);
   for (const job of (lost.data ?? []) as Job[]) alert(`Job ${job.id} (${job.kind}${job.workspace_id ? `, workspace ${job.workspace_id}` : ""}) stopped with the server and won't run again on its own.`, job);
 
-  // Each lane takes a job only when it can start it, so a job never waits while its hold runs out.
-  let left = Math.min(50, Math.max(1, Number(new URL(request.url).searchParams.get("limit")) || 10));
+  // Each lane takes a job only when it can start it, so a job never waits while its hold runs out. The lanes go on until
+  // the queue is empty or the time is up, so a long queue doesn't wait for the next tick.
+  const until = Date.now() + CLAIM_FOR_MS;
   const run = handlers(db);
   const counts = { claimed: 0, done: 0, retry: 0, failed: 0 };
   let problem = "";
-  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, left) }, async () => {
-    while (left-- > 0) {
+  await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
+    while (Date.now() < until) {
       const { data, error } = await db.rpc("claim_jobs", { n: 1, lease: LEASE });
       if (error) problem = error.message;
       const job = ((data ?? []) as ClaimedJob[])[0];

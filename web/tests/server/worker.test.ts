@@ -215,6 +215,18 @@ test("each tick fails approved changes whose call never finished (a restart), af
   assert.deepEqual(stale, [{ p_older: "10 minutes" }]);
 });
 
+test("a tick goes on until the queue is empty, so a long queue doesn't wait for the next minute", async () => {
+  db.tables.jobs = Array.from({ length: 23 }, (_, id) => ({ id, kind: "send_rockets", workspace_id: null, payload: {}, attempts: 0, max_attempts: 1 }));
+  const was = console.error;
+  console.error = () => {};
+  try {
+    const res = await call({ Authorization: `Bearer ${SECRET}` });
+    assert.deepEqual(await res.json(), { claimed: 23, done: 0, retry: 0, failed: 23 });
+  } finally {
+    console.error = was;
+  }
+});
+
 test("a job whose last try stopped with the server is told to staff", async () => {
   db.tables.jobs = [];
   db.rpcs.fail_lost_jobs = () => [{ id: 9, kind: "run_routine", workspace_id: WS, payload: {}, attempts: 1, max_attempts: 1 }];
@@ -246,27 +258,26 @@ const settle = async () => {
   for (let i = 0; i < 200; i++) await Promise.resolve();
 };
 
-test("a job that takes 7 minutes is taken once, and only jobs that can start are taken", async () => {
+test("a job that takes 7 minutes is taken once, and only jobs that can start are taken, none after the tick's two minutes", async () => {
   mock.timers.enable({ apis: ["setInterval", "Date"], now: Date.parse("2026-12-18T10:00:00Z") });
   const slow = slowPartner();
   try {
     db.tables.jobs = [1, 2, 3, 4, 5, 6].map((id) => ({ id, kind: "provision", workspace_id: WS, payload: {}, attempts: 0, max_attempts: 5 }));
     const first = call({ Authorization: `Bearer ${SECRET}` });
     await settle();
-    assert.deepEqual(db.tables.jobs.map((j) => j.attempts), [1, 1, 1, 1, 0, 0], "the two that can't start yet are left for the next tick");
+    assert.deepEqual(db.tables.jobs.map((j) => j.attempts), [1, 1, 1, 1, 0, 0], "the two that can't start yet aren't held");
     for (let m = 0; m < 7; m++) {
       mock.timers.tick(60_000);
       await settle();
     }
-    assert.equal(claimJobs(db, 10).filter((j) => Number(j.id) <= 4).length, 0, "still held after 7 minutes");
-    db.tables.jobs.length = 4;
+    assert.ok(db.tables.jobs.slice(0, 4).every((j) => String(j.locked_until) > new Date().toISOString()), "still held after 7 minutes");
     for (let i = 0; i < 20; i++) {
       slow.waiting.splice(0).forEach((go) => go());
       await settle();
     }
     slow.stop();
     await first;
-    assert.deepEqual(db.tables.jobs.map((j) => [j.attempts, Boolean(j.done_at), j.locked_until]), Array(4).fill([1, true, null]));
+    assert.deepEqual(db.tables.jobs.map((j) => [j.attempts, Boolean(j.done_at), j.locked_until]), [...Array(4).fill([1, true, null]), ...Array(2).fill([0, false, undefined])]);
   } finally {
     slow.stop();
     mock.timers.reset();
