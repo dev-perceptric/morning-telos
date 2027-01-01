@@ -18,6 +18,12 @@ test("personOf: a name and address, a bare address, and the first of several", (
   assert.deepEqual(personOf('"Bo Diaz" <Bo@Acme.com>'), { name: "Bo Diaz", email: "bo@acme.com" });
   assert.deepEqual(personOf("bo@acme.com"), { name: "bo@acme.com", email: "bo@acme.com" });
   assert.deepEqual(personOf("Bo <bo@acme.com>, Al <al@acme.com>"), { name: "Bo", email: "bo@acme.com" });
+  // Names with quotes, commas and brackets in them.
+  assert.deepEqual(personOf('Bo "Bobby" Diaz <bo@acme.com>'), { name: 'Bo "Bobby" Diaz', email: "bo@acme.com" });
+  assert.deepEqual(personOf('"Bo \\"Bobby\\" Diaz" <bo@acme.com>'), { name: 'Bo "Bobby" Diaz', email: "bo@acme.com" });
+  assert.deepEqual(personOf('"Diaz, Bo" <bo@acme.com>, "Al" <al@acme.com>'), { name: "Diaz, Bo", email: "bo@acme.com" });
+  assert.deepEqual(personOf('"Ana <ana@x.com>" <bo@acme.com>'), { name: "Ana <ana@x.com>", email: "bo@acme.com" }, "the address is the one outside the quotes");
+  assert.deepEqual(personOf('Bo "Diaz <bo@acme.com>'), { name: 'Bo "Diaz', email: "bo@acme.com" });
   assert.deepEqual(personOf(undefined), { name: "", email: "" });
 });
 

@@ -28,7 +28,7 @@ export type PostItem = {
   url: string | null;
   /** Likes, comments and shares, when Capybaroar has them. */
   engagements: number | null;
-  /** Why it failed, in Capybaroar's words. */
+  /** Why it failed, in Capybaroar's words. On a "done" post: why it didn't reach every account. */
   error: string | null;
 };
 
@@ -54,6 +54,10 @@ const STATUS: Record<string, PostItem["status"] | null> = {
   deleted: null,
 };
 
+const WORD: Record<PostItem["status"], string> = { wait: "Waiting for your approval", draft: "Draft", sched: "Scheduled", done: "Posted", failed: "Didn't go out" };
+/** Where a post stands, in words. */
+export const postWord = (p: Pick<PostItem, "status" | "error">) => (p.status === "done" && p.error ? "Partly posted" : WORD[p.status]);
+
 const str = (v: unknown) => (typeof v === "string" ? v : "");
 const ids = (v: unknown) => (Array.isArray(v) ? v.filter((x): x is string => typeof x === "string" && x.length > 0) : []);
 const iso = (v: unknown) => (typeof v === "string" && !Number.isNaN(Date.parse(v)) ? v : null);
@@ -78,7 +82,7 @@ export function postItems(posts: unknown, engagements: ReadonlyMap<string, numbe
       index: null,
       url: chans.find((c) => typeof c.url === "string" && c.url)?.url ?? null,
       engagements: engagements.get(raw.id) ?? null,
-      error: status === "failed" ? (chans.find((c) => c.error)?.error ?? null) : null,
+      error: status === "failed" || raw.status === "partial" ? (chans.find((c) => c.error)?.error ?? (raw.status === "partial" ? "It didn't go out on every account." : null)) : null,
     });
   }
   return out;

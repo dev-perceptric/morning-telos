@@ -5,7 +5,7 @@
 // address, the inbox and the list first. The worker sends it a few at a time (src/lib/campaignSend.ts).
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
-import { fromInputs, inputsOf } from "@/lib/calendar";
+import { fromInputs, nextMorning } from "@/lib/calendar";
 import { CAMPAIGN_COLUMNS, campaignsSummary, cleanAddress, cleanCampaign, DEFAULT_LIST, emailFor, footer, parseContacts, type Campaign } from "@/lib/campaigns";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
@@ -233,8 +233,9 @@ function CampaignDrawer({
   const [subject, setSubject] = useState(c?.subject ?? "");
   const [body, setBody] = useState(c?.body ?? "Hi {{first_name}},\n\n");
   const [list, setList] = useState<string | null>(c?.list ?? null);
-  const [day, setDay] = useState(() => inputsOf(new Date(Date.now() + 3600_000)).day);
-  const [time, setTime] = useState("09:00");
+  const [start] = useState(() => nextMorning(new Date()));
+  const [day, setDay] = useState(start.day);
+  const [time, setTime] = useState(start.time);
   const [problem, setProblem] = useState("");
   const [asking, setAsking] = useState(false);
   const draft = !c || c.status === "draft";

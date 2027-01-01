@@ -44,6 +44,13 @@ export function viewTitle(view: "week" | "month", cursor: Date): string {
   return `${f(from)} to ${f(addDays(from, 6))}`;
 }
 
+/** The next 9:00 in the morning as inputs: today's while it's ahead, otherwise tomorrow's. */
+export function nextMorning(now: Date): { day: string; time: string } {
+  const nine = startOfDay(now);
+  nine.setHours(9);
+  return inputsOf(nine > now ? nine : addDays(nine, 1));
+}
+
 /** "9:00 AM" */
 export const timeOf = (d: Date) => d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
 

@@ -1,7 +1,7 @@
 // The work tabs' calendar dates (src/lib/calendar.ts). Weeks start on Monday.
 import assert from "node:assert/strict";
 import test from "node:test";
-import { fromInputs, inputsOf, sameDay, step, viewDays, viewTitle, weekStart } from "../src/lib/calendar.ts";
+import { fromInputs, inputsOf, nextMorning, sameDay, step, viewDays, viewTitle, weekStart } from "../src/lib/calendar.ts";
 
 const d = (s: string) => new Date(`${s}T12:00:00`);
 
@@ -41,4 +41,12 @@ test("inputsOf and fromInputs round trip, and reject bad input", () => {
   assert.equal(fromInputs("", "09:00"), null);
   assert.equal(fromInputs("2027-01-05", "9am"), null);
   assert.equal(fromInputs("2027-13-45", "09:00"), null);
+});
+
+test("nextMorning: 9:00 today while it's still ahead, otherwise 9:00 tomorrow, so the default send time is never past", () => {
+  const at = (s: string) => nextMorning(new Date(s));
+  assert.deepEqual(at("2026-11-21T07:30:00"), { day: "2026-11-21", time: "09:00" });
+  assert.deepEqual(at("2026-11-21T09:00:00"), { day: "2026-11-22", time: "09:00" });
+  assert.deepEqual(at("2026-11-21T15:00:00"), { day: "2026-11-22", time: "09:00" });
+  assert.deepEqual(at("2026-12-31T23:30:00"), { day: "2027-01-01", time: "09:00" });
 });

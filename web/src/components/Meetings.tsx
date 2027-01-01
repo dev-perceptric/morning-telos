@@ -18,6 +18,7 @@ import { Drawer, ErrorText, Notice } from "./ui";
 type Data = { source: "googlecalendar" | "calendly" | null; lost: string[]; meetings: Meeting[]; summary: string | null; error?: string | null };
 
 const WORD: Record<Meeting["status"], string> = { wait: "Invite waiting for your approval", booked: "Meeting", busy: "Busy", done: "Meeting done" };
+const clock = (m: Meeting) => (m.allDay ? "All day" : timeOf(new Date(m.start)));
 const minutes = (m: Meeting) => Math.round((Date.parse(m.end) - Date.parse(m.start)) / 60_000);
 
 export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
@@ -160,13 +161,13 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
                 {list.map((m) =>
                   m.status === "busy" ? (
                     <div key={m.key} className="po-pill busy">
-                      <span className="top">{timeOf(new Date(m.start))}</span>
+                      <span className="top">{clock(m)}</span>
                       <span className="tx">{m.title}</span>
                     </div>
                   ) : (
                     <button key={m.key} type="button" className={`po-pill ${m.status === "booked" ? "sched" : m.status}`} onClick={() => setOpen(m)} aria-label={`${WORD[m.status]}: ${m.title}`}>
                       <span className="top">
-                        {timeOf(new Date(m.start))}
+                        {clock(m)}
                         <i className="st" title={WORD[m.status]} />
                       </span>
                       <span className="tx">{m.title}</span>
@@ -192,7 +193,7 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
                 <span className="dn">{d.getDate()}</span>
                 {list.slice(0, 3).map((m) => (
                   <button key={m.key} type="button" className={`po-mpill ${m.status === "booked" ? "sched" : m.status}`} onClick={() => setOpen(m)} title={m.title}>
-                    <span>{timeOf(new Date(m.start))}</span>
+                    <span>{clock(m)}</span>
                   </button>
                 ))}
                 {list.length > 3 ? <span className="po-more">{list.length - 3} more</span> : null}
@@ -245,7 +246,7 @@ function MeetingDrawer({
   const [asking, setAsking] = useState(false);
   const canMove = editor && m.status === "booked" && m.source === "googlecalendar" && m.id;
   const canCancel = editor && m.status === "booked" && m.id;
-  const when = `${new Date(m.start).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" })}, ${timeOf(new Date(m.start))} to ${timeOf(new Date(m.end))}`;
+  const when = `${new Date(m.start).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" })}, ${m.allDay ? "all day" : `${timeOf(new Date(m.start))} to ${timeOf(new Date(m.end))}`}`;
 
   return (
     <>
