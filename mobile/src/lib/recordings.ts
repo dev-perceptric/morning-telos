@@ -2,6 +2,7 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { File, UploadType } from "expo-file-system";
 import { API } from "./env";
+import { dayOnPhone } from "./clock";
 import { authHeader, NoAnswer, say } from "./api";
 
 export type Recording = { file: string; user: string; ws: string; title: string; guests: string; at: string; seconds: number };
@@ -24,7 +25,7 @@ export async function dropRecording(r: Recording) {
 
 /** Sends it for notes, then deletes it from the phone. */
 export async function sendRecording(r: Recording, onProgress: (part: number) => void): Promise<{ id: string | null }> {
-  const q = new URLSearchParams({ workspaceId: r.ws, title: r.title, date: r.at.slice(0, 10), guests: r.guests });
+  const q = new URLSearchParams({ workspaceId: r.ws, title: r.title, date: dayOnPhone(r.at), guests: r.guests });
   const res = await new File(r.file)
     .upload(`${API}/api/meetings/audio?${q}`, {
       httpMethod: "POST",

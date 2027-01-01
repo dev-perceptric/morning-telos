@@ -1,8 +1,8 @@
 // Calls to the web app's own server routes as the signed-in person. Ported from web/src/components/nav.ts.
 import { fetch } from "expo/fetch";
 import type { ChatEvent } from "@web/agentLoop.ts";
-import { readLines } from "@web/chat.ts";
 import { plainError } from "@web/plainError.ts";
+import { readReply } from "./chat";
 import { API } from "./env";
 import { sb } from "./supabase";
 
@@ -27,7 +27,7 @@ export async function callApi<T = Record<string, unknown>>(path: string, body: R
   return out;
 }
 
-/** POST /api/chat, calling onEvent for each line of the reply as it's written. */
+/** POST /api/chat, calling onEvent for each line of the reply as it's written. Throws Dropped when it's cut off. */
 export async function streamChat(body: Record<string, unknown>, onEvent: (e: ChatEvent) => void, signal: AbortSignal) {
   const headers = { "Content-Type": "application/json", ...(await authHeader()) };
   const res = await fetch(`${API}/api/chat`, { method: "POST", headers, body: JSON.stringify(body), signal }).catch((e) => {
@@ -39,16 +39,5 @@ export async function streamChat(body: Record<string, unknown>, onEvent: (e: Cha
     const out = (await res.json().catch(() => ({}))) as { error?: string };
     throw new Error(plainError(out.error));
   }
-  const reader = res.body.getReader();
-  const decoder = new TextDecoder();
-  let buffer = "";
-  for (;;) {
-    const { value, done } = await reader.read();
-    if (done) break;
-    buffer += decoder.decode(value, { stream: true });
-    const { events, rest } = readLines(buffer);
-    buffer = rest;
-    events.forEach(onEvent);
-  }
-  readLines(`${buffer}\n`).events.forEach(onEvent);
+  await readReply(res.body.getReader(), onEvent, signal);
 }

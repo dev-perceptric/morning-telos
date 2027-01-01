@@ -4,6 +4,8 @@ export const firstName = (name: string, most = 9) => (first(name).length > most 
 
 /** How many emails are waiting for an answer, as the headline of the inbox. */
 export const waitingLine = (n: number) => (n === 0 ? "You're all caught up" : n === 1 ? "1 email needs a reply" : `${n} emails need a reply`);
+/** The same, when the list couldn't be read: an empty one then says nothing about what's waiting. */
+export const inboxTitle = (n: number, failed: boolean) => (failed && n === 0 ? "We couldn't load your inbox" : waitingLine(n));
 
 const TINTS = ["#f7c9b6", "#a9f2c0", "#f6dd8f", "#c9d8f7", "#e6d0f2"];
 /** The same person always gets the same color. */

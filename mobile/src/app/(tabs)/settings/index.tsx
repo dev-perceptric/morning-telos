@@ -48,6 +48,14 @@ export default function Settings() {
     }
     setSaving(false);
   }
+  async function leave() {
+    setProblem("");
+    try {
+      await signOut();
+    } catch (e) {
+      setProblem(say(e));
+    }
+  }
   const sure = (title: string, text: string, go: string, fn: () => void) => Alert.alert(title, text, [{ text: "Cancel", style: "cancel" }, { text: go, style: "destructive", onPress: fn }]);
 
   return (
@@ -81,7 +89,7 @@ export default function Settings() {
         <Row first title={session?.user.email ?? "Signed in"} />
         <Row title="Privacy policy" onPress={() => void WebBrowser.openBrowserAsync("https://morningtelos.com/privacy/")} />
         <Row title="Terms" onPress={() => void WebBrowser.openBrowserAsync("https://morningtelos.com/terms/")} />
-        <Row title="Sign out" onPress={() => sure("Sign out?", "You can sign back in at any time.", "Sign out", () => void signOut())} />
+        <Row title="Sign out" onPress={() => sure("Sign out?", "You can sign back in at any time.", "Sign out", () => void leave())} />
         <Row danger title="Delete account" onPress={() => router.push("/delete-account")} />
       </Group>
       </View>
