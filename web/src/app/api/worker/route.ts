@@ -23,6 +23,7 @@ import { teamEmailJobHandlers } from "@/lib/teamEmailServer";
 import { smsJobHandlers } from "@/lib/smsServer";
 import { slackJobHandlers } from "@/lib/slackServer";
 import { telegramJobHandlers } from "@/lib/telegramServer";
+import { markWorkerTick } from "@/lib/workerTick";
 
 // One worker tick: claim the jobs that are due (supabase/006_jobs.sql) and run them a few at a time.
 // Copied from Arrowsterr's and Omniscient's /api/worker.
@@ -176,6 +177,7 @@ export async function POST(request: Request) {
   const limit = Math.min(50, Math.max(1, Number(new URL(request.url).searchParams.get("limit")) || 10));
   const { data, error } = await db.rpc("claim_jobs", { n: limit, lease: LEASE });
   if (error) return Response.json({ error: /claim_jobs/.test(error.message) ? "Run supabase/006_jobs.sql in Supabase." : `Queue: ${error.message}` }, { status: 500 });
+  markWorkerTick();
 
   const jobs = (data ?? []) as Job[];
   const run = handlers(db);

@@ -82,7 +82,8 @@ services:
         if [ -s /var/lib/postgresql/data/PG_VERSION ]; then
         echo "ALTER USER mt PASSWORD '$$POSTGRES_PASSWORD';" | su-exec postgres postgres --single -D /var/lib/postgresql/data postgres >/dev/null; fi;
         exec docker-entrypoint.sh postgres
-  # Emails the team if the app or the website stops answering (script: deploy/watchdog.sh).
+  # Emails the team if the app or the website stops answering, the job worker stops, or the disk fills up (script:
+  # deploy/watchdog.sh). Every deploy restarts it, so it runs the newest script.
   watchdog:
     image: alpine:3.20
     restart: unless-stopped
