@@ -112,6 +112,23 @@ test("the keys file gives the app time to finish and the backup its settings, an
   assert.doesNotMatch(readFileSync(file, "utf8"), /backup:/);
 });
 
+test("the app gets memory and log limits on top of an older compose file, unless that file has its own", () => {
+  const file = path.join(dir, "home/.morningtelos/keys-override.yml");
+  const keys = () => readFileSync(file, "utf8");
+  assert.equal(deploy().status, 0);
+  assert.doesNotMatch(keys(), /mem_limit|logging/, "web-compose.yml has them already");
+  const yml = path.join(app, "web-compose.yml");
+  writeFileSync(yml, readFileSync(yml, "utf8").replace(/^ {4}(mem_limit|logging): .*\n/gm, ""));
+  assert.equal(deploy().status, 0);
+  assert.match(keys(), /\n {4}mem_limit: 4g\n {4}logging: \{ driver: json-file, options: \{ max-size: "10m", max-file: "5" \} \}\n/);
+  // Limits set another way in that file: Docker takes only one of the two, so the deploy goes on with the file's own.
+  const r = deploy({ CONFIG_EXIT: "1" });
+  assert.equal(r.status, 0, r.out);
+  assert.doesNotMatch(keys(), /mem_limit|logging/);
+  assert.match(keys(), /\n {2}web-new:\n {4}stop_grace_period: 30s\n {4}environment:\n/);
+  assert.ok(restarted());
+});
+
 test("rollback dry-run names the version before this one and changes nothing", () => {
   const r = deploy({ HAS_PREVIOUS: "1", RUNNING: "sha256:new" }, ["rollback", "dry-run"]);
   assert.equal(r.status, 0, r.out);

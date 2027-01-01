@@ -1,7 +1,13 @@
+# Each container's log is kept to 5 files of 10 MB, so logs can't fill the server's disk.
+x-logs: &logs
+  driver: json-file
+  options: { max-size: "10m", max-file: "5" }
+
 services:
   web:
     image: nginx:1.27-alpine
     restart: unless-stopped
+    logging: *logs
     # On every start, download site/ from GitHub. Deploys set the exact commit with a file on top (deploy/deploy-web.sh).
     entrypoint: ["/bin/sh", "-c"]
     command:
@@ -22,6 +28,7 @@ services:
   app:
     image: node:22-alpine
     restart: unless-stopped
+    logging: *logs
     depends_on: [db]
     environment:
       NODE_ENV: production
@@ -68,6 +75,7 @@ services:
   db:
     image: postgres:16-alpine
     restart: unless-stopped
+    logging: *logs
     environment:
       POSTGRES_USER: mt
       POSTGRES_PASSWORD: ${DB_PASSWORD}
@@ -87,6 +95,7 @@ services:
   watchdog:
     image: alpine:3.20
     restart: unless-stopped
+    logging: *logs
     depends_on: [app, web]
     environment:
       RESEND_API_KEY: ${RESEND_API_KEY:-}

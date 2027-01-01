@@ -136,7 +136,8 @@ export async function POST(request: Request) {
   if (daily.error) warn(/queue_daily_jobs/.test(daily.error.message) ? "Run supabase/010_expire_trials.sql in Supabase." : `Daily jobs: ${daily.error.message}`);
   const hourly = await db.rpc("queue_hourly_jobs");
   if (hourly.error) warn(/queue_hourly_jobs/.test(hourly.error.message) ? "Run supabase/018_email_log.sql in Supabase." : `Hourly jobs: ${hourly.error.message}`);
-  // Routines due this minute in each workspace's time zone, queued once each (supabase/014_routines_skills_memory.sql).
+  // Routines due in each workspace's time zone, queued once each. One that's more than 3 hours late is skipped with a
+  // note its owner sees (supabase/071_room_to_grow.sql).
   const routines = await db.rpc("queue_routine_runs");
   if (routines.error) warn(/queue_routine_runs/.test(routines.error.message) ? "Run supabase/014_routines_skills_memory.sql in Supabase." : `Routines: ${routines.error.message}`, "routines");
 
@@ -175,6 +176,10 @@ export async function POST(request: Request) {
   const lost = await db.rpc("fail_lost_jobs");
   if (lost.error) warn(lost.error.message.includes("fail_lost_jobs") ? "Run supabase/068_jobs_and_messages.sql in Supabase." : `Lost jobs: ${lost.error.message}`);
   for (const job of (lost.data ?? []) as Job[]) alert(`Job ${job.id} (${job.kind}${job.workspace_id ? `, workspace ${job.workspace_id}` : ""}) stopped with the server and won't run again on its own.`, job);
+
+  // Finished jobs go after 30 days, a few each tick.
+  const old = await db.rpc("clear_old_jobs");
+  if (old.error) warn(old.error.message.includes("clear_old_jobs") ? "Run supabase/071_room_to_grow.sql in Supabase." : `Old jobs: ${old.error.message}`);
 
   // Each lane takes a job only when it can start it, so a job never waits while its hold runs out. The lanes go on until
   // the queue is empty or the time is up, so a long queue doesn't wait for the next tick.

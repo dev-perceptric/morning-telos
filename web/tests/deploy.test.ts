@@ -391,6 +391,18 @@ test("the app hears docker's stop signal itself and gets time to finish", () => 
   assert.match(service("web-new"), /\n {4}stop_grace_period: 30s\n/);
 });
 
+test("every container's log has a size limit, and only the app has a memory limit", () => {
+  for (const [file, yml] of [["web-compose.yml", compose], ["docker-compose.yml", read("../../docker-compose.yml")]]) {
+    const services = yml.slice(yml.indexOf("\nservices:\n") + 1).split(/\n(?=\S)/)[0];
+    const blocks = services.split(/\n(?= {2}[a-z][a-z-]*:\n)/).slice(1);
+    assert.ok(blocks.length >= 4, `${file}: ${blocks.length}`);
+    for (const b of blocks) assert.match(b, /\n {4}logging: \*logs(\n|$)/, `${file}: ${b.split("\n")[0]}`);
+    assert.match(yml, /\nx-logs: &logs\n {2}driver: json-file\n {2}options: \{ max-size: "10m", max-file: "5" \}\n/);
+    assert.deepEqual(blocks.filter((b) => /mem_limit/.test(b)).map((b) => b.split(":")[0].trim()), file === "web-compose.yml" ? ["web-new"] : []);
+  }
+  assert.match(service("web-new"), /\n {4}mem_limit: 4g\n/);
+});
+
 test("an app change still goes out when a website change follows it, whatever happened to its own run", () => {
   const dir = mkdtempSync(path.join(tmpdir(), "mt-compare-"));
   try {

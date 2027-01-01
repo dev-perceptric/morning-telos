@@ -90,14 +90,21 @@ fi
 # can't edit it. So a small file of its own (KEYS_OVERRIDE) goes on top, passing each of GIVEN_NAMES and SERVER_NAMES to the app from
 # this script's environment, like web-compose.yml does. It holds names only, never a value. It also gives the app time to
 # finish what it's doing when it's stopped, and with "backup" as $2, gives the backup service what it needs to copy
-# uploaded files and the Activepieces database.
+# uploaded files and the Activepieces database. A compose file with no memory limit of its own also gets the app's memory
+# and log limits from web-compose.yml (LIMITS).
 BACKUP_NAMES="SUPABASE_URL SUPABASE_SECRET_KEY ACTIVEPIECES_URL AP_POSTGRES_PASSWORD"
+LIMITS=1
+grep -Eq '^    mem_limit:' "$FILE" && LIMITS=""
 write_keys_override() {
   local name
   { echo "# Written by deploy-web.sh on every deploy. It passes the keys GitHub sends to the app. Names only."
     echo "services:"
     echo "  $SERVICE:"
     echo "    stop_grace_period: 30s"
+    if [ -n "$LIMITS" ]; then
+      echo "    mem_limit: 4g"
+      echo '    logging: { driver: json-file, options: { max-size: "10m", max-file: "5" } }'
+    fi
     echo "    environment:"
     for name in $GIVEN_NAMES $SERVER_NAMES; do printf '      %s: ${%s:-}\n' "$name" "$name"; done
     if [ "${2:-}" = backup ]; then
@@ -116,6 +123,11 @@ if ! write_keys_override "$KEYS_OVERRIDE" 2>/dev/null; then
   write_keys_override "$KEYS_OVERRIDE"
 fi
 COMPOSE+=(-f "$KEYS_OVERRIDE")
+# A compose file that sets its limits another way can't take these as well, so it keeps its own.
+if [ -n "$LIMITS" ] && ! "${COMPOSE[@]}" config -q >/dev/null 2>&1; then
+  LIMITS=""
+  write_keys_override "$KEYS_OVERRIDE"
+fi
 if grep -Eq '^  backup:[[:space:]]*$' "$FILE"; then
   write_keys_override "$KEYS_OVERRIDE" backup
   # A compose file without the automations network can't take that part. The app matters more, so go on without it.

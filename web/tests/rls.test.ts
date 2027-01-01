@@ -2188,6 +2188,7 @@ test("routines: members read, editors and up add, change, pause and delete; view
   for (const sql of [
     "update routines set last_run_at = now() where id = $1",
     "update routines set last_note = 'x' where id = $1",
+    "update routines set missed_at = now() where id = $1",
     "update routines set created_by = null where id = $1",
     "update routines set workspace_id = workspace_id where id = $1",
   ]) {
@@ -2199,7 +2200,7 @@ test("routines: members read, editors and up add, change, pause and delete; view
     await assert.rejects(q("insert into routines (workspace_id, agent, title, instruction, created_by) values ($1, 'seo', 'X', 'x', $2)", [ws, owner.id]), /permission denied/);
   });
   // Only the server finds and queues due routines.
-  for (const fn of ["select * from due_routines(now())", "select queue_routine_runs(now())"]) {
+  for (const fn of ["select * from due_routines(now())", "select * from open_routine_slots(now())", "select queue_routine_runs(now())", "select clear_old_jobs()"]) {
     await as(owner, async (q) => {
       await assert.rejects(q(fn), /permission denied for function/, fn);
     });
@@ -2249,14 +2250,15 @@ const dueAt = async (id: string, at: string) => (await asService(async (q) => (a
 const queueAt = (at: string) => asService(async (q) => (await q("select queue_routine_runs($1) n", [at])).rows[0].n as number);
 const runsOf = async (id: string) => (await db!.query("select payload ->> 'slot' slot, max_attempts from jobs where kind = 'run_routine' and payload ->> 'routine' = $1 order by id", [id])).rows;
 
-test("due_routines: the routine's local minute in its workspace's time zone, on its days, for 10 minutes", async (t) => {
+test("due_routines: the routine's local minute in its workspace's time zone, on its days, for 3 hours", async (t) => {
   if (!db) return t.skip("no test database");
   // 8:00 on Mondays in Ho Chi Minh City (UTC+7) is 01:00 UTC. 2026-11-16 is a Monday.
   const hcm = await routineIn("hcm", "Asia/Ho_Chi_Minh", { at: "08:00", days: [1] });
   assert.deepEqual(await dueAt(hcm.id, "2026-11-16T01:00:00Z"), ["2026-11-16T01:00:00.000Z"]);
   assert.deepEqual(await dueAt(hcm.id, "2026-11-16T01:09:59Z"), ["2026-11-16T01:00:00.000Z"], "a late tick still runs it");
   assert.deepEqual(await dueAt(hcm.id, "2026-11-16T00:59:59Z"), [], "not before");
-  assert.deepEqual(await dueAt(hcm.id, "2026-11-16T01:10:00Z"), [], "not after 10 minutes");
+  assert.deepEqual(await dueAt(hcm.id, "2026-11-16T03:59:59Z"), ["2026-11-16T01:00:00.000Z"], "so does one after a long outage");
+  assert.deepEqual(await dueAt(hcm.id, "2026-11-16T04:00:00Z"), [], "not after 3 hours");
   assert.deepEqual(await dueAt(hcm.id, "2026-11-15T01:00:00Z"), [], "Sunday isn't one of its days");
   // The same local time in Los Angeles is a different instant: 16:00 UTC in winter.
   const la = await routineIn("la", "America/Los_Angeles", { at: "08:00", days: [1] });
@@ -2309,11 +2311,11 @@ test("queue_routine_runs: one job per routine and scheduled minute, even when tw
     await db.query("commit");
     const b = (await pending).rows[0].n;
     await second.query("commit");
-    assert.equal(a + b, 1);
+    assert.equal(Math.min(a, b), 0, "only one of them queues it");
   } finally {
     await second.end();
   }
-  assert.equal(await queueAt("2026-11-16T09:01:00Z"), 0, "the next tick in the same 10 minutes queues nothing");
+  assert.equal(await queueAt("2026-11-16T09:01:00Z"), 0, "the next tick queues nothing");
   assert.equal(await queueAt("2026-11-16T09:09:00Z"), 0);
   const runs = await runsOf(r.id);
   assert.deepEqual(runs, [{ slot: "2026-11-16T09:00:00Z", max_attempts: 1 }]);
@@ -2336,6 +2338,133 @@ test("queue_routine_runs: one job per routine and scheduled minute, even when tw
   assert.deepEqual(await dueAt(r.id, "2026-11-18T09:00:00Z"), ["2026-11-18T09:00:00.000Z"]);
   await db.query("update routines set last_run_at = '2026-11-18T09:00:20Z' where id = $1", [r.id]);
   assert.deepEqual(await dueAt(r.id, "2026-11-18T09:01:00Z"), []);
+});
+
+const noteOf = async (id: string) => (await db!.query("select last_note from routines where id = $1", [id])).rows[0].last_note as string | null;
+
+test("071 a routine that missed its time in an outage runs once within 3 hours, and after that leaves one note with its local day and time", async (t) => {
+  if (!db) return t.skip("no test database");
+  // Monday 2026-11-16, 8:00 in New York is 13:00 UTC. The worker was down from before then.
+  const late = await routineIn("outage-short", "America/New_York", { at: "08:00", days: [1] });
+  await queueAt("2026-11-16T14:30:00Z");
+  await queueAt("2026-11-16T14:31:00Z");
+  assert.deepEqual(await runsOf(late.id), [{ slot: "2026-11-16T13:00:00Z", max_attempts: 1 }]);
+  assert.equal(await noteOf(late.id), null);
+
+  const gone = await routineIn("outage-long", "America/New_York", { at: "08:00", days: [1] });
+  const off = await routineIn("outage-off", "America/New_York", { at: "08:00", days: [1], enabled: false });
+  await queueAt("2026-11-16T16:00:00Z");
+  assert.deepEqual(await runsOf(gone.id), []);
+  const note = "Skipped on Monday at 8:00 AM: we were running behind, and couldn't start it within 3 hours. It runs again at its next time. Press Run it now if you still need this one.";
+  assert.equal(await noteOf(gone.id), note);
+  assert.equal(await noteOf(off.id), null, "a paused routine missed nothing");
+  // One note for each missed time: a tick later the same one isn't written again.
+  await db.query("update routines set last_note = null where id = $1", [gone.id]);
+  await queueAt("2026-11-16T16:01:00Z");
+  assert.equal(await noteOf(gone.id), null);
+  // The next Monday it runs as usual.
+  await queueAt("2026-11-23T13:00:00Z");
+  assert.deepEqual((await runsOf(gone.id)).map((r) => r.slot), ["2026-11-23T13:00:00Z"]);
+
+  // A time the person already covered with Run now gets no note.
+  const byHand = await routineIn("outage-hand", "America/New_York", { at: "08:00", days: [1] });
+  await db.query("update routines set last_run_at = '2026-11-16T15:00:00Z' where id = $1", [byHand.id]);
+  await queueAt("2026-11-16T17:00:00Z");
+  assert.equal(await noteOf(byHand.id), null);
+
+  // After clocks go back on 2026-11-01, 3 hours are still 3 hours: Sunday 00:30 in New York is 04:30 UTC.
+  const fall = await routineIn("outage-fall", "America/New_York", { at: "00:30", days: [0] });
+  assert.deepEqual(await dueAt(fall.id, "2026-11-01T07:29:00Z"), ["2026-11-01T04:30:00.000Z"]);
+  assert.deepEqual(await dueAt(fall.id, "2026-11-01T07:30:00Z"), []);
+});
+
+test("071 a run that waited in the queue for 3 hours is skipped with a note, and one staff started again isn't", async (t) => {
+  if (!db) return t.skip("no test database");
+  const r = await routineIn("waited", "UTC", { at: "08:00", days: [1] });
+  const again = await routineIn("waited-staff", "UTC", { at: "08:00", days: [1] });
+  const running = await routineIn("waited-running", "UTC", { at: "08:00", days: [1] });
+  await queueAt("2026-11-16T08:00:10Z");
+  const job = async (id: string) => (await db!.query("select done_at is not null done, last_error from jobs where kind = 'run_routine' and payload ->> 'routine' = $1", [id])).rows[0];
+  await db.query("update jobs set run_at = '2026-11-16T11:30:00Z' where payload ->> 'routine' = $1", [again.id]);
+  await db.query("update jobs set attempts = 1, locked_until = '2026-11-16T11:05:00Z' where payload ->> 'routine' = $1", [running.id]);
+  await queueAt("2026-11-16T10:59:00Z");
+  assert.deepEqual(await job(r.id), { done: false, last_error: null });
+  await queueAt("2026-11-16T11:00:00Z");
+  assert.deepEqual(await job(r.id), { done: true, last_error: "Skipped: it waited too long to start." });
+  assert.match((await noteOf(r.id))!, /^Skipped on Monday at 8:00 AM: /);
+  for (const x of [again, running]) {
+    assert.equal((await job(x.id)).done, false);
+    assert.equal(await noteOf(x.id), null);
+  }
+});
+
+test("071 clear_old_jobs: finished jobs go after 30 days, a few at a time, and nothing it clears runs again", async (t) => {
+  if (!db) return t.skip("no test database");
+  await db.query("begin");
+  try {
+    const { rows } = await db.query("select id from workspaces limit 1");
+    const ws = rows[0].id as string;
+    await db.query("delete from jobs");
+    const add = async (kind: string, o: { done?: string; run?: string; attempts?: number; payload?: object }) =>
+      (await db!.query("insert into jobs (kind, workspace_id, done_at, run_at, attempts, max_attempts, payload) values ($1, $2, now() - $3::interval, now() - $4::interval, $5, 1, $6) returning id", [kind, ws, o.done ?? null, o.run ?? o.done ?? "0", o.attempts ?? 1, o.payload ?? {}])).rows[0].id as string;
+    await add("sms_in", { done: "31 days" });
+    await add("run_routine", { done: "40 days" });
+    await add("remove_brand", { done: "31 days" });
+    await add("sms_in", { run: "31 days" });
+    await add("meeting_sync", { run: "32 days" });
+    const kept = [
+      await add("sms_in", { done: "29 days" }),
+      await add("sms_in", { run: "29 days" }),
+      // Old, and still due to run.
+      await add("sms_in", { run: "31 days", attempts: 0 }),
+      // The setup steps look for these, and Knowledge shows the last scan.
+      await add("provision", { done: "90 days" }),
+      await add("scan_website", { done: "90 days" }),
+      await add("learn_brand", { done: "90 days" }),
+    ];
+    // Gave up, and someone still has to finish it.
+    for (const kind of ["provision", "revoke_keys", "remove_brand", "delete_files", "mailbox_drop"]) kept.push(await add(kind, { run: "90 days" }));
+    const clear = async (n: number) => (await db!.query("select clear_old_jobs($1) n", [n])).rows[0].n;
+    assert.equal(await clear(4), 4);
+    assert.equal(await clear(4), 1);
+    assert.equal(await clear(4), 0);
+    assert.deepEqual((await db.query("select id from jobs order by id")).rows.map((r) => r.id), [...kept].sort((a, b) => Number(a) - Number(b)));
+    // Running every file's "once for each older workspace" step again adds no job for this workspace.
+    const jobs = async () => (await db!.query("select kind, count(*)::int n from jobs where workspace_id = $1 and kind in ('provision', 'scan_website', 'learn_brand') group by 1 order by 1", [ws])).rows;
+    const before = await jobs();
+    for (const f of ["006_jobs.sql", "012_knowledge.sql", "021_brand.sql"]) await db.query(readFileSync(new URL(f, SQL_DIR), "utf8"));
+    assert.deepEqual(await jobs(), before);
+  } finally {
+    await db.query("rollback");
+  }
+});
+
+test("071 a routine doesn't run again for a time whose job was cleared", async (t) => {
+  if (!db) return t.skip("no test database");
+  const r = await routineIn("cleared", "UTC", { at: "08:00", days: [1] });
+  await queueAt("2026-11-16T08:00:00Z");
+  await db.query("update jobs set done_at = '2026-11-16T08:05:00Z' where payload ->> 'routine' = $1", [r.id]);
+  await asService(async (q) => void (await q("select clear_old_jobs(100000, '2026-12-16T09:00:00Z')")));
+  assert.deepEqual(await runsOf(r.id), []);
+  await queueAt("2026-11-16T08:06:00Z");
+  assert.deepEqual(await runsOf(r.id), []);
+});
+
+test("071 everything that points at a chat, an approval, a contact or an AI call has an index, so deleting one stays quick", async (t) => {
+  if (!db) return t.skip("no test database");
+  // A few rows for each person or workspace at most, so reading the whole table is quick.
+  const small = ["routines", "sms_phones", "telegram_chats", "oauth_tokens", "thread_pins", "slack_people"];
+  const { rows } = await db.query(
+    `select c.conrelid::regclass::text || '(' || a.attname || ')' as at
+       from pg_constraint c
+       join pg_attribute a on a.attrelid = c.conrelid and a.attnum = any (c.conkey) and a.attname <> 'workspace_id'
+      where c.contype = 'f' and c.confrelid = any (array['threads', 'approvals', 'contacts', 'ai_usage']::regclass[])
+        and c.conrelid::regclass::text <> all ($1)
+        and not exists (select 1 from pg_index i where i.indrelid = c.conrelid and i.indkey[0] = a.attnum)
+      order by 1`,
+    [small],
+  );
+  assert.deepEqual(rows.map((r) => r.at), []);
 });
 
 test("skills: members read, owners and admins write, editors and viewers only read, names unique per teammate", async (t) => {
