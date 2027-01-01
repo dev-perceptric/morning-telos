@@ -28,3 +28,9 @@ export function signupMeta(input: { name: string; business: string; website: str
     timezone: cleanTimezone(input.timezone),
   };
 }
+
+/**
+ * True when a sign-up's email already has an account. Supabase Auth sends no email then, and answers with a user that
+ * has no identities.
+ */
+export const hasAccount = (data: { user: { identities?: unknown[] } | null }): boolean => data.user?.identities?.length === 0;

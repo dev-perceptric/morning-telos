@@ -8,7 +8,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { passwordProblem, strength } from "@/lib/passwordCheck";
-import { signupMeta } from "@/lib/signup";
+import { hasAccount, signupMeta } from "@/lib/signup";
 import { Turnstile } from "./Turnstile";
 import { SunriseLayout } from "./Sunrise";
 import { btnPrimary, btnSecondary, ErrorText, Frame, input, label, Notice, textLink } from "./ui";
@@ -100,6 +100,8 @@ function GoogleIcon() {
   );
 }
 
+const HAS_ACCOUNT = "You already have an account with this email. Log in with your password, or get a code by email.";
+
 export function AuthScreen({
   sb,
   invited,
@@ -176,7 +178,10 @@ export function AuthScreen({
         const meta = invited ? { name: full.name } : full;
         const { data, error } = await sb.auth.signUp({ email, password, options: { emailRedirectTo: redirect + window.location.pathname, captchaToken, data: meta } });
         if (error) throw error;
-        if (!data.session) setSent(`We sent a link to ${email}. Click it, or enter the code from the email below.`);
+        if (hasAccount(data)) {
+          switchTo("signin");
+          setSent(HAS_ACCOUNT);
+        } else if (!data.session) setSent(`We sent a link to ${email}. Click it, or enter the code from the email below.`);
       } else if (mode === "code" || mode === "signup") {
         // Signs in, or makes the account on a first visit. Comes back to this page, so invite links keep working.
         const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: redirect + window.location.pathname, captchaToken } });

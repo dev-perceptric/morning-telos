@@ -16,6 +16,7 @@ import { IntegrationsPage } from "./Integrations";
 import { KnowledgePage } from "./Knowledge";
 import { MemoryPage } from "./Memory";
 import { TelosSettings } from "./TelosSettings";
+import { signOutEverywhere } from "@/lib/authLinks";
 import { settingsGroups, settingsItem, settingsPath, type SettingsTab } from "@/lib/routes";
 import { BillingPage } from "./Billing";
 import { Icon, type IconName } from "./icons";
@@ -100,7 +101,7 @@ export function SettingsPage({
           </div>
         )}
         {open === "account" ? (
-          <Account email={email} name={name} role={ws.role} onLogout={onLogout} />
+          <Account sb={sb} email={email} name={name} role={ws.role} onLogout={onLogout} />
         ) : open === "notifications" ? (
           <EmailSettings key={`mail-${ws.id}`} sb={sb} ws={ws} userId={userId} />
         ) : open === "general" ? (
@@ -153,8 +154,13 @@ export function SettingsPage({
   );
 }
 
-/** Who is signed in, the password and Log out. */
-function Account({ email, name, role, onLogout }: { email: string; name: string; role: Role; onLogout: () => void }) {
+/** Who is signed in, the password and Log out, here or on every device. */
+function Account({ sb, email, name, role, onLogout }: { sb: SupabaseClient; email: string; name: string; role: Role; onLogout: () => void }) {
+  const [error, setError] = useState("");
+  const everywhere = () => {
+    setError("");
+    signOutEverywhere(sb.auth).catch(() => setError("We couldn't log you out everywhere. Check your connection and try again."));
+  };
   return (
     <>
       <section className="card pad">
@@ -184,6 +190,14 @@ function Account({ email, name, role, onLogout }: { email: string; name: string;
             Log out
           </button>
         </div>
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
+          <span className="min-w-0">
+            <b className="block text-[14px]">Log out everywhere</b>
+            <small className="block text-[12.5px] text-ink-4">Sign out on every phone, computer and browser. Some can take up to an hour.</small>
+          </span>
+          <ConfirmButton label="Log out everywhere" confirm="Yes, log out everywhere" onConfirm={everywhere} />
+        </div>
+        {error ? <ErrorText>{error}</ErrorText> : null}
       </section>
     </>
   );

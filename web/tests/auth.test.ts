@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import { cleanEmail, ipFrom, isLocked, LIMITS } from "../src/lib/lockout.ts";
 import { strength } from "../src/lib/passwordCheck.ts";
-import { cleanTimezone, cleanWebsite, signupMeta } from "../src/lib/signup.ts";
+import { cleanTimezone, cleanWebsite, hasAccount, signupMeta } from "../src/lib/signup.ts";
 
 test("lockout: under every limit is fine", () => {
   assert.equal(isLocked({ pair: LIMITS.pair - 1, ip: LIMITS.ip - 1, emailHour: LIMITS.emailHour - 1 }), false);
@@ -58,4 +59,22 @@ test("password strength: weak, common and strong", () => {
   assert.equal(strength("short").score, 1);
   assert.equal(strength("morningtelos123").score, 1);
   assert.equal(strength("Blue-Kettle-Rain-42").score, 4);
+});
+
+test("hasAccount: sign-up with an email that already has an account comes back with no identities", () => {
+  assert.equal(hasAccount({ user: { identities: [] } }), true);
+  assert.equal(hasAccount({ user: { identities: [{ id: "1" }] } }), false);
+  assert.equal(hasAccount({ user: {} }), false);
+  assert.equal(hasAccount({ user: null }), false);
+});
+
+test("an invited person who already has an account goes to Log in, and is not left waiting for an email", () => {
+  const screen = readFileSync(new URL("../src/components/AuthScreen.tsx", import.meta.url), "utf8");
+  assert.match(screen, /if \(hasAccount\(data\)\) \{\s*switchTo\("signin"\);\s*setSent\(HAS_ACCOUNT\);/);
+});
+
+test("Settings logs out this device, or every device", () => {
+  const settings = readFileSync(new URL("../src/components/Settings.tsx", import.meta.url), "utf8");
+  assert.match(settings, /onClick=\{onLogout\}/);
+  assert.match(settings, /signOutEverywhere\(sb\.auth\)/);
 });
