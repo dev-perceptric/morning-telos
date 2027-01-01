@@ -193,6 +193,7 @@ test("deepgram: needs DEEPGRAM_API_KEY; speaker turns become lines; errors say s
     { speaker: "Speaker 2", text: "Hello", at: SECOND_AT },
   ]);
   assert.ok(seen[0].url.startsWith(DEEPGRAM_URL) && seen[0].url.includes("diarize=true"));
+  assert.equal(new URL(seen[0].url).searchParams.get("mip_opt_out"), "true", "audio stays out of Deepgram's model training");
   assert.equal(seen[0].auth, "Token dg-test");
   const bad = (async () => new Response(JSON.stringify({ err_msg: "Bad audio" }), { status: HTTP.bad })) as unknown as typeof fetch;
   await assert.rejects(transcribe(new Blob(["x"]).stream(), "audio/mpeg", { env: { DEEPGRAM_API_KEY: "k" }, fetch: bad }), (e: Error) => e.message.includes("Bad audio"));
