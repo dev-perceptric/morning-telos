@@ -4,6 +4,7 @@
 // Run with: node --conditions=react-server --test tests/server/*.test.ts (part of npm test).
 
 import assert from "node:assert/strict";
+import { AsyncLocalStorage } from "node:async_hooks";
 import { register } from "node:module";
 import { beforeEach, test } from "node:test";
 import { BASE, KEY } from "../fakeComposio.ts";
@@ -154,4 +155,17 @@ test("downloadTranscript: https only, and a failed download says so", async () =
   await assert.rejects(downloadTranscript("http://files.test/x.vtt"), (e: Error) => e.message.includes("isn't https"));
   const missing = (async () => new Response("no", { status: NOT_FOUND })) as unknown as typeof fetch;
   await assert.rejects(downloadTranscript("https://files.test/x.vtt", missing), (e: Error) => e.message.includes(String(NOT_FOUND)));
+});
+
+test("audio: a recording skips the proxy, which keeps only 10 MB of a body, and its answer has the same headers", async () => {
+  // Next's server code expects this to be set already.
+  Object.assign(globalThis, { AsyncLocalStorage });
+  const { unstable_doesMiddlewareMatch: runsFor } = await import("next/experimental/testing/server.js");
+  const { config } = await import("../../src/proxy.ts");
+  const { APP_HEADERS } = await import("../../src/lib/securityHeaders.ts");
+  const proxied = (path: string) => runsFor({ config, nextConfig: {}, url: path });
+  assert.equal(proxied("/api/meetings/audio?workspaceId=x"), false);
+  for (const path of ["/", "/meetings", "/api/meetings/upload", "/api/meetings/audio/other", "/api/approvals/1", "/_next/static/x.js"]) assert.equal(proxied(path), true, path);
+  const res = await audio.POST(new Request(`https://chat.test/api/meetings/audio?workspaceId=${WS}`, { method: "POST", headers: { "content-type": "audio/mpeg" }, body: "x" }));
+  for (const [k, v] of Object.entries(APP_HEADERS)) assert.equal(res.headers.get(k), v, k);
 });

@@ -3,6 +3,7 @@ import { meetingNotesFor, noteRoom } from "@/lib/meetingServer";
 import { audioNotes } from "@/lib/meetingRoutes";
 import { MEETING_MESSAGES } from "@/lib/meetingNotes";
 import { routeError } from "@/lib/routeError";
+import { APP_HEADERS } from "@/lib/securityHeaders";
 import { adminClient, roleGate } from "@/lib/serverAuth";
 
 // The Meetings page's "Add notes" with a call recording (src/lib/meetingRoutes.ts). The audio streams to Deepgram and
@@ -13,7 +14,14 @@ export const maxDuration = 300;
 
 const reply = (out: { status: number; body: Record<string, unknown> }) => Response.json(out.body, { status: out.status, headers: { "Cache-Control": "no-store" } });
 
+// src/proxy.ts skips this route so the whole recording arrives, so the app's headers are set here.
 export async function POST(request: Request) {
+  const res = await save(request);
+  Object.entries(APP_HEADERS).forEach(([k, v]) => res.headers.set(k, v));
+  return res;
+}
+
+async function save(request: Request) {
   const query = new URL(request.url).searchParams;
   const { gate } = roleGate(request, query.get("workspaceId"));
   const db = adminClient();
