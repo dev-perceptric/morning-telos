@@ -124,12 +124,12 @@ export async function activeAccount(toolkit: string, user: string, id: string, o
   }
 }
 
-/** Remove a connected account at Composio (a disconnect, a reconnect, a closed workspace). Never throws. */
+/** Remove a connected account at Composio (a disconnect, a reconnect, a closed workspace). True once it's gone. Never throws. */
 export async function dropAccount(id: string, o: Net = {}): Promise<boolean> {
   if (!ACCOUNT_ID.test(id)) return false;
   return composioCall(`/api/v3.1/connected_accounts/${encodeURIComponent(id)}`, { ...o, method: "DELETE" }).then(
     () => true,
-    () => false,
+    (e: { status?: number }) => e.status === 404,
   );
 }
 

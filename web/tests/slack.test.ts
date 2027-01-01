@@ -91,6 +91,7 @@ function events(o: Partial<EventDeps> = {}) {
     link: async (id, ...a) => (first(id) ? (log.links.push(a), "ok") : "seen"),
     queue: async (ws, _ts, job) => (first(job.event_id) ? (log.queued.push({ ws, job }), 7) : null),
     run: async (id) => void log.ran.push(id),
+    sleep: async () => {},
     uninstalled: async (...a) => void log.removed.push(a.join(" ")),
     ...o,
   };
@@ -227,9 +228,29 @@ test("removing the app in Slack forgets that Slack", async () => {
   assert.deepEqual(log.removed, [`${TEAM} ${new Date(NOW).toISOString()}`], "only an install from before then");
 });
 
+test("a reply in the team's thread gets through a hiccup, and the person hears when it can't", async () => {
+  const reply = { type: "message", channel_type: "channel", channel: "C1", user: "U0ANA", ts: "11.1", thread_ts: "10.1", text: "and on Sundays?" };
+  let down = 2;
+  const hiccup = <T,>(v: T) => async () => {
+    if (down-- > 0) throw new Error("database away");
+    return v;
+  };
+  const a = events({ forTeam: hiccup(true) });
+  await a.send(reply);
+  assert.deepEqual(a.log.ran, [7]);
+  down = 2;
+  const b = events({ queue: hiccup(8) });
+  await b.send(reply);
+  assert.deepEqual([b.log.ran, b.log.sent], [[8], []]);
+  down = 99;
+  const c = events({ queue: hiccup(8) });
+  await assert.rejects(c.send(reply), /database away/);
+  assert.deepEqual([c.log.ran, c.log.sent.map((s) => [s.how, s.text])], [[], [["whisper", BOT.failed]]]);
+});
+
 // ─────────────── the job ───────────────
 
-function jobs(o: { team?: SlackTeam | null; person?: SlackPerson | null; role?: "editor" | "viewer" | null; count?: number; started?: { ts: string; answered: boolean }; waits?: number; known?: string; fail?: Partial<Record<Sent["how"], Error>>; turn?: (emit: (e: ChatEvent) => void) => void } = {}) {
+function jobs(o: { team?: SlackTeam | null; person?: SlackPerson | null; role?: "editor" | "viewer" | null; count?: number; started?: { ts: string; answered: boolean; answer: string | null }; waits?: number; known?: string; fail?: Partial<Record<Sent["how"], Error>>; turn?: (emit: (e: ChatEvent) => void) => void } = {}) {
   const log = { sent: [] as Sent[], turns: [] as unknown[][], chats: [] as string[], saved: [] as Record<string, unknown>[], threads: [] as string[], removed: 0, slept: 0, reply: o.started ?? null };
   let waits = o.waits ?? 0;
   const d: JobDeps = {
@@ -240,8 +261,9 @@ function jobs(o: { team?: SlackTeam | null; person?: SlackPerson | null; role?: 
     member: async () => (o.role === null ? null : { role: o.role ?? "editor", email: "ana@bakery.test" }),
     inboundSince: async () => o.count ?? 1,
     replyOf: async () => log.reply,
-    setReply: async (_, ts) => void (log.reply = { ts, answered: false }),
-    setAnswered: async () => void (log.reply = { ts: log.reply!.ts, answered: true }),
+    setReply: async (_, ts) => void (log.reply = { ts, answered: false, answer: null }),
+    setAnswer: async (_, text) => void (log.reply = { ...log.reply!, answer: text }),
+    setAnswered: async () => void (log.reply = { ts: log.reply!.ts, answered: true, answer: null }),
     waits: async () => waits-- > 0,
     sleep: async () => void log.slept++,
     channelThread: async () => o.known ?? null,
@@ -284,7 +306,7 @@ test("a channel's thread is its own chat, and goes on in it", async () => {
 });
 
 test("a job that runs again after the turn started says it failed, and never runs the team twice", async () => {
-  const { log, run } = jobs({ started: { ts: "99.1", answered: false } });
+  const { log, run } = jobs({ started: { ts: "99.1", answered: false, answer: null } });
   assert.deepEqual(await run(), { status: "done" });
   assert.deepEqual([log.turns, log.sent], [[], [{ how: "update", to: "D1/99.1", text: BOT.failed }]]);
 });
@@ -294,6 +316,17 @@ test("a job that runs again after its answer went out leaves the answer alone", 
   await run();
   await run();
   assert.deepEqual([log.turns.length, log.sent.length], [1, 2]);
+});
+
+test("a finished answer Slack didn't take is sent on the next try, without a second turn", async () => {
+  const fail: Partial<Record<Sent["how"], Error>> = { update: new SlackError("chat.update", "fatal_error") };
+  const { log, run } = jobs({ fail });
+  assert.equal((await run()).status, "retry");
+  delete fail.update;
+  assert.deepEqual(await run(), { status: "done" });
+  assert.equal(log.turns.length, 1);
+  assert.match(log.sent.at(-1)!.text, /\n\*12\* leads$/);
+  assert.ok(log.sent.every((s) => s.text !== BOT.failed));
 });
 
 test("a second message waits for the first one's answer, but not forever", async () => {

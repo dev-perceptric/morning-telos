@@ -9,7 +9,7 @@ import { createContext, use, useCallback, useEffect, useRef, useState, type Reac
 import { AppState, Platform } from "react-native";
 import { callApi, NoAnswer, say } from "./api";
 import { useWork } from "./app";
-import { holder } from "./hold";
+import { beforeSignOut, holder } from "./hold";
 import { sb } from "./supabase";
 
 const LIST_LIMIT = 200;
@@ -28,6 +28,8 @@ type Inbox = {
   checking: boolean;
   busy: boolean;
   error: string;
+  /** The last read didn't work, so the list may be missing new email. */
+  failed: boolean;
   note: string;
   toast: Toast | null;
   texts: Record<string, string>;
@@ -59,6 +61,7 @@ export function InboxProvider({ children }: { children: ReactNode }) {
   const [checking, setChecking] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [failed, setFailed] = useState(false);
   const [note, setNote] = useState("");
   const [toast, setToast] = useState<Toast | null>(null);
   /** Replies the person has started, by thread, so opening another email doesn't lose them. */
@@ -68,7 +71,8 @@ export function InboxProvider({ children }: { children: ReactNode }) {
 
   const load = useCallback(async () => {
     const b = await sb.from("mailboxes").select(MAILBOX_COLUMNS).eq("workspace_id", ws.id).eq("user_id", userId).maybeSingle();
-    if (b.error) return setError("We couldn't load your inbox. Pull down to try again.");
+    setFailed(Boolean(b.error));
+    if (b.error) return setError("We couldn't load your inbox. Check your connection and try again.");
     const mine = b.data as Mailbox | null;
     setBox(mine);
     if (!mine) {
@@ -76,7 +80,8 @@ export function InboxProvider({ children }: { children: ReactNode }) {
       return setRows([]);
     }
     const t = await sb.from("mail_threads").select(MAIL_COLUMNS).eq("mailbox_id", mine.id).order("last_at", { ascending: false }).limit(LIST_LIMIT);
-    if (t.error) return setError("We couldn't load your email. Pull down to try again.");
+    setFailed(Boolean(t.error));
+    if (t.error) return setError("We couldn't load your email. Check your connection and try again.");
     setError("");
     setRows((t.data ?? []) as MailThread[]);
   }, [ws.id, userId]);
@@ -122,22 +127,26 @@ export function InboxProvider({ children }: { children: ReactNode }) {
         setTexts((x) => ({ ...x, [j.thread]: "" }));
         setToast({ kind: "sent", thread: j.thread, text: `Sent to ${out.to}` });
         buzz(Haptics.NotificationFeedbackType.Success);
+        return true;
       } catch (e) {
         // Nothing is lost: the words stay in the reply box, and the email goes back to "To reply".
         setAnswered((x) => without(x, j.thread));
         setToast({ kind: "failed", thread: j.thread, text: e instanceof NoAnswer ? MAIL_MESSAGES.unsure : say(e, MAIL_MESSAGES.notSent) });
         buzz(Haptics.NotificationFeedbackType.Error);
+        return false;
       }
     },
     [ws.id],
   );
-  const [outbox] = useState(() => holder<Job>((j) => void deliver(j)));
+  const [outbox] = useState(() => holder<Job>(deliver));
   useEffect(() => {
     // The phone stops timers once the app is put away, so a held reply goes right then.
-    const sub = AppState.addEventListener("change", (s) => s === "background" && outbox.flush());
+    const sub = AppState.addEventListener("change", (s) => s === "background" && void outbox.flush());
+    const off = beforeSignOut(outbox.flush);
     return () => {
       sub.remove();
-      outbox.flush();
+      off();
+      void outbox.flush();
     };
   }, [outbox]);
   useEffect(() => {
@@ -167,6 +176,7 @@ export function InboxProvider({ children }: { children: ReactNode }) {
     checking,
     busy,
     error,
+    failed,
     note,
     toast,
     texts,

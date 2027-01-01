@@ -24,7 +24,8 @@ export type AlertRow = {
   morning_sent_on: string | null;
 };
 
-export type AlertPatch = { morning_sent_on?: string; approvals_seen_at?: string; notes_seen_at?: string };
+/** The cursors an alert moves. */
+export type AlertPatch = Partial<Pick<AlertRow, "morning_sent_on" | "approvals_seen_at" | "approvals_texted_at" | "notes_seen_at">>;
 
 export type RunAlertDeps<R extends AlertRow> = {
   appUrl: string;
@@ -42,9 +43,12 @@ export type RunAlertDeps<R extends AlertRow> = {
   dayCounts: (workspaceId: string, since: string) => Promise<{ done: number; notes: number }>;
   /** True when no approvals alert went to this member on this channel in the last hour; saves the time. */
   claimApprovals: (userId: string) => Promise<boolean>;
-  mark: (userId: string, patch: AlertPatch) => Promise<void>;
+  /** Moves the cursors, only while the row still holds the values in `was`. False when another run moved them first. */
+  mark: (userId: string, patch: AlertPatch, was: AlertPatch) => Promise<boolean>;
   /** Sends one alert. True when it went. */
   send: (row: R, body: string) => Promise<boolean>;
+  /** Whether a send that threw didn't go out and may work on the next run. */
+  tryLater: (e: unknown) => boolean;
   log: (message: string) => void;
   /** Names the channel in logs, like "Text alerts". */
   label: string;
@@ -60,27 +64,40 @@ async function alertsFor<R extends AlertRow>(p: R, d: RunAlertDeps<R>, now: numb
   if (isQuiet(now, p.time_zone)) return "held";
   const nowIso = new Date(now).toISOString();
 
+  // The cursors move before the alert goes, so two runs at once never send it twice. An alert that didn't go puts them back.
+  const send = async (body: string, moved: AlertPatch, was: AlertPatch) => {
+    try {
+      return await d.send(p, body);
+    } catch (e) {
+      if (d.tryLater(e)) await d.mark(p.user_id, was, moved);
+      throw e;
+    }
+  };
+
   // The morning summary covers approvals and notes too, so nothing else goes with it.
   if (p.alert_morning && morningDue(now, p.time_zone, p.morning_sent_on)) {
     const since = new Date(now - DAY).toISOString();
     const [counts, waiting] = await Promise.all([d.dayCounts(p.workspace_id, since), d.pending(p.workspace_id, nowIso)]);
-    await d.mark(p.user_id, { morning_sent_on: localTime(now, p.time_zone).date, approvals_seen_at: nowIso, notes_seen_at: nowIso });
+    const today = { morning_sent_on: localTime(now, p.time_zone).date };
+    if (!(await d.mark(p.user_id, { ...today, approvals_seen_at: nowIso, notes_seen_at: nowIso }, { morning_sent_on: p.morning_sent_on }))) return 0;
     const text = morningText({ ...counts, approvals: waiting.total }, d.appUrl);
-    return text && (await d.send(p, text)) ? 1 : 0;
+    const was = { morning_sent_on: p.morning_sent_on, approvals_seen_at: p.approvals_seen_at, notes_seen_at: p.notes_seen_at };
+    return text && (await send(text, today, was)) ? 1 : 0;
   }
 
   let sent = 0;
   if (p.alert_approvals) {
     const texted = p.approvals_texted_at ? Date.parse(p.approvals_texted_at) : 0;
     const waiting = now - texted >= APPROVAL_ALERT_GAP_MS ? await d.pending(p.workspace_id, p.approvals_seen_at) : null;
-    if (waiting?.fresh && (await d.claimApprovals(p.user_id)) && (await d.send(p, approvalsText(waiting.total, `${d.appUrl}/approvals`)))) sent += 1;
+    if (waiting?.fresh && (await d.claimApprovals(p.user_id)) && (await send(approvalsText(waiting.total, `${d.appUrl}/approvals`), {}, { approvals_seen_at: p.approvals_seen_at, approvals_texted_at: p.approvals_texted_at }))) sent += 1;
   }
   if (p.alert_notes) {
     const notes = await d.notesSince(p.workspace_id, p.notes_seen_at);
     const newest = notes.at(-1);
     if (newest) {
-      await d.mark(p.user_id, { notes_seen_at: newest.created_at });
-      if (await d.send(p, notesText(notes, `${d.appUrl}/meetings`))) sent += 1;
+      const moved = { notes_seen_at: newest.created_at };
+      const was = { notes_seen_at: p.notes_seen_at };
+      if ((await d.mark(p.user_id, moved, was)) && (await send(notesText(notes, `${d.appUrl}/meetings`), moved, was))) sent += 1;
     }
   }
   return sent;

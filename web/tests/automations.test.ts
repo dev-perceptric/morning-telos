@@ -46,7 +46,7 @@ const inOrder = <T,>(items: readonly T[], fn: (item: T) => Promise<void>) => ite
 }, Promise.resolve());
 
 type User = { id: string; email: string; password: string; projectId: string; role: "ADMIN" | "MEMBER" };
-type Flow = { id: string; projectId: string; status: "ENABLED" | "DISABLED"; name: string; published: boolean };
+type Flow = { id: string; projectId: string; status: "ENABLED" | "DISABLED"; name: string; published: boolean; trigger?: Record<string, unknown> };
 type Seen = { method: string; path: string; token: string | null; json: unknown };
 
 const PIECES = [
@@ -69,7 +69,7 @@ function fakeAp() {
     tokens.set(token, u);
     return { id: u.id, projectId: u.projectId, platformRole: u.role, token };
   };
-  const flowJson = (f: Flow) => ({ id: f.id, projectId: f.projectId, status: f.status, publishedVersionId: f.published ? "ver0000000001" : null, version: { displayName: f.name, state: f.published ? "LOCKED" : "DRAFT", trigger: { name: "trigger", settings: {} } } });
+  const flowJson = (f: Flow) => ({ id: f.id, projectId: f.projectId, status: f.status, publishedVersionId: f.published ? "ver0000000001" : null, version: { displayName: f.name, state: f.published ? "LOCKED" : "DRAFT", trigger: f.trigger ?? { name: "trigger", settings: {} } } });
   const fetch = async (input: string | URL | Request, init?: RequestInit): Promise<Response> => {
     const url = new URL(String(input));
     const path = url.pathname.slice("/api".length);
@@ -120,6 +120,8 @@ function fakeAp() {
     if (f && method === "POST") {
       if (json.type === "LOCK_AND_PUBLISH") Object.assign(f, { published: true, status: "ENABLED" });
       if (json.type === "CHANGE_NAME") f.name = json.request.displayName;
+      if (json.type === "UPDATE_TRIGGER") f.trigger = json.request;
+      if (json.type === "ADD_ACTION") f.trigger = { ...f.trigger, nextAction: json.request.action };
       if (json.type === "CHANGE_STATUS") f.status = json.request.status;
       return reply(HTTP.ok, flowJson(f));
     }
@@ -332,6 +334,32 @@ test("on autopilot the change runs at once; an approved change runs after it is 
   assert.deepEqual(await runAutomationApproval({ workspace_id: WS_A, agent: "web", product: "arrowsterr", tool: "turn_on_flow", input: { flow_id: f.id } }, deps), not);
   assert.deepEqual(await runAutomationApproval({ workspace_id: WS_A, agent: "web", product: AUTOMATION_PRODUCT, tool: "list_flows", input: {} }, deps), not);
   assert.equal((await runAutomationApproval({ workspace_id: WS_A, agent: "web", product: AUTOMATION_PRODUCT, tool: "delete_flow", input: { flow_id: "../x" } }, deps)).ok, false);
+});
+
+test("an approval counts only for the version the owner saw: rebuilt since then, nothing runs", async () => {
+  const ap = fakeAp();
+  const { deps, approvals, run } = toolsFor(ap);
+  await run(WS_A, "build_flow", PLAN);
+  const [f] = [...ap.flows.values()];
+  const approve = (a: NewApproval) => runAutomationApproval(a, deps);
+  await run(WS_A, "turn_on_flow", { flow_id: f.id });
+  await run(WS_A, "test_flow", { flow_id: f.id });
+  const changed = PLAN.steps.map((x) => ({ ...x, input: { text: "Something else" } }));
+  await run(WS_A, "build_flow", { ...PLAN, steps: changed, flow_id: f.id });
+  await inOrder(approvals, async (a) => {
+    const out = await approve(a);
+    assert.equal(out.ok, false, a.tool);
+    has(out.text, "changed after you were asked");
+  });
+  assert.equal(f.status, "DISABLED");
+  assert.equal(ap.seen.filter((x) => x.path === "/v1/sample-data/test-step").length, 0);
+  // Asked again, it runs. A test's own notes on a step don't count as a change.
+  await run(WS_A, "turn_on_flow", { flow_id: f.id });
+  f.trigger = { ...f.trigger, valid: true, settings: { ...(f.trigger!.settings as object), sampleData: { lastTestDate: "2027-01-01" } } };
+  assert.equal((await approve(approvals[2])).ok, true);
+  assert.equal(f.status, "ENABLED");
+  // One saved before approvals kept this still runs.
+  assert.equal((await approve({ ...approvals[0], seen: null })).ok, true);
 });
 
 test("another workspace's flow id is refused everywhere: tools, approvals and autopilot", async () => {

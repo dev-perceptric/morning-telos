@@ -75,6 +75,8 @@ export function routineJobHandlers(db: SupabaseClient, deps: RoutineDeps): Recor
       const r = await loadRoutine(db, ws, job.payload.routine);
       // Deleted or paused since it was queued: nothing to do.
       if (!r || !r.enabled) return { status: "done" };
+      // It ran again while this one waited, such as with Run now: once is enough.
+      if (r.last_run_at && Date.parse(r.last_run_at) > Date.parse(String(job.payload.slot))) return { status: "done" };
       const workspace = await loadWorkspace(db, ws);
       if (!workspace) return { status: "done" };
       const store = teamStore(db, ws);

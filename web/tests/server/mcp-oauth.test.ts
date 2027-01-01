@@ -196,6 +196,60 @@ test("refresh: renewing replaces both tokens; an old refresh token used later en
   assert.equal((await renew(String(next.body.refresh_token))).body.error, "invalid_grant");
 });
 
+/** The next `n` calls to a table answer with a database error. */
+function blip(table: string, n = 1) {
+  const from = db.from;
+  db.from = ((name: string) => {
+    const q = from(name);
+    if (name === table && n > 0) {
+      n -= 1;
+      q.then = (ok, bad) => Promise.resolve({ data: null, error: { message: "fetch failed" } }).then(ok, bad);
+    }
+    return q;
+  }) as typeof from;
+}
+
+test("token: a database hiccup is a temporary error, and the same code or refresh token still works after it", async () => {
+  for (const table of ["oauth_codes", "workspace_members", "oauth_clients", "oauth_tokens"]) {
+    const { id, code } = await codeFor();
+    const grant = { grant_type: "authorization_code", code, client_id: id, redirect_uri: CB, code_verifier: verifier };
+    blip(table);
+    const r = await swap(grant);
+    assert.deepEqual([r.status, r.body.error], [503, "server_error"], table);
+    assert.equal((await swap(grant)).status, OK, `${table}: the app's next try`);
+    assert.equal((await swap(grant)).body.error, "invalid_grant", "and only once");
+  }
+  db.tables.oauth_tokens = [];
+  const c = await connected();
+  const renew = { grant_type: "refresh_token", refresh_token: c.refresh, client_id: c.id };
+  blip("oauth_tokens");
+  const r = await swap(renew);
+  assert.deepEqual([r.status, r.body.error], [503, "server_error"]);
+  assert.equal((await swap(renew)).status, OK);
+});
+
+test("refresh: a copied token that can't be checked or ended yet is a temporary error, and ends the connection next time", async () => {
+  const c = await connected();
+  const renew = { grant_type: "refresh_token", refresh_token: c.refresh, client_id: c.id };
+  assert.equal((await swap(renew)).status, OK);
+  const row = db.tables.oauth_tokens[0];
+  row.refreshed_at = new Date(Date.now() - REUSE_GRACE - SECOND).toISOString();
+  blip("oauth_tokens", 1);
+  assert.equal((await swap(renew)).status, 503);
+  db.failNext.set("oauth_tokens", "connection reset");
+  assert.equal((await swap(renew)).status, 503);
+  assert.equal(row.revoked_at ?? null, null);
+  assert.equal((await swap(renew)).body.error, "invalid_grant");
+  assert.ok(row.revoked_at);
+});
+
+test("register: counts the address the proxy saw, whatever address the caller sends", async () => {
+  const from = (sent: string) => reg.POST(new Request(`${APP}/api/oauth/register`, { method: "POST", headers: { "x-forwarded-for": `${sent}, 203.0.113.9` }, body: JSON.stringify({ client_name: "App", redirect_uris: [CB] }) }));
+  const answers: number[] = [];
+  for (let i = 0; i < 21; i++) answers.push((await from(`10.9.9.${i}`)).status);
+  assert.deepEqual([answers[19], answers[20]], [CREATED, 429]);
+});
+
 test("refresh: a connection unused for 30 days has to connect again", async () => {
   const c = await connected();
   db.tables.oauth_tokens[0].refresh_expires_at = new Date(Date.now() - SECOND).toISOString();

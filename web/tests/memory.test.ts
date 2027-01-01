@@ -61,7 +61,20 @@ test("planRemember dedupes: the same words in another case or punctuation, or a 
   assert.deepEqual(planRemember(saved, "Closed on Monday"), { action: "add", fact: "Closed on Monday" }, "a different word is a different fact");
   assert.equal(planRemember(saved, "on").action, "same", "whole words only, and a word inside another fact counts");
   assert.equal(planRemember([mem("c", "Sun")], "Sunday hours are 9 to 1").action, "add", "a word that only starts the same isn't contained");
-  assert.equal(factKey("It's Ana's café!"), "it s ana s caf");
+  assert.equal(factKey("It's Ana's café!"), "it s ana s café");
+});
+
+test("planRemember: facts in any alphabet are saved, kept apart and matched", () => {
+  for (const fact of ["Мы закрыты по понедельникам", "月曜日は定休日です", "نحن مغلقون يوم الاثنين", "सोमवार को दुकान बंद रहती है"]) {
+    assert.deepEqual(planRemember([], fact), { action: "add", fact });
+    assert.deepEqual(planRemember([mem("a", fact)], `${fact}!`), { action: "same", id: "a" });
+  }
+  // The numbers match and the words don't, so these are different facts.
+  const hours = mem("a", "Открыты с 9 до 18");
+  assert.equal(planRemember([hours], "Доставка стоит 9 евро, до 18 кг").action, "add");
+  assert.equal(planRemember([mem("a", "Открыты с 9")], "Minimum order is 9 boxes").action, "add");
+  assert.deepEqual(planRemember([hours], "Открыты с 9 до 18 каждый день"), { action: "replace", id: "a", fact: "Открыты с 9 до 18 каждый день" });
+  assert.deepEqual(planRemember([], "!!! ???"), { action: "refuse", reason: MEMORY_MESSAGES.empty });
 });
 
 test("planRemember: memory full refuses a new fact, but a same or longer one still works", () => {

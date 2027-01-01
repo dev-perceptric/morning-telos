@@ -6,7 +6,7 @@
 import assert from "node:assert/strict";
 import { register } from "node:module";
 import { beforeEach, test } from "node:test";
-import { fakeDb } from "./fakeDb.ts";
+import { claimJobs, fakeDb } from "./fakeDb.ts";
 import { claude } from "./stubs/claude.ts";
 import { auth } from "./stubs/serverAuth.ts";
 
@@ -66,7 +66,7 @@ beforeEach(() => {
     queued++;
     return 0;
   };
-  db.rpcs.claim_jobs = () => db.tables.jobs.map((j) => ({ ...j }));
+  db.rpcs.claim_jobs = ({ n }) => claimJobs(db, Number(n));
   auth.db = db;
   auth.roles = new Map([
     [`editor1:${WS}`, "editor"],
@@ -89,7 +89,7 @@ beforeEach(() => {
 });
 
 const tick = () => worker.POST(new Request("https://app.test/api/worker", { method: "POST", headers: { authorization: `Bearer ${SECRET}` } }));
-const routineJob = (routine = R1, ws = WS) => ({ id: 7, kind: "run_routine", workspace_id: ws, payload: { routine, slot: "2026-11-16T14:00:00Z" }, attempts: 1, max_attempts: 1, locked_until: null });
+const routineJob = (routine = R1, ws = WS) => ({ id: 7, kind: "run_routine", workspace_id: ws, payload: { routine, slot: "2026-11-16T14:00:00Z" }, attempts: 0, max_attempts: 1, locked_until: null });
 const routine = () => db.tables.routines.find((r) => r.id === R1)!;
 
 /** Everything Telos can call with no products, apps, automations or lead search set up on the server. */
@@ -104,6 +104,19 @@ test("each worker tick queues due routines first, and a failure there doesn't st
   delete db.rpcs.queue_routine_runs;
   const again = await tick();
   assert.equal(again.status, 200);
+});
+
+test("run_routine: a run that waited isn't started when someone pressed Run now meanwhile", async () => {
+  routine().last_run_at = "2026-11-16T14:20:00+00:00";
+  db.tables.jobs = [routineJob()];
+  assert.deepEqual(await (await tick()).json(), { claimed: 1, done: 1, retry: 0, failed: 0 });
+  assert.equal(db.tables.threads.length, 0);
+  assert.equal(requests.length, 0);
+  // Queuing a run marks its own minute, which doesn't count.
+  routine().last_run_at = "2026-11-16T14:00:00+00:00";
+  db.tables.jobs = [routineJob()];
+  await tick();
+  assert.equal(db.tables.threads.length, 1);
 });
 
 test("run_routine: a new chat called Routine: <title>, the instruction as the message, and Telos answers", async () => {
@@ -195,6 +208,7 @@ test("run_routine skips with a note when the AI allowance is used up or the tria
   assert.equal(requests.length, 0);
   spent = 0;
   db.tables.workspaces[0].trial_ends_at = new Date(Date.now() - 864e5).toISOString();
+  db.tables.jobs = [routineJob()];
   await tick();
   assert.equal(routine().last_note, `Skipped. ${CAP_MESSAGES.trialOver}`);
   assert.equal(requests.length, 0);

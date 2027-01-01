@@ -14,7 +14,7 @@ import {
   emailBlock,
   emailThreadTitle,
   EMAIL_SAYS,
-  findTeamAddress,
+  findTeamAddresses,
   isAutomatic,
   isForward,
   messageIds,
@@ -84,8 +84,8 @@ test("addresses: the team address, with a thread token for replies, and parsing 
   assert.equal(parseTeamAddress("acme@evil.team.morningtelos.com", D), null);
   assert.equal(parseTeamAddress("acme+tshort@team.morningtelos.com", D), null, "a bad token is not ours");
   assert.equal(parseTeamAddress("-acme@team.morningtelos.com", D), null);
-  assert.deepEqual(findTeamAddress([["ana@x.com"], ["Bo <acme@team.morningtelos.com>"], []], D), { slug: "acme", token: null });
-  assert.equal(findTeamAddress([["ana@x.com"]], D), null);
+  assert.deepEqual(findTeamAddresses([["ana@x.com"], ["Bo <acme@team.morningtelos.com>"], ["bobs@team.morningtelos.com"]], D), [{ slug: "acme", token: null }, { slug: "bobs", token: null }]);
+  assert.deepEqual(findTeamAddresses([["ana@x.com"]], D), []);
 });
 
 test("addressOf and cleanSender read 'Name <address>' and plain addresses, lower case", () => {
@@ -117,6 +117,12 @@ test("sender allow-list: editors and up and extra senders may email; viewers and
     assert.deepEqual(senderVerdict({ kind: "member", user_id: "u1", role }), { ok: true, sender: { kind: "member", userId: "u1", role, canApprove: true } });
   }
   assert.deepEqual(senderVerdict({ kind: "extra", user_id: null, role: null }), { ok: true, sender: { kind: "extra" } });
+});
+
+test("authPassed: mail that fails its domain's own DMARC policy is refused, whatever DKIM says", () => {
+  assert.equal(authPassed({ spf: "pass", dkim: "pass", dmarc: "fail" }), false);
+  // No policy to check against, or the check itself didn't run: a DKIM signature by the From domain is enough.
+  for (const dmarc of ["gray", "processing_failed", "unknown", null]) assert.equal(authPassed({ spf: "fail", dkim: "pass", dmarc }), true, String(dmarc));
 });
 
 test("authPassed: only DKIM or DMARC proves the From address; SPF alone or a missing result doesn't", () => {

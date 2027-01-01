@@ -84,6 +84,8 @@ const GONE = [
   /(expired|revoked|inactive|disabled)[ _-]?(access[ _-]?|refresh[ _-]?)?(token|account|connection|credentials?|grant)/i,
   // "invalid_grant", "InvalidAuthenticationToken", "invalid authentication credentials".
   /invalid[ _-]?(access[ _-]?|refresh[ _-]?|auth[ _-]?)?(token|grant|authenticat|credentials?)/i,
+  // Salesforce's "INVALID_SESSION_ID: Session expired or invalid". Rejects "This Checkout Session has expired".
+  /invalid_session_id/i,
   // "Please reconnect", "re-authenticate", "reauthorize". Rejects "pre-authorized".
   /\b(reconnect|re-?auth)/i,
 ];

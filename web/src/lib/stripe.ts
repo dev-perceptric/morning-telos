@@ -58,6 +58,8 @@ export type Subscription = {
   /** When its free days end, or ended. */
   trial_end?: number | null;
   items: { data: { id: string; price: Price; current_period_start?: number }[] };
+  /** A change that waits for its payment (payment_behavior pending_if_incomplete). The rest still shows the old plan. */
+  pending_update?: object | null;
 };
 export type StripeEvent = { id: string; type: string; data: { object: Record<string, unknown> } };
 

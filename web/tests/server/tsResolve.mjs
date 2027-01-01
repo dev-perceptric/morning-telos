@@ -13,6 +13,8 @@ const STUBS = {
 };
 
 export async function resolve(specifier, context, next) {
+  // src/proxy.ts imports it the way Next's own bundler resolves it.
+  if (specifier === "next/server") return next("next/server.js", context);
   const s = specifier.startsWith("@/") ? new URL(specifier.slice(2), src).href : specifier;
   if ((s.startsWith(".") || s.startsWith("file:")) && context.parentURL?.startsWith(src.href)) {
     const url = new URL(s, context.parentURL).href.replace(/\.ts$/, "");

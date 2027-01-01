@@ -56,7 +56,7 @@ function mailClaude(env: Env): AskClaude | null {
 
 /** Why the workspace can't use AI right now (its plan ended, or it's out of credits), or null. */
 async function blocked(db: SupabaseClient, ws: string): Promise<string | null> {
-  const w = must(await db.from("workspaces").select("plan, status, trial_ends_at, period_start").eq("id", ws).maybeSingle(), "Plan wasn't read") as MeterWorkspace | null;
+  const w = must(await db.from("workspaces").select("plan, status, trial_ends_at, period_start, created_at").eq("id", ws).maybeSingle(), "Plan wasn't read") as MeterWorkspace | null;
   if (!w) return MAIL_MESSAGES.off;
   const spent = Number(must(await db.rpc("ai_spend", { p_ws: ws, p_since: spendWindowStart(w) }), "AI spend"));
   return aiBlock(w, spent, Date.now(), await topupBalance(db, ws))?.text ?? null;
@@ -171,7 +171,7 @@ async function readBox(db: SupabaseClient, box: BoxRow, o: MailServerOpts, onRea
     must(await db.from("mail_threads").delete().eq("mailbox_id", box.id).lt("last_at", new Date(Date.now() - KEEP_MS).toISOString()), "Old email wasn't cleared");
   } catch (e) {
     if (e instanceof MailPause) await save({ last_error: e.message.slice(0, MAX_ERROR), next_sync_at: new Date(Date.now() + PAUSE_MS).toISOString() });
-    else if (needsReconnect(e)) await save({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect });
+    else if (needsReconnect(e)) await signedOut(db, box);
     else {
       const failures = box.failures + 1;
       await save({ failures, last_error: MAIL_MESSAGES.busy, next_sync_at: nextSyncAt(failures, Date.now()) });
@@ -192,11 +192,12 @@ export function mailJobHandlers(db: SupabaseClient, o: MailServerOpts): Record<s
       await alertReady(db, box, ready, o);
       return { status: "done" };
     },
-    // A mailbox that's gone here is signed out at Composio too (the mailboxes_drop trigger queues it).
+    // A mailbox that's gone here is signed out at Composio too (the mailboxes_drop trigger queues it), and so is an app
+    // whose account couldn't be removed right away (dropOrQueue, src/lib/composio/store.ts).
     mailbox_drop: async (job) => {
       if (!composioOn(o.env)) return { status: "done" };
       const ok = await dropAccount(String(job.payload.account), { env: o.env, fetcher: o.fetch });
-      return ok ? { status: "done" } : { status: "retry", error: "Composio didn't remove a disconnected inbox's sign-in." };
+      return ok ? { status: "done" } : { status: "retry", error: "Composio didn't remove a disconnected sign-in." };
     },
   };
 }
@@ -244,9 +245,9 @@ export async function ownThread(db: SupabaseClient, q: Ask): Promise<{ box: BoxR
   return { box, thread: row.external_id };
 }
 
-/** Marks a mailbox signed out, and the answer that says so. */
+/** Marks a mailbox signed out (unless it was connected again meanwhile), and the answer that says so. */
 export async function signedOut(db: SupabaseClient, box: BoxRow): Promise<Answer> {
-  must(await db.from("mailboxes").update({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect }).eq("id", box.id), "Mailbox wasn't saved");
+  must(await db.from("mailboxes").update({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect, updated_at: new Date().toISOString() }).eq("id", box.id).eq("composio_account", box.composio_account), "Mailbox wasn't saved");
   return { status: 400, body: { error: MAIL_MESSAGES.reconnect } };
 }
 

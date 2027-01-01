@@ -62,8 +62,8 @@ export type Usage = {
   texting: boolean;
   /** A social account is connected. */
   social: boolean;
-  /** Emails already sent to this workspace lately, newest first. */
-  sent: { kind: string; at: string }[];
+  /** Emails already sent to this workspace lately, newest first. key: the DueEmail.periodKey it went out under. */
+  sent: { kind: string; key?: string; at: string }[];
 };
 
 export type Topic = {

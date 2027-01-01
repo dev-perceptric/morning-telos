@@ -17,6 +17,8 @@ export type Meeting = {
   title: string;
   start: string;
   end: string;
+  /** Google's all-day events. Their start and end are midnights with no time zone, so they're midnight where the person is. */
+  allDay?: true;
   guests: string[];
   link: string | null;
   approvalId: number | null;
@@ -24,6 +26,23 @@ export type Meeting = {
 
 const str = (v: unknown, max = 300) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 const isoOf = (v: unknown) => (typeof v === "string" && !Number.isNaN(Date.parse(v)) ? new Date(v).toISOString() : null);
+/** Midnight at the start of a Google all-day date ("2027-01-09"), with no time zone. */
+const dayStart = (v: unknown) => (typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) ? `${v}T00:00:00` : null);
+/** What a zone's clocks show at a moment, as if it were UTC. */
+const wallClock = (ms: number, zone: string) => Date.parse(`${new Date(ms).toLocaleString("sv-SE", { timeZone: zone }).replace(" ", "T")}Z`);
+/** A time written without a zone ("2027-01-08T14:00:00"), read in the one that goes with it. */
+function isoIn(v: unknown, zone: unknown): string | null {
+  const iso = isoOf(v);
+  if (!iso || typeof v !== "string" || typeof zone !== "string" || /(z|[+-]\d{2}:?\d{2})$/i.test(v.trim())) return iso;
+  const utc = Date.parse(`${v.trim()}Z`);
+  try {
+    // Twice, so a time near a clock change settles on the right side of it.
+    const first = utc - (wallClock(utc, zone) - utc);
+    return new Date(utc - (wallClock(first, zone) - first)).toISOString();
+  } catch {
+    return iso;
+  }
+}
 const obj = (v: unknown) => (v && typeof v === "object" && !Array.isArray(v) ? (v as Record<string, unknown>) : {});
 
 /** The first list in Composio's answer: Google puts events in `items`, Calendly in `collection`, some wrap it once more. */
@@ -47,8 +66,9 @@ export function googleMeetings(data: unknown, now: number): Meeting[] {
   for (const e of listIn(data)) {
     if (e.status === "cancelled") continue;
     const s = obj(e.start), en = obj(e.end);
-    const start = isoOf(s.dateTime) ?? isoOf(s.date);
-    const end = isoOf(en.dateTime) ?? isoOf(en.date) ?? start;
+    const allDay = !s.dateTime;
+    const start = isoOf(s.dateTime) ?? dayStart(s.date);
+    const end = isoOf(en.dateTime) ?? dayStart(en.date) ?? start;
     if (!start || !end) continue;
     const guests = (Array.isArray(e.attendees) ? e.attendees : [])
       .map(obj)
@@ -64,6 +84,7 @@ export function googleMeetings(data: unknown, now: number): Meeting[] {
       title: str(e.summary, 200) || (guests.length ? "Meeting" : "Busy"),
       start,
       end,
+      ...(allDay ? { allDay } : {}),
       guests,
       link: str(e.hangoutLink, 500) || meetLink(e.conferenceData) || null,
       approvalId: null,
@@ -104,10 +125,10 @@ export function waitingMeetings(rows: readonly ApprovalRow[]): Meeting[] {
   const out: Meeting[] = [];
   for (const r of rows) {
     if (r.status !== "pending" || r.product !== "googlecalendar" || r.tool !== "GOOGLECALENDAR_CREATE_EVENT" || !r.input) continue;
-    const start = isoOf(r.input.start_datetime);
+    const start = isoIn(r.input.start_datetime, r.input.timezone);
     if (!start) continue;
     const mins = (Number(r.input.event_duration_hour) || 0) * 60 + (Number(r.input.event_duration_minutes) || 0);
-    const end = isoOf(r.input.end_datetime) ?? new Date(Date.parse(start) + (mins || 30) * 60_000).toISOString();
+    const end = isoIn(r.input.end_datetime, r.input.timezone) ?? new Date(Date.parse(start) + (mins || 30) * 60_000).toISOString();
     const guests = (Array.isArray(r.input.attendees) ? r.input.attendees : []).map((a) => (typeof a === "string" ? a : str(obj(a).email, 200))).filter(Boolean);
     out.push({ key: `a:${r.id}`, source: "googlecalendar", id: null, status: "wait", title: str(r.input.summary, 200) || "Meeting", start, end, guests, link: null, approvalId: r.id });
   }

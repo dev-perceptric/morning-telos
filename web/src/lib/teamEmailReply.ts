@@ -1,6 +1,7 @@
 // The answer to a team email: sent from the workspace's address as "<Teammate> at Morning Telos", threaded with
 // In-Reply-To and References so it lands in the same conversation, with a reply-to that carries the chat's token, the
 // answer drawn by the email kit (src/lib/emailKit.ts), the approvals it prepared, and a link to the chat. Pure.
+import { cutText } from "./cutText.ts";
 import { renderEmail, type Block, type Email } from "./emailKit.ts";
 import { AGENTS, type AgentKey } from "./team.ts";
 import { replySubject, teamAddress, TEAM_EMAIL_MESSAGES } from "./teamEmail.ts";
@@ -24,7 +25,8 @@ export const MAX_REFERENCES = 20;
 export function replyHeaders(inReplyTo: string, earlier: string[]): Record<string, string> {
   const ids = [...new Set([...earlier, inReplyTo].filter((id) => /^<[^<>\s]{1,298}>$/.test(id)))];
   const refs = ids.length > MAX_REFERENCES ? [ids[0], ...ids.slice(-(MAX_REFERENCES - 1))] : ids;
-  return { "In-Reply-To": inReplyTo, References: refs.join(" ") };
+  // Auto-Submitted tells other mail robots, like a vacation reply, not to answer this (RFC 3834).
+  return { "In-Reply-To": inReplyTo, References: refs.join(" "), "Auto-Submitted": "auto-replied" };
 }
 
 export type ReplyInput = {
@@ -52,7 +54,7 @@ export function teamReplyEmail(r: ReplyInput): Email {
   const subject = replySubject(r.subject);
   return renderEmail({
     subject,
-    preview: r.text.replace(/[#*`>|_-]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 140) || `${god} answered your email.`,
+    preview: cutText(r.text.replace(/[#*`>|_-]+/g, " ").replace(/\s+/g, " ").trim(), 140) || `${god} answered your email.`,
     title: `${god} answered`,
     blocks,
     link: { label: "Open in Morning Telos", url: r.threadUrl },

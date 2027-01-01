@@ -175,7 +175,7 @@ export function meetingJobHandlers(db: SupabaseClient, o: { log: (m: string) => 
         notes: (input) => notes({ ...input, workspaceId: ws }),
         lostApp: async (app, e) => {
           if (!needsReconnect(e)) return false;
-          await markReconnect(db, ws, app, String((e as Error)?.message ?? e)).catch(() => {});
+          await markReconnect(db, ws, app, String((e as Error)?.message ?? e), conns.find((c) => c.toolkit === app)!.composio_account).catch(() => {});
           return true;
         },
         log: o.log,

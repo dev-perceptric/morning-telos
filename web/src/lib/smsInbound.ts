@@ -10,6 +10,7 @@
 // A text from a number nobody verified gets no answer. Only a count per day and reason is kept (sms_drops).
 // Pure: the database, Telnyx and the turn come in as deps. The server's are in src/lib/smsServer.ts.
 import type { ChatEvent } from "./agentLoop.ts";
+import { answerOnce, waitTurn, type Marks, type WaitDeps } from "./answerOnce.ts";
 import { runAlerts, type AlertCounts, type AlertPatch, type Role } from "./alerts.ts";
 import { channelTurn, THREAD_GAP_MS, threadTitle } from "./channelTurn.ts";
 import type { JobResult } from "./jobs.ts";
@@ -18,6 +19,8 @@ import {
   keywordOf,
   segmentsOf,
   SMS_DISCLOSURE,
+  SMS_FAILED,
+  SMS_TEXT_ONLY,
   smsAnswer,
   splitText,
   TEXTS_IN_PER_HOUR,
@@ -26,17 +29,20 @@ import {
   type TelnyxConfig,
 } from "./sms.ts";
 import { AGENTS } from "./team.ts";
-import { isStopError, verifyTelnyx } from "./telnyx.ts";
+import { isStopError, TelnyxError, verifyTelnyx } from "./telnyx.ts";
 
 const OK = 200;
+const BAD_REQUEST = 400;
 const FORBIDDEN = 403;
 const NOT_FOUND = 404;
+const TOO_MANY = 429;
+const SERVER_ERROR = 500;
 const HOUR = 3_600_000;
-const ERROR_CHARS = 300;
 export { THREAD_GAP_MS };
 export type { AlertCounts, AlertPatch, Role };
 
-export type InboundResult = { status: number; body: string };
+/** later: the answer, which the route runs after Telnyx has its 200. */
+export type InboundResult = { status: number; body: string; later?: () => Promise<void> };
 const ANSWERED: InboundResult = { status: OK, body: "" };
 
 export type InboundDeps = {
@@ -54,6 +60,8 @@ export type InboundDeps = {
   role: (workspaceId: string, userId: string) => Promise<Role | null>;
   /** queue_sms(): true when this call queued the job, false when it was already queued. */
   queue: (id: string, workspaceId: string, userId: string, body: string) => Promise<boolean>;
+  /** Runs the queued job right away (src/lib/jobsServer.ts runNow). */
+  run: (id: string, workspaceId: string) => Promise<void>;
   /** count_sms_drop(). Never throws to the caller. */
   drop: (reason: SmsDropReason) => Promise<void>;
 };
@@ -62,7 +70,7 @@ export type InboundDeps = {
 type TelnyxEvent = {
   data?: {
     event_type?: unknown;
-    payload?: { id?: unknown; text?: unknown; from?: { phone_number?: unknown }; to?: { phone_number?: unknown }[] | unknown };
+    payload?: { id?: unknown; text?: unknown; media?: unknown; from?: { phone_number?: unknown }; to?: { phone_number?: unknown }[] | unknown };
   };
 };
 
@@ -126,9 +134,10 @@ export async function handleSmsInbound(req: { body: string; signature: string | 
   const role = await d.role(who.workspace_id, who.user_id);
   if (!role) return dropped("not_member");
   if (role === "viewer") return dropped("viewer");
-  if (!body) return dropped("empty");
-  await d.queue(id, who.workspace_id, who.user_id, body);
-  return ANSWERED;
+  // A photo with no words is queued too, so the person hears that we only read text.
+  if (!body && !(Array.isArray(p.media) && p.media.length)) return dropped("empty");
+  const queued = await d.queue(id, who.workspace_id, who.user_id, body);
+  return queued ? { ...ANSWERED, later: () => d.run(id, who.workspace_id) } : ANSWERED;
 }
 
 // ─────────────── sending ───────────────
@@ -170,7 +179,8 @@ export async function deliver(d: DeliverDeps, to: Recipient, body: string): Prom
     }
     throw e;
   }
-  if (!to.welcomed) await d.welcomed(to.userId);
+  // The text went. When this isn't saved, the next one carries the rates line again.
+  if (!to.welcomed) await d.welcomed(to.userId).catch(() => {});
   return "sent";
 }
 
@@ -186,7 +196,7 @@ export type PhoneRow = {
   thread_at: string | null;
 };
 
-export type JobDeps = {
+export type JobDeps = WaitDeps & {
   appUrl: string;
   now: () => number;
   phoneOf: (userId: string) => Promise<PhoneRow | null>;
@@ -204,15 +214,16 @@ export type JobDeps = {
   /** Runs the team's turn on this chat. Every change waits for approval, since a text's sender can be faked. */
   runTurn: (workspaceId: string, threadId: string, text: string, emit: (e: ChatEvent) => void) => Promise<void>;
   deliver: (to: Recipient, body: string) => Promise<Delivery>;
+  /** How far this text's answer got. */
+  marks: Marks<string>;
   newId: () => string;
-  log: (message: string) => void;
 };
 
 /** A chat's title from the first text: its first words, or "Text from your phone". */
 export const smsThreadTitle = (body: string) => threadTitle(body, "Text from your phone");
 
-/** The worker's sms_in job. Once the words are saved it never runs the turn twice. */
-export async function processSms(job: { workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
+/** The worker's sms_in job. One answer for each text, in the order they came (src/lib/answerOnce.ts). */
+export async function processSms(job: { id: number; workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
   const ws = job.workspace_id;
   const userId = typeof job.payload.user_id === "string" ? job.payload.user_id : "";
   // message_sid (named in 049) holds Telnyx's message id.
@@ -223,43 +234,51 @@ export async function processSms(job: { workspace_id: string | null; payload: Re
     await d.drop(reason).catch(() => {});
     return { status: "done" };
   };
-  if (!body) return drop("empty");
-  const row = await d.phoneOf(userId);
+  const first = await d.phoneOf(userId);
   // The member removed their phone or pointed texts at another workspace since the text came in.
-  if (!row || row.workspace_id !== ws) return drop("not_member");
-  if (await d.isStopped(row.phone)) return drop("stopped");
+  if (!first || first.workspace_id !== ws) return drop("not_member");
+  if (await d.isStopped(first.phone)) return drop("stopped");
   const who = await d.member(ws, userId);
   if (!who) return drop("not_member");
   if (who.role === "viewer") return drop("viewer");
-  const now = d.now();
-  if ((await d.inboundSince(userId, new Date(now - HOUR).toISOString())) > TEXTS_IN_PER_HOUR) return drop("too_many");
+  const progress = await d.marks.read();
+  if (progress.answered) return { status: "done" };
+  let row = first;
+  if (!progress.started) {
+    if ((await d.inboundSince(userId, new Date(d.now() - HOUR).toISOString())) > TEXTS_IN_PER_HOUR) return drop("too_many");
+    await waitTurn(job.id, d);
+    // Read again: the text before may have started the chat, or the phone was removed since.
+    const now = await d.phoneOf(userId);
+    if (!now || now.workspace_id !== ws) return drop("not_member");
+    row = now;
+  }
 
-  const turn = await channelTurn(
-    { workspaceId: ws, userId, body, meta: { user: who.email ?? userId, sms: true }, thread: { id: row.thread_id, at: row.thread_at }, fallbackTitle: "Text from your phone", now },
-    { ...d, setThread: (threadId, at) => d.setThread(userId, threadId, at) },
-  );
-  const answer = turn.answer;
-  const threadId = turn.threadId;
-  if (!answer) {
-    d.log(`Text ${sid} in workspace ${ws}: the turn gave no answer to send.`);
-    return { status: "done" };
-  }
-  const text = smsAnswer({
-    name: AGENTS[answer.agent].god,
-    text: answer.text,
-    chatUrl: `${d.appUrl}/chat/${threadId}`,
-    approvals: turn.approvals,
-    approvalsUrl: `${d.appUrl}/approvals`,
+  return answerOnce<string>({
+    what: `Text ${sid}`,
+    marks: d.marks,
+    turn: async () => {
+      if (!body) return SMS_TEXT_ONLY;
+      const turn = await channelTurn(
+        { workspaceId: ws, userId, body, meta: { user: who.email ?? userId, sms: true }, thread: { id: row.thread_id, at: row.thread_at }, fallbackTitle: "Text from your phone", now: d.now() },
+        { ...d, setThread: (threadId, at) => d.setThread(userId, threadId, at) },
+      );
+      if (!turn.answer) return null;
+      return smsAnswer({
+        name: AGENTS[turn.answer.agent].god,
+        text: turn.answer.text,
+        chatUrl: `${d.appUrl}/chat/${turn.threadId}`,
+        approvals: turn.approvals,
+        approvalsUrl: `${d.appUrl}/approvals`,
+      });
+    },
+    failed: SMS_FAILED,
+    send: async (text) => {
+      const out = await d.deliver({ workspaceId: ws, userId, phone: row.phone, welcomed: Boolean(row.welcomed_at) }, text);
+      if (out !== "sent") await drop(out);
+    },
+    // Telnyx said no only when it gave an error. Without an answer, the text may be on its way.
+    maybeSent: (e) => e instanceof TelnyxError && e.status < BAD_REQUEST,
   });
-  try {
-    const out = await d.deliver({ workspaceId: ws, userId, phone: row.phone, welcomed: Boolean(row.welcomed_at) }, text);
-    if (out === "capped") return drop("capped");
-    if (out === "stopped") return drop("stopped");
-  } catch (err) {
-    // The turn ran and is in the chat. Running the job again would run it twice, so it fails here for staff to see.
-    return { status: "failed", error: `The answer to text ${sid} wasn't sent: ${String((err as Error)?.message ?? err).slice(0, ERROR_CHARS)}` };
-  }
-  return { status: "done" };
 }
 
 // ─────────────── alerts ───────────────
@@ -289,7 +308,7 @@ export type AlertDeps = {
   dayCounts: (workspaceId: string, since: string) => Promise<{ done: number; notes: number }>;
   /** sms_claim_approvals_alert(): true when no approvals text went to this member in the last hour. */
   claimApprovals: (userId: string) => Promise<boolean>;
-  mark: (userId: string, patch: AlertPatch) => Promise<void>;
+  mark: (userId: string, patch: AlertPatch, was: AlertPatch) => Promise<boolean>;
   deliver: (to: Recipient, body: string) => Promise<Delivery>;
   log: (message: string) => void;
 };
@@ -301,6 +320,8 @@ export async function runSmsAlerts(d: AlertDeps): Promise<AlertCounts> {
     rows: d.phones,
     blocked: (p) => d.isStopped(p.phone),
     send: async (p, body) => (await d.deliver({ workspaceId: p.workspace_id, userId: p.user_id, phone: p.phone, welcomed: Boolean(p.welcomed_at) }, body)) === "sent",
+    // Our own database, or Telnyx being busy or away. A number Telnyx refuses isn't tried every 5 minutes.
+    tryLater: (e) => !(e instanceof TelnyxError) || e.status === TOO_MANY || e.status >= SERVER_ERROR,
     label: "Text alerts",
   });
 }

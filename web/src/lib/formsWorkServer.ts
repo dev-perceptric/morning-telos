@@ -1,10 +1,10 @@
 // The connections and Composio calls behind Telos's Calendar tab (src/lib/formsWork.ts). Server only.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import * as Sentry from "@sentry/nextjs";
-import { AppSetupError, needsReconnect, runTool } from "./composio/actions.ts";
+import { AppSetupError, needsReconnect, runTool, unsure, unsureText } from "./composio/actions.ts";
 import { composioOn, composioUser } from "./composio/composio.ts";
 import { connectionsOf, markReconnect } from "./composio/store.ts";
-import type { CalSource } from "./formsWork.ts";
+import { SCREEN_ACTIONS, type CalSource } from "./formsWork.ts";
 
 export function log(message: string) {
   console.error(message);
@@ -15,6 +15,9 @@ const must = <T,>(r: { data: T | null; error: { message: string } | null }) => {
   if (r.error) throw new Error(r.error.message);
   return r.data as T;
 };
+
+/** What the tab may change. Each is tried once: after a timeout it may have gone through. Reads are tried again. */
+const CHANGES = new Set(Object.values(SCREEN_ACTIONS).flatMap((a) => Object.values(a)));
 
 const CAL: readonly string[] = ["googlecalendar", "calendly"];
 
@@ -27,11 +30,12 @@ export function formsData(db: SupabaseClient, ws: string) {
       const row = (await connectionsOf(db, ws)).find((c) => c.toolkit === toolkit);
       if (!row) throw new Error("Connect your calendar in Settings, Apps.");
       try {
-        return await runTool({ toolkit, account: row.composio_account, user: composioUser(ws) }, slug, args);
+        return await runTool({ toolkit, account: row.composio_account, user: composioUser(ws) }, slug, args, CHANGES.has(slug) ? { tries: 1 } : {});
       } catch (e) {
-        if (needsReconnect(e)) await markReconnect(db, ws, toolkit, e instanceof Error ? e.message : String(e)).catch(() => {});
+        if (needsReconnect(e)) await markReconnect(db, ws, toolkit, e instanceof Error ? e.message : String(e), row.composio_account).catch(() => {});
         if (e instanceof AppSetupError) throw e;
         log(`${slug} for workspace ${ws} failed: ${e instanceof Error ? e.message : String(e)}`);
+        if (CHANGES.has(slug) && unsure(e)) throw new Error(unsureText(toolkit));
         throw new Error("We couldn't reach your calendar right now. Try again in a few minutes.");
       }
     },

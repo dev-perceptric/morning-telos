@@ -30,8 +30,10 @@ export type Approval = {
   created_at: string;
   decided_at: string | null;
   finished_at: string | null;
+  /** For a change to something that can move on while it waits: a fingerprint of it as the owner saw it. */
+  seen?: string | null;
 };
-export type NewApproval = Pick<Approval, "workspace_id" | "thread_id" | "agent" | "product" | "tool" | "input" | "title" | "why">;
+export type NewApproval = Pick<Approval, "workspace_id" | "thread_id" | "agent" | "product" | "tool" | "input" | "title" | "why" | "seen">;
 
 // ─────────────── what counts as a change ───────────────
 
@@ -190,6 +192,26 @@ export async function decide(id: number, by: string, d: Decision, deps: DecideDe
   await quiet("the chat note", deps.note(ap, status === "done" ? APPROVAL_MESSAGES.note.done(ap.title) : APPROVAL_MESSAGES.note.failed(ap.title), status));
   await quiet("the activity line", deps.activity(ap, `${status === "done" ? "finished" : "couldn't finish"}: ${ap.title}`));
   return { status: 200, body: { status, result: clip(result, 4000) } };
+}
+
+// ─────────────── reading the answer on a screen ───────────────
+
+/** The approval was decided and its change didn't work, or only some of several did. The screen reloads its list. */
+export class ApprovalFailed extends Error {}
+
+/** The route's answer to a decision. It answers 200 even when the change itself didn't work: that throws here. */
+export function decisionWorked<T extends { status?: ApprovalStatus; result?: string }>(out: T): T {
+  if (out.status === "failed") throw new ApprovalFailed(out.result || "It didn't work.");
+  return out;
+}
+
+/** Approves every one, even after one fails, then throws one line saying how many went. `did` is like "Sent". */
+export async function approveAll(ids: number[], approve: (id: number) => Promise<unknown>, did: string): Promise<void> {
+  const errors: unknown[] = [];
+  for (const id of ids) await approve(id).catch((e: unknown) => errors.push(e));
+  if (!errors.length) return;
+  if (ids.length === 1) throw errors[0];
+  throw new ApprovalFailed(`${did} ${ids.length - errors.length}. ${errors.length} didn't go.`);
 }
 
 // ─────────────── editing the details ───────────────

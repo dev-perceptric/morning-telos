@@ -94,7 +94,13 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
       update: (p: Row) => ((op = "update"), (payload = p), q),
       upsert: (p: Row, o: { onConflict: string }) => ((op = "upsert"), (payload = p), (conflict = o.onConflict.split(",").map((k) => k.trim())), q),
       delete: () => ((op = "delete"), q),
-      eq: (c: string, v: unknown) => (filters.push((r) => r[c] === v), q),
+      // "payload->>id" reads inside a jsonb column as text, like PostgREST.
+      eq: (c: string, v: unknown) => {
+        const [col, key] = c.split("->>");
+        filters.push((r) => (key ? String((r[col] as Row | null)?.[key]) === v : r[col] === v));
+        return q;
+      },
+      neq: (c: string, v: unknown) => (filters.push((r) => r[c] !== v), q),
       is: (c: string, v: unknown) => (filters.push((r) => (r[c] ?? null) === v), q),
       in: (c: string, vs: unknown[]) => (filters.push((r) => vs.includes(r[c])), q),
       // Compares as strings, which is right for ISO times and same-length ids.
@@ -156,4 +162,14 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
   };
 
   return { tables, writes, failNext, rpcs, from, rpc, storage, objects, store };
+}
+
+/** claim_jobs (supabase/068_jobs_and_messages.sql) over a fake jobs table: due, not done, not held, with tries left. Each claim is its own run. */
+export function claimJobs(db: { tables: Record<string, Row[]> }, n: number) {
+  const now = new Date().toISOString();
+  const due = (db.tables.jobs ?? []).filter((j) => !j.done_at && String(j.run_at ?? "") <= now && String(j.locked_until ?? "") < now && Number(j.attempts ?? 0) < Number(j.max_attempts ?? 5));
+  return due.slice(0, n).map((j) => {
+    Object.assign(j, { attempts: Number(j.attempts ?? 0) + 1, locked_until: new Date(Date.now() + 5 * 60_000).toISOString(), run_id: crypto.randomUUID() });
+    return { max_attempts: 5, ...j };
+  });
 }

@@ -10,6 +10,7 @@
 
 import type Anthropic from "@anthropic-ai/sdk";
 import { hideNames } from "./cards.ts";
+import { cutText } from "./cutText.ts";
 import { MODELS } from "./models.ts";
 import { AGENTS, LEAD } from "./team.ts";
 
@@ -62,7 +63,7 @@ const ELLIPSIS = "...";
 
 const clip = (s: string, n = TITLE_CLIP) => {
   const one = String(s ?? "").replace(SPACES, " ").trim();
-  return one.length > n ? `${one.slice(0, n - ELLIPSIS.length)}${ELLIPSIS}` : one;
+  return one.length > n ? `${cutText(one, n - ELLIPSIS.length)}${ELLIPSIS}` : one;
 };
 
 /**

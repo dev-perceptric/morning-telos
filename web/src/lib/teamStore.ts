@@ -9,6 +9,7 @@ import { HISTORY } from "./agentLoop.ts";
 import { storedFiles } from "./attachments.ts";
 import { brandTone, type BrandRow } from "./brand.ts";
 import { meterWorkspace, recordAiUsage, topupBalance } from "./aiUsageDb.ts";
+import { cutText } from "./cutText.ts";
 import { meterCap, type MeterWorkspace } from "./meter.ts";
 import { isModelChoice } from "./models.ts";
 import { isAgentKey, type AgentKey } from "./team.ts";
@@ -26,7 +27,7 @@ const must = <T>(r: { data: T; error: { message: string } | null }): T => {
  * A brand that can't be read (021_brand.sql not run yet, a hiccup) only leaves the tone out.
  */
 export async function loadWorkspace(db: SupabaseClient, id: string): Promise<TeamWorkspace | null> {
-  const row = must(await db.from("workspaces").select("id, name, website, timezone, plan, status, trial_ends_at, period_start").eq("id", id).maybeSingle()) as TeamWorkspace | null;
+  const row = must(await db.from("workspaces").select("id, name, website, timezone, plan, status, trial_ends_at, period_start, created_at").eq("id", id).maybeSingle()) as TeamWorkspace | null;
   if (!row) return null;
   const brand = await db.from("brand_kits").select("tone, use_brand").eq("workspace_id", id).maybeSingle();
   return { ...row, tone: brand.error ? null : brandTone(brand.data as Pick<BrandRow, "tone" | "use_brand"> | null) };
@@ -54,7 +55,7 @@ export function threadTitle(text: string): string {
   // Leading @teammates, /skills and a use case's "Start:" say who and how, not what the chat is about.
   const one = raw.replace(/^(?:(?:@[a-z]+|\/[a-z0-9-]+)[,:]?\s+)+/i, "").replace(/^start:\s*/i, "").trim() || raw;
   if (one.length <= 70) return one;
-  const cut = one.slice(0, 70);
+  const cut = cutText(one, 70);
   const space = cut.lastIndexOf(" ");
   return `${(space > 40 ? cut.slice(0, space) : cut).trim()}...`;
 }

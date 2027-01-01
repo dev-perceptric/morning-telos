@@ -24,12 +24,12 @@ const THEIRS = "chrome-extension://ponmlkjihgfedcbaponmlkjihgfedcba";
 process.env.EXTENSION_IDS = ID;
 process.env.SUPABASE_PUBLISHABLE_KEY = "sb_publishable_test_key";
 
-type Call = { url: string; method: string; headers: Headers; body: string };
+type Call = { url: string; method: string; headers: Headers; body: string; signal: AbortSignal | null | undefined };
 const calls: Call[] = [];
 let verifyAnswer: { status: number; body: unknown } = { status: 200, body: { access_token: "h.p.s", refresh_token: "refresh123", expires_at: 2_000_000_000, user: { id: "editor1" } } };
 globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) => {
   const url = String(input instanceof Request ? input.url : input);
-  calls.push({ url, method: init?.method ?? "GET", headers: new Headers(init?.headers), body: String(init?.body ?? "") });
+  calls.push({ url, method: init?.method ?? "GET", headers: new Headers(init?.headers), body: String(init?.body ?? ""), signal: init?.signal });
   if (url === "https://db.test/auth/v1/verify") return Response.json(verifyAnswer.body, { status: verifyAnswer.status });
   throw new Error(`test tried to reach ${url}`);
 }) as typeof fetch;
@@ -201,6 +201,7 @@ test("connect makes this browser its own session for the signed-in person and ha
   assert.equal(calls[0].url, "https://db.test/auth/v1/verify");
   assert.equal(calls[0].headers.get("apikey"), "sb_publishable_test_key");
   assert.deepEqual(JSON.parse(calls[0].body), { type: "magiclink", token_hash: "hashed123" });
+  assert.ok(calls[0].signal, "gives up when Supabase doesn't answer");
 });
 
 test("connect needs a signed-in person, and no extension may call it", async () => {
@@ -254,10 +255,12 @@ test("thread: one chat of the workspace, with the page and approvals on each mes
   assert.deepEqual(await res.json(), {
     title: "Menu ideas",
     messages: [
-      { id: 1, role: "user", agent: null, content: "What about this page?", error: false, page: { url: "https://a.com", title: "A" }, approvals: [] },
-      { id: 2, role: "agent", agent: "chief", content: "Looks good.", error: false, page: null, approvals: [{ id: 1, title: "Create posts" }] },
+      { id: 1, role: "user", agent: null, content: "What about this page?", error: false, stopped: false, page: { url: "https://a.com", title: "A" }, approvals: [] },
+      { id: 2, role: "agent", agent: "chief", content: "Looks good.", error: false, stopped: false, page: null, approvals: [{ id: 1, title: "Create posts" }] },
     ],
   });
+  db.tables.messages[1].meta = { stopped: true };
+  assert.equal((await (await get("thread", "viewer1", `?workspaceId=${WS}&id=${THREAD}`)).json()).messages[1].stopped, true, "a reply that was cut off says so");
   assert.equal((await get("thread", "viewer1", `?workspaceId=${WS}&id=${OTHER_THREAD}`)).status, 404, "another workspace's chat");
   assert.equal((await get("thread", "viewer1", `?workspaceId=${WS}&id=nope`)).status, 404);
   assert.equal((await get("thread", "owner2", `?workspaceId=${WS}&id=${THREAD}`)).status, 403);

@@ -197,6 +197,37 @@ test("disconnect: admins remove it here and at Composio; editors can't; another 
   assert.equal((await post("disconnect", "owner1", { workspaceId: WS, id: C1 })).status, 404);
 });
 
+test("disconnect: when Composio can't remove the account yet, the worker is asked to finish it", async () => {
+  const C1 = "33333333-2222-4333-8444-000000000001";
+  const mine = composio.addAccount(ME, "gmail");
+  db.tables.jobs = [];
+  db.tables.app_connections.push(conn({ id: C1, composio_account: mine }));
+  composio.failNext.push({ path: /connected_accounts/, status: 503 });
+  assert.equal((await post("disconnect", "owner1", { workspaceId: WS, id: C1 })).status, 200);
+  assert.deepEqual(db.tables.app_connections, []);
+  assert.deepEqual(db.tables.jobs, [{ kind: "mailbox_drop", payload: { account: mine } }]);
+  const { mailJobHandlers } = await import("../../src/lib/mailServer.ts");
+  assert.deepEqual(await mailJobHandlers(db as never, { log: () => {} }).mailbox_drop({ id: 1, kind: "mailbox_drop", workspace_id: null, payload: { account: mine }, attempts: 1, max_attempts: 5 }), { status: "done" });
+  assert.deepEqual(composio.accounts, []);
+  // An account that's already gone at Composio leaves nothing to finish.
+  db.tables.jobs = [];
+  db.tables.app_connections.push(conn({ id: C1, composio_account: "ca_gone" }));
+  assert.equal((await post("disconnect", "owner1", { workspaceId: WS, id: C1 })).status, 200);
+  assert.deepEqual(db.tables.jobs, []);
+});
+
+test("the way back: a replaced account Composio can't remove yet is finished by the worker too", async () => {
+  const old = composio.addAccount(ME, "gmail");
+  db.tables.jobs = [];
+  db.tables.app_connections.push(conn({ composio_account: old }));
+  const id = composio.addAccount(ME, "gmail");
+  const real = composio.fetch;
+  composio.fetch = (async (u: RequestInfo | URL, init?: RequestInit) => (init?.method === "DELETE" ? new Response("{}", { status: 503 }) : real(u, init))) as typeof fetch;
+  assert.equal(where(await comeBack({ state: signState(envKeyring(), { ws: WS, user: "admin1", toolkit: "gmail" }), status: "success", connected_account_id: id })).app, "connected");
+  assert.equal(db.tables.app_connections[0].composio_account, id);
+  assert.deepEqual(db.tables.jobs, [{ kind: "mailbox_drop", payload: { account: old } }]);
+});
+
 // ─────────────── an approved app change ───────────────
 
 test("approving an app change runs it on the workspace's account after checking again; a disconnected app is refused", async () => {

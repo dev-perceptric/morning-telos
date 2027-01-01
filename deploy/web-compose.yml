@@ -3,15 +3,26 @@
 # GitHub Actions builds the image and deploys it to the OVH server on every push to main (.github/workflows/build-images.yml
 # runs deploy/deploy-web.sh over SSH). By hand: ./deploy-web.sh in this folder on the server.
 # Keys come from the server's environment, with the names in web/.env.example. Never put a value in this file.
+
+# Each container's log is kept to 5 files of 10 MB, so logs can't fill the server's disk.
+x-logs: &logs
+  driver: json-file
+  options: { max-size: "10m", max-file: "5" }
+
 services:
   web-new:
     image: ghcr.io/dev-perceptric/morningtelos-web:latest
     pull_policy: always
     restart: unless-stopped
+    logging: *logs
     # A deploy waits this long for replies and jobs in progress to finish, then stops the app. Nobody can use the app
     # meanwhile, so it's short: a reply cut off after it gets a Retry button. deploy-web.sh sets the same for an older
     # copy of this file.
     stop_grace_period: 30s
+    # So a leak in the app restarts the app, and never takes the memory of the database next to it. Under load the app
+    # took about 0.6 GB, so this is far above what it needs. The other services have no limit: a database stopped halfway
+    # is worse than a slow one.
+    mem_limit: 4g
     # Server-side calls to the database go straight to this VPS (Traefik), not out through public DNS.
     # A first lookup made before db.morningtelos.com existed stayed cached for an hour and broke the worker.
     extra_hosts:
@@ -114,6 +125,7 @@ services:
   cron:
     image: alpine:3.20
     restart: unless-stopped
+    logging: *logs
     depends_on: [web-new]
     environment:
       CRON_SECRET: ${CRON_SECRET:-}
@@ -139,6 +151,7 @@ services:
     image: ghcr.io/dev-perceptric/morningtelos-backup:latest
     pull_policy: always
     restart: unless-stopped
+    logging: *logs
     init: true
     networks: [sb-morningtelos, automations]
     extra_hosts:
@@ -167,6 +180,7 @@ services:
     image: activepieces/activepieces:0.95.0
     profiles: [automations]
     restart: unless-stopped
+    logging: *logs
     depends_on: [activepieces-db, activepieces-redis]
     networks: [default, automations]
     environment:
@@ -200,6 +214,7 @@ services:
     image: postgres:16-alpine
     profiles: [automations]
     restart: unless-stopped
+    logging: *logs
     networks: [automations]
     environment:
       POSTGRES_DB: activepieces
@@ -212,6 +227,7 @@ services:
     image: redis:7-alpine
     profiles: [automations]
     restart: unless-stopped
+    logging: *logs
     networks: [automations]
     volumes:
       - activepieces-redis:/data

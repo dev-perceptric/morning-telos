@@ -4,6 +4,10 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { bookingLine, bookingProblem, cleanBooking, daysText, DEFAULT_BOOKING } from "../src/lib/booking.ts";
 import { calendlyMeetings, FORMS_MESSAGES, formsAct, formsMeetings, formsSummary, googleMeetings, listIn, SCREEN_ACTIONS, waitingMeetings } from "../src/lib/formsWork.ts";
+import { formsData } from "../src/lib/formsWorkServer.ts";
+import { composioUser } from "../src/lib/composio/composio.ts";
+import { BASE, fakeComposio, KEY } from "./fakeComposio.ts";
+import { fakeDb } from "./server/fakeDb.ts";
 
 const rank = { viewer: 1, editor: 2, admin: 3, owner: 4 };
 const gateAt = (role: keyof typeof rank) => async (min: keyof typeof rank) =>
@@ -45,6 +49,32 @@ test("googleMeetings: meetings with guests, busy time without, done once over, c
     ],
   );
   assert.equal(m[0].start, "2027-01-07T15:00:00.000Z");
+});
+
+test("an all-day event stays on its own day in every time zone", () => {
+  const day = googleMeetings({ items: [GOOGLE.items[4]] }, NOW)[0];
+  const was = process.env.TZ;
+  try {
+    for (const tz of ["America/Chicago", "Pacific/Auckland", "UTC"]) {
+      process.env.TZ = tz;
+      assert.deepEqual([new Date(day.start).getDate(), new Date(day.start).getHours(), new Date(day.end).getDate()], [9, 0, 10], tz);
+    }
+  } finally {
+    if (was === undefined) delete process.env.TZ;
+    else process.env.TZ = was;
+  }
+  assert.equal(day.allDay, true);
+  assert.equal(googleMeetings(GOOGLE, NOW)[0].allDay, undefined);
+});
+
+test("a waiting invite's time is read in the time zone it names", () => {
+  const invite = (input: Record<string, unknown>) => waitingMeetings([{ id: 1, product: "googlecalendar", tool: "GOOGLECALENDAR_CREATE_EVENT", status: "pending", input }])[0];
+  const m = invite({ start_datetime: "2027-01-08T14:00:00", end_datetime: "2027-01-08T15:00:00", timezone: "America/Chicago" });
+  assert.deepEqual([m.start, m.end], ["2027-01-08T20:00:00.000Z", "2027-01-08T21:00:00.000Z"]);
+  assert.equal(invite({ start_datetime: "2027-07-08T14:00:00", timezone: "America/Chicago" }).start, "2027-07-08T19:00:00.000Z");
+  // A time that says its own zone keeps it, and an unknown zone changes nothing.
+  assert.equal(invite({ start_datetime: "2027-01-08T14:00:00Z", timezone: "America/Chicago" }).start, "2027-01-08T14:00:00.000Z");
+  assert.equal(invite({ start_datetime: "2027-01-08T14:00:00Z", timezone: "Nowhere" }).start, "2027-01-08T14:00:00.000Z");
 });
 
 test("calendlyMeetings: every active booking is a meeting, with its id from the uri", () => {
@@ -217,4 +247,30 @@ test("bookingLine is the plain rule Cleo gets", () => {
     "Booking rules from the owner: book meetings Monday to Friday, 9:00 AM to 5:00 PM (America/Chicago time). Meetings are 30 minutes, with 15 minutes between them. Never book outside these rules unless the person asks.",
   );
   assert.equal(bookingLine({ days: [2, 4], start: "13:00", end: "15:30", length: 60, gap: 0 }), "Booking rules from the owner: book meetings Tuesday and Thursday, 1:00 PM to 3:30 PM. Meetings are 60 minutes. Never book outside these rules unless the person asks.");
+});
+
+// ─────────────── the calls behind the tab (src/lib/formsWorkServer.ts) ───────────────
+
+test("a calendar change that gets no answer is tried once and says to check first; a read is tried again", async () => {
+  const WS = "11111111-2222-4333-8444-555555555555";
+  const keys = { COMPOSIO_API_KEY: KEY, COMPOSIO_BASE_URL: BASE };
+  const was = { fetch: globalThis.fetch, env: { ...process.env } };
+  const c = fakeComposio();
+  const db = fakeDb();
+  db.tables.app_connections = [{ id: "r1", workspace_id: WS, toolkit: "googlecalendar", composio_account: c.addAccount(composioUser(WS), "googlecalendar"), status: "active" }];
+  Object.assign(process.env, keys);
+  globalThis.fetch = c.fetch;
+  try {
+    const { run } = formsData(db as never, WS);
+    c.failNext.push({ path: /DELETE_EVENT/, status: 504 });
+    await assert.rejects(run("googlecalendar", "GOOGLECALENDAR_DELETE_EVENT", { event_id: "e1" }), /^Error: We didn't hear back from Google Calendar\. It may have gone through\. Check Google Calendar before trying again\.$/);
+    assert.equal(c.calls.length, 1);
+    c.failNext.push({ path: /EVENTS_LIST/, status: 504 });
+    assert.ok(await run("googlecalendar", "GOOGLECALENDAR_EVENTS_LIST", {}));
+    assert.equal(c.calls.length, 3);
+  } finally {
+    globalThis.fetch = was.fetch;
+    for (const k of Object.keys(keys)) delete process.env[k];
+    Object.assign(process.env, was.env);
+  }
 });

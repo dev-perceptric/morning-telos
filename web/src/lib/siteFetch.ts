@@ -7,16 +7,17 @@ import { lookup as dnsLookup, type LookupAddress } from "node:dns";
 import { isIP } from "node:net";
 import { Agent, fetch as undiciFetch } from "undici";
 
-/** Each page: at most 10 seconds and 300 KB. */
+/** Each page: at most 10 seconds and 1 MB. */
 export const PAGE_TIMEOUT_MS = 10_000;
-export const PAGE_MAX_BYTES = 300 * 1024;
+export const PAGE_MAX_BYTES = 1_000_000;
 const MAX_REDIRECTS = 5;
 export const UA = "Mozilla/5.0 (compatible; MorningTelosBot/1.0; +https://morningtelos.com/)";
 
 /**
  * True for addresses we never connect to: this machine (127/8, ::1), private networks (10/8, 172.16/12, 192.168/16,
  * fc00::/7), link-local and cloud metadata (169.254/16, fe80::/10), carrier NAT (100.64/10), benchmark (198.18/15),
- * "this network" (0/8, ::) and multicast or reserved (224/4 and up, ff00::/8). IPv4 inside IPv6 is checked as IPv4.
+ * "this network" (0/8, ::) and multicast or reserved (224/4 and up, ff00::/8). IPv4 inside IPv6 is checked as IPv4
+ * (mapped, translated and 6to4 addresses).
  * Anything that isn't an IP address counts as blocked.
  */
 export function privateIp(ip: string): boolean {
@@ -26,16 +27,16 @@ export function privateIp(ip: string): boolean {
     return a === 0 || a === 10 || a === 127 || (a === 100 && b >= 64 && b <= 127) || (a === 169 && b === 254) || (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) || (a === 198 && (b === 18 || b === 19)) || a >= 224;
   }
   if (isIP(v) !== 6) return true;
-  if (v === "::" || v === "::1") return true;
-  // ::ffff:127.0.0.1 and ::ffff:7f00:1 (IPv4-mapped), and the old ::127.0.0.1 form.
-  const dotted = v.match(/^::(?:ffff:)?(\d+\.\d+\.\d+\.\d+)$/);
-  if (dotted) return privateIp(dotted[1]);
-  const hex = v.match(/^::ffff:([0-9a-f]{1,4}):([0-9a-f]{1,4})$/);
-  if (hex) {
-    const hi = parseInt(hex[1], 16);
-    const lo = parseInt(hex[2], 16);
-    return privateIp(`${hi >> 8}.${hi & 255}.${lo >> 8}.${lo & 255}`);
-  }
+  // The eight groups, however the address was written.
+  const [left, right] = new URL(`http://[${v}]`).hostname.slice(1, -1).split("::").map((s) => (s ? s.split(":") : []));
+  const g = [...left, ...(right ? Array<string>(8 - left.length - right.length).fill("0") : []), ...(right ?? [])].map((x) => parseInt(x, 16));
+  const v4 = (hi: number, lo: number) => privateIp(`${hi >> 8}.${hi & 255}.${lo >> 8}.${lo & 255}`);
+  const start = g.slice(0, 6).map((n) => n.toString(16)).join(":");
+  // ::127.0.0.1, ::ffff:127.0.0.1, ::ffff:0:127.0.0.1 and 64:ff9b::127.0.0.1 (:: and ::1 are in the first).
+  if (["0:0:0:0:0:0", "0:0:0:0:0:ffff", "0:0:0:0:ffff:0", "64:ff9b:0:0:0:0"].includes(start)) return v4(g[6], g[7]);
+  // 6to4 carries it after 2002, and 64:ff9b:1::/48 is for a private network's own use.
+  if (g[0] === 0x2002) return v4(g[1], g[2]);
+  if (start.startsWith("64:ff9b:1:")) return true;
   // fc00::/7 (fc and fd), fe80::/10 (fe8 to feb), ff00::/8.
   return /^(fc|fd|fe[89ab]|ff)/.test(v);
 }
@@ -111,10 +112,18 @@ export function allowedUrl(raw: string): URL | null {
   return u;
 }
 
-/** Read the body up to max bytes. Returns the text and whether it was cut short. */
-async function readCapped(body: ReadableStream<Uint8Array> | null, max: number): Promise<{ text: string; cut: boolean }> {
-  const { bytes, cut } = await readBytes(body, max);
-  return { text: new TextDecoder().decode(bytes), cut };
+/** A page's text, in the encoding its first bytes, its content-type header or its own head names. UTF-8 when that's unknown. */
+function decodePage(bytes: Buffer, type: string): string {
+  const head = bytes.subarray(0, 4096).toString("latin1");
+  const bom = head.startsWith("\u00ff\u00fe") ? "utf-16le" : head.startsWith("\u00fe\u00ff") ? "utf-16be" : head.startsWith("\u00ef\u00bb\u00bf") ? "utf-8" : null;
+  const named = bom ?? /charset\s*=\s*["']?([\w:-]+)/i.exec(type)?.[1];
+  // A head we could read as single bytes isn't UTF-16, whatever it says.
+  const said = /<meta\b[^>]*?charset\s*=\s*["']?([\w:-]+)/i.exec(head)?.[1] ?? /^\s*<\?xml\b[^>]*?encoding\s*=\s*["']([\w:-]+)/i.exec(head)?.[1];
+  try {
+    return new TextDecoder(named ?? (said && !/^utf-?16/i.test(said) ? said : "utf-8")).decode(bytes);
+  } catch {
+    return new TextDecoder().decode(bytes);
+  }
 }
 
 /** Read the body up to max bytes, as bytes. */
@@ -151,7 +160,7 @@ function failure(url: string, e: unknown): Page {
 }
 
 /**
- * GET one web page: redirects followed by hand (each one checked again), 10 seconds, 300 KB. Only HTML or plain
+ * GET one web page: redirects followed by hand (each one checked again), 10 seconds, 1 MB. Only HTML or plain
  * text pages are read. Never throws.
  */
 export async function fetchPage(url: string, o: { fetch?: PageFetch; timeoutMs?: number; maxBytes?: number } = {}): Promise<Page> {
@@ -180,8 +189,8 @@ export async function fetchPage(url: string, o: { fetch?: PageFetch; timeoutMs?:
         await res.body?.cancel().catch(() => {});
         return { ok: false, url: current, status: res.status, error: "That page isn't a web page.", retryable: false };
       }
-      const { text, cut } = await readCapped(res.body, o.maxBytes ?? PAGE_MAX_BYTES);
-      return { ok: true, url: current, status: res.status, html: text, cut };
+      const { bytes, cut } = await readBytes(res.body, o.maxBytes ?? PAGE_MAX_BYTES);
+      return { ok: true, url: current, status: res.status, html: decodePage(bytes, type), cut };
     } catch (e) {
       return failure(current, e);
     }

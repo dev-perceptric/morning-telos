@@ -74,6 +74,9 @@ test("ai_80 goes once per allowance period at 80% or more", () => {
   const paid: LifecycleWorkspace = { id: "w2", plan: "pro", status: "active", trial_ends_at: "2026-10-01T00:00:00Z", period_start: "2026-11-10T08:00:00.000Z", timezone: "UTC" };
   assert.deepEqual(dueEmails(paid, { now: T("2026-11-20T12:00:00Z"), spentUsd: 41 }), [{ kind: "ai_80", periodKey: "pro:2026-11-10" }]);
   assert.deepEqual(kinds(paid, "2026-11-20T12:00:00Z", 39), []);
+  // A longer trial, or a plan picked during it, is still the same allowance, so the email doesn't go again.
+  assert.equal(allowancePeriod({ ...trial, trial_ends_at: "2026-12-30T21:30:00.000Z" }, T("2026-11-20T12:00:00Z")), "trial:2026-11-16");
+  assert.deepEqual(dueEmails({ ...trial, plan: "max", period_start: "2026-11-18T00:00:00Z" }, { now: T("2026-11-20T12:00:00Z"), spentUsd: 4 }), [{ kind: "ai_80", periodKey: "trial:2026-11-16" }]);
   // A stale period_start (a missed webhook) keys by month, so it never goes out every day.
   assert.equal(allowancePeriod({ ...paid, period_start: "2026-08-01T00:00:00Z" }, T("2026-11-20T12:00:00Z")), "pro:2026-11");
   assert.equal(allowancePeriod({ ...paid, period_start: "2026-08-01T00:00:00Z" }, T("2026-11-21T12:00:00Z")), "pro:2026-11");

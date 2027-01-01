@@ -26,6 +26,11 @@ export const LIVE_WORDS = {
   retry: "Retry",
   stop: "Stop",
   stopped: "Stopped",
+  working: `${AGENTS[LEAD].god} is working`,
+  earlier: "Show earlier",
+  dropped: "The connection dropped. Your message is saved, so you can try again.",
+  notSent: "The connection dropped. Check it and send your message again.",
+  noAnswer: "No answer came back for your last message. You can try again.",
 };
 
 /** The state right after Send. */

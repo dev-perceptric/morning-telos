@@ -21,6 +21,7 @@ const checkout = await import("../../src/app/api/billing/checkout/route.ts");
 const portal = await import("../../src/app/api/billing/portal/route.ts");
 const credits = await import("../../src/app/api/billing/credits/route.ts");
 const { effectivePlan } = await import("../../src/lib/plans.ts");
+const { creditsResetAt } = await import("../../src/lib/meter.ts");
 
 // ─────────────── fake Stripe ───────────────
 
@@ -36,6 +37,7 @@ type Sub = {
 const PRICES = [
   { id: "price_base_live", lookup_key: "morningtelos_base_month", unit_amount: 5900, recurring: { interval: "month" } },
   { id: "price_pro_live", lookup_key: "morningtelos_pro_month", unit_amount: 14900, recurring: { interval: "month" } },
+  { id: "price_max_live", lookup_key: "morningtelos_max_month", unit_amount: 29500, recurring: { interval: "month" } },
   { id: "price_credits_1000", lookup_key: "morningtelos_credits_1000", unit_amount: 2000, recurring: null },
   { id: "price_credits_5000", lookup_key: "morningtelos_credits_5000", unit_amount: 9000, recurring: null },
 ];
@@ -54,6 +56,13 @@ const subOf = (id: string, plan: string, o: Partial<Sub> = {}): Sub => ({
 
 let subs: Map<string, Sub>;
 let calls: { method: string; path: string; body: URLSearchParams }[];
+/** Checkout pages opened with the fake Stripe. */
+let pages: { id: string; url: string; mode: string; customer: string; status: string }[];
+/** The customer's card turns down the next charge. */
+let declined = false;
+/** Set to answer a call instead of the fake below, like an outage. Null passes it on. */
+let stub: ((method: string, path: string) => Response | null) | null = null;
+const outage = () => new Response(JSON.stringify({ error: { message: "An unknown error occurred" } }), { status: 500 });
 
 globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) => {
   const url = new URL(typeof input === "string" || input instanceof URL ? input : input.url);
@@ -63,19 +72,42 @@ globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) =>
   const path = url.pathname.replace(/^\/v1\//, "");
   const body = method === "GET" ? url.searchParams : new URLSearchParams(String(init?.body ?? ""));
   calls.push({ method, path, body });
+  const stubbed = stub?.(method, path);
+  if (stubbed) return stubbed;
   const ok = (data: unknown) => new Response(JSON.stringify(data), { status: 200 });
+  // Like Stripe's list: the customer's subscriptions that aren't canceled, newest first.
+  if (method === "GET" && path === "subscriptions") return ok({ data: [...subs.values()].filter((s) => s.customer === body.get("customer") && s.status !== "canceled").sort((a, b) => b.created - a.created) });
+  if (method === "GET" && path === "checkout/sessions") return ok({ data: pages.filter((p) => p.customer === body.get("customer") && p.status === body.get("status")) });
+  const expire = path.match(/^checkout\/sessions\/(\w+)\/expire$/);
+  if (expire) {
+    const page = pages.find((p) => p.id === expire[1])!;
+    if (page.status !== "open") return new Response(JSON.stringify({ error: { message: "Only Checkout Sessions with a status in [\"open\"] can be expired." } }), { status: 400 });
+    page.status = "expired";
+    return ok(page);
+  }
   if (method === "GET" && path === "prices") return ok({ data: PRICES.filter((p) => p.lookup_key === body.get("lookup_keys[0]")) });
   const sub = path.match(/^subscriptions\/(\w+)$/);
   if (sub && method === "GET") return subs.has(sub[1]) ? ok(subs.get(sub[1])) : new Response(JSON.stringify({ error: { message: "No such subscription" } }), { status: 404 });
+  if (sub && method === "POST" && !body.has("items[0][price]")) return ok(subs.get(sub[1]));
   if (sub && method === "POST") {
     const s = subs.get(sub[1])!;
     const price = PRICES.find((p) => p.id === body.get("items[0][price]"))!;
+    // Like Stripe's pending_if_incomplete: the old price stays until the invoice is paid.
+    if (declined) {
+      const held = body.get("payment_behavior") === "pending_if_incomplete";
+      if (!held) subs.set(s.id, { ...s, status: "past_due", items: { data: [{ id: `si_${s.id}`, price, current_period_start: PERIOD }] } });
+      return ok(held ? { ...s, pending_update: { expires_at: PERIOD, subscription_items: [{ price }] }, latest_invoice: { hosted_invoice_url: "https://invoice.stripe.test/i/1" } } : subs.get(s.id));
+    }
     const updated = { ...s, items: { data: [{ id: `si_${s.id}`, price, current_period_start: PERIOD }] } };
     subs.set(s.id, updated);
     return ok(updated);
   }
   if (path === "customers") return ok({ id: "cus_new" });
-  if (path === "checkout/sessions") return ok({ url: "https://checkout.stripe.test/c/1" });
+  if (path === "checkout/sessions") {
+    const page = { id: `cs_${pages.length + 1}`, url: `https://checkout.stripe.test/c/${pages.length + 1}`, mode: body.get("mode")!, customer: body.get("customer")!, status: "open" };
+    pages.push(page);
+    return ok(page);
+  }
   if (path === "billing_portal/sessions") return ok({ url: "https://billing.stripe.test/p/1" });
   if (/^subscription_schedules\/\w+\/release$/.test(path)) return ok({});
   throw new Error(`fake Stripe has no ${method} ${path}`);
@@ -87,8 +119,11 @@ let db: ReturnType<typeof fakeDb>;
 const ws = () => db.tables.workspaces[0];
 
 beforeEach(() => {
+  declined = false;
   subs = new Map();
   calls = [];
+  pages = [];
+  stub = null;
   db = fakeDb({ stripe_events: ["id"] });
   db.tables.workspaces = [
     { id: "ws1", name: "Ana's Bakery", plan: "trial", status: "trialing", trial_ends_at: new Date(Date.now() - 864e5).toISOString(), period_start: "2026-01-01T00:00:00.000Z", stripe_customer_id: null, stripe_subscription_id: null },
@@ -130,7 +165,8 @@ test("webhook: re-reads the subscription, so an out-of-date event can't set the 
   assert.equal(res.status, 200);
   assert.deepEqual(
     calls.map((c) => `${c.method} ${c.path}`),
-    ["GET subscriptions/sub_1"],
+    // Once to save it, and once more in case it changed in the meantime.
+    ["GET subscriptions/sub_1", "GET subscriptions/sub_1"],
   );
   assert.equal(ws().plan, "pro");
   assert.equal(ws().status, "active");
@@ -175,6 +211,33 @@ test("webhook: a canceled plan ends, and after the trial the workspace is expire
   assert.equal(calls.filter((c) => c.path === "subscriptions/sub_1").length, 0);
   assert.equal(ws().status, "canceled");
   assert.equal(ws().stripe_subscription_id, null);
+  assert.equal(effectivePlan(ws() as never).plan, "expired");
+});
+
+test("webhook: an update read just before the plan was canceled doesn't bring the plan back", async () => {
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+  subs.set("sub_1", subOf("sub_1", "base"));
+  // The update's save is slow, and the cancel arrives and is saved while it waits.
+  const from = db.from;
+  let wait: Promise<void> | null = null;
+  db.from = ((name: string) => {
+    const q = from(name);
+    const update = q.update;
+    q.update = (p) => {
+      if (name === "workspaces" && p.status === "active" && !wait) {
+        const canceled = subOf("sub_1", "base", { status: "canceled" });
+        subs.set("sub_1", canceled);
+        wait = hook(subEvent("evt_cancel", "customer.subscription.deleted", canceled)).then(() => {});
+        const run = q.then;
+        q.then = (ok, bad) => wait!.then(() => run(ok, bad));
+      }
+      return update(p);
+    };
+    return q;
+  }) as typeof from;
+  assert.equal((await hook(subEvent("evt_slow", "customer.subscription.updated", { id: "sub_1" }))).status, 200);
+  assert.ok(wait);
+  assert.deepEqual([ws().status, ws().stripe_subscription_id], ["canceled", null]);
   assert.equal(effectivePlan(ws() as never).plan, "expired");
 });
 
@@ -264,6 +327,18 @@ test("webhook: a paid top-up adds its credits once, keyed on the Checkout sessio
   assert.equal(added.length, 2);
 });
 
+test("webhook: a top-up cut off halfway is finished by Stripe's next try, and its credits are added once", async () => {
+  const refs = new Set<string>();
+  db.rpcs.ai_credit_topup = (args) => (refs.has(String(args.p_ref)) ? false : (refs.add(String(args.p_ref)), true));
+  // The server stopped after the event was marked and before the credits were added.
+  db.tables.stripe_events = [{ id: "evt_cut", type: "checkout.session.completed", done_at: null }];
+  const e = subEvent("evt_cut", "checkout.session.completed", paidPack("cs_cut", "1000"));
+  assert.deepEqual(await (await hook(e)).json(), { received: true });
+  assert.deepEqual([...refs], ["cs_cut"]);
+  assert.ok(db.tables.stripe_events[0].done_at);
+  assert.deepEqual(await (await hook(e)).json(), { received: true, duplicate: true });
+});
+
 test("webhook: an unpaid or unknown pack adds nothing; a database error answers 500 so Stripe retries", async () => {
   let n = 0;
   db.rpcs.ai_credit_topup = () => (n++, true);
@@ -324,15 +399,47 @@ test("checkout: with a live subscription, switches its price instead of making a
   const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" });
   assert.deepEqual(await res.json(), { changed: true, plan: "pro" });
   assert.ok(calls.some((c) => c.path === "subscription_schedules/sub_sched_1/release"));
-  const update = calls.find((c) => c.method === "POST" && c.path === "subscriptions/sub_1")!.body;
+  const [update, rest] = calls.filter((c) => c.method === "POST" && c.path === "subscriptions/sub_1").map((c) => c.body);
   assert.equal(update.get("items[0][price]"), "price_pro_live");
+  assert.deepEqual([...rest], [["cancel_at_period_end", "false"], ["metadata[workspace_id]", "ws1"]]);
   assert.equal(update.get("proration_behavior"), "always_invoice");
   assert.equal(calls.filter((c) => c.path === "checkout/sessions").length, 0);
   assert.equal(ws().plan, "pro");
 });
 
+test("checkout: a bigger plan waits for its payment, so a declined card keeps the old one", async () => {
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+  subs.set("sub_1", subOf("sub_1", "base"));
+  declined = true;
+  const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "max" });
+  assert.deepEqual(await res.json(), { url: "https://invoice.stripe.test/i/1" }, "the page where the owner can pay it");
+  assert.deepEqual([ws().plan, ws().status, effectivePlan(ws() as never).aiAllowance], ["base", "active", 20]);
+  // Nothing else about the plan changes until then, like a cancel the owner had asked for.
+  const posts = calls.filter((c) => c.method === "POST" && c.path === "subscriptions/sub_1");
+  assert.equal(posts.length, 1);
+  assert.equal(posts[0].body.get("payment_behavior"), "pending_if_incomplete");
+  assert.equal(posts[0].body.has("cancel_at_period_end"), false);
+  // Paid later: Stripe applies the change and tells us.
+  subs.set("sub_1", subOf("sub_1", "max"));
+  assert.equal((await hook(subEvent("evt_applied", "customer.subscription.pending_update_applied", subs.get("sub_1")))).status, 200);
+  assert.equal(ws().plan, "max");
+});
+
+test("checkout: a plan on hold for an unpaid bill says what to do, and changes nothing", async () => {
+  for (const status of ["unpaid", "paused", "incomplete"]) {
+    Object.assign(ws(), { plan: "base", status, stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+    subs.set("sub_1", subOf("sub_1", "base", { status }));
+    calls = [];
+    const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" });
+    assert.equal(res.status, 409, status);
+    assert.match((await res.json()).error, /on hold.*Manage billing/);
+    assert.equal(calls.filter((c) => c.method === "POST").length, 0);
+    assert.equal(ws().plan, "base");
+  }
+});
+
 const buy = () => checkout.POST(new Request("https://app.test/api/billing/checkout", { method: "POST", headers: { Authorization: "Bearer owner1" }, body: JSON.stringify({ workspaceId: "ws1", plan: "base" }) }));
-const sessionTrialEnd = () => calls.filter((c) => c.path === "checkout/sessions").at(-1)!.body.get("subscription_data[trial_end]");
+const sessionTrialEnd = () => calls.filter((c) => c.method === "POST" && c.path === "checkout/sessions").at(-1)!.body.get("subscription_data[trial_end]");
 const inHours = (h: number) => new Date(Date.now() + h * 3_600_000).toISOString();
 const unix = (iso: string) => Math.floor(Date.parse(iso) / 1000);
 
@@ -368,9 +475,9 @@ test("webhook: a plan picked during the trial counts as paid, then follows Strip
     return effectivePlan(ws() as never);
   };
   const free = await step(0, "trialing");
-  assert.deepEqual([free.plan, free.paid, free.trial, free.aiAllowance], ["base", true, false, 20]);
+  assert.deepEqual([free.plan, free.paid, free.trial, free.aiAllowance], ["base", true, false, 5], "the trial's AI until the first charge");
   assert.equal(unix(ws().trial_ends_at as string), end, "the day shown is Stripe's");
-  assert.equal((await step(1, "active")).plan, "base");
+  assert.equal((await step(1, "active")).aiAllowance, 20);
   assert.equal((await step(2, "past_due")).plan, "base");
   await step(3, "canceled");
   assert.deepEqual([ws().plan, ws().status, ws().stripe_subscription_id], ["base", "canceled", null]);
@@ -388,6 +495,75 @@ test("portal: only the owner, and only after a plan was picked", async () => {
   const session = calls.find((c) => c.path === "billing_portal/sessions")!.body;
   assert.equal(session.get("customer"), "cus_1");
   assert.equal(session.get("return_url"), "https://app.test/billing");
+});
+
+// ─────────────── one subscription per workspace ───────────────
+
+const opened = () => calls.filter((c) => c.method === "POST" && c.path === "checkout/sessions").length;
+const live = () => pages.filter((p) => p.status === "open").map((p) => p.id);
+
+test("checkout: when Stripe can't be read, no second checkout opens", async () => {
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+  subs.set("sub_1", subOf("sub_1", "base"));
+  stub = (m, p) => (m === "GET" && p.startsWith("subscriptions") ? outage() : null);
+  const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" });
+  assert.equal(res.status, 500);
+  assert.equal(opened(), 0);
+  assert.equal(ws().plan, "base");
+});
+
+test("checkout: a subscription Stripe has and the workspace doesn't know yet is changed, and no second one is made", async () => {
+  ws().stripe_customer_id = "cus_1";
+  subs.set("sub_1", subOf("sub_1", "base"));
+  assert.deepEqual(await (await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" })).json(), { changed: true, plan: "pro" });
+  assert.equal(opened(), 0);
+  assert.deepEqual([ws().plan, ws().stripe_subscription_id], ["pro", "sub_1"]);
+});
+
+test("checkout: a canceled subscription, or one Stripe no longer has, opens a new checkout", async () => {
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_gone" });
+  assert.equal((await buy()).status, 200);
+  subs.set("sub_gone", subOf("sub_gone", "base", { status: "canceled" }));
+  assert.equal((await buy()).status, 200);
+  assert.equal(opened(), 2);
+});
+
+test("checkout: opening a plan checkout closes the older ones, and leaves a credits checkout open", async () => {
+  Object.assign(ws(), { plan: "pro", status: "active", stripe_customer_id: "cus_1" });
+  assert.equal((await post(credits, "owner1", { workspaceId: "ws1", pack: "1000" })).status, 200);
+  assert.equal((await buy()).status, 200);
+  assert.deepEqual(await (await buy()).json(), { url: "https://checkout.stripe.test/c/3" });
+  assert.deepEqual(live(), ["cs_1", "cs_3"]);
+});
+
+test("checkout: a payment made in another tab at the same moment is found, and the new page is closed", async () => {
+  ws().stripe_customer_id = "cus_1";
+  // The other tab's payment goes through while this page is being made.
+  stub = (m, p) => {
+    if (m === "POST" && p === "checkout/sessions") subs.set("sub_1", subOf("sub_1", "base"));
+    return null;
+  };
+  assert.deepEqual(await (await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" })).json(), { changed: true, plan: "pro" });
+  assert.deepEqual(live(), []);
+  assert.deepEqual([...subs.keys()], ["sub_1"]);
+});
+
+test("webhook: when one of two subscriptions ends, the workspace keeps the plan that still bills", async () => {
+  Object.assign(ws(), { plan: "pro", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_new" });
+  subs.set("sub_old", subOf("sub_old", "base", { created: 1_780_000_000 }));
+  subs.set("sub_new", subOf("sub_new", "pro", { created: 1_785_000_000, status: "canceled" }));
+  assert.equal((await hook(subEvent("evt_end", "customer.subscription.deleted", subs.get("sub_new")))).status, 200);
+  assert.deepEqual([ws().plan, ws().status, ws().stripe_subscription_id], ["base", "active", "sub_old"]);
+});
+
+test("webhook: when Stripe can't be read, an older subscription doesn't replace the current one", async () => {
+  Object.assign(ws(), { plan: "pro", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_new" });
+  subs.set("sub_new", subOf("sub_new", "pro", { created: 1_785_000_000 }));
+  subs.set("sub_old", subOf("sub_old", "base"));
+  stub = (_m, p) => (p === "subscriptions/sub_new" ? outage() : null);
+  const e = subEvent("evt_o", "customer.subscription.updated", subs.get("sub_old"));
+  assert.equal((await hook(e)).status, 500, "Stripe sends it again");
+  assert.deepEqual([ws().plan, ws().stripe_subscription_id], ["pro", "sub_new"]);
 });
 
 // ─────────────── buying credits ───────────────
@@ -445,7 +621,7 @@ test("usage: anyone in the workspace sees this period's AI use, never the Stripe
   assert.equal(out.percent, 25);
   assert.equal(out.hasBilling, true);
   // In credits: $1.234 of the trial's $5 is 246 used, so 753 of 1,000 left, until the trial ends. No top-ups on the trial.
-  assert.deepEqual(out.credits, { monthly: 1000, monthlyLeft: 753, topup: 0, resetsAt: ws().trial_ends_at, canBuy: false });
+  assert.deepEqual(out.credits, { monthly: 1000, monthlyLeft: 753, topup: 0, resetsAt: ws().trial_ends_at, canBuy: false, trial: true });
   assert.equal(JSON.stringify(out).includes("cus_1"), false);
   assert.equal(asked[0].p_ws, "ws1");
   assert.equal(db.writes.length, 0);
@@ -460,9 +636,7 @@ test("usage: a paid plan shows its monthly credits, the top-up credits left and 
   const start = new Date(Date.now() - 3 * 864e5);
   Object.assign(ws(), { plan: "base", status: "active", period_start: start.toISOString() });
   const out = await (await post(usage, "viewer1", { workspaceId: "ws1" })).json();
-  const reset = new Date(start);
-  reset.setUTCMonth(reset.getUTCMonth() + 1);
-  assert.deepEqual(out.credits, { monthly: 4000, monthlyLeft: 0, topup: 1500, resetsAt: reset.toISOString(), canBuy: true });
+  assert.deepEqual(out.credits, { monthly: 4000, monthlyLeft: 0, topup: 1500, resetsAt: creditsResetAt(ws()), canBuy: true, trial: false });
   assert.equal(out.percent, 100);
   assert.deepEqual(balance, ["ws1"]);
   // A balance that can't be read is an error, not zero.

@@ -19,7 +19,7 @@ import { appName } from "../composio/catalog.ts";
 import { forget, INTEGRATIONS_PATH, kitDetails, kitFor, searchKits, switchOff, switchOn, type AppLink } from "./apps.ts";
 import { ApError, arr, obj, str, type ApNet } from "./client.ts";
 import { buildFlow, checkSpec, MAX_STEPS, resolveSpec, stepOutcome, testFlow, TRIGGER_NAME, type Owner, type Waiting } from "./build.ts";
-import { allApps, appDetails, authOf, BLOCKED_ACTIONS, deleteFlow, flowInfo, getFlow, getRun, isApId, listConnections, listFlows, listRuns, searchApps, shortName, stepsOf, type FlowInfo } from "./flows.ts";
+import { allApps, appDetails, authOf, BLOCKED_ACTIONS, deleteFlow, fingerprint, flowInfo, getFlow, getRun, isApId, listConnections, listFlows, listRuns, searchApps, shortName, stepsOf, type FlowInfo } from "./flows.ts";
 import { AUTOMATION_MESSAGES, type Session } from "./tenant.ts";
 
 /** Approvals saved here carry this as their product. */
@@ -166,7 +166,9 @@ function doesWhat(app: string, action: string): string {
   const own = `${app}_`.toUpperCase();
   return `${appName(app)}: ${(action.startsWith(own) ? action.slice(own.length) : action).split("_").join(" ").toLowerCase()}`;
 }
+/** These run the automation's newest version, so their approval counts only for the version the owner saw. */
 const SHOWS_STEPS = new Set(["test_flow", "turn_on_flow"]);
+const CHANGED = "This automation changed after you were asked, so nothing ran. Ask Telos to send it for your approval again.";
 
 const ownerOf = (ws: string, deps: AutomationToolDeps): Owner | undefined => (deps.apps ? { ws, link: deps.apps } : undefined);
 
@@ -204,9 +206,10 @@ async function change(tool: string, input: Input, s: Session, deps: AutomationTo
 
 /** Saves a change for the owner's approval, after checking the automation is this workspace's own. */
 async function ask(tool: string, input: Input, ctx: ToolContext, s: Session, deps: AutomationToolDeps): Promise<ToolResult> {
-  const f = flowInfo(await getFlow(s, input.flow_id));
+  const flow = await getFlow(s, input.flow_id);
+  const f = flowInfo(flow);
   const face = WRITE_TITLES[tool](f.name);
-  const ap = await deps.saveApproval({ workspace_id: ctx.workspace.id, thread_id: ctx.threadId, agent: ctx.agent, product: AUTOMATION_PRODUCT, tool, input, title: face.title, why: SHOWS_STEPS.has(tool) ? `${face.why} ${runsLine(f)}` : face.why });
+  const ap = await deps.saveApproval({ workspace_id: ctx.workspace.id, thread_id: ctx.threadId, agent: ctx.agent, product: AUTOMATION_PRODUCT, tool, input, title: face.title, why: face.why, ...(SHOWS_STEPS.has(tool) ? { why: `${face.why} ${runsLine(f)}`, seen: fingerprint(flow) } : {}) });
   await deps.activity({ workspace_id: ctx.workspace.id, agent: ctx.agent, thread_id: ctx.threadId, approval_id: ap.id, text: `prepared "${face.title}" for your approval` }).catch((e: unknown) => deps.log?.(`Activity wasn't saved: ${errText(e)}`));
   return { content: APPROVAL_MESSAGES.saved(ap.id), approval: { id: ap.id, title: face.title } };
 }
@@ -317,7 +320,7 @@ export function automationToolSource(deps: AutomationToolDeps): ToolSource {
  * Runs an approved automation change, after checking it is still allowed: a change that needs approval,
  * the workspace still has its automations, and the automation is still this workspace's own.
  */
-export async function runAutomationApproval(ap: Pick<Approval, "workspace_id" | "agent" | "product" | "tool" | "input">, deps: AutomationToolDeps): Promise<RunResult> {
+export async function runAutomationApproval(ap: Pick<Approval, "workspace_id" | "agent" | "product" | "tool" | "input" | "seen">, deps: AutomationToolDeps): Promise<RunResult> {
   if (ap.product !== AUTOMATION_PRODUCT || !Object.hasOwn(WRITE_TITLES, ap.tool)) return { ok: false, text: "This change isn't allowed." };
   if (!deps.on) return { ok: false, text: AUTOMATION_MESSAGES.off };
   const input = obj(ap.input);
@@ -325,6 +328,7 @@ export async function runAutomationApproval(ap: Pick<Approval, "workspace_id" | 
   try {
     const s = await deps.session(ap.workspace_id, false);
     if (!s || s.workspaceId !== ap.workspace_id) return { ok: false, text: "This business has no automations any more." };
+    if (ap.seen && fingerprint(await getFlow(s, input.flow_id)) !== ap.seen) return { ok: false, text: CHANGED };
     return { ok: true, text: await change(ap.tool, input, s, deps) };
   } catch (e) {
     deps.log?.(`Approved ${ap.tool} for workspace ${ap.workspace_id} failed: ${errText(e)}`);

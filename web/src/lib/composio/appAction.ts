@@ -12,7 +12,7 @@ import { approvalCard, CARD_RESULTS } from "../cardTools.ts";
 import { APPROVAL_MESSAGES, type Approval, type NewApproval, type RunResult } from "../approvals.ts";
 import type { ActivityRow } from "../productTools.ts";
 import type { ToolSource } from "../toolRegistry.ts";
-import { AppSetupError, needsReconnect, runTool, toolsOf, type ActionOpts, type Conn, type JsonSchema, type Sorted } from "./actions.ts";
+import { AppSetupError, needsReconnect, runTool, toolsOf, unsure, unsureText, type ActionOpts, type Conn, type JsonSchema, type Sorted } from "./actions.ts";
 import { ALL_APPS, appAction, appArgs, appName, changeTitle, groupOf, GROUPS, isExtra, isToolkit, TOOLKITS } from "./catalog.ts";
 import { composioUser } from "./composio.ts";
 import type { ConnRow } from "./store.ts";
@@ -28,7 +28,7 @@ export type AppToolDeps = {
   saveApproval: (a: NewApproval) => Promise<{ id: number }>;
   activity: (row: ActivityRow) => Promise<void>;
   /** Composio says the sign-in is gone: the Apps page asks to connect it again. */
-  markReconnect: (workspaceId: string, toolkit: string, why: string) => Promise<void>;
+  markReconnect: (workspaceId: string, toolkit: string, why: string, account: string) => Promise<void>;
   /** The network for Composio (tests pass a fake). */
   net?: ActionOpts;
   /** Which apps may be used. Defaults to access(); tests pass their own. */
@@ -173,14 +173,16 @@ async function act(input: Record<string, unknown>, ctx: ToolContext, conns: Conn
     return card ? { content: `${APPROVAL_MESSAGES.saved(ap.id)} ${CARD_RESULTS[card.kind]}`, approval: { id: ap.id, title }, cards: [card] } : { content: APPROVAL_MESSAGES.saved(ap.id), approval: { id: ap.id, title } };
   }
   try {
-    const data = await runTool(conn, t.slug, runArgs, deps.net);
+    // A change is tried once: after a timeout it may have gone through, and a second try would do it twice.
+    const data = await runTool(conn, t.slug, runArgs, { ...deps.net, ...(t.kind === "write" ? { tries: 1 } : {}) });
     if (t.kind === "write") await deps.activity({ workspace_id: ctx.workspace.id, agent: ctx.agent, thread_id: ctx.threadId, approval_id: null, text: `ran "${title}" on autopilot` }).catch((e) => deps.log?.(`Activity wasn't saved: ${errText(e)}`));
     const text = JSON.stringify(data ?? null);
     const listed = appAction(toolkit, t.slug);
     const max = listed?.kind === "read" && listed.long ? MAX_LONG_DATA : MAX_DATA;
     return { content: JSON.stringify({ app: name, action: t.slug, data: text.length > max ? `${text.slice(0, max)}... (cut short; ask for less)` : data }) };
   } catch (e) {
-    if (needsReconnect(e)) await deps.markReconnect(ctx.workspace.id, toolkit, errText(e)).catch((x) => deps.log?.(`Reconnect wasn't saved: ${errText(x)}`));
+    if (needsReconnect(e)) await deps.markReconnect(ctx.workspace.id, toolkit, errText(e), conn.account).catch((x) => deps.log?.(`Reconnect wasn't saved: ${errText(x)}`));
+    if (t.kind === "write" && unsure(e)) return fail(unsureText(toolkit));
     return fail(e instanceof AppSetupError ? e.message : `${name} didn't answer. Try again in a moment.`);
   }
 }
@@ -277,11 +279,12 @@ export async function runApproval(ap: Pick<Approval, "workspace_id" | "agent" | 
   const conn: Conn = { toolkit, account: row.composio_account, user: composioUser(ap.workspace_id) };
   try {
     // Checked again: the owner may have edited the details, and a new page or post still starts unpublished.
-    const data = await runTool(conn, t.slug, appArgs(toolkit, t.slug, ap.input ?? {}), deps.net);
+    const data = await runTool(conn, t.slug, appArgs(toolkit, t.slug, ap.input ?? {}), { ...deps.net, tries: 1 });
     return { ok: true, text: JSON.stringify(data ?? null) };
   } catch (e) {
-    if (needsReconnect(e)) await deps.markReconnect(ap.workspace_id, toolkit, errText(e)).catch((x) => deps.log?.(`Reconnect wasn't saved: ${errText(x)}`));
+    if (needsReconnect(e)) await deps.markReconnect(ap.workspace_id, toolkit, errText(e), conn.account).catch((x) => deps.log?.(`Reconnect wasn't saved: ${errText(x)}`));
     deps.log?.(`Approved ${toolkit} ${ap.tool} for workspace ${ap.workspace_id} failed: ${errText(e)}`);
+    if (unsure(e)) return { ok: false, text: unsureText(toolkit) };
     return { ok: false, text: e instanceof AppSetupError ? e.message : "We couldn't reach this app right now. Try again in a few minutes." };
   }
 }

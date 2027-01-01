@@ -44,8 +44,8 @@ export function cleanLink(path: string, search: string): string {
 type Fetch = (url: string, init: RequestInit) => Promise<unknown>;
 
 /**
- * Logs out at once on this device, then tells Supabase Auth to end the session in the background. Waiting for Auth
- * first left people on a frozen screen for several seconds.
+ * Logs out at once on this device, then tells Supabase Auth to end its session in the background. Waiting for Auth
+ * first left people on a frozen screen for several seconds. Other devices stay signed in.
  */
 export async function quickSignOut(
   auth: { getSession: () => Promise<{ data: { session: { access_token: string } | null } }>; signOut: (o: { scope: "local" }) => Promise<unknown> },
@@ -56,6 +56,15 @@ export async function quickSignOut(
   if (!token || !o.url) return;
   const send = o.fetch ?? ((u: string, i: RequestInit) => fetch(u, i));
   void Promise.resolve()
-    .then(() => send(`${o.url.replace(/\/+$/, "")}/auth/v1/logout?scope=global`, { method: "POST", keepalive: true, headers: { apikey: o.key, Authorization: `Bearer ${token}` } }))
+    .then(() => send(`${o.url.replace(/\/+$/, "")}/auth/v1/logout?scope=local`, { method: "POST", keepalive: true, headers: { apikey: o.key, Authorization: `Bearer ${token}` } }))
     .catch(() => {});
+}
+
+/**
+ * Ends the person's sessions on every device, this one too. It waits for Auth and throws when that didn't work, so
+ * nobody thinks a lost phone is signed out when it isn't.
+ */
+export async function signOutEverywhere(auth: { signOut: (o: { scope: "global" }) => Promise<{ error: Error | null }> }): Promise<void> {
+  const { error } = await auth.signOut({ scope: "global" });
+  if (error) throw error;
 }

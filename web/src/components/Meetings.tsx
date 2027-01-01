@@ -5,19 +5,21 @@
 // src/lib/booking.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useMemo, useState } from "react";
+import { ApprovalFailed, approveAll } from "@/lib/approvals";
 import { bookingProblem, cleanBooking, DAY_NAMES, GAPS, LENGTHS, type Booking } from "@/lib/booking";
 import { fromInputs, inputsOf, sameDay, startOfDay, step, timeOf, viewDays, viewTitle, weekStart } from "@/lib/calendar";
 import { appName } from "@/lib/composio/catalog";
 import type { Meeting } from "@/lib/formsWork";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
-import { callApi, getApi, message, navigate } from "./nav";
+import { callApi, decideApproval, getApi, message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
 import { Drawer, ErrorText, Notice } from "./ui";
 
 type Data = { source: "googlecalendar" | "calendly" | null; lost: string[]; meetings: Meeting[]; summary: string | null; error?: string | null };
 
 const WORD: Record<Meeting["status"], string> = { wait: "Invite waiting for your approval", booked: "Meeting", busy: "Busy", done: "Meeting done" };
+const clock = (m: Meeting) => (m.allDay ? "All day" : timeOf(new Date(m.start)));
 const minutes = (m: Meeting) => Math.round((Date.parse(m.end) - Date.parse(m.start)) / 60_000);
 
 export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws: Workspace; editor: boolean; onAsk: (text?: string) => void }) {
@@ -26,6 +28,7 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
   const [cursor, setCursor] = useState(() => weekStart(new Date()));
   const [data, setData] = useState<Data | null>(null);
   const [error, setError] = useState("");
+  const [problem, setProblem] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<Meeting | null>(null);
   const [busy, setBusy] = useState(false);
@@ -54,7 +57,7 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
 
   async function run(fn: () => Promise<unknown>, done: string) {
     setBusy(true);
-    setError("");
+    setProblem("");
     setNote("");
     try {
       await fn();
@@ -62,11 +65,14 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
       setNote(done);
       setVersion((v) => v + 1);
     } catch (e) {
-      setError(message(e));
+      setProblem(message(e));
+      // The list may have changed anyway. One that was decided and failed can't be tried again from here, so it closes.
+      if (e instanceof ApprovalFailed) setOpen(null);
+      setVersion((v) => v + 1);
     }
     setBusy(false);
   }
-  const decide = (id: number, action: "approve" | "deny") => callApi(sb, `/api/approvals/${id}`, { workspaceId: ws.id, action });
+  const decide = (id: number, action: "approve" | "deny") => decideApproval(sb, ws.id, id, action);
   const dayItems = (d: Date) => meetings.filter((m) => sameDay(new Date(m.start), d)).sort((a, b) => a.start.localeCompare(b.start));
   const home = () => (view === "week" ? weekStart(today) : new Date(today.getFullYear(), today.getMonth(), 1));
 
@@ -95,6 +101,7 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
         </div>
       ) : null}
       {error || (data?.source && data.error) ? <ErrorText>{error || data?.error}</ErrorText> : null}
+      {problem ? <ErrorText>{problem}</ErrorText> : null}
       {note ? <Notice>{note}</Notice> : null}
 
       <div className="po-bar">
@@ -132,9 +139,7 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
             className="btn sm"
             disabled={busy}
             onClick={() =>
-              run(async () => {
-                for (const m of waiting) await decide(m.approvalId!, "approve");
-              }, waiting.length === 1 ? "Invite sent." : `${waiting.length} invites sent.`)
+              run(() => approveAll(waiting.map((m) => m.approvalId!), (id) => decide(id, "approve"), "Sent"), waiting.length === 1 ? "Invite sent." : `${waiting.length} invites sent.`)
             }
           >
             Approve {waiting.length} waiting
@@ -160,13 +165,13 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
                 {list.map((m) =>
                   m.status === "busy" ? (
                     <div key={m.key} className="po-pill busy">
-                      <span className="top">{timeOf(new Date(m.start))}</span>
+                      <span className="top">{clock(m)}</span>
                       <span className="tx">{m.title}</span>
                     </div>
                   ) : (
                     <button key={m.key} type="button" className={`po-pill ${m.status === "booked" ? "sched" : m.status}`} onClick={() => setOpen(m)} aria-label={`${WORD[m.status]}: ${m.title}`}>
                       <span className="top">
-                        {timeOf(new Date(m.start))}
+                        {clock(m)}
                         <i className="st" title={WORD[m.status]} />
                       </span>
                       <span className="tx">{m.title}</span>
@@ -192,7 +197,7 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
                 <span className="dn">{d.getDate()}</span>
                 {list.slice(0, 3).map((m) => (
                   <button key={m.key} type="button" className={`po-mpill ${m.status === "booked" ? "sched" : m.status}`} onClick={() => setOpen(m)} title={m.title}>
-                    <span>{timeOf(new Date(m.start))}</span>
+                    <span>{clock(m)}</span>
                   </button>
                 ))}
                 {list.length > 3 ? <span className="po-more">{list.length - 3} more</span> : null}
@@ -245,7 +250,7 @@ function MeetingDrawer({
   const [asking, setAsking] = useState(false);
   const canMove = editor && m.status === "booked" && m.source === "googlecalendar" && m.id;
   const canCancel = editor && m.status === "booked" && m.id;
-  const when = `${new Date(m.start).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" })}, ${timeOf(new Date(m.start))} to ${timeOf(new Date(m.end))}`;
+  const when = `${new Date(m.start).toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" })}, ${m.allDay ? "all day" : `${timeOf(new Date(m.start))} to ${timeOf(new Date(m.end))}`}`;
 
   return (
     <>

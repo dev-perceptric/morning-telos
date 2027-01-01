@@ -7,7 +7,8 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { runTurn, type LoopClient, type PromptContext, type TeamStore } from "./agentLoop.ts";
 import type { Role } from "./alerts.ts";
 import { brainTools, KNOWLEDGE_BUDGET, teamContext } from "./brainServer.ts";
-import { runJob, type Alert, type Handler, type Job } from "./jobs.ts";
+import type { Alert, Handler } from "./jobs.ts";
+import { runNow } from "./jobsServer.ts";
 import { knowledgeSection } from "./knowledge.ts";
 import { knowledgeForPrompt, searchKnowledge } from "./knowledgeServer.ts";
 import { knowledgeToolSource } from "./knowledgeTools.ts";
@@ -99,6 +100,7 @@ export function eventDeps(db: SupabaseClient, config: SlackConfig | null, run: (
         "Message wasn't queued",
       ) as number | null,
     run,
+    sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
     uninstalled: async (teamId, at) => {
       must(await db.from("slack_teams").delete().eq("team_id", teamId).lt("installed_at", at), "Slack team wasn't removed");
     },
@@ -168,11 +170,6 @@ export function channelOnly(db: SupabaseClient, base: TeamStore, log: Log) {
   return { store, context, tools: composeTools([knowledgeToolSource((ws, q, n) => searchKnowledge(ws, q, n, db))], { log }) };
 }
 
-/** How long a job is held, the same as the worker's lease, and how often that is renewed. */
-const LEASE_MS = 300_000;
-const HOLD_EVERY_MS = 60_000;
-const leaseEnd = () => new Date(Date.now() + LEASE_MS).toISOString();
-
 export type SlackServerDeps = { client: () => LoopClient | null; log: Log; call?: CallDeps };
 
 /** The slack_in job, for the worker and for runSlackJob. */
@@ -195,14 +192,17 @@ export function slackJobHandlers(db: SupabaseClient, deps: SlackServerDeps, appU
           return r.count ?? 0;
         },
         replyOf: async (eventId) => {
-          const r = must(await db.from("slack_events").select("reply_ts, answered_at").eq("event_id", eventId).eq("workspace_id", ws).maybeSingle(), "Event wasn't read") as { reply_ts: string | null; answered_at: string | null } | null;
-          return r?.reply_ts ? { ts: r.reply_ts, answered: Boolean(r.answered_at) } : null;
+          const r = must(await db.from("slack_events").select("reply_ts, answered_at, answer").eq("event_id", eventId).eq("workspace_id", ws).maybeSingle(), "Event wasn't read") as { reply_ts: string | null; answered_at: string | null; answer: string | null } | null;
+          return r?.reply_ts ? { ts: r.reply_ts, answered: Boolean(r.answered_at), answer: r.answer ?? null } : null;
         },
         setReply: async (eventId, ts) => {
           must(await db.from("slack_events").update({ reply_ts: ts }).eq("event_id", eventId).eq("workspace_id", ws), "Reply wasn't saved");
         },
+        setAnswer: async (eventId, text) => {
+          must(await db.from("slack_events").update({ answer: text }).eq("event_id", eventId).eq("workspace_id", ws), "Answer wasn't saved");
+        },
         setAnswered: async (eventId) => {
-          must(await db.from("slack_events").update({ answered_at: new Date().toISOString() }).eq("event_id", eventId).eq("workspace_id", ws), "Answer wasn't saved");
+          must(await db.from("slack_events").update({ answered_at: new Date().toISOString(), answer: null }).eq("event_id", eventId).eq("workspace_id", ws), "Answer wasn't saved");
         },
         waits: async (jobId) => Boolean(must(await db.rpc("slack_waits", { p_job: jobId }), "Earlier messages weren't read")),
         sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
@@ -231,29 +231,12 @@ export function slackJobHandlers(db: SupabaseClient, deps: SlackServerDeps, appU
         newId: () => randomUUID(),
         log,
       };
-      // Keeps the job ours while it waits or the turn is long. It stops when this server does, so the worker takes over.
-      const hold = setInterval(() => void db.from("jobs").update({ locked_until: leaseEnd() }).eq("id", job.id).is("done_at", null).then(({ error }) => error && log(`Slack job ${job.id} wasn't held: ${error.message}`)), HOLD_EVERY_MS);
-      return processSlack(job, d).finally(() => clearInterval(hold));
+      return processSlack(job, d);
     },
   };
 }
 
-/**
- * Runs one new slack_in job right away. The worker only looks about once a minute, too slow for a chat. Does nothing
- * when the worker has the job already, and the worker picks it up when this server stops in the middle.
- */
+/** Runs one new slack_in job right away (src/lib/jobsServer.ts). */
 export async function runSlackJob(db: SupabaseClient, jobId: number, deps: SlackServerDeps & { alert: Alert }, appUrl: string): Promise<void> {
-  const claimed = await db
-    .from("jobs")
-    .update({ locked_until: leaseEnd(), attempts: 1 })
-    .eq("id", jobId)
-    .eq("kind", "slack_in")
-    .eq("attempts", 0)
-    .is("done_at", null)
-    .select("id, kind, workspace_id, payload, attempts, max_attempts")
-    .maybeSingle();
-  const job = must(claimed, "Slack job wasn't claimed") as Job | null;
-  if (!job) return;
-  const out = await runJob(job, slackJobHandlers(db, deps, appUrl), { now: () => new Date(), alert: deps.alert });
-  must(await db.from("jobs").update(out.patch).eq("id", job.id), "Slack job wasn't saved");
+  await runNow(db, "slack_in", { id: jobId }, slackJobHandlers(db, deps, appUrl), deps.alert);
 }

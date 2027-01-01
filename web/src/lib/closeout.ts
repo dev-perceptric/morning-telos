@@ -135,18 +135,26 @@ export type ReopenDeps = {
   cancelJobs: (kinds: readonly string[], reason: string) => Promise<number>;
   /** Sets the service pending again, keeping its brand_id, so provision picks it up. */
   reset: (product: Product) => Promise<void>;
+  /** True when a provision job is waiting or running for the workspace. */
+  settingUp: () => Promise<boolean>;
   queue: (jobs: NewJob[]) => Promise<void>;
   now: () => Date;
 };
 
 /** The subscription came back: keep the brands, stop their removal, and make fresh brand keys. */
 export async function reopenServices(workspaceId: string, d: ReopenDeps): Promise<{ reopened: Product[]; canceled: number }> {
-  const closed = (await d.services()).filter((s) => CLOSED.has(s.status));
-  if (!closed.length) return { reopened: [], canceled: 0 };
+  const provision = () => d.queue([{ kind: "provision", workspace_id: workspaceId, payload: {}, run_at: d.now().toISOString() }]);
+  const services = await d.services();
+  const closed = services.filter((s) => CLOSED.has(s.status));
+  if (!closed.length) {
+    // An earlier try set them pending and couldn't queue their setup.
+    if (services.some((s) => s.status === "pending") && !(await d.settingUp())) await provision();
+    return { reopened: [], canceled: 0 };
+  }
   // Cancel first, so a waiting revoke_keys can't kill the fresh key provision is about to make.
   const canceled = await d.cancelJobs(BRAND_JOB_KINDS, "Canceled: the subscription came back.");
   for (const s of closed) await d.reset(s.product);
-  await d.queue([{ kind: "provision", workspace_id: workspaceId, payload: {}, run_at: d.now().toISOString() }]);
+  await provision();
   return { reopened: closed.map((s) => s.product), canceled };
 }
 

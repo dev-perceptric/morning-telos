@@ -1,7 +1,7 @@
 // The chat request, the NDJSON stream and the reply text pieces (src/lib/chat.ts), and thread titles (teamStore.ts).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { CHAT_MESSAGES, inlineParts, MAX_MESSAGE, ndjsonLine, rateLimiter, readChat, readLines } from "../src/lib/chat.ts";
+import { CHAT_MESSAGES, inlineParts, MAX_MESSAGE, ndjsonLine, newestPage, PAGE, rateLimiter, readChat, readLines, readReply, repliesSince, REPLY_WAIT_MS, ReplyDropped, waitUntil } from "../src/lib/chat.ts";
 import { isUuid, threadTitle } from "../src/lib/teamStore.ts";
 
 test("readChat: trims the text, keeps known agents and models, drops the rest", () => {
@@ -118,4 +118,55 @@ test("threadTitle: leaves out the leading @teammates, /skills and a use case's S
   assert.equal(threadTitle("@Leo, @Theseus plan posts"), "plan posts");
   assert.equal(threadTitle("/weekly-report"), "/weekly-report", "nothing left: keeps the words");
   assert.equal(threadTitle("Email ana@shop.com about @Midas"), "Email ana@shop.com about @Midas");
+});
+
+/** A reply's stream: these pieces, then an ending. */
+const streamOf = (pieces: string[], how: "close" | "error") =>
+  new ReadableStream<Uint8Array>({
+    start(c) {
+      for (const p of pieces) c.enqueue(new TextEncoder().encode(p));
+      if (how === "close") c.close();
+    },
+    pull(c) {
+      if (how === "error") c.error(new TypeError("network error"));
+    },
+  });
+
+test("readReply: a whole reply ends with done, even without a last line break", async () => {
+  const seen: string[] = [];
+  await readReply(streamOf(['{"type":"delta","agent":"chief","te', 'xt":"Hi"}\n{"type":"done"}'], "close"), (e) => seen.push(e.type));
+  assert.deepEqual(seen, ["delta", "done"]);
+});
+
+test("readReply: a stream that closes early or breaks is a dropped reply, and what came still shows", async () => {
+  for (const how of ["close", "error"] as const) {
+    const seen: string[] = [];
+    await assert.rejects(readReply(streamOf(['{"type":"delta","agent":"chief","text":"Half"}\n'], how), (e) => seen.push(e.type)), ReplyDropped);
+    assert.deepEqual(seen, ["delta"]);
+  }
+});
+
+test("newestPage: the newest rows in reading order, and whether there are more", () => {
+  const all = Array.from({ length: 1200 }, (_, i) => i + 1);
+  const read = [...all].reverse().slice(0, PAGE + 1);
+  const page = newestPage(read);
+  assert.equal(page.rows.length, PAGE);
+  assert.equal(page.rows.at(-1), 1200);
+  assert.equal(page.rows[0], 1200 - PAGE + 1);
+  assert.equal(page.more, true);
+  assert.deepEqual(newestPage([2, 1]), { rows: [1, 2], more: false });
+});
+
+test("waitUntil: only a recent message with no answer is waited for", () => {
+  const now = Date.parse("2027-01-01T12:00:00Z");
+  const row = (role: string, minutesAgo: number) => ({ role, created_at: new Date(now - minutesAgo * 60_000).toISOString() });
+  assert.equal(waitUntil([row("agent", 9), row("user", 1)], now), now - 60_000 + REPLY_WAIT_MS);
+  // A note is not an answer.
+  assert.ok(waitUntil([row("user", 1), row("note", 0)], now));
+  assert.equal(waitUntil([row("user", 1), row("agent", 0)], now), null);
+  assert.equal(waitUntil([row("user", 6)], now), null);
+  assert.equal(waitUntil([], now), null);
+  // A clock that runs behind the server's never waits longer than the limit.
+  assert.equal(waitUntil([row("user", -30)], now), now + REPLY_WAIT_MS);
+  assert.equal(repliesSince([row("agent", 9), row("user", 3), row("agent", 2), row("agent", 1)]).length, 2);
 });

@@ -5,7 +5,7 @@
 // Every element is built with textContent, so nothing a page or a reply says can run as HTML.
 
 import { call } from "./api.js";
-import { chatBody, inlineParts, plainReply, readLines, splitBlanks } from "./chat.js";
+import { chatBody, Dropped, inlineParts, plainReply, readReply, splitBlanks } from "./chat.js";
 import { CONNECT_PATH, LIMITS, PRIVACY_URL, SHOT_MAX } from "./config.js";
 import { h, patchKids } from "./draw.js";
 import { hasReplyBox, insertReply, readEmail, readPeople } from "./gmail.js";
@@ -21,6 +21,8 @@ const GMAIL = "https://mail.google.com/";
 const S = {
   // null until we know
   signedIn: null,
+  // Why the panel couldn't open, when it couldn't.
+  bootError: "",
   auth: null,
   me: null,
   ws: null,
@@ -36,6 +38,8 @@ const S = {
   shotWanted: false,
   shot: null,
   approvals: [],
+  // null while they're being read, then "ok" or "failed"
+  approvalsState: null,
   line: { text: "", tone: "" },
   gmail: { tabId: null, box: false, open: false },
   space: null,
@@ -185,7 +189,7 @@ let drawn = "";
 
 function render() {
   const before = document.querySelector(".scroll.chat");
-  patchKids(document.getElementById("app"), [S.signedIn ? signedInView() : S.signedIn === null ? h("div", { class: "boot" }, logo()) : welcomeView()]);
+  patchKids(document.getElementById("app"), [S.signedIn ? signedInView() : S.signedIn === null ? bootView() : welcomeView()]);
   // The gray pill behind the open tab slides to it.
   const on = document.querySelector('.tabs [aria-selected="true"]');
   const pill = document.querySelector(".tabs .pill");
@@ -199,6 +203,17 @@ function render() {
   const last = scroller.querySelector(".msgs")?.lastElementChild;
   const start = last && S.items.at(-1)?.kind === "agent" && !S.steps.length ? scroller.scrollTop + last.getBoundingClientRect().top - scroller.getBoundingClientRect().top - 12 : Infinity;
   scroller.scrollTo({ top: Math.min(start, scroller.scrollHeight), behavior: before === scroller && !matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "instant" });
+}
+
+/** Something that didn't load, with a way to try again. */
+const failedView = (name, title, text, again) => h("div", { class: "clear", key: `failed:${name}`, enter: true }, h("span", { class: "big bad" }, icon(ICONS.alert)), h("h2", { text: title }), h("p", { text }), btn(`again:${name}`, "Try again", again));
+
+function bootView() {
+  if (!S.bootError) return h("div", { class: "boot" }, logo());
+  return failedView("boot", "Couldn't load Morning Telos", S.bootError, async () => {
+    await (booting = boot());
+    return S.signedIn !== null;
+  });
 }
 
 function welcomeView() {
@@ -344,6 +359,9 @@ function drawItem(it) {
   if (it.kind === "note") return h("div", { class: "note", text: it.text });
   if (it.kind === "approval")
     return h("div", { class: "card row" }, h("div", { class: "grow" }, h("div", { class: "meta", text: "Waiting for your approval" }), h("b", { text: it.title })), h("button", { type: "button", class: "btn", onclick: () => switchTab("approvals") }, "Review"));
+  if (it.kind === "failed") return failedView("chat", "Couldn't load this chat", "Your messages are safe. Check your connection and try again.", loadThread);
+  if (it.kind === "dropped")
+    return h("div", { class: "card row" }, h("div", { class: "grow", text: "The connection dropped before Telos finished." }), h("button", { type: "button", class: "btn", disabled: S.busy, onclick: () => send("", { draftTab: it.draftTab, again: true }) }, "Retry"));
   if (it.draftTab && !it.error) return draftView(it);
   return h("div", { class: `msg${it.error ? " err" : ""}` }, face(), h("div", { class: "body" }, h("div", { class: "who" }, TELOS.god), richText(it.text)));
 }
@@ -401,96 +419,149 @@ async function saveThread() {
   await chrome.storage.local.set({ threads });
 }
 
+const toItems = (messages) =>
+  messages.flatMap((m) => {
+    if (m.role === "user") return [{ kind: "user", text: m.content, page: m.page }];
+    if (m.role === "note") return [{ kind: "note", text: m.content.split(":")[0] }];
+    const approvals = m.approvals.filter((ap) => typeof ap?.id === "number").map((ap) => ({ kind: "approval", id: ap.id, title: String(ap.title ?? "A change") }));
+    return [{ kind: "agent", text: m.content, error: m.error, stopped: m.stopped }, ...approvals];
+  });
+
+const savedThread = () => api(`/api/extension/thread?workspaceId=${encodeURIComponent(S.ws.id)}&id=${encodeURIComponent(S.threadId)}`);
+
+/** Opens the workspace's last chat. Sending waits until it's here, so two chats never mix. False when it didn't load. */
 async function loadThread() {
+  S.busy = true;
   S.items = [];
-  const { threads = {} } = await chrome.storage.local.get(["threads"]);
-  S.threadId = S.ws ? (threads[S.ws.id] ?? null) : null;
-  if (!S.threadId) return;
-  const r = await api(`/api/extension/thread?workspaceId=${encodeURIComponent(S.ws.id)}&id=${encodeURIComponent(S.threadId)}`);
-  if (!r.ok) {
-    S.threadId = null;
-    return;
+  S.threadId = null;
+  render();
+  try {
+    const { threads = {} } = await chrome.storage.local.get(["threads"]);
+    S.threadId = S.ws ? (threads[S.ws.id] ?? null) : null;
+    if (!S.threadId) return true;
+    const r = await savedThread();
+    if (r.status === 404) S.threadId = null;
+    else S.items = r.ok ? toItems(r.data.messages) : [{ kind: "failed" }];
+    return r.ok || r.status === 404;
+  } finally {
+    S.busy = false;
+    render();
   }
-  for (const m of r.data.messages) {
-    if (m.role === "user") S.items.push({ kind: "user", text: m.content, page: m.page });
-    else if (m.role === "note") S.items.push({ kind: "note", text: m.content.split(":")[0] });
-    else {
-      S.items.push({ kind: "agent", text: m.content, error: m.error });
-      for (const ap of m.approvals) if (typeof ap?.id === "number") S.items.push({ kind: "approval", id: ap.id, title: String(ap.title ?? "A change") });
-    }
-  }
+}
+
+/** Puts what the app saved after the person's last message in the chat. True when it's a whole answer. */
+async function showSavedAnswer(draftTab) {
+  const r = await savedThread();
+  const after = (items) => items.findLastIndex((it) => it.kind === "user") + 1;
+  const saved = r.ok ? toItems(r.data.messages) : [];
+  const answer = saved.slice(after(saved));
+  const last = answer.findLast((it) => it.kind === "agent");
+  if (!last) return false;
+  for (const it of answer) if (it.kind === "agent" && !it.stopped) it.draftTab = draftTab;
+  S.items = [...S.items.slice(0, after(S.items)), ...answer];
+  return !last.stopped && !last.error;
 }
 
 async function sendTyped() {
   const text = S.draft.trim();
-  if (!text || S.busy) return;
-  S.draft = "";
-  await send(text, { page: S.attached });
+  if (!text) return;
+  await send(text, { page: S.attached, back: { text, page: S.attached } });
 }
 
-/** Sends one message, with the attached page when there is one, and shows Telos's replies as they arrive. */
-async function send(text, { page = null, draftTab = null } = {}) {
+/**
+ * Sends one message, with the attached page when there is one, and shows Telos's replies as they arrive.
+ * back: what goes back in the box when the message didn't go. again: answers the last message again.
+ */
+async function send(text, { page = null, draftTab = null, back = null, again = false } = {}) {
   if (S.busy || !S.ws) return;
   S.busy = true;
   S.line = { text: "", tone: "" };
   // The chat needs the room. One click opens the Space again.
   if (S.space) S.space.open = false;
-  S.items.push({ kind: "user", text, page: page ? { url: page.url, title: page.title } : null });
+  S.items = S.items.filter((it) => it.kind !== "dropped");
+  const mine = { kind: "user", text, page: page ? { url: page.url, title: page.title } : null };
   const screenshot = page && S.shotWanted ? S.shot : null;
-  S.attached = null;
-  S.shot = null;
-  S.shotWanted = false;
+  if (!again) {
+    S.items.push(mine);
+    if (back?.text) S.draft = "";
+    S.attached = null;
+    S.shot = null;
+    S.shotWanted = false;
+  }
+  const putBack = () => {
+    S.items = S.items.filter((it) => it !== mine);
+    if (!back) return;
+    S.draft = [back.text, S.draft].filter(Boolean).join("\n");
+    if (!back.page || S.attached) return;
+    S.attached = back.page;
+    S.shot = screenshot;
+    S.shotWanted = Boolean(screenshot);
+  };
   const step = (t) => {
     if (S.steps.at(-1)?.text !== t) S.steps.push({ text: t });
   };
   S.steps = [{ text: "Sending", first: true }];
   render();
   let waiting = [];
+  // The reply so far, kept when the line drops.
+  let part = "";
   try {
+    // The app may have finished after the line dropped. Then there's nothing to ask again.
+    if (again && (await showSavedAnswer(draftTab))) return;
     const auth = await token();
-    if (!auth) return void signedOut();
+    if (!auth) {
+      if (!again) putBack();
+      return void signedOut();
+    }
     S.auth = auth;
     const res = await fetch(`${auth.app}/api/chat`, {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${auth.token}` },
-      body: JSON.stringify(chatBody({ workspaceId: S.ws.id, text, threadId: S.threadId, page, screenshot })),
+      body: JSON.stringify(chatBody({ workspaceId: S.ws.id, text, threadId: S.threadId, page, screenshot, again })),
       credentials: "omit",
     }).catch(() => null);
     if (!res) throw new Error("Couldn't reach Morning Telos. Check your connection and try again.");
-    if (res.status === 401) return void signedOut();
+    if (res.status === 401) {
+      if (!again) putBack();
+      return void signedOut();
+    }
     if (!res.ok || !res.body) throw new Error((await res.json().catch(() => ({}))).error || "Something went wrong. Try again.");
-    const reader = res.body.getReader();
-    const decoder = new TextDecoder();
-    let buffer = "";
     const onEvent = (e) => {
       if (e.type === "thread") {
         S.threadId = e.id;
         void saveThread();
+        // A new answer takes the place of the part that was cut off.
+        if (again) S.items = S.items.slice(0, S.items.findLastIndex((it) => it.kind === "user") + 1);
         return;
       }
       if (S.steps[0]?.first && ["status", "tool"].includes(e.type)) S.steps = [];
       if (e.type === "status") step(`${TELOS.god} is ${String(e.text).toLowerCase()}`);
       else if (e.type === "tool") step(String(e.text));
+      else if (e.type === "delta") part = e.start ? String(e.text) : part + e.text;
       else if (e.type === "approval") waiting.push({ kind: "approval", id: e.id, title: e.title });
       else if (e.type === "message") {
         S.items.push({ kind: "agent", text: e.text, error: Boolean(e.error || e.blocked), draftTab });
         S.items.push(...waiting);
         waiting = [];
+        part = "";
         S.steps = [];
       }
-      render();
+      if (e.type !== "delta") render();
     };
-    for (;;) {
-      const { value, done } = await reader.read();
-      if (done) break;
-      buffer += decoder.decode(value, { stream: true });
-      const out = readLines(buffer);
-      buffer = out.rest;
-      out.events.forEach(onEvent);
-    }
-    readLines(`${buffer}\n`).events.forEach(onEvent);
+    await readReply(res.body.getReader(), onEvent);
   } catch (e) {
-    S.line = { text: e instanceof Error ? e.message : "Something went wrong. Try again.", tone: "bad" };
+    // Signed out meanwhile.
+    if (!S.ws) return;
+    if (e instanceof Dropped && S.threadId) {
+      if (part.trim()) S.items.push({ kind: "agent", text: part, error: false });
+      S.items.push(...waiting);
+      waiting = [];
+      if (!(await showSavedAnswer(draftTab))) S.items.push({ kind: "dropped", draftTab });
+    } else {
+      if (again) S.items.push({ kind: "dropped", draftTab });
+      else putBack();
+      S.line = { text: e instanceof Dropped ? "The connection dropped. Try again." : e instanceof Error ? e.message : "Something went wrong. Try again.", tone: "bad" };
+    }
   } finally {
     S.items.push(...waiting);
     S.busy = false;
@@ -614,9 +685,8 @@ async function draftReply() {
   if (r.error) return say(r.error, "bad");
   if (r.page.kind !== "email") return say("Open the email in Gmail first.", "bad");
   const typed = S.draft.trim();
-  S.draft = "";
   const extra = typed ? `\n\n${typed}` : "";
-  await send(`${DRAFT}${extra}`, { page: r.page, draftTab: r.tab.id });
+  await send(`${DRAFT}${extra}`, { page: r.page, draftTab: r.tab.id, back: { text: typed } });
 }
 
 async function putInReplyBox(it) {
@@ -758,6 +828,8 @@ async function watchGmail() {
 
 async function handlePending() {
   await booting;
+  // Not open yet. What was picked waits for Try again.
+  if (S.signedIn === null) return;
   const { pending } = await chrome.storage.session.get(["pending"]);
   if (!pending) return;
   await chrome.storage.session.remove(["pending"]);
@@ -777,7 +849,7 @@ async function handlePending() {
   const page = { kind: "selection", url: peek.url, title: pending.title, text: "", selection: pending.text };
   S.tab = "chat";
   if (pending.kind === "save") return saveToKnowledge({ title: `Selected from ${pending.title || domainOf(peek.url)}`.slice(0, 200), body: pending.text, sourceUrl: peek.url });
-  if (pending.kind === "rewrite") return send(REWRITE, { page });
+  if (pending.kind === "rewrite") return send(REWRITE, { page, back: { text: "", page } });
   S.attached = page;
   say("");
   document.getElementById("box")?.focus();
@@ -787,9 +859,13 @@ async function handlePending() {
 
 async function loadApprovals() {
   if (!S.ws) return;
-  const r = await api(`/api/extension/approvals?workspaceId=${encodeURIComponent(S.ws.id)}`);
+  const ws = S.ws.id;
+  const r = await api(`/api/extension/approvals?workspaceId=${encodeURIComponent(ws)}`);
+  if (S.ws?.id !== ws) return;
   if (r.ok) S.approvals = r.data.approvals;
+  S.approvalsState = r.ok ? "ok" : "failed";
   render();
+  return r.ok;
 }
 
 async function decide(ap, action) {
@@ -807,7 +883,10 @@ async function decide(ap, action) {
 
 function approvalsView() {
   const list = h("div", {});
-  if (!S.approvals.length) list.append(h("div", { class: "clear", enter: true }, h("span", { class: "big" }, icon(ICONS.tick)), h("h2", { text: "All caught up" }), h("p", { text: "Nothing is waiting for your approval." })));
+  if (S.approvalsState === "failed" && S.approvals.length) list.append(h("div", { class: "card row" }, h("div", { class: "grow", text: "Couldn't load new approvals." }), btn("again:approvals", "Try again", loadApprovals)));
+  else if (S.approvalsState === "failed") list.append(failedView("approvals", "Couldn't load your approvals", "Check your connection and try again.", loadApprovals));
+  else if (!S.approvalsState) list.append(h("div", { class: "clear", role: "status" }, h("p", { text: "Loading your approvals" })));
+  else if (!S.approvals.length) list.append(h("div", { class: "clear", enter: true }, h("span", { class: "big" }, icon(ICONS.tick)), h("h2", { text: "All caught up" }), h("p", { text: "Nothing is waiting for your approval." })));
   for (const ap of S.approvals) {
     list.append(
       h(
@@ -836,7 +915,7 @@ function settingsView() {
     (S.me?.workspaces ?? []).length > 1
       ? h(
           "select",
-          { class: "sel", id: "ws", "aria-label": "Workspace", onchange: (e) => pickWorkspace(e.target.value) },
+          { class: "sel", id: "ws", "aria-label": "Workspace", disabled: S.busy, onchange: (e) => pickWorkspace(e.target.value) },
           S.me.workspaces.map((w) => h("option", { value: w.id, selected: w.id === S.ws?.id, text: w.name })),
         )
       : line(S.ws?.name ?? "");
@@ -860,18 +939,21 @@ function settingsView() {
   );
 }
 
+/** Waits for the reply that's on its way, so it lands in its own workspace's chat. */
 async function pickWorkspace(id) {
+  if (S.busy) return;
   S.ws = S.me.workspaces.find((w) => w.id === id) ?? S.ws;
   S.space = null;
-  await chrome.storage.local.set({ workspaceId: S.ws.id });
-  await loadThread();
+  S.approvals = [];
+  S.approvalsState = null;
+  await Promise.all([chrome.storage.local.set({ workspaceId: S.ws.id }), loadThread()]);
   await ask({ type: "badge" });
   await loadApprovals();
 }
 
 async function signOut() {
   await ask({ type: "signout" });
-  Object.assign(S, { signedIn: false, me: null, ws: null, items: [], threadId: null, approvals: [], attached: null, shot: null, space: null, line: { text: "Signed out.", tone: "" } });
+  Object.assign(S, { signedIn: false, me: null, ws: null, items: [], threadId: null, approvals: [], approvalsState: null, attached: null, shot: null, space: null, line: { text: "Signed out.", tone: "" } });
   render();
 }
 
@@ -888,7 +970,17 @@ function switchTab(id) {
 let booting = null;
 
 async function boot() {
-  const auth = await token().catch(() => null);
+  const failed = (why) => {
+    S.signedIn = null;
+    S.bootError = why;
+    render();
+  };
+  let auth;
+  try {
+    auth = await token();
+  } catch (e) {
+    return failed(e.message);
+  }
   if (!auth) {
     S.signedIn = false;
     return render();
@@ -897,8 +989,7 @@ async function boot() {
   const me = await call(fetch, auth, "/api/extension/me");
   if (!me.ok) {
     if (me.signedOut) return void signedOut();
-    S.signedIn = false;
-    return say(me.error, "bad");
+    return failed(me.error);
   }
   S.signedIn = true;
   S.me = me.data;
@@ -910,7 +1001,6 @@ async function boot() {
   }
   await chrome.storage.local.set({ workspaceId: S.ws.id });
   await loadThread();
-  render();
   void loadApprovals();
   setTimeout(() => void handlePending(), 0);
 }

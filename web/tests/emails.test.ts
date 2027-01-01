@@ -171,6 +171,10 @@ test("the AI credits email rounds the percent and says what happens next", () =>
   assert.match(life[6][1].text, /buy more credits at any time\. Those never expire/);
   assert.match(life[6][1].html, /Buy more credits/);
   assert.doesNotMatch(aiAllowanceEmail(owner, { percent: 85, trial: false, top: true }).text, /bigger size/);
+  // A plan picked during the trial: its credits come with the first payment, so there's no plan left to pick.
+  const picked = aiAllowanceEmail(owner, { percent: 85, trial: true, picked: true, top: false });
+  assert.match(picked.text, /free trial[^]*first payment[^]*buy more credits/i);
+  assert.doesNotMatch(picked.text, /pick a plan|next month/i);
 });
 
 test("only the digest has an unsubscribe link, and it covers Monday to Sunday", () => {

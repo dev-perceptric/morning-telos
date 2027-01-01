@@ -18,12 +18,20 @@ export async function POST(request: Request) {
   const db = adminClient();
   if (!db) return Response.json({ error: "Add SUPABASE_SECRET_KEY to the server's settings." }, { status: 500 });
 
-  // Each event once. Stripe resends until it gets a 2xx, so a failure below removes the mark.
+  // Each event once. Stripe resends until it gets a 2xx, so a failure below removes the mark. One that was marked but
+  // never finished (the server stopped) runs again: everything below is safe to do twice.
   const { error: dupe } = await db.from("stripe_events").insert({ id: event.id, type: event.type });
   if (dupe) {
-    if (dupe.code === "23505") return Response.json({ received: true, duplicate: true });
-    return Response.json({ error: dupe.message }, { status: 500 });
+    if (dupe.code !== "23505") return Response.json({ error: dupe.message }, { status: 500 });
+    const { data: seen, error } = await db.from("stripe_events").select("done_at").eq("id", event.id).maybeSingle();
+    if (error) return Response.json({ error: error.message }, { status: 500 });
+    if (seen?.done_at) return Response.json({ received: true, duplicate: true });
   }
+  const finish = async () => {
+    const { error } = await db.from("stripe_events").update({ done_at: new Date().toISOString() }).eq("id", event.id);
+    if (error) throw new Error(error.message);
+    return Response.json({ received: true });
+  };
 
   try {
     // A one-time Checkout is a top-up pack, never a plan: add its credits once (keyed on the session id) and stop.
@@ -34,7 +42,7 @@ export async function POST(request: Request) {
         if (error) throw new Error(error.message);
         if (added !== true) console.warn(`Stripe top-up ${t.ref} for workspace ${t.workspaceId} added nothing (already added, or the workspace is gone).`);
       }
-      return Response.json({ received: true });
+      return await finish();
     }
     const subId = subscriptionOf(event);
     if (subId) {
@@ -49,7 +57,7 @@ export async function POST(request: Request) {
       // 30 days stops the removal and makes fresh keys (src/lib/closeout.ts). Partner problems never fail this.
       if (ws) await afterPlanChange(db, ws);
     }
-    return Response.json({ received: true });
+    return await finish();
   } catch (e) {
     await db.from("stripe_events").delete().eq("id", event.id);
     const message = e instanceof Error ? e.message : String(e);

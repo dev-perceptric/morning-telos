@@ -7,7 +7,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import type { TeamWorkspace, ToolContext, ToolDef, Trust } from "../src/lib/agentLoop.ts";
 import type { Approval, NewApproval } from "../src/lib/approvals.ts";
-import { AppSetupError, forgetTools, kindOf, runTool, toolsOf, verbOf } from "../src/lib/composio/actions.ts";
+import { AppSetupError, forgetTools, kindOf, runTool, toolsOf, unsure, verbOf } from "../src/lib/composio/actions.ts";
 import { access, ACTION_TOOL, appToolSource, isAppApproval, missingApp, notConnected, runApproval, SEARCH_TOOL, toolkitOf, type AppToolDeps } from "../src/lib/composio/appAction.ts";
 import {
   ALL_APPS,
@@ -32,10 +32,10 @@ import {
   TOOLKITS,
   TRELLO_ACTIONS,
 } from "../src/lib/composio/catalog.ts";
-import { composioOn, composioUser, connectable } from "../src/lib/composio/composio.ts";
+import { composioOn, composioUser, connectable, signInGone } from "../src/lib/composio/composio.ts";
 import { accountLabel, activeAccount, authConfigFor, connectLink, dropAccount, forgetConfigs, readState, signState, STATE_TTL_MS } from "../src/lib/composio/connect.ts";
 import { MORE as ONE_CLICK } from "../src/lib/composio/more.ts";
-import { closeApps, type ConnRow } from "../src/lib/composio/store.ts";
+import { closeApps, markReconnect, type ConnRow } from "../src/lib/composio/store.ts";
 import type { ActivityRow } from "../src/lib/productTools.ts";
 import type { Keyring } from "../src/lib/sealing.ts";
 import { LEAD, ORDER, type AgentKey } from "../src/lib/team.ts";
@@ -206,6 +206,8 @@ test("dropAccount removes the account at Composio and never throws", async () =>
   const id = c.addAccount(composioUser(WS_ID), "gmail");
   assert.equal(await dropAccount(id, { fetcher: c.fetch, env: ENV }), true);
   assert.equal(c.accounts.length, 0);
+  assert.equal(await dropAccount(id, { fetcher: c.fetch, env: ENV }), true, "already gone");
+  c.failNext.push({ path: /connected_accounts/, status: 503 });
   assert.equal(await dropAccount(id, { fetcher: c.fetch, env: ENV }), false);
   assert.equal(await dropAccount(id, { fetcher: c.fetch, env: {} }), false);
   assert.equal(await dropAccount("../x", { fetcher: c.fetch, env: ENV }), false);
@@ -406,6 +408,36 @@ test("app tools: a change waits for approval below autopilot, with the app as th
   assert.equal(s.approvals.length, 1);
 });
 
+test("app tools: a change that gets no answer is tried once and says to check first; a read is tried three times", async () => {
+  const s = setup();
+  const set = await s.source(ctx(2));
+  const slow = (n: number) => s.c.failNext.push(...Array.from({ length: n }, () => ({ path: /execute/, status: 504 })));
+  const ranTimes = () => s.c.calls.filter((c) => c.path.includes("/execute/")).length;
+  const send = { recipient_email: "bob@x.com", subject: "Hi", body: "Hi Bob" };
+  const CHECK = "We didn't hear back from Gmail. It may have gone through. Check Gmail before trying again.";
+
+  slow(1);
+  const auto = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: send }, ctx(2));
+  assert.deepEqual([auto, ranTimes()], [{ content: CHECK, isError: true }, 1]);
+  slow(1);
+  assert.deepEqual(await runApproval({ workspace_id: WS_ID, agent: LEAD, product: "gmail", tool: "GMAIL_SEND_EMAIL", input: send }, s.deps), { ok: false, text: CHECK });
+  assert.equal(ranTimes(), 2);
+  // Too busy means it never ran.
+  s.c.failNext.push({ path: /execute/, status: 429 });
+  assert.match((await runApproval({ workspace_id: WS_ID, agent: LEAD, product: "gmail", tool: "GMAIL_SEND_EMAIL", input: send }, s.deps)).text, /^We couldn't reach this app right now/);
+  assert.equal(ranTimes(), 3);
+  slow(3);
+  const read = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, ctx(2));
+  assert.deepEqual([read, ranTimes()], [{ content: "Gmail didn't answer. Try again in a moment.", isError: true }, 6]);
+  assert.equal(s.c.ran.length, 0);
+});
+
+test("unsure: a call that was cut off or never answered may have gone through; a refusal or a busy app didn't", () => {
+  const at = (status: number) => Object.assign(new Error(`Composio: ${status}`), { status });
+  for (const e of [at(504), at(500), at(408), new Error("The operation was aborted due to timeout"), new TypeError("terminated"), new TypeError("fetch failed")]) assert.equal(unsure(e), true, e.message);
+  for (const e of [at(429), at(400), new AppSetupError("Invalid address"), Object.assign(new Error("Rate limit exceeded"), { status: 503 })]) assert.equal(unsure(e), false, e.message);
+});
+
 test("app tools: a read on an account Composio says is gone marks it to connect again", async () => {
   const s = setup();
   s.c.finish(s.gmail, "EXPIRED");
@@ -413,6 +445,59 @@ test("app tools: a read on an account Composio says is gone marks it to connect 
   const r = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, ctx());
   assert.deepEqual(r, { content: "Connect Gmail again in Settings, Apps.", isError: true });
   assert.deepEqual(s.reconnects, [`${WS_ID}:gmail`]);
+});
+
+test("signInGone: only a lost sign-in asks to connect again; an ordinary error is that action's own answer", async () => {
+  for (const s of [
+    "Connected account is expired",
+    "ActionExecute_ConnectedAccountExpired",
+    "Connected account ca_1 for toolkit gmail is not in an ACTIVE state: EXPIRED",
+    "No active connected account found for user mt_1",
+    "Token has been expired or revoked.",
+    '{"error":{"code":401,"message":"Token has been revoked"}}',
+    '{"error":"invalid_grant","error_description":"Bad Request"}',
+    "The OAuth token used to make this call expired 5 minutes ago.",
+    "Request had invalid authentication credentials. Expected OAuth 2 access token",
+    "Access token has expired or is not yet valid.",
+    "AADSTS700082: The refresh token has expired due to inactivity.",
+    "token_revoked",
+    "account_inactive",
+    "INVALID_SESSION_ID: Session expired or invalid",
+    "Please reconnect your account",
+    "Reauthentication required",
+  ])
+    assert.equal(signInGone(s), true, s);
+  const ordinary = [
+    "This coupon has expired",
+    "This Checkout Session has expired",
+    '{"error":{"code":410,"message":"Resource has been deleted"}}',
+    "Google Calendar API has not been used in project 1 before or it is disabled.",
+    "Property value INACTIVE was not one of the allowed options",
+    "Invalid token supplied for pageToken",
+    "The page token has expired",
+    "Sync token is expired, a full sync is required",
+    "Invalid state transition from open to draft",
+    "The contact is not active",
+    "This invoice was deleted",
+    "The file's share link was revoked",
+  ];
+  for (const s of ordinary) assert.equal(signInGone(s), false, s);
+  // The same through a run: the app's own words come back, whichever way Composio passes them on.
+  const conn = { account: "ca_1", user: "mt_1", toolkit: "googlecalendar" };
+  const answer = (body: unknown, status: number) => ({ env: ENV, sleep: noWait, fetcher: (async () => Response.json(body, { status })) as typeof fetch });
+  for (const s of ordinary) {
+    await assert.rejects(runTool(conn, "GOOGLECALENDAR_EVENTS_LIST", {}, answer({ successful: false, error: s }, 200)), (e: Error) => e.message === s.slice(0, 200), s);
+  }
+  await assert.rejects(runTool(conn, "GOOGLECALENDAR_EVENTS_LIST", {}, answer({ error: { message: "Resource has been deleted" } }, 410)), { message: "Resource has been deleted" });
+});
+
+test("markReconnect: marks the account that failed, and never one connected since", async () => {
+  const db = fakeDb();
+  db.tables.app_connections = [{ id: "1", workspace_id: WS_ID, toolkit: "gmail", composio_account: "ca_new", status: "active" }];
+  await markReconnect(db as never, WS_ID, "gmail", "gone", "ca_old");
+  assert.equal(db.tables.app_connections[0].status, "active");
+  await markReconnect(db as never, WS_ID, "gmail", "gone", "ca_new");
+  assert.equal(db.tables.app_connections[0].status, "reconnect");
 });
 
 test("toolkitOf: the app by its slug or name", () => {
@@ -481,6 +566,7 @@ test("closeApps removes every account of the workspace at Composio and here, and
   assert.equal(await closeApps(db as never, WS_ID, { fetcher: c.fetch, env: {}, log: (m) => logs.push(m) }), 0);
   assert.deepEqual(db.tables.app_connections.map((r) => r.id), ["3"]);
   assert.match(logs.join("\n"), /wasn't removed at close/);
+  assert.deepEqual(db.tables.jobs, [{ kind: "mailbox_drop", payload: { account: "ca_404" } }], "the worker tries it again");
   assert.equal(await closeApps(db as never, WS_ID, { fetcher: c.fetch, env: ENV }), 0);
 });
 

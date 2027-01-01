@@ -21,7 +21,7 @@ export function currentSupabase(): SupabaseClient {
   return client;
 }
 
-/** Log out on this device at once; Supabase Auth ends the session in the background (src/lib/authLinks.ts). */
+/** Log out on this device at once; Supabase Auth ends its session in the background (src/lib/authLinks.ts). */
 export function signOutNow(sb: SupabaseClient): Promise<void> {
   return quickSignOut(sb.auth, { url: config?.url ?? "", key: config?.key ?? "" });
 }

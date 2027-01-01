@@ -3,6 +3,7 @@
 import "server-only";
 import { randomUUID } from "node:crypto";
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { answerMarks } from "./answerMarks.ts";
 import { runTurn, type LoopClient, type TeamStore } from "./agentLoop.ts";
 import { approveUrl, makeApproveToken, newNonce } from "./approveLink.ts";
 import type { StoredFile } from "./attachments.ts";
@@ -12,7 +13,7 @@ import { getReceivedEmail, listReceivedAttachments, sendBuilt } from "./email.ts
 import type { Handler } from "./jobs.ts";
 import { envKeyring } from "./sealing.ts";
 import { capTrust, pickAttachments, type DropReason, type SenderRow } from "./teamEmail.ts";
-import type { InboundDeps, JobDeps } from "./teamEmailInbound.ts";
+import type { EmailReply, InboundDeps, JobDeps } from "./teamEmailInbound.ts";
 import { processTeamEmail } from "./teamEmailInbound.ts";
 import { meetingNotesFor } from "./meetingServer.ts";
 import { loadWorkspace, teamStore } from "./teamStore.ts";
@@ -55,7 +56,7 @@ export type TeamEmailServerDeps = {
   fetch?: typeof fetch;
 };
 
-/** The worker's team_email job. Up to 3 tries while the email is being read; never twice once it is saved. */
+/** The worker's team_email job. Up to 3 tries; the team's turn runs once. */
 export function teamEmailJobHandlers(db: SupabaseClient, deps: TeamEmailServerDeps, domain: string | null, appUrl: string): Record<string, Handler> {
   return {
     team_email: async (job) => {
@@ -92,12 +93,14 @@ export function teamEmailJobHandlers(db: SupabaseClient, deps: TeamEmailServerDe
           must(await db.from("threads").insert({ id: t.id, workspace_id: w, title: t.title, created_by: t.createdBy }), "Chat wasn't started");
           must(await db.from("team_email_threads").insert({ thread_id: t.id, workspace_id: w, token: t.token, subject: t.subject }), "Chat's email wasn't saved");
         },
-        recordMessage: async (w, threadId, messageId, direction) => {
-          const { error } = await db.from("team_email_messages").insert({ workspace_id: w, thread_id: threadId, message_id: messageId, direction });
+        recordMessage: async (w, threadId, messageId, direction, emailId) => {
+          const { error } = await db.from("team_email_messages").insert({ workspace_id: w, thread_id: threadId, message_id: messageId, direction, ...(emailId ? { email_id: emailId } : {}) });
           if (error && (error as { code?: string }).code === "23505") return false;
           if (error) throw new Error(`Email wasn't saved: ${error.message}`);
           return true;
         },
+        recorded: async (w, messageId) => must(await db.from("team_email_messages").select("thread_id, email_id").eq("workspace_id", w).eq("message_id", messageId).maybeSingle(), "Email wasn't checked") as { thread_id: string; email_id: string | null } | null,
+        marks: answerMarks<EmailReply>(db, "team_email_inbound", { email_id: String(job.payload.email_id), workspace_id: ws }),
         references: async (w, threadId) => ((must(await db.from("team_email_messages").select("message_id").eq("workspace_id", w).eq("thread_id", threadId).order("id", { ascending: true }).limit(200), "Chat's emails weren't read") ?? []) as { message_id: string }[]).map((r) => r.message_id),
         saveMessage: async (w, threadId, content, meta) => {
           must(await db.from("messages").insert({ thread_id: threadId, workspace_id: w, role: "user", agent: null, content, meta }), "Message wasn't saved");
@@ -148,7 +151,14 @@ export function teamEmailJobHandlers(db: SupabaseClient, deps: TeamEmailServerDe
           return approveUrl(appUrl, approvalId, token);
         },
         send: async (to, mail, o) => {
-          await sendBuilt([to], mail, { key, from: o.from, fetch: net }, { replyTo: o.replyTo, headers: o.headers, idempotencyKey: o.idempotencyKey });
+          try {
+            await sendBuilt([to], mail, { key, from: o.from, fetch: net }, { replyTo: o.replyTo, headers: o.headers, idempotencyKey: o.idempotencyKey });
+          } catch (e) {
+            // 409: Resend already took an email with this key, unless that one is still on its way
+            // (https://resend.com/docs/dashboard/emails/idempotency-keys).
+            const said = String((e as Error)?.message ?? e);
+            if (!said.startsWith("Resend returned 409") || said.includes("concurrent")) throw e;
+          }
         },
         newId: () => randomUUID(),
         log,

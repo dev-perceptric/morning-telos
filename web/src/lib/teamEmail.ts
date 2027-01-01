@@ -5,6 +5,7 @@
 //
 // The table and its rules are supabase/023_team_email.sql. Nothing here reads the environment: callers pass it in.
 import { checkFile, MAX_FILES, MESSAGE_MAX_BYTES } from "./attachments.ts";
+import { cutText } from "./cutText.ts";
 import { cleanText, fence, fenceAttr } from "./pageContext.ts";
 
 type Env = Record<string, string | undefined>;
@@ -120,13 +121,9 @@ export function parseTeamAddress(raw: unknown, domain: string): { slug: string; 
   return { slug: m[1], token: m[2] ?? null };
 }
 
-/** The first of our addresses among To, Cc and the forwarded-for list. */
-export function findTeamAddress(lists: unknown[][], domain: string): { slug: string; token: string | null } | null {
-  for (const list of lists) for (const raw of list ?? []) {
-    const hit = parseTeamAddress(raw, domain);
-    if (hit) return hit;
-  }
-  return null;
+/** Our addresses among To, Cc and the forwarded-for list, in that order. One email can go to more than one team. */
+export function findTeamAddresses(lists: unknown[][], domain: string): { slug: string; token: string | null }[] {
+  return lists.flatMap((list) => list ?? []).flatMap((raw) => parseTeamAddress(raw, domain) ?? []);
 }
 
 /** An address the owner adds to "Also accept email from", cleaned, or a message to show. */
@@ -137,6 +134,9 @@ export function cleanSender(raw: unknown): { ok: true; value: string } | { ok: f
 }
 
 // ─────────────── who may send ───────────────
+
+/** What a person gets when the team couldn't answer their email. */
+export const TEAM_EMAIL_FAILED = "Something went wrong and I couldn't answer your email. Please send it again, or open the chat below and ask me there.";
 
 /** Why an email was dropped with no reply. Counted per day for the staff console (team_email_drops). */
 export type DropReason = "off" | "unknown_address" | "unknown_sender" | "viewer" | "unverified" | "too_many" | "loop" | "empty";
@@ -160,11 +160,13 @@ export function senderVerdict(row: SenderRow | null | undefined): { ok: true; se
 }
 
 /**
- * True when the receiving server proved the From address is real: DKIM signed by the From domain, or DMARC passed.
- * Resend computes these when it receives the email, so the sender can't fake them. A From line alone proves nothing.
+ * True when the receiving server proved the From address is real: DMARC passed, or DKIM signed by the From domain when
+ * that domain has no DMARC policy. Mail that fails the domain owner's policy is refused. Resend computes these when it
+ * receives the email, so the sender can't fake them. Its "dkim: pass" means the signing domain matches the From domain,
+ * and "dmarc: gray" means the domain has no usable policy (https://resend.com/docs/api-reference/emails/retrieve-received-email).
  */
 export function authPassed(auth: { spf?: string | null; dkim?: string | null; dmarc?: string | null } | null | undefined): boolean {
-  return Boolean(auth && (auth.dkim === "pass" || auth.dmarc === "pass"));
+  return Boolean(auth && auth.dmarc !== "fail" && (auth.dkim === "pass" || auth.dmarc === "pass"));
 }
 
 /** Most emails one workspace's address answers in an hour. More are dropped, so a mail loop can't run up the bill. */
@@ -215,7 +217,7 @@ const PREFIX = /^\s*((re|fwd?|aw|wg|sv|antw)\s*(\[\d+\])?\s*:\s*)+/i;
 
 /** A subject without Re:, Fwd: and the like, on one line. */
 export function cleanSubject(subject: unknown): string {
-  return String(subject ?? "").replace(/[\r\n\t]+/g, " ").replace(PREFIX, "").replace(/\s+/g, " ").trim().slice(0, 300);
+  return cutText(String(subject ?? "").replace(/[\r\n\t]+/g, " ").replace(PREFIX, "").replace(/\s+/g, " ").trim(), 300);
 }
 
 /** True when the email is a forward, so the forwarded text is the point and is kept whole. */
@@ -225,7 +227,7 @@ export const isForward = (subject: unknown) => /^\s*(fwd?|wg)\s*:/i.test(String(
 export function emailThreadTitle(subject: unknown): string {
   const one = cleanSubject(subject) || "Email to Telos";
   if (one.length <= 70) return one;
-  const cut = one.slice(0, 70);
+  const cut = cutText(one, 70);
   const space = cut.lastIndexOf(" ");
   return `${(space > 40 ? cut.slice(0, space) : cut).trim()}...`;
 }
@@ -241,7 +243,7 @@ export function routingText(subject: unknown, body: string): string {
   const lines = body.split("\n");
   const first = lines.findIndex((l) => l.trim());
   const rest = first < 0 ? "" : lines.slice(first + 1).join("\n").replace(/@(?=\w)/g, "");
-  return [cleanSubject(subject), first < 0 ? "" : lines[first], rest].filter(Boolean).join("\n").slice(0, 8000);
+  return cutText([cleanSubject(subject), first < 0 ? "" : lines[first], rest].filter(Boolean).join("\n"), 8000);
 }
 
 // ─────────────── attachments ───────────────

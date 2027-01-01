@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { canBuyCredits, CREDIT_PACKS, creditsLine, creditLookupKey, creditsOf, CREDITS_PER_USD, formatCredits, isCreditPack, monthlyCredits, PACK_IDS, packCents, packUsd, PAID_PLANS, PLANS, TRIAL_DAYS, effectivePlan, isPaidPlan, lookupKey, planOfLookup, priceCents, questionLimit, textSegmentLimit, usdOfCredits } from "../src/lib/plans.ts";
+import { canBuyCredits, CREDIT_PACKS, creditsLine, creditLookupKey, creditsOf, CREDITS_PER_USD, formatCredits, isCreditPack, monthlyCredits, PACK_IDS, packCents, packUsd, PAID_PLANS, PLANS, TRIAL_DAYS, effectivePlan, isPaidPlan, lookupKey, planOfLookup, planArrived, priceCents, questionLimit, textSegmentLimit, usdOfCredits } from "../src/lib/plans.ts";
 
 const now = Date.parse("2026-11-17T12:00:00Z");
 const day = 864e5;
@@ -39,7 +39,16 @@ test("lookup keys name the plan, and other products' keys never match", () => {
 
 test("trial: a new workspace is on the trial with its days left and $5 of AI", () => {
   const s = effectivePlan({ plan: "trial", status: "trialing", trial_ends_at: at(9.2) }, now);
-  assert.deepEqual(s, { plan: "trial", trial: true, daysLeft: 10, paid: false, status: "trialing", aiAllowance: 5 });
+  assert.deepEqual(s, { plan: "trial", trial: true, daysLeft: 10, paid: false, status: "trialing", aiAllowance: 5, trialCredits: true });
+});
+
+test("a size picked during the trial: its features right away, the trial's AI until the first charge", () => {
+  const s = effectivePlan({ plan: "max", status: "trialing", trial_ends_at: at(9.2) }, now);
+  assert.deepEqual([s.plan, s.paid, s.trial, s.aiAllowance, s.trialCredits], ["max", true, false, 5, true]);
+  for (const status of ["active", "past_due"]) {
+    const paying = effectivePlan({ plan: "max", status, trial_ends_at: at(-1) }, now);
+    assert.deepEqual([paying.aiAllowance, paying.trialCredits], [100, false], status);
+  }
 });
 
 test("trial ended: expired, with no AI allowance", () => {
@@ -145,6 +154,23 @@ test("creditsLine: credits left and when they reset, in plain words", () => {
   assert.equal(creditsLine("trial", { ...c, monthly: 1000, monthlyLeft: 0, canBuy: false }), "0 of 1,000 trial credits left. They last until your trial ends on Dec 5.");
   assert.equal(creditsLine("pro", { ...c, resetsAt: null }), "1,234 of 2,400 monthly credits left.");
   assert.equal(creditsLine("internal", { ...c, monthly: null, monthlyLeft: null }), "No limits for the Morning Telos team.");
+  // A plan picked during the trial: the trial's credits, until the first payment.
+  assert.equal(creditsLine("max", { ...c, monthly: 1000, monthlyLeft: 400, trial: true }), "400 of 1,000 trial credits left. Your plan's credits start with your first payment on Dec 5.");
   // No dashes in the words: rejects "left — resets" and "left – resets".
   [creditsLine("base", c), creditsLine("trial", c)].forEach((line) => assert.ok(!line.includes("\u2014") && !line.includes("\u2013"), line));
+});
+
+test("planArrived waits for the plan that was just paid for, and gives up after every try", async () => {
+  const waits: number[] = [];
+  const sleep = async (ms: number) => void waits.push(ms);
+  const says = ["trial", new Error("offline"), "pro"];
+  const read = async () => {
+    const next = says.shift()!;
+    if (next instanceof Error) throw next;
+    return next as string;
+  };
+  assert.equal(await planArrived(read, { sleep }), true);
+  assert.equal(waits.length, 2);
+  assert.equal(await planArrived(async () => "expired", { tries: 3, sleep }), false);
+  assert.equal(waits.length, 4);
 });

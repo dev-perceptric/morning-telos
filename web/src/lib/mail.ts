@@ -1,6 +1,7 @@
 // A person's own inbox (supabase/058_mailboxes.sql): the labels mail is sorted into, reading Gmail's and Outlook's
 // messages into one shape, and what the AI is asked. Shared by the Inbox page and the sync (src/lib/mailSync.ts).
 // Pure, so tests check every rule. The reply rules come from Omniscient's src/lib/drafts.ts.
+import { cutText } from "./cutText.ts";
 import { emailText, htmlToText, trimEmail } from "./emailText.ts";
 
 export type MailApp = "gmail" | "outlook";
@@ -73,16 +74,21 @@ const str = (v: unknown) => (typeof v === "string" ? v : "");
 const MAX_NAME = 200;
 const MAX_SUBJECT = 300;
 
-// "Ana Lee <ana@x.com>": the name and the address. Accepts "Ana <ana@x.com>" and "<ana@x.com>"; a bare address has no match.
-// https://regex101.com/?flavor=javascript&regex=%5E%5Cs*%22%3F(%5B%5E%22%3C%5D*%3F)%22%3F%5Cs*%3C(%5B%5E%3C%3E%5Cs%5D%2B)%3E&testString=Ana%20Lee%20%3Cana%40x.com%3E
-const NAMED = /^\s*"?([^"<]*?)"?\s*<([^<>\s]+)>/;
+// "Ana Lee <ana@x.com>": the name and the address. A quoted part of the name may hold anything, a "<" too. Accepts
+// "Ana <ana@x.com>", "<ana@x.com>" and '"Lee, Ana" <ana@x.com>'; a bare address has no match.
+// https://regex101.com/?flavor=javascript&regex=%5E((%3F%3A%22(%3F%3A%5C%5C.%7C%5B%5E%22%5C%5C%5D)*%22%7C%5B%5E%22%3C%5D)*)%3C(%5B%5E%3C%3E%5Cs%5D%2B)%3E&testString=Ana%20Lee%20%3Cana%40x.com%3E
+const NAMED = /^((?:"(?:\\.|[^"\\])*"|[^"<])*)<([^<>\s]+)>/;
+// The same with a quote that never closes: everything before the last address is the name.
+const LAST_ADDRESS = /^([^<]*)<([^<>\s]+)>\s*$/;
+/** A name without the quotes around it. Quotes inside it stay. */
+const unquoted = (name: string) => (/^"(?:\\.|[^"\\])*"$/.test(name) ? name.slice(1, -1).replace(/\\(.)/g, "$1") : name).trim();
 
 /** The first person in a From or To line. */
 export function personOf(line: unknown): { name: string; email: string } {
   const s = str(line);
-  const m = NAMED.exec(s);
+  const m = NAMED.exec(s) ?? LAST_ADDRESS.exec(s);
   const email = (m ? m[2] : (s.split(",")[0] ?? "")).trim().toLowerCase().slice(0, MAX_NAME);
-  return { name: (m?.[1].trim() || email).slice(0, MAX_NAME), email };
+  return { name: (unquoted(m?.[1].trim() ?? "") || email).slice(0, MAX_NAME), email };
 }
 
 const isoOf = (v: unknown): string | null => {
@@ -121,7 +127,7 @@ export function gmailMails(d: unknown, address: string | null): Mail[] {
         fromEmail: from.email,
         toName: to.name,
         toEmail: to.email,
-        subject: str(m.subject).slice(0, MAX_SUBJECT),
+        subject: cutText(str(m.subject), MAX_SUBJECT),
         text: LOOKS_HTML.test(text) ? htmlToText(text) : text,
         at,
         mine: labels.includes("SENT"),
@@ -170,7 +176,7 @@ export function outlookMails(d: unknown, mine: (fromEmail: string) => boolean): 
         fromEmail: from.email,
         toName: to.name,
         toEmail: to.email,
-        subject: str(m.subject).slice(0, MAX_SUBJECT),
+        subject: cutText(str(m.subject), MAX_SUBJECT),
         text,
         at,
         mine: mine(from.email),
@@ -261,7 +267,7 @@ export function readSorted(text: string, mails: Mail[]): Sorted[] {
     const o = got.get(i + 1) ?? {};
     const said = LABEL_IDS.includes(o.label as Label) ? (o.label as Label) : null;
     const fits = said && (m.mine ? said === "waiting" || said === "done" : said !== "waiting");
-    return { label: fits ? said : m.mine ? "waiting" : "fyi", summary: str(o.summary).replace(/\s+/g, " ").trim().slice(0, MAX_SUMMARY) };
+    return { label: fits ? said : m.mine ? "waiting" : "fyi", summary: cutText(str(o.summary).replace(/\s+/g, " ").trim(), MAX_SUMMARY) };
   });
 }
 

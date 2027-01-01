@@ -3,10 +3,14 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import type { ToolContext } from "../src/lib/agentLoop.ts";
-import { sendDue, type DueCampaign, type SendDeps } from "../src/lib/campaignSend.ts";
+import { CAMPAIGNS_PER_RUN, sendDue, type DueCampaign, type SendDeps } from "../src/lib/campaignSend.ts";
+import { sendOne } from "../src/lib/campaignSendServer.ts";
 import { campaignToolSource, type CampaignToolDeps } from "../src/lib/campaignTools.ts";
-import { batchSize, campaignsSummary, cleanAddress, cleanCampaign, emailFor, fillIn, footer, parseContacts } from "../src/lib/campaigns.ts";
+import { batchSize, CAMPAIGN_MOVED, campaignSaved, campaignsSummary, cleanAddress, cleanCampaign, emailFor, fillIn, footer, parseContacts } from "../src/lib/campaigns.ts";
 import { EMAIL_MESSAGES, emailAct, unsubscribePage, type EmailDeps } from "../src/lib/emailWork.ts";
+import { composioUser } from "../src/lib/composio/composio.ts";
+import { BASE, fakeComposio, KEY } from "./fakeComposio.ts";
+import { fakeDb } from "./server/fakeDb.ts";
 
 // ─────────────── the list and the words ───────────────
 
@@ -50,73 +54,200 @@ test("cleanCampaign, cleanAddress and campaignsSummary", () => {
   assert.equal(campaignsSummary([{ status: "scheduled", sent_count: 0 }, { status: "sent", sent_count: 212 }], 230), "230 people on your list, 1 campaign going out, the last one went to 212.");
 });
 
+test("campaignSaved: a change counts only when a row changed", () => {
+  campaignSaved({ data: [{ id: "c1" }], error: null });
+  assert.throws(() => campaignSaved({ data: [], error: null }), { message: CAMPAIGN_MOVED });
+  assert.throws(() => campaignSaved({ data: null, error: { message: "permission denied" } }), { message: "That didn't save. Try again." });
+});
+
 // ─────────────── the sender ───────────────
 
 const NOW = Date.parse("2027-01-08T12:00:00Z");
-const camp = (o: Partial<DueCampaign> = {}): DueCampaign => ({ id: "c1", workspace_id: "w1", subject: "News for {{first_name}}", body: "Hi {{first_name}}", list: null, status: "scheduled", sent_count: 0, failed_count: 0, from_app: null, ...o });
+const camp = (o: Partial<DueCampaign> = {}): DueCampaign => ({ id: "c1", workspace_id: "w1", subject: "News for {{first_name}}", body: "Hi {{first_name}}", list: null, status: "scheduled", from_app: null, ...o });
 const people = (n: number, from = 0) => Array.from({ length: n }, (_, i) => ({ id: `p${from + i}`, email: `p${from + i}@x.com`, name: `Person ${from + i}`, token: `t${from + i}` }));
 
-function sender(o: { due?: DueCampaign[]; inbox?: "gmail" | "outlook" | null; address?: boolean; sentToday?: number; contacts?: ReturnType<typeof people>; fail?: (to: string) => Error | null } = {}) {
+/** One campaign's state kept like the database keeps it: a mark is taken once, and only while the campaign is sending. */
+function sender(o: { due?: DueCampaign[]; inbox?: "gmail" | "outlook" | null; address?: boolean | ((ws: string) => boolean); sentToday?: number; contacts?: ReturnType<typeof people>; send?: (to: string, ws: string) => void | Promise<void>; settle?: (campaign: string) => void } = {}) {
+  const due = o.due ?? [camp()];
+  const contacts = o.contacts ?? people(3);
   const sends: { to: string; subject: string; body: string }[] = [];
-  const records: { contact_id: string; status: string; error: string | null }[] = [];
-  const updates: [string, Record<string, unknown>][] = [];
-  let pool = o.contacts ?? people(3);
+  const status = new Map<string, string>(due.map((c) => [c.id, c.status]));
+  /** "<campaign>:<contact>" → how it went */
+  const marks = new Map<string, string>();
+  const errors: string[] = [];
+  const checked: string[] = [];
+  const logs: string[] = [];
   const deps: SendDeps = {
-    due: async () => o.due ?? [camp()],
+    due: async () => due.map((c) => ({ ...c, status: status.get(c.id) as DueCampaign["status"] })),
+    checked: async (ids) => void checked.push(...ids),
     inbox: async () => (o.inbox === undefined ? "gmail" : o.inbox),
-    sender: async () => (o.address === false ? null : { business: "Perceptric", address: "123 Main St, Austin TX" }),
+    sender: async (ws) => ((typeof o.address === "function" ? o.address(ws) : o.address !== false) ? { business: "Perceptric", address: "123 Main St, Austin TX" } : null),
     sentToday: async () => o.sentToday ?? 0,
-    next: async (_id, n) => pool.slice(0, n),
-    send: async (_ws, _app, to, subject, body) => {
-      const e = o.fail?.(to);
-      if (e) throw e;
+    start: async (id) => void (status.get(id) === "scheduled" && status.set(id, "sending")),
+    next: async (id, n) => contacts.filter((p) => !marks.has(`${id}:${p.id}`)).slice(0, n),
+    claim: async (id, who) => {
+      if (status.get(id) !== "sending" || marks.has(`${id}:${who}`)) return false;
+      marks.set(`${id}:${who}`, "sending");
+      return true;
+    },
+    send: async (ws, _app, to, subject, body) => {
+      await o.send?.(to, ws);
       sends.push({ to, subject, body });
     },
-    record: async (r) => {
-      records.push({ contact_id: r.contact_id, status: r.status, error: r.error });
-      pool = pool.filter((p) => p.id !== r.contact_id);
+    settle: async (id, who, how, error) => {
+      o.settle?.(id);
+      marks.set(`${id}:${who}`, how);
+      if (error) errors.push(error);
     },
-    update: async (id, patch) => void updates.push([id, patch]),
+    release: async (id, who) => void marks.delete(`${id}:${who}`),
+    finish: async (id) => status.get(id) === "sending" && (status.set(id, "sent"), true),
     unsubscribeUrl: (t) => `https://app.test/api/unsubscribe?t=${t}`,
-    log: () => {},
+    log: (m) => void logs.push(m),
     now: () => NOW,
   };
-  return { deps, sends, records, updates };
+  return { deps, sends, status, marks, errors, checked, logs };
 }
 
 test("sendDue sends each person their own email with the footer, and finishes a small list", async () => {
   const s = sender();
   assert.deepEqual(await sendDue(s.deps), { sent: 3, failed: 0, finished: 1 });
   assert.deepEqual(s.sends[0], { to: "p0@x.com", subject: "News for Person", body: "Hi Person\n\n--\nPerceptric\n123 Main St, Austin TX\nYou're getting this because you're on Perceptric's list. Unsubscribe: https://app.test/api/unsubscribe?t=t0" });
-  assert.deepEqual(s.updates, [
-    ["c1", { status: "sending", from_app: "gmail" }],
-    ["c1", { sent_count: 3, failed_count: 0, status: "sent" }],
-  ]);
+  assert.equal(s.status.get("c1"), "sent");
+  assert.deepEqual([...s.marks.values()], ["sent", "sent", "sent"]);
 });
 
 test("sendDue sends a big list a batch at a time, and stops at the inbox's daily limit", async () => {
   const big = sender({ contacts: people(50) });
   assert.deepEqual(await sendDue(big.deps), { sent: 20, failed: 0, finished: 0 });
-  assert.deepEqual(big.updates.at(-1), ["c1", { sent_count: 20, failed_count: 0 }]);
+  assert.equal(big.status.get("c1"), "sending");
   const nearlyFull = sender({ contacts: people(50), sentToday: 395 });
   assert.equal((await sendDue(nearlyFull.deps)).sent, 5);
   const full = sender({ contacts: people(50), sentToday: 400 });
   assert.deepEqual(await sendDue(full.deps), { sent: 0, failed: 0, finished: 0 });
-  assert.deepEqual(full.updates, [], "a full day changes nothing");
+  assert.equal(full.status.get("c1"), "scheduled", "a full day changes nothing");
 });
 
 test("sendDue waits without an inbox or an address, records one bad address, and stops when the inbox can't send", async () => {
   for (const s of [sender({ inbox: null }), sender({ address: false })]) {
     assert.deepEqual(await sendDue(s.deps), { sent: 0, failed: 0, finished: 0 });
-    assert.equal(s.sends.length + s.updates.length, 0);
+    assert.equal(s.sends.length, 0);
+    assert.equal(s.status.get("c1"), "scheduled");
   }
-  const oneBad = sender({ fail: (to) => (to === "p1@x.com" ? new Error("Invalid recipient") : null) });
+  const throws = (e: Error, only?: string) => (to: string) => {
+    if (!only || to === only) throw e;
+  };
+  const oneBad = sender({ send: throws(new Error("Invalid recipient"), "p1@x.com") });
   assert.deepEqual(await sendDue(oneBad.deps), { sent: 2, failed: 1, finished: 1 });
-  assert.deepEqual(oneBad.records.find((r) => r.contact_id === "p1"), { contact_id: "p1", status: "failed", error: "Invalid recipient" });
-  const gone = sender({ due: [camp(), camp({ id: "c2" })], fail: () => Object.assign(new Error("Connect Gmail again in Settings, Apps."), { stop: true }) });
+  assert.deepEqual([oneBad.marks.get("c1:p1"), oneBad.errors], ["failed", ["Invalid recipient"]]);
+  const gone = sender({ due: [camp(), camp({ id: "c2" })], send: throws(Object.assign(new Error("Connect Gmail again in Settings, Apps."), { stop: true })) });
   assert.deepEqual(await sendDue(gone.deps), { sent: 0, failed: 0, finished: 0 });
-  assert.deepEqual(gone.records, [], "nobody is marked when the inbox itself can't send");
-  assert.equal(gone.updates.filter(([id]) => id === "c2").length, 0, "the workspace's other campaigns wait too");
+  assert.equal(gone.marks.size, 0, "nobody is marked when the inbox itself can't send");
+  assert.equal(gone.status.get("c2"), "scheduled", "the workspace's other campaigns wait too");
+});
+
+test("sendDue: two runs at the same time send 20 people 20 emails", async () => {
+  const s = sender({ contacts: people(20), send: () => new Promise((r) => setTimeout(r, 2)) });
+  const first = sendDue(s.deps);
+  await new Promise((r) => setTimeout(r, 12));
+  const both = await Promise.all([first, sendDue(s.deps)]);
+  assert.equal(s.sends.length, 20);
+  assert.equal(new Set(s.sends.map((x) => x.to)).size, 20);
+  assert.equal(both[0].sent + both[1].sent, 20);
+  assert.equal(s.status.get("c1"), "sent");
+});
+
+test("sendDue: one campaign's error doesn't hold up another's, and its person isn't emailed again", async () => {
+  const s = sender({
+    due: [camp(), camp({ id: "c2", workspace_id: "w2" })],
+    contacts: people(2),
+    settle: (id) => {
+      if (id === "c1") throw new Error("database blip");
+    },
+  });
+  assert.deepEqual(await sendDue(s.deps), { sent: 3, failed: 0, finished: 1 });
+  assert.equal(s.status.get("c2"), "sent");
+  assert.equal(s.marks.get("c1:p0"), "sending", "left for a person to check");
+  assert.match(s.logs.join(), /Campaign c1 stopped for this run: database blip/);
+  await sendDue(s.deps);
+  assert.equal(s.sends.filter((x) => x.to === "p0@x.com").length, 2, "once for each campaign");
+});
+
+test("sendDue: an email that may have gone out is left for a person, never sent again", async () => {
+  let times = 0;
+  const s = sender({
+    send: (to) => {
+      if (to === "p0@x.com" && ++times) throw Object.assign(new Error("We didn't hear back from Gmail."), { unsure: true });
+    },
+  });
+  assert.deepEqual(await sendDue(s.deps), { sent: 0, failed: 0, finished: 0 });
+  assert.equal(s.marks.get("c1:p0"), "sending");
+  assert.deepEqual(await sendDue(s.deps), { sent: 2, failed: 0, finished: 1 });
+  assert.equal(times, 1);
+});
+
+test("sendDue: a campaign stopped after 5 of 20 sends nothing more, and stays stopped", async () => {
+  const s = sender({
+    contacts: people(20),
+    send: () => {
+      if (s.sends.length === 4) s.status.set("c1", "canceled");
+    },
+  });
+  assert.deepEqual(await sendDue(s.deps), { sent: 5, failed: 0, finished: 0 });
+  assert.equal(s.status.get("c1"), "canceled");
+});
+
+test("sendDue: 20 campaigns that can't go out don't block the one that can, and each had its turn", async () => {
+  const stuck = Array.from({ length: 20 }, (_, i) => camp({ id: `s${i}`, workspace_id: `stuck${i}` }));
+  const s = sender({ due: [...stuck, camp({ id: "ready", workspace_id: "ready" })], address: (ws) => ws === "ready" });
+  assert.deepEqual(await sendDue(s.deps), { sent: 3, failed: 0, finished: 1 });
+  assert.equal(s.checked.length, 21);
+});
+
+test("sendDue: only so many campaigns send in one run, and the rest keep their turn", async () => {
+  const due = Array.from({ length: CAMPAIGNS_PER_RUN + 5 }, (_, i) => camp({ id: `c${i}`, workspace_id: `w${i}` }));
+  const s = sender({ due, contacts: people(1) });
+  assert.equal((await sendDue(s.deps)).sent, CAMPAIGNS_PER_RUN);
+  assert.equal(s.checked.length, CAMPAIGNS_PER_RUN);
+});
+
+// ─────────────── the inbox behind the sender (src/lib/campaignSendServer.ts) ───────────────
+
+test("sendOne tries each email once, and tells a bad address, a full inbox and no answer apart", async () => {
+  const WS = "11111111-2222-4333-8444-555555555555";
+  const was = { fetch: globalThis.fetch, key: process.env.COMPOSIO_API_KEY, base: process.env.COMPOSIO_BASE_URL };
+  const c = fakeComposio();
+  const db = fakeDb();
+  db.tables.app_connections = [{ id: "r1", workspace_id: WS, toolkit: "gmail", composio_account: c.addAccount(composioUser(WS), "gmail"), status: "active" }];
+  Object.assign(process.env, { COMPOSIO_API_KEY: KEY, COMPOSIO_BASE_URL: BASE });
+  globalThis.fetch = c.fetch;
+  /** What sendOne throws when Composio answers this, and how many times it was asked. */
+  const ask = async (status: number, body?: unknown) => {
+    const before = c.calls.length;
+    c.failNext.push({ path: /GMAIL_SEND_EMAIL/, status, body });
+    const e = await sendOne(db as never, WS, "gmail", "ana@x.com", "Hi", "Hi").then(
+      () => null,
+      (x: Error & { stop?: boolean; unsure?: boolean }) => x,
+    );
+    assert.ok(e);
+    return { kind: e.stop ? "stop" : e.unsure ? "unsure" : "refused", calls: c.calls.length - before };
+  };
+  const said = (error: string) => ask(200, { successful: false, error });
+  try {
+    await sendOne(db as never, WS, "gmail", "ana@x.com", "Hi", "Hi");
+    assert.equal(c.ran.length, 1);
+    assert.deepEqual(await ask(504), { kind: "unsure", calls: 1 });
+    assert.deepEqual(await said("Request timed out"), { kind: "unsure", calls: 1 });
+    assert.deepEqual(await ask(429), { kind: "stop", calls: 1 });
+    for (const words of ["User-rate limit exceeded", "Daily user sending quota exceeded", "You have reached a limit for sending mail", "rateLimitExceeded"]) assert.equal((await said(words)).kind, "stop", words);
+    for (const words of ["Invalid address: corporate@x", "Invalid To header: the operation was rejected"]) assert.equal((await said(words)).kind, "refused", words);
+    assert.equal((await ask(401)).kind, "stop", "the server's own key problem is nobody's bad address");
+  } finally {
+    globalThis.fetch = was.fetch;
+    for (const [k, v] of [["COMPOSIO_API_KEY", was.key], ["COMPOSIO_BASE_URL", was.base]] as const) {
+      if (v === undefined) delete process.env[k];
+      else process.env[k] = v;
+    }
+  }
 });
 
 // ─────────────── approving and testing ───────────────

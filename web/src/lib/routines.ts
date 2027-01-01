@@ -3,6 +3,7 @@
 // routes and scheduler (app/server.js runRoutine and tick()), with the table in supabase/014_routines_skills_memory.sql.
 // Which minute is due is decided in SQL (due_routines), in each workspace's own time zone.
 
+import { cutText } from "./cutText.ts";
 import { LEAD, type AgentKey } from "./team.ts";
 
 export const MAX_ROUTINES = 25;
@@ -62,7 +63,7 @@ export function timeText(at: string): string {
 }
 
 /** The chat a run makes is called this (the old app's title). */
-export const routineThreadTitle = (title: string) => `Routine: ${title}`.slice(0, 200);
+export const routineThreadTitle = (title: string) => cutText(`Routine: ${title}`, 200);
 
 /** Why a scheduled run was skipped. Saved on the routine and shown on the Routines page. */
 export const SKIP_NOTES = {

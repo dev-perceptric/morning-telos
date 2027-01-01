@@ -11,7 +11,7 @@
 // prompt, a result, an approval or a log. Pure: the database, the sealing key and the MCP client come in as deps.
 import type { ToolContext, ToolDef, Trust } from "./agentLoop.ts";
 import { APPROVAL_MESSAGES, isWrite, toolTitle, type Approval, type NewApproval, type RunResult } from "./approvals.ts";
-import type { McpClient, McpServer, McpTool } from "./mcpClient.ts";
+import { McpError, type McpClient, type McpServer, type McpTool } from "./mcpClient.ts";
 import { PRODUCTS, type Product } from "./partner.ts";
 import type { ToolSource } from "./toolRegistry.ts";
 import { AGENTS, type AgentKey } from "./team.ts";
@@ -117,6 +117,10 @@ async function connect(product: Product, workspaceId: string, rows: ServiceRow[]
   }
 }
 
+/** What a person reads when a change failed. One whose answer never came may have gone through, so they look first. */
+const failedText = (e: unknown) =>
+  e instanceof McpError && e.unsure ? "The service didn't confirm this change, so it may have gone through. Check there before you try again." : "We couldn't reach this service right now. Try again in a few minutes.";
+
 const autopilot = (trust: Trust) => trust >= 2;
 
 /** One product tool for an agent. Reads run; changes are saved for approval below autopilot, and logged. */
@@ -190,7 +194,7 @@ export async function runApproval(ap: Pick<Approval, "workspace_id" | "agent" | 
     return { ok: !r.isError, text: r.text };
   } catch (e) {
     deps.log?.(`Approved ${product} ${ap.tool} for workspace ${ap.workspace_id} failed: ${errText(e)}`);
-    return { ok: false, text: "We couldn't reach this service right now. Try again in a few minutes." };
+    return { ok: false, text: failedText(e) };
   }
 }
 
@@ -234,6 +238,6 @@ export async function productWrite(workspaceId: string, product: Product, tool: 
     return { ok: !r.isError, text: r.text };
   } catch (e) {
     deps.log?.(`${product} ${tool} from a screen for workspace ${workspaceId} failed: ${errText(e)}`);
-    return { ok: false, text: "We couldn't reach this service right now. Try again in a few minutes." };
+    return { ok: false, text: failedText(e) };
   }
 }

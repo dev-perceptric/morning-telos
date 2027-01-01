@@ -9,6 +9,7 @@ import {
   disconnectSocial,
   editedApproval,
   postItems,
+  postWord,
   SOCIAL_MESSAGES,
   socialAct,
   socialPosts,
@@ -49,6 +50,14 @@ test("postItems: Capybaroar's statuses become calendar states, deleted posts and
     ],
   );
   assert.deepEqual(postItems("not a list"), []);
+});
+
+test("postItems: a post that reached only some accounts says so, with the reason", () => {
+  const partial = (error: string | null) => postItems([{ id: "p1", status: "partial", text: "Hi", publish_at: null, channels: [{ channel_id: "li", status: "published", url: "https://linkedin.com/p/1" }, { channel_id: "ig", status: "failed", error }] }])[0];
+  const p = partial("Instagram refused the image");
+  assert.deepEqual([p.status, p.error, p.url, postWord(p)], ["done", "Instagram refused the image", "https://linkedin.com/p/1", "Partly posted"]);
+  assert.equal(partial(null).error, "It didn't go out on every account.");
+  assert.equal(postWord(postItems([{ id: "p2", status: "published", text: "Hi", publish_at: null }])[0]), "Posted");
 });
 
 test("approvalItems: each post Leo is waiting on, from create_posts and update_post only", () => {

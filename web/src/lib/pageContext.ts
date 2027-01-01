@@ -7,6 +7,7 @@
 //
 // The extension already refuses pages with a password field and pages on its block list. The server checks the
 // address against the same list again (BLOCKED_HOSTS must match extension/src/guard.js, tests/extension-sync.test.ts).
+import { cutText } from "./cutText.ts";
 
 /** Most characters of page text kept. The extension cuts to the same number first. */
 export const PAGE_TEXT_MAX = 20_000;
@@ -106,7 +107,7 @@ export function cleanText(raw: unknown): string {
 /** Text cut to at most `max` characters, at a line or a space when one is close. */
 export function capText(text: string, max: number): string {
   if (text.length <= max) return text;
-  const head = text.slice(0, max);
+  const head = cutText(text, max);
   const at = Math.max(head.lastIndexOf("\n"), head.lastIndexOf(" "));
   return (at > 0 && at > max - 300 ? head.slice(0, at) : head).trimEnd();
 }

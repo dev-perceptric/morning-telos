@@ -3,6 +3,7 @@
 // for approval. Shared by src/lib/smsInbound.ts and src/lib/telegramInbound.ts. Pure: the database and the turn come in
 // as deps.
 import type { ChatEvent } from "./agentLoop.ts";
+import { cutText } from "./cutText.ts";
 import type { AgentKey } from "./team.ts";
 
 /** A message within 6 hours of the last one goes on in the same chat; after that it starts a new one. */
@@ -13,7 +14,7 @@ const TITLE_CHARS = 60;
 export function threadTitle(body: string, fallback: string): string {
   const t = body.split("\n")[0].trim();
   if (!t) return fallback;
-  return t.length > TITLE_CHARS ? `${t.slice(0, TITLE_CHARS - 1).trim()}…` : t;
+  return t.length > TITLE_CHARS ? `${cutText(t, TITLE_CHARS - 1).trim()}…` : t;
 }
 
 export type TurnDeps = {

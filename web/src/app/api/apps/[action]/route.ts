@@ -1,8 +1,8 @@
 import * as Sentry from "@sentry/nextjs";
 import { ALL_APPS, APP_MESSAGES, appName, isToolkit, TOOLKITS } from "@/lib/composio/catalog";
 import { composioOn, composioUser, connectable } from "@/lib/composio/composio";
-import { connectLink, dropAccount, signState } from "@/lib/composio/connect";
-import { connectionsOf, removeConnection } from "@/lib/composio/store";
+import { connectLink, signState } from "@/lib/composio/connect";
+import { connectionsOf, dropOrQueue, removeConnection } from "@/lib/composio/store";
 import { envKeyring } from "@/lib/sealing";
 import { adminClient, appOrigin, roleGate } from "@/lib/serverAuth";
 import { NEEDS } from "@/lib/workspace";
@@ -63,7 +63,7 @@ export async function POST(request: Request, ctx: { params: Promise<{ action: st
     const row = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id) ? await removeConnection(db, wsId, id) : null;
     if (!row) return reply({ error: APP_MESSAGES.gone }, 404);
     // Without the key the row is still removed here; the account at Composio can't be reached anyway.
-    if (!(await dropAccount(row.composio_account))) log(`Composio account for ${row.toolkit} in workspace ${wsId} wasn't removed at Composio.`);
+    if (!(await dropOrQueue(db, row.composio_account, { log }))) log(`Composio account for ${row.toolkit} in workspace ${wsId} wasn't removed at Composio yet.`);
     return reply({ ok: true });
   } catch (e) {
     log(`Apps ${action} for workspace ${wsId} failed: ${e instanceof Error ? e.message : String(e)}`);

@@ -1,9 +1,10 @@
 // The AI meter (src/lib/meter.ts): cost math, the price table, when a period starts, and the caps.
 import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { aiBlock, CAP_MESSAGES, costOf, creditsResetAt, meterCap, PRICES, spendWindowStart, tokensOf, UNKNOWN_PRICE } from "../src/lib/meter.ts";
 import { MODELS } from "../src/lib/models.ts";
-import { PLANS } from "../src/lib/plans.ts";
+import { PAID_PLANS, PLANS, TRIAL_DAYS } from "../src/lib/plans.ts";
 
 const NOW = Date.parse("2026-11-18T12:00:00Z");
 const day = (n: number) => new Date(NOW + n * 864e5).toISOString();
@@ -62,12 +63,43 @@ test("tokensOf reads the API's usage, missing fields as 0", () => {
 });
 
 test("spendWindowStart: the trial counts from its start, a paid plan from its billing period", () => {
-  assert.equal(spendWindowStart({ plan: "trial", status: "trialing", trial_ends_at: day(10) }, NOW), day(-4));
+  assert.equal(spendWindowStart({ plan: "trial", status: "trialing", trial_ends_at: day(10), created_at: day(-4) }, NOW), day(-4));
   assert.equal(spendWindowStart({ plan: "pro", status: "active", trial_ends_at: day(-40), period_start: day(-12) }, NOW), day(-12));
   // A period start older than a month (a missed webhook) or in the future counts the last 31 days.
   assert.equal(spendWindowStart({ plan: "pro", status: "active", trial_ends_at: day(-90), period_start: day(-60) }, NOW), day(-31));
   assert.equal(spendWindowStart({ plan: "base", status: "active", trial_ends_at: day(-90), period_start: day(2) }, NOW), day(-31));
   assert.equal(spendWindowStart({ plan: "base", status: "active", trial_ends_at: day(-90), period_start: null }, NOW), day(-31));
+});
+
+test("a longer trial keeps the spend it already had, whatever staff add", () => {
+  for (const ends of [10, 17, 30, 90]) {
+    const ws = { plan: "trial", status: "trialing", trial_ends_at: day(ends), created_at: day(-4) };
+    assert.equal(spendWindowStart(ws, NOW), day(-4), `ends in ${ends} days`);
+    assert.deepEqual(meterCap(ws, NOW), { since: day(-4), allowanceUsd: 5 });
+  }
+  // Extended after it had ended.
+  assert.equal(spendWindowStart({ plan: "trial", status: "trialing", trial_ends_at: day(30), created_at: day(-40) }, NOW), day(-40));
+  // With no start to read, it still never starts counting in the future.
+  assert.equal(spendWindowStart({ plan: "trial", status: "trialing", trial_ends_at: day(90) }, NOW), day(-TRIAL_DAYS));
+});
+
+test("a plan picked during the trial uses the trial's credits until its first charge", () => {
+  for (const plan of PAID_PLANS) {
+    const ws = { plan, status: "trialing", trial_ends_at: day(10), created_at: day(-4), period_start: day(-1) };
+    assert.deepEqual(meterCap(ws, NOW), { since: day(-4), allowanceUsd: PLANS.trial.aiAllowance }, plan);
+    assert.equal(creditsResetAt(ws, NOW), day(10), "the plan's own credits start with the first charge");
+    assert.equal(aiBlock(ws, 4.99, NOW), null);
+    assert.deepEqual(aiBlock(ws, 5, NOW), { reason: "allowance", text: CAP_MESSAGES.trialPicked });
+    assert.equal(aiBlock(ws, 5, NOW, 5), null, "top-ups work right away");
+    assert.deepEqual(meterCap({ ...ws, status: "active", period_start: day(0) }, NOW), { since: day(0), allowanceUsd: PLANS[plan].aiAllowance });
+  }
+});
+
+test("every place that reads a workspace for the meter reads when it was made", () => {
+  const files = readdirSync("src", { recursive: true, encoding: "utf8" }).filter((f) => /\.tsx?$/.test(f));
+  const reads = files.flatMap((f) => [...readFileSync(`src/${f}`, "utf8").matchAll(/\.select\("([^"]*\bperiod_start\b[^"]*)"\)/g)].map((m) => ({ f, cols: m[1].split(", ") })));
+  assert.ok(reads.length >= 5);
+  assert.deepEqual(reads.filter((r) => !r.cols.includes("created_at")), []);
 });
 
 test("aiBlock: expired plans stop, the allowance stops at its limit, under it runs", () => {
@@ -101,13 +133,16 @@ test("aiBlock: top-up credits keep the team working after the month's credits ru
 test("meterCap: the window and the month's allowance in dollars, for ai_record_usage", () => {
   const pro = { plan: "pro", status: "active", trial_ends_at: day(-40), period_start: day(-12) };
   assert.deepEqual(meterCap(pro, NOW), { since: day(-12), allowanceUsd: 50 });
-  assert.deepEqual(meterCap({ plan: "trial", status: "trialing", trial_ends_at: day(10) }, NOW), { since: day(-4), allowanceUsd: 5 });
+  assert.deepEqual(meterCap({ plan: "trial", status: "trialing", trial_ends_at: day(10), created_at: day(-4) }, NOW), { since: day(-4), allowanceUsd: 5 });
   assert.deepEqual(meterCap({ plan: "pro", status: "canceled", trial_ends_at: day(-40) }, NOW).allowanceUsd, 0);
 });
 
 test("creditsResetAt: a month after the paid period started, the trial's end, none otherwise", () => {
   assert.equal(creditsResetAt({ plan: "pro", status: "active", trial_ends_at: day(-40), period_start: "2026-11-05T10:00:00.000Z" }, NOW), "2026-12-05T10:00:00.000Z");
   assert.equal(creditsResetAt({ plan: "trial", status: "trialing", trial_ends_at: day(10) }, NOW), day(10));
+  // A period that started on the 31st ends on the next month's last day.
+  assert.equal(creditsResetAt({ plan: "pro", status: "active", period_start: "2027-01-31T10:00:00.000Z" }, Date.parse("2027-02-01T00:00:00Z")), "2027-02-28T10:00:00.000Z");
+  assert.equal(creditsResetAt({ plan: "pro", status: "active", period_start: "2026-12-31T10:00:00.000Z" }, Date.parse("2027-01-01T00:00:00Z")), "2027-01-31T10:00:00.000Z");
   assert.equal(creditsResetAt({ plan: "internal", status: "active", trial_ends_at: null }, NOW), null);
   assert.equal(creditsResetAt({ plan: "pro", status: "canceled", trial_ends_at: day(-40) }, NOW), null);
 });

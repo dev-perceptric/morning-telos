@@ -5,8 +5,8 @@
 // address, the inbox and the list first. The worker sends it a few at a time (src/lib/campaignSend.ts).
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
-import { fromInputs, inputsOf } from "@/lib/calendar";
-import { CAMPAIGN_COLUMNS, campaignsSummary, cleanAddress, cleanCampaign, DEFAULT_LIST, emailFor, footer, parseContacts, type Campaign } from "@/lib/campaigns";
+import { fromInputs, nextMorning } from "@/lib/calendar";
+import { CAMPAIGN_COLUMNS, CAMPAIGN_MOVED, campaignSaved, campaignsSummary, cleanAddress, cleanCampaign, DEFAULT_LIST, emailFor, footer, parseContacts, type Campaign } from "@/lib/campaigns";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
 import { Face } from "./Chat";
@@ -22,18 +22,17 @@ const when = (iso: string) => `${new Date(iso).toLocaleDateString("en-US", { mon
 /** The mailing list's lists, people who can get email, the address and the inbox, for the tab and the settings. */
 async function loadSetup(sb: SupabaseClient, ws: string): Promise<Setup> {
   const [c, p, a] = await Promise.all([
-    sb.from("contacts").select("list").eq("workspace_id", ws).is("unsubscribed_at", null).limit(20000),
+    sb.rpc("contact_lists", { p_ws: ws }),
     sb.from("agent_prefs").select("settings").eq("workspace_id", ws).eq("agent", "email").maybeSingle(),
     sb.from("app_connections").select("toolkit, status").eq("workspace_id", ws).in("toolkit", ["gmail", "outlook"]),
   ]);
-  const n = new Map<string, number>();
-  for (const r of (c.data ?? []) as { list: string }[]) n.set(r.list, (n.get(r.list) ?? 0) + 1);
+  const lists = (c.data ?? []) as Setup["lists"];
   const conns = ((a.data ?? []) as { toolkit: string; status: string }[]).filter((x) => x.status === "active");
   return {
     address: cleanAddress((p.data as { settings?: Record<string, unknown> } | null)?.settings?.mail_address),
     inbox: conns.some((x) => x.toolkit === "gmail") ? "gmail" : conns.some((x) => x.toolkit === "outlook") ? "outlook" : null,
-    lists: [...n].map(([list, people]) => ({ list, people })).sort((x, y) => y.people - x.people),
-    people: (c.data ?? []).length,
+    lists,
+    people: lists.reduce((t, l) => t + l.people, 0),
   };
 }
 
@@ -54,7 +53,6 @@ export function IrisCampaigns({ sb, ws, editor, onAsk, onSettings }: { sb: Supab
     Promise.all([sb.from("campaigns").select(CAMPAIGN_COLUMNS).eq("workspace_id", ws.id).order("created_at", { ascending: false }).limit(200), loadSetup(sb, ws.id)]).then(([c, s]) => {
       if (!live) return;
       if (c.error) return setError("We couldn't load Telos's campaigns. Try again.");
-      setError("");
       setList((c.data ?? []) as Campaign[]);
       setSetup(s);
     });
@@ -69,18 +67,26 @@ export function IrisCampaigns({ sb, ws, editor, onAsk, onSettings }: { sb: Supab
   for (const c of all) counts[VIEW_OF[c.status]]++;
   const summary = campaignsSummary(all, setup?.people ?? 0);
 
+  /** One change to a saved campaign. It must still be in the state the person sees, so nothing else is changed. */
+  const change = async (c: Campaign, v: Partial<Pick<Campaign, "subject" | "body" | "list" | "status">>) =>
+    campaignSaved(await sb.from("campaigns").update({ ...v, updated_at: new Date().toISOString() }).eq("workspace_id", ws.id).eq("id", c.id).eq("status", c.status).select("id"));
+
   async function run(fn: () => PromiseLike<unknown>, done: string) {
     setBusy(true);
     setError("");
     setNote("");
     try {
-      const r = (await fn()) as { error?: { message: string } | null } | undefined;
-      if (r && r.error) throw new Error("That didn't save. Try again.");
+      await fn();
       setOpen(null);
       setNote(done);
       setVersion((v) => v + 1);
     } catch (e) {
       setError(message(e));
+      // Show how it is now.
+      if (message(e) === CAMPAIGN_MOVED) {
+        setOpen(null);
+        setVersion((v) => v + 1);
+      }
     }
     setBusy(false);
   }
@@ -177,31 +183,54 @@ export function IrisCampaigns({ sb, ws, editor, onAsk, onSettings }: { sb: Supab
             editor={editor}
             busy={busy}
             onAsk={() => onAsk(open.c ? `About the campaign "${open.c.subject}": ` : "Write a campaign about ")}
-            onSave={(v) =>
-              run(
-                () =>
-                  open.c
-                    ? sb.from("campaigns").update({ ...v, updated_at: new Date().toISOString() }).eq("workspace_id", ws.id).eq("id", open.c.id)
-                    : sb.from("campaigns").insert({ ...v, workspace_id: ws.id }),
-                "Draft saved.",
-              )
-            }
+            onSave={(v) => run(async () => (open.c ? change(open.c, v) : campaignSaved(await sb.from("campaigns").insert({ ...v, workspace_id: ws.id }).select("id"))), "Draft saved.")}
             onSchedule={async (v, sendAt) => {
               if (!open.c) return;
               await run(async () => {
-                const saved = await sb.from("campaigns").update({ ...v, updated_at: new Date().toISOString() }).eq("workspace_id", ws.id).eq("id", open.c!.id);
-                if (saved.error) throw new Error("That didn't save. Try again.");
+                await change(open.c!, v);
                 const r = await callApi<{ people: number }>(sb, "/api/work/email", { workspaceId: ws.id, action: "schedule", campaignId: open.c!.id, sendAt });
                 return r;
               }, "Approved. It goes out from your inbox a few at a time.");
             }}
             onTest={() => open.c && run(() => callApi<{ to: string }>(sb, "/api/work/email", { workspaceId: ws.id, action: "test", campaignId: open.c!.id }), "Test sent to your email.")}
-            onStatus={(status) => open.c && run(() => sb.from("campaigns").update({ status, updated_at: new Date().toISOString() }).eq("workspace_id", ws.id).eq("id", open.c!.id), status === "draft" ? "Moved back to drafts." : "Canceled. Nothing more goes out.")}
-            onDelete={() => open.c && run(() => sb.from("campaigns").delete().eq("workspace_id", ws.id).eq("id", open.c!.id), "Draft deleted.")}
+            onStatus={(status) => open.c && run(() => change(open.c!, { status }), status === "draft" ? "Moved back to drafts." : "Stopped. Nothing more goes out, except an email that was already on its way.")}
+            onDelete={() => open.c && run(async () => campaignSaved(await sb.from("campaigns").delete().eq("workspace_id", ws.id).eq("id", open.c!.id).select("id")), "Draft deleted.")}
+            unsure={open.c && open.c.status !== "draft" ? <Unsure sb={sb} ws={ws.id} campaign={open.c.id} /> : null}
           />
         ) : null}
       </Drawer>
     </>
+  );
+}
+
+/** An email still marked as on its way after this long got no answer from the inbox. */
+const UNSURE_MS = 10 * 60_000;
+const UNSURE_SHOWN = 20;
+
+/** People a campaign may or may not have reached, for the person to check in their Sent folder. Nothing when there are none. */
+function Unsure({ sb, ws, campaign }: { sb: SupabaseClient; ws: string; campaign: string }) {
+  const [found, setFound] = useState<{ n: number; emails: string[] } | null>(null);
+  useEffect(() => {
+    let live = true;
+    sb.from("campaign_sends")
+      .select("contacts(email)", { count: "exact" })
+      .eq("workspace_id", ws)
+      .eq("campaign_id", campaign)
+      .eq("status", "sending")
+      .lt("at", new Date(Date.now() - UNSURE_MS).toISOString())
+      .order("at")
+      .limit(UNSURE_SHOWN)
+      .then(({ data, count }) => live && setFound({ n: count ?? 0, emails: ((data ?? []) as unknown as { contacts: { email: string } | null }[]).flatMap((r) => r.contacts?.email ?? []) }));
+    return () => {
+      live = false;
+    };
+  }, [sb, ws, campaign]);
+  if (!found?.n) return null;
+  return (
+    <p className="hint-s dsec">
+      We&apos;re not sure about {found.n === 1 ? "1 person" : `${found.n.toLocaleString()} people`}. Your inbox didn&apos;t answer when we sent the email, so it may or may not have gone out. Your Sent folder will tell you: {found.emails.join(", ")}
+      {found.n > found.emails.length ? ` and ${(found.n - found.emails.length).toLocaleString()} more` : ""}.
+    </p>
   );
 }
 
@@ -217,6 +246,7 @@ function CampaignDrawer({
   onTest,
   onStatus,
   onDelete,
+  unsure,
 }: {
   c: Campaign | null;
   setup: Setup;
@@ -229,12 +259,14 @@ function CampaignDrawer({
   onTest: () => void;
   onStatus: (s: "draft" | "canceled") => void;
   onDelete: () => void;
+  unsure: React.ReactNode;
 }) {
   const [subject, setSubject] = useState(c?.subject ?? "");
   const [body, setBody] = useState(c?.body ?? "Hi {{first_name}},\n\n");
   const [list, setList] = useState<string | null>(c?.list ?? null);
-  const [day, setDay] = useState(() => inputsOf(new Date(Date.now() + 3600_000)).day);
-  const [time, setTime] = useState("09:00");
+  const [start] = useState(() => nextMorning(new Date()));
+  const [day, setDay] = useState(start.day);
+  const [time, setTime] = useState(start.time);
   const [problem, setProblem] = useState("");
   const [asking, setAsking] = useState(false);
   const draft = !c || c.status === "draft";
@@ -269,6 +301,7 @@ function CampaignDrawer({
           </div>
         </div>
       ) : null}
+      {unsure}
       <div className="emprev dsec">
         <div className="hint-s" style={{ marginBottom: 4 }}>
           To Maria Lopez, from your {setup.inbox === "outlook" ? "Outlook" : "Gmail"}
@@ -347,6 +380,11 @@ function CampaignDrawer({
         {editor && c?.status === "scheduled" ? (
           <button type="button" className="btn" disabled={busy} onClick={() => onStatus("draft")}>
             Move back to drafts
+          </button>
+        ) : null}
+        {editor && c?.status === "sending" ? (
+          <button type="button" className="btn" disabled={busy} onClick={() => onStatus("canceled")}>
+            Stop sending
           </button>
         ) : null}
         <button type="button" className="btn" onClick={onAsk}>

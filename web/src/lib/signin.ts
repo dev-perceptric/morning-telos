@@ -34,16 +34,17 @@ export async function signIn(input: { email?: unknown; password?: unknown; captc
       signal: AbortSignal.timeout(15_000),
     })
     .catch(() => null);
-  if (!res) return err("Couldn't reach the sign-in service. Try again.", 502);
+  if (!res || res.status >= 500) return err("Couldn't reach the sign-in service. Try again.", 502);
   const out = (await res.json().catch(() => ({}))) as Record<string, unknown>;
   const said = String(out.error_description ?? out.msg ?? out.message ?? out.error ?? "");
-  const wrong = !res.ok && !/captcha|confirm/i.test(said) && res.status !== 429;
-  await d.record(email, d.ip, res.ok);
+  // Supabase says so by code, or in words on older versions. Nothing else counts toward the lockout.
+  const wrong = !res.ok && (out.error_code === "invalid_credentials" || /invalid login credentials/i.test(said));
+  if (res.ok || wrong) await d.record(email, d.ip, res.ok);
   if (!res.ok) {
     if (/confirm/i.test(said)) return err("Confirm your email first. Click the link we sent you, or use a sign-in code.");
     if (/captcha/i.test(said)) return err("Please finish the security check and try again.");
     if (res.status === 429) return err("Too many tries. Wait a few minutes and try again.", 429, { locked: true });
-    return err(wrong ? "Email or password is wrong." : said || "Sign-in failed. Try again.");
+    return err(wrong ? "Email or password is wrong." : "Sign-in failed. Try again.");
   }
   return { status: 200, body: { access_token: out.access_token, refresh_token: out.refresh_token } };
 }

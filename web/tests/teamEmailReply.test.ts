@@ -11,8 +11,8 @@ test("from: 'Telos at Morning Telos' at the workspace's own address", () => {
 });
 
 test("reply headers: In-Reply-To is the email answered, References the conversation ending with it", () => {
-  assert.deepEqual(replyHeaders("<in2@gmail>", []), { "In-Reply-To": "<in2@gmail>", References: "<in2@gmail>" });
-  assert.deepEqual(replyHeaders("<in2@gmail>", ["<in1@gmail>", "<out1@team>", "<in2@gmail>"]), { "In-Reply-To": "<in2@gmail>", References: "<in1@gmail> <out1@team> <in2@gmail>" });
+  assert.deepEqual(replyHeaders("<in2@gmail>", []), { "In-Reply-To": "<in2@gmail>", References: "<in2@gmail>", "Auto-Submitted": "auto-replied" });
+  assert.deepEqual(replyHeaders("<in2@gmail>", ["<in1@gmail>", "<out1@team>", "<in2@gmail>"]), { "In-Reply-To": "<in2@gmail>", References: "<in1@gmail> <out1@team> <in2@gmail>", "Auto-Submitted": "auto-replied" });
   // Bad ids (header injection) are left out.
   assert.equal(replyHeaders("<in@x>", ["<a@x>\r\nBcc: evil@x.com", "nope"]).References, "<in@x>");
   // A long conversation keeps the first id and the newest.
