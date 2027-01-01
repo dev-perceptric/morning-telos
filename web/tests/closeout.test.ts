@@ -124,6 +124,7 @@ async function world() {
         return hit.length;
       },
       reset: async (product) => void services.set(product, { ...services.get(product)!, status: "pending", last_error: null }),
+      settingUp: async () => jobs.some((j) => j.kind === "provision" && !j.done_at && j.attempts < j.max_attempts),
       queue,
       now: () => clock,
     });

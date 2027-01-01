@@ -70,6 +70,11 @@ export function reopenWorkspace(db: SupabaseClient, ws: string) {
       const { error } = await db.from("services").update({ status: "pending", last_error: null, updated_at: new Date().toISOString() }).eq("workspace_id", ws).eq("product", product);
       if (error) throw new Error(`Could not save the ${product} service: ${error.message}`);
     },
+    settingUp: async () => {
+      const { data, error } = await db.from("jobs").select("attempts, max_attempts").eq("workspace_id", ws).eq("kind", "provision").is("done_at", null);
+      if (error) throw new Error(`Could not read provision jobs: ${error.message}`);
+      return ((data ?? []) as { attempts: number; max_attempts: number }[]).some((j) => !(j.attempts >= j.max_attempts));
+    },
     queue: (jobs) => queue(db, jobs),
     now: () => new Date(),
   });

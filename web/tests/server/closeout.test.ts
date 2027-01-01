@@ -45,6 +45,8 @@ let down: Set<string>;
 let downBrands: Set<string>;
 let brands: Set<string>;
 let subs: Map<string, unknown>;
+/** Checkout pages that are still open in the fake Stripe. */
+let pages: { id: string; mode: string; status: string }[];
 /** Every call to the fake Stripe, like "DELETE subscriptions/sub_1". */
 let stripeCalls: string[];
 /** When true, the fake Stripe answers 503 to everything. */
@@ -66,6 +68,13 @@ globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) =>
       const listed = [...subs.values()].filter((x) => (x as { customer: string; status: string }).customer === customer && (x as { status: string }).status !== "canceled");
       return json(200, { data: listed });
     }
+    if (url.pathname === "/v1/checkout/sessions" && method === "GET") {
+      const customer = url.searchParams.get("customer") ?? "";
+      if (goneCustomers.has(customer)) return json(404, { error: { message: `No such customer: '${customer}'` } });
+      return json(200, { data: pages.filter((p) => p.status === "open") });
+    }
+    const expire = pages.find((p) => url.pathname === `/v1/checkout/sessions/${p.id}/expire`);
+    if (expire && method === "POST") return json(200, Object.assign(expire, { status: "expired" }));
     const m = url.pathname.match(/^\/v1\/subscriptions\/(\w+)$/);
     if (m && method === "GET" && subs.has(m[1])) return json(200, subs.get(m[1]));
     if (m && method === "DELETE" && subs.has(m[1])) {
@@ -109,6 +118,7 @@ beforeEach(() => {
   downBrands = new Set();
   brands = new Set(["aw.test-brand", "cb.test-brand"]);
   subs = new Map();
+  pages = [];
   stripeCalls = [];
   stripeDown = false;
   goneCustomers = new Set();
@@ -187,6 +197,19 @@ test("delete: revokes both brands' keys at once, queues removal in 30 days, then
   assert.deepEqual([svc("arrowsterr")!.status, svc("arrowsterr")!.sealed_key], ["removing", null]);
 });
 
+const OPEN_PAGES = "GET checkout/sessions?customer=cus_1&status=open&limit=100";
+
+test("delete: closes every open checkout page first, so nobody pays for a workspace that's gone", async () => {
+  pages = [
+    { id: "cs_plan", mode: "subscription", status: "open" },
+    { id: "cs_credits", mode: "payment", status: "open" },
+  ];
+  assert.equal((await deleteWs()).status, 200);
+  assert.deepEqual(pages.map((p) => p.status), ["expired", "expired"]);
+  assert.deepEqual(stripeCalls.at(-1), "GET subscriptions?customer=cus_1&limit=100", "then the plans, so one paid a moment ago is canceled too");
+  assert.deepEqual(db.tables.workspaces, []);
+});
+
 test("delete: cancels the workspace's live Stripe plans first, and only its own", async () => {
   subs.set("sub_1", sub("sub_1", "active"));
   subs.set("sub_old", sub("sub_old", "canceled"));
@@ -194,7 +217,7 @@ test("delete: cancels the workspace's live Stripe plans first, and only its own"
   subs.set("sub_elsewhere", { ...sub("sub_elsewhere", "active"), metadata: { workspace_id: "another-workspace" } });
   const res = await deleteWs();
   assert.equal(res.status, 200);
-  assert.deepEqual(stripeCalls, ["GET subscriptions?customer=cus_1&limit=100", "DELETE subscriptions/sub_1"]);
+  assert.deepEqual(stripeCalls, [OPEN_PAGES, "GET subscriptions?customer=cus_1&limit=100", "DELETE subscriptions/sub_1"]);
   assert.equal((subs.get("sub_1") as { status: string }).status, "canceled");
   assert.equal((subs.get("sub_elsewhere") as { status: string }).status, "active");
   assert.deepEqual(db.tables.workspaces, []);
@@ -231,7 +254,7 @@ test("delete: a customer already gone from Stripe doesn't block the delete", asy
   goneCustomers.add("cus_1");
   const res = await deleteWs();
   assert.equal(res.status, 200);
-  assert.deepEqual(stripeCalls, ["GET subscriptions?customer=cus_1&limit=100"]);
+  assert.deepEqual(stripeCalls, [OPEN_PAGES, "GET subscriptions?customer=cus_1&limit=100"]);
   assert.deepEqual(db.tables.workspaces, []);
 });
 
@@ -305,6 +328,20 @@ test("cancel: a subscription that ends revokes keys and queues removal; coming b
   timePasses();
   assert.deepEqual(await tick(), { claimed: 0, done: 0, retry: 0, failed: 0 });
   assert.equal(brands.size, 2);
+});
+
+test("cancel: when the setup job isn't saved as the plan comes back, Stripe's next try queues it", async () => {
+  for (const s of db.tables.services) s.status = "removing";
+  subs.set("sub_1", sub("sub_1", "active"));
+  db.failNext.set("jobs", "connection reset");
+  const e = ["evt_back", "customer.subscription.updated", sub("sub_1", "active")] as const;
+  assert.equal((await stripe(...e)).status, 500);
+  assert.equal(svc("arrowsterr")!.status, "pending");
+  assert.equal((await stripe(...e)).status, 200);
+  assert.equal(jobsOf("provision").length, 1);
+  // Once it's queued, later billing events leave it alone.
+  assert.equal((await stripe("evt_later", "invoice.paid", { subscription: "sub_1" })).status, 200);
+  assert.equal(jobsOf("provision").length, 1);
 });
 
 test("cancel: after 30 days with no comeback the brands are removed and the services say removed", async () => {

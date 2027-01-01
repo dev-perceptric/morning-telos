@@ -37,6 +37,7 @@ type Sub = {
 const PRICES = [
   { id: "price_base_live", lookup_key: "morningtelos_base_month", unit_amount: 5900, recurring: { interval: "month" } },
   { id: "price_pro_live", lookup_key: "morningtelos_pro_month", unit_amount: 14900, recurring: { interval: "month" } },
+  { id: "price_max_live", lookup_key: "morningtelos_max_month", unit_amount: 29500, recurring: { interval: "month" } },
   { id: "price_credits_1000", lookup_key: "morningtelos_credits_1000", unit_amount: 2000, recurring: null },
   { id: "price_credits_5000", lookup_key: "morningtelos_credits_5000", unit_amount: 9000, recurring: null },
 ];
@@ -57,6 +58,8 @@ let subs: Map<string, Sub>;
 let calls: { method: string; path: string; body: URLSearchParams }[];
 /** Checkout pages opened with the fake Stripe. */
 let pages: { id: string; url: string; mode: string; customer: string; status: string }[];
+/** The customer's card turns down the next charge. */
+let declined = false;
 /** Set to answer a call instead of the fake below, like an outage. Null passes it on. */
 let stub: ((method: string, path: string) => Response | null) | null = null;
 const outage = () => new Response(JSON.stringify({ error: { message: "An unknown error occurred" } }), { status: 500 });
@@ -85,9 +88,16 @@ globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) =>
   if (method === "GET" && path === "prices") return ok({ data: PRICES.filter((p) => p.lookup_key === body.get("lookup_keys[0]")) });
   const sub = path.match(/^subscriptions\/(\w+)$/);
   if (sub && method === "GET") return subs.has(sub[1]) ? ok(subs.get(sub[1])) : new Response(JSON.stringify({ error: { message: "No such subscription" } }), { status: 404 });
+  if (sub && method === "POST" && !body.has("items[0][price]")) return ok(subs.get(sub[1]));
   if (sub && method === "POST") {
     const s = subs.get(sub[1])!;
     const price = PRICES.find((p) => p.id === body.get("items[0][price]"))!;
+    // Like Stripe's pending_if_incomplete: the old price stays until the invoice is paid.
+    if (declined) {
+      const held = body.get("payment_behavior") === "pending_if_incomplete";
+      if (!held) subs.set(s.id, { ...s, status: "past_due", items: { data: [{ id: `si_${s.id}`, price, current_period_start: PERIOD }] } });
+      return ok(held ? { ...s, pending_update: { expires_at: PERIOD, subscription_items: [{ price }] }, latest_invoice: { hosted_invoice_url: "https://invoice.stripe.test/i/1" } } : subs.get(s.id));
+    }
     const updated = { ...s, items: { data: [{ id: `si_${s.id}`, price, current_period_start: PERIOD }] } };
     subs.set(s.id, updated);
     return ok(updated);
@@ -109,6 +119,7 @@ let db: ReturnType<typeof fakeDb>;
 const ws = () => db.tables.workspaces[0];
 
 beforeEach(() => {
+  declined = false;
   subs = new Map();
   calls = [];
   pages = [];
@@ -154,7 +165,8 @@ test("webhook: re-reads the subscription, so an out-of-date event can't set the 
   assert.equal(res.status, 200);
   assert.deepEqual(
     calls.map((c) => `${c.method} ${c.path}`),
-    ["GET subscriptions/sub_1"],
+    // Once to save it, and once more in case it changed in the meantime.
+    ["GET subscriptions/sub_1", "GET subscriptions/sub_1"],
   );
   assert.equal(ws().plan, "pro");
   assert.equal(ws().status, "active");
@@ -199,6 +211,33 @@ test("webhook: a canceled plan ends, and after the trial the workspace is expire
   assert.equal(calls.filter((c) => c.path === "subscriptions/sub_1").length, 0);
   assert.equal(ws().status, "canceled");
   assert.equal(ws().stripe_subscription_id, null);
+  assert.equal(effectivePlan(ws() as never).plan, "expired");
+});
+
+test("webhook: an update read just before the plan was canceled doesn't bring the plan back", async () => {
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+  subs.set("sub_1", subOf("sub_1", "base"));
+  // The update's save is slow, and the cancel arrives and is saved while it waits.
+  const from = db.from;
+  let wait: Promise<void> | null = null;
+  db.from = ((name: string) => {
+    const q = from(name);
+    const update = q.update;
+    q.update = (p) => {
+      if (name === "workspaces" && p.status === "active" && !wait) {
+        const canceled = subOf("sub_1", "base", { status: "canceled" });
+        subs.set("sub_1", canceled);
+        wait = hook(subEvent("evt_cancel", "customer.subscription.deleted", canceled)).then(() => {});
+        const run = q.then;
+        q.then = (ok, bad) => wait!.then(() => run(ok, bad));
+      }
+      return update(p);
+    };
+    return q;
+  }) as typeof from;
+  assert.equal((await hook(subEvent("evt_slow", "customer.subscription.updated", { id: "sub_1" }))).status, 200);
+  assert.ok(wait);
+  assert.deepEqual([ws().status, ws().stripe_subscription_id], ["canceled", null]);
   assert.equal(effectivePlan(ws() as never).plan, "expired");
 });
 
@@ -360,11 +399,43 @@ test("checkout: with a live subscription, switches its price instead of making a
   const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" });
   assert.deepEqual(await res.json(), { changed: true, plan: "pro" });
   assert.ok(calls.some((c) => c.path === "subscription_schedules/sub_sched_1/release"));
-  const update = calls.find((c) => c.method === "POST" && c.path === "subscriptions/sub_1")!.body;
+  const [update, rest] = calls.filter((c) => c.method === "POST" && c.path === "subscriptions/sub_1").map((c) => c.body);
   assert.equal(update.get("items[0][price]"), "price_pro_live");
+  assert.deepEqual([...rest], [["cancel_at_period_end", "false"], ["metadata[workspace_id]", "ws1"]]);
   assert.equal(update.get("proration_behavior"), "always_invoice");
   assert.equal(calls.filter((c) => c.path === "checkout/sessions").length, 0);
   assert.equal(ws().plan, "pro");
+});
+
+test("checkout: a bigger plan waits for its payment, so a declined card keeps the old one", async () => {
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+  subs.set("sub_1", subOf("sub_1", "base"));
+  declined = true;
+  const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "max" });
+  assert.deepEqual(await res.json(), { url: "https://invoice.stripe.test/i/1" }, "the page where the owner can pay it");
+  assert.deepEqual([ws().plan, ws().status, effectivePlan(ws() as never).aiAllowance], ["base", "active", 20]);
+  // Nothing else about the plan changes until then, like a cancel the owner had asked for.
+  const posts = calls.filter((c) => c.method === "POST" && c.path === "subscriptions/sub_1");
+  assert.equal(posts.length, 1);
+  assert.equal(posts[0].body.get("payment_behavior"), "pending_if_incomplete");
+  assert.equal(posts[0].body.has("cancel_at_period_end"), false);
+  // Paid later: Stripe applies the change and tells us.
+  subs.set("sub_1", subOf("sub_1", "max"));
+  assert.equal((await hook(subEvent("evt_applied", "customer.subscription.pending_update_applied", subs.get("sub_1")))).status, 200);
+  assert.equal(ws().plan, "max");
+});
+
+test("checkout: a plan on hold for an unpaid bill says what to do, and changes nothing", async () => {
+  for (const status of ["unpaid", "paused", "incomplete"]) {
+    Object.assign(ws(), { plan: "base", status, stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+    subs.set("sub_1", subOf("sub_1", "base", { status }));
+    calls = [];
+    const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" });
+    assert.equal(res.status, 409, status);
+    assert.match((await res.json()).error, /on hold.*Manage billing/);
+    assert.equal(calls.filter((c) => c.method === "POST").length, 0);
+    assert.equal(ws().plan, "base");
+  }
 });
 
 const buy = () => checkout.POST(new Request("https://app.test/api/billing/checkout", { method: "POST", headers: { Authorization: "Bearer owner1" }, body: JSON.stringify({ workspaceId: "ws1", plan: "base" }) }));
