@@ -10,7 +10,9 @@ export const deepgramKey = (env: Env = process.env) => env.DEEPGRAM_API_KEY?.tri
 export const deepgramReady = (env: Env = process.env) => Boolean(deepgramKey(env));
 
 export const DEEPGRAM_URL = "https://api.deepgram.com/v1/listen";
-const QUERY = { model: "nova-3", smart_format: "true", diarize: "true", utterances: "true", punctuate: "true" };
+// mip_opt_out keeps customers' audio out of Deepgram's model training, as the privacy policy says (scripts/build_legal.py):
+// https://developers.deepgram.com/docs/the-deepgram-model-improvement-partnership-program
+const QUERY = { model: "nova-3", smart_format: "true", diarize: "true", utterances: "true", punctuate: "true", mip_opt_out: "true" };
 
 type Utterance = { speaker?: number; transcript?: string; start?: number };
 
