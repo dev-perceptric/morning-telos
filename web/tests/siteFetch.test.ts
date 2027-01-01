@@ -12,10 +12,11 @@ test("privateIp blocks this machine, private networks, link-local, metadata and 
     "169.254.169.254", "169.254.0.1", "0.0.0.0", "100.64.0.1", "198.18.0.1", "224.0.0.1", "255.255.255.255",
     "::1", "::", "[::1]", "fc00::1", "fd12:3456::1", "fe80::1", "fe80::1%eth0", "febf::1", "ff02::1",
     "::ffff:127.0.0.1", "::ffff:10.1.2.3", "::ffff:7f00:1", "::ffff:a9fe:a9fe", "::127.0.0.1",
+    "::7f00:1", "0:0:0:0:0:ffff:7f00:1", "::ffff:0:7f00:1", "64:ff9b::a9fe:a9fe", "64:ff9b::10.0.0.1", "64:ff9b:1::1", "2002:7f00:1::1", "2002:c0a8:101::",
     "not-an-ip", "",
   ];
   for (const ip of blocked) assert.equal(privateIp(ip), true, `${ip} should be blocked`);
-  const open = ["8.8.8.8", "1.1.1.1", "172.15.255.255", "172.32.0.1", "192.167.1.1", "169.253.1.1", "100.63.0.1", "2606:4700:4700::1111", "2001:4860:4860::8888", "::ffff:8.8.8.8", "fec0::1"];
+  const open = ["8.8.8.8", "1.1.1.1", "172.15.255.255", "172.32.0.1", "192.167.1.1", "169.253.1.1", "100.63.0.1", "2606:4700:4700::1111", "2001:4860:4860::8888", "::ffff:8.8.8.8", "::ffff:808:808", "64:ff9b::808:808", "2002:808:808::1", "fec0::1"];
   for (const ip of open) assert.equal(privateIp(ip), false, `${ip} should be allowed`);
 });
 
@@ -23,7 +24,7 @@ test("allowedUrl takes http(s) on normal ports, never logins, local names or blo
   assert.equal(allowedUrl("https://ana.example/about#team")?.toString(), "https://ana.example/about");
   assert.ok(allowedUrl("http://ana.example:80/"));
   assert.ok(allowedUrl("https://ana.example:443/"));
-  for (const bad of ["ftp://ana.example/", "file:///etc/passwd", "https://user:pw@ana.example/", "https://ana.example:8080/", "http://localhost/", "http://app.localhost/", "http://printer.local/", "http://metadata.google.internal/", "http://127.0.0.1/", "http://[::1]/", "http://169.254.169.254/latest/meta-data", "nonsense"]) {
+  for (const bad of ["ftp://ana.example/", "file:///etc/passwd", "https://user:pw@ana.example/", "https://ana.example:8080/", "http://localhost/", "http://app.localhost/", "http://printer.local/", "http://metadata.google.internal/", "http://127.0.0.1/", "http://[::1]/", "http://[::127.0.0.1]/", "http://169.254.169.254/latest/meta-data", "nonsense"]) {
     assert.equal(allowedUrl(bad), null, bad);
   }
 });
@@ -89,6 +90,11 @@ before(async () => {
     }
     if (url === "/slow") return setTimeout(() => res.writeHead(200, { "content-type": "text/html" }).end("late"), 2_000);
     if (url === "/image") return res.writeHead(200, { "content-type": "image/png" }).end("PNG");
+    // "Café" and "Привет", each in the page's own encoding, and a page whose writing starts after 400 KB of styles.
+    if (url === "/latin") return res.writeHead(200, { "content-type": "text/html; charset=ISO-8859-1" }).end(Buffer.from("<p>Caf\u00e9</p>", "latin1"));
+    if (url === "/cyrillic") return res.writeHead(200, { "content-type": "text/html" }).end(Buffer.concat([Buffer.from('<head><meta http-equiv="Content-Type" content="text/html; charset=windows-1251"></head><p>'), Buffer.from([0xcf, 0xf0, 0xe8, 0xe2, 0xe5, 0xf2]), Buffer.from("</p>")]));
+    if (url === "/odd") return res.writeHead(200, { "content-type": "text/html; charset=made-up" }).end("<p>Caf\u00e9</p>");
+    if (url === "/heavy") return res.writeHead(200, { "content-type": "text/html" }).end(`<style>${"a".repeat(400 * 1024)}</style><p>Our prices</p>`);
     if (url === "/gone") return res.writeHead(404, { "content-type": "text/html" }).end("Not here");
     if (url === "/busy") return res.writeHead(503, { "content-type": "text/html" }).end("Busy");
     res.writeHead(404).end();
@@ -140,11 +146,17 @@ test("through the same agent, with the block lifted for the test server only: re
   const loop = await fetchPage("http://site.example/loop", { fetch: get });
   assert.equal(!loop.ok && loop.error, "The website redirected too many times.");
 
-  // A 2 MB page is cut at 300 KB.
+  // A 2 MB page is cut at the limit.
   const big = await fetchPage("http://site.example/big", { fetch: get });
   assert.ok(big.ok);
   assert.equal(big.ok && big.html.length, PAGE_MAX_BYTES);
   assert.equal(big.ok && big.cut, true);
+
+  // Each page is read in the encoding its header or its own head names, and as UTF-8 when that's unknown.
+  for (const [path, words] of [["/latin", "Caf\u00e9"], ["/cyrillic", "\u041f\u0440\u0438\u0432\u0435\u0442"], ["/odd", "Caf\u00e9"], ["/heavy", "Our prices"]]) {
+    const p = await fetchPage(`http://site.example${path}`, { fetch: get });
+    assert.ok(p.ok && p.html.includes(`<p>${words}</p>`), path);
+  }
 
   const slow = await fetchPage("http://site.example/slow", { fetch: get, timeoutMs: 200 });
   assert.equal(!slow.ok && slow.error, "The website took too long to answer.");
