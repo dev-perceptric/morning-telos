@@ -211,3 +211,18 @@ test("each tick fails approved changes whose call never finished (a restart), af
   assert.deepEqual(await res.json(), { claimed: 0, done: 0, retry: 0, failed: 0 });
   assert.deepEqual(stale, [{ p_older: "10 minutes" }]);
 });
+
+test("a full batch is followed by another, so a long queue doesn't wait for the next minute", async () => {
+  const batch = (n: number) => Array.from({ length: n }, (_, i) => ({ id: i, kind: "send_rockets", workspace_id: null, payload: {}, attempts: 1, max_attempts: 1 }));
+  const batches = [batch(10), batch(10), batch(3)];
+  db.rpcs.claim_jobs = (args) => (claims.push(args), batches.shift() ?? []);
+  const was = console.error;
+  console.error = () => {};
+  try {
+    const res = await call({ Authorization: `Bearer ${SECRET}` });
+    assert.deepEqual(await res.json(), { claimed: 23, done: 0, retry: 0, failed: 23 });
+  } finally {
+    console.error = was;
+  }
+  assert.equal(claims.length, 3);
+});
