@@ -7,7 +7,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import type { TeamWorkspace, ToolContext, ToolDef, Trust } from "../src/lib/agentLoop.ts";
 import type { Approval, NewApproval } from "../src/lib/approvals.ts";
-import { AppSetupError, forgetTools, kindOf, runTool, toolsOf, verbOf } from "../src/lib/composio/actions.ts";
+import { AppSetupError, forgetTools, kindOf, runTool, toolsOf, unsure, verbOf } from "../src/lib/composio/actions.ts";
 import { access, ACTION_TOOL, appToolSource, isAppApproval, missingApp, notConnected, runApproval, SEARCH_TOOL, toolkitOf, type AppToolDeps } from "../src/lib/composio/appAction.ts";
 import {
   ALL_APPS,
@@ -404,6 +404,36 @@ test("app tools: a change waits for approval below autopilot, with the app as th
   assert.deepEqual(s.c.ran, [{ slug: "HUBSPOT_UPDATE_DEAL", account: s.hub, user: `mt_${WS_ID}`, args: { id: "9" } }]);
   assert.equal(s.activity.at(-1)!.text, 'ran "Update deal (HubSpot)" on autopilot');
   assert.equal(s.approvals.length, 1);
+});
+
+test("app tools: a change that gets no answer is tried once and says to check first; a read is tried three times", async () => {
+  const s = setup();
+  const set = await s.source(ctx(2));
+  const slow = (n: number) => s.c.failNext.push(...Array.from({ length: n }, () => ({ path: /execute/, status: 504 })));
+  const ranTimes = () => s.c.calls.filter((c) => c.path.includes("/execute/")).length;
+  const send = { recipient_email: "bob@x.com", subject: "Hi", body: "Hi Bob" };
+  const CHECK = "We didn't hear back from Gmail. It may have gone through. Check Gmail before trying again.";
+
+  slow(1);
+  const auto = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_SEND_EMAIL", arguments: send }, ctx(2));
+  assert.deepEqual([auto, ranTimes()], [{ content: CHECK, isError: true }, 1]);
+  slow(1);
+  assert.deepEqual(await runApproval({ workspace_id: WS_ID, agent: LEAD, product: "gmail", tool: "GMAIL_SEND_EMAIL", input: send }, s.deps), { ok: false, text: CHECK });
+  assert.equal(ranTimes(), 2);
+  // Too busy means it never ran.
+  s.c.failNext.push({ path: /execute/, status: 429 });
+  assert.match((await runApproval({ workspace_id: WS_ID, agent: LEAD, product: "gmail", tool: "GMAIL_SEND_EMAIL", input: send }, s.deps)).text, /^We couldn't reach this app right now/);
+  assert.equal(ranTimes(), 3);
+  slow(3);
+  const read = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, ctx(2));
+  assert.deepEqual([read, ranTimes()], [{ content: "Gmail didn't answer. Try again in a moment.", isError: true }, 6]);
+  assert.equal(s.c.ran.length, 0);
+});
+
+test("unsure: a call that was cut off or never answered may have gone through; a refusal or a busy app didn't", () => {
+  const at = (status: number) => Object.assign(new Error(`Composio: ${status}`), { status });
+  for (const e of [at(504), at(500), at(408), new Error("The operation was aborted due to timeout"), new TypeError("terminated"), new TypeError("fetch failed")]) assert.equal(unsure(e), true, e.message);
+  for (const e of [at(429), at(400), new AppSetupError("Invalid address"), Object.assign(new Error("Rate limit exceeded"), { status: 503 })]) assert.equal(unsure(e), false, e.message);
 });
 
 test("app tools: a read on an account Composio says is gone marks it to connect again", async () => {

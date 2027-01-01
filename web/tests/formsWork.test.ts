@@ -4,6 +4,10 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { bookingLine, bookingProblem, cleanBooking, daysText, DEFAULT_BOOKING } from "../src/lib/booking.ts";
 import { calendlyMeetings, FORMS_MESSAGES, formsAct, formsMeetings, formsSummary, googleMeetings, listIn, SCREEN_ACTIONS, waitingMeetings } from "../src/lib/formsWork.ts";
+import { formsData } from "../src/lib/formsWorkServer.ts";
+import { composioUser } from "../src/lib/composio/composio.ts";
+import { BASE, fakeComposio, KEY } from "./fakeComposio.ts";
+import { fakeDb } from "./server/fakeDb.ts";
 
 const rank = { viewer: 1, editor: 2, admin: 3, owner: 4 };
 const gateAt = (role: keyof typeof rank) => async (min: keyof typeof rank) =>
@@ -217,4 +221,30 @@ test("bookingLine is the plain rule Cleo gets", () => {
     "Booking rules from the owner: book meetings Monday to Friday, 9:00 AM to 5:00 PM (America/Chicago time). Meetings are 30 minutes, with 15 minutes between them. Never book outside these rules unless the person asks.",
   );
   assert.equal(bookingLine({ days: [2, 4], start: "13:00", end: "15:30", length: 60, gap: 0 }), "Booking rules from the owner: book meetings Tuesday and Thursday, 1:00 PM to 3:30 PM. Meetings are 60 minutes. Never book outside these rules unless the person asks.");
+});
+
+// ─────────────── the calls behind the tab (src/lib/formsWorkServer.ts) ───────────────
+
+test("a calendar change that gets no answer is tried once and says to check first; a read is tried again", async () => {
+  const WS = "11111111-2222-4333-8444-555555555555";
+  const keys = { COMPOSIO_API_KEY: KEY, COMPOSIO_BASE_URL: BASE };
+  const was = { fetch: globalThis.fetch, env: { ...process.env } };
+  const c = fakeComposio();
+  const db = fakeDb();
+  db.tables.app_connections = [{ id: "r1", workspace_id: WS, toolkit: "googlecalendar", composio_account: c.addAccount(composioUser(WS), "googlecalendar"), status: "active" }];
+  Object.assign(process.env, keys);
+  globalThis.fetch = c.fetch;
+  try {
+    const { run } = formsData(db as never, WS);
+    c.failNext.push({ path: /DELETE_EVENT/, status: 504 });
+    await assert.rejects(run("googlecalendar", "GOOGLECALENDAR_DELETE_EVENT", { event_id: "e1" }), /^Error: We didn't hear back from Google Calendar\. It may have gone through\. Check Google Calendar before trying again\.$/);
+    assert.equal(c.calls.length, 1);
+    c.failNext.push({ path: /EVENTS_LIST/, status: 504 });
+    assert.ok(await run("googlecalendar", "GOOGLECALENDAR_EVENTS_LIST", {}));
+    assert.equal(c.calls.length, 3);
+  } finally {
+    globalThis.fetch = was.fetch;
+    for (const k of Object.keys(keys)) delete process.env[k];
+    Object.assign(process.env, was.env);
+  }
 });

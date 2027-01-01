@@ -78,8 +78,14 @@ export function hiccup(e: unknown): boolean {
   if (e instanceof AppSetupError) return false;
   const s = statusOf(e);
   if (s === 408 || s === 429 || s >= 500) return true;
-  return !s && /timeout|timed out|aborted|network|fetch failed|econnreset|econnrefused|socket|busy|overloaded|rate limit|too many/i.test(messageOf(e));
+  return !s && /timeout|timed out|aborted|network|fetch failed|econnreset|econnrefused|terminated|socket|busy|overloaded|rate limit|too many/i.test(messageOf(e));
 }
+
+/** A change that got no clear answer, so it may have gone through. An app that was too busy never tried it. */
+export const unsure = (e: unknown) => hiccup(e) && statusOf(e) !== 429 && !/rate ?limit|too many/i.test(messageOf(e));
+
+/** What a person or agent reads after an unsure change. */
+export const unsureText = (toolkit: string) => `We didn't hear back from ${appName(toolkit)}. It may have gone through. Check ${appName(toolkit)} before trying again.`;
 
 /** Try a call again after a hiccup, waiting longer each time (1s, 3s); anything else goes up as it is. */
 export async function withTries<T>(fn: () => Promise<T>, o: { tries?: number; sleep?: (ms: number) => Promise<void> } = {}): Promise<T> {
