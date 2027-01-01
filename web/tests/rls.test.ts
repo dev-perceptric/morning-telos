@@ -1860,7 +1860,7 @@ test("knowledge_docs: members read, editors and up write, viewers only read, oth
 
 test("knowledge_docs: known values only, 200 docs at most (the website doc aside), one website doc replaced each scan, gone with the workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { owner, editor, ws } = await knowledgeTeam("limits");
+  const { editor, ws } = await knowledgeTeam("limits");
   for (const [sql, err] of [
     ["insert into knowledge_docs (workspace_id, title) values ($1, ' ')", /knowledge_docs_title_check/],
     ["insert into knowledge_docs (workspace_id, title, agent) values ($1, 'X', 'Bad Agent')", /knowledge_docs_agent_check/],
@@ -2221,7 +2221,7 @@ test("routines: members read, editors and up add, change, pause and delete; view
 
 test("routines: known values only, 25 at most per workspace, gone with the workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { ws, owner, editor } = await team("rt-limits");
+  const { ws, editor } = await team("rt-limits");
   for (const [sql, err] of [
     ["insert into routines (workspace_id, agent, title, instruction) values ($1, 'zeus', 'X', 'x')", /routines_agent_check/],
     ["insert into routines (workspace_id, agent, title, instruction) values ($1, 'seo', ' ', 'x')", /routines_title_check/],
@@ -2498,7 +2498,7 @@ test("app_connections: members read which apps are connected and their labels, n
 
 test("app_connections: app ids only, one connection per app in a workspace, gone with the workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { ws, owner } = await team("apps-shape");
+  const { ws } = await team("apps-shape");
   const add = (toolkit: string, account = `ca_${toolkit}1`, extra = "") => db!.query(`insert into app_connections (workspace_id, toolkit, composio_account${extra ? ", status" : ""}) values ($1, $2, $3${extra ? ", $4" : ""})`, extra ? [ws, toolkit, account, extra] : [ws, toolkit, account]);
   // The website builders came in 019_website_builders.sql.
   for (const k of ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", "framer", "webflow", "wordpress_com"]) await add(k);
@@ -2933,7 +2933,7 @@ test("brand_kits: a person's change makes it theirs (manual); the switch alone d
 
 test("brand_kits: known values only, one per workspace, gone with the workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { ws, owner } = await team("brand-shape");
+  const { ws } = await team("brand-shape");
   for (const [col, val] of [
     ["primary_color", "red"],
     ["primary_color", "#ABCDEF"],
@@ -4454,7 +4454,7 @@ test("automation_triggers and automation_events: server only, one row per automa
 
 test("automation_accounts: a sealed login only, safe ids, one workspace per project, and it goes with its workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { ws, owner } = await team("ap-shape");
+  const { ws } = await team("ap-shape");
   const other = await team("ap-shape2");
   const save = (w: string, sealed: string, user: string, project: string) =>
     asService((q) => q("insert into automation_accounts (workspace_id, sealed_login, ap_user_id, ap_project_id) values ($1, $2, $3, $4)", [w, sealed, user, project]));
