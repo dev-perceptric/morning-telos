@@ -8,7 +8,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ago } from "@/lib/home";
-import { cleanDoc, SOURCE_LABEL, UPLOAD_TYPES, type KnowledgeDoc } from "@/lib/knowledge";
+import { cleanDoc, SOURCE_LABEL, UPLOAD_TYPES, withDoc, type KnowledgeDoc } from "@/lib/knowledge";
 import { can } from "@/lib/workspace";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
@@ -46,8 +46,10 @@ export function KnowledgePage({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
     load();
   }, [load]);
 
-  const done = (text: string, id: string | null = null) => {
-    setOpen(id);
+  const done = (text: string, saved: KnowledgeDoc | null = null) => {
+    // The saved doc joins the list before it opens, so the editor never shows an empty form for it.
+    if (saved) setDocs((list) => withDoc(list, saved));
+    setOpen(saved?.id ?? null);
     setNotice(text);
     load();
   };
@@ -163,7 +165,7 @@ export function KnowledgePage({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
             Knowledge
           </a>
           {current || editor ? (
-            <DocEditor key={open ?? "new"} sb={sb} ws={ws} doc={current} editor={editor} onClose={() => setOpen(null)} onDone={done} />
+            <DocEditor key={current?.id ?? "new"} sb={sb} ws={ws} doc={current} editor={editor} onClose={() => setOpen(null)} onDone={done} />
           ) : (
             <Empty title="Pick a doc">Its details show here.</Empty>
           )}
@@ -293,7 +295,7 @@ function DocEditor({
   doc: KnowledgeDoc | null;
   editor: boolean;
   onClose: () => void;
-  onDone: (notice: string, id?: string | null) => void;
+  onDone: (notice: string, saved?: KnowledgeDoc | null) => void;
 }) {
   const [title, setTitle] = useState(doc?.title ?? "");
   const [body, setBody] = useState(doc?.body ?? "");
@@ -308,15 +310,15 @@ function DocEditor({
     setBusy(true);
     setError("");
     const { data, error } = doc
-      ? await sb.from("knowledge_docs").update(clean.value).eq("id", doc.id).eq("workspace_id", ws.id).select("id").maybeSingle()
+      ? await sb.from("knowledge_docs").update(clean.value).eq("id", doc.id).eq("workspace_id", ws.id).select(COLUMNS).maybeSingle()
       : await sb
           .from("knowledge_docs")
           .insert({ workspace_id: ws.id, ...clean.value, source: "manual" })
-          .select("id")
+          .select(COLUMNS)
           .maybeSingle();
     setBusy(false);
     if (error) return setError(message(error));
-    onDone(doc ? "Saved. Telos will use it from now on." : `Added "${clean.value.title}" to Knowledge.`, (data as { id: string } | null)?.id ?? null);
+    onDone(doc ? "Saved. Telos will use it from now on." : `Added "${clean.value.title}" to Knowledge.`, data as KnowledgeDoc | null);
   }
 
   async function remove() {
