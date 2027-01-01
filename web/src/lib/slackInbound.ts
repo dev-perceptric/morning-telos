@@ -22,6 +22,7 @@ import { AGENTS } from "./team.ts";
 import { linkCodeHash, splitMessage } from "./telegramApi.ts";
 
 const HOUR = 3_600_000;
+const RETRY_WAITS_MS = [1000, 4000];
 const why = (e: unknown) => cutText(String((e as Error)?.message ?? e), 300);
 
 /** A connected Slack: the workspace it belongs to and our bot in it. forget: removes this install, never a newer one. */
@@ -55,6 +56,7 @@ export type EventDeps = {
   queue: (workspaceId: string, ts: string, job: SlackJob) => Promise<number | null>;
   /** Runs a queued job now, unless the worker has it. */
   run: (jobId: number) => Promise<void>;
+  sleep: (ms: number) => Promise<void>;
   /** Forgets a Slack that removed our app at this time. An install made after it stays. */
   uninstalled: (teamId: string, at: string) => Promise<void>;
 };
@@ -132,10 +134,25 @@ export async function handleSlackEvent(req: { body: string; signature: string | 
       d.aside(t, line);
       return ANSWERED;
     }
+    // Slack has its answer by now and won't send the reply again, and nothing is saved before we know it's for the team.
+    // So a hiccup is tried again here, and the person hears when it didn't work.
+    const sure = async <T>(step: () => Promise<T>): Promise<T> => {
+      for (const ms of RETRY_WAITS_MS) {
+        try {
+          return await step();
+        } catch {
+          await d.sleep(ms);
+        }
+      }
+      return step();
+    };
     const later = async () => {
-      if (!(await d.forTeam({ ...t, chat }, line))) return d.aside(t, line);
+      if (!(await sure(() => d.forTeam({ ...t, chat }, line)))) return d.aside(t, line);
       if (files) return team.bot.whisper({ channel, thread: inThread }, slackUser, BOT.textOnly);
-      const job = await d.queue(team.workspace_id, ts, { event_id: eventId, team_id: teamId, user_id: person.user_id, slack_user: slackUser, channel, thread_ts: inThread, dm: false, body: words });
+      const job = await sure(() => d.queue(team.workspace_id, ts, { event_id: eventId, team_id: teamId, user_id: person.user_id, slack_user: slackUser, channel, thread_ts: inThread, dm: false, body: words })).catch(async (e) => {
+        await team.bot.whisper({ channel, thread: inThread }, slackUser, BOT.failed);
+        throw e;
+      });
       if (job !== null) await d.run(job);
     };
     return { ...ANSWERED, later };

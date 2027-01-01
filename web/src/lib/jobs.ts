@@ -1,5 +1,5 @@
 // Running one claimed job (supabase/006_jobs.sql): pick its handler, then say how the row changes.
-// Pure: the worker route (src/app/api/worker/route.ts) claims the jobs and saves each patch.
+// Pure: src/lib/jobsServer.ts runs the claimed jobs and saves each patch.
 // Copied from Omniscient's runJobs and Arrowsterr's retry_job, with a fixed backoff instead of doubling.
 import { cutText } from "./cutText.ts";
 

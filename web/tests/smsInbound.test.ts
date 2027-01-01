@@ -500,7 +500,7 @@ function alerts(o: { phone?: Partial<AlertPhone>; at?: string; pending?: { total
     isStopped: async () => false,
     role: async () => (o.role === undefined ? "owner" : o.role),
     pending: async () => o.pending ?? { total: THREE, fresh: 1 },
-    notesSince: async () => o.notes ?? [],
+    notesSince: async (_w, since) => (o.notes ?? []).filter((n) => n.created_at > since),
     dayCounts: async () => ({ done: DONE_TODAY, notes: 1 }),
     claimApprovals: async (u) => {
       claims.push(u);

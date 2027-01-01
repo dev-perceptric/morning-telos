@@ -100,6 +100,7 @@ export function eventDeps(db: SupabaseClient, config: SlackConfig | null, run: (
         "Message wasn't queued",
       ) as number | null,
     run,
+    sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
     uninstalled: async (teamId, at) => {
       must(await db.from("slack_teams").delete().eq("team_id", teamId).lt("installed_at", at), "Slack team wasn't removed");
     },

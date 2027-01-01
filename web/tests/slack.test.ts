@@ -91,6 +91,7 @@ function events(o: Partial<EventDeps> = {}) {
     link: async (id, ...a) => (first(id) ? (log.links.push(a), "ok") : "seen"),
     queue: async (ws, _ts, job) => (first(job.event_id) ? (log.queued.push({ ws, job }), 7) : null),
     run: async (id) => void log.ran.push(id),
+    sleep: async () => {},
     uninstalled: async (...a) => void log.removed.push(a.join(" ")),
     ...o,
   };
@@ -225,6 +226,26 @@ test("removing the app in Slack forgets that Slack", async () => {
   const { log, send } = events();
   await send({ type: "app_uninstalled" }, { event_time: NOW / 1000 });
   assert.deepEqual(log.removed, [`${TEAM} ${new Date(NOW).toISOString()}`], "only an install from before then");
+});
+
+test("a reply in the team's thread gets through a hiccup, and the person hears when it can't", async () => {
+  const reply = { type: "message", channel_type: "channel", channel: "C1", user: "U0ANA", ts: "11.1", thread_ts: "10.1", text: "and on Sundays?" };
+  let down = 2;
+  const hiccup = <T,>(v: T) => async () => {
+    if (down-- > 0) throw new Error("database away");
+    return v;
+  };
+  const a = events({ forTeam: hiccup(true) });
+  await a.send(reply);
+  assert.deepEqual(a.log.ran, [7]);
+  down = 2;
+  const b = events({ queue: hiccup(8) });
+  await b.send(reply);
+  assert.deepEqual([b.log.ran, b.log.sent], [[8], []]);
+  down = 99;
+  const c = events({ queue: hiccup(8) });
+  await assert.rejects(c.send(reply), /database away/);
+  assert.deepEqual([c.log.ran, c.log.sent.map((s) => [s.how, s.text])], [[], [["whisper", BOT.failed]]]);
 });
 
 // ─────────────── the job ───────────────
