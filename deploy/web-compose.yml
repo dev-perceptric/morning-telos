@@ -19,9 +19,9 @@ services:
     # meanwhile, so it's short: a reply cut off after it gets a Retry button. deploy-web.sh sets the same for an older
     # copy of this file.
     stop_grace_period: 30s
-    # So a leak in the app restarts the app, and never takes the memory of the database next to it. It's far above what the
-    # app needs: Node keeps its own heap to half of this, and the biggest files it reads are 20 MB a message. The other
-    # services have no limit: a database stopped halfway is worse than a slow one.
+    # So a leak in the app restarts the app, and never takes the memory of the database next to it. Under load the app
+    # took about 0.6 GB, so this is far above what it needs. The other services have no limit: a database stopped halfway
+    # is worse than a slow one.
     mem_limit: 4g
     # Server-side calls to the database go straight to this VPS (Traefik), not out through public DNS.
     # A first lookup made before db.morningtelos.com existed stayed cached for an hour and broke the worker.
