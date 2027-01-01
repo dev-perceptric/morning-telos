@@ -342,10 +342,12 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
   const picked = (id ? (rows.find((r) => r.id === id) ?? (linked?.id === id ? linked.row : null)) : rows[0]) ?? null;
   // Still finding the approval: the list hasn't loaded, or a linked one isn't in it and hasn't arrived yet.
   const finding = !picked && (list.rows === null || (!!id && linked?.id !== id));
-  const refresh = useCallback(() => {
+  // The one just decided stays open, so its result can be read after it leaves this list.
+  const decided = (id: number) => {
     setVersion((v) => v + 1);
     onDecided?.();
-  }, [onDecided]);
+    if (window.location.pathname === "/approvals") navigate(`/approvals/${id}`, true);
+  };
 
   return (
     <>
@@ -405,7 +407,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
           </a>
           {picked ? (
             <div className="pane-in" key={picked.id}>
-              <Review key={`${picked.id}:${picked.status}`} sb={sb} ws={ws} ap={picked} onDecided={refresh} />
+              <Review key={`${picked.id}:${picked.status}`} sb={sb} ws={ws} ap={picked} onDecided={() => decided(picked.id)} />
             </div>
           ) : finding ? (
             <ReviewSkeleton />

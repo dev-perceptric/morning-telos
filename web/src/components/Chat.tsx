@@ -6,11 +6,11 @@
 // level security decides what they see. Sending goes through POST /api/chat, which streams NDJSON (src/lib/chat.ts).
 
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from "react";
 import { keep, recall } from "@/lib/kept";
 import type { ChatEvent } from "@/lib/agentLoop";
 import { ACCEPT, BUCKET, checkFile, FILE_MESSAGES, filesOnMessage, fitFiles, formatSize, pastedName, wordsFor, type FileKind, type StoredFile } from "@/lib/attachments";
-import { readLines } from "@/lib/chat";
+import { newestPage, PAGE, readReply, repliesSince, REPLY_CHECK_MS, REPLY_WAIT_MS, ReplyDropped, waitUntil } from "@/lib/chat";
 import { IDLE, LIVE_WORDS, started as startLive, step, type Live } from "@/lib/liveReply";
 import { answerTheme, BRAND_COLUMNS, DEFAULT_THEME, type AnswerTheme, type BrandRow } from "@/lib/brand";
 import { hideNames, storedCards, type Card } from "@/lib/cards";
@@ -44,13 +44,13 @@ type Item =
    * files: files attached from the message box (meta.files), shown above their words.
    */
   | { kind: "user"; text: string; page?: { url: string; title: string } | null; files?: StoredFile[] }
-  /** stopped: the person pressed Stop while it was written. used: the tools it used, for the "Used: ..." note. cards: answer cards under it. */
-  | { kind: "agent"; agent: AgentKey; text: string; error?: boolean; blocked?: string; stopped?: boolean; used?: string[]; cards?: Card[] }
+  /** stopped: the person pressed Stop while it was written. cut: the connection dropped, and only this page has these words. used: the tools it used, for the "Used: ..." note. cards: answer cards under it. */
+  | { kind: "agent"; agent: AgentKey; text: string; error?: boolean; blocked?: string; stopped?: boolean; cut?: boolean; used?: string[]; cards?: Card[] }
   | { kind: "note"; agent: AgentKey; text: string; full?: boolean }
   | { kind: "tool"; agent: AgentKey; text: string }
   | { kind: "approval"; id: number; title: string };
 
-type MessageRow = { id: number; role: "user" | "agent" | "note"; agent: string | null; content: string; meta: Record<string, unknown> | null };
+type MessageRow = { id: number; role: "user" | "agent" | "note"; agent: string | null; content: string; meta: Record<string, unknown> | null; created_at: string };
 
 /** Telos's round face. */
 export function Face({ size = 32, className = "" }: { size?: number; className?: string }) {
@@ -418,6 +418,7 @@ export function Composer({
   onModel,
   onStop,
   attach,
+  putBack,
 }: {
   id?: string;
   value: string;
@@ -439,6 +440,8 @@ export function Composer({
   onStop?: () => void;
   /** Where files go. Without it there is no + button. */
   attach?: { sb: SupabaseClient; workspaceId: string };
+  /** Attaches files already uploaded again, when the message they were on didn't go out. */
+  putBack?: React.Ref<(files: StoredFile[]) => void>;
 }) {
   const ref = useRef<HTMLTextAreaElement>(null);
   const pickRef = useRef<HTMLInputElement>(null);
@@ -464,6 +467,8 @@ export function Composer({
     pendingRef.current = next(pendingRef.current);
     setPendingState(pendingRef.current);
   }, []);
+
+  useImperativeHandle(putBack, () => (files: StoredFile[]) => setPending((xs) => [...files.map((f) => ({ key: f.path, name: f.name, size: f.size, kind: f.kind, preview: null, file: f })), ...xs]), [setPending]);
 
   // Grow with the text, up to a limit, like the current app.
   useEffect(() => {
@@ -671,6 +676,8 @@ export function Composer({
           addFiles(images.map((f) => new File([f], pastedName(f.type, f.name), { type: f.type })));
         }}
         onKeyDown={(e) => {
+          // Enter that confirms Japanese, Chinese or Korean characters. Safari only marks it with key code 229.
+          if (e.nativeEvent.isComposing || e.keyCode === 229) return;
           if (open) {
             if (e.key === "ArrowDown" || e.key === "ArrowUp") {
               e.preventDefault();
@@ -688,7 +695,7 @@ export function Composer({
               return;
             }
           }
-          if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
+          if (e.key === "Enter" && !e.shiftKey) {
             e.preventDefault();
             send();
           }
@@ -804,7 +811,8 @@ const toItems = (m: MessageRow): Item[] => {
 };
 
 /**
- * POST /api/chat and read its NDJSON stream. Calls onEvent for each line. Throws the route's error message.
+ * POST /api/chat and read its NDJSON stream. Calls onEvent for each line. Throws the route's error message when the
+ * message didn't go out, and ReplyDropped when it did but the reply was cut off.
  * Aborting `signal` (Stop) cancels the request; the server then stops the reply and saves what was written.
  */
 async function streamChat(sb: SupabaseClient, body: Record<string, unknown>, onEvent: (e: ChatEvent) => void, signal: AbortSignal) {
@@ -823,18 +831,15 @@ async function streamChat(sb: SupabaseClient, body: Record<string, unknown>, onE
     const out = (await res.json().catch(() => ({}))) as { error?: string };
     throw new Error(out.error || "Something went wrong. Try again.");
   }
-  const reader = res.body.getReader();
-  const decoder = new TextDecoder();
-  let buffer = "";
-  for (;;) {
-    const { value, done } = await reader.read();
-    if (done) break;
-    buffer += decoder.decode(value, { stream: true });
-    const { events, rest } = readLines(buffer);
-    buffer = rest;
-    events.forEach(onEvent);
-  }
-  readLines(`${buffer}\n`).events.forEach(onEvent);
+  await readReply(res.body, onEvent);
+}
+
+/** One page of a chat's messages, the newest ones or those before `under`. */
+async function readMessages(sb: SupabaseClient, ws: string, id: string, under?: number) {
+  let q = sb.from("messages").select("id, role, agent, content, meta, created_at").eq("thread_id", id).eq("workspace_id", ws);
+  if (under !== undefined) q = q.lt("id", under);
+  const { data, error } = await q.order("id", { ascending: false }).limit(PAGE + 1);
+  return { ...newestPage((data ?? []) as MessageRow[]), error };
 }
 
 /** The thread on screen as the router reads it, for the line shown before the server answers. */
@@ -845,6 +850,8 @@ const atBottom = () => window.innerHeight + window.scrollY >= document.documentE
 /** What send() can be told: a schedule to run now, or to answer the last message again. */
 /** Where an opened chat is kept between visits. */
 const chatKey = (ws: string, id: string) => `chat:${ws}:${id}`;
+/** Kept as true once the person stops a reply, so opening the chat again doesn't wait for it. */
+const stoppedKey = (ws: string, id: string) => `stopped:${ws}:${id}`;
 
 type SendOpts = { routine?: { id: string; title: string }; again?: boolean; files?: StoredFile[] };
 
@@ -891,7 +898,22 @@ export function ThreadPage({
   const [busy, setBusy] = useState(false);
   const [draft, setDraft] = useState("");
   const [error, setError] = useState("");
+  // The last message is saved and has no whole answer: Retry shows under the error.
+  const [canRetry, setCanRetry] = useState(false);
+  // Looking for a reply written out of this page's sight, until then. `had`: answers the message already had.
+  // `cut`: the reply was cut off here, so the error shows in the meantime, and not that Telos is working.
+  const [wait, setWait] = useState<{ until: number; had: number; cut: boolean } | null>(null);
   const [loading, setLoading] = useState(Boolean(id) && !before);
+  // The oldest message read, when there are earlier ones to show, and how many items were added above the first ones.
+  const [earlier, setEarlier] = useState<number | null>(null);
+  const [above, setAbove] = useState(0);
+  const putBack = useRef<(files: StoredFile[]) => void>(null);
+  // False once the person leaves this page. A reply still being written can't bring them back.
+  const here = useRef(true);
+  useEffect(() => {
+    here.current = true;
+    return () => void (here.current = false);
+  }, []);
   const [jump, setJump] = useState(false);
   // The thread this page is showing. A new chat learns its id from the stream, and the address changes without a reload.
   const thread = useRef<string | null>(id);
@@ -996,7 +1018,14 @@ export function ThreadPage({
 
   // Opening a chat lands on the newest message at once, before it is drawn. After that, new messages scroll into view.
   const landed = useRef(false);
+  // The page's height and place before earlier messages were added above, so the one being read stays put.
+  const held = useRef<{ height: number; y: number } | null>(null);
   useLayoutEffect(() => {
+    if (held.current) {
+      window.scrollTo({ top: held.current.y + document.documentElement.scrollHeight - held.current.height, behavior: "instant" });
+      held.current = null;
+      return;
+    }
     if (pinned.current) window.scrollTo({ top: document.documentElement.scrollHeight, behavior: busy || !landed.current ? "auto" : "smooth" });
     else setJump(true);
     if (items.length) landed.current = true;
@@ -1012,6 +1041,65 @@ export function ThreadPage({
     if (threadId && !busy && items.length) keep(chatKey(ws.id, threadId), { title, items });
   }, [ws.id, threadId, busy, title, items]);
 
+  /** Puts the newest saved messages on screen. */
+  const showSaved = useCallback((page: { rows: MessageRow[]; more: boolean }) => {
+    setItems(page.rows.flatMap(toItems));
+    setEarlier(page.more ? page.rows[0].id : null);
+    setAbove(0);
+  }, []);
+
+  /** Shows the saved chat if it has an answer this page is missing. "part": the server stopped partway, and that's all there is. */
+  const findReply = useCallback(
+    async (had: number, live: () => boolean): Promise<"whole" | "part" | null> => {
+      if (!thread.current) return null;
+      const page = await readMessages(sb, ws.id, thread.current);
+      const replies = repliesSince(page.rows);
+      if (!live() || running.current || page.error || replies.length <= had) return null;
+      showSaved(page);
+      if (replies.at(-1)!.meta?.stopped === true) return "part";
+      setError("");
+      setCanRetry(false);
+      return "whole";
+    },
+    [sb, ws.id, showSaved],
+  );
+  useEffect(() => {
+    if (!wait) return;
+    let live = true;
+    let timer: ReturnType<typeof setTimeout>;
+    const look = async () => {
+      const found = await findReply(wait.had, () => live);
+      if (!live) return;
+      if (found) return setWait(null);
+      if (Date.now() < wait.until) return void (timer = setTimeout(look, REPLY_CHECK_MS));
+      setWait(null);
+      if (wait.cut) return;
+      setError(LIVE_WORDS.noAnswer);
+      setCanRetry(true);
+    };
+    timer = setTimeout(look, REPLY_CHECK_MS);
+    return () => {
+      live = false;
+      clearTimeout(timer);
+    };
+  }, [wait, findReply]);
+
+  const showEarlier = async () => {
+    if (earlier === null || !threadId) return;
+    setEarlier(null);
+    const page = await readMessages(sb, ws.id, threadId, earlier);
+    if (page.error) {
+      setEarlier(earlier);
+      return setError(page.error.message);
+    }
+    const more = page.rows.flatMap(toItems);
+    pinned.current = false;
+    held.current = { height: document.documentElement.scrollHeight, y: window.scrollY };
+    setAbove((n) => n + more.length);
+    setItems((xs) => [...more, ...xs]);
+    setEarlier(page.more ? page.rows[0].id : null);
+  };
+
   // Load a thread opened from a link. Not one this page just started: its messages are already on screen.
   useEffect(() => {
     if (!id || (thread.current === id && items.length && !stale.current)) return;
@@ -1019,7 +1107,7 @@ export function ThreadPage({
     let live = true;
     Promise.all([
       sb.from("threads").select("title").eq("id", id).eq("workspace_id", ws.id).maybeSingle(),
-      sb.from("messages").select("id, role, agent, content, meta").eq("thread_id", id).eq("workspace_id", ws.id).order("id"),
+      readMessages(sb, ws.id, id),
     ]).then(([t, m]) => {
       if (!live) return;
       setLoading(false);
@@ -1030,12 +1118,16 @@ export function ThreadPage({
       }
       stale.current = false;
       const name = (t.data as { title: string }).title;
-      const list = ((m.data ?? []) as MessageRow[]).flatMap(toItems);
+      const list = m.rows.flatMap(toItems);
       keep(chatKey(ws.id, id), { title: name, items: list });
       setTitle(name);
       // A message sent while this was loading is already on screen, and this list doesn't have it.
-      if (!sent.current) setItems(list);
-      else if (!before) setItems((now) => [...list, ...now]);
+      if (!sent.current) {
+        showSaved(m);
+        // Left while Telos was answering, or asked from somewhere else.
+        const until = recall(stoppedKey(ws.id, id)) ? null : waitUntil(m.rows, Date.now());
+        if (until) setWait({ until, had: 0, cut: false });
+      } else if (!before) setItems((now) => [...list, ...now]);
     });
     return () => {
       live = false;
@@ -1054,16 +1146,23 @@ export function ThreadPage({
       sent.current = true;
       setBusy(true);
       setError("");
+      setCanRetry(false);
+      setWait(null);
       pinned.current = true;
+      const mine: Item = { kind: "user", text, files };
+      // Answers the message already has, when it is answered again.
+      const had = again ? itemsRef.current.slice(itemsRef.current.findLastIndex((x) => x.kind === "user")).filter((x) => x.kind === "agent" && !x.cut).length : 0;
       if (!again) {
         setDraft("");
-        setItems((xs) => [...xs, { kind: "user", text, files }]);
+        setItems((xs) => [...xs, mine]);
       }
+      if (thread.current) keep(stoppedKey(ws.id, thread.current), false);
       if (!thread.current) setTitle(routine ? `Routine: ${routine.title}` : isGreeting(text) ? GREETING_TITLE : wordsFor(text, files).replace(/\s+/g, " ").trim());
       // The first feedback comes at once.
       show(startLive(), true);
       // Approval cards wait for the reply that prepared them, so they show under it, as they do after a reload.
       let waiting: Item[] = [];
+      let answered = false;
       // Answer cards show under the reply being written, then move to the finished reply.
       let cardsNow: Card[] = [];
       setLiveCards([]);
@@ -1085,6 +1184,8 @@ export function ThreadPage({
               if (e.type === "thread") {
                 if (thread.current !== e.id) {
                   thread.current = e.id;
+                  // The person left: the chat shows in the sidebar, and they stay where they are.
+                  if (!here.current) return announceThreads({ id: e.id });
                   setThreadId(e.id);
                   onThread(e.id);
                   navigate(`/chat/${e.id}`, true);
@@ -1104,6 +1205,7 @@ export function ThreadPage({
                 const used = e.used ?? liveRef.current.used;
                 const cards = waiting;
                 const answerCards = cardsNow;
+                answered = true;
                 waiting = [];
                 cardsNow = [];
                 setLiveCards([]);
@@ -1116,17 +1218,37 @@ export function ThreadPage({
             ctrl.signal,
           );
         } catch (err) {
-          if (ctrl.signal.aborted) {
-            // Stopped: what was written stays on screen, marked Stopped, as the server saves it.
+          const stopped = ctrl.signal.aborted;
+          if (stopped || (err instanceof ReplyDropped && thread.current)) {
+            // Stopped: what was written stays on screen, marked Stopped, as the server saves it. Cut off: it stays too.
             const now = liveRef.current;
             const answerCards = cardsNow;
-            if (now.answering && (now.text.trim() || answerCards.length)) setItems((xs) => [...xs, { kind: "agent", agent: now.answering!, text: hideNames(now.text.trim()), stopped: true, used: now.used, cards: answerCards }]);
-          } else setError(message(err));
+            const written = Boolean(now.answering && (now.text.trim() || answerCards.length));
+            if (written) setItems((xs) => [...xs, { kind: "agent", agent: now.answering!, text: hideNames(now.text.trim()), stopped, cut: !stopped, used: now.used, cards: answerCards }]);
+            if (stopped && thread.current) keep(stoppedKey(ws.id, thread.current), true);
+            // A whole answer that only lost the end of the stream needs nothing more.
+            if (!stopped && (written || !answered)) {
+              setError(LIVE_WORDS.dropped);
+              setCanRetry(true);
+              setWait({ until: Date.now() + REPLY_WAIT_MS, had, cut: true });
+            }
+          } else {
+            // It didn't go out, so the words and files go back in the box.
+            setError(err instanceof ReplyDropped ? LIVE_WORDS.notSent : message(err));
+            if (again) setCanRetry(true);
+            else {
+              setItems((xs) => xs.filter((x) => x !== mine));
+              setDraft((d) => [text, d].filter((t) => t.trim()).join("\n\n"));
+              if (files.length) putBack.current?.(files);
+              if (!thread.current) setTitle("");
+            }
+          }
         }
         if (waiting.length) setItems((xs) => [...xs, ...waiting]);
         setLiveCards([]);
         show(IDLE, true);
         if (stopper.current === ctrl) stopper.current = null;
+        running.current = null;
         setBusy(false);
       })();
       running.current = work;
@@ -1147,6 +1269,12 @@ export function ThreadPage({
     },
     [lastUserItem, lastUser, send],
   );
+  /** Retry after a cut-off reply: the whole answer may have been saved since, and then it's shown. */
+  const retry = async () => {
+    setCanRetry(false);
+    if (wait && (await findReply(wait.had, () => here.current)) === "whole") return setWait(null);
+    await askAgain();
+  };
 
   // A new chat from Home: send its first message once.
   const sentStart = useRef(false);
@@ -1164,7 +1292,14 @@ export function ThreadPage({
     const next = items.slice(i + 1).find((x): x is Extract<Item, { kind: "user" }> => x.kind === "user");
     return next ? next.text : null;
   });
-  const reply = useCallback((text: string) => void send(text), [send]);
+  // A card can answer while a reply is being written. Its message goes out after that one.
+  const reply = useCallback(
+    async (text: string) => {
+      while (running.current) await running.current;
+      await send(text);
+    },
+    [send],
+  );
   const onGoal = useCallback(() => setGoalTick((n) => n + 1), []);
   const cardsEnv: CardsEnv = { sb, ws, threadId, reply, busy, steps: stepMoves, goalTick, onGoal, openAutomation: openScreen };
 
@@ -1214,8 +1349,13 @@ export function ThreadPage({
             Ask for anything, or describe a job you want automated.
           </Empty>
         ) : null}
+        {earlier !== null ? (
+          <button type="button" className="btn sm self-center" onClick={showEarlier}>
+            {LIVE_WORDS.earlier}
+          </button>
+        ) : null}
         {items.map((it, i) => (
-          <ItemView key={i} item={it} sb={sb} ws={ws} last={i === lastAnswer} canAgain={canAgain} onAgain={askAgain} answer={answers[i]} />
+          <ItemView key={i - above} item={it} sb={sb} ws={ws} last={i === lastAnswer} canAgain={canAgain && !canRetry} onAgain={askAgain} answer={answers[i]} />
         ))}
         {live.answering && (live.text || liveCards.length) ? (
           <div className="msg">
@@ -1235,7 +1375,21 @@ export function ThreadPage({
             <span className="wrap">{live.line}</span>
           </div>
         ) : null}
+        {wait && !wait.cut ? (
+          <div className="step live-line" role="status">
+            <span className="spin" />
+            <span className="wrap">{LIVE_WORDS.working}</span>
+          </div>
+        ) : null}
         {error ? <ErrorText>{error}</ErrorText> : null}
+        {canRetry && canAgain ? (
+          <div className="acts">
+            <button type="button" className="act" onClick={retry}>
+              <Icon name="refresh" small />
+              {LIVE_WORDS.retry}
+            </button>
+          </div>
+        ) : null}
       </div>
       </CardsProvider>
       <div className="dock">
@@ -1249,6 +1403,7 @@ export function ThreadPage({
           value={draft}
           onChange={setDraft}
           onSend={(t, files) => send(t, { files })}
+          putBack={putBack}
           onStop={stop}
           attach={editor ? { sb, workspaceId: ws.id } : undefined}
           busy={busy}
@@ -1257,7 +1412,7 @@ export function ThreadPage({
           skills={skills}
         />
       </div>
-      {screen ? <AutomationPanel key={`${screen.ref}:${screen.id}`} sb={sb} ws={ws} item={screen} version={screen.n} busy={busy} onRun={onRun} onClose={closeScreen} onAsk={editor ? (text) => void send(text) : undefined} /> : null}
+      {screen ? <AutomationPanel key={`${screen.ref}:${screen.id}`} sb={sb} ws={ws} item={screen} version={screen.n} busy={busy} onRun={onRun} onClose={closeScreen} onAsk={editor ? (text) => void reply(text) : undefined} /> : null}
     </div>
   );
 }

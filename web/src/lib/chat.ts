@@ -70,6 +70,57 @@ export function readLines(buffer: string): { events: ChatEvent[]; rest: string }
   return { events, rest };
 }
 
+/** The reply's stream ended before its {type:"done"}, which the server sends at the end of every reply. */
+export class ReplyDropped extends Error {}
+
+/** Reads a reply's stream and calls onEvent for each line. Throws ReplyDropped when it ends before the reply does. */
+export async function readReply(body: ReadableStream<Uint8Array>, onEvent: (e: ChatEvent) => void): Promise<void> {
+  const reader = body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  let finished = false;
+  const take = (events: ChatEvent[]) =>
+    events.forEach((e) => {
+      if (e.type === "done") finished = true;
+      onEvent(e);
+    });
+  for (;;) {
+    const next = await reader.read().catch(() => null);
+    if (!next || next.done) break;
+    buffer += decoder.decode(next.value, { stream: true });
+    const { events, rest } = readLines(buffer);
+    buffer = rest;
+    take(events);
+  }
+  take(readLines(`${buffer}\n`).events);
+  if (!finished) throw new ReplyDropped();
+}
+
+/** Messages read at a time when a chat opens, newest first. */
+export const PAGE = 200;
+
+/** Rows read newest first, one more than a page, as the screen shows them: oldest first, and whether older ones exist. */
+export function newestPage<T>(rows: T[], size = PAGE): { rows: T[]; more: boolean } {
+  return { rows: rows.slice(0, size).reverse(), more: rows.length > size };
+}
+
+/** How often, and for how long after the message was sent, an open chat looks for a reply written out of its sight. */
+export const REPLY_CHECK_MS = 3_000;
+export const REPLY_WAIT_MS = 5 * 60_000;
+
+/** The replies saved after the person's last message. */
+export function repliesSince<T extends { role: string }>(rows: T[]): T[] {
+  return rows.slice(rows.findLastIndex((r) => r.role === "user") + 1).filter((r) => r.role === "agent");
+}
+
+/** When to stop waiting for an answer to the last message, or null when it has one or was sent long ago. */
+export function waitUntil(rows: { role: string; created_at: string }[], now: number): number | null {
+  const asked = rows.findLast((r) => r.role === "user");
+  if (!asked || repliesSince(rows).length) return null;
+  const until = Date.parse(asked.created_at) + REPLY_WAIT_MS;
+  return until > now ? Math.min(until, now + REPLY_WAIT_MS) : null;
+}
+
 /** Pieces of a reply for the screen: plain text and **bold**. Everything is text, so nothing in a reply runs as HTML. */
 export function inlineParts(text: string): { text: string; bold: boolean }[] {
   const out: { text: string; bold: boolean }[] = [];

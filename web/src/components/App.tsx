@@ -223,6 +223,7 @@ function Shell({ sb, session }: { sb: SupabaseClient; session: Session }) {
       .then(({ data, error }) => {
         if (!live) return;
         if (error) return setError(error.message);
+        setError("");
         const rows = (data ?? []) as unknown as { role: Workspace["role"]; workspace: Omit<Workspace, "role"> | null }[];
         setList(rows.filter((r) => r.workspace).map((r) => ({ ...r.workspace!, role: r.role })));
       });
@@ -237,7 +238,24 @@ function Shell({ sb, session }: { sb: SupabaseClient; session: Session }) {
     navigate("/");
   }, []);
 
-  if (error) return <Frame><ErrorText>{error}</ErrorText></Frame>;
+  // A list read before stays on screen when reading it again fails.
+  if (error && !list?.length)
+    return (
+      <Frame>
+        <ErrorText>{error}</ErrorText>
+        <button
+          type="button"
+          className={btnPrimary}
+          onClick={() => {
+            setError("");
+            setList(null);
+            load();
+          }}
+        >
+          Try again
+        </button>
+      </Frame>
+    );
   if (!list) return <Loading />;
   if (!list.length) return <SetUpBusiness sb={sb} name={String(session.user.user_metadata?.name ?? "")} notice={notice} onDone={load} />;
   const ws = list.find((w) => w.id === current) ?? list[0];
@@ -245,6 +263,7 @@ function Shell({ sb, session }: { sb: SupabaseClient; session: Session }) {
   const gone = (text: string) => {
     writeLocal(WS_KEY, null);
     setCurrent(null);
+    setList((l) => l && l.filter((w) => w.id !== ws.id));
     setNotice(text);
     navigate("/");
     load();
@@ -345,6 +364,8 @@ function Frame2({
   const [model, setModel] = useState<ModelChoice>("auto");
   const [start, setStart] = useState<StartChat | null>(null);
   const [ownThread, setOwnThread] = useState<string | null>(null);
+  // Goes up with every chat started, so each one gets a page of its own.
+  const [chatNo, setChatNo] = useState(0);
   const reload = chrome.reload;
   // Every event from here on belongs to this workspace. A trial workspace its owner just made counts as trial_started.
   useEffect(() => {
@@ -358,12 +379,14 @@ function Frame2({
     if (firstChat) trackOnce(`firstchat.${wsId}`, "first_chat_sent");
     setDraft("");
     setOwnThread(null);
+    setChatNo((n) => n + 1);
     setStart({ text, files });
     navigate("/chat");
   }, [firstChat, wsId]);
   // Run it now on a schedule: a new chat that streams the routine.
   const runRoutine = useCallback((r: { id: string; title: string; instruction: string }) => {
     setOwnThread(null);
+    setChatNo((n) => n + 1);
     setStart({ text: r.instruction, routineId: r.id, title: r.title });
     navigate("/chat");
   }, []);
@@ -506,7 +529,7 @@ function Frame2({
               <ChatsPage key={ws.id} sb={sb} ws={ws} userId={session.user.id} pinned={chrome.pinned} view={view} onView={pickView} onNew={newChat} />
             ) : route.page === "thread" ? (
               <ThreadPage
-                key={`${ws.id}:${route.id && route.id !== ownThread ? route.id : "new"}`}
+                key={`${ws.id}:${route.id && route.id !== ownThread ? route.id : `new${chatNo}`}`}
                 sb={sb}
                 ws={ws}
                 id={route.id}
