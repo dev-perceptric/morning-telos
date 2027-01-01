@@ -1129,7 +1129,7 @@ test("webhook_events: server only, and each source and id once", async (t) => {
 
 // ─────────────── P2.4: cancel and delete ───────────────
 
-test("jobs outlive a deleted workspace: workspace_id becomes null and the payload stays", async (t) => {
+test("brand jobs outlive a deleted workspace: workspace_id becomes null and the payload stays", async (t) => {
   if (!db) return t.skip("no test database");
   const o = await signUp("close1@example.com", { business: "Close Co" });
   const ws = await wsOf(o);
@@ -1138,8 +1138,8 @@ test("jobs outlive a deleted workspace: workspace_id becomes null and the payloa
   await db.query("delete from workspaces where id = $1", [ws]);
   const row = (await db.query("select kind, workspace_id, payload, done_at from jobs where id = $1", [id])).rows[0];
   assert.deepEqual(row, { kind: "remove_brand", workspace_id: null, payload, done_at: null });
-  // The provision job made at sign-up stays too, and finds no workspace when it runs.
-  assert.ok((await db.query("select count(*)::int n from jobs where kind = 'provision' and workspace_id is null")).rows[0].n >= 1);
+  // Every other job goes with the workspace (067_delete_files.sql).
+  assert.equal((await db.query("select count(*)::int n from jobs where kind = 'provision' and workspace_id is null")).rows[0].n, 0);
   // Running 008 again keeps one foreign key, still on delete set null.
   await db.query(readFileSync(new URL("008_cancel.sql", SQL_DIR), "utf8"));
   const fks = (await db.query("select confdeltype from pg_constraint where conrelid = 'public.jobs'::regclass and contype = 'f'")).rows;
@@ -3203,6 +3203,50 @@ test("chat-files: members read their own workspace's files, nobody else does, an
     });
   }
   assert.equal((await db.query("select count(*)::int n from storage.objects where name = $1", [mine])).rows[0].n, 1);
+});
+
+// ─────────────── a deleted workspace's files and jobs (067_delete_files.sql) ───────────────
+
+const filesOf = (ws: string) => asService(async (q) => (await q("select bucket_id, name from deleted_workspace_files($1, 10)", [ws])).rows);
+
+test("deleting a workspace deletes its job text and queues its files, and leaves others alone", async (t) => {
+  if (!db) return t.skip("no test database");
+  const a = await team("gone-a");
+  const b = await team("gone-b");
+  await db.query("insert into jobs (kind, workspace_id, payload, done_at) values ('sms_in', $1, '{\"body\": \"my secret\"}', now()), ('sms_in', $2, '{\"body\": \"still here\"}', now())", [a.ws, b.ws]);
+  await db.query("insert into jobs (kind, workspace_id, payload) values ('remove_brand', $1, '{\"brand_id\": \"gone-a-brand\"}')", [a.ws]);
+  const file = (ws: string) => `${ws}/${randomUUID()}/menu.pdf`;
+  const [mine, theirs] = [file(a.ws), file(b.ws)];
+  await db.query("insert into storage.objects (bucket_id, name) values ('chat-files', $1), ('chat-files', $2), ('site-photos', $3)", [mine, theirs, `${a.ws}/p1/800.webp`]);
+  assert.deepEqual(await filesOf(a.ws), [], "a live workspace's files are never listed");
+
+  await db.query("delete from workspaces where id = $1", [a.ws]);
+  assert.equal((await db.query("select 1 from jobs where payload ->> 'body' = 'my secret'")).rowCount, 0);
+  assert.equal((await db.query("select 1 from jobs where payload ->> 'body' = 'still here'")).rowCount, 1);
+  assert.equal((await db.query("select 1 from jobs where payload ->> 'brand_id' = 'gone-a-brand'")).rowCount, 1, "the brand removal still runs in 30 days");
+  const queued = (await db.query("select run_at > now() as later, max_attempts from jobs where kind = 'delete_files' and payload ->> 'workspace_id' = $1", [a.ws])).rows;
+  assert.deepEqual(queued, [{ later: true, max_attempts: 50 }]);
+  assert.deepEqual(await filesOf(a.ws), [{ bucket_id: "chat-files", name: mine }, { bucket_id: "site-photos", name: `${a.ws}/p1/800.webp` }]);
+  assert.deepEqual(await filesOf(b.ws), []);
+  await as(b.owner, async (q) => {
+    await assert.rejects(q("select * from deleted_workspace_files($1)", [a.ws]), /permission denied/);
+  });
+});
+
+test("067 cleans up once after workspaces deleted before it", async (t) => {
+  if (!db) return t.skip("no test database");
+  const live = await team("still-here");
+  const gone = randomUUID();
+  await db.query("insert into storage.objects (bucket_id, name) values ('chat-files', $1), ('chat-files', $2), ('chat-files', 'no-workspace/x.txt')", [`${gone}/a/x.txt`, `${live.ws}/a/x.txt`]);
+  await db.query("insert into jobs (kind, payload) values ('telegram_in', '{\"body\": \"old words\"}'), ('mailbox_drop', '{\"account\": \"ca_keep\"}')");
+  const sql = readFileSync(new URL("067_delete_files.sql", SQL_DIR), "utf8");
+  await db.query(sql);
+  await db.query(sql);
+  assert.equal((await db.query("select 1 from jobs where payload ->> 'body' = 'old words'")).rowCount, 0);
+  assert.equal((await db.query("select 1 from jobs where payload ->> 'account' = 'ca_keep'")).rowCount, 1);
+  const queued = async (ws: string) => (await db!.query("select 1 from jobs where kind = 'delete_files' and payload ->> 'workspace_id' = $1", [ws])).rowCount;
+  assert.equal(await queued(gone), 1);
+  assert.equal(await queued(live.ws), 0);
 });
 
 test("chat_file_workspace: the first folder when it is a workspace id, else null", async (t) => {

@@ -1,5 +1,5 @@
 import { cancelPlans, type BillingIds } from "@/lib/billing";
-import { closeWorkspace } from "@/lib/closeoutDb";
+import { closeWorkspace, removeFiles } from "@/lib/closeoutDb";
 import { adminClient, roleGate } from "@/lib/serverAuth";
 import { mailSettings } from "@/lib/email";
 import { sendMail } from "@/lib/workspaceMail";
@@ -11,6 +11,7 @@ import { logError, routeError } from "@/lib/routeError";
 // Before anything is deleted, every Stripe subscription still billing the workspace is canceled (src/lib/billing.ts).
 // First its brand keys in Arrowsterr and Capybaroar are revoked and each brand's removal is queued for 30 days later
 // (src/lib/closeout.ts). A partner that is down never stops the delete: its revoke is queued and tried again.
+// Last, its uploaded files are removed from storage.
 export async function POST(request: Request) {
   const body = (await request.json().catch(() => ({}))) as Record<string, unknown>;
   const ws = body.workspaceId;
@@ -36,6 +37,8 @@ export async function POST(request: Request) {
         await closeWorkspace(db, String(ws));
         const { error } = await db.from("workspaces").delete().eq("id", ws);
         if (error) throw error;
+        // The delete also queued a delete_files job (supabase/067_delete_files.sql), which tries again if this fails.
+        await removeFiles(db, String(ws)).catch((e) => logError(e, "workspace-delete-files"));
       },
       send: (to, m) => sendMail(mail, to, m),
     });
