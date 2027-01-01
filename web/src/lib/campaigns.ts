@@ -134,14 +134,6 @@ export function campaignSaved(r: { data: unknown; error: { message: string } | n
   if (!Array.isArray(r.data) || !r.data.length) throw new Error(CAMPAIGN_MOVED);
 }
 
-/** The next 9 in the morning that's at least an hour away, in the person's own time zone. */
-export function nextMorning(now = Date.now()): Date {
-  const d = new Date(now);
-  d.setHours(9, 0, 0, 0);
-  if (d.getTime() < now + 3_600_000) d.setDate(d.getDate() + 1);
-  return d;
-}
-
 /** Telos's line at the top of the tab. */
 export function campaignsSummary(campaigns: readonly Pick<Campaign, "status" | "sent_count">[], contacts: number): string | null {
   const last = campaigns.find((c) => c.status === "sent");

@@ -57,7 +57,7 @@ export async function sendOne(db: SupabaseClient, ws: string, app: App, to: stri
   } catch (e) {
     const msg = e instanceof Error ? e.message : String(e);
     if (needsReconnect(e)) {
-      await markReconnect(db, ws, app, msg).catch(() => {});
+      await markReconnect(db, ws, app, msg, conn.account).catch(() => {});
       throw Object.assign(new Error(msg), { stop: true });
     }
     if (unsure(e)) throw Object.assign(new Error(unsureText(app)), { unsure: true });

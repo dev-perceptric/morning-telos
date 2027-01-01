@@ -32,7 +32,7 @@ export function formsData(db: SupabaseClient, ws: string) {
       try {
         return await runTool({ toolkit, account: row.composio_account, user: composioUser(ws) }, slug, args, CHANGES.has(slug) ? { tries: 1 } : {});
       } catch (e) {
-        if (needsReconnect(e)) await markReconnect(db, ws, toolkit, e instanceof Error ? e.message : String(e)).catch(() => {});
+        if (needsReconnect(e)) await markReconnect(db, ws, toolkit, e instanceof Error ? e.message : String(e), row.composio_account).catch(() => {});
         if (e instanceof AppSetupError) throw e;
         log(`${slug} for workspace ${ws} failed: ${e instanceof Error ? e.message : String(e)}`);
         if (CHANGES.has(slug) && unsure(e)) throw new Error(unsureText(toolkit));

@@ -7,7 +7,7 @@ import { useEffect, useMemo, useState } from "react";
 import { ApprovalFailed, approveAll } from "@/lib/approvals";
 import { addDays, fromInputs, inputsOf, sameDay, startOfDay, step, timeOf, viewDays, viewTitle, weekStart } from "@/lib/calendar";
 import { networkName } from "@/lib/socialChannels";
-import { editedApproval, type Channel, type PostItem } from "@/lib/socialWork";
+import { editedApproval, postWord, type Channel, type PostItem } from "@/lib/socialWork";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, decideApproval, getApi, message } from "./nav";
@@ -25,7 +25,6 @@ type Data = {
 };
 type Open = { item: PostItem } | { item: null };
 
-const WORD: Record<PostItem["status"], string> = { wait: "Waiting for your approval", draft: "Draft", sched: "Scheduled", done: "Posted", failed: "Didn't go out" };
 const MAX = 3000;
 
 /** The day a post shows on: its time, or today when it goes out as soon as it's approved. */
@@ -167,11 +166,11 @@ export function SocialPosts({ sb, ws, editor, onAsk, onReconnect }: { sb: Supaba
                   {d.toLocaleDateString("en-US", { weekday: "short" })} <b>{d.getDate()}</b>
                 </div>
                 {list.map((p) => (
-                  <button key={p.key} type="button" className={`po-pill ${p.status}`} onClick={() => setOpen({ item: p })} aria-label={`${WORD[p.status]}: ${p.text}`}>
+                  <button key={p.key} type="button" className={`po-pill ${p.status}`} onClick={() => setOpen({ item: p })} aria-label={`${postWord(p)}: ${p.text}`}>
                     <span className="top">
                       <Nets ids={p.channelIds} netOf={netOf} />
                       {p.at ? timeOf(new Date(p.at)) : "When approved"}
-                      <i className="st" title={WORD[p.status]} />
+                      <i className="st" title={postWord(p)} />
                     </span>
                     <span className="tx">{p.text}</span>
                     {p.engagements !== null ? <span className="res">{p.engagements.toLocaleString()} likes, comments and shares</span> : null}
@@ -206,7 +205,7 @@ export function SocialPosts({ sb, ws, editor, onAsk, onReconnect }: { sb: Supaba
         </div>
       )}
 
-      <Drawer open={open !== null} title={open ? (open.item ? WORD[open.item.status] : "New post") : ""} onClose={() => setOpen(null)}>
+      <Drawer open={open !== null} title={open ? (open.item ? postWord(open.item) : "New post") : ""} onClose={() => setOpen(null)}>
         {open ? (
           <PostDrawer
             key={open.item?.key ?? "new"}
@@ -293,7 +292,7 @@ function PostDrawer({
 
   return (
     <>
-      {status === "failed" && item?.error ? <ErrorText>{item.error}</ErrorText> : null}
+      {(status === "failed" || status === "done") && item?.error ? <ErrorText>{item.error}</ErrorText> : null}
       {status === "done" && item?.engagements !== null && item?.engagements !== undefined ? (
         <p className="po-take">
           <Face size={24} />

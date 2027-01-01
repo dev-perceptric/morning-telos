@@ -6,7 +6,7 @@ import type { ToolContext } from "../src/lib/agentLoop.ts";
 import { CAMPAIGNS_PER_RUN, sendDue, type DueCampaign, type SendDeps } from "../src/lib/campaignSend.ts";
 import { sendOne } from "../src/lib/campaignSendServer.ts";
 import { campaignToolSource, type CampaignToolDeps } from "../src/lib/campaignTools.ts";
-import { batchSize, CAMPAIGN_MOVED, campaignSaved, campaignsSummary, cleanAddress, cleanCampaign, emailFor, fillIn, footer, nextMorning, parseContacts } from "../src/lib/campaigns.ts";
+import { batchSize, CAMPAIGN_MOVED, campaignSaved, campaignsSummary, cleanAddress, cleanCampaign, emailFor, fillIn, footer, parseContacts } from "../src/lib/campaigns.ts";
 import { EMAIL_MESSAGES, emailAct, unsubscribePage, type EmailDeps } from "../src/lib/emailWork.ts";
 import { composioUser } from "../src/lib/composio/composio.ts";
 import { BASE, fakeComposio, KEY } from "./fakeComposio.ts";
@@ -58,14 +58,6 @@ test("campaignSaved: a change counts only when a row changed", () => {
   campaignSaved({ data: [{ id: "c1" }], error: null });
   assert.throws(() => campaignSaved({ data: [], error: null }), { message: CAMPAIGN_MOVED });
   assert.throws(() => campaignSaved({ data: null, error: { message: "permission denied" } }), { message: "That didn't save. Try again." });
-});
-
-test("nextMorning is the next 9 in the morning at least an hour away", () => {
-  const at = (day: number, h: number, m = 0) => new Date(2027, 0, day, h, m).getTime();
-  assert.equal(nextMorning(at(8, 6)).getTime(), at(8, 9));
-  assert.equal(nextMorning(at(8, 8, 30)).getTime(), at(9, 9));
-  assert.equal(nextMorning(at(8, 15)).getTime(), at(9, 9));
-  assert.equal(nextMorning(at(31, 23)).getTime(), new Date(2027, 1, 1, 9).getTime());
 });
 
 // ─────────────── the sender ───────────────

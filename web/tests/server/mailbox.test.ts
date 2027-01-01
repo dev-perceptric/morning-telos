@@ -168,6 +168,18 @@ test("mailbox_sync: email is read as its owner, saved under them, metered, and t
   assert.deepEqual([m.failures, m.last_error, Boolean(m.synced_to)], [0, null, true]);
 });
 
+test("mailbox_sync: a sign-in replaced while the old one was being read stays connected", async () => {
+  db.tables.mailboxes.push(box());
+  answers = {
+    GMAIL_FETCH_EMAILS: () => {
+      db.tables.mailboxes[0] = { ...db.tables.mailboxes[0], composio_account: "ca_new" };
+      return new Error("Token has been expired or revoked.");
+    },
+  };
+  await sync();
+  assert.equal(db.tables.mailboxes[0].status, "active");
+});
+
 test("mailbox_sync: a lost sign-in asks to reconnect, a hiccup waits longer each time, no credits waits an hour", async () => {
   db.tables.mailboxes.push(box());
   answers = { GMAIL_FETCH_EMAILS: () => new Error("Token has been expired or revoked.") };
@@ -215,7 +227,10 @@ test("mailbox_drop removes the sign-in at Composio, and tries again when that fa
   const drop = (account: string) => mailJobHandlers(client(), { log: () => {} }).mailbox_drop({ id: 1, kind: "mailbox_drop", workspace_id: null, payload: { account }, attempts: 1, max_attempts: 5 });
   assert.deepEqual(await drop(id), { status: "done" });
   assert.deepEqual(composio.deleted, [id]);
-  assert.equal((await drop("ca_gone_already")).status, "retry");
+  const other = composio.addAccount(MINE, "gmail");
+  composio.failNext.push({ path: /connected_accounts/, status: 503 });
+  assert.equal((await drop(other)).status, "retry");
+  assert.deepEqual(await drop("ca_gone_already"), { status: "done" }, "one that's already gone is done");
 });
 
 const mine = () => {

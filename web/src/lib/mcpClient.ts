@@ -24,15 +24,24 @@ export type McpTool = {
 };
 export type McpCallResult = { text: string; isError: boolean };
 
-/** A failed request. `status` is the HTTP status when the server answered, so callers can tell a refused key (401, 403). */
+/**
+ * A failed request. `status` is the HTTP status when the server answered, so callers can tell a refused key (401, 403).
+ * `unsure`: the request arrived but its answer didn't, so a change may have gone through.
+ */
 export class McpError extends Error {
   status: number | null;
-  constructor(message: string, status: number | null = null) {
+  unsure: boolean;
+  constructor(message: string, status: number | null = null, unsure = false) {
     super(message);
     this.name = "McpError";
     this.status = status;
+    this.unsure = unsure;
   }
 }
+
+const SLOW = "The server took too long to answer.";
+const CUT_OFF = "The server's answer didn't arrive, so this may have gone through. Check before trying again.";
+const timedOut = (e: unknown) => ["TimeoutError", "AbortError"].includes((e as Error)?.name);
 
 export type McpClient = {
   listTools(server: McpServer, o?: { fresh?: boolean }): Promise<McpTool[]>;
@@ -63,7 +72,7 @@ export function readRpc(contentType: string, body: string, id: number | undefine
         // Not JSON (a comment or a keep-alive). The answer may be in the next event.
       }
     }
-    throw new McpError("The server sent no answer for this request.");
+    throw new McpError("The server sent no answer for this request.", null, true);
   }
   if (!body.trim()) return null;
   try {
@@ -71,7 +80,7 @@ export function readRpc(contentType: string, body: string, id: number | undefine
     if (Array.isArray(msg)) return msg.find((m) => m.id === id) ?? null;
     return msg;
   } catch {
-    throw new McpError("The server's answer wasn't JSON.");
+    throw new McpError("The server's answer wasn't JSON.", null, true);
   }
 }
 
@@ -102,8 +111,7 @@ export function mcpClient(o: { fetch: typeof fetch; now?: () => number; listTime
     try {
       return await o.fetch(s.url, { method: "POST", headers: headers(s, sid), body: JSON.stringify(body), signal: AbortSignal.timeout(timeoutMs) });
     } catch (e) {
-      const name = (e as Error)?.name;
-      throw new McpError(name === "TimeoutError" || name === "AbortError" ? "The server took too long to answer." : "Couldn't reach the server.");
+      throw timedOut(e) ? new McpError(SLOW, null, true) : new McpError("Couldn't reach the server.");
     }
   }
 
@@ -111,7 +119,10 @@ export function mcpClient(o: { fetch: typeof fetch; now?: () => number; listTime
   const scrub = (s: McpServer, text: string) => (s.key ? text.split(s.key).join("[key]") : text);
 
   async function answer(s: McpServer, res: Response, id: number | undefined): Promise<Rpc | null> {
-    const text = await res.text().catch(() => "");
+    const text = await res.text().catch((e: unknown) => {
+      if (!res.ok) return "";
+      throw new McpError(timedOut(e) ? SLOW : CUT_OFF, res.status, true);
+    });
     if (!res.ok) throw new McpError(`The server answered ${res.status}: ${scrub(s, text).replace(/\s+/g, " ").slice(0, 200)}`, res.status);
     return readRpc(res.headers.get("content-type") ?? "", text, id);
   }
@@ -142,8 +153,9 @@ export function mcpClient(o: { fetch: typeof fetch; now?: () => number; listTime
       return rpc(s, method, params, timeoutMs, false);
     }
     const msg = await answer(s, res, id);
-    if (msg?.error) throw new McpError(scrub(s, msg.error.message || "The server returned an error."));
-    return msg?.result;
+    if (!msg) throw new McpError(CUT_OFF, res.status, true);
+    if (msg.error) throw new McpError(scrub(s, msg.error.message || "The server returned an error."));
+    return msg.result;
   }
 
   return {
@@ -159,7 +171,8 @@ export function mcpClient(o: { fetch: typeof fetch; now?: () => number; listTime
         cursor = r?.nextCursor;
         if (!cursor) break;
       }
-      tools.set(key, { tools: out, at: now() });
+      // An empty list is asked for again next time: every product has tools.
+      if (out.length) tools.set(key, { tools: out, at: now() });
       return out;
     },
     async callTool(s, name, args) {

@@ -24,8 +24,8 @@ export function seoData(db: SupabaseClient, ws: string) {
       const r = must(await db.from("work_cache").select("data, fetched_at").eq("workspace_id", ws).eq("agent", "seo").maybeSingle()) as { data: SeoData; fetched_at: string } | null;
       return r ? { data: r.data, fetchedAt: r.fetched_at } : null;
     },
-    set: async (data: SeoData) => {
-      must(await db.from("work_cache").upsert({ workspace_id: ws, agent: "seo", data, fetched_at: new Date().toISOString() }, { onConflict: "workspace_id,agent" }));
+    set: async (data: SeoData, fetchedAt: string) => {
+      must(await db.from("work_cache").upsert({ workspace_id: ws, agent: "seo", data, fetched_at: fetchedAt }, { onConflict: "workspace_id,agent" }));
     },
     clear: async () => {
       must(await db.from("work_cache").delete().eq("workspace_id", ws).eq("agent", "seo"));

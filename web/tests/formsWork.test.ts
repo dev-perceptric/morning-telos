@@ -51,6 +51,32 @@ test("googleMeetings: meetings with guests, busy time without, done once over, c
   assert.equal(m[0].start, "2027-01-07T15:00:00.000Z");
 });
 
+test("an all-day event stays on its own day in every time zone", () => {
+  const day = googleMeetings({ items: [GOOGLE.items[4]] }, NOW)[0];
+  const was = process.env.TZ;
+  try {
+    for (const tz of ["America/Chicago", "Pacific/Auckland", "UTC"]) {
+      process.env.TZ = tz;
+      assert.deepEqual([new Date(day.start).getDate(), new Date(day.start).getHours(), new Date(day.end).getDate()], [9, 0, 10], tz);
+    }
+  } finally {
+    if (was === undefined) delete process.env.TZ;
+    else process.env.TZ = was;
+  }
+  assert.equal(day.allDay, true);
+  assert.equal(googleMeetings(GOOGLE, NOW)[0].allDay, undefined);
+});
+
+test("a waiting invite's time is read in the time zone it names", () => {
+  const invite = (input: Record<string, unknown>) => waitingMeetings([{ id: 1, product: "googlecalendar", tool: "GOOGLECALENDAR_CREATE_EVENT", status: "pending", input }])[0];
+  const m = invite({ start_datetime: "2027-01-08T14:00:00", end_datetime: "2027-01-08T15:00:00", timezone: "America/Chicago" });
+  assert.deepEqual([m.start, m.end], ["2027-01-08T20:00:00.000Z", "2027-01-08T21:00:00.000Z"]);
+  assert.equal(invite({ start_datetime: "2027-07-08T14:00:00", timezone: "America/Chicago" }).start, "2027-07-08T19:00:00.000Z");
+  // A time that says its own zone keeps it, and an unknown zone changes nothing.
+  assert.equal(invite({ start_datetime: "2027-01-08T14:00:00Z", timezone: "America/Chicago" }).start, "2027-01-08T14:00:00.000Z");
+  assert.equal(invite({ start_datetime: "2027-01-08T14:00:00Z", timezone: "Nowhere" }).start, "2027-01-08T14:00:00.000Z");
+});
+
 test("calendlyMeetings: every active booking is a meeting, with its id from the uri", () => {
   const m = calendlyMeetings(
     {

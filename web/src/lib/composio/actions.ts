@@ -169,7 +169,7 @@ export async function runTool(conn: Conn, slug: string, args: Record<string, unk
       if (s >= 400 && s < 500 && s !== 408 && s !== 429) {
         if (s === 401) throw new AppSetupError("Apps aren't working on the server right now. Morning Telos is fixing it.");
         // The connection is gone (revoked, expired, removed): connect it again. Anything else Composio can't run: why.
-        if (s === 410 || signInGone(words)) throw new AppSetupError(reconnectText(conn.toolkit));
+        if (signInGone(words)) throw new AppSetupError(reconnectText(conn.toolkit));
         throw new AppSetupError(messageOf(e).replace(/^Composio:\s*/, "").slice(0, 200));
       }
       throw e;

@@ -74,16 +74,21 @@ const str = (v: unknown) => (typeof v === "string" ? v : "");
 const MAX_NAME = 200;
 const MAX_SUBJECT = 300;
 
-// "Ana Lee <ana@x.com>": the name and the address. Accepts "Ana <ana@x.com>" and "<ana@x.com>"; a bare address has no match.
-// https://regex101.com/?flavor=javascript&regex=%5E%5Cs*%22%3F(%5B%5E%22%3C%5D*%3F)%22%3F%5Cs*%3C(%5B%5E%3C%3E%5Cs%5D%2B)%3E&testString=Ana%20Lee%20%3Cana%40x.com%3E
-const NAMED = /^\s*"?([^"<]*?)"?\s*<([^<>\s]+)>/;
+// "Ana Lee <ana@x.com>": the name and the address. A quoted part of the name may hold anything, a "<" too. Accepts
+// "Ana <ana@x.com>", "<ana@x.com>" and '"Lee, Ana" <ana@x.com>'; a bare address has no match.
+// https://regex101.com/?flavor=javascript&regex=%5E((%3F%3A%22(%3F%3A%5C%5C.%7C%5B%5E%22%5C%5C%5D)*%22%7C%5B%5E%22%3C%5D)*)%3C(%5B%5E%3C%3E%5Cs%5D%2B)%3E&testString=Ana%20Lee%20%3Cana%40x.com%3E
+const NAMED = /^((?:"(?:\\.|[^"\\])*"|[^"<])*)<([^<>\s]+)>/;
+// The same with a quote that never closes: everything before the last address is the name.
+const LAST_ADDRESS = /^([^<]*)<([^<>\s]+)>\s*$/;
+/** A name without the quotes around it. Quotes inside it stay. */
+const unquoted = (name: string) => (/^"(?:\\.|[^"\\])*"$/.test(name) ? name.slice(1, -1).replace(/\\(.)/g, "$1") : name).trim();
 
 /** The first person in a From or To line. */
 export function personOf(line: unknown): { name: string; email: string } {
   const s = str(line);
-  const m = NAMED.exec(s);
+  const m = NAMED.exec(s) ?? LAST_ADDRESS.exec(s);
   const email = (m ? m[2] : (s.split(",")[0] ?? "")).trim().toLowerCase().slice(0, MAX_NAME);
-  return { name: (m?.[1].trim() || email).slice(0, MAX_NAME), email };
+  return { name: (unquoted(m?.[1].trim() ?? "") || email).slice(0, MAX_NAME), email };
 }
 
 const isoOf = (v: unknown): string | null => {
