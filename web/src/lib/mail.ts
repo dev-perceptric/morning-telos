@@ -1,6 +1,7 @@
 // A person's own inbox (supabase/058_mailboxes.sql): the labels mail is sorted into, reading Gmail's and Outlook's
 // messages into one shape, and what the AI is asked. Shared by the Inbox page and the sync (src/lib/mailSync.ts).
 // Pure, so tests check every rule. The reply rules come from Omniscient's src/lib/drafts.ts.
+import { cutText } from "./cutText.ts";
 import { emailText, htmlToText, trimEmail } from "./emailText.ts";
 
 export type MailApp = "gmail" | "outlook";
@@ -121,7 +122,7 @@ export function gmailMails(d: unknown, address: string | null): Mail[] {
         fromEmail: from.email,
         toName: to.name,
         toEmail: to.email,
-        subject: str(m.subject).slice(0, MAX_SUBJECT),
+        subject: cutText(str(m.subject), MAX_SUBJECT),
         text: LOOKS_HTML.test(text) ? htmlToText(text) : text,
         at,
         mine: labels.includes("SENT"),
@@ -170,7 +171,7 @@ export function outlookMails(d: unknown, mine: (fromEmail: string) => boolean): 
         fromEmail: from.email,
         toName: to.name,
         toEmail: to.email,
-        subject: str(m.subject).slice(0, MAX_SUBJECT),
+        subject: cutText(str(m.subject), MAX_SUBJECT),
         text,
         at,
         mine: mine(from.email),
@@ -261,7 +262,7 @@ export function readSorted(text: string, mails: Mail[]): Sorted[] {
     const o = got.get(i + 1) ?? {};
     const said = LABEL_IDS.includes(o.label as Label) ? (o.label as Label) : null;
     const fits = said && (m.mine ? said === "waiting" || said === "done" : said !== "waiting");
-    return { label: fits ? said : m.mine ? "waiting" : "fyi", summary: str(o.summary).replace(/\s+/g, " ").trim().slice(0, MAX_SUMMARY) };
+    return { label: fits ? said : m.mine ? "waiting" : "fyi", summary: cutText(str(o.summary).replace(/\s+/g, " ").trim(), MAX_SUMMARY) };
   });
 }
 

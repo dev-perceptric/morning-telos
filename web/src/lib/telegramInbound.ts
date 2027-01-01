@@ -11,21 +11,25 @@
 // A message from a chat nobody linked gets one short note pointing to Settings, and never reaches a workspace.
 // Pure: the database, Telegram and the turn come in as deps. The server's are in src/lib/telegramServer.ts.
 import type { ChatEvent } from "./agentLoop.ts";
+import { answerOnce, waitTurn, type Marks, type WaitDeps } from "./answerOnce.ts";
 import { runAlerts, type AlertCounts, type AlertPatch, type AlertRow, type Role } from "./alerts.ts";
 import { channelTurn } from "./channelTurn.ts";
 import type { JobResult } from "./jobs.ts";
 import { BOT, commandOf, telegramAnswer, TELEGRAM_IN_PER_HOUR, TELEGRAM_THREAD_TITLE } from "./telegram.ts";
-import { isBlockedError, linkCodeHash, secretMatches, type TelegramConfig } from "./telegramApi.ts";
+import { isBlockedError, linkCodeHash, secretMatches, splitMessage, TelegramError, type TelegramConfig } from "./telegramApi.ts";
 import { AGENTS } from "./team.ts";
 
 const OK = 200;
+const BAD_REQUEST = 400;
 const FORBIDDEN = 403;
+const TOO_MANY = 429;
+const SERVER_ERROR = 500;
 const NOT_READY = 503;
 const HOUR = 3_600_000;
 const ERROR_CHARS = 300;
 
-/** A plain answer, or a Bot API call for Telegram to make for us (https://core.telegram.org/bots/api#making-requests-when-getting-updates). */
-export type InboundResult = { status: number; body: string } | { status: number; json: { method: "sendMessage"; chat_id: number; text: string } };
+/** A plain answer (later: the team's turn, which the route runs after Telegram has its 200), or a Bot API call for Telegram to make for us (https://core.telegram.org/bots/api#making-requests-when-getting-updates). */
+export type InboundResult = { status: number; body: string; later?: () => Promise<void> } | { status: number; json: { method: "sendMessage"; chat_id: number; text: string } };
 const ANSWERED: InboundResult = { status: OK, body: "" };
 const say = (chatId: number, text: string): InboundResult => ({ status: OK, json: { method: "sendMessage", chat_id: chatId, text } });
 
@@ -42,6 +46,8 @@ export type InboundDeps = {
   seen: (updateId: number) => Promise<boolean>;
   /** queue_telegram(): true when this call queued the job, false when it was already queued. */
   queue: (updateId: number, workspaceId: string, userId: string, chatId: number, body: string) => Promise<boolean>;
+  /** Runs the queued job right away (src/lib/jobsServer.ts runNow). */
+  run: (updateId: number, workspaceId: string) => Promise<void>;
   /** telegram_link() with the code's hash. */
   link: (codeHash: string, chatId: number, username: string | null) => Promise<LinkResult>;
   /** Unlinks the chat. True when one was linked. */
@@ -85,16 +91,18 @@ export async function handleTelegramInbound(req: { body: string; secret: string 
   const cmd = commandOf(text);
   if (cmd?.kind === "help") return once(BOT.help);
   if (cmd?.kind === "stop") {
-    if (!(await d.seen(updateId))) return ANSWERED;
-    return say(chatId, (await d.unlink(chatId)) ? BOT.stopped : BOT.notLinked);
+    // First the unlink, so an error on the way leaves the update unseen and Telegram's next try still disconnects.
+    const had = await d.unlink(chatId);
+    return once(had ? BOT.stopped : BOT.notLinked);
   }
   if (cmd?.kind === "start") {
-    if (!(await d.seen(updateId))) return ANSWERED;
-    if (!cmd.code) return say(chatId, (await d.chatOf(chatId)) ? BOT.help : BOT.connectFirst);
+    if (!cmd.code) return once((await d.chatOf(chatId)) ? BOT.help : BOT.connectFirst);
     const linked = await d.link(linkCodeHash(cmd.code), chatId, usernameOf(msg.from?.username));
-    if (linked.status === "not_member") return say(chatId, BOT.notMember);
-    if (linked.status !== "ok") return say(chatId, BOT.badLink);
-    return say(chatId, BOT.welcome((await d.workspaceName(linked.workspace_id)) ?? "your workspace"));
+    if (linked.status === "not_member") return once(BOT.notMember);
+    // A used code from a chat that is connected: Telegram's second try after the first one linked it.
+    const now = linked.status === "ok" ? linked : linked.status === "missing" ? await d.chatOf(chatId) : null;
+    if (!now) return once(BOT.badLink);
+    return once(BOT.welcome((await d.workspaceName(now.workspace_id)) ?? "your workspace"));
   }
 
   const who = await d.chatOf(chatId);
@@ -103,15 +111,15 @@ export async function handleTelegramInbound(req: { body: string; secret: string 
   if (!role || role === "viewer") return once(BOT.notMember);
   if (text === null) return once(BOT.nonText);
   if (!text) return ANSWERED;
-  await d.queue(updateId, who.workspace_id, who.user_id, chatId, text);
-  return ANSWERED;
+  const queued = await d.queue(updateId, who.workspace_id, who.user_id, chatId, text);
+  return queued ? { status: OK, body: "", later: () => d.run(updateId, who.workspace_id) } : ANSWERED;
 }
 
 // ─────────────── the job ───────────────
 
 export type ChatRow = { user_id: string; workspace_id: string; chat_id: number; thread_id: string | null; thread_at: string | null };
 
-export type JobDeps = {
+export type JobDeps = WaitDeps & {
   appUrl: string;
   now: () => number;
   chatOfUser: (userId: string) => Promise<ChatRow | null>;
@@ -126,6 +134,8 @@ export type JobDeps = {
   runTurn: (workspaceId: string, threadId: string, text: string, emit: (e: ChatEvent) => void) => Promise<void>;
   /** sendMessage, in parts of 4096 characters. */
   send: (chatId: number, text: string) => Promise<void>;
+  /** How far this message's answer got: the parts of it still to send. */
+  marks: Marks<string[]>;
   /** Unlinks a member whose chat blocked the bot. */
   unlinkUser: (userId: string) => Promise<void>;
   newId: () => string;
@@ -138,8 +148,8 @@ function num(v: unknown): number {
   return typeof v === "string" ? Number(v) : NaN;
 }
 
-/** The worker's telegram_in job. Once the words are saved it never runs the turn twice. */
-export async function processTelegram(job: { workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
+/** The worker's telegram_in job. One answer for each message, in the order they came (src/lib/answerOnce.ts). */
+export async function processTelegram(job: { id: number; workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
   const ws = job.workspace_id;
   const userId = typeof job.payload.user_id === "string" ? job.payload.user_id : "";
   const updateId = num(job.payload.update_id);
@@ -147,12 +157,17 @@ export async function processTelegram(job: { workspace_id: string | null; payloa
   const body = typeof job.payload.body === "string" ? job.payload.body.trim() : "";
   if (!ws || !userId || !Number.isSafeInteger(updateId) || !Number.isSafeInteger(chatId)) return { status: "failed", error: "A telegram_in job needs a workspace, a member, an update and a chat." };
   if (!body) return { status: "done" };
-  const row = await d.chatOfUser(userId);
+  const mine = async () => {
+    const row = await d.chatOfUser(userId);
+    return row && row.workspace_id === ws && Number(row.chat_id) === chatId ? row : null;
+  };
+  let row = await mine();
   // The member disconnected, linked another chat, or pointed messages at another workspace since this came in.
-  if (!row || row.workspace_id !== ws || Number(row.chat_id) !== chatId) return { status: "done" };
+  if (!row) return { status: "done" };
   const who = await d.member(ws, userId);
   if (!who || who.role === "viewer") return { status: "done" };
-  const now = d.now();
+  const progress = await d.marks.read();
+  if (progress.answered) return { status: "done" };
   const sendOrUnlink = async (text: string) => {
     try {
       await d.send(chatId, text);
@@ -161,27 +176,40 @@ export async function processTelegram(job: { workspace_id: string | null; payloa
       await d.unlinkUser(userId);
     }
   };
-  if ((await d.inboundSince(userId, new Date(now - HOUR).toISOString())) > TELEGRAM_IN_PER_HOUR) {
-    await sendOrUnlink(BOT.tooMany).catch((e) => d.log(`Telegram note failed: ${String((e as Error)?.message ?? e).slice(0, ERROR_CHARS)}`));
-    return { status: "done" };
+  if (!progress.started) {
+    if ((await d.inboundSince(userId, new Date(d.now() - HOUR).toISOString())) > TELEGRAM_IN_PER_HOUR) {
+      await sendOrUnlink(BOT.tooMany).catch((e) => d.log(`Telegram note failed: ${String((e as Error)?.message ?? e).slice(0, ERROR_CHARS)}`));
+      return { status: "done" };
+    }
+    await waitTurn(job.id, d);
+    // Read again: the message before may have started the chat, or the person disconnected since.
+    row = await mine();
+    if (!row) return { status: "done" };
   }
 
-  const turn = await channelTurn(
-    { workspaceId: ws, userId, body, meta: { user: who.email ?? userId, telegram: true }, thread: { id: row.thread_id, at: row.thread_at }, fallbackTitle: TELEGRAM_THREAD_TITLE, now },
-    { ...d, setThread: (threadId, at) => d.setThread(userId, threadId, at) },
-  );
-  if (!turn.answer) {
-    d.log(`Telegram update ${updateId} in workspace ${ws}: the turn gave no answer to send.`);
-    return { status: "done" };
-  }
-  const text = telegramAnswer({ name: AGENTS[turn.answer.agent].god, text: turn.answer.text, approvals: turn.approvals, approvalsUrl: `${d.appUrl}/approvals` });
-  try {
-    await sendOrUnlink(text);
-  } catch (err) {
-    // The turn ran and is in the chat. Running the job again would run it twice, so it fails here for staff to see.
-    return { status: "failed", error: `The answer to Telegram update ${updateId} wasn't sent: ${String((err as Error)?.message ?? err).slice(0, ERROR_CHARS)}` };
-  }
-  return { status: "done" };
+  const { thread_id, thread_at } = row;
+  return answerOnce<string[]>({
+    what: `Telegram update ${updateId}`,
+    marks: d.marks,
+    turn: async () => {
+      const turn = await channelTurn(
+        { workspaceId: ws, userId, body, meta: { user: who.email ?? userId, telegram: true }, thread: { id: thread_id, at: thread_at }, fallbackTitle: TELEGRAM_THREAD_TITLE, now: d.now() },
+        { ...d, setThread: (threadId, at) => d.setThread(userId, threadId, at) },
+      );
+      if (!turn.answer) return null;
+      return splitMessage(telegramAnswer({ name: AGENTS[turn.answer.agent].god, text: turn.answer.text, approvals: turn.approvals, approvalsUrl: `${d.appUrl}/approvals` }));
+    },
+    failed: [BOT.failed],
+    // Each part that went is taken off, so a retry goes on with the rest.
+    send: async (parts) => {
+      for (let i = 0; i < parts.length; i++) {
+        await sendOrUnlink(parts[i]);
+        if (i + 1 < parts.length) await d.marks.keep(parts.slice(i + 1));
+      }
+    },
+    // Telegram said no only when it gave an error. Anything else, and the message may have gone.
+    maybeSent: (e) => !(e instanceof TelegramError && e.status >= BAD_REQUEST),
+  });
 }
 
 // ─────────────── alerts ───────────────
@@ -200,7 +228,7 @@ export type AlertDeps = {
   dayCounts: (workspaceId: string, since: string) => Promise<{ done: number; notes: number }>;
   /** telegram_claim_approvals_alert(). */
   claimApprovals: (userId: string) => Promise<boolean>;
-  mark: (userId: string, patch: AlertPatch) => Promise<void>;
+  mark: (userId: string, patch: AlertPatch, was: AlertPatch) => Promise<boolean>;
   send: (chatId: number, text: string) => Promise<void>;
   unlinkUser: (userId: string) => Promise<void>;
   log: (message: string) => void;
@@ -222,6 +250,7 @@ export async function runTelegramAlerts(d: AlertDeps): Promise<AlertCounts> {
         return false;
       }
     },
+    tryLater: (e) => e instanceof TelegramError && (e.status === TOO_MANY || e.status >= SERVER_ERROR),
     label: "Telegram alerts",
   });
 }

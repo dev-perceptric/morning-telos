@@ -1,6 +1,7 @@
 // The business brain: Knowledge docs every teammate reads before it works (supabase/012_knowledge.sql).
 // Pure, so the screens, the server and tests share one set of rules. Copied from the old app's knowledge routes
 // (app/server.js) and how it put docs into the system prompt (systemPrompt in app/lib/agents.js).
+import { cutText } from "./cutText.ts";
 
 export const MAX_DOCS = 200;
 export const MAX_TITLE = 200;
@@ -41,9 +42,9 @@ export const NOTES_TITLE = "Website notes";
 /** Text cut to at most `max` characters, at a line or a space when one is close. */
 export function capText(text: string, max = MAX_BODY): { text: string; cut: boolean } {
   if (text.length <= max) return { text, cut: false };
-  const head = text.slice(0, max);
+  const head = cutText(text, max);
   const at = Math.max(head.lastIndexOf("\n"), head.lastIndexOf(" "));
-  return { text: (at > max - 500 ? head.slice(0, at) : head).trimEnd(), cut: true };
+  return { text: (at > 0 && at > max - 500 ? head.slice(0, at) : head).trimEnd(), cut: true };
 }
 
 /** Check a doc from the form. Returns what to save, or a message to show. */

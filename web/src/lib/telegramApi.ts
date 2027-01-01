@@ -99,16 +99,20 @@ type Reply = { ok?: boolean; description?: unknown; parameters?: { retry_after?:
 
 const wait = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 
+// The first half of an emoji, at the end of a cut. https://developer.mozilla.org/docs/Glossary/Surrogate_pair
+const FIRST_HALF = /[\uD800-\uDBFF]$/;
+
 /** Splits text into parts of at most `max` characters, at a line break or a space where it can. */
 export function splitMessage(text: string, max = TELEGRAM_MAX_CHARS): string[] {
   const t = text.trim();
   if (!t) return [];
   if (t.length <= max) return [t];
-  const head = t.slice(0, max);
+  // Like cutText (src/lib/cutText.ts), which this file can't import: an emoji on the edge goes whole in the next part.
+  const head = t.slice(0, max).replace(FIRST_HALF, "");
   // A part that already ends right before a space or line break is cut there, whole.
   const clean = t[max].trim() === "";
   const at = Math.max(head.lastIndexOf("\n"), head.lastIndexOf(" "));
-  const cut = clean || at <= 0 ? max : at;
+  const cut = clean || at <= 0 ? head.length : at;
   return [t.slice(0, cut).trim(), ...splitMessage(t.slice(cut), max)];
 }
 

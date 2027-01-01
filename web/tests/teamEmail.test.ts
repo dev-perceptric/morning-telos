@@ -14,7 +14,7 @@ import {
   emailBlock,
   emailThreadTitle,
   EMAIL_SAYS,
-  findTeamAddress,
+  findTeamAddresses,
   isAutomatic,
   isForward,
   messageIds,
@@ -84,8 +84,8 @@ test("addresses: the team address, with a thread token for replies, and parsing 
   assert.equal(parseTeamAddress("acme@evil.team.morningtelos.com", D), null);
   assert.equal(parseTeamAddress("acme+tshort@team.morningtelos.com", D), null, "a bad token is not ours");
   assert.equal(parseTeamAddress("-acme@team.morningtelos.com", D), null);
-  assert.deepEqual(findTeamAddress([["ana@x.com"], ["Bo <acme@team.morningtelos.com>"], []], D), { slug: "acme", token: null });
-  assert.equal(findTeamAddress([["ana@x.com"]], D), null);
+  assert.deepEqual(findTeamAddresses([["ana@x.com"], ["Bo <acme@team.morningtelos.com>"], ["bobs@team.morningtelos.com"]], D), [{ slug: "acme", token: null }, { slug: "bobs", token: null }]);
+  assert.deepEqual(findTeamAddresses([["ana@x.com"]], D), []);
 });
 
 test("addressOf and cleanSender read 'Name <address>' and plain addresses, lower case", () => {

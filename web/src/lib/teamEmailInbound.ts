@@ -10,6 +10,7 @@
 // reason is kept (team_email_drops), never the address or the text.
 // Pure: the database, Resend and the turn come in as deps. The server's are in src/lib/teamEmailServer.ts.
 import type { ChatEvent } from "./agentLoop.ts";
+import { answerOnce, type Marks } from "./answerOnce.ts";
 import { wordsFor, type StoredFile } from "./attachments.ts";
 import type { Email } from "./emailKit.ts";
 import type { ReceivedEmail } from "./email.ts";
@@ -26,7 +27,7 @@ import {
   cleanSubject,
   EMAILS_PER_HOUR,
   emailThreadTitle,
-  findTeamAddress,
+  findTeamAddresses,
   isAutomatic,
   isForward,
   newThreadToken,
@@ -34,6 +35,7 @@ import {
   replyIds,
   routingText,
   senderVerdict,
+  TEAM_EMAIL_FAILED,
   teamAddress,
   type DropReason,
   type SenderRow,
@@ -63,6 +65,9 @@ type Payload = { type?: unknown; data?: { email_id?: unknown; from?: unknown; to
 const list = (v: unknown): unknown[] => (Array.isArray(v) ? v : []);
 const ok = (body: Record<string, unknown> = {}): Result => ({ status: 200, body: { ok: true, ...body } });
 
+/** Most of our addresses one email is queued for. */
+const MAX_TEAMS = 5;
+
 /** POST /api/email/inbound. A drop still answers 200, so Resend doesn't send it again. */
 export async function handleInbound(req: { headers: Headers; body: string }, d: InboundDeps): Promise<Result> {
   if (!d.domain) return { status: 404, body: { error: "Not found." } };
@@ -82,22 +87,33 @@ export async function handleInbound(req: { headers: Headers; body: string }, d: 
     return ok({ dropped: true });
   };
 
-  const to = findTeamAddress([list(data.to), list(data.cc), list(data.received_for)], d.domain);
-  if (!to) return dropped("unknown_address");
-  const where = await d.findAddress(to.slug);
-  if (!where) return dropped("unknown_address");
-  if (!where.enabled) return dropped("off");
   const from = addressOf(data.from);
-  if (!from) return dropped("unknown_sender");
-  // Our own answers coming back (a forwarding rule, an auto reply) would start a loop.
-  if (from.endsWith(`@${d.domain}`)) return dropped("loop");
   // A notetaker's summary comes from the app, not a member. The job checks the app really sent it.
-  if (!notetakerOf(from, typeof data.subject === "string" ? data.subject : null)) {
-    const v = senderVerdict(await d.sender(where.workspace_id, from));
-    if (!v.ok) return dropped(v.reason);
+  const notetaker = Boolean(from && notetakerOf(from, typeof data.subject === "string" ? data.subject : null));
+  /** Queues the email for the team at one address, or says why not. */
+  const queueFor = async (slug: string): Promise<DropReason | boolean> => {
+    const where = await d.findAddress(slug);
+    if (!where) return "unknown_address";
+    if (!where.enabled) return "off";
+    if (!from) return "unknown_sender";
+    // Our own answers coming back (a forwarding rule, an auto reply) would start a loop.
+    if (from.endsWith(`@${d.domain}`)) return "loop";
+    if (!notetaker) {
+      const v = senderVerdict(await d.sender(where.workspace_id, from));
+      if (!v.ok) return v.reason;
+    }
+    return d.queue(emailId, where.workspace_id);
+  };
+  // An email to two teams is a job for each, and each one answers.
+  const slugs = [...new Set(findTeamAddresses([list(data.to), list(data.cc), list(data.received_for)], d.domain).map((a) => a.slug))].slice(0, MAX_TEAMS);
+  if (!slugs.length) return dropped("unknown_address");
+  const queued: boolean[] = [];
+  for (const slug of slugs) {
+    const out = await queueFor(slug);
+    if (typeof out === "boolean") queued.push(out);
+    else await d.drop(out).catch(() => {});
   }
-  const queued = await d.queue(emailId, where.workspace_id);
-  return ok({ queued });
+  return queued.length ? ok({ queued: queued.some(Boolean) }) : ok({ dropped: true });
 }
 
 // ─────────────── the job ───────────────
@@ -121,8 +137,12 @@ export type JobDeps = {
   tokenOf: (workspaceId: string, threadId: string) => Promise<string | null>;
   /** Makes the chat (threads) and its email row (team_email_threads). */
   startThread: (workspaceId: string, t: { id: string; title: string; subject: string; token: string; createdBy: string | null }) => Promise<void>;
-  /** Saves a Message-ID for the chat. False when this workspace already has it (the email was already handled). */
-  recordMessage: (workspaceId: string, threadId: string, messageId: string, direction: "in" | "out") => Promise<boolean>;
+  /** Saves a Message-ID for the chat, with the received email that brought it. False when this workspace already has it. */
+  recordMessage: (workspaceId: string, threadId: string, messageId: string, direction: "in" | "out", emailId?: string) => Promise<boolean>;
+  /** The chat a Message-ID is in, and the received email that brought it. */
+  recorded: (workspaceId: string, messageId: string) => Promise<{ thread_id: string; email_id: string | null } | null>;
+  /** How far this email's answer got. */
+  marks: Marks<EmailReply>;
   /** The chat's Message-IDs, oldest first. */
   references: (workspaceId: string, threadId: string) => Promise<string[]>;
   saveMessage: (workspaceId: string, threadId: string, content: string, meta: Record<string, unknown>) => Promise<void>;
@@ -141,6 +161,9 @@ export type JobDeps = {
   /** Writes meeting notes from a notetaker's summary (src/lib/meetingNotes.ts writeMeetingNotes). */
   meetingNotes: (input: NotesInput) => Promise<NotesResult>;
 };
+
+/** A finished answer, kept until it's sent. messageId: the Message-ID it goes out with. */
+export type EmailReply = { agent: AgentKey; text: string; approvals: { id: number; title: string }[]; messageId: string };
 
 const HOUR = 3_600_000;
 const MAX_MESSAGE_ID = 300;
@@ -204,7 +227,7 @@ async function notetakerJob(
   }
 }
 
-/** The worker's team_email job. A hiccup reading the email is tried again; once the words are saved it never runs twice. */
+/** The worker's team_email job. One answer for each email: a hiccup goes on from where it stopped (src/lib/answerOnce.ts). */
 export async function processTeamEmail(job: { workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
   const ws = job.workspace_id;
   const emailId = typeof job.payload.email_id === "string" ? job.payload.email_id : "";
@@ -214,6 +237,8 @@ export async function processTeamEmail(job: { workspace_id: string | null; paylo
     return { status: "done" };
   };
 
+  const progress = await d.marks.read();
+  if (progress.answered) return { status: "done" };
   const e = await d.getEmail(emailId);
   const addr = await d.address(ws);
   if (!addr || !addr.enabled) return drop("off");
@@ -229,7 +254,12 @@ export async function processTeamEmail(job: { workspace_id: string | null; paylo
   if (from.endsWith(`@${d.domain}`) || isAutomatic(from, e.headers)) return drop("loop");
   const v = senderVerdict(await d.sender(ws, from));
   if (!v.ok) return drop(v.reason);
-  if ((await d.inboundSince(ws, new Date(d.now() - HOUR).toISOString())) >= EMAILS_PER_HOUR) return drop("too_many");
+
+  const messageId = /^<[^<>\s]{1,298}>$/.test(e.message_id ?? "") ? e.message_id! : `<${emailId}@inbound.${d.domain}>`;
+  const before = await d.recorded(ws, messageId);
+  // A second copy of an email this team already has (sent to two of our addresses).
+  if (before && before.email_id !== emailId) return { status: "done" };
+  if (!before && (await d.inboundSince(ws, new Date(d.now() - HOUR).toISOString())) >= EMAILS_PER_HOUR) return drop("too_many");
 
   const words = trimEmail(emailText(e), { forward: isForward(e.subject) });
   const subject = cleanSubject(e.subject);
@@ -237,14 +267,11 @@ export async function processTeamEmail(job: { workspace_id: string | null; paylo
   if (!content && !e.attachments.length) return drop("empty");
 
   // Which chat: the token in the address it was sent to, else the In-Reply-To and References headers.
-  const to = findTeamAddress([e.to, e.cc, e.received_for], d.domain);
-  const byToken = to?.token ? await d.threadByToken(ws, to.token) : null;
+  // A job that runs again goes on in the chat it picked the first time.
+  let byToken: { thread_id: string; token: string } | null = null;
+  if (!before) for (const a of findTeamAddresses([e.to, e.cc, e.received_for], d.domain)) byToken ??= a.token ? await d.threadByToken(ws, a.token) : null;
   const ids = replyIds(e.headers);
-  const messageId = /^<[^<>\s]{1,298}>$/.test(e.message_id ?? "") ? e.message_id! : `<${emailId}@inbound.${d.domain}>`;
-  const byId = await d.threadsByMessageIds(ws, [messageId, ...ids]);
-  // The same email again (sent to two of our addresses, or the job ran twice): it was already answered.
-  if (byId[messageId]) return { status: "done" };
-  let threadId = pickThread({ tokenThread: byToken?.thread_id ?? null, ids, byId });
+  let threadId = before?.thread_id ?? pickThread({ tokenThread: byToken?.thread_id ?? null, ids, byId: await d.threadsByMessageIds(ws, ids) });
   let token = byToken?.token ?? (threadId ? await d.tokenOf(ws, threadId) : null);
   const userId = v.sender.kind === "member" ? v.sender.userId : null;
   if (!threadId || !token) {
@@ -254,61 +281,65 @@ export async function processTeamEmail(job: { workspace_id: string | null; paylo
     await d.startThread(ws, { id: threadId, title: emailThreadTitle(e.subject), subject, token, createdBy: userId });
   }
 
-  if (!(await d.recordMessage(ws, threadId, messageId, "in"))) return { status: "done" };
-  // Images and PDFs become chat files the team reads; anything else is only named.
-  let saved: { files: StoredFile[]; skipped: string[] } = { files: [], skipped: e.attachments.map((a) => a.filename) };
-  if (e.attachments.length) {
-    try {
-      saved = await d.saveAttachments(ws, emailId);
-    } catch (err) {
-      d.log(`Team email ${emailId}: attachments weren't saved: ${String((err as Error)?.message ?? err).slice(0, 200)}`);
-    }
-  }
-  const meta: StoredEmail = { from, to: teamAddress(addr.slug, d.domain), subject, attachments: saved.skipped.slice(0, 20) };
-  await d.saveMessage(ws, threadId, content, { user: from, email: meta, ...(saved.files.length ? { files: saved.files } : {}) });
+  if (!before && !(await d.recordMessage(ws, threadId, messageId, "in", emailId))) return { status: "done" };
+  const chat = { id: threadId, token };
 
-  // The turn: smart routing picks who answers, a tag in the subject or first line picks them by name.
-  let last: { agent: AgentKey; text: string } | null = null;
-  const approvals: { id: number; title: string }[] = [];
-  await d.runTurn(ws, threadId, routingText(e.subject, content || wordsFor("", saved.files)), (ev) => {
-    if (ev.type === "message" && ev.text.trim()) last = { agent: ev.agent, text: ev.text };
-    if (ev.type === "approval" && !approvals.some((a) => a.id === ev.id)) approvals.push({ id: ev.id, title: ev.title });
-  });
-  const answer = last as { agent: AgentKey; text: string } | null;
-  if (!answer) {
-    d.log(`Team email ${emailId} in workspace ${ws}: the turn gave no answer to send.`);
-    return { status: "done" };
-  }
-
-  const threadUrl = `${d.appUrl}/chat/${threadId}`;
-  const links: ReplyApproval[] = [];
-  for (const a of approvals) {
-    let approveUrl: string | null = null;
-    if (v.sender.kind === "member" && v.sender.canApprove) {
+  const turn = async (): Promise<EmailReply | null> => {
+    // Images and PDFs become chat files the team reads; anything else is only named.
+    let saved: { files: StoredFile[]; skipped: string[] } = { files: [], skipped: e.attachments.map((a) => a.filename) };
+    if (e.attachments.length) {
       try {
-        approveUrl = await d.approveLink(ws, a.id, v.sender.userId);
+        saved = await d.saveAttachments(ws, emailId);
       } catch (err) {
-        d.log(`Team email ${emailId}: no Approve link for approval ${a.id}: ${String((err as Error)?.message ?? err).slice(0, 200)}`);
+        d.log(`Team email ${emailId}: attachments weren't saved: ${String((err as Error)?.message ?? err).slice(0, 200)}`);
       }
     }
-    links.push({ id: a.id, title: a.title, approveUrl, openUrl: `${d.appUrl}/approvals/${a.id}` });
-  }
-  const earlier = (await d.references(ws, threadId)).filter((id) => id !== messageId);
-  const outId = `<${d.newId()}@${d.domain}>`;
-  const mail = teamReplyEmail({ agent: answer.agent, text: answer.text, subject: e.subject, approvals: links, threadUrl, address: teamAddress(addr.slug, d.domain) });
-  const send = () =>
-    d.send(from, mail, {
-      from: replyFrom(answer.agent, addr.slug, d.domain),
-      replyTo: teamAddress(addr.slug, d.domain, token),
-      headers: { ...replyHeaders(messageId, earlier), "Message-ID": outId },
-      idempotencyKey: `team-email-${emailId}`,
+    const meta: StoredEmail = { from, to: teamAddress(addr.slug, d.domain), subject, attachments: saved.skipped.slice(0, 20) };
+    await d.saveMessage(ws, chat.id, content, { user: from, email: meta, ...(saved.files.length ? { files: saved.files } : {}) });
+
+    // The turn: smart routing picks who answers, a tag in the subject or first line picks them by name.
+    let last: { agent: AgentKey; text: string } | null = null;
+    const approvals: EmailReply["approvals"] = [];
+    await d.runTurn(ws, chat.id, routingText(e.subject, content || wordsFor("", saved.files)), (ev) => {
+      if (ev.type === "message" && ev.text.trim()) last = { agent: ev.agent, text: ev.text };
+      if (ev.type === "approval" && !approvals.some((a) => a.id === ev.id)) approvals.push({ id: ev.id, title: ev.title });
     });
-  try {
-    await send().catch(async () => send());
-  } catch (err) {
-    // The turn ran and is in the chat. Running the job again would not send it, so it fails here for staff to see.
-    return { status: "failed", error: `The answer to team email ${emailId} wasn't sent: ${String((err as Error)?.message ?? err)}` };
-  }
-  await d.recordMessage(ws, threadId, outId, "out").catch(() => false);
-  return { status: "done" };
+    const answer = last as { agent: AgentKey; text: string } | null;
+    return answer && { ...answer, approvals, messageId: outId };
+  };
+
+  const outId = `<${d.newId()}@${d.domain}>`;
+  const send = async (r: EmailReply) => {
+    const links: ReplyApproval[] = [];
+    for (const a of r.approvals) {
+      let approveUrl: string | null = null;
+      if (v.sender.kind === "member" && v.sender.canApprove) {
+        try {
+          approveUrl = await d.approveLink(ws, a.id, v.sender.userId);
+        } catch (err) {
+          d.log(`Team email ${emailId}: no Approve link for approval ${a.id}: ${String((err as Error)?.message ?? err).slice(0, 200)}`);
+        }
+      }
+      links.push({ id: a.id, title: a.title, approveUrl, openUrl: `${d.appUrl}/approvals/${a.id}` });
+    }
+    const earlier = (await d.references(ws, chat.id)).filter((id) => id !== messageId && id !== r.messageId);
+    const mail = teamReplyEmail({ agent: r.agent, text: r.text, subject: e.subject, approvals: links, threadUrl: `${d.appUrl}/chat/${chat.id}`, address: teamAddress(addr.slug, d.domain) });
+    await d.send(from, mail, {
+      from: replyFrom(r.agent, addr.slug, d.domain),
+      replyTo: teamAddress(addr.slug, d.domain, chat.token),
+      headers: { ...replyHeaders(messageId, earlier), "Message-ID": r.messageId },
+      idempotencyKey: `team-email-${emailId}-${ws}`,
+    });
+    await d.recordMessage(ws, chat.id, r.messageId, "out").catch(() => false);
+  };
+
+  return answerOnce<EmailReply>({
+    what: `Team email ${emailId} in workspace ${ws}`,
+    marks: d.marks,
+    turn,
+    failed: { agent: "chief", text: TEAM_EMAIL_FAILED, approvals: [], messageId: outId },
+    send,
+    // Resend keeps the idempotency key, so the same answer sent again arrives once.
+    maybeSent: null,
+  });
 }
