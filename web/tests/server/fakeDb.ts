@@ -148,3 +148,13 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
 
   return { tables, writes, failNext, rpcs, from, rpc, storage, objects, store };
 }
+
+/** claim_jobs (supabase/068_jobs_and_messages.sql) over a fake jobs table: due, not done, not held, with tries left. Each claim is its own run. */
+export function claimJobs(db: { tables: Record<string, Row[]> }, n: number) {
+  const now = new Date().toISOString();
+  const due = (db.tables.jobs ?? []).filter((j) => !j.done_at && String(j.run_at ?? "") <= now && String(j.locked_until ?? "") < now && Number(j.attempts ?? 0) < Number(j.max_attempts ?? 5));
+  return due.slice(0, n).map((j) => {
+    Object.assign(j, { attempts: Number(j.attempts ?? 0) + 1, locked_until: new Date(Date.now() + 5 * 60_000).toISOString(), run_id: crypto.randomUUID() });
+    return { max_attempts: 5, ...j };
+  });
+}

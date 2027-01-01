@@ -5,8 +5,8 @@
 import assert from "node:assert/strict";
 import { randomBytes } from "node:crypto";
 import { register } from "node:module";
-import { beforeEach, test } from "node:test";
-import { fakeDb } from "./fakeDb.ts";
+import { beforeEach, mock, test } from "node:test";
+import { claimJobs, fakeDb } from "./fakeDb.ts";
 import { auth } from "./stubs/serverAuth.ts";
 
 register("./tsResolve.mjs", import.meta.url);
@@ -69,18 +69,20 @@ beforeEach(() => {
     { workspace_id: WS, product: "capybaroar", status: "pending" },
   ];
   db.tables.jobs = [
-    { id: 1, kind: "provision", workspace_id: WS, payload: {}, attempts: 1, max_attempts: 5, locked_until: "2026-11-17T10:05:00Z" },
-    { id: 2, kind: "send_rockets", workspace_id: null, payload: {}, attempts: 1, max_attempts: 5, locked_until: "2026-11-17T10:05:00Z" },
+    { id: 1, kind: "provision", workspace_id: WS, payload: {}, attempts: 0, max_attempts: 5 },
+    { id: 2, kind: "send_rockets", workspace_id: null, payload: {}, attempts: 0, max_attempts: 5 },
   ];
   db.rpcs.claim_jobs = (args) => {
     claims.push(args);
-    return db.tables.jobs.map((j) => ({ ...j }));
+    return claimJobs(db, Number(args.n));
   };
   // supabase/010_expire_trials.sql: today's daily job is already queued, so these tests see only their own jobs.
   db.rpcs.queue_daily_jobs = () => 0;
   // supabase/014_routines_skills_memory.sql: no routine is due.
   db.rpcs.queue_routine_runs = () => 0;
   stale = [];
+  // supabase/068_jobs_and_messages.sql: no job was lost.
+  db.rpcs.fail_lost_jobs = () => [];
   db.rpcs.fail_stale_approvals = (args) => (stale.push(args), 0);
   auth.db = db;
 });
@@ -114,7 +116,8 @@ test("the right secret claims due jobs, provisions both brands and fails an unkn
   const res = await call({ Authorization: `Bearer ${SECRET}` });
   assert.equal(res.status, 200);
   assert.deepEqual(await res.json(), { claimed: 2, done: 1, retry: 0, failed: 1 });
-  assert.deepEqual(claims, [{ n: 10, lease: "5 minutes" }]);
+  // One at a time, until nothing is due.
+  assert.ok(claims.length > 2 && claims.every((c) => c.n === 1 && c.lease === "5 minutes"), JSON.stringify(claims));
 
   for (const product of ["arrowsterr", "capybaroar"]) {
     const row = db.tables.services.find((s) => s.product === product)!;
@@ -210,4 +213,83 @@ test("each tick fails approved changes whose call never finished (a restart), af
   const res = await call({ Authorization: `Bearer ${SECRET}` });
   assert.deepEqual(await res.json(), { claimed: 0, done: 0, retry: 0, failed: 0 });
   assert.deepEqual(stale, [{ p_older: "10 minutes" }]);
+});
+
+test("a job whose last try stopped with the server is told to staff", async () => {
+  db.tables.jobs = [];
+  db.rpcs.fail_lost_jobs = () => [{ id: 9, kind: "run_routine", workspace_id: WS, payload: {}, attempts: 1, max_attempts: 1 }];
+  const logged: string[] = [];
+  const was = console.error;
+  console.error = (...a: unknown[]) => void logged.push(a.join(" "));
+  try {
+    assert.equal((await call({ Authorization: `Bearer ${SECRET}` })).status, 200);
+  } finally {
+    console.error = was;
+  }
+  assert.ok(logged.includes(`Job 9 (run_routine, workspace ${WS}) stopped with the server and won't run again on its own.`), logged.join("\n"));
+});
+
+// ─────────────── long jobs ───────────────
+
+/** A partner that answers when the test lets it. Each waiting call lands in `waiting`. */
+function slowPartner() {
+  const waiting: (() => void)[] = [];
+  const real = globalThis.fetch;
+  let slow = true;
+  globalThis.fetch = (async (...a: Parameters<typeof fetch>) => {
+    if (slow) await new Promise<void>((go) => waiting.push(go));
+    return real(...a);
+  }) as typeof fetch;
+  return { waiting, stop: () => ((globalThis.fetch = real), (slow = false), waiting.splice(0).forEach((go) => go())) };
+}
+const settle = async () => {
+  for (let i = 0; i < 200; i++) await Promise.resolve();
+};
+
+test("a job that takes 7 minutes is taken once, and only jobs that can start are taken", async () => {
+  mock.timers.enable({ apis: ["setInterval", "Date"], now: Date.parse("2026-12-18T10:00:00Z") });
+  const slow = slowPartner();
+  try {
+    db.tables.jobs = [1, 2, 3, 4, 5, 6].map((id) => ({ id, kind: "provision", workspace_id: WS, payload: {}, attempts: 0, max_attempts: 5 }));
+    const first = call({ Authorization: `Bearer ${SECRET}` });
+    await settle();
+    assert.deepEqual(db.tables.jobs.map((j) => j.attempts), [1, 1, 1, 1, 0, 0], "the two that can't start yet are left for the next tick");
+    for (let m = 0; m < 7; m++) {
+      mock.timers.tick(60_000);
+      await settle();
+    }
+    assert.equal(claimJobs(db, 10).filter((j) => Number(j.id) <= 4).length, 0, "still held after 7 minutes");
+    db.tables.jobs.length = 4;
+    for (let i = 0; i < 20; i++) {
+      slow.waiting.splice(0).forEach((go) => go());
+      await settle();
+    }
+    slow.stop();
+    await first;
+    assert.deepEqual(db.tables.jobs.map((j) => [j.attempts, Boolean(j.done_at), j.locked_until]), Array(4).fill([1, true, null]));
+  } finally {
+    slow.stop();
+    mock.timers.reset();
+  }
+});
+
+test("a result that comes after the job was taken again changes nothing", async () => {
+  const slow = slowPartner();
+  const was = console.error;
+  console.error = () => {};
+  try {
+    db.tables.jobs = [db.tables.jobs[0]];
+    const [job] = db.tables.jobs;
+    const old = call({ Authorization: `Bearer ${SECRET}` });
+    while (!slow.waiting.length) await new Promise((r) => setTimeout(r, 1));
+    // The hold ran out and another worker took it.
+    const theirs = { attempts: 2, run_id: "the-newer-run", locked_until: "2099-01-01T00:00:00.000Z", last_error: "newer" };
+    Object.assign(job, theirs);
+    slow.stop();
+    await old;
+    assert.deepEqual({ attempts: job.attempts, run_id: job.run_id, locked_until: job.locked_until, last_error: job.last_error, done: job.done_at }, { ...theirs, done: undefined });
+  } finally {
+    console.error = was;
+    slow.stop();
+  }
 });

@@ -6,7 +6,7 @@
 import assert from "node:assert/strict";
 import { register } from "node:module";
 import { beforeEach, test } from "node:test";
-import { fakeDb } from "./fakeDb.ts";
+import { claimJobs, fakeDb } from "./fakeDb.ts";
 import { claude } from "./stubs/claude.ts";
 import { auth } from "./stubs/serverAuth.ts";
 
@@ -66,7 +66,7 @@ beforeEach(() => {
     queued++;
     return 0;
   };
-  db.rpcs.claim_jobs = () => db.tables.jobs.map((j) => ({ ...j }));
+  db.rpcs.claim_jobs = ({ n }) => claimJobs(db, Number(n));
   auth.db = db;
   auth.roles = new Map([
     [`editor1:${WS}`, "editor"],
@@ -89,7 +89,7 @@ beforeEach(() => {
 });
 
 const tick = () => worker.POST(new Request("https://app.test/api/worker", { method: "POST", headers: { authorization: `Bearer ${SECRET}` } }));
-const routineJob = (routine = R1, ws = WS) => ({ id: 7, kind: "run_routine", workspace_id: ws, payload: { routine, slot: "2026-11-16T14:00:00Z" }, attempts: 1, max_attempts: 1, locked_until: null });
+const routineJob = (routine = R1, ws = WS) => ({ id: 7, kind: "run_routine", workspace_id: ws, payload: { routine, slot: "2026-11-16T14:00:00Z" }, attempts: 0, max_attempts: 1, locked_until: null });
 const routine = () => db.tables.routines.find((r) => r.id === R1)!;
 
 /** Everything Telos can call with no products, apps, automations or lead search set up on the server. */

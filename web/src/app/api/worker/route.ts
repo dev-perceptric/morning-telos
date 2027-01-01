@@ -7,7 +7,8 @@ import { teamClient } from "@/lib/claude";
 import { cronAllowed } from "@/lib/cronAuth";
 import { STALE_AFTER } from "@/lib/approvals";
 import { goalJobHandlers } from "@/lib/goalsServer";
-import { runJob, type Handler, type Job } from "@/lib/jobs";
+import type { Handler, Job } from "@/lib/jobs";
+import { LEASE, runClaimed, type ClaimedJob } from "@/lib/jobsServer";
 import { lifecycleEmailsHandler } from "@/lib/lifecycleDb";
 import { mailJobHandlers } from "@/lib/mailServer";
 import { meetingJobHandlers } from "@/lib/meetingServer";
@@ -34,7 +35,8 @@ import { telegramJobHandlers } from "@/lib/telegramServer";
 //   2. crontab -e, and add:
 //        * * * * * curl -fsS -m 280 -X POST -H @/root/.morningtelos-worker https://chat.morningtelos.com/api/worker >/dev/null
 // CRON_SECRET is the same value in the web container's settings. A wrong or missing secret gets 401 and runs nothing.
-// Ticks may overlap: claim_jobs skips jobs another tick holds, and a job's lease brings it back if a tick dies.
+// Ticks may overlap: claim_jobs skips jobs another tick holds, and a job's lease brings it back if a tick dies. After its
+// last try, fail_lost_jobs() ends it instead (supabase/068_jobs_and_messages.sql).
 // Daily jobs need no cron line of their own: each tick calls queue_daily_jobs() (supabase/010_expire_trials.sql),
 // which queues each one once per UTC day. Hourly jobs the same way with queue_hourly_jobs() (018_email_log.sql).
 // Routines the same way: queue_routine_runs() queues each due one once. Goal check-ins too: queue_goal_checkins().
@@ -43,8 +45,6 @@ import { telegramJobHandlers } from "@/lib/telegramServer";
 export const maxDuration = 300;
 export const dynamic = "force-dynamic";
 
-/** How long a claimed job is held. A provision job makes at most 6 calls of 15 seconds. */
-const LEASE = "5 minutes";
 const CONCURRENCY = 4;
 
 type ServiceRow = { product: Product; status: ServiceStatus };
@@ -121,13 +121,6 @@ function warn(message: string, kind = "daily") {
   Sentry.captureMessage(message, { level: kind === "daily" ? "error" : "warning", tags: { job_kind: kind } });
 }
 
-async function pool<T>(items: T[], n: number, fn: (item: T) => Promise<void>) {
-  let i = 0;
-  await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => {
-    while (i < items.length) await fn(items[i++]);
-  }));
-}
-
 export async function POST(request: Request) {
   if (!cronAllowed(request.headers.get("authorization"), process.env.CRON_SECRET)) return Response.json({ error: "Wrong or missing CRON_SECRET." }, { status: 401 });
   const db = adminClient();
@@ -173,20 +166,28 @@ export async function POST(request: Request) {
     warn(`Campaigns: ${e instanceof Error ? e.message : String(e)}`, "campaigns");
   }
 
-  const limit = Math.min(50, Math.max(1, Number(new URL(request.url).searchParams.get("limit")) || 10));
-  const { data, error } = await db.rpc("claim_jobs", { n: limit, lease: LEASE });
-  if (error) return Response.json({ error: /claim_jobs/.test(error.message) ? "Run supabase/006_jobs.sql in Supabase." : `Queue: ${error.message}` }, { status: 500 });
+  // A job whose last try stopped with the server never comes back on its own, so it's marked as failed here and we hear of it.
+  const lost = await db.rpc("fail_lost_jobs");
+  if (lost.error) warn(lost.error.message.includes("fail_lost_jobs") ? "Run supabase/068_jobs_and_messages.sql in Supabase." : `Lost jobs: ${lost.error.message}`);
+  for (const job of (lost.data ?? []) as Job[]) alert(`Job ${job.id} (${job.kind}${job.workspace_id ? `, workspace ${job.workspace_id}` : ""}) stopped with the server and won't run again on its own.`, job);
 
-  const jobs = (data ?? []) as Job[];
+  // Each lane takes a job only when it can start it, so a job never waits while its hold runs out.
+  let left = Math.min(50, Math.max(1, Number(new URL(request.url).searchParams.get("limit")) || 10));
   const run = handlers(db);
-  const counts = { done: 0, retry: 0, failed: 0 };
-  await pool(jobs, CONCURRENCY, async (job) => {
-    const out = await runJob(job, run, { now: () => new Date(), alert });
-    counts[out.outcome]++;
-    if (out.error) console.error(`Job ${job.id} (${job.kind}) ${out.outcome}: ${out.error}`);
-    const { error } = await db.from("jobs").update(out.patch).eq("id", job.id);
-    // The lease runs out on its own, so a job whose row couldn't be saved comes back later.
-    if (error) console.error(`Job ${job.id} could not be saved: ${error.message}`);
-  });
-  return Response.json({ claimed: jobs.length, ...counts }, { headers: { "Cache-Control": "no-store" } });
+  const counts = { claimed: 0, done: 0, retry: 0, failed: 0 };
+  let problem = "";
+  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, left) }, async () => {
+    while (left-- > 0) {
+      const { data, error } = await db.rpc("claim_jobs", { n: 1, lease: LEASE });
+      if (error) problem = error.message;
+      const job = ((data ?? []) as ClaimedJob[])[0];
+      if (!job) return;
+      counts.claimed++;
+      const out = await runClaimed(db, job, run, alert);
+      counts[out.outcome]++;
+      if (out.error) console.error(`Job ${job.id} (${job.kind}) ${out.outcome}: ${out.error}`);
+    }
+  }));
+  if (problem) return Response.json({ error: /claim_jobs/.test(problem) ? "Run supabase/006_jobs.sql in Supabase." : `Queue: ${problem}` }, { status: 500 });
+  return Response.json(counts, { headers: { "Cache-Control": "no-store" } });
 }

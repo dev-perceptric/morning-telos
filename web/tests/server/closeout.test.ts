@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { createHmac, randomBytes } from "node:crypto";
 import { register } from "node:module";
 import { beforeEach, describe, test } from "node:test";
-import { fakeDb } from "./fakeDb.ts";
+import { claimJobs, fakeDb } from "./fakeDb.ts";
 import { auth } from "./stubs/serverAuth.ts";
 
 register("./tsResolve.mjs", import.meta.url);
@@ -121,13 +121,7 @@ beforeEach(() => {
     { workspace_id: WS, product: "capybaroar", status: "ready", brand_id: "cb.test-brand", sealed_key: "sealed-c", key_prefix: "cbr_brand_c" },
   ];
   db.tables.jobs = [];
-  // The worker claims every due job that has tries left, the way claim_jobs does.
-  db.rpcs.claim_jobs = () => {
-    const now = new Date().toISOString();
-    const due = db.tables.jobs.filter((j) => !j.done_at && String(j.run_at) <= now && Number(j.attempts ?? 0) < Number(j.max_attempts ?? 5));
-    for (const j of due) j.attempts = Number(j.attempts ?? 0) + 1;
-    return due.map((j) => ({ max_attempts: 5, ...j }));
-  };
+  db.rpcs.claim_jobs = ({ n }) => claimJobs(db, Number(n));
   // supabase/010_expire_trials.sql. Today's daily job counts as queued already, so the tests above see only their own
   // jobs; the trial tests below queue it for real (queueDaily).
   db.rpcs.queue_daily_jobs = () => 0;
@@ -440,7 +434,8 @@ describe("the daily expire_trials job", () => {
     );
     brands.add("aw-2").add("cb-2");
     downBrands.add("cb.test-brand"); // Capybaroar is down for Ana's brand only
-    assert.deepEqual(await tick(), { claimed: 1, done: 1, retry: 0, failed: 0 });
+    // The revoke it queued runs in the same tick, and waits for another try.
+    assert.deepEqual(await tick(), { claimed: 2, done: 1, retry: 1, failed: 0 });
     const of = (ws: string) => db.tables.services.filter((s) => s.workspace_id === ws).map((s) => s.status);
     assert.deepEqual(of(WS), ["removing", "removing"]);
     assert.deepEqual(of(WS2), ["removing", "removing"]);
@@ -449,8 +444,9 @@ describe("the daily expire_trials job", () => {
     const revokes = jobsOf("revoke_keys");
     assert.deepEqual(revokes.map((j) => j.payload), [{ product: "capybaroar", brand_id: "cb.test-brand", workspace_id: WS }]);
     assert.equal(jobsOf("remove_brand").length, 4);
-    // Capybaroar comes back: the queued revoke goes through on the next tick.
+    // Capybaroar comes back: the queued revoke goes through once its wait is over.
     downBrands.clear();
+    revokes[0].run_at = new Date().toISOString();
     assert.deepEqual(await tick(), { claimed: 1, done: 1, retry: 0, failed: 0 });
     assert.ok(revokes[0].done_at);
   });

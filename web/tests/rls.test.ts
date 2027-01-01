@@ -4652,3 +4652,76 @@ test("deleting a member's sign-in takes their memberships, inbox and phones, and
   assert.equal((await db.query("select 1 from jobs where kind = 'mailbox_drop' and payload->>'account' = 'ca_left65'")).rows.length, 1);
   assert.equal((await db.query("select 1 from workspaces where id = $1", [ws])).rows.length, 1);
 });
+
+test("068 jobs: each claim is its own run, and a job whose last try stopped with the server ends as failed, once, with a note its owner sees", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner } = await team("lost-jobs");
+  await db.query("update jobs set run_at = run_at + interval '100 years' where done_at is null");
+  const claim = () => asService(async (q) => (await q("select * from claim_jobs(10)")).rows);
+  const lost = () => asService(async (q) => (await q("select id, kind, attempts, last_error from fail_lost_jobs()")).rows);
+  const chat = (await db.query("insert into threads (workspace_id, title, created_by) values ($1, 'Goal', $2) returning id", [ws, owner.id])).rows[0].id as string;
+  const routine = (await db.query("insert into routines (workspace_id, agent, title, instruction, last_run_at) values ($1, 'chief', 'Weekly plan', 'Plan it', '2026-12-18T14:00:00Z') returning id", [ws])).rows[0].id as string;
+  const goal = (await db.query("insert into goals (workspace_id, thread_id, card_id, agent, title, target, unit, due_date) values ($1, $2, 'c_lostjobs1', 'chief', 'Ten clients', 10, 'clients', '2027-03-01') returning id", [ws, chat])).rows[0].id as string;
+  const add = async (kind: string, payload: Record<string, unknown>, max = 1) => (await db!.query("insert into jobs (kind, workspace_id, payload, max_attempts) values ($1, $2, $3, $4) returning id", [kind, ws, payload, max])).rows[0].id as string;
+  const ids = [await add("run_routine", { routine, slot: "2026-12-18T14:00:00Z" }), await add("goal_checkin", { goal, week: "2026-12-14" }), await add("sms_in", {}, 3), await add("run_routine", { routine: "junk" })];
+
+  const first = await claim();
+  assert.deepEqual(first.map((j) => j.id).sort(), [...ids].sort());
+  assert.equal(new Set(first.map((j) => j.run_id)).size, 4, "each run has its own id");
+  assert.deepEqual(await lost(), [], "still held");
+
+  // The server stops: nobody saves these, and the time they were held for runs out.
+  await db.query("update jobs set locked_until = now() - interval '1 second' where workspace_id = $1 and done_at is null and locked_until is not null", [ws]);
+  const why = "The server stopped while this was running.";
+  assert.deepEqual((await lost()).sort((a, b) => Number(a.id) - Number(b.id)), [ids[0], ids[1], ids[3]].map((id, i) => ({ id, kind: i === 1 ? "goal_checkin" : "run_routine", attempts: 1, last_error: why })));
+  assert.deepEqual(await lost(), [], "told once");
+  assert.match((await db.query("select last_note from routines where id = $1", [routine])).rows[0].last_note, /^Stopped partway: .*Run now/);
+  const said = (await db.query("select role, agent, content from messages where thread_id = $1", [chat])).rows;
+  assert.equal(said.length, 1);
+  assert.match(said[0].content, /check-in/);
+
+  // The one with tries left runs again, as a new run. The others don't.
+  const again = await claim();
+  assert.deepEqual(again.map((j) => [j.id, j.attempts]), [[ids[2], 2]]);
+  assert.notEqual(again[0].run_id, first.find((j) => j.id === ids[2])!.run_id);
+  const late = await db.query("update jobs set done_at = now() where id = $1 and run_id = $2", [ids[2], first.find((j) => j.id === ids[2])!.run_id]);
+  assert.equal(late.rowCount, 0, "a late result changes nothing");
+
+  // A routine someone ran again since keeps its own state.
+  await db.query("update routines set last_note = null, last_run_at = '2026-12-18T15:00:00Z' where id = $1", [routine]);
+  await db.query("update jobs set locked_until = now() - interval '1 second' where id = $1", [ids[0]]);
+  assert.equal((await lost()).length, 1);
+  assert.equal((await db.query("select last_note from routines where id = $1", [routine])).rows[0].last_note, null);
+  await db.query("update jobs set done_at = now() where workspace_id = $1", [ws]);
+});
+
+test("068 messages: members and visitors can't call or read any of it; a person's texts are answered one at a time; one email reaches two workspaces", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, owner, editor } = await team("msg-order");
+  const other = await team("msg-order-2");
+  for (const who of [owner, null]) {
+    for (const sql of ["select message_waits(1)", "select * from fail_lost_jobs()", "select reply from sms_inbound", "select reply from telegram_updates", "select reply from team_email_inbound", "select answer from slack_events"]) {
+      await as(who, async (q) => void (await assert.rejects(q(sql), /permission denied/, sql)));
+    }
+  }
+  const job = async (kind: string, user: string, w = ws) => (await db!.query("insert into jobs (kind, workspace_id, payload, max_attempts) values ($1, $2, $3, 3) returning id", [kind, w, { user_id: user }])).rows[0].id as string;
+  const waits = (id: string) => asService(async (q) => (await q("select message_waits($1) w", [id])).rows[0].w as boolean);
+  for (const kind of ["sms_in", "telegram_in"]) {
+    const first = await job(kind, owner.id);
+    const second = await job(kind, owner.id);
+    const someoneElse = await job(kind, editor.id);
+    const elsewhere = await job(kind, owner.id, other.ws);
+    assert.deepEqual([await waits(first), await waits(second), await waits(someoneElse), await waits(elsewhere)], [false, true, false, false], kind);
+    await db.query("update jobs set attempts = max_attempts, locked_until = now() + interval '1 minute' where id = $1", [first]);
+    assert.equal(await waits(second), true, "still running its last try");
+    await db.query("update jobs set locked_until = now() - interval '1 second' where id = $1", [first]);
+    assert.equal(await waits(second), false, "it was lost");
+  }
+  const queue = (w: string) => asService(async (q) => (await q("select queue_team_email('em-two-teams', $1) ok", [w])).rows[0].ok as boolean);
+  assert.deepEqual([await queue(ws), await queue(other.ws), await queue(ws), await queue(other.ws)], [true, true, false, false]);
+  // The server may move the marks along.
+  await asService((q) => q("update team_email_inbound set started_at = now(), reply = '[{}]' where email_id = 'em-two-teams' and workspace_id = $1", [ws]));
+  await db.query("update jobs set done_at = now() where workspace_id in ($1, $2)", [ws, other.ws]);
+  // Safe to run again.
+  await db.query(readFileSync(new URL("068_jobs_and_messages.sql", SQL_DIR), "utf8"));
+});
