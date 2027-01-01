@@ -1,0 +1,44 @@
+# Puts the app at chat.morningtelos.com back on the version that ran before the current one, in seconds, with no build.
+# The server keeps that one image after each deploy (deploy/deploy-web.sh, rollback). The website and the database stay
+# as they are. To run it: Actions, Roll back, Run workflow (or: gh workflow run rollback.yml).
+# To only see which version it would start: gh workflow run rollback.yml -f dry_run=true
+# The next deploy ships main again, so undo the change on main too.
+# It uses the same variables and secrets as the deploy job in build-images.yml.
+name: Roll back
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only say which version it would go back to."
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    # Never at the same time as a deploy.
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    steps:
+      - name: Start the version before this one
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          HOST: ${{ vars.DEPLOY_HOST }}
+          USER_NAME: ${{ vars.DEPLOY_USER }}
+          PORT: ${{ vars.DEPLOY_PORT || '22' }}
+          WORDS: rollback ${{ inputs.dry_run && 'dry-run' || '' }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          ssh -n -i ~/.ssh/deploy_key -p "$PORT" -o StrictHostKeyChecking=yes -o BatchMode=yes "$USER_NAME@$HOST" "deploy-web.sh $WORDS"
+      - name: Show the live version
+        env:
+          APP_URL: ${{ vars.APP_URL || 'https://chat.morningtelos.com' }}
+        run: curl -fsS --retry 20 --retry-delay 3 --retry-all-errors "$APP_URL/api/version"
