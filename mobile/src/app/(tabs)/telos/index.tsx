@@ -1,6 +1,6 @@
 // Talk to Telos. Messages are read from the database as the person, and a reply streams from POST /api/chat.
 // Ported from web/src/components/Chat.tsx.
-import { storedCards, type Card } from "@web/cards.ts";
+import type { Card } from "@web/cards.ts";
 import { MAX_MESSAGE } from "@web/chat.ts";
 import { IDLE, started, step, type Live } from "@web/liveReply.ts";
 import { partialMarkdown } from "@web/markdown.ts";
@@ -12,6 +12,7 @@ import { useHeaderHeight } from "expo-router/react-navigation";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { say, streamChat } from "@/lib/api";
 import { useWork } from "@/lib/app";
+import { answered, Dropped, merge, putBack, readPage, withPart, type Item, type Page } from "@/lib/chat";
 import { useWaiting } from "@/lib/approvals";
 import { sb } from "@/lib/supabase";
 import { STAGES, type as size, useColors } from "@/lib/theme";
@@ -23,12 +24,8 @@ import { AnswerCard } from "@/ui/Cards";
 import { Markdown } from "@/ui/Markdown";
 import { Btn, Group, Icon, IconButton, Loading, Note, Row, T } from "@/ui/kit";
 
-type Item = { key: string; who: "me" | "telos" | "note"; text: string; cards: Card[]; bad?: boolean };
-type Saved = { id: number; role: string; content: string; meta: Record<string, unknown> | null };
 const IDEAS = ["What should I prioritize today?", "Summarize my last meeting", "List my open action items"];
 const TAB_BAR = 50;
-
-const toItem = (m: Saved): Item => ({ key: String(m.id), who: m.role === "user" ? "me" : m.role === "note" ? "note" : "telos", text: m.content, cards: storedCards(m.meta), bad: Boolean(m.meta?.error) });
 
 export default function Telos() {
   const { thread, n } = useLocalSearchParams<{ thread?: string; n?: string }>();
@@ -42,25 +39,30 @@ function Chat({ opened }: { opened: string | null }) {
   const header = useHeaderHeight();
   const { height } = useWindowDimensions();
   const { ws } = useWork();
-  const { rows: waiting, load: loadWaiting } = useWaiting();
+  const { rows: waiting, error: waitingError, load: loadWaiting } = useWaiting();
   const editor = can(ws.role, "approve");
   const [thread, setThread] = useState(opened);
-  const [items, setItems] = useState<Item[] | null>(opened ? null : []);
+  const [{ items, more }, setChat] = useState<{ items: Item[] | null; more: boolean }>({ items: opened ? null : [], more: false });
+  const add = (x: Item) => setChat((chat) => ({ ...chat, items: [...(chat.items ?? []), x] }));
+  const [earlier, setEarlier] = useState(false);
   const [live, setLive] = useState<Live>(IDLE);
   const [cards, setCards] = useState<Card[]>([]);
   const [going, setGoing] = useState(false);
   const [text, setText] = useState("");
   const [problem, setProblem] = useState("");
+  /** The last reply was cut off, so Retry can ask for it again. */
+  const [dropped, setDropped] = useState(false);
   const stop = useRef<AbortController | null>(null);
   const seen = useIsFocused();
   const scroll = useRef<ScrollViewInstance>(null);
   const near = useRef(true);
 
   const read = useCallback(
-    async (id: string) => {
-      const { data, error } = await sb.from("messages").select("id, role, content, meta").eq("thread_id", id).eq("workspace_id", ws.id).order("id");
-      if (error) throw new Error("We couldn't load this chat. Try again.");
-      setItems(((data ?? []) as Saved[]).map(toItem));
+    async (id: string, part: Item | null = null) => {
+      const fresh = await readPage(sb, ws.id, id);
+      const page: Page = { ...fresh, items: withPart(fresh.items, part) };
+      setChat((chat) => merge(chat.items ?? [], page, chat.more));
+      return page.items;
     },
     [ws.id],
   );
@@ -72,23 +74,49 @@ function Chat({ opened }: { opened: string | null }) {
   useEffect(openIt, [openIt]);
   useEffect(() => () => stop.current?.abort(), []);
 
-  async function send(words: string) {
+  async function showEarlier() {
+    const first = items?.[0]?.key;
+    if (!thread || !first) return;
+    setEarlier(true);
+    near.current = false;
+    try {
+      const page = await readPage(sb, ws.id, thread, first);
+      // Only when nothing else moved the start of the chat meanwhile.
+      setChat((chat) => (chat.items?.[0]?.key === first ? { items: [...page.items, ...chat.items], more: page.more } : chat));
+    } catch (e) {
+      setProblem(say(e));
+    }
+    setEarlier(false);
+  }
+
+  /** Sends what the person wrote. With `again`, asks for the last message's reply once more. */
+  async function send(words: string, again = false) {
     const body = words.trim();
-    if (!body || going) return;
+    if ((!body && !again) || going) return;
     const ctl = new AbortController();
     stop.current = ctl;
     near.current = true;
-    setText("");
     setProblem("");
+    setDropped(false);
     setGoing(true);
     setLive(started());
-    setItems((x) => [...(x ?? []), { key: `me-${Date.now()}`, who: "me", text: body, cards: [] }]);
+    const mine = `me-${Date.now()}`;
+    if (!again) {
+      setText("");
+      add({ key: mine, who: "me", text: body, cards: [] });
+    }
     let id = thread;
     let now: Live = started();
     const said: Card[] = [];
+    // What came of a reply that was cut off. Retry keeps it until there's a new one.
+    const last = items?.at(-1);
+    let part = again && last?.stopped && Number.isNaN(Number(last.key)) ? last : null;
+    let lost = false;
     try {
-      await streamChat(
-        { workspaceId: ws.id, threadId: id, text: body },
+      // The reply may have been saved after the line dropped. Then there's nothing to ask again.
+      const there = again && id ? answered(await read(id, part)) : false;
+      if (!there) await streamChat(
+        { workspaceId: ws.id, threadId: id, text: body, ...(again ? { again: true } : {}) },
         (e) => {
           if (e.type === "thread") {
             id = e.id;
@@ -97,8 +125,7 @@ function Chat({ opened }: { opened: string | null }) {
             said.push(e.card);
             setCards([...said]);
           } else if (e.type === "message") {
-            const answer: Item = { key: `t-${Date.now()}`, who: "telos", text: e.text, cards: [...said], bad: e.error };
-            setItems((x) => [...(x ?? []), answer]);
+            add({ key: `t-${Date.now()}`, who: "telos", text: e.text, cards: [...said], bad: e.error });
             said.length = 0;
             setCards([]);
           }
@@ -108,13 +135,33 @@ function Chat({ opened }: { opened: string | null }) {
         ctl.signal,
       );
     } catch (e) {
-      if (!ctl.signal.aborted) setProblem(say(e));
+      if (!ctl.signal.aborted) {
+        setProblem(say(e));
+        if (again || (e instanceof Dropped && id)) {
+          lost = true;
+          setDropped(true);
+          if (now.text.trim() || said.length) {
+            part = { key: `t-${Date.now()}`, who: "telos", text: now.text, cards: [...said], stopped: true };
+            add(part);
+          }
+        } else {
+          // It didn't go, so the words go back in the box.
+          setChat((chat) => ({ ...chat, items: chat.items?.filter((x) => x.key !== mine) ?? null }));
+          setText((typed) => putBack(body, typed));
+        }
+      }
     }
     setGoing(false);
     setLive(IDLE);
     setCards([]);
     // What the server saved is the truth, above all after Stop or a dropped line.
-    if (id && !(ctl.signal.aborted && stop.current !== ctl)) await read(id).catch(() => {});
+    if (id && !(ctl.signal.aborted && stop.current !== ctl)) {
+      const saved = await read(id, part).catch(() => null);
+      if (lost && saved && answered(saved)) {
+        setProblem("");
+        setDropped(false);
+      }
+    }
     void loadWaiting();
   }
 
@@ -122,7 +169,7 @@ function Chat({ opened }: { opened: string | null }) {
   const rest = (waiting?.length ?? 0) - mine.length;
   const bottom = pad.bottom + TAB_BAR;
   // Before the first message the whole screen is a stage.
-  const fresh = items?.length === 0 && !problem;
+  const fresh = items?.length === 0;
   const g = STAGES.ink;
   const top = fresh ? "#ffffff" : c.link;
   return (
@@ -174,6 +221,13 @@ function Chat({ opened }: { opened: string | null }) {
             )}
           </View>
         ) : null}
+        {waitingError && !rest ? (
+          <Note tone="bad">
+            <T kind="sub">We couldn&apos;t load what needs your approval.</T>
+            <Btn small onPress={() => void loadWaiting()}>Try again</Btn>
+          </Note>
+        ) : null}
+        {more && items?.length ? <Btn small kind="quiet" busy={earlier} onPress={() => void showEarlier()}>Show earlier</Btn> : null}
         {items?.map((m, i) => (
           <View key={m.key} style={{ gap: 12 }}>
             {m.who === "me" ? (
@@ -208,7 +262,7 @@ function Chat({ opened }: { opened: string | null }) {
         {problem ? (
           <Note tone="bad">
             <T kind="sub">{problem}</T>
-            {items === null ? <Btn small onPress={openIt}>Try again</Btn> : null}
+            {items === null ? <Btn small onPress={openIt}>Try again</Btn> : dropped ? <Btn small disabled={going} onPress={() => void send("", true)}>Retry</Btn> : null}
           </Note>
         ) : null}
       </ScrollView>

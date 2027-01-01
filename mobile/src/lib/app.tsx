@@ -4,6 +4,7 @@ import type { Session } from "@supabase/supabase-js";
 import type { Role } from "@web/workspace.ts";
 import { createContext, use, useCallback, useEffect, useState, type ReactNode } from "react";
 import { forgetPhone } from "./alerts";
+import { leave } from "./hold";
 import { sb } from "./supabase";
 
 export type Workspace = { id: string; name: string; role: Role };
@@ -15,8 +16,10 @@ type State = {
   agreed: boolean | undefined;
   problem: string;
   pick: (id: string) => void;
-  reload: () => Promise<void>;
+  /** Reads the workspaces again: how many there are, or null when it didn't work. */
+  reload: () => Promise<number | null>;
   agree: () => Promise<void>;
+  /** Throws when a reply still waiting to go didn't send. */
   signOut: () => Promise<void>;
 };
 const Ctx = createContext<State | null>(null);
@@ -51,9 +54,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   const load = useCallback(async (user: string) => {
     const { data, error } = await sb.from("workspace_members").select("role, created_at, workspace:workspaces(id, name)").eq("user_id", user).order("created_at");
-    if (error) return setProblem("We couldn't load your workspace. Check your connection and try again.");
+    if (error) {
+      setProblem("We couldn't load your workspace. Check your connection and try again.");
+      return null;
+    }
     setProblem("");
-    setWorkspaces(((data ?? []) as unknown as Row[]).flatMap((r) => (r.workspace ? [{ ...r.workspace, role: r.role }] : [])));
+    const list = ((data ?? []) as unknown as Row[]).flatMap((r) => (r.workspace ? [{ ...r.workspace, role: r.role }] : []));
+    setWorkspaces(list);
+    return list.length;
   }, []);
 
   useEffect(() => {
@@ -87,19 +95,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
       setPicked(id);
       if (userId) void AsyncStorage.setItem(wsKey(userId), id);
     },
-    reload: async () => {
-      if (userId) await load(userId);
-    },
+    reload: async () => (userId ? load(userId) : null),
     agree: async () => {
       if (!userId) return;
       await AsyncStorage.setItem(agreedKey(userId), "yes");
       setAgreed(true);
     },
-    signOut: async () => {
-      // This phone stops getting this person's alerts first, while they can still say so.
-      await forgetPhone().catch(() => {});
-      await sb.auth.signOut({ scope: "local" });
-    },
+    // A held reply goes, and this phone stops getting this person's alerts, while they can still say so.
+    signOut: () => leave(forgetPhone, () => sb.auth.signOut({ scope: "local" })),
   };
   return <Ctx value={value}>{children}</Ctx>;
 }

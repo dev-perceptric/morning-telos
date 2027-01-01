@@ -4,7 +4,7 @@ import { router } from "expo-router";
 import { useState } from "react";
 import { FlatList, Pressable, RefreshControl, ScrollView, StyleSheet, useWindowDimensions, View } from "react-native";
 import { useInbox } from "@/lib/inbox";
-import { firstName, waitingLine } from "@/lib/people";
+import { firstName, inboxTitle } from "@/lib/people";
 import { MOST } from "@/figures/hairline";
 import { font, STAGES, useColors } from "@/lib/theme";
 import { Figure } from "@/ui/Figure";
@@ -19,9 +19,15 @@ type View_ = Label | "all";
 
 export default function InboxList() {
   const c = useColors();
-  const { box, threads, editor, error, note, checking, busy, check, connect } = useInbox();
+  const { box, threads, editor, error, failed, note, checking, busy, check, connect } = useInbox();
   const [view, setView] = useState<View_>("all");
   const [pulled, setPulled] = useState(false);
+  const [trying, setTrying] = useState(false);
+  async function tryAgain() {
+    setTrying(true);
+    await check();
+    setTrying(false);
+  }
   const all = threads ?? [];
   const count = (id: Label) => all.filter((t) => t.label === id).length;
   const list = view === "all" ? all : all.filter((t) => t.label === view);
@@ -32,14 +38,19 @@ export default function InboxList() {
   const messages = (
     <>
       {note ? <Note tone="good">{note}</Note> : null}
-      {error ? <Note tone="bad">{error}</Note> : null}
+      {error ? (
+        <Note tone="bad">
+          <T kind="sub">{error}</T>
+          {failed ? <Btn small busy={trying} onPress={() => void tryAgain()}>Try again</Btn> : null}
+        </Note>
+      ) : null}
     </>
   );
   if (box === undefined)
     return (
       <Ground tone="clay">
         <ScrollView contentContainerStyle={{ flexGrow: 1 }} refreshControl={<RefreshControl refreshing={false} onRefresh={() => void check()} />}>
-          <Stage tone="clay" title="Loading your inbox"><View style={s.hero}><Figure name="mailbox" width={300} plays={6} /></View></Stage>
+          <Stage tone="clay" title={failed ? inboxTitle(0, failed) : "Loading your inbox"}><View style={s.hero}><Figure name="mailbox" width={300} plays={failed ? 0 : 6} /></View></Stage>
           <View style={[s.pad, { flex: 1, backgroundColor: c.bg }]}>{error ? messages : null}</View>
         </ScrollView>
       </Ground>
@@ -83,7 +94,7 @@ export default function InboxList() {
         }
         ListHeaderComponent={
           <View>
-            {threads ? <Waiting key={waiting.slice(0, MOST).map((t) => t.id).join()} threads={waiting} checked={checking ? "Checking for new email" : box.synced_at ? `Checked ${ago(box.synced_at) === "now" ? "just now" : `${ago(box.synced_at)} ago`}` : "Not checked yet"} /> : <Stage tone="clay" title="Loading your inbox"><View style={s.hero}><Figure name="mailbox" width={300} plays={6} /></View></Stage>}
+            {threads ? <Waiting key={waiting.slice(0, MOST).map((t) => t.id).join()} threads={waiting} failed={failed} checked={checking ? "Checking for new email" : box.synced_at ? `Checked ${ago(box.synced_at) === "now" ? "just now" : `${ago(box.synced_at)} ago`}` : "Not checked yet"} /> : <Stage tone="clay" title={failed ? inboxTitle(0, failed) : "Loading your inbox"}><View style={s.hero}><Figure name="mailbox" width={300} plays={6} /></View></Stage>}
             <View style={{ gap: 12, paddingBottom: 8, backgroundColor: c.bg }}>
             {note || error ? <View style={s.side}>{messages}</View> : null}
             {box.last_error ? (
@@ -112,7 +123,7 @@ export default function InboxList() {
         ListEmptyComponent={
           threads ? (
             <View style={{ backgroundColor: c.bg }}><Empty title="No emails here">{box.synced_at ? "New email appears here automatically." : box.status === "active" ? "Telos is reading your last few days of email. This usually takes a few minutes." : "Reconnect your inbox to see new email."}</Empty></View>
-          ) : (
+          ) : failed ? undefined : (
             <View style={{ backgroundColor: c.bg }}><Loading /></View>
           )
         }
@@ -123,14 +134,14 @@ export default function InboxList() {
 }
 
 /** Who is waiting, as a headline and a tray of their emails to flip through. */
-function Waiting({ threads, checked }: { threads: MailThread[]; checked: string }) {
+function Waiting({ threads, checked, failed }: { threads: MailThread[]; checked: string; failed: boolean }) {
   const { width } = useWindowDimensions();
   const [active, setActive] = useState(0);
   const g = STAGES.clay;
   const top = threads.slice(0, MOST);
   const t = top[active];
-  const title = waitingLine(threads.length);
-  if (!t) return <Stage tone="clay" title={title} sub={`No emails need a reply. ${checked}.`}><View style={s.hero}><Figure name="sprout" width={290} /></View></Stage>;
+  const title = inboxTitle(threads.length, failed);
+  if (!t) return <Stage tone="clay" title={title} sub={failed ? `${checked}.` : `No emails need a reply. ${checked}.`}><View style={s.hero}><Figure name="sprout" width={290} /></View></Stage>;
   const ready = t.draft_state === "ready";
   return (
     <Stage tone="clay" title={title} sub={checked} marks={false}>

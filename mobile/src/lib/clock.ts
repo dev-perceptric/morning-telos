@@ -7,6 +7,12 @@ export function clock(seconds: number): string {
   return s >= HOUR ? `${Math.floor(s / HOUR)}:${rest}` : rest;
 }
 
+/** The day a moment fell on, by this phone's own clock: "2027-01-05". */
+export function dayOnPhone(at: string): string {
+  const d = new Date(at);
+  return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`;
+}
+
 /** A date as the two lines of a calendar tile. */
 export function dayOf(at: string): { day: string; month: string } {
   const d = new Date(at);

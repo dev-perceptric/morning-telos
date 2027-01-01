@@ -6,6 +6,7 @@ import { KeyboardAvoidingView, ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useApp } from "@/lib/app";
 import { say } from "@/lib/api";
+import { setUpOnce } from "@/lib/setup";
 import { sb } from "@/lib/supabase";
 import { useColors } from "@/lib/theme";
 import { Figure } from "@/ui/Figure";
@@ -20,13 +21,15 @@ export default function Business() {
   const [site, setSite] = useState("");
   const [busy, setBusy] = useState(false);
   const [problem, setProblem] = useState("");
+  const [setUp] = useState(setUpOnce);
   async function save() {
     setBusy(true);
     setProblem("");
     try {
-      const { error } = await sb.rpc("create_workspace", { p_name: name.trim(), p_website: cleanWebsite(site) || null, p_timezone: Intl.DateTimeFormat().resolvedOptions().timeZone });
-      if (error) throw error;
-      await reload();
+      await setUp(async () => {
+        const { error } = await sb.rpc("create_workspace", { p_name: name.trim(), p_website: cleanWebsite(site) || null, p_timezone: Intl.DateTimeFormat().resolvedOptions().timeZone });
+        if (error) throw error;
+      }, reload);
     } catch (e) {
       setProblem(say(e, "That didn't save. Try again."));
     }

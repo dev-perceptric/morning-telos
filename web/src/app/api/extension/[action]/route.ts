@@ -140,6 +140,7 @@ async function read(request: Request, action: string): Promise<Response> {
         agent: m.agent,
         content: m.content,
         error: Boolean(m.meta?.error),
+        stopped: m.meta?.stopped === true,
         page: page && typeof page.url === "string" ? { url: page.url, title: typeof page.title === "string" ? page.title : "" } : null,
         approvals: Array.isArray(m.meta?.approvals) ? m.meta.approvals : [],
       };
