@@ -2080,6 +2080,11 @@ test("decide_approval: editors and up decide once; viewers, strangers and other 
   await assert.rejects(decideAs(a, ws, owner, "run"), /Pick approve or deny/);
   const b = await approvalIn(ws, null);
   await assert.rejects(decideAs(b, ws, owner, "approve", [1]), /must be an object/);
+
+  // Edited details never change what the owner saw: it stays on the approval.
+  await db.query("update approvals set seen = 'abc' where id = $1", [b]);
+  const [kept] = await asService(async (q) => (await q("select seen from decide_approval($1, $2, $3, 'approve', '{}')", [b, ws, owner.id])).rows);
+  assert.equal(kept.seen, "abc");
 });
 
 test("finish_approval only finishes a decided call, as done or failed; fail_stale_approvals fails calls that never finished", async (t) => {

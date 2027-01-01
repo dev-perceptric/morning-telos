@@ -1,4 +1,5 @@
--- Billing events that finish, and campaigns that send each email once (issue 210). Safe to run twice.
+-- Billing events that finish, campaigns that send each email once, and approvals that remember what the owner saw
+-- (issue 210). Safe to run twice.
 
 -- ─────────────── each Stripe event, until it's done ───────────────
 -- The webhook sets done_at when it has finished an event. Only a finished event counts as one already handled, so an
@@ -92,3 +93,8 @@ language sql stable set search_path = '' as $$
 $$;
 revoke execute on function public.contact_lists(uuid) from public, anon;
 grant execute on function public.contact_lists(uuid) to authenticated, service_role;
+
+-- ─────────────── approvals: what the owner saw ───────────────
+-- A fingerprint of the automation when the approval was asked for. If it has changed by the time the approval runs,
+-- nothing runs and the owner is asked again (src/lib/automations/tools.ts). Empty for everything else.
+alter table public.approvals add column if not exists seen text check (seen is null or char_length(seen) <= 100);

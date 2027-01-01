@@ -30,8 +30,10 @@ export type Approval = {
   created_at: string;
   decided_at: string | null;
   finished_at: string | null;
+  /** For a change to something that can move on while it waits: a fingerprint of it as the owner saw it. */
+  seen?: string | null;
 };
-export type NewApproval = Pick<Approval, "workspace_id" | "thread_id" | "agent" | "product" | "tool" | "input" | "title" | "why">;
+export type NewApproval = Pick<Approval, "workspace_id" | "thread_id" | "agent" | "product" | "tool" | "input" | "title" | "why" | "seen">;
 
 // ─────────────── what counts as a change ───────────────
 

@@ -7,6 +7,7 @@
 // Activepieces runs every workspace's steps on the same server.
 // Pure: the session and the network come in as deps. Not "server-only".
 
+import { createHash } from "node:crypto";
 import { apCall, ApError, arr, obj, str, type ApNet } from "./client.ts";
 import type { Session } from "./tenant.ts";
 
@@ -239,6 +240,13 @@ export function flowInfo(f: J): FlowInfo {
     updated: str(f.updated),
   };
 }
+
+/** Notes Activepieces keeps beside a step. They change on their own, or when a step is tested, and never change what runs. */
+const SIDE_NOTES = new Set(["sampleData", "valid", "lastUpdatedDate"]);
+const inOrder = (v: unknown): unknown =>
+  Array.isArray(v) ? v.map(inOrder) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).filter(([k]) => !SIDE_NOTES.has(k)).sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, x]) => [k, inOrder(x)])) : v;
+/** A short fingerprint of what a flow's newest version does: its trigger and steps, with their settings. */
+export const fingerprint = (f: J): string => createHash("sha256").update(JSON.stringify(inOrder(obj(obj(f.version).trigger)))).digest("hex");
 
 export async function listFlows(s: Session): Promise<J[]> {
   const page = obj(await s.call({ method: "GET", path: "/v1/flows", query: { projectId: s.projectId, limit: MAX_LIST } }));
