@@ -3,6 +3,8 @@
 // Moving between pages without a reload, and small helpers the screens share.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useSyncExternalStore } from "react";
+import { decisionWorked, type ApprovalStatus } from "@/lib/approvals";
+import { approvalRequest } from "@/lib/cards";
 import { parseRoute, type Route } from "@/lib/routes";
 import { plainError } from "@/lib/plainError";
 
@@ -61,6 +63,12 @@ export async function callApi<T = Record<string, unknown>>(sb: SupabaseClient, p
   const out = (await res.json().catch(() => ({}))) as T & { error?: string };
   if (!res.ok) throw new Error(plainError(out.error));
   return out;
+}
+
+/** Approve or deny one change. Throws when the route refuses, and when the change ran and didn't work. */
+export async function decideApproval(sb: SupabaseClient, workspaceId: string, id: number, action: "approve" | "deny", input?: Record<string, unknown>) {
+  const req = approvalRequest(workspaceId, id, action, input);
+  return decisionWorked(await callApi<{ status?: ApprovalStatus; result?: string }>(sb, req.path, req.body));
 }
 
 /** GET one of the app's own server routes as the signed-in person. Throws the route's error message. */

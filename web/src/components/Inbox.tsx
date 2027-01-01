@@ -4,6 +4,7 @@
 // save one to Knowledge. The rules are in src/lib/inboxWork.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
+import { ApprovalFailed, approveAll } from "@/lib/approvals";
 import { emailInputWith } from "@/lib/cards";
 import { appLogo } from "@/lib/composio/catalog";
 import { ago } from "@/lib/home";
@@ -12,7 +13,7 @@ import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
-import { callApi, message } from "./nav";
+import { callApi, decideApproval, message } from "./nav";
 import type { Workspace } from "./Settings";
 import { Drawer, Empty, ErrorText, Notice } from "./ui";
 
@@ -24,6 +25,7 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
   const [rows, setRows] = useState<Row[] | null>(() => recall<Row[]>(`inbox:${ws.id}`));
   useKept(`inbox:${ws.id}`, rows);
   const [error, setError] = useState("");
+  const [problem, setProblem] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<Reply | null>(null);
   const [busy, setBusy] = useState(false);
@@ -55,7 +57,7 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
 
   async function run(fn: () => Promise<unknown>, done: string) {
     setBusy(true);
-    setError("");
+    setProblem("");
     setNote("");
     try {
       await fn();
@@ -63,11 +65,14 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
       setNote(done);
       setVersion((v) => v + 1);
     } catch (e) {
-      setError(message(e));
+      setProblem(message(e));
+      // The list may have changed anyway. One that was decided and failed can't be tried again from here, so it closes.
+      if (e instanceof ApprovalFailed) setOpen(null);
+      setVersion((v) => v + 1);
     }
     setBusy(false);
   }
-  const decide = (id: number, action: "approve" | "deny", input?: Record<string, unknown>) => callApi(sb, `/api/approvals/${id}`, { workspaceId: ws.id, action, ...(input ? { input } : {}) });
+  const decide = (id: number, action: "approve" | "deny", input?: Record<string, unknown>) => decideApproval(sb, ws.id, id, action, input);
 
   return (
     <>
@@ -78,6 +83,7 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
         </p>
       ) : null}
       {error ? <ErrorText>{error}</ErrorText> : null}
+      {problem ? <ErrorText>{problem}</ErrorText> : null}
       {note ? <Notice>{note}</Notice> : null}
       <div className="po-bar">
         <span className="seg" role="radiogroup" aria-label="Show">
@@ -95,9 +101,7 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
             className="btn primary sm"
             disabled={busy}
             onClick={() =>
-              run(async () => {
-                for (const r of waiting) await decide(r.approvalId, "approve");
-              }, waiting.length === 1 ? "Sent." : `Sent ${waiting.length} replies.`)
+              run(() => approveAll(waiting.map((r) => r.approvalId), (id) => decide(id, "approve"), "Sent"), waiting.length === 1 ? "Sent." : `Sent ${waiting.length} replies.`)
             }
           >
             Approve {waiting.length} waiting
