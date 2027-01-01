@@ -160,11 +160,13 @@ export function senderVerdict(row: SenderRow | null | undefined): { ok: true; se
 }
 
 /**
- * True when the receiving server proved the From address is real: DKIM signed by the From domain, or DMARC passed.
- * Resend computes these when it receives the email, so the sender can't fake them. A From line alone proves nothing.
+ * True when the receiving server proved the From address is real: DMARC passed, or DKIM signed by the From domain when
+ * that domain has no DMARC policy. Mail that fails the domain owner's policy is refused. Resend computes these when it
+ * receives the email, so the sender can't fake them. Its "dkim: pass" means the signing domain matches the From domain,
+ * and "dmarc: gray" means the domain has no usable policy (https://resend.com/docs/api-reference/emails/retrieve-received-email).
  */
 export function authPassed(auth: { spf?: string | null; dkim?: string | null; dmarc?: string | null } | null | undefined): boolean {
-  return Boolean(auth && (auth.dkim === "pass" || auth.dmarc === "pass"));
+  return Boolean(auth && auth.dmarc !== "fail" && (auth.dkim === "pass" || auth.dmarc === "pass"));
 }
 
 /** Most emails one workspace's address answers in an hour. More are dropped, so a mail loop can't run up the bill. */

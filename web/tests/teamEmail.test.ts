@@ -119,6 +119,12 @@ test("sender allow-list: editors and up and extra senders may email; viewers and
   assert.deepEqual(senderVerdict({ kind: "extra", user_id: null, role: null }), { ok: true, sender: { kind: "extra" } });
 });
 
+test("authPassed: mail that fails its domain's own DMARC policy is refused, whatever DKIM says", () => {
+  assert.equal(authPassed({ spf: "pass", dkim: "pass", dmarc: "fail" }), false);
+  // No policy to check against, or the check itself didn't run: a DKIM signature by the From domain is enough.
+  for (const dmarc of ["gray", "processing_failed", "unknown", null]) assert.equal(authPassed({ spf: "fail", dkim: "pass", dmarc }), true, String(dmarc));
+});
+
 test("authPassed: only DKIM or DMARC proves the From address; SPF alone or a missing result doesn't", () => {
   assert.equal(authPassed({ spf: "pass", dkim: "pass", dmarc: "pass" }), true);
   assert.equal(authPassed({ spf: "fail", dkim: "pass", dmarc: "gray" }), true);
