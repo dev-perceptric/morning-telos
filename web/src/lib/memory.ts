@@ -2,7 +2,7 @@
 // or "The owner wants posts to sound warm, not salesy". The remember tool saves them; every teammate reads the newest
 // ones in its prompt. Members see each fact with where it came from on the Memory page, and delete what's wrong.
 // Pure, so the tool, the prompt, the screens and the tests share one set of rules. Table: memories in
-// supabase/014_routines_skills_memory.sql.
+// supabase/014_routines_skills_memory.sql and 070_memory_every_language.sql.
 
 import type Anthropic from "@anthropic-ai/sdk";
 import type { AgentKey } from "./team.ts";
@@ -24,11 +24,11 @@ export const MEMORY_MESSAGES = {
   updated: "Updated the fact in memory.",
 } as const;
 
-/** The words of a fact without case, spaces or punctuation, the same as fact_key in SQL. */
+/** The words of a fact, in any alphabet, without case, spaces or punctuation. fact_key in SQL is its twin (070). */
 export const factKey = (fact: string) =>
   fact
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/[^\p{L}\p{M}\p{N}]+/gu, " ")
     .trim();
 
 /** A fact on one line, with its spaces tidied. */

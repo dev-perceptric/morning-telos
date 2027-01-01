@@ -2300,6 +2300,31 @@ test("skills: members read, owners and admins write, editors and viewers only re
   });
 });
 
+test("memories: facts in any alphabet are kept apart, and the saved ones survive the change (070)", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws } = await team("mem-words");
+  const add = (fact: string) => db!.query("insert into memories (workspace_id, fact) values ($1, $2) returning fact_key", [ws, fact]);
+  await db.query("begin");
+  try {
+    // The table as 014 made it, with facts already in it.
+    await db.query("alter table memories drop column fact_key");
+    await db.query("alter table memories add column fact_key text generated always as (btrim(regexp_replace(lower(fact), '[^a-z0-9]+', ' ', 'g'))) stored");
+    await db.query("create unique index memories_fact_idx on memories (workspace_id, fact_key)");
+    for (const f of ["Открыты с 9 до 18", "Our café closes at 5", "Closed on Mondays"]) await add(f);
+    const file = readFileSync(new URL("070_memory_every_language.sql", SQL_DIR), "utf8");
+    await db.query(file);
+    await db.query(file);
+    assert.equal((await db.query("select 1 from memories where workspace_id = $1", [ws])).rowCount, 3, "no saved fact is lost");
+    await add("Доставка стоит 9 евро, до 18 кг");
+    await add("Мы закрыты по понедельникам");
+    await add("Мы работаем без выходных");
+    assert.equal((await add("月曜日は、定休日です。")).rows[0].fact_key, "月曜日は 定休日です");
+    await assert.rejects(add("Открыты: с 9 до 18!"), /memories_fact_idx/, "the same fact is still saved once");
+  } finally {
+    await db.query("rollback");
+  }
+});
+
 test("memories: members read and delete, only the server writes, the same fact once, 200 at most", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, owner, editor, viewer } = await team("mem-rls");
