@@ -193,7 +193,7 @@ function Account({ sb, email, name, role, onLogout }: { sb: SupabaseClient; emai
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
           <span className="min-w-0">
             <b className="block text-[14px]">Log out everywhere</b>
-            <small className="block text-[12.5px] text-ink-4">Sign out on every phone, computer and browser. Some can take up to an hour.</small>
+            <small className="block text-[12.5px] text-ink-4">Sign out on every device. Some can take up to an hour.</small>
           </span>
           <ConfirmButton label="Log out everywhere" confirm="Yes, log out everywhere" onConfirm={everywhere} />
         </div>
