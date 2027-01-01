@@ -8,6 +8,10 @@ services:
     image: ghcr.io/dev-perceptric/morningtelos-web:latest
     pull_policy: always
     restart: unless-stopped
+    # A deploy waits this long for replies and jobs in progress to finish, then stops the app. Nobody can use the app
+    # meanwhile, so it's short: a reply cut off after it gets a Retry button. deploy-web.sh sets the same for an older
+    # copy of this file.
+    stop_grace_period: 30s
     # Server-side calls to the database go straight to this VPS (Traefik), not out through public DNS.
     # A first lookup made before db.morningtelos.com existed stayed cached for an hour and broke the worker.
     extra_hosts:
@@ -121,10 +125,12 @@ services:
         sleep 60;
         done
 
-  # Nightly database backup to R2 at 03:17 UTC, and every Sunday after it a check that the newest backup is there,
+  # Nightly backup to R2 at 03:17 UTC: the database, the files people uploaded (read from Supabase Storage) and, with
+  # automations on, the Activepieces database. Every Sunday after it a check that the newest backup is there,
   # recent and whole (web/scripts/backup-cron.ts). The image is web/Dockerfile.backup: Node 22 and pg_dump 17.
   # It joins the Supabase project's network (sb-morningtelos) and reaches Postgres as db:5432 through
-  # BACKUP_DATABASE_URL. It gets only the backup keys, and the web app never gets them (web/tests/deploy.test.ts).
+  # BACKUP_DATABASE_URL. The web app never gets the backup keys (web/tests/deploy.test.ts). deploy-web.sh adds the file
+  # and Activepieces settings when this file on the server is an older copy.
   # The private key that reads backups is never on this server: the full restore test runs in GitHub Actions
   # (.github/workflows/restore-test.yml). To run one now and read the log:
   #   docker compose -f deploy/web-compose.yml run --rm backup node scripts/backup.ts
@@ -134,8 +140,14 @@ services:
     pull_policy: always
     restart: unless-stopped
     init: true
-    networks: [sb-morningtelos]
+    networks: [sb-morningtelos, automations]
+    extra_hosts:
+      - "db.morningtelos.com:host-gateway"
     environment:
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      SUPABASE_SECRET_KEY: ${SUPABASE_SECRET_KEY:-}
+      ACTIVEPIECES_URL: ${ACTIVEPIECES_URL:-}
+      AP_POSTGRES_PASSWORD: ${AP_POSTGRES_PASSWORD:-}
       BACKUP_DATABASE_URL: ${BACKUP_DATABASE_URL:-}
       BACKUP_PUBLIC_KEY: ${BACKUP_PUBLIC_KEY:-}
       BACKUP_PING_URL: ${BACKUP_PING_URL:-}

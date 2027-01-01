@@ -75,6 +75,27 @@ export function reopenWorkspace(db: SupabaseClient, ws: string) {
   });
 }
 
+/**
+ * Removes every file a deleted workspace left in storage. deleted_workspace_files (supabase/067_delete_files.sql) lists
+ * nothing while the workspace exists, so a live workspace's files are safe here. Throws when storage is down.
+ */
+export async function removeFiles(db: SupabaseClient, ws: string) {
+  let last = "";
+  for (;;) {
+    const { data, error } = await db.rpc("deleted_workspace_files", { p_ws: ws });
+    if (error) throw new Error(`Could not list the files left to delete: ${error.message}`);
+    const files = (data ?? []) as { bucket_id: string; name: string }[];
+    if (!files.length) return;
+    const first = `${files[0].bucket_id}/${files[0].name}`;
+    if (first === last) throw new Error("Storage didn't delete a file it was asked to.");
+    last = first;
+    for (const bucket of new Set(files.map((f) => f.bucket_id))) {
+      const { error } = await db.storage.from(bucket).remove(files.filter((f) => f.bucket_id === bucket).map((f) => f.name));
+      if (error) throw new Error(`Could not delete files: ${error.message}`);
+    }
+  }
+}
+
 async function planOf(db: SupabaseClient, ws: string): Promise<PlanFields | null> {
   const { data, error } = await db.from("workspaces").select("plan, status, trial_ends_at").eq("id", ws).maybeSingle();
   if (error) throw new Error(error.message);
@@ -91,8 +112,8 @@ export async function afterPlanChange(db: SupabaseClient, ws: string, fetcher: t
   return action;
 }
 
-/** The revoke_keys and remove_brand job handlers for the worker. */
-export function brandJobHandlers(db: SupabaseClient, fetcher: typeof fetch = fetch): Record<"revoke_keys" | "remove_brand", Handler> {
+/** The worker's handlers for what a closed workspace leaves behind: its brands, and a deleted one's files. */
+export function brandJobHandlers(db: SupabaseClient, fetcher: typeof fetch = fetch): Record<"revoke_keys" | "remove_brand" | "delete_files", Handler> {
   const deps = {
     partner: (product: Product) => partnerFor(product, process.env, fetcher),
     holders: async (product: Product, brandId: string) => {
@@ -111,7 +132,14 @@ export function brandJobHandlers(db: SupabaseClient, fetcher: typeof fetch = fet
       if (error) throw new Error(`Could not save the ${product} service: ${error.message}`);
     },
   };
-  return { revoke_keys: (job) => revokeKeysJob(job, deps), remove_brand: (job) => removeBrandJob(job, deps) };
+  return {
+    revoke_keys: (job) => revokeKeysJob(job, deps),
+    remove_brand: (job) => removeBrandJob(job, deps),
+    delete_files: async (job) => {
+      await removeFiles(db, String(job.payload.workspace_id));
+      return { status: "done" };
+    },
+  };
 }
 
 /** The daily expire_trials job: close the brands of every trial that ended without a plan (Stripe sends nothing then). */

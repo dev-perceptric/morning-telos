@@ -269,6 +269,50 @@ test("delete: remove_brand leaves a brand alone that another workspace holds now
   assert.ok(brands.has("aw.test-brand"));
 });
 
+// ─────────────── a deleted workspace's files (supabase/067_delete_files.sql) ───────────────
+
+const OTHER = "11111111-2222-4333-8444-888888888888";
+/** One file in each workspace, and deleted_workspace_files the way the SQL answers it, two rows at a time. */
+function withFiles() {
+  for (const ws of [WS, OTHER]) for (const n of ["a", "b", "c"]) db.objects.set(`chat-files/${ws}/${n}/menu.pdf`, { bytes: new Uint8Array(1), contentType: "application/pdf" });
+  db.rpcs.deleted_workspace_files = ({ p_ws }) =>
+    db.tables.workspaces.some((w) => w.id === p_ws)
+      ? []
+      : [...db.objects.keys()].map((k) => ({ bucket_id: k.slice(0, k.indexOf("/")), name: k.slice(k.indexOf("/") + 1) })).filter((f) => f.name.startsWith(`${p_ws}/`)).slice(0, 2);
+}
+const filesLeft = (ws: string) => [...db.objects.keys()].filter((k) => k.startsWith(`chat-files/${ws}/`)).length;
+
+test("delete: the workspace's uploaded files go at once, and nobody else's do", async () => {
+  withFiles();
+  assert.equal((await deleteWs()).status, 200);
+  assert.equal(filesLeft(WS), 0);
+  assert.equal(filesLeft(OTHER), 3);
+});
+
+test("delete: storage being down doesn't block the delete, and the queued job removes the files later", async () => {
+  withFiles();
+  db.store.failRemove = "Storage is down";
+  assert.equal((await deleteWs()).status, 200);
+  assert.deepEqual(db.tables.workspaces, []);
+  assert.equal(filesLeft(WS), 3);
+  // The row the delete trigger queues.
+  db.tables.jobs = [{ id: 1, kind: "delete_files", workspace_id: null, payload: { workspace_id: WS }, run_at: new Date(0).toISOString(), attempts: 0, max_attempts: 50 }];
+  db.store.failRemove = "Storage is down";
+  assert.deepEqual(await tick(), { claimed: 1, done: 0, retry: 1, failed: 0 });
+  timePasses();
+  assert.deepEqual(await tick(), { claimed: 1, done: 1, retry: 0, failed: 0 });
+  assert.equal(filesLeft(WS), 0);
+  assert.equal(filesLeft(OTHER), 3);
+});
+
+test("delete_files: a file that storage says is removed but isn't gets another try, never an endless loop", async () => {
+  withFiles();
+  db.tables.workspaces = [];
+  db.rpcs.deleted_workspace_files = () => [{ bucket_id: "chat-files", name: `${WS}/stuck/x.pdf` }];
+  db.tables.jobs = [{ id: 1, kind: "delete_files", workspace_id: null, payload: { workspace_id: WS }, run_at: new Date(0).toISOString(), attempts: 0, max_attempts: 50 }];
+  assert.deepEqual(await tick(), { claimed: 1, done: 0, retry: 1, failed: 0 });
+});
+
 // ─────────────── cancel and come back ───────────────
 
 test("cancel: a subscription that ends revokes keys and queues removal; coming back cancels it and makes fresh keys", async () => {

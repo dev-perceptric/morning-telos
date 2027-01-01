@@ -5,6 +5,11 @@
 # GitHub Actions calls it over SSH on every push to main (.github/workflows/build-images.yml, job "deploy"), as
 # "deploy-web.sh <commit>". By hand: ./deploy-web.sh, or ./deploy-web.sh <commit> to put the site on that commit.
 #
+# Something wrong with the new version? ./deploy-web.sh rollback puts the app back on the version that ran before it, in
+# seconds, and ./deploy-web.sh rollback dry-run only says which one that is. From GitHub: gh workflow run rollback.yml
+# (.github/workflows/rollback.yml). The website and the database stay as they are: database changes only add, so the
+# earlier version still works with them. The next deploy ships main again, so undo the change there too.
+#
 # Setup, once, on the server:
 #   1. Keep this file next to the app's compose file (docker-compose.yml, or web-compose.yml from this repo), with the
 #      app's keys in a .env file in the same folder.
@@ -32,6 +37,17 @@ if [ -z "${GIVEN_KEYS:-}" ] && [ ! -t 0 ]; then
 fi
 export GIVEN_KEYS="${GIVEN_KEYS:-}"
 unset GIVEN_MOLTSETS_KEY
+# "rollback" and "dry-run", typed by hand or sent over SSH.
+ROLLBACK="" DRY_RUN=""
+for word in ${SSH_ORIGINAL_COMMAND:-} "$@"; do
+  case "$word" in rollback) ROLLBACK=1 ;; dry-run) DRY_RUN=1 ;; esac
+done
+# Nothing has been restarted yet when this runs.
+stop_deploy() {
+  echo "deploy: STOPPED. $1" >&2
+  echo "deploy: the new version was not started. The one that was running still is." >&2
+  exit 1
+}
 # The value GitHub gave for one name, or nothing. Words are split on spaces only, never expanded.
 given() {
   local word words
@@ -72,14 +88,25 @@ if [ -z "$SERVICE" ]; then
 fi
 # The compose file on the server may be older than this repo's and miss the keys GitHub sends, and the deploy user
 # can't edit it. So a small file of its own (KEYS_OVERRIDE) goes on top, passing each of GIVEN_NAMES and SERVER_NAMES to the app from
-# this script's environment, like web-compose.yml does. It holds names only, never a value.
+# this script's environment, like web-compose.yml does. It holds names only, never a value. It also gives the app time to
+# finish what it's doing when it's stopped, and with "backup" as $2, gives the backup service what it needs to copy
+# uploaded files and the Activepieces database.
+BACKUP_NAMES="SUPABASE_URL SUPABASE_SECRET_KEY ACTIVEPIECES_URL AP_POSTGRES_PASSWORD"
 write_keys_override() {
   local name
   { echo "# Written by deploy-web.sh on every deploy. It passes the keys GitHub sends to the app. Names only."
     echo "services:"
     echo "  $SERVICE:"
+    echo "    stop_grace_period: 30s"
     echo "    environment:"
     for name in $GIVEN_NAMES $SERVER_NAMES; do printf '      %s: ${%s:-}\n' "$name" "$name"; done
+    if [ "${2:-}" = backup ]; then
+      echo "  backup:"
+      echo "    networks: [automations]"
+      echo "    extra_hosts: [\"db.morningtelos.com:host-gateway\"]"
+      echo "    environment:"
+      for name in $BACKUP_NAMES; do printf '      %s: ${%s:-}\n' "$name" "$name"; done
+    fi
   } > "$1"
 }
 KEYS_OVERRIDE=${KEYS_OVERRIDE:-$HOME/.morningtelos/keys-override.yml}
@@ -89,11 +116,19 @@ if ! write_keys_override "$KEYS_OVERRIDE" 2>/dev/null; then
   write_keys_override "$KEYS_OVERRIDE"
 fi
 COMPOSE+=(-f "$KEYS_OVERRIDE")
+if grep -Eq '^  backup:[[:space:]]*$' "$FILE"; then
+  write_keys_override "$KEYS_OVERRIDE" backup
+  # A compose file without the automations network can't take that part. The app matters more, so go on without it.
+  if ! "${COMPOSE[@]}" config -q >/dev/null 2>&1; then
+    echo "deploy: $FILE is too old for the backup's file and Activepieces settings. Copy deploy/web-compose.yml over it." >&2
+    write_keys_override "$KEYS_OVERRIDE"
+  fi
+fi
 # The app's image, as the compose file names it, to run the update with.
 IMAGE=$(awk -v svc="$SERVICE" '/^  [A-Za-z0-9_.-]+:[[:space:]]*$/{cur=$1; sub(":","",cur)} cur==svc && /^    image:/{print $2; exit}' "$FILE")
 
 # Pulled already when an older copy of this script handed over to this one.
-if [ -z "${DEPLOY_TMP:-}" ]; then
+if [ -z "${DEPLOY_TMP:-}" ] && [ -z "$ROLLBACK" ]; then
   echo "deploy: pulling images"
   "${COMPOSE[@]}" pull
 fi
@@ -101,7 +136,7 @@ fi
 # This script keeps itself current: every new image carries the newest copy (deploy-web.sh). If it differs from this
 # one, run that one instead, so a change to the deploy needs nothing done on the server. The copy on disk is replaced
 # too when this user may write it.
-if [ -z "${DEPLOY_TMP:-}" ] && [ -n "$IMAGE" ]; then
+if [ -z "${DEPLOY_TMP:-}" ] && [ -z "$ROLLBACK" ] && [ -n "$IMAGE" ]; then
   NEW=$(mktemp)
   if docker run --rm --entrypoint cat "$IMAGE" deploy-web.sh > "$NEW" 2>/dev/null && head -n 1 "$NEW" | grep -q '^#!' && ! cmp -s "$NEW" "$SELF"; then
     cp "$NEW" "$SELF" 2>/dev/null || true
@@ -111,8 +146,45 @@ if [ -z "${DEPLOY_TMP:-}" ] && [ -n "$IMAGE" ]; then
   rm -f "$NEW"
 fi
 
+# The image the app ran before this deploy stays on the server under this name, for a rollback.
+PREVIOUS="${IMAGE%:*}:previous"
+keep_previous() {
+  local app running newest
+  app=$("${COMPOSE[@]}" ps -q "$SERVICE" 2>/dev/null | head -n 1)
+  [ -n "$app" ] || return 0
+  running=$(docker inspect -f '{{.Image}}' "$app" 2>/dev/null) || return 0
+  newest=$(docker image inspect -f '{{.Id}}' "$IMAGE" 2>/dev/null) || return 0
+  [ -n "$running" ] && [ "$running" != "$newest" ] || return 0
+  docker tag "$running" "$PREVIOUS" && echo "deploy: kept the running version for a rollback" || true
+}
+commit_of() { docker image inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$1" 2>/dev/null | sed -n 's/^GIT_COMMIT=//p' | head -n 1; }
+roll_back() {
+  local app commit file
+  if ! docker image inspect -f '{{.Id}}' "$PREVIOUS" >/dev/null 2>&1; then
+    echo "deploy: there's no earlier version on this server yet. Each deploy of a new version keeps the one before it." >&2
+    return 1
+  fi
+  commit=$(commit_of "$PREVIOUS")
+  app=$("${COMPOSE[@]}" ps -q "$SERVICE" 2>/dev/null | head -n 1)
+  if [ -n "$app" ] && [ "$(docker inspect -f '{{.Image}}' "$app")" = "$(docker image inspect -f '{{.Id}}' "$PREVIOUS")" ]; then
+    echo "deploy: the app already runs the earlier version, ${commit:-unknown commit}. Nothing to do."
+    return 0
+  fi
+  if [ -n "$DRY_RUN" ]; then
+    echo "deploy: a rollback would start ${commit:-unknown commit}. Nothing changed."
+    return 0
+  fi
+  echo "deploy: going back to ${commit:-unknown commit}"
+  file=$(mktemp --suffix=-rollback.yml)
+  printf 'services:\n  %s:\n    image: %s\n    pull_policy: never\n' "$SERVICE" "$PREVIOUS" > "$file"
+  "${COMPOSE[@]}" -f "$file" up -d --no-deps "$SERVICE"
+  rm -f "$file"
+  echo "deploy: done. The next deploy ships main again, so undo the change there too."
+}
+
 # New tables first, then the code that reads them. The new image runs scripts/migrate.mjs, which runs only the SQL
-# files this database hasn't had yet. If one fails, stop here: the old app keeps running on the old tables.
+# files this database hasn't had yet. If that can't happen or fails, stop here: the old app keeps running on the old
+# tables, and code that needs a new one never starts without it.
 # The database is found here, with no setup: the Supabase Postgres container (image supabase/postgres) on the app's
 # own Docker networks or on the Supabase stack's network (sb-morningtelos, or MIGRATE_DB_NETWORK in .env), with the
 # password that container was started with. The update runs on that network, as Supabase's admin role (or
@@ -135,27 +207,31 @@ find_db() {
   echo "$found"
 }
 
-if [ -n "${MIGRATE_DATABASE_URL:-}" ]; then
-  echo "deploy: updating the database"
-  "${COMPOSE[@]}" run --rm --no-deps -e MIGRATE_DATABASE_URL "$SERVICE" node scripts/migrate.mjs
-else
-  DB=$(find_db)
-  if [ -n "$DB" ] && [ "${DB// /}" = "$DB" ] && [ -n "$IMAGE" ]; then
-    PGHOST=${DB%@*} PGPORT=5432 PGDATABASE=postgres
-    PGPASSWORD=$(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$PGHOST" | sed -n 's/^POSTGRES_PASSWORD=//p' | head -n 1)
-    export PGHOST PGPORT PGDATABASE PGPASSWORD
-    if [ -n "$PGPASSWORD" ]; then
-      echo "deploy: updating the database"
-      migrate() { docker run --rm --network "${DB#*@}" -e PGHOST -e PGPORT -e PGDATABASE -e PGPASSWORD -e PGUSER="$1" "$IMAGE" node scripts/migrate.mjs; }
-      # Supabase's admin role first; an older stack's postgres role if that sign-in is refused.
-      migrate "${MIGRATE_DB_USER:-supabase_admin}" || { [ -z "${MIGRATE_DB_USER:-}" ] && migrate postgres; }
-    else
-      echo "deploy: found $PGHOST but not its password. Skipping database updates." >&2
-    fi
-  else
-    echo "deploy: couldn't find the app's database (no single supabase/postgres container on its network or on $DB_NETWORK). Skipping database updates. Set MIGRATE_DATABASE_URL in .env to point at it." >&2
+update_database() {
+  local db
+  if [ -n "${MIGRATE_DATABASE_URL:-}" ]; then
+    echo "deploy: updating the database"
+    "${COMPOSE[@]}" run --rm --no-deps -e MIGRATE_DATABASE_URL "$SERVICE" node scripts/migrate.mjs ||
+      stop_deploy "The database update failed (see above)."
+    return 0
   fi
-fi
+  db=$(find_db)
+  [ -n "$db" ] || stop_deploy "Couldn't find the app's database: no supabase/postgres container on its network or on $DB_NETWORK. Is it running? If it's on another network, set MIGRATE_DB_NETWORK in .env, or set MIGRATE_DATABASE_URL to point at it."
+  [ "${db// /}" = "$db" ] || stop_deploy "Found more than one database ($db). Set MIGRATE_DATABASE_URL in .env to say which one is the app's."
+  PGHOST=${db%@*} PGPORT=5432 PGDATABASE=postgres
+  PGPASSWORD=$(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$PGHOST" | sed -n 's/^POSTGRES_PASSWORD=//p' | head -n 1)
+  export PGHOST PGPORT PGDATABASE PGPASSWORD
+  [ -n "$PGPASSWORD" ] || stop_deploy "Found the database $PGHOST but not its password. Set MIGRATE_DATABASE_URL in .env."
+  echo "deploy: updating the database"
+  migrate() { docker run --rm --network "${db#*@}" -e PGHOST -e PGPORT -e PGDATABASE -e PGPASSWORD -e PGUSER="$1" "$IMAGE" node scripts/migrate.mjs; }
+  if [ -n "${MIGRATE_DB_USER:-}" ]; then
+    migrate "$MIGRATE_DB_USER" || stop_deploy "The database update failed as $MIGRATE_DB_USER (see above)."
+  else
+    # Supabase's admin role first; an older stack's postgres role if that sign-in is refused.
+    migrate supabase_admin || migrate postgres || stop_deploy "The database update failed (see above)."
+  fi
+}
+[ -n "$ROLLBACK" ] || update_database
 # Stripe. A key from GitHub (secret STRIPE_SECRET_KEY, through take_given_keys) wins: that's Morning Telos's own account.
 # When there is none and this app's .env has no Stripe key, take it from another app on this server that has one: the old app
 # (service "app" in the website's compose project, docker-compose.yml) first, then Arrowsterr's or Omniscient's web app,
@@ -314,11 +390,16 @@ setup_telegram() {
   return 0
 }
 load_saved_stripe
+if [ -n "$ROLLBACK" ]; then
+  roll_back
+  exit
+fi
 take_given_keys
 copy_stripe_key
 setup_stripe
 copy_moltsets_key
 
+keep_previous
 echo "deploy: restarting what changed"
 "${COMPOSE[@]}" up -d
 # After the restart, so the bot points at an app that has the route.
@@ -380,8 +461,19 @@ refresh_site() {
   fi
   (cd "$dir" && docker compose -p "$project" "${args[@]}" -f "$override" up -d --no-deps --force-recreate web)
 }
+# The watchdog (deploy/watchdog.sh) runs next to the website and downloads its script when it starts. A restart gives it
+# the newest one. It waits 4 minutes before its first look, so a deploy never sets it off.
+restart_watchdog() {
+  local site project c
+  site=$(docker ps -aq --filter "label=traefik.http.routers.morningtelos.rule" | head -n 1)
+  [ -n "$site" ] || return 0
+  project=$(docker inspect -f '{{index .Config.Labels "com.docker.compose.project"}}' "$site")
+  c=$(docker ps -aq --filter "label=com.docker.compose.project=$project" --filter "label=com.docker.compose.service=watchdog" | head -n 1)
+  if [ -n "$c" ]; then docker restart "$c" >/dev/null; else echo "deploy: no watchdog container, so nobody gets an email when the app is down." >&2; fi
+}
 echo "deploy: refreshing the website to $SITE_REF"
 refresh_site || SITE_FAILED=1
+restart_watchdog || echo "deploy: couldn't restart the watchdog" >&2
 
 # Setup report: what the live app is missing, so a gap shows in every deploy's log. It only reads, never fails the
 # deploy, and prints names and counts, never a value. This repo is public, so its Actions logs are too: errors are
@@ -402,6 +494,11 @@ setup_report() {
     done < <(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$app")
     echo "report: app keys set: $set_count"
     echo "report: app keys empty:${empty:- none}"
+  fi
+  app=$("${COMPOSE[@]}" ps -aq backup 2>/dev/null | head -n 1)
+  if [ -n "$app" ]; then
+    empty=$(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$app" | sed -n 's/^\([A-Z][A-Z0-9_]*\)=$/ \1/p' | tr -d '\n')
+    echo "report: backup keys empty:${empty:- none}"
   fi
   [ -n "${PGHOST:-}" ] && [ -n "${PGPASSWORD:-}" ] || { echo "report: no database access, skipping its counts"; return 0; }
   sql=$(cat <<'SQL'

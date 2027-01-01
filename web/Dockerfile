@@ -44,4 +44,5 @@ COPY --from=build /app/src/lib/plans.ts /app/src/lib/stripeWebhook.ts /app/src/l
 COPY --from=build /app/deploy-web.sh ./deploy-web.sh
 USER web
 EXPOSE 3000
-CMD ["npx", "next", "start", "-p", "3000"]
+# Next itself is the container's main process, so it hears docker's stop signal and finishes the replies in progress.
+CMD ["node", "node_modules/next/dist/bin/next", "start", "-p", "3000"]

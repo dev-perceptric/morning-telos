@@ -24,6 +24,7 @@ import { teamEmailJobHandlers } from "@/lib/teamEmailServer";
 import { smsJobHandlers } from "@/lib/smsServer";
 import { slackJobHandlers } from "@/lib/slackServer";
 import { telegramJobHandlers } from "@/lib/telegramServer";
+import { markWorkerTick } from "@/lib/workerTick";
 
 // One worker tick: claim the jobs that are due (supabase/006_jobs.sql) and run them a few at a time.
 // Copied from Arrowsterr's and Omniscient's /api/worker.
@@ -185,6 +186,7 @@ export async function POST(request: Request) {
     while (Date.now() < until) {
       const { data, error } = await db.rpc("claim_jobs", { n: 1, lease: LEASE });
       if (error) problem = error.message;
+      else markWorkerTick();
       const job = ((data ?? []) as ClaimedJob[])[0];
       if (!job) return;
       counts.claimed++;
