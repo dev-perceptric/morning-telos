@@ -1,8 +1,7 @@
 "use client";
 
 // Settings > Text Telos > Slack: an admin taps Add to Slack, then each member links their own Slack account with a
-// one-time code and messages the team there (src/lib/slack.ts, POST /api/slack/link, supabase/060_slack.sql). Only
-// Morning Telos staff see it for now.
+// one-time code and messages the team there (src/lib/slack.ts, POST /api/slack/link, supabase/060_slack.sql).
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useRef, useState } from "react";
@@ -13,7 +12,6 @@ import { ArtChat } from "./HowItWorks";
 import { Icon } from "./icons";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
-import { useIsStaff } from "./Staff";
 import { ErrorText } from "./ui";
 
 type Status = { ready: boolean; team: string | null; open: string | null; linked: boolean };
@@ -24,10 +22,6 @@ const TOAST_MS = 6000;
 const API = "/api/slack/link";
 
 export function SlackSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
-  return useIsStaff(sb) ? <SlackCard sb={sb} ws={ws} /> : null;
-}
-
-function SlackCard({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
   const [s, setS] = useState<Status | null>(null);
   const [code, setCode] = useState("");
   const [copied, setCopied] = useState(false);

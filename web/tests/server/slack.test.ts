@@ -1,5 +1,5 @@
 // Messaging the team in Slack on the server (src/lib/slackServer.ts, /api/slack/link): a real turn with a fake Slack,
-// database and Claude. What a channel's turn can see, what a direct message's turn can, one run per job, and staff only.
+// database and Claude. What a channel's turn can see, what a direct message's turn can, one run per job, and who may connect.
 // Run with: node --conditions=react-server --test tests/server/*.test.ts (part of npm test).
 import assert from "node:assert/strict";
 import { randomBytes } from "node:crypto";
@@ -12,7 +12,6 @@ import { auth } from "./stubs/serverAuth.ts";
 
 register("./tsResolve.mjs", import.meta.url);
 process.env.SEALING_KEYS = `t1:${randomBytes(32).toString("base64")}`;
-process.env.STAFF_EMAILS = "ana@telos.test";
 const HEX = "0123456789abcdef0123456789abcdef";
 Object.assign(process.env, { SLACK_CLIENT_ID: "111.222", SLACK_CLIENT_SECRET: HEX, SLACK_SIGNING_SECRET: HEX });
 
@@ -58,7 +57,7 @@ beforeEach(() => {
   const soon = new Date(Date.now() + 5 * 864e5).toISOString();
   Object.assign(db.tables, {
     workspaces: [{ id: WS, name: "Ana's Bakery", website: null, plan: "trial", status: "trialing", trial_ends_at: soon, period_start: new Date().toISOString() }],
-    workspace_members: [{ workspace_id: WS, user_id: ANA, role: "owner", email: "ana@telos.test" }],
+    workspace_members: [{ workspace_id: WS, user_id: ANA, role: "owner", email: "ana@bakery.test" }],
     slack_teams: [{ workspace_id: WS, team_id: TEAM, team_name: "Bakery", app_id: "A0APP", bot_user: "U0BOT", token_sealed: seal(TOKEN, `slack:${TEAM}`) }],
     slack_people: [{ team_id: TEAM, workspace_id: WS, slack_user: "U0ANA", user_id: ANA, thread_id: null, thread_at: null }],
     slack_threads: [{ team_id: TEAM, workspace_id: WS, channel: "C1", root_ts: "10.1", thread_id: CHAT }],
@@ -81,7 +80,7 @@ beforeEach(() => {
   db.rpcs.ai_spend = () => 0;
   db.rpcs.slack_waits = () => false;
   auth.db = db;
-  auth.emails = new Map([[ANA, "ana@telos.test"]]);
+  auth.emails = new Map([[ANA, "ana@bakery.test"]]);
   auth.roles = new Map([[`${ANA}:${WS}`, "owner"]]);
 });
 
@@ -170,7 +169,7 @@ test("the token is sealed for its own Slack, and disconnecting cancels it", asyn
 const post = (user: string, action: string) =>
   route.POST(new Request("https://app.test/api/slack/link", { method: "POST", headers: { Authorization: `Bearer ${user}` }, body: JSON.stringify({ workspaceId: WS, action }) }));
 
-test("only staff for now, the state goes in a cookie scripts can't read, and status never holds the token", async () => {
+test("any customer's admin can connect, outsiders and editors can't, the state goes in a cookie scripts can't read, and status never holds the token", async () => {
   db.rpcs.slack_code_start = () => "ok";
   const res = await post(ANA, "install");
   const { url } = (await res.json()) as { url: string };
@@ -179,6 +178,17 @@ test("only staff for now, the state goes in a cookie scripts can't read, and sta
   for (const flag of ["HttpOnly", "Secure", "SameSite=Lax", "Path=/api/slack"]) assert.ok(cookie.includes(flag), flag);
   const status = await (await post(ANA, "status")).text();
   assert.ok(status.includes("Bakery") && !status.includes("v2.") && !status.includes("xoxb"));
-  auth.emails.set(ANA, "ana@customer.test");
-  for (const action of ["status", "install", "link", "disconnect"]) assert.equal((await post(ANA, action)).status, 404, action);
+  // An editor links their own account, and only an admin changes the connection.
+  auth.roles.set(`${ANA}:${WS}`, "editor");
+  for (const [action, want] of [["status", 200], ["link", 200], ["install", 403], ["disconnect", 403]] as const) assert.equal((await post(ANA, action)).status, want, action);
+  // Someone from another workspace, and someone who isn't signed in, get nothing and change nothing.
+  const other = "bbbbbbbb-2222-4333-8444-000000000002";
+  auth.emails.set(other, "bo@other.test");
+  for (const user of [other, "nobody"])
+    for (const action of ["status", "install", "link", "unlink", "disconnect"]) {
+      const out = await post(user, action);
+      assert.ok([401, 403, 404].includes(out.status), `${action} ${out.status}`);
+      assert.ok(!(await out.text()).includes("Bakery"), action);
+    }
+  assert.deepEqual([db.tables.slack_teams.length, db.tables.slack_people.length], [1, 1]);
 });

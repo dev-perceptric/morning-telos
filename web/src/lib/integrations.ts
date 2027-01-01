@@ -33,7 +33,7 @@ export const TILE_GROUPS: { id: TileGroup; label: string }[] = [...GROUPS.map((g
 export const OWN_TILES: (Tile & { id: OwnId })[] = [
   { id: "social", name: "Social accounts", blurb: "Instagram, Facebook, LinkedIn and more, so Telos can post for you.", group: "social", kind: "own", agents: ["social"], path: "/settings/social", icon: "team" },
   { id: "team_email", name: "Email Telos", blurb: "An address that sends email straight to Telos.", group: "reach", kind: "own", agents: [], path: "/settings/email", icon: "mail" },
-  { id: "text", name: "Text and Telegram", blurb: "Text Telos from your phone, and hear back when something needs you.", group: "reach", kind: "own", agents: [], path: "/settings/text", icon: "message" },
+  { id: "text", name: "Slack, text and Telegram", blurb: "Message Telos where you already talk, and get the answer there.", group: "reach", kind: "own", agents: [], path: "/settings/text", icon: "message" },
   { id: "extension", name: "Chrome extension", blurb: "Send any web page to Telos in one click.", group: "reach", kind: "own", agents: [], path: "/settings/extension", icon: "puzzle" },
   { id: "mcp", name: "Claude and ChatGPT", blurb: "Reach Telos from the AI apps you already use.", group: "reach", kind: "own", agents: [], path: "/settings/connected", icon: "shield" },
 ];
