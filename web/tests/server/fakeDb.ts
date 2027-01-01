@@ -122,9 +122,9 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
     return { data: fn(args), error: null };
   }
 
-  /** Supabase Storage: "<bucket>/<path>" → the file. failUpload makes the next upload fail. */
+  /** Supabase Storage: "<bucket>/<path>" → the file. failUpload makes the next upload fail, and failRemove the next remove. */
   const objects = new Map<string, { bytes: Uint8Array; contentType: string }>();
-  const store = { failUpload: "" };
+  const store = { failUpload: "", failRemove: "" };
   const storage = {
     from: (bucket: string) => ({
       upload: async (path: string, body: Uint8Array, o: { contentType?: string; upsert?: boolean } = {}) => {
@@ -142,6 +142,15 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
         const f = objects.get(`${bucket}/${path}`);
         if (!f) return { data: null, error: { message: "Object not found" } };
         return { data: new Blob([f.bytes], { type: f.contentType }), error: null };
+      },
+      remove: async (paths: string[]) => {
+        if (store.failRemove) {
+          const message = store.failRemove;
+          store.failRemove = "";
+          return { data: null, error: { message } };
+        }
+        for (const p of paths) objects.delete(`${bucket}/${p}`);
+        return { data: paths.map((name) => ({ name })), error: null };
       },
     }),
   };

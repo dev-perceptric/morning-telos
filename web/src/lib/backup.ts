@@ -13,7 +13,7 @@ export const MIN_KEEP = 7;
 
 const DAY_MS = 86_400_000;
 const NAME_RE = /^morningtelos-(\d{4})-(\d{2})-(\d{2})T(\d{2})(\d{2})Z$/;
-const SUFFIX_RE = /\.(dump\.mtb|manifest\.json)$/;
+const SUFFIX_RE = /\.(dump\.mtb|manifest\.json|activepieces\.mtb)$/;
 
 // ---- Names ----
 
@@ -25,6 +25,8 @@ export function backupName(at: Date): string {
 
 export const dumpKey = (name: string, prefix = BACKUP_PREFIX) => `${prefix}${name}.dump.mtb`;
 export const manifestKey = (name: string, prefix = BACKUP_PREFIX) => `${prefix}${name}.manifest.json`;
+/** The Activepieces database (Archon's automations), dumped the same night. */
+export const activepiecesKey = (name: string, prefix = BACKUP_PREFIX) => `${prefix}${name}.activepieces.mtb`;
 
 const PREFIX_RE = /^[A-Za-z0-9._-]+(\/[A-Za-z0-9._-]+)*\/$/;
 
@@ -46,7 +48,7 @@ export function backupPrefix(env: Record<string, string | undefined>): string {
 function nameUnder(key: string, prefix: string): string | null {
   if (!key.startsWith(prefix) || key.slice(prefix.length).includes("/")) return null;
   const name = backupNameOf(key);
-  return name && (key === dumpKey(name, prefix) || key === manifestKey(name, prefix)) ? name : null;
+  return name && [dumpKey, manifestKey, activepiecesKey].some((keyOf) => key === keyOf(name, prefix)) ? name : null;
 }
 
 /** The backup name a bucket key belongs to, or null for any other file. */
@@ -101,6 +103,51 @@ export function backupsToDelete(keys: string[], now: Date, keepDays = KEEP_DAYS,
     .filter((name) => backupTime(name)!.getTime() < cutoff)
     .flatMap((name) => byName.get(name)!)
     .sort();
+}
+
+// ---- Uploaded files ----
+// Files people upload (chat attachments) live in Supabase Storage, outside the database. Each one is stored once, in
+// <prefix>files/, under a name made from its bucket and path, and every night's manifest lists the ones it has. The
+// app never changes a stored file, so one copy serves every night.
+
+/** A file in Supabase Storage, as FILES_SQL lists it. */
+export type StoredObject = { bucket: string; name: string; type: string | null; size: number | null };
+
+export const fileId = (f: { bucket: string; name: string }) => sha256Hex(`${f.bucket}/${f.name}`).slice(0, 32);
+export const fileObjectKey = (id: string, prefix = BACKUP_PREFIX) => `${prefix}files/${id}.mtb`;
+
+/** The ids of the files already in the bucket. */
+export function storedFileIds(keys: string[], prefix = BACKUP_PREFIX): string[] {
+  const start = `${prefix}files/`;
+  return keys.filter((k) => k.startsWith(start) && /^[0-9a-f]{32}\.mtb$/.test(k.slice(start.length))).map((k) => k.slice(start.length, -".mtb".length));
+}
+
+/** The stored files no kept backup lists any more, so a deleted file leaves the backups when its last night does. */
+export function filesToDelete(keys: string[], kept: Pick<Partial<Manifest>, "files">[], prefix = BACKUP_PREFIX): string[] {
+  const listed = new Set(kept.flatMap((m) => m.files ?? []));
+  return storedFileIds(keys, prefix).filter((id) => !listed.has(id)).map((id) => fileObjectKey(id, prefix));
+}
+
+/** One line of JSON per file in Supabase Storage. */
+export const FILES_SQL = `select json_build_object('bucket', bucket_id, 'name', name, 'type', metadata ->> 'mimetype', 'size', (metadata ->> 'size')::bigint)::text
+from storage.objects where bucket_id is not null and name is not null order by bucket_id, name`;
+
+export const parseFiles = (text: string) => text.split("\n").filter((l) => l.startsWith("{")).map((l) => JSON.parse(l) as StoredObject);
+
+/** Reads and writes files in Supabase Storage with the service key. */
+export function storageClient(url: string, key: string, fetchImpl: FetchLike = (u, init) => fetch(u, init as RequestInit)) {
+  const send = async (method: string, f: { bucket: string; name: string }, headers: Record<string, string> = {}, body?: Uint8Array) => {
+    const at = new URL(`${url.replace(/\/+$/, "")}/storage/v1/object/${[f.bucket, ...f.name.split("/")].map(encodeRfc3986).join("/")}`);
+    const r = await fetchImpl(at, { method, headers: { apikey: key, authorization: `Bearer ${key}`, ...headers }, body, signal: AbortSignal.timeout(60_000) });
+    if (!r.ok) throw new Error(`Storage ${method} failed (${r.status})`);
+    return r;
+  };
+  return {
+    get: async (f: { bucket: string; name: string }) => Buffer.from(await (await send("GET", f)).arrayBuffer()),
+    put: async (f: StoredObject, body: Uint8Array) => {
+      await send("POST", f, { "content-type": f.type ?? "application/octet-stream", "x-upsert": "true" }, body);
+    },
+  };
 }
 
 // ---- Settings ----
@@ -329,6 +376,18 @@ export type Manifest = {
   encryption: string;
   public_key: string;
   rows: Record<string, number>;
+  /** Who may use what (ACCESS_SQL). A backup without it was made before the access rules were saved in the dump. */
+  access?: string[];
+  /** The database's roles, so a restore can make the ones the rules name. */
+  roles?: string[];
+  /** The uploaded files this backup holds (fileId). A backup without it has none of them. */
+  files?: string[];
+  /** The Activepieces dump made the same night, or null when automations are off. */
+  activepieces?: { bytes: number; sha256: string } | null;
+  /** What didn't make it into this backup. */
+  problems?: string[];
+  /** Whether BACKUP_PING_URL was set, so somebody hears about a failed night. */
+  alerts?: boolean;
 };
 
 /** One line per table in public and auth: "schema.table count". Run with psql -XAt -F ' '. */
@@ -346,8 +405,9 @@ export function parseRowCounts(text: string): Record<string, number> {
   return rows;
 }
 
-/** Tables whose row counts must match after a restore: our own (public) and the sign-ins (auth.users). */
-const mustMatch = (table: string) => table.startsWith("public.") || table === "auth.users";
+/** Tables whose row counts must match after a restore: our own (public), and who can sign in and how. */
+const SIGN_IN_TABLES = new Set(["auth.users", "auth.identities", "auth.mfa_factors"]);
+const mustMatch = (table: string) => table.startsWith("public.") || SIGN_IN_TABLES.has(table);
 
 /** Compares a restore with the manifest. `bad` lists our tables that differ; `other` lists Supabase's own. */
 export function compareRows(expected: Record<string, number>, restored: Record<string, number>): { bad: string[]; other: string[] } {
@@ -360,6 +420,83 @@ export function compareRows(expected: Record<string, number>, restored: Record<s
   }
   return { bad, other };
 }
+
+// ---- Access rules ----
+// Who may run each function and use each table. They decide what a signed-out visitor can reach, so a restore that
+// loses them is not done. Our own objects only: everything in public that no extension made.
+
+const OURS = `n.nspname = 'public' and not exists (select 1 from pg_depend d where d.objid = o.oid and d.deptype = 'e')`;
+const API_ROLES = `select oid, rolname from pg_roles where rolname in ('anon', 'authenticated', 'service_role')`;
+
+/** One line per function, table, column rule and policy: "function public.f(uuid): authenticated, service_role". */
+export const ACCESS_SQL = `set search_path = '';
+with r as (${API_ROLES}), ours as (
+  select o.oid, o.relkind, o.relrowsecurity from pg_class o join pg_namespace n on n.oid = o.relnamespace where o.relkind in ('r', 'p', 'v', 'm', 'S') and ${OURS}
+)
+select 'function ' || o.oid::regprocedure || ': ' || coalesce((select string_agg(r.rolname, ', ' order by r.rolname) from r where has_function_privilege(r.oid, o.oid, 'execute')), 'nobody')
+  from pg_proc o join pg_namespace n on n.oid = o.pronamespace where ${OURS}
+union all
+select case t.relkind when 'S' then 'sequence ' else 'table ' end || t.oid::regclass || ': ' || coalesce((
+    select string_agg(r.rolname || ' ' || p.can, ', ' order by r.rolname) from r, lateral (
+      select string_agg(x, '+' order by x) can from unnest(case t.relkind when 'S' then array['usage', 'select'] else array['select', 'insert', 'update', 'delete', 'truncate'] end) x
+       where case t.relkind when 'S' then has_sequence_privilege(r.oid, t.oid, x) else has_table_privilege(r.oid, t.oid, x) end) p
+     where p.can is not null), 'nobody')
+  from ours t
+union all
+select 'column ' || t.oid::regclass || '.' || quote_ident(a.attname) || ': ' || string_agg(r.rolname || ' ' || lower(x.privilege_type), ', ' order by r.rolname, x.privilege_type)
+  from ours t join pg_attribute a on a.attrelid = t.oid cross join aclexplode(a.attacl) x join r on r.oid = x.grantee group by t.oid, a.attname
+union all
+select 'rows ' || t.oid::regclass || ': ' || case when t.relrowsecurity then 'protected' else 'open' end from ours t where t.relkind in ('r', 'p')
+union all
+select 'policy ' || quote_ident(schemaname) || '.' || quote_ident(tablename) || ' ' || policyname || ': ' || cmd || ' ' || permissive || ' ' || array_to_string(roles, ',') || ' ' || md5(coalesce(qual, '') || '/' || coalesce(with_check, ''))
+  from pg_policies where schemaname in ('public', 'storage')
+order by 1`;
+
+export const parseAccess = (text: string) => text.split("\n").filter((l) => /^(function|table|sequence|column|rows|policy) .+: ./.test(l));
+
+/** What differs between two sets of ACCESS_SQL lines. */
+export function accessProblems(expected: string[], restored: string[]): string[] {
+  const read = (lines: string[]) => new Map(lines.map((l) => [l.slice(0, l.lastIndexOf(": ")), l.slice(l.lastIndexOf(": ") + 2)]));
+  const [want, got] = [read(expected), read(restored)];
+  return [...new Set([...want.keys(), ...got.keys()])]
+    .sort()
+    .filter((k) => want.get(k) !== got.get(k))
+    .map((k) => `${k}: ${want.get(k) ?? "missing"} in the backup, ${got.get(k) ?? "missing"} restored`);
+}
+
+/** Takes every right on our objects away from visitors and signed-in people, before the right rules go on. */
+export const LOCK_SQL = ["tables", "sequences", "functions"].map((t) => `revoke all on all ${t} in schema public from public, anon, authenticated;`).join("\n");
+
+/** Writes the statements that give another database this one's rules (a fresh one built from supabase/*.sql). */
+export const RULES_SQL = `set search_path = '';
+with who as (select 0::oid as oid, 'public' as name union all select oid, quote_ident(rolname) from (${API_ROLES}) r), rules as (
+  select 'function ' || o.oid::regprocedure as thing, coalesce(o.proacl, acldefault('f', o.proowner)) as acl, '' as col from pg_proc o join pg_namespace n on n.oid = o.pronamespace where o.prokind <> 'p' and ${OURS}
+  union all
+  select case o.relkind when 'S' then 'sequence ' else 'table ' end || o.oid::regclass, coalesce(o.relacl, acldefault(case o.relkind when 'S' then 's' else 'r' end::"char", o.relowner)), ''
+    from pg_class o join pg_namespace n on n.oid = o.relnamespace where o.relkind in ('r', 'p', 'v', 'm', 'S') and ${OURS}
+  union all
+  select 'table ' || o.oid::regclass, a.attacl, ' (' || quote_ident(a.attname) || ')'
+    from pg_class o join pg_namespace n on n.oid = o.relnamespace join pg_attribute a on a.attrelid = o.oid where a.attacl is not null and ${OURS}
+)
+select sql from (
+  select 1 as step, 'revoke all on ' || thing || ' from public, anon, authenticated, service_role;' as sql from rules where col = ''
+  union all
+  select 2, 'grant ' || x.privilege_type || col || ' on ' || thing || ' to ' || who.name || ';' from rules cross join aclexplode(acl) x join who on who.oid = x.grantee
+) s order by step, sql`;
+
+/**
+ * Rights the restoring user hands out on everything it makes in public (Supabase sets these up in every new project).
+ * They would be added on top of the backup's rules. Each line has the statement that stops one and the one that puts
+ * it back after the load.
+ */
+export const DEFAULT_RIGHTS_SQL = `select format('alter default privileges in schema public revoke %1$s on %2$s from %3$s;', x.privilege_type, k.name, w.name) || '|' ||
+       format('alter default privileges in schema public grant %1$s on %2$s to %3$s;', x.privilege_type, k.name, w.name)
+  from pg_default_acl d join pg_namespace n on n.oid = d.defaclnamespace cross join aclexplode(d.defaclacl) x
+  join (values ('r', 'tables'), ('S', 'sequences'), ('f', 'functions'), ('T', 'types')) k (t, name) on k.t = d.defaclobjtype::text
+  cross join lateral (select case when x.grantee = 0 then 'public' else quote_ident(pg_get_userbyid(x.grantee)) end as name) w
+ where n.nspname = 'public' and pg_get_userbyid(d.defaclrole) = current_user and x.grantee <> d.defaclrole`;
+
+export const ROLES_SQL = `select rolname from pg_roles where rolname !~ '^pg_' order by 1`;
 
 // ---- Schedule (scripts/backup-cron.ts, the backup service in deploy/web-compose.yml) ----
 
@@ -402,6 +539,9 @@ export type BackupCheck = {
   /** The size of the backup before this one, from its manifest, or null for the first one. */
   previousBytes: number | null;
   maxAgeHours?: number;
+  /** Every key in the bucket folder, to see that the files and the Activepieces dump are there too. */
+  keys: string[];
+  prefix?: string;
 };
 
 /** What is wrong with the newest backup: none, recent, checksum, size, our tables. An empty list means it passed. */
@@ -425,5 +565,13 @@ export function backupProblems(c: BackupCheck): string[] {
   if (c.previousBytes && bytes < c.previousBytes * MIN_SIZE_RATIO) problems.push(`the file is ${bytes} bytes, less than half of the one before (${c.previousBytes})`);
   const empty = emptyKeyTables(m.rows ?? {});
   if (empty.length) problems.push(`no rows in ${empty.join(", ")}`);
+  const there = new Set(c.keys);
+  if (!m.files) problems.push("the uploaded chat files aren't in it");
+  const gone = (m.files ?? []).filter((id) => !there.has(fileObjectKey(id, c.prefix))).length;
+  if (gone) problems.push(`${gone} uploaded files it lists aren't in the bucket`);
+  if (m.activepieces === undefined) problems.push("the Activepieces database isn't in it");
+  if (m.activepieces && !there.has(activepiecesKey(c.name, c.prefix))) problems.push("its Activepieces dump isn't in the bucket");
+  problems.push(...(m.problems ?? []));
+  if (m.alerts === false) problems.push("BACKUP_PING_URL isn't set on the server, so nobody would hear about a failed night");
   return problems;
 }

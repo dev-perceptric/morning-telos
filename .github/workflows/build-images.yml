@@ -1,5 +1,9 @@
 # On every push to main that changes the app or the website, deploy both to the OVH server.
-# When web/ changed: build the app's Docker image and publish it to GitHub's container registry (ghcr.io).
+# When web/ differs from the version that is live: run its tests, then build the app's Docker image and publish it to
+# GitHub's container registry (ghcr.io). Comparing with the live version, not the push before, means an app change whose
+# own run was skipped or failed goes out with the next one.
+# Runs wait for each other. GitHub keeps only the newest waiting run, which ships everything merged before it.
+# To go back to the version before: gh workflow run rollback.yml
 # Then SSH in, run deploy/deploy-web.sh there (it restarts the app if its image changed and always refreshes the
 # website), wait until /api/version shows this commit, and check morningtelos.com serves this commit's site/.
 # To deploy by hand: Actions, Build images, Run workflow (or: gh workflow run build-images.yml).
@@ -40,27 +44,72 @@ permissions:
 
 concurrency:
   group: build-images-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   # Rebuild the app only when its code changed, so a website change doesn't restart the app.
   changes:
     runs-on: ubuntu-latest
     outputs:
-      app: ${{ (github.event_name == 'workflow_dispatch' && !inputs.site_only) || steps.filter.outputs.app == 'true' }}
+      app: ${{ steps.compare.outputs.app }}
     steps:
       - uses: actions/checkout@v4
-      - id: filter
-        uses: dorny/paths-filter@v3
         with:
-          filters: |
-            app:
-              - "web/**"
-              - "deploy/deploy-web.sh"
-              - ".github/workflows/build-images.yml"
+          fetch-depth: 0
+      - name: Compare with the live version
+        id: compare
+        env:
+          APP_URL: ${{ vars.APP_URL || 'https://chat.morningtelos.com' }}
+          ALWAYS: ${{ github.event_name == 'workflow_dispatch' && !inputs.site_only }}
+        run: |
+          live=$(curl -fsS -m 20 --retry 3 "$APP_URL/api/version" | sed -n 's/.*"commit":"\([0-9a-f]\{40\}\)".*/\1/p' || true)
+          app=true
+          if [ "$ALWAYS" = true ]; then
+            echo "Started by hand: building the app."
+          elif [ -z "$live" ] || ! git cat-file -e "$live^{commit}" 2>/dev/null; then
+            echo "Couldn't tell which version is live, so building the app."
+          elif git diff --quiet "$live" HEAD -- web deploy/deploy-web.sh .github/workflows/build-images.yml; then
+            echo "The live app, $live, already has everything in this commit."
+            app=false
+          else
+            echo "The app changed since the live version, $live."
+          fi
+          echo "app=$app" >> "$GITHUB_OUTPUT"
+
+  # The same checks as the web job in ci.yml. Nothing is published unless they pass.
+  test:
+    needs: changes
+    if: ${{ needs.changes.outputs.app == 'true' }}
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: mt
+          POSTGRES_PASSWORD: mt
+          POSTGRES_DB: mt
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U mt" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgres://mt:mt@localhost:5432/mt
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
 
   build:
-    needs: changes
+    needs: [changes, test]
     if: ${{ needs.changes.outputs.app == 'true' }}
     runs-on: ubuntu-latest
     strategy:
@@ -102,8 +151,8 @@ jobs:
 
   deploy:
     needs: [changes, build]
-    # Runs after a build, or with no build when only the website changed.
-    if: ${{ !cancelled() && needs.changes.result == 'success' && vars.DEPLOY_HOST != '' && (needs.build.result == 'success' || needs.build.result == 'skipped') }}
+    # Runs after a build, or with no build when only the website changed. Failed tests skip the build, and then nothing goes out.
+    if: ${{ !cancelled() && needs.changes.result == 'success' && vars.DEPLOY_HOST != '' && (needs.build.result == 'success' || (needs.build.result == 'skipped' && needs.changes.outputs.app == 'false')) }}
     runs-on: ubuntu-latest
     # One deploy at a time.
     concurrency:

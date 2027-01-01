@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { execFileSync, spawnSync } from "node:child_process";
+import { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import path from "node:path";
 import test from "node:test";
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8");
@@ -130,17 +132,20 @@ test("every backup-only key is in .env.example", () => {
   for (const key of BACKUP_ONLY) assert.ok(exampleKeys.includes(key), `${key} is missing from .env.example`);
 });
 
-test("the backup service gets the backup and R2 keys and nothing else", () => {
+/** What the backup service needs to copy uploaded files and the automations database. */
+const COPIED_KEYS = ["SUPABASE_URL", "SUPABASE_SECRET_KEY", "ACTIVEPIECES_URL", "AP_POSTGRES_PASSWORD"];
+
+test("the backup service gets the backup and R2 keys, what it copies, and nothing else", () => {
   const backup = service("backup");
-  assert.deepEqual(envKeys(backup).sort(), [...BACKUP_ONLY, ...R2_KEYS].sort());
+  assert.deepEqual(envKeys(backup).sort(), [...BACKUP_ONLY, ...R2_KEYS, ...COPIED_KEYS].sort());
   assert.match(backup, /image: ghcr\.io\/dev-perceptric\/morningtelos-backup:latest/);
   assert.match(backup, /restart: unless-stopped/);
   assert.match(backup, /init: true/);
   assert.doesNotMatch(backup, /ports:|labels:|traefik/);
 });
 
-test("the backup service reaches Postgres on the Supabase project's network", () => {
-  assert.match(service("backup"), /networks: \[sb-morningtelos\]/);
+test("the backup service reaches Postgres on the Supabase project's network, and Activepieces' database on its own", () => {
+  assert.match(service("backup"), /networks: \[sb-morningtelos, automations\]/);
   assert.match(compose, /\nnetworks:\n  sb-morningtelos:\n    external: true\n/);
   assert.doesNotMatch(service("web-new"), /networks:/);
 });
@@ -179,11 +184,28 @@ test("the backup image copies every file the backup scripts import, and no packa
   for (const f of ["scripts/backup.ts", "scripts/restore.ts", "src/lib/backup.ts"]) assert.ok(seen.has(f), `${f} is not reached`);
 });
 
-test("the restore test runs weekly and by hand, and skips with a notice until its secrets are set", () => {
+/** Runs one named step's script from a workflow file with this environment. */
+function runStep(yml: string, name: string, env: Record<string, string>, cwd?: string) {
+  const step = yml.slice(yml.indexOf(`- name: ${name}\n`));
+  const lines = step.slice(step.indexOf("run: |\n") + "run: |\n".length).split("\n");
+  const indent = lines[0].match(/^ */)![0];
+  const body = lines.slice(0, lines.findIndex((l) => l.trim() && !l.startsWith(indent))).join("\n");
+  return spawnSync("bash", ["-eo", "pipefail", "-c", body], { env: { PATH: process.env.PATH, ...env } as unknown as NodeJS.ProcessEnv, cwd, encoding: "utf8" });
+}
+
+test("the restore test fails and names the secrets that are missing", () => {
+  const all = { R2_ENDPOINT: "a", R2_ACCESS_KEY_ID: "b", R2_SECRET_ACCESS_KEY: "c", BACKUP_PRIVATE_KEY: "d" };
+  assert.equal(runStep(restoreWorkflow, "Check the secrets are set", all).status, 0);
+  const none = runStep(restoreWorkflow, "Check the secrets are set", {});
+  assert.equal(none.status, 1);
+  for (const key of Object.keys(all)) assert.match(none.stdout, new RegExp(key));
+  assert.equal(runStep(restoreWorkflow, "Check the secrets are set", { ...all, BACKUP_PRIVATE_KEY: "" }).status, 1);
+  assert.doesNotMatch(restoreWorkflow, /\n    if: /, "nothing skips the job");
+});
+
+test("the restore test runs weekly and by hand", () => {
   assert.match(restoreWorkflow, /schedule:\n\s+# .*\n\s+- cron: "43 5 \* \* 0"/);
   assert.match(restoreWorkflow, /workflow_dispatch:/);
-  assert.match(restoreWorkflow, /::notice title=Restore test skipped::/);
-  assert.match(restoreWorkflow, /if: needs\.secrets\.outputs\.ready == 'true'/);
   assert.match(restoreWorkflow, /image: postgres:17\n/);
   assert.match(restoreWorkflow, /postgresql-client-17/);
   assert.match(restoreWorkflow, /scripts\/restore\.ts check latest/);
@@ -224,7 +246,7 @@ test("deploy-web.sh updates the database with the new image before it restarts t
   const sh = readFileSync(new URL("../../deploy/deploy-web.sh", import.meta.url), "utf8");
   const migrate = sh.indexOf("node scripts/migrate.mjs");
   assert.ok(migrate > sh.indexOf("pull"), "migrate after pull");
-  assert.ok(migrate < sh.indexOf(" up -d"), "migrate before up -d");
+  assert.ok(migrate < sh.indexOf('"${COMPOSE[@]}" up -d'), "migrate before up -d");
   const docker = readFileSync(new URL("../Dockerfile", import.meta.url), "utf8");
   assert.match(docker, /COPY --from=build \/app\/supabase \.\/supabase/);
   assert.match(docker, /COPY --from=build \/app\/scripts\/migrate\.mjs/);
@@ -234,7 +256,7 @@ test("the deploy finds the database itself and never prints its password", () =>
   const sh = readFileSync(new URL("../../deploy/deploy-web.sh", import.meta.url), "utf8");
   assert.match(sh, /supabase\/postgres:\*/);
   assert.match(sh, /MIGRATE_DB_NETWORK:-sb-morningtelos/);
-  assert.match(sh, /docker run --rm --network "\$\{DB#\*@\}"/);
+  assert.match(sh, /docker run --rm --network "\$\{db#\*@\}"/);
   assert.match(sh, /sed -n 's\/\^POSTGRES_PASSWORD=\/\/p'/);
   assert.equal(/echo[^\n]*PGPASSWORD|set -x/.test(sh), false);
 });
@@ -360,4 +382,65 @@ test("a Stripe key from GitHub wins over the saved one, and only a live secret k
   // Another app's key is copied only after GitHub's had its turn, and Stripe is set up with the winner.
   const order = ["\ntake_given_keys\n", "\ncopy_stripe_key\n", "\nsetup_stripe\n"].map((s) => sh.indexOf(s));
   assert.ok(order.every((at, i) => at > 0 && (i === 0 || at > order[i - 1])), "take, copy, then set up");
+});
+
+test("the app hears docker's stop signal itself and gets time to finish", () => {
+  const cmd = JSON.parse(/^CMD (\[.*\])$/m.exec(read("../Dockerfile"))![1]) as string[];
+  assert.equal(cmd[0], "node", "npx or a shell in front would take the signal and cut the app off");
+  assert.ok(existsSync(new URL(`../${cmd[1]}`, import.meta.url)), cmd[1]);
+  assert.match(service("web-new"), /\n {4}stop_grace_period: 30s\n/);
+});
+
+test("an app change still goes out when a website change follows it, whatever happened to its own run", () => {
+  const dir = mkdtempSync(path.join(tmpdir(), "mt-compare-"));
+  try {
+    const git = (...args: string[]) => execFileSync("git", ["-c", "user.name=t", "-c", "user.email=t@example.com", ...args], { cwd: dir, encoding: "utf8" }).trim();
+    const commit = (file: string, text: string) => {
+      mkdirSync(path.join(dir, path.dirname(file)), { recursive: true });
+      writeFileSync(path.join(dir, file), text);
+      git("add", file);
+      git("commit", "-qm", file);
+      return git("rev-parse", "HEAD");
+    };
+    mkdirSync(path.join(dir, "bin"));
+    writeFileSync(path.join(dir, "bin", "curl"), '#!/bin/sh\n[ -n "$LIVE" ] || exit 22\necho "{\\"commit\\":\\"$LIVE\\"}"\n');
+    chmodSync(path.join(dir, "bin", "curl"), 0o755);
+    const builds = (LIVE: string, ALWAYS = "false") => {
+      const out = path.join(dir, "output");
+      writeFileSync(out, "");
+      const r = runStep(workflow, "Compare with the live version", { PATH: `${dir}/bin:${process.env.PATH}`, GITHUB_OUTPUT: out, APP_URL: "https://app.test", LIVE, ALWAYS }, dir);
+      assert.equal(r.status, 0, r.stderr);
+      return readFileSync(out, "utf8").trim() === "app=true";
+    };
+    git("init", "-q");
+    const first = commit("web/app.ts", "1");
+    const site = commit("site/index.html", "1");
+    assert.equal(builds(first), false, "only the website changed since the live version");
+    commit("web/app.ts", "2");
+    const last = commit("site/index.html", "2");
+    assert.equal(builds(site), true, "the app change before this website change isn't live yet");
+    assert.equal(builds(last), false);
+    assert.equal(builds(last, "true"), true, "started by hand");
+    assert.equal(builds(""), true, "the app doesn't answer");
+    assert.equal(builds("f".repeat(40)), true, "the live commit isn't in this history");
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+  assert.match(workflow, /\nconcurrency:\n {2}group: build-images-\$\{\{ github\.ref \}\}\n {2}cancel-in-progress: false\n/);
+  assert.match(workflow, /fetch-depth: 0/);
+});
+
+test("nothing is built or deployed unless the tests pass", () => {
+  const job = (name: string) => workflow.slice(workflow.indexOf(`\n  ${name}:\n`)).split(/\n(?= {2}[a-z]+:\n)/)[1];
+  for (const cmd of ["npm run lint", "npm run typecheck", "npm test"]) assert.ok(job("test").includes(`- run: ${cmd}\n`), cmd);
+  assert.match(job("build"), /needs: \[changes, test\]/);
+  // A skipped build is fine only when the app had nothing new.
+  assert.match(job("deploy"), /needs\.build\.result == 'skipped' && needs\.changes\.outputs\.app == 'false'/);
+});
+
+test("the rollback workflow runs the server's rollback with the deploy's key, never during a deploy", () => {
+  const rollback = read("../../.github/workflows/rollback.yml");
+  assert.match(rollback, /group: deploy-production\n/);
+  assert.match(rollback, /WORDS: rollback \$\{\{ inputs\.dry_run && 'dry-run' \|\| '' \}\}/);
+  assert.match(rollback, /"deploy-web\.sh \$WORDS"/);
 });

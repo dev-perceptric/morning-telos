@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  accessProblems,
+  activepiecesKey,
   BACKUP_PREFIX,
   backupName,
   backupPrefix,
@@ -18,6 +20,9 @@ import {
   decryptBackup,
   dumpKey,
   encryptBackup,
+  fileId,
+  fileObjectKey,
+  filesToDelete,
   generateBackupKeys,
   manifestKey,
   parseListObjects,
@@ -277,7 +282,12 @@ test("reads psql row counts", () => {
   assert.deepEqual(parseRowCounts("public.workspaces 3\nauth.users 12\n\nnoise\n"), { "public.workspaces": 3, "auth.users": 12 });
 });
 
-test("a restore fails only when our tables or auth.users differ", () => {
+test("a restore fails when sign-in methods or two-step codes are missing", () => {
+  const rows = { "auth.identities": 12, "auth.mfa_factors": 2 };
+  assert.deepEqual(compareRows(rows, { "auth.identities": 0 }).bad, ["auth.identities: 12 in the backup, 0 restored", "auth.mfa_factors: 2 in the backup, missing restored"]);
+});
+
+test("a restore fails only when our tables or the sign-in tables differ", () => {
   const expected = { "public.workspaces": 3, "auth.users": 12, "auth.schema_migrations": 50 };
   assert.deepEqual(compareRows(expected, { ...expected }), { bad: [], other: [] });
   const r = compareRows(expected, { "public.workspaces": 3, "auth.users": 11, "auth.schema_migrations": 61 });
@@ -384,13 +394,15 @@ test("the weekly check runs on Sundays, UTC", () => {
 
 // ---- The weekly check of the newest backup ----
 
+/** What a whole backup says about the parts outside the database: no uploads yet, and automations off. */
+const WHOLE = { files: [], activepieces: null, problems: [], alerts: true };
 const ROWS = { "public.workspaces": 3, "public.workspace_members": 4, "public.jobs": 9, "auth.users": 5, "public.threads": 0 };
 
 function goodCheck(overrides: Partial<Parameters<typeof backupProblems>[0]> = {}) {
   const name = "morningtelos-2026-11-22T0317Z";
   const file = encryptBackup(Buffer.from("PGDMP ".repeat(500)), generateBackupKeys().publicKey);
-  const manifest = { name, dump_bytes: file.length, dump_sha256: sha256Hex(file), rows: ROWS };
-  return { name, now: new Date("2026-11-22T03:40:00Z"), manifest, file, previousBytes: file.length - 10, ...overrides };
+  const manifest = { name, dump_bytes: file.length, dump_sha256: sha256Hex(file), rows: ROWS, ...WHOLE };
+  return { name, now: new Date("2026-11-22T03:40:00Z"), manifest, file, previousBytes: file.length - 10, keys: [], ...overrides };
 }
 
 test("a fresh, whole backup passes the check", () => {
@@ -425,10 +437,10 @@ test("the check fails when the file doesn't match its manifest", () => {
 
 test("the check fails on a file that is tiny, not encrypted, or far smaller than the last one", () => {
   const tiny = Buffer.from("MTB2 short");
-  const tinyProblems = backupProblems(goodCheck({ file: tiny, manifest: { name: "morningtelos-2026-11-22T0317Z", dump_bytes: tiny.length, dump_sha256: sha256Hex(tiny), rows: ROWS }, previousBytes: null }));
+  const tinyProblems = backupProblems(goodCheck({ file: tiny, manifest: { name: "morningtelos-2026-11-22T0317Z", dump_bytes: tiny.length, dump_sha256: sha256Hex(tiny), rows: ROWS, ...WHOLE }, previousBytes: null }));
   assert.deepEqual(tinyProblems, [`the file is only ${tiny.length} bytes`]);
   const plain = Buffer.from("PGDMP ".repeat(500));
-  assert.deepEqual(backupProblems(goodCheck({ file: plain, manifest: { name: "morningtelos-2026-11-22T0317Z", dump_bytes: plain.length, dump_sha256: sha256Hex(plain), rows: ROWS }, previousBytes: null })), [
+  assert.deepEqual(backupProblems(goodCheck({ file: plain, manifest: { name: "morningtelos-2026-11-22T0317Z", dump_bytes: plain.length, dump_sha256: sha256Hex(plain), rows: ROWS, ...WHOLE }, previousBytes: null })), [
     "the file is not an encrypted Morning Telos backup (MTB2)",
   ]);
   const c = goodCheck();
@@ -440,6 +452,41 @@ test("the check fails when a key table has no rows", () => {
   const c = goodCheck();
   assert.deepEqual(backupProblems({ ...c, manifest: { ...c.manifest, rows: { ...ROWS, "public.workspaces": 0 } } }), ["no rows in public.workspaces"]);
   assert.deepEqual(backupProblems({ ...c, manifest: { ...c.manifest, rows: {} } }), [`no rows in ${KEY_TABLES.join(", ")}`]);
+});
+
+test("the check fails when uploaded files, Activepieces or the alert address are missing", () => {
+  const c = goodCheck();
+  const withParts = (m: object, keys: string[] = []) => backupProblems({ ...c, keys, manifest: { ...c.manifest, ...m } });
+  const id = fileId({ bucket: "chat-files", name: "w/r/menu.pdf" });
+  const other = { bytes: 5, sha256: "x" };
+  assert.deepEqual(withParts({ files: [id], activepieces: other }, [fileObjectKey(id), activepiecesKey(c.name)]), []);
+  assert.deepEqual(withParts({ files: [id], activepieces: other }), ["1 uploaded files it lists aren't in the bucket", "its Activepieces dump isn't in the bucket"]);
+  assert.deepEqual(withParts({ files: undefined, activepieces: undefined }), ["the uploaded chat files aren't in it", "the Activepieces database isn't in it"]);
+  assert.deepEqual(withParts({ problems: ["3 uploaded files couldn't be copied"] }), ["3 uploaded files couldn't be copied"]);
+  assert.deepEqual(withParts({ alerts: false }), ["BACKUP_PING_URL isn't set on the server, so nobody would hear about a failed night"]);
+});
+
+test("a stored file is deleted only when no kept backup lists it", () => {
+  const [a, b] = ["a", "b"].map((name) => fileId({ bucket: "chat-files", name }));
+  const keys = [fileObjectKey(a, SHARED), fileObjectKey(b, SHARED), fileObjectKey(b), `${SHARED}files/notes.txt`, ...filesFor("morningtelos-2026-11-17T0317Z")];
+  assert.deepEqual(filesToDelete(keys, [{ files: [a] }, {}], SHARED), [fileObjectKey(b, SHARED)]);
+  assert.deepEqual(filesToDelete(keys, [{ files: [a] }, { files: [a, b] }], SHARED), []);
+});
+
+test("a night's Activepieces dump is deleted with its backup", () => {
+  const now = new Date("2026-11-17T03:17:00Z");
+  const old = backupName(new Date(now.getTime() - 90 * DAY));
+  const keys = [...filesFor(old), activepiecesKey(old)];
+  assert.deepEqual(backupsToDelete(keys, now, 30, 0), [...keys].sort());
+});
+
+test("access rules: a right that was added, lost or missing is named", () => {
+  const saved = ["function public.f(uuid): service_role", "table public.jobs: nobody", "rows public.jobs: protected"];
+  assert.deepEqual(accessProblems(saved, [...saved].reverse()), []);
+  assert.deepEqual(accessProblems(saved, ["function public.f(uuid): anon, service_role", "table public.jobs: nobody"]), [
+    "function public.f(uuid): service_role in the backup, anon, service_role restored",
+    "rows public.jobs: protected in the backup, missing restored",
+  ]);
 });
 
 test("key tables: workspaces, members, jobs and sign-ins must have rows", () => {
