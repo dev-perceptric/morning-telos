@@ -157,14 +157,14 @@ export function needsSpend(ws: LifecycleWorkspace, now: number): boolean {
 }
 
 /**
- * Which allowance period the AI spend counts for. The trial's whole allowance is one period. A paid plan's is the
+ * Which allowance period the AI spend counts for. The trial's whole allowance is one period, up to the first charge. A paid plan's is the
  * billing period from period_start, or the calendar month when period_start is missing or stale (a missed webhook),
  * so the email never goes out again every day.
  */
 export function allowancePeriod(ws: LifecycleWorkspace, now: number): string {
   const plan = effectivePlan(ws, now);
   const since = spendWindowStart(ws, now);
-  if (plan.plan === "trial") return `trial:${since.slice(0, 10)}`;
+  if (plan.trialCredits) return `trial:${since.slice(0, 10)}`;
   const start = ws.period_start ? Date.parse(ws.period_start) : NaN;
   if (Number.isFinite(start) && new Date(start).toISOString() === since) return `${plan.plan}:${since.slice(0, 10)}`;
   return `${plan.plan}:${new Date(now).toISOString().slice(0, 7)}`;
@@ -289,8 +289,10 @@ export function dueEmails(ws: LifecycleWorkspace, o: { now: number; spentUsd: nu
     }
   }
 
-  // At most one optional email in OPTIONAL_GAP_MS, the first in this list. Trial and billing emails always go.
+  // At most one optional email in OPTIONAL_GAP_MS, the first in this list that wasn't sent yet. Trial and billing emails
+  // always go.
+  const had = (e: DueEmail) => (u?.sent ?? []).some((s) => s.kind === e.kind && s.key === e.periodKey);
   const recent = (u?.sent ?? []).some((s) => isOptional(s.kind) && now - Date.parse(s.at) < OPTIONAL_GAP_MS);
   let room = recent ? 0 : 1;
-  return out.filter((e) => !isOptional(e.kind) || room-- > 0);
+  return out.filter((e) => !isOptional(e.kind) || (!had(e) && room-- > 0));
 }

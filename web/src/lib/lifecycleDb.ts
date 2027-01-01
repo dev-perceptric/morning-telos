@@ -107,7 +107,7 @@ export function lifecycleStore(db: SupabaseClient): LifecycleStore {
         countOf(db.from("sms_phones").select("user_id", { count: "exact", head: true }).eq("workspace_id", ws), "texting"),
         countOf(db.from("telegram_chats").select("user_id", { count: "exact", head: true }).eq("workspace_id", ws), "Telegram"),
         countOf(db.from("social_channels").select("channel_id", { count: "exact", head: true }).eq("workspace_id", ws).eq("status", "connected"), "social accounts"),
-        rowsOf<{ kind: string; sent_at: string }>(db.from("email_log").select("kind, sent_at").eq("workspace_id", ws).gte("sent_at", since).order("sent_at", { ascending: false }).limit(200), "the email log"),
+        rowsOf<{ kind: string; period_key: string; sent_at: string }>(db.from("email_log").select("kind, period_key, sent_at").eq("workspace_id", ws).gte("sent_at", since).order("sent_at", { ascending: false }).limit(200), "the email log"),
         countOf(db.from("leads").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "leads"),
         countOf(db.from("campaigns").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "campaigns"),
         countOf(db.from("meetings").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "meetings"),
@@ -124,7 +124,7 @@ export function lifecycleStore(db: SupabaseClient): LifecycleStore {
         waiting: first && isAgentKey(first.agent) ? { id: first.id, at: first.created_at, agent: first.agent, count: waitingCount } : null,
         texting: sms + telegram > 0,
         social: social > 0,
-        sent: sent.map((r) => ({ kind: r.kind, at: r.sent_at })),
+        sent: sent.map((r) => ({ kind: r.kind, key: r.period_key, at: r.sent_at })),
       };
     },
     stats: async (ws, from, to) => {

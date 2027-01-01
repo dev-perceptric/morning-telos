@@ -60,7 +60,8 @@ export function tokensOf(u: { input_tokens?: number | null; output_tokens?: numb
 
 // ─────────────── caps ───────────────
 
-export type MeterWorkspace = PlanFields & { period_start?: string | null };
+/** created_at: when the workspace was made, which is when its trial started. */
+export type MeterWorkspace = PlanFields & { period_start?: string | null; created_at?: string | null };
 
 /** Stripe statuses that mean the plan was stopped, not just that the trial ran out. */
 const STOPPED = ["canceled", "unpaid", "incomplete_expired", "paused"];
@@ -68,14 +69,14 @@ const STOPPED = ["canceled", "unpaid", "incomplete_expired", "paused"];
 const LONGEST_PERIOD_MS = 31 * 864e5;
 
 /**
- * When this period's AI spend starts counting. The trial's allowance covers the whole trial. A paid plan's covers
- * the billing period that started at period_start (written by the Stripe webhook).
+ * When this period's AI spend starts counting. The trial's allowance covers the whole trial, however long staff make
+ * it, up to the first charge. A paid plan's covers the billing period that started at period_start (written by the
+ * Stripe webhook).
  */
 export function spendWindowStart(ws: MeterWorkspace, now = Date.now()): string {
-  const plan = effectivePlan(ws, now);
-  if (plan.plan === "trial") {
-    const ends = ws.trial_ends_at ? Date.parse(ws.trial_ends_at) : NaN;
-    return new Date(Number.isFinite(ends) ? ends - TRIAL_DAYS * 864e5 : now - TRIAL_DAYS * 864e5).toISOString();
+  if (effectivePlan(ws, now).trialCredits) {
+    const made = ws.created_at ? Date.parse(ws.created_at) : NaN;
+    return new Date(Number.isFinite(made) ? made : now - TRIAL_DAYS * 864e5).toISOString();
   }
   const start = ws.period_start ? Date.parse(ws.period_start) : NaN;
   const floor = now - LONGEST_PERIOD_MS;
@@ -83,15 +84,18 @@ export function spendWindowStart(ws: MeterWorkspace, now = Date.now()): string {
 }
 
 /**
- * When this period's credits reset: a month after the paid period started, or the trial's end (the trial's credits
- * cover the whole trial and don't reset). Null with no plan, or on the internal plan, which has no limit.
+ * When this period's credits reset: a month after the paid period started (the month's last day when it's shorter), or
+ * the trial's end (the trial's credits cover the whole trial and don't reset). Null with no plan, or on the internal plan, which has no limit.
  */
 export function creditsResetAt(ws: MeterWorkspace, now = Date.now()): string | null {
   const plan = effectivePlan(ws, now);
-  if (plan.plan === "trial") return ws.trial_ends_at ?? null;
+  if (plan.trialCredits) return ws.trial_ends_at ?? null;
   if (!plan.paid || plan.plan === "internal") return null;
   const next = new Date(spendWindowStart(ws, now));
+  const day = next.getUTCDate();
   next.setUTCMonth(next.getUTCMonth() + 1);
+  // The 31st of a shorter month lands in the month after it, so go back to the last day.
+  if (next.getUTCDate() !== day) next.setUTCDate(0);
   return next.toISOString();
 }
 
@@ -102,15 +106,17 @@ export const CAP_MESSAGES = {
   trialOver: "Your free trial has ended. Pick a plan to keep Telos working.",
   stopped: "Your plan isn't active right now. Pick a plan to keep Telos working.",
   trialAllowance: "Telos has used all the AI credits in the free trial. Pick a plan to keep Telos working.",
+  // A plan picked during the trial, before its first charge.
+  trialPicked: "Telos has used all the AI credits in your free trial. Your plan's credits start with your first payment. Buy more credits to keep working now.",
   allowance: "Telos has used this month's AI credits. Buy more credits to keep working now. Or wait for your credits to reset next month.",
   startingUp: "Telos is starting up. Please try again in a few minutes.",
 } as const;
 
 /**
- * Whether the workspace may start a turn. Null means yes. Checked before every turn:
+ * Whether the workspace may start a turn. Null means yes. Checked before every turn and between its steps:
  * the plan in force must not be expired, and this period's spend must be under the plan's monthly credits plus any
- * top-up credits left. `spentUsd` is this period's spend from the monthly credits (ai_spend), plus what the turn has
- * spent since; `topupUsd` is the top-up balance when the turn started (ai_topup_balance). Both are US dollars.
+ * top-up credits left. `spentUsd` is this period's spend from the monthly credits (ai_spend); `topupUsd` is the
+ * top-up balance left (ai_topup_balance). Both are US dollars.
  */
 export function aiBlock(ws: MeterWorkspace, spentUsd: number, now = Date.now(), topupUsd = 0): Blocked | null {
   const plan = effectivePlan(ws, now);
@@ -119,7 +125,7 @@ export function aiBlock(ws: MeterWorkspace, spentUsd: number, now = Date.now(), 
     return { reason: "expired", text: stopped ? CAP_MESSAGES.stopped : CAP_MESSAGES.trialOver };
   }
   const extra = Number.isFinite(topupUsd) && topupUsd > 0 ? topupUsd : 0;
-  if (spentUsd >= plan.aiAllowance + extra) return { reason: "allowance", text: plan.trial ? CAP_MESSAGES.trialAllowance : CAP_MESSAGES.allowance };
+  if (spentUsd >= plan.aiAllowance + extra) return { reason: "allowance", text: plan.trial ? CAP_MESSAGES.trialAllowance : plan.trialCredits ? CAP_MESSAGES.trialPicked : CAP_MESSAGES.allowance };
   return null;
 }
 

@@ -14,7 +14,7 @@ export async function POST(request: Request) {
   if ("denied" in auth) return auth.denied;
   const db = adminClient();
   if (!db) return Response.json({ error: "Add SUPABASE_SECRET_KEY to the server's settings." }, { status: 500 });
-  const { data: ws } = await db.from("workspaces").select("plan, status, trial_ends_at, period_start, stripe_customer_id").eq("id", body.workspaceId).maybeSingle();
+  const { data: ws } = await db.from("workspaces").select("plan, status, trial_ends_at, period_start, created_at, stripe_customer_id").eq("id", body.workspaceId).maybeSingle();
   if (!ws) return Response.json({ error: "That workspace was not found." }, { status: 404 });
   const plan = effectivePlan(ws);
   const since = spendWindowStart(ws);
@@ -32,6 +32,7 @@ export async function POST(request: Request) {
     topup: creditsOf(topupUsd),
     resetsAt: creditsResetAt(ws),
     canBuy: canBuyCredits(plan.plan),
+    trial: plan.trialCredits,
   };
   // With no plan, what will be deleted and when. The page works without it.
   const removal =

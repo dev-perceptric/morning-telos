@@ -9,6 +9,8 @@ export const WEBHOOK_EVENTS = [
   "customer.subscription.created",
   "customer.subscription.updated",
   "customer.subscription.deleted",
+  // A bigger plan whose payment was late went through.
+  "customer.subscription.pending_update_applied",
   "invoice.paid",
   "invoice.payment_failed",
 ] as const;

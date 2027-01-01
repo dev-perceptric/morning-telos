@@ -92,7 +92,7 @@ async function build(ws: StoredWorkspace, due: DueEmail, owner: Owner, d: Lifecy
     case "ai_80": {
       const plan = effectivePlan(ws, now);
       const spent = spentUsd ?? 0;
-      return { mail: aiAllowanceEmail(o, { percent: plan.aiAllowance ? (spent / plan.aiAllowance) * 100 : 100, trial: plan.trial, top: plan.plan === "max" }) };
+      return { mail: aiAllowanceEmail(o, { percent: plan.aiAllowance ? (spent / plan.aiAllowance) * 100 : 100, trial: plan.trialCredits, picked: plan.paid, top: plan.plan === "max" }) };
     }
     case "weekly_digest": {
       const url = d.unsubscribeUrl(ws.id, owner.userId);

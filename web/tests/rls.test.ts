@@ -192,7 +192,7 @@ test("invites: admins invite, the right email accepts, roles are enforced", asyn
   await as(viewerUser, async (q) => {
     assert.equal((await q("select * from workspaces where id = $1", [ws])).rowCount, 1);
     assert.equal((await q("update workspaces set name = 'Mine now' where id = $1", [ws])).rowCount, 0);
-    assert.equal((await q("delete from workspaces where id = $1", [ws])).rowCount, 0);
+    await assert.rejects(q("delete from workspaces where id = $1", [ws]), /permission denied/);
   });
 
   // Nobody can be promoted to owner, and the owner can't be removed.
@@ -220,13 +220,22 @@ test("an expired invite can't be used", async (t) => {
   });
 });
 
-test("only the owner can delete the workspace", async (t) => {
+test("a workspace is deleted by the server only, which cancels its plan first", async (t) => {
   if (!db) return t.skip("no test database");
   const owner = await signUp("own3@example.com", { business: "Bye Co" });
   const ws = await wsOf(owner);
   await as(owner, async (q) => {
-    assert.equal((await q("delete from workspaces where id = $1", [ws])).rowCount, 1);
+    await assert.rejects(q("delete from workspaces where id = $1", [ws]), /permission denied/);
   });
+  // Without the right to delete, no rule lets a member through either.
+  assert.deepEqual((await db.query("select policyname from pg_policies where schemaname = 'public' and tablename = 'workspaces' and cmd in ('DELETE', 'ALL')")).rows, []);
+  await db.query("begin");
+  try {
+    await db.query("set local role service_role");
+    assert.equal((await db.query("delete from public.workspaces where id = $1", [ws])).rowCount, 1);
+  } finally {
+    await db.query("rollback");
+  }
 });
 
 test("a second workspace never gets a fresh trial", async (t) => {
@@ -382,18 +391,16 @@ test("accept_invite says what is wrong: cancelled, expired, used or another emai
   });
 });
 
-test("deleting a workspace removes its members and invites, and only the owner can", async (t) => {
+test("deleting a workspace removes its members and invites, and no member can do it directly", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws, owner, admin, editor, viewer } = await team("del");
   await db.query("insert into workspace_invites (workspace_id, email, role) values ($1, 'gone@example.com', 'viewer')", [ws]);
-  for (const u of [admin, editor, viewer]) {
+  for (const u of [owner, admin, editor, viewer]) {
     await as(u, async (q) => {
-      assert.equal((await q("delete from workspaces where id = $1", [ws])).rowCount, 0);
+      await assert.rejects(q("delete from workspaces where id = $1", [ws]), /permission denied/);
     });
   }
-  await asCommit(owner, async (q) => {
-    assert.equal((await q("delete from workspaces where id = $1", [ws])).rowCount, 1);
-  });
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from workspace_members where workspace_id = $1", [ws])).rows[0].n, 0);
   assert.equal((await db.query("select count(*)::int n from workspace_invites where workspace_id = $1", [ws])).rows[0].n, 0);
   assert.equal((await db.query("select count(*)::int n from workspaces where id = $1", [ws])).rows[0].n, 0);
@@ -1285,6 +1292,12 @@ test("adding the website sets a waiting Arrowsterr service pending and queues pr
   await db.query("update services set status = 'ready' where workspace_id = $1", [ws]);
   await asCommit(o, (q) => q("update workspaces set website = 'other.example' where id = $1", [ws]));
   assert.equal(await open(), 0);
+  // A setup that failed on a mistyped website starts again once it's corrected, even when its job gave up.
+  await db.query("insert into jobs (kind, workspace_id, attempts, max_attempts) values ('provision', $1, 5, 5)", [ws]);
+  await db.query("update services set status = 'failed', last_error = 'Arrowsterr turned down the request (422)' where workspace_id = $1 and product = 'arrowsterr'", [ws]);
+  await asCommit(o, (q) => q("update workspaces set website = 'others.example' where id = $1", [ws]));
+  assert.deepEqual((await db.query("select status, last_error from services where workspace_id = $1 and product = 'arrowsterr'", [ws])).rows, [{ status: "pending", last_error: null }]);
+  assert.equal(await open(), 2, "the one that gave up, and a new one");
   // Members still can't call the trigger function.
   await as(o, async (q) => {
     await assert.rejects(q("select website_added()"), /permission denied|trigger functions can only be called as triggers/);
@@ -1752,7 +1765,7 @@ test("deleting a workspace deletes its chats and settings, and keeps its AI usag
   const id = await chatIn(ws, owner);
   await db.query("insert into agent_prefs (workspace_id, agent) values ($1, 'seo')", [ws]);
   const u = (await db.query("insert into ai_usage (workspace_id, thread_id, agent, model, cost_usd) values ($1, $2, 'chief', 'claude-opus-5-5', 0.1) returning id", [ws, id])).rows[0].id;
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from threads where workspace_id = $1", [ws])).rows[0].n, 0);
   assert.equal((await db.query("select count(*)::int n from messages where workspace_id = $1", [ws])).rows[0].n, 0);
   assert.equal((await db.query("select count(*)::int n from agent_prefs where workspace_id = $1", [ws])).rows[0].n, 0);
@@ -1847,7 +1860,7 @@ test("knowledge_docs: members read, editors and up write, viewers only read, oth
 
 test("knowledge_docs: known values only, 200 docs at most (the website doc aside), one website doc replaced each scan, gone with the workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { owner, editor, ws } = await knowledgeTeam("limits");
+  const { editor, ws } = await knowledgeTeam("limits");
   for (const [sql, err] of [
     ["insert into knowledge_docs (workspace_id, title) values ($1, ' ')", /knowledge_docs_title_check/],
     ["insert into knowledge_docs (workspace_id, title, agent) values ($1, 'X', 'Bad Agent')", /knowledge_docs_agent_check/],
@@ -1871,7 +1884,7 @@ test("knowledge_docs: known values only, 200 docs at most (the website doc aside
   await asService(async (q) => q("select save_website_doc($1, 'About Kn limits', 'Still saves', 'https://kn.example/')", [ws]));
   assert.equal((await db.query("select body from knowledge_docs where workspace_id = $1 and source = 'website'", [ws])).rows[0].body, "Still saves");
 
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from knowledge_docs where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 
@@ -2140,7 +2153,7 @@ test("approvals: known values only, the chat must be in the same workspace, a de
   await asCommit(owner, (q) => q("delete from threads where id = $1", [thread]));
   assert.deepEqual((await db.query("select workspace_id, thread_id from approvals where id = $1", [id])).rows, [{ workspace_id: ws, thread_id: null }]);
   assert.deepEqual((await db.query("select workspace_id, thread_id from activity where approval_id = $1", [id])).rows, [{ workspace_id: ws, thread_id: null }]);
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from approvals where workspace_id = $1", [ws])).rows[0].n, 0);
   assert.equal((await db.query("select count(*)::int n from activity where workspace_id = $1", [ws])).rows[0].n, 0);
 });
@@ -2209,7 +2222,7 @@ test("routines: members read, editors and up add, change, pause and delete; view
 
 test("routines: known values only, 25 at most per workspace, gone with the workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { ws, owner, editor } = await team("rt-limits");
+  const { ws, editor } = await team("rt-limits");
   for (const [sql, err] of [
     ["insert into routines (workspace_id, agent, title, instruction) values ($1, 'zeus', 'X', 'x')", /routines_agent_check/],
     ["insert into routines (workspace_id, agent, title, instruction) values ($1, 'seo', ' ', 'x')", /routines_title_check/],
@@ -2225,7 +2238,7 @@ test("routines: known values only, 25 at most per workspace, gone with the works
   await as(editor, async (q) => {
     await assert.rejects(q("insert into routines (workspace_id, agent, title, instruction) values ($1, 'seo', 'One more', 'x')", [ws]), /You can have up to 25 routines/);
   });
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from routines where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 
@@ -2594,7 +2607,7 @@ test("memories: members read and delete, only the server writes, the same fact o
   // Deleting the chat keeps the fact; deleting the workspace removes it.
   await db.query("delete from threads where id = $1", [thread]);
   assert.equal((await db.query("select thread_id from memories where workspace_id = $1 and agent = 'social'", [ws])).rows[0].thread_id, null);
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from memories where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 
@@ -2639,7 +2652,7 @@ test("app_connections: members read which apps are connected and their labels, n
 
 test("app_connections: app ids only, one connection per app in a workspace, gone with the workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { ws, owner } = await team("apps-shape");
+  const { ws } = await team("apps-shape");
   const add = (toolkit: string, account = `ca_${toolkit}1`, extra = "") => db!.query(`insert into app_connections (workspace_id, toolkit, composio_account${extra ? ", status" : ""}) values ($1, $2, $3${extra ? ", $4" : ""})`, extra ? [ws, toolkit, account, extra] : [ws, toolkit, account]);
   // The website builders came in 019_website_builders.sql.
   for (const k of ["gmail", "outlook", "googlecalendar", "calendly", "hubspot", "pipedrive", "salesforce", "slack", "zendesk", "help_scout", "framer", "webflow", "wordpress_com"]) await add(k);
@@ -2650,7 +2663,7 @@ test("app_connections: app ids only, one connection per app in a workspace, gone
   await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, 'gmail', 'bad id!')", [fresh.ws]), /app_connections_composio_account_check/);
   await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account, status) values ($1, 'gmail', 'ca_ok1', 'broken')", [fresh.ws]), /app_connections_status_check/);
   await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account, account_label) values ($1, 'gmail', 'ca_ok1', repeat('a', 201))", [fresh.ws]), /app_connections_account_label_check/);
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from app_connections where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 
@@ -2720,7 +2733,7 @@ test("wordpress_sites and wordpress_logins: https only, one site per workspace r
   await db.query("delete from wordpress_sites where workspace_id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from wordpress_logins where workspace_id = $1", [ws])).rows[0].n, 0);
   await save("https://ana.example");
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from wordpress_sites where workspace_id = $1", [ws])).rows[0].n, 0);
   assert.equal((await db.query("select count(*)::int n from wordpress_logins where workspace_id = $1", [ws])).rows[0].n, 0);
 });
@@ -2777,7 +2790,7 @@ test("email_log: server only, and each email once per person, kind and period", 
     await db.query("rollback");
   }
   // Gone with the workspace.
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from email_log where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 
@@ -3074,7 +3087,7 @@ test("brand_kits: a person's change makes it theirs (manual); the switch alone d
 
 test("brand_kits: known values only, one per workspace, gone with the workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { ws, owner } = await team("brand-shape");
+  const { ws } = await team("brand-shape");
   for (const [col, val] of [
     ["primary_color", "red"],
     ["primary_color", "#ABCDEF"],
@@ -3092,7 +3105,7 @@ test("brand_kits: known values only, one per workspace, gone with the workspace"
   }
   await db.query("insert into brand_kits (workspace_id, logo_url) values ($1, 'https://a.example/l.png')", [ws]);
   await assert.rejects(db.query("insert into brand_kits (workspace_id) values ($1)", [ws]), /duplicate key/);
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal(await brandOf(ws), null);
 });
 
@@ -4633,13 +4646,13 @@ test("automation_triggers and automation_events: server only, one row per automa
   await assert.rejects(save("../flow/x"), /automation_triggers_flow_id_check/);
   await assert.rejects(save("flw_bbbbbbbb", "Bad Kit"), /automation_triggers_toolkit_check/);
   await assert.rejects(seen(), /automation_events_pkey/);
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select (select count(*) from automation_triggers where workspace_id = $1)::int + (select count(*) from automation_events where flow_id = 'flw_aaaaaaaa')::int n", [ws])).rows[0].n, 0);
 });
 
 test("automation_accounts: a sealed login only, safe ids, one workspace per project, and it goes with its workspace", async (t) => {
   if (!db) return t.skip("no test database");
-  const { ws, owner } = await team("ap-shape");
+  const { ws } = await team("ap-shape");
   const other = await team("ap-shape2");
   const save = (w: string, sealed: string, user: string, project: string) =>
     asService((q) => q("insert into automation_accounts (workspace_id, sealed_login, ap_user_id, ap_project_id) values ($1, $2, $3, $4)", [w, sealed, user, project]));
@@ -4650,7 +4663,7 @@ test("automation_accounts: a sealed login only, safe ids, one workspace per proj
   // One row per workspace, and a project belongs to one workspace only.
   await assert.rejects(save(ws, AP_SEALED, "user_eeeeeeee", "proj_eeeeeeee"), /automation_accounts_pkey/);
   await assert.rejects(save(other.ws, AP_SEALED, "user_ffffffff", "proj_dddddddd"), /automation_accounts_ap_project_id_key/);
-  await asCommit(owner, (q) => q("delete from workspaces where id = $1", [ws]));
+  await db.query("delete from workspaces where id = $1", [ws]);
   assert.equal((await db.query("select count(*)::int n from automation_accounts where workspace_id = $1", [ws])).rows[0].n, 0);
 });
 

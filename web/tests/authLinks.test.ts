@@ -1,7 +1,7 @@
 // Email links coming back to the app, and the quick log out (src/lib/authLinks.ts). No network: fakes only.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { cleanLink, LINK_NOTICES, quickSignOut, readLink } from "../src/lib/authLinks.ts";
+import { cleanLink, LINK_NOTICES, quickSignOut, readLink, signOutEverywhere } from "../src/lib/authLinks.ts";
 
 test("readLink: tokens in the hash, a code in the query, an error in either, or nothing", () => {
   assert.deepEqual(readLink("#access_token=a.b.c&expires_in=3600&refresh_token=r1&token_type=bearer&type=signup", ""), { kind: "tokens", access_token: "a.b.c", refresh_token: "r1" });
@@ -39,7 +39,7 @@ test("quickSignOut: logs out here first, then ends the session with Auth in the 
   });
   await new Promise((r) => setTimeout(r, 0));
   assert.deepEqual(order, ["signOut:local", "fetch"]);
-  assert.equal(sent[0].url, "https://db.test/auth/v1/logout?scope=global");
+  assert.equal(sent[0].url, "https://db.test/auth/v1/logout?scope=local");
   assert.equal((sent[0].init.headers as Record<string, string>).Authorization, "Bearer tok");
   assert.equal(sent[0].init.keepalive, true);
 });
@@ -50,4 +50,12 @@ test("quickSignOut: no session means nothing to send, and a failed call never th
   assert.equal(calls, 0);
   await quickSignOut({ getSession: async () => ({ data: { session: { access_token: "t" } } }), signOut: async () => {} }, { url: "https://db.test", key: "k", fetch: async () => Promise.reject(new Error("offline")) });
   await new Promise((r) => setTimeout(r, 0));
+});
+
+test("signOutEverywhere ends every session, and says so when it couldn't", async () => {
+  const asked: string[] = [];
+  const auth = (error: Error | null) => ({ signOut: async (o: { scope: "global" }) => (asked.push(o.scope), { error }) });
+  await signOutEverywhere(auth(null));
+  assert.deepEqual(asked, ["global"]);
+  await assert.rejects(signOutEverywhere(auth(new Error("offline"))), /offline/);
 });

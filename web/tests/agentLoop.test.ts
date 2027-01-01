@@ -38,7 +38,7 @@ type Reply = { content: Block[]; stop_reason: Anthropic.Beta.BetaStopReason; mod
 
 const NOW = Date.parse("2026-11-18T12:00:00Z");
 const day = (n: number) => new Date(NOW + n * 864e5).toISOString();
-const WS: TeamWorkspace = { id: "ws-1", name: "Ana's Bakery", website: "anasbakery.com", plan: "trial", status: "trialing", trial_ends_at: day(10), period_start: day(-4) };
+const WS: TeamWorkspace = { id: "ws-1", name: "Ana's Bakery", website: "anasbakery.com", plan: "trial", status: "trialing", trial_ends_at: day(10), period_start: day(-4), created_at: day(-4) };
 
 const text = (t: string): Block => ({ type: "text", text: t, citations: null }) as Block;
 const toolUse = (id: string, name: string, input: unknown): Block => ({ type: "tool_use", id, name, input }) as Block;
@@ -73,7 +73,7 @@ function fakeClaude(scripts: Partial<Record<AgentKey, (Reply | Error)[]>>) {
   return { client, calls };
 }
 
-function memoryStore(o: { spent?: number; topup?: number; prefs?: Partial<Record<AgentKey, Partial<Pref>>>; history?: StoredMessage[] } = {}) {
+function memoryStore(o: { spent?: number | (() => number); topup?: number; prefs?: Partial<Record<AgentKey, Partial<Pref>>>; history?: StoredMessage[] } = {}) {
   const messages: NewMessage[] = [];
   const usage: UsageRow[] = [];
   const spendAsked: string[] = [];
@@ -83,7 +83,7 @@ function memoryStore(o: { spent?: number; topup?: number; prefs?: Partial<Record
     addMessage: async (m) => void messages.push(m),
     prefs: async () => o.prefs ?? {},
     recordUsage: async (u) => void usage.push(u),
-    spendSince: async (since) => (spendAsked.push(since), o.spent ?? 0),
+    spendSince: async (since) => (spendAsked.push(since), (typeof o.spent === "function" ? o.spent() : o.spent) ?? 0),
     ...(o.topup === undefined ? {} : { topupUsd: async () => o.topup! }),
     touchThread: async () => void touched++,
   };
@@ -446,6 +446,27 @@ test("allowance: a trial that spent its $5 is stopped before Claude is called; u
   const r2 = await turn("Hi", { client: over.client, ws: pro, store: memoryStore({ spent: 50 }) });
   assert.equal(over.calls.length, 0);
   assert.equal(r2.said[0].content, CAP_MESSAGES.allowance);
+});
+
+test("credits that run out in the middle of a turn stop it before the next call, with its work and a clear reason saved", async () => {
+  let ran = 0;
+  const look: AgentTool = { label: "Looking", definition: { name: "look", input_schema: { type: "object" } }, run: async () => (ran++, { content: "found" }) } as AgentTool;
+  const step = (t: string): Reply => ({ content: [text(t), toolUse("tu_1", "look", {})], stop_reason: "tool_use" });
+  const spend = [4.9, 4.99, 5];
+  const f = fakeClaude({ chief: [step("First."), step("I found three leads."), say("Never sent.")] });
+  const r = await turn("Find leads", { client: f.client, tools: [look], store: memoryStore({ spent: () => spend.shift()! }) });
+  assert.equal(f.calls.length, 2);
+  assert.equal(ran, 2, "the step that was under way finishes");
+  assert.equal(r.said.length, 1);
+  assert.equal(r.said[0].content, `I found three leads.\n\n${TEAM_MESSAGES.outOfCredits} ${CAP_MESSAGES.trialAllowance}`);
+  assert.equal("blocked" in r.said[0].meta, false, "the work stays in what Telos reads next time");
+  // Top-up credits carry the turn on, and a spend that can't be read never loses the work.
+  const on = fakeClaude({ chief: [step("First."), say("Done.")] });
+  assert.equal((await turn("Hi", { client: on.client, tools: [look], store: memoryStore({ spent: 5, topup: 1 }) })).said[0].content, "Done.");
+  let reads = 0;
+  const flaky = fakeClaude({ chief: [step("First."), say("Done.")] });
+  const down = memoryStore({ spent: () => { if (reads++) throw new Error("down"); return 0; } });
+  assert.equal((await turn("Hi", { client: flaky.client, tools: [look], store: down })).said[0].content, "Done.");
 });
 
 test("top-up credits: Telos keeps working after the month's credits run out, and stops when both are used", async () => {

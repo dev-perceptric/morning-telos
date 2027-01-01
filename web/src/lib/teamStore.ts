@@ -27,7 +27,7 @@ const must = <T>(r: { data: T; error: { message: string } | null }): T => {
  * A brand that can't be read (021_brand.sql not run yet, a hiccup) only leaves the tone out.
  */
 export async function loadWorkspace(db: SupabaseClient, id: string): Promise<TeamWorkspace | null> {
-  const row = must(await db.from("workspaces").select("id, name, website, timezone, plan, status, trial_ends_at, period_start").eq("id", id).maybeSingle()) as TeamWorkspace | null;
+  const row = must(await db.from("workspaces").select("id, name, website, timezone, plan, status, trial_ends_at, period_start, created_at").eq("id", id).maybeSingle()) as TeamWorkspace | null;
   if (!row) return null;
   const brand = await db.from("brand_kits").select("tone, use_brand").eq("workspace_id", id).maybeSingle();
   return { ...row, tone: brand.error ? null : brandTone(brand.data as Pick<BrandRow, "tone" | "use_brand"> | null) };

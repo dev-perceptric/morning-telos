@@ -51,12 +51,18 @@ const billing = async (workspaceId: string, ws: BillingIds) =>
   (await liveSubscriptions(ws)).filter((s) => !gone(s.status) && (!s.metadata?.workspace_id || s.metadata.workspace_id === workspaceId));
 
 /**
- * Cancel, right away, every subscription that still bills a workspace. The delete route calls this before it deletes
- * anything, so a deleted workspace never charges again. Returns the ids it canceled, and throws when Stripe can't do
+ * Close every open checkout page, then cancel, right away, every subscription that still bills a workspace. The delete
+ * route calls this before it deletes anything, so a deleted workspace never charges again. Returns the ids it canceled, and throws when Stripe can't do
  * it, so the delete stops and can be tried again. A workspace that never paid makes no call to Stripe.
  */
 export async function cancelPlans(workspaceId: string, ws: BillingIds): Promise<string[]> {
   if (!ws.stripe_customer_id && !ws.stripe_subscription_id) return [];
+  // The pages first: one that was paid a moment ago has its subscription by now, and is canceled with the rest.
+  if (ws.stripe_customer_id) {
+    await closeOldCheckouts(ws.stripe_customer_id).catch((e) => {
+      if (!notInStripe(e)) throw e;
+    });
+  }
   const mine = await billing(workspaceId, ws);
   await Promise.all(
     mine.map((s) => stripe("DELETE", `subscriptions/${s.id}`, { cancellation_details: { comment: "The workspace was deleted." } }, `cancel-${s.id}`)),
@@ -83,21 +89,41 @@ async function currentCreated(subId: string) {
 }
 
 /**
- * Close the customer's other open plan checkouts, so only the newest can be paid. Throws when one can't be closed: it
- * may have just been paid.
+ * Close the customer's other open plan checkouts, so only the newest (`keep`) can be paid. With none to keep, closes
+ * every checkout, top-ups too. Throws when one can't be closed: it may have just been paid.
  */
-export async function closeOldCheckouts(customer: string, keep: string): Promise<void> {
+export async function closeOldCheckouts(customer: string, keep?: string): Promise<void> {
   const { data } = await stripe<{ data: { id: string; mode: string }[] }>("GET", "checkout/sessions", { customer, status: "open", limit: LIST_LIMIT });
-  await Promise.all(data.filter((c) => c.mode === "subscription" && c.id !== keep).map((c) => closeCheckout(c.id)));
+  await Promise.all(data.filter((c) => !keep || (c.mode === "subscription" && c.id !== keep)).map((c) => closeCheckout(c.id)));
 }
 
 export const closeCheckout = (id: string) => stripe("POST", `checkout/sessions/${id}/expire`);
 
+/** How many times a subscription may change while it's being saved before Stripe is asked to send the event again. */
+const SYNC_TRIES = 5;
+/** The parts of a subscription that are saved. */
+const savedParts = (s: Subscription) => JSON.stringify([s.status, s.items.data[0]?.price.id, s.items.data[0]?.current_period_start ?? s.current_period_start, s.trial_end]);
+
 /**
  * Write a subscription's plan, status and billing month to its workspace. Called from the webhook with the
- * subscription as Stripe has it now. Returns the workspace id, or null when no workspace matches.
+ * subscription as Stripe has it now. Two events can be handled at once, so it's read again after the save, and saved
+ * again if it changed: the last one saved is always how Stripe has it. Returns the workspace id, or null when no
+ * workspace matches.
  */
 export async function syncSubscription(db: SupabaseClient, event: Subscription): Promise<string | null> {
+  let sub = event;
+  for (let i = 0; i < SYNC_TRIES; i++) {
+    const ws = await saveSubscription(db, sub);
+    // An ended subscription never changes again.
+    if (!ws || gone(sub.status)) return ws;
+    const live = await getSubscription(sub.id);
+    if (savedParts(live) === savedParts(sub)) return ws;
+    sub = { ...live, metadata: { ...sub.metadata, ...live.metadata } };
+  }
+  throw new Error(`Subscription ${event.id} kept changing while it was saved.`);
+}
+
+async function saveSubscription(db: SupabaseClient, event: Subscription): Promise<string | null> {
   let sub = event;
   const customer = idOf(sub.customer);
   const lookup = db.from("workspaces").select("id, plan, stripe_customer_id, stripe_subscription_id");

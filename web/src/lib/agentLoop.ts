@@ -218,6 +218,8 @@ export const TEAM_MESSAGES = {
   tooLong: "That answer got too long. Try a smaller request.",
   chatTooLong: "This chat got too long for me to read. Start a new chat.",
   tooManySteps: "That took too many steps. Try a smaller request.",
+  /** Said before the meter's own words (CAP_MESSAGES) when the credits run out in the middle of a turn. */
+  outOfCredits: "I had to stop before I finished.",
   done: "Done.",
   /** Shown under a reply the person stopped. */
   stopped: "Stopped",
@@ -421,6 +423,15 @@ export function stoppedTokens(partial: Anthropic.Beta.BetaMessage | undefined, w
 
 // ─────────────── one agent ───────────────
 
+/**
+ * Whether the AI credits are used up: this period's spend from the month's credits, against those and the top-up
+ * credits left. Top-ups are used once the month's run out.
+ */
+async function creditBlock(ws: TeamWorkspace, store: TeamStore, now: number) {
+  const spent = await store.spendSince(spendWindowStart(ws, now));
+  return aiBlock(ws, spent, now, (await store.topupUsd?.()) ?? 0);
+}
+
 type Run = { approvals: { id: number; title: string }[]; cards: Card[]; stopped: boolean };
 
 /** At most 4 cache breakpoints go in one request: the tool list, the prompt, the extra context and the thread. */
@@ -494,6 +505,13 @@ async function runAgent(pref: Pref, input: TurnInput, d: TurnDeps & { client: Lo
   // Whether the reply was asked once for its words (needsWords).
   let askedWords = false;
   for (let step = 0; step < MAX_STEPS; step++) {
+    // The credits can run out partway: what's done so far is saved with the reason. A spend that can't be read is
+    // checked again at the next step.
+    const over = step ? await creditBlock(ws, d.store, d.now?.() ?? Date.now()).catch(() => null) : null;
+    if (over) {
+      finalText = [finalText, `${TEAM_MESSAGES.outOfCredits} ${over.text}`].filter(Boolean).join("\n\n");
+      break;
+    }
     d.emit({ type: "status", agent: key, text: step === 0 ? "Thinking" : "Working" });
     // This step's text as it streams. The first piece tells the screen to start the reply over, unless the step
     // before only showed cards: then it carries on after a blank line.
@@ -636,7 +654,7 @@ function failureText(e: unknown): { text: string } {
 
 /**
  * Runs one turn after the person's message is saved. Checks the plan, the key and the AI allowance first, then Telos
- * answers. A stop ends the turn after the reply in progress is saved. Never throws for a failed call: the failure
+ * answers. The allowance is checked again between steps. A stop ends the turn after the reply in progress is saved. Never throws for a failed call: the failure
  * becomes a short message in the chat.
  */
 export async function runTurn(input: TurnInput, deps: TurnDeps): Promise<void> {
@@ -655,10 +673,7 @@ export async function runTurn(input: TurnInput, deps: TurnDeps): Promise<void> {
   // The thread and the prefs load while the spend is checked.
   const historyP = store.history(input.threadId).catch((e: unknown) => ({ failed: e }));
   const prefsP = store.prefs().catch(() => ({}) as Partial<Record<AgentKey, Partial<Pref>>>);
-  // This period's spend from the month's credits, and the top-up credits left. Top-ups are used once the month's run out.
-  const spent = await store.spendSince(spendWindowStart(ws, now));
-  const topup = (await store.topupUsd?.()) ?? 0;
-  const over = aiBlock(ws, spent, now, topup);
+  const over = await creditBlock(ws, store, now);
   if (over) return stop(over.text, over.reason);
 
   const [history, prefs] = await Promise.all([historyP, prefsP]);

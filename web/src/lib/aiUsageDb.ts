@@ -21,7 +21,7 @@ export type AiUsageRow = {
 
 /** The workspace's plan fields, for meterCap. Null when the workspace is gone. */
 export async function meterWorkspace(db: SupabaseClient, workspaceId: string): Promise<MeterWorkspace | null> {
-  const { data, error } = await db.from("workspaces").select("plan, status, trial_ends_at, period_start").eq("id", workspaceId).maybeSingle();
+  const { data, error } = await db.from("workspaces").select("plan, status, trial_ends_at, period_start, created_at").eq("id", workspaceId).maybeSingle();
   if (error) throw new Error(`Workspace plan: ${error.message}`);
   return (data as MeterWorkspace | null) ?? null;
 }
