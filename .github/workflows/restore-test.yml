@@ -1,11 +1,13 @@
 # Weekly restore test: download the newest backup from R2, check it against its manifest, decrypt it, load it into a
-# throwaway Postgres 17 and check that our tables came back with their rows (web/scripts/restore.ts check and load).
+# throwaway Postgres 17 and check that our tables came back with their rows and their access rules, and that uploaded
+# files open (web/scripts/restore.ts check and load).
 # The private key that reads backups lives only here, in repo secrets, never on the server.
 #
 # Repo secrets (Settings, Secrets and variables, Actions, Secrets): R2_ENDPOINT, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY,
 # BACKUP_PRIVATE_KEY, and R2_BUCKET (optional, default morningtelos-backups). A read-only R2 token is enough.
 # Repo variable (Variables): BACKUP_PREFIX (optional, default db/daily/; production uses morningtelos/db/daily/).
-# Until the secrets are set, the run skips with a notice instead of failing.
+# Without the secrets nothing is tested, so the run fails and names the missing ones. The check also fails while the
+# server has no BACKUP_PING_URL, the address that says a night's backup failed.
 name: Restore test
 
 on:
@@ -22,32 +24,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  secrets:
-    runs-on: ubuntu-latest
-    outputs:
-      ready: ${{ steps.check.outputs.ready }}
-    steps:
-      - id: check
-        env:
-          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          BACKUP_PRIVATE_KEY: ${{ secrets.BACKUP_PRIVATE_KEY }}
-        run: |
-          missing=""
-          for k in R2_ENDPOINT R2_ACCESS_KEY_ID R2_SECRET_ACCESS_KEY BACKUP_PRIVATE_KEY; do
-            if [ -z "${!k}" ]; then missing="$missing $k"; fi
-          done
-          if [ -n "$missing" ]; then
-            echo "::notice title=Restore test skipped::Add these repo secrets to run the restore test:$missing"
-            echo "ready=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-          fi
-
   restore:
-    needs: secrets
-    if: needs.secrets.outputs.ready == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     defaults:
@@ -65,6 +42,23 @@ jobs:
       RESTORE_DATABASE_URL: postgres://postgres:restore-test@localhost:54329/postgres
       BACKUP_PREFIX: ${{ vars.BACKUP_PREFIX }}
     steps:
+      - name: Check the secrets are set
+        id: secrets
+        working-directory: .
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          BACKUP_PRIVATE_KEY: ${{ secrets.BACKUP_PRIVATE_KEY }}
+        run: |
+          missing=""
+          for k in R2_ENDPOINT R2_ACCESS_KEY_ID R2_SECRET_ACCESS_KEY BACKUP_PRIVATE_KEY; do
+            if [ -z "${!k}" ]; then missing="$missing $k"; fi
+          done
+          if [ -n "$missing" ]; then
+            echo "::error title=No restore test::Add these repo secrets, so backups get tested:$missing"
+            exit 1
+          fi
       # The runner context isn't allowed in job-level env, so RESTORE_DIR is set here.
       - name: Pick a temp folder for the restore files
         run: echo "RESTORE_DIR=$RUNNER_TEMP/restore" >> "$GITHUB_ENV"
@@ -72,6 +66,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # A backup made before the access rules were saved gets them from our migrations, which need the pg package.
+      - run: npm ci --no-audit --no-fund
       # The runner has Postgres 16, and pg_restore 16 can't read a dump from pg_dump 17.
       - name: Install the Postgres 17 client
         run: |
@@ -90,13 +86,16 @@ jobs:
           pg_restore --version
           node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/restore.ts check latest
       # Supabase's API roles, so the dump's policies load too. A plain Postgres lacks the rest of Supabase,
-      # so some statements still fail; restore.ts counts those and fails only when our tables differ.
+      # so some statements still fail; restore.ts counts those and fails only when our tables or rules differ.
+      # The load still runs when the check above found something, so a small problem there never hides a bigger one.
       - name: Make the Supabase roles
+        if: ${{ !cancelled() && steps.secrets.outcome == 'success' }}
         run: |
           for r in anon authenticated service_role supabase_auth_admin supabase_storage_admin authenticator; do
             psql "$RESTORE_DATABASE_URL" -X -q -v ON_ERROR_STOP=1 -c "create role $r nologin"
           done
-      - name: Restore into Postgres 17 and compare row counts
+      - name: Restore into Postgres 17 and compare row counts and access rules
+        if: ${{ !cancelled() && steps.secrets.outcome == 'success' }}
         env:
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
