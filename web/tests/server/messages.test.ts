@@ -13,6 +13,7 @@ register("./tsResolve.mjs", import.meta.url);
 const { runNow } = await import("../../src/lib/jobsServer.ts");
 const { smsJobHandlers } = await import("../../src/lib/smsServer.ts");
 const { telegramJobHandlers } = await import("../../src/lib/telegramServer.ts");
+const { teamEmailJobHandlers } = await import("../../src/lib/teamEmailServer.ts");
 
 const WS = "11111111-2222-4333-8444-555555555555";
 const ANA = "aaaaaaaa-2222-4333-8444-000000000001";
@@ -100,3 +101,57 @@ for (const [kind, payloads, handlers] of channels) {
     assert.ok(db.tables.jobs[0].done_at);
   });
 }
+
+// ─────────────── team email ───────────────
+
+/** A fake Resend that hands out one received email. post answers each send. */
+function resend(post: (n: number) => Response) {
+  const mails: { text: string; headers: Record<string, string>; key: string | null }[] = [];
+  const fetch = (async (url: RequestInfo | URL, init?: RequestInit) => {
+    const { origin, pathname } = new URL(String(url));
+    assert.equal(origin, "https://api.resend.com", "nothing else is called");
+    if (pathname === "/emails/receiving/e1") return Response.json({ id: "e1", from: "ana@bakery.test", to: ["acme@team.test"], subject: "Hours", text: "the first question", headers: {}, authentication: { dkim: "pass", dmarc: "pass" }, message_id: "<in1@mail.test>", attachments: [] });
+    mails.push({ ...(JSON.parse(String(init?.body)) as { text: string; headers: Record<string, string> }), key: new Headers(init?.headers).get("idempotency-key") });
+    return post(mails.length);
+  }) as typeof globalThis.fetch;
+  const run = () => runNow(client(), "team_email", { id: 1 }, teamEmailJobHandlers(client(), { client: () => claude, log: (m) => void alerts.push(m), env: { RESEND_API_KEY: "re_test" }, fetch }, "team.test", "https://x.test"), (m) => void alerts.push(m));
+  /** The job comes due again. */
+  const again = () => (Object.assign(db.tables.jobs[0], { attempts: 0 }), run());
+  db.tables.team_email = [{ workspace_id: WS, slug: "acme", enabled: true }];
+  db.tables.team_email_inbound = [{ email_id: "e1", workspace_id: WS, received_at: new Date().toISOString() }];
+  db.rpcs.team_email_sender = () => [{ kind: "member", user_id: ANA, role: "owner" }];
+  db.tables.jobs = [{ id: 1, kind: "team_email", workspace_id: WS, payload: { email_id: "e1" }, attempts: 0, max_attempts: 3, done_at: null }];
+  return { mails, run, again };
+}
+
+test("team_email: a failure after the email was recorded still gets the person one reply", async () => {
+  const r = resend(() => Response.json({ id: "out-1" }));
+  db.failNext.set("messages", "database away");
+  await r.run();
+  await r.again();
+  assert.equal(r.mails.length, 1);
+  assert.equal(db.tables.threads.length, 1);
+
+  // The same when it failed before the turn started: the next try gives the whole answer.
+  db.tables.team_email_messages = [];
+  const before = resend(() => Response.json({ id: "out-2" }));
+  db.failNext.set("team_email_inbound", "database away");
+  await before.run();
+  assert.equal(before.mails.length, 0);
+  await before.again();
+  await before.again();
+  assert.equal(before.mails.length, 1);
+  assert.match(before.mails[0].text, /About the first\./);
+});
+
+test("team_email: a finished answer is sent again with the same key, and one Resend already took counts as sent", async () => {
+  const r = resend((n) => (n === 1 ? new Response("oops", { status: 500 }) : Response.json({ name: "invalid_idempotent_request" }, { status: 409 })));
+  await r.run();
+  assert.equal(db.tables.jobs[0].done_at, null);
+  await r.again();
+  assert.ok(db.tables.jobs[0].done_at);
+  assert.equal(asked.length, 1, "one turn");
+  assert.deepEqual([r.mails[0].key, r.mails[0].headers["Message-ID"]], [r.mails[1].key, r.mails[1].headers["Message-ID"]]);
+  assert.equal(r.mails[0].headers["Auto-Submitted"], "auto-replied");
+  assert.deepEqual([db.tables.team_email_inbound[0].reply, alerts], [null, []]);
+});

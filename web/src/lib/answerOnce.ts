@@ -30,15 +30,15 @@ export type AnswerInput<R> = {
   /** What the person gets when the turn broke, stopped with the server or said nothing. */
   failed: R;
   send: (reply: R) => Promise<void>;
-  /** Whether a send that threw may still have arrived, like one that timed out. */
-  maybeSent: (e: unknown) => boolean;
+  /** Whether a send that threw may still have arrived, like one that timed out. Null when the service drops a second copy itself, so sending again is safe. */
+  maybeSent: ((e: unknown) => boolean) | null;
 };
 
 /** Runs the turn and sends its answer, or goes on from where the last run stopped. */
 export async function answerOnce<R>(o: AnswerInput<R>): Promise<JobResult> {
   const at = await o.marks.read();
   if (at.answered) return { status: "done" };
-  if (at.sending) return { status: "failed", error: `${o.what}: the server stopped while the answer was being sent, so it may not have arrived.` };
+  if (at.sending && o.maybeSent) return { status: "failed", error: `${o.what}: the server stopped while the answer was being sent, so it may not have arrived.` };
   let { reply } = at;
   let broke = "";
   if (!reply) {
@@ -57,7 +57,7 @@ export async function answerOnce<R>(o: AnswerInput<R>): Promise<JobResult> {
   try {
     await o.send(reply);
   } catch (e) {
-    if (o.maybeSent(e)) return { status: "failed", error: `${o.what}: the answer may not have arrived: ${why(e)}` };
+    if (o.maybeSent?.(e)) return { status: "failed", error: `${o.what}: the answer may not have arrived: ${why(e)}` };
     await o.marks.sending(false);
     return { status: "retry", error: `${o.what}: the answer wasn't sent: ${why(e)}` };
   }

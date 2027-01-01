@@ -25,7 +25,8 @@ export const MAX_REFERENCES = 20;
 export function replyHeaders(inReplyTo: string, earlier: string[]): Record<string, string> {
   const ids = [...new Set([...earlier, inReplyTo].filter((id) => /^<[^<>\s]{1,298}>$/.test(id)))];
   const refs = ids.length > MAX_REFERENCES ? [ids[0], ...ids.slice(-(MAX_REFERENCES - 1))] : ids;
-  return { "In-Reply-To": inReplyTo, References: refs.join(" ") };
+  // Auto-Submitted tells other mail robots, like a vacation reply, not to answer this (RFC 3834).
+  return { "In-Reply-To": inReplyTo, References: refs.join(" "), "Auto-Submitted": "auto-replied" };
 }
 
 export type ReplyInput = {

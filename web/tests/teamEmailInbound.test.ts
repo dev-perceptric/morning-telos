@@ -8,8 +8,9 @@ import type { ChatEvent } from "../src/lib/agentLoop.ts";
 import type { ReceivedEmail } from "../src/lib/email.ts";
 import type { Email } from "../src/lib/emailKit.ts";
 import { EMAILS_PER_HOUR, type DropReason, type SenderRow } from "../src/lib/teamEmail.ts";
+import { fakeMarks } from "./fakeMarks.ts";
 import { MeetingError, type NotesInput } from "../src/lib/meetingNotes.ts";
-import { handleInbound, processTeamEmail, summaryLines, type InboundDeps, type JobDeps } from "../src/lib/teamEmailInbound.ts";
+import { handleInbound, processTeamEmail, summaryLines, type EmailReply, type InboundDeps, type JobDeps } from "../src/lib/teamEmailInbound.ts";
 
 const D = "team.morningtelos.com";
 const RAW = randomBytes(32).toString("base64");
@@ -45,8 +46,8 @@ function inbound(o: { domain?: string | null; sender?: SenderRow | null; enabled
     findAddress: async (slug) => (slug === "acme" ? { workspace_id: WS, enabled: o.enabled ?? true } : null),
     sender: async (ws, email) => (ws === WS && email === "ana@bakery.com" ? (o.sender === undefined ? { kind: "member", user_id: "u-ana", role: "owner" } : o.sender) : null),
     queue: async (id, ws) => {
-      if (seen.has(id)) return false;
-      seen.add(id);
+      if (seen.has(`${id} ${ws}`)) return false;
+      seen.add(`${id} ${ws}`);
       queued.push([id, ws]);
       return true;
     },
@@ -151,7 +152,7 @@ function world(o: { sender?: SenderRow | null; events?: ChatEvent[]; sendFails?:
   const notes: NotesInput[] = [];
   const db = {
     threads: [] as { id: string; workspace_id: string; title: string; created_by: string | null; subject: string; token: string }[],
-    messages: [] as { ws: string; thread: string; id: string; dir: "in" | "out" }[],
+    messages: [] as { ws: string; thread: string; id: string; dir: "in" | "out"; email: string | null }[],
     saved: [] as { ws: string; thread: string; content: string; meta: Record<string, unknown> }[],
     links: [] as { ws: string; approval: number; user: string }[],
   };
@@ -185,11 +186,16 @@ function world(o: { sender?: SenderRow | null; events?: ChatEvent[]; sendFails?:
     startThread: async (ws, t) => {
       db.threads.push({ id: t.id, workspace_id: ws, title: t.title, created_by: t.createdBy, subject: t.subject, token: t.token });
     },
-    recordMessage: async (ws, thread, id, dir) => {
+    recordMessage: async (ws, thread, id, dir, email) => {
       if (db.messages.some((m) => m.ws === ws && m.id === id)) return false;
-      db.messages.push({ ws, thread, id, dir });
+      db.messages.push({ ws, thread, id, dir, email: email ?? null });
       return true;
     },
+    recorded: async (ws, id) => {
+      const m = db.messages.find((x) => x.ws === ws && x.id === id);
+      return m ? { thread_id: m.thread, email_id: m.email } : null;
+    },
+    marks: fakeMarks<EmailReply>().marks,
     references: async (ws, thread) => db.messages.filter((m) => m.ws === ws && m.thread === thread).map((m) => m.id),
     saveMessage: async (ws, thread, content, meta) => {
       db.saved.push({ ws, thread, content, meta });
@@ -223,8 +229,13 @@ function world(o: { sender?: SenderRow | null; events?: ChatEvent[]; sendFails?:
       return { id: "m1", title: input.title ?? "Call", summary: "", todos: 0, followUpApproval: null };
     },
   };
-  const job = (id: string) => ({ workspace_id: WS, payload: { email_id: id } });
-  return { d, db, drops, sent, turns, emails, job, notes };
+  const marks: Record<string, ReturnType<typeof fakeMarks<EmailReply>>> = {};
+  // Each received email has its own marks, kept between the tries of its job.
+  const job = (id: string) => {
+    d.marks = (marks[id] ??= fakeMarks<EmailReply>()).marks;
+    return { workspace_id: WS, payload: { email_id: id } };
+  };
+  return { d, db, drops, sent, turns, emails, job, notes, marks };
 }
 
 test("a new email starts a chat titled from the subject, saves the trimmed words as the person's message, and the answer goes back by email", async () => {
@@ -259,7 +270,7 @@ test("a new email starts a chat titled from the subject, saves the trimmed words
   assert.equal(s.o.headers["In-Reply-To"], "<in1@mail.gmail.com>");
   assert.equal(s.o.headers.References, "<in1@mail.gmail.com>");
   assert.equal(s.o.headers["Message-ID"], "<id-2@team.morningtelos.com>");
-  assert.equal(s.o.idempotencyKey, "team-email-e1");
+  assert.equal(s.o.idempotencyKey, `team-email-e1-${WS}`);
   assert.equal(s.mail.subject, "Re: Posts for next week");
   assert.match(s.mail.html, /<strong[^>]*>3 posts<\/strong>/);
   assert.match(s.mail.html, new RegExp(`href="https://chat.test/chat/${t.id}"[^>]*>Open in Morning Telos`));
@@ -290,7 +301,7 @@ test("a reply continues the same chat: by the token in the reply-to address, or 
 test("another workspace's token or Message-ID starts a new chat instead", async () => {
   const w = world();
   w.db.threads.push({ id: "T-other", workspace_id: "other-ws", title: "x", created_by: null, subject: "", token: "zzzzzzzzzzzzzzzz" });
-  w.db.messages.push({ ws: "other-ws", thread: "T-other", id: "<theirs@x>", dir: "out" });
+  w.db.messages.push({ ws: "other-ws", thread: "T-other", id: "<theirs@x>", dir: "out", email: null });
   w.emails.set("e1", email({ to: ["acme+tzzzzzzzzzzzzzzzz@team.morningtelos.com"], headers: { "In-Reply-To": "<theirs@x>" } }));
   await processTeamEmail(w.job("e1"), w.d);
   assert.equal(w.db.threads.length, 2);
@@ -364,22 +375,71 @@ test("approvals: each one in the email with an Approve link for the member who e
   assert.equal(x.db.threads[0].created_by, null);
 });
 
-test("the answer is the last reply, sent by Telos; one failed send is tried again, two fail the job", async () => {
+test("the answer is the last reply, sent by Telos; a failed send is tried again with the same answer", async () => {
   const events: ChatEvent[] = [
     { type: "message", agent: "chief", text: "Let me look." },
     { type: "message", agent: "chief", text: "Here is the quote." },
   ];
   const w = world({ events, sendFails: 1 });
   w.emails.set("e1", email());
+  assert.equal((await processTeamEmail(w.job("e1"), w.d)).status, "retry");
   assert.deepEqual(await processTeamEmail(w.job("e1"), w.d), { status: "done" });
   assert.equal(w.sent[0].o.from, "Telos at Morning Telos <acme@team.morningtelos.com>");
   assert.match(w.sent[0].mail.text, /Here is the quote\./);
+  assert.deepEqual([w.turns.length, w.db.saved.length, w.db.threads.length], [1, 1, 1]);
+});
 
-  const f = world({ sendFails: 2 });
-  f.emails.set("e1", email());
-  const r = await processTeamEmail(f.job("e1"), f.d);
-  assert.equal(r.status, "failed");
-  assert.equal(f.db.saved.length, 1, "the chat still has the email");
+test("a failure after the email was recorded, before the turn: the next try answers it, once", async () => {
+  const w = world();
+  w.emails.set("e1", email());
+  const job = w.job("e1");
+  const { start } = w.d.marks;
+  w.d.marks = { ...w.d.marks, start: async () => Promise.reject(new Error("database away")) };
+  await assert.rejects(processTeamEmail(job, w.d), /database away/);
+  assert.equal(w.db.messages.length, 1, "recorded");
+  w.d.marks = { ...w.d.marks, start };
+  assert.deepEqual(await processTeamEmail(job, w.d), { status: "done" });
+  assert.deepEqual(await processTeamEmail(w.job("e1"), w.d), { status: "done" });
+  assert.deepEqual([w.sent.length, w.turns.length, w.db.threads.length, w.db.saved.length], [1, 1, 1, 1]);
+  assert.match(w.sent[0].mail.text, /3 posts/);
+});
+
+test("a turn that broke or stopped partway gets one short email, and never runs again", async () => {
+  const broke = world();
+  broke.d.runTurn = async () => {
+    throw new Error("boom");
+  };
+  const stopped = world();
+  stopped.emails.set("e1", email());
+  stopped.job("e1");
+  stopped.marks.e1.now.started = true;
+  for (const w of [broke, stopped]) {
+    w.emails.set("e1", email());
+    assert.equal((await processTeamEmail(w.job("e1"), w.d)).status, "failed");
+    assert.deepEqual(await processTeamEmail(w.job("e1"), w.d), { status: "done" });
+    assert.deepEqual([w.sent.length, w.turns.length], [1, 0]);
+    assert.match(w.sent[0].mail.text, /couldn't answer your email/);
+  }
+});
+
+test("an email to two teams is queued for each, and each answers in its own chat with its own address", async () => {
+  const OTHER = "99999999-2222-4333-8444-555555555555";
+  const { d, queued, drops } = inbound();
+  d.findAddress = async (slug) => (slug === "acme" ? { workspace_id: WS, enabled: true } : slug === "bobs" ? { workspace_id: OTHER, enabled: true } : null);
+  d.sender = async () => ({ kind: "member", user_id: "u-ana", role: "owner" });
+  const both = [`acme@${D}`, `bobs@${D}`, `acme@${D}`, `nobody@${D}`];
+  const r = await handleInbound(signed(received({ to: both })), d);
+  assert.deepEqual(r.body, { ok: true, queued: true });
+  assert.deepEqual(queued.map((q) => q[1]), [WS, OTHER]);
+  assert.deepEqual(drops, ["unknown_address"]);
+
+  // The reply's token is found on whichever of our addresses has it.
+  const w = world();
+  w.db.threads.push({ id: "T1", workspace_id: WS, title: "x", created_by: null, subject: "", token: "abcdefgh12345678" });
+  w.emails.set("e1", email({ to: [`bobs@${D}`, `acme+tabcdefgh12345678@${D}`] }));
+  await processTeamEmail(w.job("e1"), w.d);
+  assert.deepEqual([w.db.saved[0].thread, w.sent[0].o.replyTo], ["T1", `acme+tabcdefgh12345678@${D}`]);
+  assert.equal(w.sent[0].o.headers["Auto-Submitted"], "auto-replied");
 });
 
 test("a forward keeps the forwarded email, and an old tag in the subject stays in the words", async () => {

@@ -121,13 +121,9 @@ export function parseTeamAddress(raw: unknown, domain: string): { slug: string; 
   return { slug: m[1], token: m[2] ?? null };
 }
 
-/** The first of our addresses among To, Cc and the forwarded-for list. */
-export function findTeamAddress(lists: unknown[][], domain: string): { slug: string; token: string | null } | null {
-  for (const list of lists) for (const raw of list ?? []) {
-    const hit = parseTeamAddress(raw, domain);
-    if (hit) return hit;
-  }
-  return null;
+/** Our addresses among To, Cc and the forwarded-for list, in that order. One email can go to more than one team. */
+export function findTeamAddresses(lists: unknown[][], domain: string): { slug: string; token: string | null }[] {
+  return lists.flatMap((list) => list ?? []).flatMap((raw) => parseTeamAddress(raw, domain) ?? []);
 }
 
 /** An address the owner adds to "Also accept email from", cleaned, or a message to show. */
@@ -138,6 +134,9 @@ export function cleanSender(raw: unknown): { ok: true; value: string } | { ok: f
 }
 
 // ─────────────── who may send ───────────────
+
+/** What a person gets when the team couldn't answer their email. */
+export const TEAM_EMAIL_FAILED = "Something went wrong and I couldn't answer your email. Please send it again, or open the chat below and ask me there.";
 
 /** Why an email was dropped with no reply. Counted per day for the staff console (team_email_drops). */
 export type DropReason = "off" | "unknown_address" | "unknown_sender" | "viewer" | "unverified" | "too_many" | "loop" | "empty";
