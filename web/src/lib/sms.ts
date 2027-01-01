@@ -359,6 +359,11 @@ export const codeText = (code: string) => `Your Morning Telos code is ${code}. I
 export const welcomeText = (workspace: string, number: string | null) =>
   `Morning Telos: your phone is linked to ${workspace}. ${number ? `Text ${showPhone(number)}` : "Text this number"} anytime to reach Telos. ${SMS_DISCLOSURE}`;
 
+/** What a person gets when the team couldn't answer their text. */
+export const SMS_FAILED = "Something went wrong and I couldn't answer. Please try again.";
+/** The answer to a photo or a file with no words. */
+export const SMS_TEXT_ONLY = "I can only read text messages for now. Please type your message.";
+
 /** The answer to HELP. */
 export const HELP_TEXT = "Morning Telos: text this number to reach Telos. Manage texts at chat.morningtelos.com. Reply STOP to stop.";
 

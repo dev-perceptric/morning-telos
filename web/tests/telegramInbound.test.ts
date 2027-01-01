@@ -20,6 +20,7 @@ import {
   type JobDeps,
   type LinkResult,
 } from "../src/lib/telegramInbound.ts";
+import { fakeMarks } from "./fakeMarks.ts";
 import { linkRoute, type ChatSettings, type LinkDeps } from "../src/lib/telegramRoutes.ts";
 
 const SECRET = "test-secret-0123456789abcdef";
@@ -62,6 +63,7 @@ function update(m: Msg = {}) {
 function hook(o: { config?: TelegramConfig | null; linked?: boolean; role?: Role | null; link?: LinkResult; seen?: boolean; wasLinked?: boolean } = {}) {
   const calls: string[] = [];
   const queued: unknown[][] = [];
+  const ran: unknown[][] = [];
   const d: InboundDeps = {
     config: o.config === undefined ? CFG : o.config,
     chatOf: async (chatId) => (o.linked !== false && chatId === CHAT ? { user_id: "u-ana", workspace_id: WS } : null),
@@ -74,6 +76,7 @@ function hook(o: { config?: TelegramConfig | null; linked?: boolean; role?: Role
       queued.push(args);
       return true;
     },
+    run: async (...args) => void ran.push(args),
     link: async (hash, chatId, username) => {
       calls.push(`link:${hash === linkCodeHash(CODE)}:${chatId}:${username}`);
       return o.link ?? { status: "ok", workspace_id: WS };
@@ -84,7 +87,7 @@ function hook(o: { config?: TelegramConfig | null; linked?: boolean; role?: Role
     },
     workspaceName: async () => "Ana's Bakery",
   };
-  return { d, calls, queued };
+  return { d, calls, queued, ran };
 }
 
 const post = (body: string, d: InboundDeps, secret: string | null = SECRET) => handleTelegramInbound({ body, secret }, d);
@@ -107,8 +110,12 @@ test("webhook: 503 while TELEGRAM_* is empty; a wrong or missing secret is refus
 test("webhook: a linked member's message is queued once per update, with the chat and the words", async () => {
   const h = hook();
   const r = await post(update(), h.d);
-  assert.deepEqual(r, { status: OK, body: "" });
+  assert.ok(r.status === OK && "body" in r && r.body === "");
   assert.deepEqual(h.queued, [[UPDATE, WS, "u-ana", CHAT, "How many leads this week?"]]);
+  // The turn starts right after Telegram has its answer, without waiting for the worker.
+  assert.deepEqual(h.ran, []);
+  await r.later?.();
+  assert.deepEqual(h.ran, [[UPDATE, WS]]);
 });
 
 test("webhook: groups, channels, edits, broken JSON and bad update ids are ignored with a 200", async () => {
@@ -144,10 +151,9 @@ test("webhook: /start with a good code links the chat and says welcome; a bad, u
   assert.equal(said(await post(update({ text: "/start" }), bare.d)), BOT.connectFirst);
   assert.ok(!bare.calls.some((c) => c.startsWith("link:")), "no code, nothing to link");
   assert.equal(said(await post(update({ text: "/start junk" }), hook({ linked: false }).d)), BOT.connectFirst);
-  // Telegram sent the same /start twice: the second does nothing.
+  // Telegram sent the same /start twice: the second says nothing.
   const twice = hook({ seen: false });
   assert.deepEqual(await post(update({ text: `/start ${CODE}` }), twice.d), { status: OK, body: "" });
-  assert.ok(!twice.calls.some((c) => c.startsWith("link:")));
 });
 
 test("webhook: /stop unlinks the chat; /help says what the bot does", async () => {
@@ -186,11 +192,12 @@ test("webhook: photos and other non-text get a short note; viewers and former me
 
 // ─────────────── the job ───────────────
 
-function world(o: { row?: Partial<ChatRow> | null; role?: Role | null; recent?: number; events?: ChatEvent[]; sendFails?: Error } = {}) {
+function world(o: { row?: Partial<ChatRow> | null; role?: Role | null; recent?: number; events?: ChatEvent[]; sendFails?: Error | null } = {}) {
   const sent: [number, string][] = [];
   const saved: { threadId: string; content: string; meta: Record<string, unknown> }[] = [];
   const turns: string[] = [];
   const unlinked: string[] = [];
+  const at = fakeMarks<string[]>();
   const now = Date.parse("2026-12-18T15:00:00Z");
   const row: ChatRow | null = o.row === null ? null : { user_id: "u-ana", workspace_id: WS, chat_id: CHAT, thread_id: null, thread_at: null, ...o.row };
   const d: JobDeps = {
@@ -215,13 +222,16 @@ function world(o: { row?: Partial<ChatRow> | null; role?: Role | null; recent?: 
     unlinkUser: async (u) => {
       unlinked.push(u);
     },
+    marks: at.marks,
+    waits: async () => false,
+    sleep: async () => {},
     newId: () => "t-new",
     log: () => {},
   };
-  return { d, sent, saved, turns, unlinked };
+  return { o, at: at.now, d, sent, saved, turns, unlinked };
 }
 
-const job = (body = "How many leads this week?", chat: unknown = CHAT) => ({ workspace_id: WS, payload: { update_id: UPDATE, user_id: "u-ana", chat_id: chat, body } });
+const job = (body = "How many leads this week?", chat: unknown = CHAT) => ({ id: 7, workspace_id: WS, payload: { update_id: UPDATE, user_id: "u-ana", chat_id: chat, body } });
 
 test("job: saves the message in a chat marked as Telegram, runs the turn and sends the plain answer back", async () => {
   const w = world();
@@ -235,7 +245,7 @@ test("job: saves the message in a chat marked as Telegram, runs the turn and sen
   assert.equal(s.sent.length, 1);
 });
 
-test("job: approvals the turn saved are named with a link; a blocked bot unlinks the member; other failures fail the job", async () => {
+test("job: approvals the turn saved are named with a link; a blocked bot unlinks the member; other failures are tried again", async () => {
   const w = world({ events: [{ type: "approval", id: APPROVAL_ID, title: "Email Bo" } as ChatEvent, { type: "message", agent: "email", text: "Drafted it." }] });
   await processTelegram(job(), w.d);
   assert.equal(w.sent[0][1], "Telos: Drafted it.\n\n1 change waits for your approval: https://app/approvals");
@@ -244,8 +254,73 @@ test("job: approvals the turn saved are named with a link; a blocked bot unlinks
   assert.deepEqual(blocked.unlinked, ["u-ana"]);
   const down = world({ sendFails: new TelegramError("Telegram sendMessage failed (502)", BAD_GATEWAY) });
   const out = await processTelegram(job(), down.d);
-  assert.equal(out.status, "failed");
+  assert.equal(out.status, "retry");
   assert.deepEqual(down.unlinked, []);
+});
+
+test("job: the same message again gets no second answer, and a turn that stopped partway gets one short note", async () => {
+  const w = world();
+  await processTelegram(job(), w.d);
+  assert.deepEqual(await processTelegram(job(), w.d), { status: "done" });
+  assert.deepEqual([w.turns.length, w.saved.length, w.sent.length], [1, 1, 1]);
+  const stopped = world();
+  stopped.at.started = true;
+  assert.equal((await processTelegram(job(), stopped.d)).status, "failed");
+  assert.deepEqual(await processTelegram(job(), stopped.d), { status: "done" });
+  assert.deepEqual([stopped.turns, stopped.sent], [[], [[CHAT, BOT.failed]]]);
+});
+
+test("job: a finished answer goes on from the part that didn't go, without a second turn", async () => {
+  const w = world({ events: [{ type: "message", agent: "chief", text: `${"a".repeat(4000)} ${"b".repeat(4000)}` }] });
+  const { send } = w.d;
+  let n = 0;
+  w.d.send = async (...a) => {
+    if (++n === 2) throw new TelegramError("Telegram sendMessage failed (502)", BAD_GATEWAY);
+    await send(...a);
+  };
+  assert.equal((await processTelegram(job(), w.d)).status, "retry");
+  assert.deepEqual(await processTelegram(job(), w.d), { status: "done" });
+  assert.deepEqual([w.turns.length, w.sent.map((s) => s[1].trim().at(-1))], [1, ["a", "b"]]);
+
+  // A timeout may have gone through, so it isn't sent again.
+  const slow = world({ sendFails: new TelegramError("timed out", 0) });
+  assert.equal((await processTelegram(job(), slow.d)).status, "failed");
+  slow.o.sendFails = null;
+  assert.equal((await processTelegram(job(), slow.d)).status, "failed");
+  assert.deepEqual([slow.turns.length, slow.sent], [1, []]);
+});
+
+test("webhook: /stop and /start still work when the first try failed on the way", async () => {
+  // Telegram sends an update again when we answer with an error.
+  const h = hook();
+  const seen = new Set<number>();
+  h.d.seen = async (id) => !seen.has(id) && Boolean(seen.add(id));
+  let linked = true;
+  h.d.chatOf = async () => (linked ? { user_id: "u-ana", workspace_id: WS } : null);
+  let down = true;
+  h.d.unlink = async () => {
+    if (down) throw new Error("database away");
+    const was = linked;
+    linked = false;
+    return was;
+  };
+  await assert.rejects(post(update({ text: "/stop" }), h.d));
+  down = false;
+  assert.equal(said(await post(update({ text: "/stop" }), h.d)), BOT.stopped);
+  assert.equal(linked, false);
+
+  // The chat was linked, and saving the update failed.
+  let used = false;
+  h.d.link = async () => (used ? { status: "missing" } : ((used = linked = true), { status: "ok", workspace_id: WS }));
+  const { seen: real } = h.d;
+  h.d.seen = async () => {
+    h.d.seen = real;
+    throw new Error("database away");
+  };
+  const start = JSON.stringify({ ...JSON.parse(update({ text: `/start ${CODE}` })), update_id: UPDATE + 1 });
+  await assert.rejects(post(start, h.d));
+  assert.equal(said(await post(start, h.d)), BOT.welcome("Ana's Bakery"));
+  assert.equal(said(await post(start, h.d)), null, "said once");
 });
 
 test("job: nothing runs when the chat was unlinked, moved, or relinked, or the member can only view", async () => {

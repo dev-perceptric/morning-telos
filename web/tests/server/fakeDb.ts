@@ -94,7 +94,12 @@ export function fakeDb(uniques: Record<string, string[]> = {}, o: { autoId?: str
       update: (p: Row) => ((op = "update"), (payload = p), q),
       upsert: (p: Row, o: { onConflict: string }) => ((op = "upsert"), (payload = p), (conflict = o.onConflict.split(",").map((k) => k.trim())), q),
       delete: () => ((op = "delete"), q),
-      eq: (c: string, v: unknown) => (filters.push((r) => r[c] === v), q),
+      // "payload->>id" reads inside a jsonb column as text, like PostgREST.
+      eq: (c: string, v: unknown) => {
+        const [col, key] = c.split("->>");
+        filters.push((r) => (key ? String((r[col] as Row | null)?.[key]) === v : r[col] === v));
+        return q;
+      },
       is: (c: string, v: unknown) => (filters.push((r) => (r[c] ?? null) === v), q),
       in: (c: string, vs: unknown[]) => (filters.push((r) => vs.includes(r[c])), q),
       // Compares as strings, which is right for ISO times and same-length ids.

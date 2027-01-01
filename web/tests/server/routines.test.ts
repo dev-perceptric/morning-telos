@@ -195,6 +195,7 @@ test("run_routine skips with a note when the AI allowance is used up or the tria
   assert.equal(requests.length, 0);
   spent = 0;
   db.tables.workspaces[0].trial_ends_at = new Date(Date.now() - 864e5).toISOString();
+  db.tables.jobs = [routineJob()];
   await tick();
   assert.equal(routine().last_note, `Skipped. ${CAP_MESSAGES.trialOver}`);
   assert.equal(requests.length, 0);

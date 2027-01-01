@@ -191,14 +191,17 @@ export function slackJobHandlers(db: SupabaseClient, deps: SlackServerDeps, appU
           return r.count ?? 0;
         },
         replyOf: async (eventId) => {
-          const r = must(await db.from("slack_events").select("reply_ts, answered_at").eq("event_id", eventId).eq("workspace_id", ws).maybeSingle(), "Event wasn't read") as { reply_ts: string | null; answered_at: string | null } | null;
-          return r?.reply_ts ? { ts: r.reply_ts, answered: Boolean(r.answered_at) } : null;
+          const r = must(await db.from("slack_events").select("reply_ts, answered_at, answer").eq("event_id", eventId).eq("workspace_id", ws).maybeSingle(), "Event wasn't read") as { reply_ts: string | null; answered_at: string | null; answer: string | null } | null;
+          return r?.reply_ts ? { ts: r.reply_ts, answered: Boolean(r.answered_at), answer: r.answer ?? null } : null;
         },
         setReply: async (eventId, ts) => {
           must(await db.from("slack_events").update({ reply_ts: ts }).eq("event_id", eventId).eq("workspace_id", ws), "Reply wasn't saved");
         },
+        setAnswer: async (eventId, text) => {
+          must(await db.from("slack_events").update({ answer: text }).eq("event_id", eventId).eq("workspace_id", ws), "Answer wasn't saved");
+        },
         setAnswered: async (eventId) => {
-          must(await db.from("slack_events").update({ answered_at: new Date().toISOString() }).eq("event_id", eventId).eq("workspace_id", ws), "Answer wasn't saved");
+          must(await db.from("slack_events").update({ answered_at: new Date().toISOString(), answer: null }).eq("event_id", eventId).eq("workspace_id", ws), "Answer wasn't saved");
         },
         waits: async (jobId) => Boolean(must(await db.rpc("slack_waits", { p_job: jobId }), "Earlier messages weren't read")),
         sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),

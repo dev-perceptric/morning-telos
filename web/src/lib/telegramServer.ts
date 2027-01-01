@@ -4,6 +4,7 @@
 import "server-only";
 import { randomUUID } from "node:crypto";
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { answerMarks, messageWaits } from "./answerMarks.ts";
 import { runTurn, type LoopClient, type TeamStore } from "./agentLoop.ts";
 import type { Role } from "./alerts.ts";
 import { workspaceAlertDeps } from "./alertsServer.ts";
@@ -39,7 +40,7 @@ const unlinkUser = async (db: SupabaseClient, userId: string) => {
 };
 
 /** What POST /api/telegram/inbound needs. */
-export function inboundDeps(db: SupabaseClient, config: TelegramConfig | null): InboundDeps {
+export function inboundDeps(db: SupabaseClient, config: TelegramConfig | null, run: InboundDeps["run"]): InboundDeps {
   return {
     config,
     chatOf: async (chatId) => must(await db.from("telegram_chats").select("user_id, workspace_id").eq("chat_id", chatId).maybeSingle(), "Telegram chat wasn't read") as { user_id: string; workspace_id: string } | null,
@@ -47,6 +48,7 @@ export function inboundDeps(db: SupabaseClient, config: TelegramConfig | null): 
     seen: async (updateId) => Boolean(must(await db.rpc("telegram_seen", { p_update: updateId }), "Update wasn't saved")),
     queue: async (updateId, ws, userId, chatId, body) =>
       Boolean(must(await db.rpc("queue_telegram", { p_update: updateId, p_ws: ws, p_user: userId, p_chat: chatId, p_body: body }), "Message wasn't queued")),
+    run,
     link: async (hash, chatId, username) => must(await db.rpc("telegram_link", { p_hash: hash, p_chat: chatId, p_username: username }), "Chat wasn't linked") as LinkResult,
     unlink: async (chatId) => {
       const rows = must(await db.from("telegram_chats").delete().eq("chat_id", chatId).select("user_id"), "Chat wasn't unlinked") as unknown[] | null;
@@ -152,6 +154,8 @@ export function telegramJobHandlers(db: SupabaseClient, deps: TelegramServerDeps
         },
         send: send(config),
         unlinkUser: (userId) => unlinkUser(db, userId),
+        marks: answerMarks<string[]>(db, "telegram_updates", { update_id: String(job.payload.update_id), workspace_id: ws }),
+        ...messageWaits(db),
         newId: () => randomUUID(),
         log,
       };

@@ -101,6 +101,7 @@ export const BOT = {
   stopped: "You're disconnected. We won't message you here anymore. You can connect again from Settings in Morning Telos.",
   nonText: "I can only read text messages for now. Please type your message.",
   tooMany: "You sent a lot of messages this hour. Wait a bit and try again.",
+  failed: "Something went wrong and I couldn't answer. Please try again.",
   help: "Send a message here to reach your Morning Telos team. Send /stop to disconnect. Turn alerts on or off in Settings at chat.morningtelos.com.",
 } as const;
 

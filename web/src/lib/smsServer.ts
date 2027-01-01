@@ -4,6 +4,7 @@
 import "server-only";
 import { randomUUID } from "node:crypto";
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { answerMarks, messageWaits } from "./answerMarks.ts";
 import { runTurn, type LoopClient, type TeamStore } from "./agentLoop.ts";
 import { textAlertRows, workspaceAlertDeps } from "./alertsServer.ts";
 import { brainTools, teamContext } from "./brainServer.ts";
@@ -54,7 +55,7 @@ const roleOf = async (db: SupabaseClient, ws: string, userId: string) =>
   ((must(await db.from("workspace_members").select("role").eq("workspace_id", ws).eq("user_id", userId).maybeSingle(), "Member wasn't read") as { role: Role } | null)?.role ?? null);
 
 /** What POST /api/sms/inbound needs. */
-export function inboundDeps(db: SupabaseClient, config: TelnyxConfig | null, log: (m: string) => void): InboundDeps {
+export function inboundDeps(db: SupabaseClient, config: TelnyxConfig | null, log: (m: string) => void, run: InboundDeps["run"]): InboundDeps {
   return {
     config,
     now: () => Date.now(),
@@ -76,6 +77,7 @@ export function inboundDeps(db: SupabaseClient, config: TelnyxConfig | null, log
     },
     role: (ws, userId) => roleOf(db, ws, userId),
     queue: async (sid, ws, userId, body) => Boolean(must(await db.rpc("queue_sms", { p_sid: sid, p_ws: ws, p_user: userId, p_body: body }), "Text wasn't queued")),
+    run,
     drop: (reason) => countDrop(db, reason, log),
   };
 }
@@ -212,8 +214,9 @@ export function smsJobHandlers(db: SupabaseClient, deps: SmsServerDeps, appUrl: 
           );
         },
         deliver: (to, body) => deliver(send, to, body),
+        marks: answerMarks<string>(db, "sms_inbound", { message_sid: String(job.payload.message_sid), workspace_id: ws }),
+        ...messageWaits(db),
         newId: () => randomUUID(),
-        log,
       };
       return processSms(job, d);
     },

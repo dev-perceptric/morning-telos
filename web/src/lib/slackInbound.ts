@@ -11,6 +11,7 @@
 // Pure: the database, Slack and the turn come in as deps. The server's are in src/lib/slackServer.ts.
 import type { ChatEvent } from "./agentLoop.ts";
 import type { Role } from "./alerts.ts";
+import { waitTurn, type WaitDeps } from "./answerOnce.ts";
 import { channelTurn } from "./channelTurn.ts";
 import { cutText } from "./cutText.ts";
 import type { JobResult } from "./jobs.ts";
@@ -168,7 +169,7 @@ export async function handleSlackEvent(req: { body: string; signature: string | 
 
 // ─────────────── the job ───────────────
 
-export type JobDeps = {
+export type JobDeps = WaitDeps & {
   appUrl: string;
   now: () => number;
   team: EventDeps["team"];
@@ -177,13 +178,12 @@ export type JobDeps = {
   member: (workspaceId: string, userId: string) => Promise<{ role: Role; email: string | null } | null>;
   /** How many messages this member sent since a time, this one included. */
   inboundSince: (userId: string, since: string) => Promise<number>;
-  /** The "On it..." message of an event, once it's posted, and whether the answer replaced it. */
-  replyOf: (eventId: string) => Promise<{ ts: string; answered: boolean } | null>;
+  /** The "On it..." message of an event, once it's posted, whether the answer replaced it, and a finished answer that didn't yet. */
+  replyOf: (eventId: string) => Promise<{ ts: string; answered: boolean; answer: string | null } | null>;
   setReply: (eventId: string, ts: string) => Promise<void>;
+  /** Keeps the finished answer until it's in Slack. */
+  setAnswer: (eventId: string, text: string) => Promise<void>;
   setAnswered: (eventId: string) => Promise<void>;
-  /** slack_waits(): true while an earlier message of the same conversation is still being answered. */
-  waits: (jobId: number) => Promise<boolean>;
-  sleep: (ms: number) => Promise<void>;
   channelThread: EventDeps["channelThread"];
   setChannelThread: (t: Thread, chat: string) => Promise<void>;
   /** Saves the chat this member's direct messages go to now. */
@@ -196,10 +196,7 @@ export type JobDeps = {
   log: (message: string) => void;
 };
 
-const WAIT_STEP_MS = 1500;
-const MAX_WAIT_MS = 600_000;
-
-/** The slack_in job. Once "On it..." is posted it never runs the turn twice. */
+/** The slack_in job. Once "On it..." is posted it never runs the turn twice. A finished answer is sent again until it's in Slack. */
 export async function processSlack(job: { id: number; workspace_id: string | null; payload: Record<string, unknown> }, d: JobDeps): Promise<JobResult> {
   const ws = job.workspace_id;
   const p = job.payload as Partial<SlackJob>;
@@ -216,9 +213,23 @@ export async function processSlack(job: { id: number; workspace_id: string | nul
 
   const at: Spot = { channel, thread: root };
   const started = await d.replyOf(eventId);
+  let answered = false;
+  /** Changes "On it..." to the answer. Safe to do again until it worked, since it's the same message each time. */
+  const show = async (ts: string, text: string) => {
+    const [first, ...rest] = splitMessage(text, SLACK_MAX_CHARS);
+    await team.bot.update(channel, ts, first);
+    answered = true;
+    await d.setAnswered(eventId);
+    for (const part of rest) await team.bot.post(at, part);
+  };
+  const broke = (e: unknown): JobResult => ({ status: answered ? "failed" : "retry", error: `Slack event ${eventId} ${answered ? "got only part of its answer" : "has an answer that isn't in Slack yet"}: ${why(e)}` });
   if (started) {
-    if (!started.answered) await team.bot.update(channel, started.ts, BOT.failed);
-    return { status: "done" };
+    if (started.answered) return { status: "done" };
+    if (!started.answer) {
+      await team.bot.update(channel, started.ts, BOT.failed);
+      return { status: "done" };
+    }
+    return show(started.ts, started.answer).then((): JobResult => ({ status: "done" }), broke);
   }
   let reply: string;
   try {
@@ -234,13 +245,9 @@ export async function processSlack(job: { id: number; workspace_id: string | nul
   }
   await d.setReply(eventId, reply);
 
-  let answered = false;
+  let text: string;
   try {
-    // One message at a time in each conversation, so a second one sees the first one's answer.
-    for (let left = MAX_WAIT_MS; await d.waits(job.id); left -= WAIT_STEP_MS) {
-      if (left <= 0) throw new Error("the message before it took too long");
-      await d.sleep(WAIT_STEP_MS);
-    }
+    await waitTurn(job.id, d);
     const now = d.now();
     // Read again: the message before may have started the chat.
     const me = await d.person(teamId, slackUser);
@@ -267,16 +274,12 @@ export async function processSlack(job: { id: number; workspace_id: string | nul
       },
     );
     if (!turn.answer) throw new Error("the turn gave no answer");
-    const text = slackAnswer({ name: AGENTS[turn.answer.agent].god, text: turn.answer.text, approvals: turn.approvals, approvalsUrl: `${d.appUrl}/approvals` });
-    const [first, ...rest] = splitMessage(text, SLACK_MAX_CHARS);
-    await team.bot.update(channel, reply, first);
-    answered = true;
-    await d.setAnswered(eventId);
-    for (const part of rest) await team.bot.post(at, part);
-    return { status: "done" };
+    text = slackAnswer({ name: AGENTS[turn.answer.agent].god, text: turn.answer.text, approvals: turn.approvals, approvalsUrl: `${d.appUrl}/approvals` });
+    await d.setAnswer(eventId, text).catch((e) => d.log(`Slack event ${eventId}: the answer wasn't saved: ${why(e)}`));
   } catch (e) {
     // The words are saved, so running the job again would run the turn twice. It fails here for staff to see.
-    if (!answered) await team.bot.update(channel, reply, BOT.failed).catch((x) => d.log(`Slack note failed: ${why(x)}`));
-    return { status: "failed", error: `Slack event ${eventId} ${answered ? "got only part of its answer" : "got no answer"}: ${why(e)}` };
+    await team.bot.update(channel, reply, BOT.failed).catch((x) => d.log(`Slack note failed: ${why(x)}`));
+    return { status: "failed", error: `Slack event ${eventId} got no answer: ${why(e)}` };
   }
+  return show(reply, text).then((): JobResult => ({ status: "done" }), broke);
 }

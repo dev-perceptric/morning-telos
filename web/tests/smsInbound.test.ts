@@ -22,6 +22,8 @@ import {
   type Recipient,
   type Role,
 } from "../src/lib/smsInbound.ts";
+import { fakeMarks } from "./fakeMarks.ts";
+import { SMS_FAILED, SMS_TEXT_ONLY } from "../src/lib/sms.ts";
 import { codeHash, phoneRoute, type Gate, type PhoneDeps } from "../src/lib/smsRoutes.ts";
 import { isStopError, sendSms, TelnyxError, TELNYX_STOPPED } from "../src/lib/telnyx.ts";
 
@@ -59,7 +61,7 @@ const DONE_TODAY = 5;
 
 // ─────────────── the webhook ───────────────
 
-type Fields = { id?: string; from?: string; to?: string; text?: string; event?: string };
+type Fields = { id?: string; from?: string; to?: string; text?: string; event?: string; media?: unknown[] };
 
 /** A message.received webhook as Telnyx sends it, signed with the test key (or another one). */
 function signedReq(f: Fields = {}, o: { key?: typeof pair.privateKey; at?: number } = {}) {
@@ -73,6 +75,7 @@ function signedReq(f: Fields = {}, o: { key?: typeof pair.privateKey; at?: numbe
         from: { phone_number: f.from ?? ANA, carrier: "T-Mobile USA" },
         to: [{ phone_number: f.to ?? OUR_NUMBER, status: "webhook_delivered" }],
         text: f.text ?? "How many leads this week?",
+        ...(f.media ? { media: f.media } : {}),
         type: "SMS",
       },
       record_type: "event",
@@ -91,6 +94,7 @@ function inbound(o: { config?: TelnyxConfig | null; role?: Role | null; linked?:
   const queued: [string, string, string, string][] = [];
   const stops = new Set<string>(o.stopped ? [ANA] : []);
   const seen = new Set<string>();
+  const ran: string[][] = [];
   const d: InboundDeps = {
     config: o.config === undefined ? CFG : o.config,
     now: () => NOW,
@@ -112,11 +116,12 @@ function inbound(o: { config?: TelnyxConfig | null; role?: Role | null; linked?:
       queued.push([sid, ws, user, body]);
       return true;
     },
+    run: async (...a) => void ran.push(a),
     drop: async (r) => {
       drops.push(r);
     },
   };
-  return { d, drops, queued, stops, helped };
+  return { d, drops, queued, stops, helped, ran };
 }
 
 const ANSWERED = { status: OK, body: "" };
@@ -129,7 +134,7 @@ test("webhook: 404 and nothing done while TELNYX_* is empty", async () => {
 
 test("webhook signature: Telnyx's signature passes; another key, a changed body, an old timestamp or none fails", async () => {
   const { d, queued } = inbound();
-  assert.deepEqual(await handleSmsInbound(signedReq(), d), ANSWERED);
+  assert.equal((await handleSmsInbound(signedReq(), d)).status, OK);
   const good = signedReq();
   const bad = [
     signedReq({}, { key: other.privateKey }),
@@ -287,7 +292,7 @@ test("deliver: a long text goes in parts of 10 segments at most and counts every
 
 // ─────────────── the job ───────────────
 
-function world(o: { row?: Partial<PhoneRow> | null; role?: Role | null; events?: ChatEvent[]; recent?: number; delivery?: "sent" | "capped" | "stopped"; deliverFails?: boolean; stopped?: boolean } = {}) {
+function world(o: { row?: Partial<PhoneRow> | null; role?: Role | null; events?: ChatEvent[]; recent?: number; delivery?: "sent" | "capped" | "stopped"; deliverFails?: Error | null; stopped?: boolean } = {}) {
   const now = Date.parse("2026-12-18T15:00:00Z");
   const drops: SmsDropReason[] = [];
   const threads: { id: string; title: string }[] = [];
@@ -295,6 +300,7 @@ function world(o: { row?: Partial<PhoneRow> | null; role?: Role | null; events?:
   const turns: { threadId: string; text: string }[] = [];
   const texts: [Recipient, string][] = [];
   const set: [string, string][] = [];
+  const at = fakeMarks<string>();
   const row: PhoneRow | null =
     o.row === null ? null : { user_id: "u-ana", workspace_id: WS, phone: ANA, time_zone: "America/New_York", welcomed_at: "2026-12-01T00:00:00Z", thread_id: null, thread_at: null, ...o.row };
   const d: JobDeps = {
@@ -321,17 +327,19 @@ function world(o: { row?: Partial<PhoneRow> | null; role?: Role | null; events?:
       (o.events ?? [{ type: "message", agent: "sales", text: "**Twelve** new leads this week." }]).forEach(emit);
     },
     deliver: async (to, body) => {
-      if (o.deliverFails) throw new Error("Telnyx down");
+      if (o.deliverFails) throw o.deliverFails;
       texts.push([to, body]);
       return o.delivery ?? "sent";
     },
+    marks: at.marks,
+    waits: async () => false,
+    sleep: async () => {},
     newId: () => "t-new",
-    log: () => {},
   };
-  return { d, now, drops, threads, saved, turns, texts, set };
+  return { o, d, now, drops, threads, saved, turns, texts, set, at: at.now };
 }
 
-const job = (body = "How many leads this week?") => ({ workspace_id: WS, payload: { message_sid: MSG, user_id: "u-ana", body } });
+const job = (body = "How many leads this week?") => ({ id: 7, workspace_id: WS, payload: { message_sid: MSG, user_id: "u-ana", body } });
 
 test("job: saves the text in a new chat, runs the turn and texts the short answer back", async () => {
   const w = world();
@@ -355,7 +363,7 @@ test("job: a text soon after the last one goes on in the same chat; a late one s
   assert.equal(late.saved[0].threadId, "t-new");
 });
 
-test("job: approvals the turn saved are named with a link; a capped or failed text is counted or failed", async () => {
+test("job: approvals the turn saved are named with a link; a capped text is counted", async () => {
   const w = world({ events: [{ type: "approval", id: APPROVAL_ID, title: "Email Bo" } as ChatEvent, { type: "approval", id: APPROVAL_ID, title: "Email Bo" } as ChatEvent, { type: "message", agent: "email", text: "Drafted it." }] });
   await processSms(job(), w.d);
   assert.equal(w.texts[0][1], "Telos: Drafted it.\n1 change waits for your approval: https://app/approvals");
@@ -363,26 +371,21 @@ test("job: approvals the turn saved are named with a link; a capped or failed te
   const capped = world({ delivery: "capped" });
   assert.deepEqual(await processSms(job(), capped.d), { status: "done" });
   assert.deepEqual(capped.drops, ["capped"]);
-  const failed = world({ deliverFails: true });
-  const out = await processSms(job(), failed.d);
-  assert.equal(out.status, "failed");
-  assert.ok(out.status === "failed" && out.error.includes("Telnyx down") && !out.error.includes(ANA));
 });
 
-test("job: drops, with only a count: phone removed or moved, stopped, not a member, viewer, too many, empty", async () => {
-  const cases: [Parameters<typeof world>[0], SmsDropReason, string?][] = [
+test("job: drops, with only a count: phone removed or moved, stopped, not a member, viewer, too many", async () => {
+  const cases: [Parameters<typeof world>[0], SmsDropReason][] = [
     [{ row: null }, "not_member"],
     [{ row: { workspace_id: "other-ws" } }, "not_member"],
     [{ stopped: true }, "stopped"],
     [{ role: null }, "not_member"],
     [{ role: "viewer" }, "viewer"],
     [{ recent: TEXTS_IN_PER_HOUR + 1 }, "too_many"],
-    [{}, "empty", "   "],
   ];
   const outs = await Promise.all(
-    cases.map(async ([o, reason, body]) => {
+    cases.map(async ([o, reason]) => {
       const w = world(o);
-      const r = await processSms(job(body), w.d);
+      const r = await processSms(job(), w.d);
       return { reason, r, w };
     }),
   );
@@ -392,13 +395,77 @@ test("job: drops, with only a count: phone removed or moved, stopped, not a memb
     assert.deepEqual(w.turns, [], reason);
     assert.deepEqual(w.texts, [], reason);
   });
-  assert.equal((await processSms({ workspace_id: null, payload: {} }, world().d)).status, "failed");
+  assert.equal((await processSms({ id: 1, workspace_id: null, payload: {} }, world().d)).status, "failed");
 });
 
 test("smsThreadTitle: the first line, cut to 60 characters", () => {
   assert.equal(smsThreadTitle("Plan posts\nfor next week"), "Plan posts");
   assert.equal(smsThreadTitle(""), "Text from your phone");
   assert.ok(smsThreadTitle("x".repeat(LONG_TITLE)).endsWith("…"));
+});
+
+test("job: the same text again gets no second answer", async () => {
+  const w = world();
+  await processSms(job(), w.d);
+  assert.deepEqual(await processSms(job(), w.d), { status: "done" });
+  assert.deepEqual([w.turns.length, w.saved.length, w.texts.length], [1, 1, 1]);
+});
+
+test("job: a turn that broke, said nothing or stopped with the server gets one short note and never runs again", async () => {
+  const broke = world();
+  broke.d.runTurn = async () => {
+    broke.turns.push({ threadId: "t-new", text: "" });
+    throw new Error("boom");
+  };
+  const silent = world({ events: [] });
+  const stopped = world();
+  stopped.at.started = true;
+  for (const [w, turns] of [[broke, 1], [silent, 1], [stopped, 0]] as const) {
+    assert.equal((await processSms(job(), w.d)).status, "failed", "staff hear of it");
+    assert.deepEqual(await processSms(job(), w.d), { status: "done" });
+    assert.deepEqual([w.turns.length, w.texts.map((t) => t[1])], [turns, [SMS_FAILED]]);
+  }
+});
+
+test("job: an answer Telnyx refused is sent on the next try without a second turn; one that may have gone isn't sent again", async () => {
+  const w = world({ deliverFails: new TelnyxError("Telnyx down", SERVER_ERROR, null) });
+  const out = await processSms(job(), w.d);
+  assert.ok(out.status === "retry" && out.error.includes("Telnyx down") && !out.error.includes(ANA));
+  w.o.deliverFails = null;
+  assert.deepEqual(await processSms(job(), w.d), { status: "done" });
+  assert.deepEqual([w.turns.length, w.texts.map((t) => t[1])], [1, ["Telos: Twelve new leads this week."]]);
+
+  const slow = world({ deliverFails: new TelnyxError("timed out", 0, null) });
+  assert.equal((await processSms(job(), slow.d)).status, "failed");
+  slow.o.deliverFails = null;
+  assert.equal((await processSms(job(), slow.d)).status, "failed");
+  assert.deepEqual([slow.turns.length, slow.texts.length], [1, 0]);
+});
+
+test("job: a photo with no words gets one short line, and no turn", async () => {
+  const w = world();
+  assert.deepEqual(await processSms(job(""), w.d), { status: "done" });
+  await processSms(job(""), w.d);
+  assert.deepEqual([w.texts.map((t) => t[1]), w.turns, w.saved], [[SMS_TEXT_ONLY], [], []]);
+});
+
+test("webhook: a photo with no words is queued, and each queued text runs once right after the answer", async () => {
+  const w = inbound();
+  const photo = await handleSmsInbound(signedReq({ text: "", media: [{ url: "https://x.test/1.jpg" }] }), w.d);
+  assert.deepEqual(w.queued, [[MSG, WS, "u-ana", ""]]);
+  assert.deepEqual(w.ran, [], "only after Telnyx has its answer");
+  await photo.later?.();
+  assert.deepEqual(w.ran, [[MSG, WS]]);
+  const again = await handleSmsInbound(signedReq({ text: "", media: [{}] }), w.d);
+  assert.equal(again.later, undefined, "Telnyx sent it twice");
+});
+
+test("deliver: a text that went isn't counted as failed when saving the welcome does", async () => {
+  const a = sender();
+  a.d.welcomed = async () => {
+    throw new Error("database away");
+  };
+  assert.equal(await deliver(a.d, { ...ana, welcomed: false }, "Hi"), "sent");
 });
 
 // ─────────────── alerts ───────────────
