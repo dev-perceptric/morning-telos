@@ -149,7 +149,7 @@ async function readBox(db: SupabaseClient, box: BoxRow, o: MailServerOpts, onRea
     must(await db.from("mail_threads").delete().eq("mailbox_id", box.id).lt("last_at", new Date(Date.now() - KEEP_MS).toISOString()), "Old email wasn't cleared");
   } catch (e) {
     if (e instanceof MailPause) await save({ last_error: e.message.slice(0, MAX_ERROR), next_sync_at: new Date(Date.now() + PAUSE_MS).toISOString() });
-    else if (needsReconnect(e)) await save({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect });
+    else if (needsReconnect(e)) await signedOut(db, box);
     else {
       const failures = box.failures + 1;
       await save({ failures, last_error: MAIL_MESSAGES.busy, next_sync_at: nextSyncAt(failures, Date.now()) });
@@ -222,9 +222,9 @@ export async function ownThread(db: SupabaseClient, q: Ask): Promise<{ box: BoxR
   return { box, thread: row.external_id };
 }
 
-/** Marks a mailbox signed out, and the answer that says so. */
+/** Marks a mailbox signed out (unless it was connected again meanwhile), and the answer that says so. */
 export async function signedOut(db: SupabaseClient, box: BoxRow): Promise<Answer> {
-  must(await db.from("mailboxes").update({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect }).eq("id", box.id), "Mailbox wasn't saved");
+  must(await db.from("mailboxes").update({ status: "reconnect", last_error: MAIL_MESSAGES.reconnect, updated_at: new Date().toISOString() }).eq("id", box.id).eq("composio_account", box.composio_account), "Mailbox wasn't saved");
   return { status: 400, body: { error: MAIL_MESSAGES.reconnect } };
 }
 

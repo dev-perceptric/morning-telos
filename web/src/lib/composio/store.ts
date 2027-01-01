@@ -61,9 +61,9 @@ export async function removeConnection(db: SupabaseClient, ws: string, id: strin
   return row;
 }
 
-/** A connection Composio says is gone: the Apps page asks to connect it again. */
-export async function markReconnect(db: SupabaseClient, ws: string, toolkit: string, why: string): Promise<void> {
-  const { error } = await db.from("app_connections").update({ status: "reconnect", last_error: why.slice(0, 300), updated_at: new Date().toISOString() }).eq("workspace_id", ws).eq("toolkit", toolkit);
+/** A connection Composio says is gone: the Apps page asks to connect it again. One connected again since is left alone. */
+export async function markReconnect(db: SupabaseClient, ws: string, toolkit: string, why: string, account: string): Promise<void> {
+  const { error } = await db.from("app_connections").update({ status: "reconnect", last_error: why.slice(0, 300), updated_at: new Date().toISOString() }).eq("workspace_id", ws).eq("toolkit", toolkit).eq("composio_account", account);
   if (error) throw new Error(error.message);
 }
 

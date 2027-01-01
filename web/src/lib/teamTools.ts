@@ -99,7 +99,7 @@ export function appDeps(db: SupabaseClient, log?: (message: string) => void): Ap
     connections: (workspaceId) => connectionsOf(db, workspaceId),
     saveApproval: store.save,
     activity: store.activity,
-    markReconnect: (workspaceId, toolkit, why) => markReconnect(db, workspaceId, toolkit, why),
+    markReconnect: (workspaceId, toolkit, why, account) => markReconnect(db, workspaceId, toolkit, why, account),
     log,
   };
 }

@@ -32,10 +32,10 @@ import {
   TOOLKITS,
   TRELLO_ACTIONS,
 } from "../src/lib/composio/catalog.ts";
-import { composioOn, composioUser, connectable } from "../src/lib/composio/composio.ts";
+import { composioOn, composioUser, connectable, signInGone } from "../src/lib/composio/composio.ts";
 import { accountLabel, activeAccount, authConfigFor, connectLink, dropAccount, forgetConfigs, readState, signState, STATE_TTL_MS } from "../src/lib/composio/connect.ts";
 import { MORE as ONE_CLICK } from "../src/lib/composio/more.ts";
-import { closeApps, type ConnRow } from "../src/lib/composio/store.ts";
+import { closeApps, markReconnect, type ConnRow } from "../src/lib/composio/store.ts";
 import type { ActivityRow } from "../src/lib/productTools.ts";
 import type { Keyring } from "../src/lib/sealing.ts";
 import { LEAD, ORDER, type AgentKey } from "../src/lib/team.ts";
@@ -413,6 +413,60 @@ test("app tools: a read on an account Composio says is gone marks it to connect 
   const r = await run(set.tools, ACTION_TOOL, { app: "gmail", action: "GMAIL_FETCH_EMAILS" }, ctx());
   assert.deepEqual(r, { content: "Connect Gmail again in Settings, Apps.", isError: true });
   assert.deepEqual(s.reconnects, [`${WS_ID}:gmail`]);
+});
+
+test("signInGone: only a lost sign-in asks to connect again; an ordinary error is that action's own answer", async () => {
+  for (const s of [
+    "Connected account is expired",
+    "ActionExecute_ConnectedAccountExpired",
+    "Connected account ca_1 for toolkit gmail is not in an ACTIVE state: EXPIRED",
+    "No active connected account found for user mt_1",
+    "Token has been expired or revoked.",
+    '{"error":{"code":401,"message":"Token has been revoked"}}',
+    '{"error":"invalid_grant","error_description":"Bad Request"}',
+    "The OAuth token used to make this call expired 5 minutes ago.",
+    "Request had invalid authentication credentials. Expected OAuth 2 access token",
+    "Access token has expired or is not yet valid.",
+    "AADSTS700082: The refresh token has expired due to inactivity.",
+    "token_revoked",
+    "account_inactive",
+    "INVALID_SESSION_ID: Session expired or invalid",
+    "Please reconnect your account",
+    "Reauthentication required",
+  ])
+    assert.equal(signInGone(s), true, s);
+  const ordinary = [
+    "This coupon has expired",
+    "This Checkout Session has expired",
+    '{"error":{"code":410,"message":"Resource has been deleted"}}',
+    "Google Calendar API has not been used in project 1 before or it is disabled.",
+    "Property value INACTIVE was not one of the allowed options",
+    "Invalid token supplied for pageToken",
+    "The page token has expired",
+    "Sync token is expired, a full sync is required",
+    "Invalid state transition from open to draft",
+    "The contact is not active",
+    "This invoice was deleted",
+    "User account is disabled in this project",
+    "The file's share link was revoked",
+  ];
+  for (const s of ordinary) assert.equal(signInGone(s), false, s);
+  // The same through a run: the app's own words come back, whichever way Composio passes them on.
+  const conn = { account: "ca_1", user: "mt_1", toolkit: "googlecalendar" };
+  const answer = (body: unknown, status: number) => ({ env: ENV, sleep: noWait, fetcher: (async () => Response.json(body, { status })) as typeof fetch });
+  for (const s of ordinary) {
+    await assert.rejects(runTool(conn, "GOOGLECALENDAR_EVENTS_LIST", {}, answer({ successful: false, error: s }, 200)), (e: Error) => e.message === s.slice(0, 200), s);
+  }
+  await assert.rejects(runTool(conn, "GOOGLECALENDAR_EVENTS_LIST", {}, answer({ error: { message: "Resource has been deleted" } }, 410)), { message: "Resource has been deleted" });
+});
+
+test("markReconnect: marks the account that failed, and never one connected since", async () => {
+  const db = fakeDb();
+  db.tables.app_connections = [{ id: "1", workspace_id: WS_ID, toolkit: "gmail", composio_account: "ca_new", status: "active" }];
+  await markReconnect(db as never, WS_ID, "gmail", "gone", "ca_old");
+  assert.equal(db.tables.app_connections[0].status, "active");
+  await markReconnect(db as never, WS_ID, "gmail", "gone", "ca_new");
+  assert.equal(db.tables.app_connections[0].status, "reconnect");
 });
 
 test("toolkitOf: the app by its slug or name", () => {

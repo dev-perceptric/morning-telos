@@ -69,8 +69,25 @@ export function failureOf(status: number, body: unknown): ComposioFailure {
   return { status, message: message.slice(0, 300), slug: typeof e?.slug === "string" ? e.slug : "" };
 }
 
-/** A connection Composio can't use any more: the person revoked it, it expired, or it was removed. */
-export const GONE = /expired|revoked|inactive|not[ _-]?active|disabled|deleted|re-?auth|reconnect|invalid[ _-]?(state|token|grant)/i;
+const SIGN_IN_GONE = [
+  // Composio about the account itself: "Connected account is expired", "No active connected account found".
+  /connected[ _-]?account.{0,80}(expired|revoked|inactive|not[ _-]?(active|found)|disabled|deleted|removed|failed)/i,
+  /(expired|revoked|inactive|disabled|deleted|\bno( active)?) connected[ _-]?account/i,
+  // The app about the sign-in: "Token has been expired or revoked", "The OAuth token used to make this call expired".
+  /invalid[ _-]?grant|\binvalid_token\b|bad_refresh_token|account_inactive|invalid_session_id|expired_authentication|invalid authentication credentials/i,
+  /(access|refresh|oauth( ?2(\.0)?)?|auth|authentication|authorization|bearer) ?token\b.{0,60}(expired|revoked|invalid|inactive)/i,
+  /(expired|revoked|invalid) (access|refresh|oauth( ?2(\.0)?)?|auth|authentication|authorization|bearer) ?token/i,
+  // A bare token, unless it's one for the next page of a list, an upload and the like.
+  /(?<!(page|sync|next|cursor|upload|device|reset|invite|csrf)[ _-]?)token[ _](has |was |is )?(been )?(expired|revoked|inactive)/i,
+  // Being told to sign in again: "Please reconnect your account", "Reauthentication required".
+  /\bre-?(auth\b|authenticat|authoriz)|\breconnect (your|the|this) /i,
+  /(connection|credentials?|authorization|grant) (has |have |was |is |are )?(been )?(expired|revoked|inactive|no longer valid)/i,
+];
+/**
+ * A connection Composio can't use any more: the person revoked it, it expired, or it was removed. Says so about the
+ * sign-in only, so "This coupon has expired" and "Event was deleted" stay that action's own answer.
+ */
+export const signInGone = (words: string) => SIGN_IN_GONE.some((r) => r.test(words));
 
 export type Net = { fetcher?: typeof fetch; env?: Env };
 

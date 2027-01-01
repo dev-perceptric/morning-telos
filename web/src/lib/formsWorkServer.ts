@@ -29,7 +29,7 @@ export function formsData(db: SupabaseClient, ws: string) {
       try {
         return await runTool({ toolkit, account: row.composio_account, user: composioUser(ws) }, slug, args);
       } catch (e) {
-        if (needsReconnect(e)) await markReconnect(db, ws, toolkit, e instanceof Error ? e.message : String(e)).catch(() => {});
+        if (needsReconnect(e)) await markReconnect(db, ws, toolkit, e instanceof Error ? e.message : String(e), row.composio_account).catch(() => {});
         if (e instanceof AppSetupError) throw e;
         log(`${slug} for workspace ${ws} failed: ${e instanceof Error ? e.message : String(e)}`);
         throw new Error("We couldn't reach your calendar right now. Try again in a few minutes.");

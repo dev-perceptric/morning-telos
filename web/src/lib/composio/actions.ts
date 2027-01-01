@@ -8,7 +8,7 @@
 
 import { isWrite } from "../approvals.ts";
 import { appAction, appName, TOOLKITS } from "./catalog.ts";
-import { composioCall, GONE, type Net } from "./composio.ts";
+import { composioCall, signInGone, type Net } from "./composio.ts";
 
 export type JsonSchema = { type?: string | string[]; description?: string; title?: string; enum?: unknown[]; items?: JsonSchema; properties?: Record<string, JsonSchema>; required?: string[]; default?: unknown; format?: string };
 export type Tool = { slug: string; name: string; description: string; input: JsonSchema; tags: string[] };
@@ -163,14 +163,14 @@ export async function runTool(conn: Conn, slug: string, args: Record<string, unk
       if (s >= 400 && s < 500 && s !== 408 && s !== 429) {
         if (s === 401) throw new AppSetupError("Apps aren't working on the server right now. Morning Telos is fixing it.");
         // The connection is gone (revoked, expired, removed): connect it again. Anything else Composio can't run: why.
-        if (s === 410 || /connected.?account/i.test(words) || GONE.test(words)) throw new AppSetupError(reconnectText(conn.toolkit));
+        if (/connected.?account/i.test(words) || signInGone(words)) throw new AppSetupError(reconnectText(conn.toolkit));
         throw new AppSetupError(messageOf(e).replace(/^Composio:\s*/, "").slice(0, 200));
       }
       throw e;
     }
     if (d.successful === false || (d.error && d.successful !== true)) {
       const why = typeof d.error === "string" ? d.error : JSON.stringify(d.error ?? "It didn't work.");
-      if (GONE.test(why)) throw new AppSetupError(reconnectText(conn.toolkit));
+      if (signInGone(why)) throw new AppSetupError(reconnectText(conn.toolkit));
       if (BUSY_WORDS.test(why) && !SETUP_WORDS.test(why.replace(/\b(429|5\d\d)\b/g, ""))) throw Object.assign(new Error(why.slice(0, 200)), { status: 503 });
       throw new AppSetupError(why.slice(0, 200));
     }

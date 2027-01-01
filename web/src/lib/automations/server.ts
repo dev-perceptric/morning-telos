@@ -86,7 +86,7 @@ export function stepDeps(db: SupabaseClient, log?: (m: string) => void): StepDep
     session: (ws) => sessionOf(db, ws, false),
     connections: (ws) => connectionsOf(db, ws),
     ended: (ws) => ended(db, ws),
-    markReconnect: (ws, toolkit, why) => markReconnect(db, ws, toolkit, why),
+    markReconnect: (ws, toolkit, why, account) => markReconnect(db, ws, toolkit, why, account),
     log,
   };
 }

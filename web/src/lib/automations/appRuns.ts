@@ -38,7 +38,7 @@ export type StepDeps = {
   connections: (workspaceId: string) => Promise<ConnRow[]>;
   /** The workspace's plan or trial has ended. */
   ended: (workspaceId: string) => Promise<boolean>;
-  markReconnect: (workspaceId: string, toolkit: string, why: string) => Promise<void>;
+  markReconnect: (workspaceId: string, toolkit: string, why: string, account: string) => Promise<void>;
   net?: ActionOpts;
   log?: (message: string) => void;
 };
@@ -82,7 +82,7 @@ export async function runStep(sealed: string | null, args: unknown, deps: StepDe
     const data = await runTool({ toolkit, account: row.composio_account, user: composioUser(ws) }, slug, appArgs(toolkit, slug, obj(args)), { ...deps.net, ...(t.kind === "write" ? { tries: 1 } : {}) });
     return { status: OK, body: data && typeof data === "object" && !Array.isArray(data) ? (data as J) : { data } };
   } catch (e) {
-    if (needsReconnect(e)) await deps.markReconnect(ws, toolkit, errText(e)).catch((x: unknown) => deps.log?.(`Reconnect wasn't saved: ${errText(x)}`));
+    if (needsReconnect(e)) await deps.markReconnect(ws, toolkit, errText(e), row.composio_account).catch((x: unknown) => deps.log?.(`Reconnect wasn't saved: ${errText(x)}`));
     if (!(e instanceof AppSetupError)) deps.log?.(`Automation step ${slug} for workspace ${ws} failed: ${errText(e)}`);
     return e instanceof AppSetupError ? no(BAD, e.message) : no(APP_FAILED, `${name} didn't answer.`);
   }
