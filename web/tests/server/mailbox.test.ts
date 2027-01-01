@@ -168,31 +168,6 @@ test("mailbox_sync: email is read as its owner, saved under them, metered, and t
   assert.deepEqual([m.failures, m.last_error, Boolean(m.synced_to)], [0, null, true]);
 });
 
-test("mailbox_sync: a second email keeps the reply that was ready, marked outdated, and long ids are looked up a few at a time", async () => {
-  db.tables.mailboxes.push(box());
-  db.tables.mail_threads.push({ id: "th1", mailbox_id: "b1", workspace_id: WS, user_id: ED, external_id: "t1", message_id: "m0", label: "reply", draft: "Hi Bo", draft_state: "ready", last_at: new Date(Date.now() - 600_000).toISOString() });
-  const withDraft = () => ({ messages: [...question().messages, { ...question().messages[0], messageId: "d1", labelIds: ["DRAFT"] }] });
-  answers = { GMAIL_FETCH_EMAILS: question, GMAIL_FETCH_MESSAGE_BY_THREAD_ID: withDraft };
-  await sync();
-  assert.deepEqual(db.tables.mail_threads.map((t) => [t.message_id, t.draft, t.draft_state]), [["m1", "Hi Bo", "outdated"]]);
-  assert.ok(!ran.some((r) => r.slug === "GMAIL_CREATE_EMAIL_DRAFT"));
-
-  // Every id is asked for, in requests short enough for Outlook's 150-letter ids.
-  const sizes: number[] = [];
-  const real = client();
-  const spy = {
-    from: (name: string) => {
-      const q = (real as unknown as { from: (n: string) => Record<string, (...a: unknown[]) => unknown> }).from(name);
-      const was = q.in;
-      q.in = (c: unknown, v: unknown) => (sizes.push((v as string[]).length), was(c, v));
-      return q;
-    },
-  } as unknown as SupabaseClient;
-  const ids = Array.from({ length: 45 }, (_, i) => `t${i + 1}`);
-  assert.deepEqual([...(await mailDeps(spy, box() as never, { log: () => {}, claude }).known(ids)).keys()], ["t1"]);
-  assert.deepEqual(sizes, [20, 20, 5]);
-});
-
 test("mailbox_sync: a sign-in replaced while the old one was being read stays connected", async () => {
   db.tables.mailboxes.push(box());
   answers = {
@@ -269,13 +244,16 @@ const send = (user: string, body: Record<string, unknown> = {}) =>
 const sent = () => ran.filter((r) => r.slug === SEND_ACTION.gmail);
 const says = async (res: Response) => [res.status, ((await res.json()) as { error?: string }).error];
 
+/** The emails, and the list of ids that shows none was left out. */
+const ONE_READ = 2;
+
 test("check: reads the person's own inbox once, and a second press right after waits", async () => {
   mine();
   assert.deepEqual(await (await post("check", ED, {})).json(), { ok: true, checked: true });
-  assert.ok(ran.length === 1 && ran[0].account === "ca_mine" && ran[0].user === MINE);
+  assert.ok(ran.length === ONE_READ && ran.every((r) => r.account === "ca_mine" && r.user === MINE));
   assert.ok(db.tables.mailboxes[0].synced_at);
   assert.deepEqual(await (await post("check", ED, {})).json(), { ok: true, checked: false });
-  assert.equal(ran.length, 1);
+  assert.equal(ran.length, ONE_READ);
   assert.equal((await post("check", ADMIN, {})).status, 404, "an admin has no inbox of their own here");
   assert.equal((await post("check", VIEW, {})).status, 403);
 });
@@ -284,7 +262,7 @@ test("check: two at once read the inbox once, and a signed-out inbox isn't read"
   mine();
   const both = await Promise.all([post("check", ED, {}), post("check", ED, {})]);
   assert.deepEqual((await Promise.all(both.map(async (r) => ((await r.json()) as { checked: boolean }).checked))).sort(), [false, true]);
-  assert.equal(ran.length, 1);
+  assert.equal(ran.length, ONE_READ);
   db.tables.mailboxes = [box({ status: "reconnect" })];
   assert.deepEqual(await says(await post("check", ED, {})), [400, MAIL_MESSAGES.reconnect]);
 });
@@ -392,4 +370,35 @@ test("an alert that fails never fails the sync, and Check now sends none", async
   pushed.length = 0;
   assert.equal((await post("check", ED, {})).status, 200);
   assert.equal(pushed.length, 0);
+});
+
+test("thread: one deleted for good in the inbox leaves the list", async () => {
+  mine();
+  answers = { GMAIL_FETCH_MESSAGE_BY_THREAD_ID: () => new Error("Requested entity was not found.") };
+  assert.deepEqual(await says(await post("thread", ED, { threadId: "th1" })), [404, MAIL_MESSAGES.gone]);
+  assert.equal(db.tables.mail_threads.length, 0);
+});
+
+test("mailbox_sync: what's left to read and what failed are saved, and the next read finishes them", async () => {
+  db.tables.mailboxes.push(box({ drafts: false }));
+  const all = Array.from({ length: 160 }, (_, i) => ({ ...question().messages[0], messageId: `m${i}`, threadId: `t${i}`, messageTimestamp: new Date(Date.now() - (i * 20 + 1) * 60_000).toISOString() }));
+  answers = {
+    GMAIL_FETCH_EMAILS: (a) => {
+      const until = Number(/before:(\d+)/.exec(String(a.query))?.[1] ?? 1e12) * 1000;
+      const since = Number(/after:(\d+)/.exec(String(a.query))?.[1] ?? 0) * 1000;
+      const hit = all.filter((m) => Date.parse(m.messageTimestamp) < until && Date.parse(m.messageTimestamp) >= since);
+      const from = Number(a.page_token ?? 0);
+      const size = Number(a.max_results);
+      return { messages: hit.slice(from, from + size), ...(hit.length > from + size ? { nextPageToken: String(from + size) } : {}) };
+    },
+    GMAIL_MODIFY_THREAD_LABELS: (a) => (a.thread_id === "t0" ? new Error("No.") : {}),
+  };
+  await sync();
+  const row = () => db.tables.mail_threads.find((t) => t.external_id === "t0")!;
+  assert.deepEqual([db.tables.mail_threads.length, row().retry_label, row().inbox_label], [150, true, null]);
+  assert.ok(db.tables.mailboxes[0].gap_from && db.tables.mailboxes[0].gap_to);
+  delete answers.GMAIL_MODIFY_THREAD_LABELS;
+  await sync();
+  assert.deepEqual([db.tables.mail_threads.length, row().retry_label, row().inbox_label], [160, false, row().label]);
+  assert.deepEqual([db.tables.mailboxes[0].gap_from, db.tables.mailboxes[0].gap_to], [null, null]);
 });

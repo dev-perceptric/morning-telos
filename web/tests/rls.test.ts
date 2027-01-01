@@ -2311,7 +2311,7 @@ test("memories: facts in any alphabet are kept apart, and the saved ones survive
     await db.query("alter table memories add column fact_key text generated always as (btrim(regexp_replace(lower(fact), '[^a-z0-9]+', ' ', 'g'))) stored");
     await db.query("create unique index memories_fact_idx on memories (workspace_id, fact_key)");
     for (const f of ["Открыты с 9 до 18", "Our café closes at 5", "Closed on Mondays"]) await add(f);
-    const file = readFileSync(new URL("070_memory_and_mail.sql", SQL_DIR), "utf8");
+    const file = readFileSync(new URL("070_memory_keys.sql", SQL_DIR), "utf8");
     await db.query(file);
     await db.query(file);
     assert.equal((await db.query("select 1 from memories where workspace_id = $1", [ws])).rowCount, 3, "no saved fact is lost");
@@ -4455,8 +4455,46 @@ test("058 queue_mailbox_syncs: each due inbox once, a few at a time, and none on
   assert.equal(await queue(2, "2026-12-26T10:00:00Z"), 2);
   assert.equal(await queue(5, "2026-12-26T10:00:00Z"), 1, "the third, and never the same one twice");
   assert.equal(await queue(5, "2026-12-26T10:04:00Z"), 0);
+  await db.query("update jobs set done_at = now() where kind = 'mailbox_sync'");
   assert.equal(await queue(5, "2026-12-26T10:05:00Z"), 3, "again after five minutes");
   assert.equal((await db.query("select count(distinct payload ->> 'mailbox')::int n from jobs where kind = 'mailbox_sync' and workspace_id = $1", [ws])).rows[0].n, 3);
+});
+
+test("066 threads labeled before it keep their label, once, and the browser can't read where the sync is", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, editor } = await team("mbx-066");
+  const box = (await db.query("insert into mailboxes (workspace_id, user_id, toolkit, composio_account) values ($1, $2, 'gmail', 'ca_test') returning id", [ws, editor.id])).rows[0].id as string;
+  const sql = readFileSync(new URL("../supabase/066_mail_sync.sql", import.meta.url), "utf8");
+  const thread = async () => (await db!.query("select inbox_label, inbox_message, retry_label, retry_draft, tries from mail_threads where mailbox_id = $1", [box])).rows;
+  await db.query("insert into mail_threads (mailbox_id, workspace_id, user_id, external_id, message_id, label, last_at) values ($1, $2, $3, 't1', 'm1', 'reply', now())", [box, ws, editor.id]);
+  await db.query(sql);
+  assert.equal((await thread())[0].inbox_label, null, "a second run fills in nothing");
+  await db.query("begin");
+  try {
+    await db.query("alter table mail_threads drop column inbox_label, drop column inbox_message");
+    await db.query(sql);
+    assert.deepEqual(await thread(), [{ inbox_label: "reply", inbox_message: "m1", retry_label: false, retry_draft: false, tries: 0 }]);
+  } finally {
+    await db.query("rollback");
+  }
+  await as(editor, async (q) => {
+    await assert.rejects(q("select gap_from, gap_to, trash_checked_at from mailboxes"), /permission denied/);
+  });
+});
+
+test("066 queue_mailbox_syncs: an inbox whose last read hasn't finished isn't queued again, until that read is given up", async (t) => {
+  if (!db) return t.skip("no test database");
+  await db.query("delete from mailboxes");
+  await db.query("delete from jobs where kind = 'mailbox_sync'");
+  const { ws, editor } = await team("mbx-again");
+  await db.query("update workspaces set trial_ends_at = '2027-06-01' where id = $1", [ws]);
+  await db.query("insert into mailboxes (workspace_id, user_id, toolkit, composio_account, next_sync_at) values ($1, $2, 'gmail', 'ca_test', '2026-12-26T09:00:00Z')", [ws, editor.id]);
+  const queue = (at: string) => asService(async (q) => Number((await q("select queue_mailbox_syncs(40, $1) n", [at])).rows[0].n));
+  assert.equal(await queue("2026-12-26T10:00:00Z"), 1);
+  assert.equal(await queue("2026-12-26T10:06:00Z"), 0, "still waiting in the queue");
+  await db.query("update jobs set attempts = 1, locked_until = '2026-12-26T10:12:00Z' where kind = 'mailbox_sync'");
+  assert.equal(await queue("2026-12-26T10:11:00Z"), 0, "being read");
+  assert.equal(await queue("2026-12-26T10:13:00Z"), 1, "the server stopped in the middle of it");
 });
 
 // ─────────────── 059: Spaces ───────────────

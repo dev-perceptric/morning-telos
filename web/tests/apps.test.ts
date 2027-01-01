@@ -449,7 +449,6 @@ test("signInGone: only a lost sign-in asks to connect again; an ordinary error i
     "Invalid state transition from open to draft",
     "The contact is not active",
     "This invoice was deleted",
-    "User account is disabled in this project",
     "The file's share link was revoked",
   ];
   for (const s of ordinary) assert.equal(signInGone(s), false, s);

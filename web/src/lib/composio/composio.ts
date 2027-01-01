@@ -69,25 +69,26 @@ export function failureOf(status: number, body: unknown): ComposioFailure {
   return { status, message: message.slice(0, 300), slug: typeof e?.slug === "string" ? e.slug : "" };
 }
 
-const SIGN_IN_GONE = [
-  // Composio about the account itself: "Connected account is expired", "No active connected account found".
-  /connected[ _-]?account.{0,80}(expired|revoked|inactive|not[ _-]?(active|found)|disabled|deleted|removed|failed)/i,
-  /(expired|revoked|inactive|disabled|deleted|\bno( active)?) connected[ _-]?account/i,
-  // The app about the sign-in: "Token has been expired or revoked", "The OAuth token used to make this call expired".
-  /invalid[ _-]?grant|\binvalid_token\b|bad_refresh_token|account_inactive|invalid_session_id|expired_authentication|invalid authentication credentials/i,
-  /(access|refresh|oauth( ?2(\.0)?)?|auth|authentication|authorization|bearer) ?token\b.{0,60}(expired|revoked|invalid|inactive)/i,
-  /(expired|revoked|invalid) (access|refresh|oauth( ?2(\.0)?)?|auth|authentication|authorization|bearer) ?token/i,
-  // A bare token, unless it's one for the next page of a list, an upload and the like.
-  /(?<!(page|sync|next|cursor|upload|device|reset|invite|csrf)[ _-]?)token[ _](has |was |is )?(been )?(expired|revoked|inactive)/i,
-  // Being told to sign in again: "Please reconnect your account", "Reauthentication required".
-  /\bre-?(auth\b|authenticat|authoriz)|\breconnect (your|the|this) /i,
-  /(connection|credentials?|authorization|grant) (has |have |was |is |are )?(been )?(expired|revoked|inactive|no longer valid)/i,
+/** A connection Composio can't use any more: the person revoked it, it expired, or it was removed. */
+export const signInGone = (words: string) => !PLACE_TOKEN.test(words) && GONE.some((r) => r.test(words));
+// A page or sync token is a place in a list, and has nothing to do with the sign-in. Accepts "Invalid pageToken" and
+// "sync token is expired"; rejects "access token".
+const PLACE_TOKEN = /(page|sync|delta|skip|cursor|continuation)[ _-]?token/i;
+// The words must be about the sign-in itself: an app says "The message was deleted" or "This label is disabled" too.
+const GONE = [
+  // "Connected account is in EXPIRED state", and anything else Composio says about one.
+  /connected.?account/i,
+  // "Token has been expired or revoked", "account_inactive". Rejects "The message was deleted".
+  /(token|account|connection|credentials?|authori[sz]ation|grant)[^.]{0,40}(expired|revoked|inactive|not[ _-]?active|disabled|deleted)/i,
+  // "expired token", "revoked access token".
+  /(expired|revoked|inactive|disabled)[ _-]?(access[ _-]?|refresh[ _-]?)?(token|account|connection|credentials?|grant)/i,
+  // "invalid_grant", "InvalidAuthenticationToken", "invalid authentication credentials".
+  /invalid[ _-]?(access[ _-]?|refresh[ _-]?|auth[ _-]?)?(token|grant|authenticat|credentials?)/i,
+  // Salesforce's "INVALID_SESSION_ID: Session expired or invalid". Rejects "This Checkout Session has expired".
+  /invalid_session_id/i,
+  // "Please reconnect", "re-authenticate", "reauthorize". Rejects "pre-authorized".
+  /\b(reconnect|re-?auth)/i,
 ];
-/**
- * A connection Composio can't use any more: the person revoked it, it expired, or it was removed. Says so about the
- * sign-in only, so "This coupon has expired" and "Event was deleted" stay that action's own answer.
- */
-export const signInGone = (words: string) => SIGN_IN_GONE.some((r) => r.test(words));
 
 export type Net = { fetcher?: typeof fetch; env?: Env };
 

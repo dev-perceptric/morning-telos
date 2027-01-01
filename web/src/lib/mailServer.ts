@@ -6,13 +6,13 @@ import "server-only";
 import Anthropic from "@anthropic-ai/sdk";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { meterCall, topupBalance } from "./aiUsageDb.ts";
-import { needsReconnect, runTool } from "./composio/actions.ts";
+import { AppSetupError, needsReconnect, runTool } from "./composio/actions.ts";
 import { composioOn, mailboxUser } from "./composio/composio.ts";
 import { dropAccount } from "./composio/connect.ts";
 import type { Handler } from "./jobs.ts";
 import { knowledgeForPrompt } from "./knowledgeServer.ts";
 import { canCheck, MAIL_MESSAGES, openThread, type MailApp } from "./mail.ts";
-import { MAIL_ACTIONS, MailPause, nextSyncAt, readThread, syncMailbox, writeDraft, type Box, type Known, type MailDeps } from "./mailSync.ts";
+import { KEEP_MS, MAIL_ACTIONS, MailPause, MAX_TRIES, nextSyncAt, readThread, syncMailbox, writeDraft, type Box, type Due, type Known, type LeftDraft, type MailDeps } from "./mailSync.ts";
 import { notesUsage } from "./meetingNotes.ts";
 import { aiBlock, spendWindowStart, type MeterWorkspace } from "./meter.ts";
 import { repliesAlert, sendPush, type ReadyReply } from "./push.ts";
@@ -27,16 +27,24 @@ const must = <T>(r: { data: T; error: { message: string } | null }, what: string
   return r.data;
 };
 
-const BOX_COLUMNS = "id, workspace_id, user_id, toolkit, composio_account, address, status, organize, drafts, voice, voice_at, labels, synced_to, failures, synced_at, next_sync_at, updated_at, last_error";
+const BOX_COLUMNS = "id, workspace_id, user_id, toolkit, composio_account, address, status, organize, drafts, voice, voice_at, labels, synced_to, gap_from, gap_to, trash_checked_at, failures, synced_at, next_sync_at, updated_at, last_error";
 export type BoxRow = Box & { composio_account: string; status: "active" | "reconnect"; failures: number; synced_at: string | null; next_sync_at: string; updated_at: string; last_error: string | null };
 
 const CLAUDE_TIMEOUT_MS = 90_000;
 /** About 2,000 tokens of the business's notes with each draft, so one draft stays near a cent. */
 const KNOWLEDGE_CHARS = 8000;
-const KEEP_MS = 90 * 24 * 3_600_000;
 const PAUSE_MS = 3_600_000;
 const MAX_ERROR = 300;
-const IDS_AT_ONCE = 20;
+/** Threads named in one question to the database. Outlook's ids are long, and they all go in the address. */
+const THREADS_AT_ONCE = 50;
+const KNOWN_COLUMNS = "external_id, message_id, label, last_at, inbox_label, inbox_message";
+
+const chunks = <T>(all: T[]) => Array.from({ length: Math.ceil(all.length / THREADS_AT_ONCE) }, (_, i) => all.slice(i * THREADS_AT_ONCE, (i + 1) * THREADS_AT_ONCE));
+
+/** Takes threads off the Inbox page's list. The email itself isn't touched. */
+async function dropThreads(db: SupabaseClient, boxId: string, threads: string[]): Promise<void> {
+  for (const some of chunks(threads)) must(await db.from("mail_threads").delete().eq("mailbox_id", boxId).in("external_id", some), "Deleted email wasn't cleared");
+}
 
 let made: { key: string; ask: AskClaude } | null = null;
 function mailClaude(env: Env): AskClaude | null {
@@ -63,30 +71,36 @@ export function mailDeps(db: SupabaseClient, box: BoxRow, o: MailServerOpts): Ma
   const change = async (patch: Record<string, unknown>) => {
     must(await db.from("mailboxes").update({ ...patch, updated_at: new Date().toISOString() }).eq("id", box.id), "Mailbox wasn't saved");
   };
+  const changeThread = async (thread: string, patch: Record<string, unknown>, what: string) => {
+    must(await db.from("mail_threads").update({ ...patch, updated_at: new Date().toISOString() }).eq("mailbox_id", box.id).eq("external_id", thread), what);
+  };
   return {
     run: (slug, args) => {
       if (!allowed.includes(slug)) throw new Error(`${slug} isn't something the inbox sync may do.`);
       return runTool(conn, slug, args, { env, fetcher: o.fetch });
     },
     known: async (threads) => {
-      // A few at a time: the ids go in the address of the request, and Outlook's are long.
       const out = new Map<string, Known>();
-      for (let i = 0; i < threads.length; i += IDS_AT_ONCE) {
-        const some = threads.slice(i, i + IDS_AT_ONCE);
-        const rows = must(await db.from("mail_threads").select("external_id, message_id, label, last_at, draft_state").eq("mailbox_id", box.id).in("external_id", some), "Email wasn't read") as (Known & { external_id: string })[] | null;
+      for (const some of chunks(threads)) {
+        const rows = must(await db.from("mail_threads").select(KNOWN_COLUMNS).eq("mailbox_id", box.id).in("external_id", some), "Email wasn't read") as (Known & { external_id: string })[] | null;
         for (const r of rows ?? []) out.set(r.external_id, r);
       }
       return out;
     },
-    // A new message in the thread means the last draft may no longer answer it.
-    save: async (t, keepDraft) => {
-      const draft: { draft?: null; draft_state: string } = keepDraft ? { draft_state: "outdated" } : { draft: null, draft_state: "none" };
-      const row = { ...t, mailbox_id: box.id, workspace_id: box.workspace_id, user_id: box.user_id, ...draft, updated_at: new Date().toISOString() };
+    // A new message in the thread means the last draft no longer answers it.
+    save: async (t) => {
+      const row = { ...t, mailbox_id: box.id, workspace_id: box.workspace_id, user_id: box.user_id, draft: null, draft_state: "none", tries: 0, updated_at: new Date().toISOString() };
       must(await db.from("mail_threads").upsert(row, { onConflict: "mailbox_id,external_id" }), "Email wasn't saved");
     },
-    saveDraft: async (thread, d) => {
-      must(await db.from("mail_threads").update({ ...d, updated_at: new Date().toISOString() }).eq("mailbox_id", box.id).eq("external_id", thread), "Draft wasn't saved");
-    },
+    saveDraft: (thread, d) => changeThread(thread, { retry_draft: false, ...d }, "Draft wasn't saved"),
+    note: (thread, patch) => changeThread(thread, patch, "Email wasn't saved"),
+    due: async () =>
+      (must(
+        await db.from("mail_threads").select(`${KNOWN_COLUMNS}, retry_label, retry_draft, tries`).eq("mailbox_id", box.id).or("retry_label.eq.true,retry_draft.eq.true").lt("tries", MAX_TRIES).order("last_at", { ascending: false }).limit(THREADS_AT_ONCE),
+        "Email wasn't read",
+      ) ?? []) as Due[],
+    left: async (thread) => must(await db.from("mail_threads").select("draft_id, draft_mark").eq("mailbox_id", box.id).eq("external_id", thread).maybeSingle(), "Draft wasn't read") as LeftDraft | null,
+    drop: (threads) => dropThreads(db, box.id, threads),
     saveLabels: (labels) => change({ labels }),
     saveVoice: (voice) => change({ voice, voice_at: new Date().toISOString() }),
     ask: async (req) => {
@@ -152,7 +166,7 @@ async function readBox(db: SupabaseClient, box: BoxRow, o: MailServerOpts, onRea
         if (d.draft_state === "ready") onReady?.(thread);
       },
     });
-    await save({ synced_to: out.syncedTo, synced_at: new Date().toISOString(), failures: 0, last_error: null });
+    await save({ synced_to: out.syncedTo, gap_from: out.gap?.from ?? null, gap_to: out.gap?.to ?? null, trash_checked_at: out.trashCheckedAt, synced_at: new Date().toISOString(), failures: 0, last_error: null });
     // Sorted email is kept 90 days. The email itself stays in the person's inbox.
     must(await db.from("mail_threads").delete().eq("mailbox_id", box.id).lt("last_at", new Date(Date.now() - KEEP_MS).toISOString()), "Old email wasn't cleared");
   } catch (e) {
@@ -243,9 +257,16 @@ export async function threadNow(db: SupabaseClient, q: Ask, o: MailServerOpts): 
   if ("no" in own) return own.no;
   try {
     const open = openThread(await readThread(own.box, own.thread, mailDeps(db, own.box, o).run));
-    return open.messages.length ? { status: 200, body: { thread: open } } : { status: 404, body: { error: MAIL_MESSAGES.gone } };
+    if (open.messages.length) return { status: 200, body: { thread: open } };
+    await dropThreads(db, own.box.id, [own.thread]);
+    return { status: 404, body: { error: MAIL_MESSAGES.gone } };
   } catch (e) {
     if (needsReconnect(e)) return signedOut(db, own.box);
+    // Gmail's words for a thread that was deleted for good.
+    if (e instanceof AppSetupError && /requested entity was not found/i.test(e.message)) {
+      await dropThreads(db, own.box.id, [own.thread]);
+      return { status: 404, body: { error: MAIL_MESSAGES.gone } };
+    }
     throw e;
   }
 }

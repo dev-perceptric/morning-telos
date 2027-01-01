@@ -217,9 +217,7 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
                     </span>
                     <span className="ib-sub">{t.subject || "(No subject)"}</span>
                     <span className="ib-sum">{t.summary}</span>
-                    {view === "all" || t.draft_state === "ready" || t.draft_state === "outdated" ? (
-                      <span className={TAG[t.label] ?? "tag"}>{t.label === "reply" && t.draft_state === "ready" ? "Reply ready" : t.label === "reply" && t.draft_state === "outdated" ? "Draft to check" : labelName(t.label)}</span>
-                    ) : null}
+                    {view === "all" || t.draft_state === "ready" ? <span className={TAG[t.label] ?? "tag"}>{t.draft_state === "ready" && t.label === "reply" ? "Reply ready" : labelName(t.label)}</span> : null}
                   </button>
                 ))}
                 {threads && !list.length ? (
