@@ -1,3 +1,4 @@
+import { clientIp } from "@/lib/authGuard";
 import { newClientId, OAUTH_CORS, oauthError, readRegistration, registerAllowed } from "@/lib/oauth";
 import { adminClient } from "@/lib/serverAuth";
 
@@ -13,7 +14,7 @@ const NO_CONTENT = 204;
 export async function POST(request: Request) {
   const db = adminClient();
   if (!db) return oauthError("server_error", "Morning Telos isn't set up for AI apps on this server yet.", NOT_READY);
-  const ip = (request.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || request.headers.get("x-real-ip") || "unknown";
+  const ip = clientIp(request) || "unknown";
   if (!registerAllowed(ip)) return oauthError("too_many_requests", "Too many apps registered from this address. Try again in an hour.", TOO_MANY);
   const read = readRegistration((await request.json().catch(() => ({}))) as Record<string, unknown>);
   if (!read.ok) return oauthError("invalid_redirect_uri", read.error);
