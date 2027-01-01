@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+dist-*/
+expo-env.d.ts
+.metro-health-check*
+*.tsbuildinfo
+.env
+.env*.local
+*.p8
+*.p12
+*.key
+*.mobileprovision
+/ios
+/android

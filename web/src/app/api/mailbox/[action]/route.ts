@@ -10,7 +10,8 @@ import { NEEDS } from "@/lib/workspace";
 
 // The Inbox page's own routes, for the signed-in person's own inbox only (editors and up, since it uses AI credits).
 // POST { workspaceId, ... }:
-//   connect  { toolkit }   Gmail's or Outlook's sign-in page. It comes back to GET /api/apps/composio.
+//   connect  { toolkit }   Gmail's or Outlook's sign-in page. It comes back to GET /api/apps/composio, and with
+//                          from: "app" on to the iPhone app (mobile/).
 //   check                  reads new email now, unless it was read in the last half minute.
 //   thread   { threadId }  the whole conversation, read from the inbox now. Its text is never saved.
 //   draft    { threadId }  writes a reply draft now and leaves it in the thread. Nothing is sent.
@@ -51,7 +52,7 @@ export async function POST(request: Request, ctx: { params: Promise<{ action: st
     }
     if (!isMailApp(body.toolkit)) return reply({ error: APP_MESSAGES.unknown }, 400);
     if (!connectable(TOOLKITS[body.toolkit])) return reply({ error: APP_MESSAGES.notYet(appName(body.toolkit)) }, 400);
-    const state = signState(envKeyring(), { ws, user: who.userId, toolkit: body.toolkit, own: true });
+    const state = signState(envKeyring(), { ws, user: who.userId, toolkit: body.toolkit, own: true, ...(body.from === "app" ? { phone: true } : {}) });
     const { url } = await connectLink(body.toolkit, mailboxUser(ws, who.userId), `${appOrigin(request)}/api/apps/composio?${new URLSearchParams({ state })}`);
     return reply({ url });
   } catch (e) {

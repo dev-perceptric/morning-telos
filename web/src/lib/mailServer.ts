@@ -15,6 +15,7 @@ import { canCheck, MAIL_MESSAGES, openThread, type MailApp } from "./mail.ts";
 import { MAIL_ACTIONS, MailPause, nextSyncAt, readThread, syncMailbox, writeDraft, type Box, type Known, type MailDeps } from "./mailSync.ts";
 import { notesUsage } from "./meetingNotes.ts";
 import { aiBlock, spendWindowStart, type MeterWorkspace } from "./meter.ts";
+import { repliesAlert, sendPush, type ReadyReply } from "./push.ts";
 import type { AskClaude } from "./siteScan.ts";
 import { askWith } from "./siteScanDb.ts";
 
@@ -107,13 +108,42 @@ const boxById = async (db: SupabaseClient, id: string) => must(await db.from("ma
 export const boxOf = async (db: SupabaseClient, ws: string, userId: string) =>
   must(await db.from("mailboxes").select(BOX_COLUMNS).eq("workspace_id", ws).eq("user_id", userId).maybeSingle(), "Mailbox wasn't read") as BoxRow | null;
 
-/** Reads one mailbox and saves how it went. Never throws for a problem with the inbox itself. */
-async function readBox(db: SupabaseClient, box: BoxRow, o: MailServerOpts): Promise<void> {
+/** Tells the person's phones which replies this read made ready. An alert that fails is logged, and never stops the sync. */
+async function alertReady(db: SupabaseClient, box: BoxRow, threads: string[], o: MailServerOpts): Promise<void> {
+  if (!threads.length) return;
+  try {
+    const phones = must(await db.from("phones").select("token").eq("user_id", box.user_id), "Phones weren't read") as { token: string }[] | null;
+    if (!phones?.length) return;
+    const ready = must(
+      await db.from("mail_threads").select("id, person_name, person_email, subject").eq("mailbox_id", box.id).eq("label", "reply").eq("draft_state", "ready").in("external_id", threads),
+      "Email wasn't read",
+    ) as ReadyReply[] | null;
+    const alert = repliesAlert(ready ?? [], box.workspace_id);
+    if (!alert) return;
+    const gone = await sendPush(phones.map((p) => p.token), alert, o.fetch ?? fetch);
+    if (gone.length) must(await db.from("phones").delete().in("token", gone), "Old phones weren't removed");
+  } catch (e) {
+    o.log(`Alerts for mailbox ${box.id} weren't sent: ${e instanceof Error ? e.message : String(e)}`);
+  }
+}
+
+/**
+ * Reads one mailbox and saves how it went. Never throws for a problem with the inbox itself. `onReady` hears each
+ * thread that got a reply draft.
+ */
+async function readBox(db: SupabaseClient, box: BoxRow, o: MailServerOpts, onReady?: (thread: string) => void): Promise<void> {
   const save = async (patch: Record<string, unknown>) => {
     must(await db.from("mailboxes").update({ ...patch, updated_at: new Date().toISOString() }).eq("id", box.id), "Mailbox wasn't saved");
   };
   try {
-    const out = await syncMailbox(box, mailDeps(db, box, o));
+    const deps = mailDeps(db, box, o);
+    const out = await syncMailbox(box, {
+      ...deps,
+      saveDraft: async (thread, d) => {
+        await deps.saveDraft(thread, d);
+        if (d.draft_state === "ready") onReady?.(thread);
+      },
+    });
     await save({ synced_to: out.syncedTo, synced_at: new Date().toISOString(), failures: 0, last_error: null });
     // Sorted email is kept 90 days. The email itself stays in the person's inbox.
     must(await db.from("mail_threads").delete().eq("mailbox_id", box.id).lt("last_at", new Date(Date.now() - KEEP_MS).toISOString()), "Old email wasn't cleared");
@@ -134,7 +164,10 @@ export function mailJobHandlers(db: SupabaseClient, o: MailServerOpts): Record<s
       const box = await boxById(db, String(job.payload.mailbox));
       // Disconnected, or signed out, since the job was queued.
       if (!box || box.status !== "active" || box.workspace_id !== job.workspace_id || !composioOn(o.env)) return { status: "done" };
-      await readBox(db, box, o);
+      // The person isn't looking at the page here, so their phone says so. "Check now" stays silent.
+      const ready: string[] = [];
+      await readBox(db, box, o, (t) => ready.push(t));
+      await alertReady(db, box, ready, o);
       return { status: "done" };
     },
     // A mailbox that's gone here is signed out at Composio too (the mailboxes_drop trigger queues it).

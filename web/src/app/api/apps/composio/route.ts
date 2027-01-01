@@ -16,9 +16,13 @@ import { atLeast, can, isRole } from "@/lib/workspace";
 // or admin there, before it's saved. An account it replaces is removed at Composio, as is a new one that didn't make
 // it. Then back to the Integrations page with one line to show.
 // A person's own inbox (POST /api/mailbox/connect) comes back here too, marked `own` in the note: it's checked against
-// that person's Composio user, saved to their mailbox, and goes back to the Inbox page.
+// that person's Composio user, saved to their mailbox, and goes back to the Inbox page, or to the iPhone app's Inbox
+// when it was connected there (mobile/).
 // Copied from Omniscient's src/app/api/apps/composio/route.ts and trimmed.
 export const dynamic = "force-dynamic";
+
+/** The iPhone app's own address (the scheme in mobile/app.json). */
+const APP_INBOX = "morningtelos://inbox";
 
 function log(message: string) {
   console.error(message);
@@ -29,7 +33,10 @@ export async function GET(request: Request) {
   const url = new URL(request.url);
   const base = appOrigin(request);
   let state: ReturnType<typeof readState> = null;
-  const go = (q: Record<string, string>) => Response.redirect(`${base}/${state?.own ? "inbox" : "integrations"}?${new URLSearchParams(q)}`, 302);
+  const go = (q: Record<string, string>) => {
+    const to = state?.own && state.phone ? APP_INBOX : `${base}/${state?.own ? "inbox" : "integrations"}`;
+    return new Response(null, { status: 302, headers: { Location: `${to}?${new URLSearchParams(q)}` } });
+  };
   try {
     state = readState(envKeyring(), url.searchParams.get("state") ?? "");
   } catch {
