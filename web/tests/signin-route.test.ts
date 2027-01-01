@@ -77,3 +77,25 @@ test("a network failure gets a clear message", async () => {
   const r = await signIn({ email: "ana@example.com", password: "pw-123456789" }, { ...d, fetch: (async () => { throw new Error("down"); }) as typeof fetch });
   assert.equal(r.status, 502);
 });
+
+test("only a real wrong password counts as a wrong try", async () => {
+  const replies: [number, Record<string, unknown>, number][] = [
+    [500, {}, 502],
+    [503, { msg: "upstream connect error" }, 502],
+    [400, { code: 400, error_code: "email_not_confirmed", msg: "Email not confirmed" }, 400],
+    [400, { error_code: "captcha_failed", msg: "captcha protection: request disallowed" }, 400],
+    [429, { error_code: "over_request_rate_limit", msg: "Request rate limit reached" }, 429],
+    [401, { message: "Invalid API key" }, 400],
+  ];
+  for (const [status, body, answer] of replies) {
+    const { d, recorded } = deps({ status, body });
+    const r = await signIn({ email: "ana@example.com", password: "right-password" }, d);
+    assert.deepEqual(recorded, [], JSON.stringify(body));
+    assert.equal(r.status, answer);
+    assert.notEqual(r.body.error, "Email or password is wrong.");
+  }
+  // Supabase's newer answer names the reason by code.
+  const { d, recorded } = deps({ status: 400, body: { code: 400, error_code: "invalid_credentials", msg: "Invalid login credentials" } });
+  assert.equal((await signIn({ email: "ana@example.com", password: "nope-nope" }, d)).body.error, "Email or password is wrong.");
+  assert.equal(recorded.length, 1);
+});

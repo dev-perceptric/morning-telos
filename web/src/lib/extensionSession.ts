@@ -21,6 +21,7 @@ export async function newSession(admin: SupabaseClient, email: string): Promise<
     method: "POST",
     headers: { "Content-Type": "application/json", apikey: publishable() },
     body: JSON.stringify({ type: "magiclink", token_hash: hash }),
+    signal: AbortSignal.timeout(15_000),
   });
   const s = (await res.json().catch(() => ({}))) as Partial<ExtensionSession> & { expires_in?: number };
   if (!res.ok || typeof s.access_token !== "string" || typeof s.refresh_token !== "string") throw new Error("Couldn't start a session.");
