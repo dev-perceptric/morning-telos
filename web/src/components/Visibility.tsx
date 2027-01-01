@@ -4,11 +4,12 @@
 // any question or topic. The data and the rules are in src/lib/seoWork.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
+import { ApprovalFailed, approveAll } from "@/lib/approvals";
 import { appLogo } from "@/lib/composio/catalog";
 import { ENGINES, type Question, type Topic, type Visibility as Vis } from "@/lib/seoWork";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
-import { callApi, getApi, message } from "./nav";
+import { callApi, decideApproval, getApi, message } from "./nav";
 import type { Workspace } from "./Settings";
 import { Drawer, Empty, ErrorText, Notice } from "./ui";
 
@@ -51,6 +52,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
   const [view, setView] = useState<"q" | "t">("q");
   const [data, setData] = useState<Data | null>(null);
   const [error, setError] = useState("");
+  const [problem, setProblem] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<Open | null>(null);
   const [busy, setBusy] = useState(false);
@@ -80,7 +82,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
 
   async function run(fn: () => Promise<unknown>, done: string) {
     setBusy(true);
-    setError("");
+    setProblem("");
     setNote("");
     try {
       await fn();
@@ -88,11 +90,14 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
       setNote(done);
       setVersion((v) => v + 1);
     } catch (e) {
-      setError(message(e));
+      setProblem(message(e));
+      // The list may have changed anyway. One that was decided and failed can't be tried again from here, so it closes.
+      if (e instanceof ApprovalFailed) setOpen(null);
+      setVersion((v) => v + 1);
     }
     setBusy(false);
   }
-  const decide = (id: number, action: "approve" | "deny") => callApi(sb, `/api/approvals/${id}`, { workspaceId: ws.id, action });
+  const decide = (id: number, action: "approve" | "deny") => decideApproval(sb, ws.id, id, action);
   const act = (body: Record<string, unknown>) => callApi(sb, "/api/work/seo", { workspaceId: ws.id, ...body });
 
   return (
@@ -105,6 +110,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
       ) : null}
       {data && !data.ready ? <Notice>Telos&apos;s SEO tools are still setting up. Check back in a few minutes.</Notice> : null}
       {error || data?.error ? <ErrorText>{error || data?.error}</ErrorText> : null}
+      {problem ? <ErrorText>{problem}</ErrorText> : null}
       {note ? <Notice>{note}</Notice> : null}
 
       <div className="po-bar">
@@ -123,9 +129,7 @@ export function SeoVisibility({ sb, ws, editor, onAsk, onAskWeb }: { sb: Supabas
             className="btn sm"
             disabled={busy}
             onClick={() =>
-              run(async () => {
-                for (const id of waitingIds) await decide(id, "approve");
-              }, `Approved ${waiting.length}.`)
+              run(() => approveAll(waitingIds, (id) => decide(id, "approve"), "Approved"), `Approved ${waiting.length}.`)
             }
           >
             Approve {waiting.length} waiting

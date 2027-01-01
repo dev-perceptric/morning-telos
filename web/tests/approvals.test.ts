@@ -1,7 +1,8 @@
 // Approvals (src/lib/approvals.ts): what counts as a change, checking a decision, and deciding with fake deps.
 import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
-import { approvalId, APPROVAL_MESSAGES, clip, decide, isWrite, MAX_INPUT_CHARS, readDecision, setPath, toolTitle, type Approval, type DecideDeps, type Decision } from "../src/lib/approvals.ts";
+import { type Approval, APPROVAL_MESSAGES, ApprovalFailed, approvalId, approveAll, clip, decide, type DecideDeps, type Decision, decisionWorked, isWrite, MAX_INPUT_CHARS, readDecision, setPath, toolTitle } from "../src/lib/approvals.ts";
 
 test("isWrite: annotations first, then the first word of the name", () => {
   // readOnlyHint true is a read, whatever the name says.
@@ -153,4 +154,35 @@ test("a result that can't be saved is logged for staff, and the person still hea
   assert.equal(out.body.status, "done");
   assert.match(f.logs.join("\n"), /ran \(done\) but its result wasn't saved: database down/);
   assert.equal(f.rows.get(5)!.status, "running", "the stale sweep marks it later");
+});
+
+// ─────────────── the screens' side ───────────────
+
+test("decisionWorked: a change that ran and didn't work is an error, and the rest pass through", () => {
+  assert.throws(() => decisionWorked({ status: "failed", result: "Connect Gmail again in Settings, Apps." }), (e: Error) => e instanceof ApprovalFailed && e.message === "Connect Gmail again in Settings, Apps.");
+  assert.throws(() => decisionWorked({ status: "failed" }), { message: "It didn't work." });
+  for (const status of ["done", "denied"] as const) assert.deepEqual(decisionWorked({ status }), { status });
+});
+
+test("approveAll tries every one and says how many went", async () => {
+  const tried: number[] = [];
+  const middleFails = async (id: number) => {
+    tried.push(id);
+    if (id === 2) decisionWorked({ status: "failed", result: "No" });
+  };
+  await assert.rejects(approveAll([1, 2, 3], middleFails, "Sent"), (e: Error) => e instanceof ApprovalFailed && e.message === "Sent 2. 1 didn't go.");
+  assert.deepEqual(tried, [1, 2, 3]);
+  await approveAll([1, 3], middleFails, "Sent");
+  // Just one: its own reason says more than a count.
+  await assert.rejects(approveAll([2], middleFails, "Sent"), { message: "No" });
+});
+
+test("every work page decides through decideApproval, so a failed change never reads as done", () => {
+  const dir = new URL("../src/components/", import.meta.url);
+  const files = readdirSync(dir).filter((f) => /\.tsx?$/.test(f));
+  const code = (f: string) => readFileSync(new URL(f, dir), "utf8").replace(/^\s*(\/\/|\*|\/\*).*$/gm, "");
+  // The Approvals page reads the status itself and shows the result.
+  assert.deepEqual(files.filter((f) => code(f).includes("/api/approvals/")), ["Approvals.tsx"]);
+  for (const f of ["Inbox.tsx", "Leads.tsx", "Meetings.tsx", "Posts.tsx", "Visibility.tsx"]) assert.match(code(f), /decideApproval\(sb, ws\.id/, f);
+  for (const f of files) assert.doesNotMatch(code(f), /for \(const .*\) await decide\(/, f);
 });

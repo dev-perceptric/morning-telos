@@ -54,6 +54,11 @@ const subOf = (id: string, plan: string, o: Partial<Sub> = {}): Sub => ({
 
 let subs: Map<string, Sub>;
 let calls: { method: string; path: string; body: URLSearchParams }[];
+/** Checkout pages opened with the fake Stripe. */
+let pages: { id: string; url: string; mode: string; customer: string; status: string }[];
+/** Set to answer a call instead of the fake below, like an outage. Null passes it on. */
+let stub: ((method: string, path: string) => Response | null) | null = null;
+const outage = () => new Response(JSON.stringify({ error: { message: "An unknown error occurred" } }), { status: 500 });
 
 globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) => {
   const url = new URL(typeof input === "string" || input instanceof URL ? input : input.url);
@@ -63,7 +68,19 @@ globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) =>
   const path = url.pathname.replace(/^\/v1\//, "");
   const body = method === "GET" ? url.searchParams : new URLSearchParams(String(init?.body ?? ""));
   calls.push({ method, path, body });
+  const stubbed = stub?.(method, path);
+  if (stubbed) return stubbed;
   const ok = (data: unknown) => new Response(JSON.stringify(data), { status: 200 });
+  // Like Stripe's list: the customer's subscriptions that aren't canceled, newest first.
+  if (method === "GET" && path === "subscriptions") return ok({ data: [...subs.values()].filter((s) => s.customer === body.get("customer") && s.status !== "canceled").sort((a, b) => b.created - a.created) });
+  if (method === "GET" && path === "checkout/sessions") return ok({ data: pages.filter((p) => p.customer === body.get("customer") && p.status === body.get("status")) });
+  const expire = path.match(/^checkout\/sessions\/(\w+)\/expire$/);
+  if (expire) {
+    const page = pages.find((p) => p.id === expire[1])!;
+    if (page.status !== "open") return new Response(JSON.stringify({ error: { message: "Only Checkout Sessions with a status in [\"open\"] can be expired." } }), { status: 400 });
+    page.status = "expired";
+    return ok(page);
+  }
   if (method === "GET" && path === "prices") return ok({ data: PRICES.filter((p) => p.lookup_key === body.get("lookup_keys[0]")) });
   const sub = path.match(/^subscriptions\/(\w+)$/);
   if (sub && method === "GET") return subs.has(sub[1]) ? ok(subs.get(sub[1])) : new Response(JSON.stringify({ error: { message: "No such subscription" } }), { status: 404 });
@@ -75,7 +92,11 @@ globalThis.fetch = (async (input: string | URL | Request, init?: RequestInit) =>
     return ok(updated);
   }
   if (path === "customers") return ok({ id: "cus_new" });
-  if (path === "checkout/sessions") return ok({ url: "https://checkout.stripe.test/c/1" });
+  if (path === "checkout/sessions") {
+    const page = { id: `cs_${pages.length + 1}`, url: `https://checkout.stripe.test/c/${pages.length + 1}`, mode: body.get("mode")!, customer: body.get("customer")!, status: "open" };
+    pages.push(page);
+    return ok(page);
+  }
   if (path === "billing_portal/sessions") return ok({ url: "https://billing.stripe.test/p/1" });
   if (/^subscription_schedules\/\w+\/release$/.test(path)) return ok({});
   throw new Error(`fake Stripe has no ${method} ${path}`);
@@ -89,6 +110,8 @@ const ws = () => db.tables.workspaces[0];
 beforeEach(() => {
   subs = new Map();
   calls = [];
+  pages = [];
+  stub = null;
   db = fakeDb({ stripe_events: ["id"] });
   db.tables.workspaces = [
     { id: "ws1", name: "Ana's Bakery", plan: "trial", status: "trialing", trial_ends_at: new Date(Date.now() - 864e5).toISOString(), period_start: "2026-01-01T00:00:00.000Z", stripe_customer_id: null, stripe_subscription_id: null },
@@ -264,6 +287,18 @@ test("webhook: a paid top-up adds its credits once, keyed on the Checkout sessio
   assert.equal(added.length, 2);
 });
 
+test("webhook: a top-up cut off halfway is finished by Stripe's next try, and its credits are added once", async () => {
+  const refs = new Set<string>();
+  db.rpcs.ai_credit_topup = (args) => (refs.has(String(args.p_ref)) ? false : (refs.add(String(args.p_ref)), true));
+  // The server stopped after the event was marked and before the credits were added.
+  db.tables.stripe_events = [{ id: "evt_cut", type: "checkout.session.completed", done_at: null }];
+  const e = subEvent("evt_cut", "checkout.session.completed", paidPack("cs_cut", "1000"));
+  assert.deepEqual(await (await hook(e)).json(), { received: true });
+  assert.deepEqual([...refs], ["cs_cut"]);
+  assert.ok(db.tables.stripe_events[0].done_at);
+  assert.deepEqual(await (await hook(e)).json(), { received: true, duplicate: true });
+});
+
 test("webhook: an unpaid or unknown pack adds nothing; a database error answers 500 so Stripe retries", async () => {
   let n = 0;
   db.rpcs.ai_credit_topup = () => (n++, true);
@@ -332,7 +367,7 @@ test("checkout: with a live subscription, switches its price instead of making a
 });
 
 const buy = () => checkout.POST(new Request("https://app.test/api/billing/checkout", { method: "POST", headers: { Authorization: "Bearer owner1" }, body: JSON.stringify({ workspaceId: "ws1", plan: "base" }) }));
-const sessionTrialEnd = () => calls.filter((c) => c.path === "checkout/sessions").at(-1)!.body.get("subscription_data[trial_end]");
+const sessionTrialEnd = () => calls.filter((c) => c.method === "POST" && c.path === "checkout/sessions").at(-1)!.body.get("subscription_data[trial_end]");
 const inHours = (h: number) => new Date(Date.now() + h * 3_600_000).toISOString();
 const unix = (iso: string) => Math.floor(Date.parse(iso) / 1000);
 
@@ -388,6 +423,75 @@ test("portal: only the owner, and only after a plan was picked", async () => {
   const session = calls.find((c) => c.path === "billing_portal/sessions")!.body;
   assert.equal(session.get("customer"), "cus_1");
   assert.equal(session.get("return_url"), "https://app.test/billing");
+});
+
+// ─────────────── one subscription per workspace ───────────────
+
+const opened = () => calls.filter((c) => c.method === "POST" && c.path === "checkout/sessions").length;
+const live = () => pages.filter((p) => p.status === "open").map((p) => p.id);
+
+test("checkout: when Stripe can't be read, no second checkout opens", async () => {
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_1" });
+  subs.set("sub_1", subOf("sub_1", "base"));
+  stub = (m, p) => (m === "GET" && p.startsWith("subscriptions") ? outage() : null);
+  const res = await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" });
+  assert.equal(res.status, 500);
+  assert.equal(opened(), 0);
+  assert.equal(ws().plan, "base");
+});
+
+test("checkout: a subscription Stripe has and the workspace doesn't know yet is changed, and no second one is made", async () => {
+  ws().stripe_customer_id = "cus_1";
+  subs.set("sub_1", subOf("sub_1", "base"));
+  assert.deepEqual(await (await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" })).json(), { changed: true, plan: "pro" });
+  assert.equal(opened(), 0);
+  assert.deepEqual([ws().plan, ws().stripe_subscription_id], ["pro", "sub_1"]);
+});
+
+test("checkout: a canceled subscription, or one Stripe no longer has, opens a new checkout", async () => {
+  Object.assign(ws(), { plan: "base", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_gone" });
+  assert.equal((await buy()).status, 200);
+  subs.set("sub_gone", subOf("sub_gone", "base", { status: "canceled" }));
+  assert.equal((await buy()).status, 200);
+  assert.equal(opened(), 2);
+});
+
+test("checkout: opening a plan checkout closes the older ones, and leaves a credits checkout open", async () => {
+  Object.assign(ws(), { plan: "pro", status: "active", stripe_customer_id: "cus_1" });
+  assert.equal((await post(credits, "owner1", { workspaceId: "ws1", pack: "1000" })).status, 200);
+  assert.equal((await buy()).status, 200);
+  assert.deepEqual(await (await buy()).json(), { url: "https://checkout.stripe.test/c/3" });
+  assert.deepEqual(live(), ["cs_1", "cs_3"]);
+});
+
+test("checkout: a payment made in another tab at the same moment is found, and the new page is closed", async () => {
+  ws().stripe_customer_id = "cus_1";
+  // The other tab's payment goes through while this page is being made.
+  stub = (m, p) => {
+    if (m === "POST" && p === "checkout/sessions") subs.set("sub_1", subOf("sub_1", "base"));
+    return null;
+  };
+  assert.deepEqual(await (await post(checkout, "owner1", { workspaceId: "ws1", plan: "pro" })).json(), { changed: true, plan: "pro" });
+  assert.deepEqual(live(), []);
+  assert.deepEqual([...subs.keys()], ["sub_1"]);
+});
+
+test("webhook: when one of two subscriptions ends, the workspace keeps the plan that still bills", async () => {
+  Object.assign(ws(), { plan: "pro", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_new" });
+  subs.set("sub_old", subOf("sub_old", "base", { created: 1_780_000_000 }));
+  subs.set("sub_new", subOf("sub_new", "pro", { created: 1_785_000_000, status: "canceled" }));
+  assert.equal((await hook(subEvent("evt_end", "customer.subscription.deleted", subs.get("sub_new")))).status, 200);
+  assert.deepEqual([ws().plan, ws().status, ws().stripe_subscription_id], ["base", "active", "sub_old"]);
+});
+
+test("webhook: when Stripe can't be read, an older subscription doesn't replace the current one", async () => {
+  Object.assign(ws(), { plan: "pro", status: "active", stripe_customer_id: "cus_1", stripe_subscription_id: "sub_new" });
+  subs.set("sub_new", subOf("sub_new", "pro", { created: 1_785_000_000 }));
+  subs.set("sub_old", subOf("sub_old", "base"));
+  stub = (_m, p) => (p === "subscriptions/sub_new" ? outage() : null);
+  const e = subEvent("evt_o", "customer.subscription.updated", subs.get("sub_old"));
+  assert.equal((await hook(e)).status, 500, "Stripe sends it again");
+  assert.deepEqual([ws().plan, ws().stripe_subscription_id], ["pro", "sub_new"]);
 });
 
 // ─────────────── buying credits ───────────────

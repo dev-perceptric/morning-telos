@@ -4,12 +4,13 @@
 // post. The data and the rules are in src/lib/socialWork.ts; the calendar dates in src/lib/calendar.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useMemo, useState } from "react";
+import { ApprovalFailed, approveAll } from "@/lib/approvals";
 import { addDays, fromInputs, inputsOf, sameDay, startOfDay, step, timeOf, viewDays, viewTitle, weekStart } from "@/lib/calendar";
 import { networkName } from "@/lib/socialChannels";
 import { editedApproval, type Channel, type PostItem } from "@/lib/socialWork";
 import { Face } from "./Chat";
 import { Icon } from "./icons";
-import { callApi, getApi, message } from "./nav";
+import { callApi, decideApproval, getApi, message } from "./nav";
 import type { Workspace } from "./Settings";
 import { NetworkMark } from "./Social";
 import { Drawer, ErrorText, Notice } from "./ui";
@@ -36,6 +37,7 @@ export function SocialPosts({ sb, ws, editor, onAsk, onReconnect }: { sb: Supaba
   const [cursor, setCursor] = useState(() => weekStart(new Date()));
   const [data, setData] = useState<Data | null>(null);
   const [error, setError] = useState("");
+  const [problem, setProblem] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<Open | null>(null);
   const [busy, setBusy] = useState(false);
@@ -69,7 +71,7 @@ export function SocialPosts({ sb, ws, editor, onAsk, onReconnect }: { sb: Supaba
 
   async function run(fn: () => Promise<unknown>, done: string) {
     setBusy(true);
-    setError("");
+    setProblem("");
     setNote("");
     try {
       await fn();
@@ -77,15 +79,16 @@ export function SocialPosts({ sb, ws, editor, onAsk, onReconnect }: { sb: Supaba
       setNote(done);
       setVersion((v) => v + 1);
     } catch (e) {
-      setError(message(e));
+      setProblem(message(e));
+      // The list may have changed anyway. One that was decided and failed can't be tried again from here, so it closes.
+      if (e instanceof ApprovalFailed) setOpen(null);
+      setVersion((v) => v + 1);
     }
     setBusy(false);
   }
-  const approve = (id: number, input?: Record<string, unknown>) => callApi(sb, `/api/approvals/${id}`, { workspaceId: ws.id, action: "approve", ...(input ? { input } : {}) });
-  const approveAll = () =>
-    run(async () => {
-      for (const id of waitingApprovals) await approve(id);
-    }, waitingApprovals.length === 1 ? "Approved." : `Approved ${waitingApprovals.length}.`);
+  const decide = (id: number, action: "approve" | "deny", input?: Record<string, unknown>) => decideApproval(sb, ws.id, id, action, input);
+  const approveWaiting = () =>
+    run(() => approveAll(waitingApprovals, (id) => decide(id, "approve"), "Approved"), waitingApprovals.length === 1 ? "Approved." : `Approved ${waitingApprovals.length}.`);
 
   const dayItems = (d: Date) => items.filter((p) => sameDay(dayOf(p, today), d)).sort((a, b) => (a.at ?? "").localeCompare(b.at ?? ""));
 
@@ -109,6 +112,7 @@ export function SocialPosts({ sb, ws, editor, onAsk, onReconnect }: { sb: Supaba
       ) : null}
       {data && !data.ready ? <Notice>Telos&apos;s social media is still setting up. Check back in a few minutes.</Notice> : null}
       {error || data?.error ? <ErrorText>{error || data?.error}</ErrorText> : null}
+      {problem ? <ErrorText>{problem}</ErrorText> : null}
       {note ? <Notice>{note}</Notice> : null}
 
       <div className="po-bar">
@@ -141,7 +145,7 @@ export function SocialPosts({ sb, ws, editor, onAsk, onReconnect }: { sb: Supaba
           ))}
         </span>
         {editor && waitingApprovals.length ? (
-          <button type="button" className="btn sm" disabled={busy} onClick={approveAll}>
+          <button type="button" className="btn sm" disabled={busy} onClick={approveWaiting}>
             Approve {waiting.length} waiting
           </button>
         ) : null}
@@ -213,8 +217,8 @@ export function SocialPosts({ sb, ws, editor, onAsk, onReconnect }: { sb: Supaba
             today={today}
             netOf={netOf}
             onAsk={onAsk}
-            onApprove={(input) => open.item?.approvalId && run(() => approve(open.item!.approvalId!, input), "Approved. It goes out on time.")}
-            onDeny={() => open.item?.approvalId && run(() => callApi(sb, `/api/approvals/${open.item!.approvalId}`, { workspaceId: ws.id, action: "deny" }), "Turned down. It won't go out.")}
+            onApprove={(input) => open.item?.approvalId && run(() => decide(open.item!.approvalId!, "approve", input), "Approved. It goes out on time.")}
+            onDeny={() => open.item?.approvalId && run(() => decide(open.item!.approvalId!, "deny"), "Turned down. It won't go out.")}
             onSave={(post) =>
               run(
                 () => callApi(sb, "/api/work/social", { workspaceId: ws.id, action: open.item ? "save" : "create", postId: open.item?.postId, ...post }),

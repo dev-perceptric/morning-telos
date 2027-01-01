@@ -5,6 +5,7 @@
 // under its policies. The rules are in src/lib/leads.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
+import { ApprovalFailed } from "@/lib/approvals";
 import { emailInputWith } from "@/lib/cards";
 import { ago } from "@/lib/home";
 import { cleanLead, followupsByEmail, LEAD_COLUMNS, leadsSummary, type Lead, type Stage } from "@/lib/leads";
@@ -13,7 +14,7 @@ import { useKept } from "./useKept";
 import { Face } from "./Chat";
 import { LeadMeetings } from "./MeetingNotes";
 import { Icon } from "./icons";
-import { callApi, message } from "./nav";
+import { decideApproval, message } from "./nav";
 import type { Workspace } from "./Settings";
 import { Drawer, Empty, ErrorText, Notice } from "./ui";
 
@@ -30,6 +31,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
   const [follow, setFollow] = useState<Map<string, Followup[]>>(() => recall<Map<string, Followup[]>>(`leadMail:${ws.id}`) ?? new Map());
   useKept(`leadMail:${ws.id}`, follow);
   const [error, setError] = useState("");
+  const [problem, setProblem] = useState("");
   const [note, setNote] = useState("");
   const [open, setOpen] = useState<{ lead: Lead | null } | null>(null);
   const [busy, setBusy] = useState(false);
@@ -60,7 +62,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
 
   async function run(fn: () => PromiseLike<unknown>, done: string) {
     setBusy(true);
-    setError("");
+    setProblem("");
     setNote("");
     try {
       const r = (await fn()) as { error?: { message: string } | null } | undefined;
@@ -69,11 +71,14 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
       setNote(done);
       setVersion((v) => v + 1);
     } catch (e) {
-      setError(message(e));
+      setProblem(message(e));
+      // The list may have changed anyway. One that was decided and failed can't be tried again from here, so it closes.
+      if (e instanceof ApprovalFailed) setOpen(null);
+      setVersion((v) => v + 1);
     }
     setBusy(false);
   }
-  const decide = (id: number, action: "approve" | "deny", input?: Record<string, unknown>) => callApi(sb, `/api/approvals/${id}`, { workspaceId: ws.id, action, ...(input ? { input } : {}) });
+  const decide = (id: number, action: "approve" | "deny", input?: Record<string, unknown>) => decideApproval(sb, ws.id, id, action, input);
 
   return (
     <>
@@ -84,6 +89,7 @@ export function HermesLeads({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
         </p>
       ) : null}
       {error ? <ErrorText>{error}</ErrorText> : null}
+      {problem ? <ErrorText>{problem}</ErrorText> : null}
       {note ? <Notice>{note}</Notice> : null}
       <div className="po-bar">
         <span className="seg" role="radiogroup" aria-label="Show">

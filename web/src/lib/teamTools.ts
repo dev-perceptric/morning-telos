@@ -312,11 +312,9 @@ export function campaignDeps(db: SupabaseClient): CampaignToolDeps {
       if (error) throw new Error(error.message);
     },
     async lists(ws) {
-      const { data, error } = await db.from("contacts").select("list").eq("workspace_id", ws).is("unsubscribed_at", null).limit(20000);
+      const { data, error } = await db.rpc("contact_lists", { p_ws: ws });
       if (error) throw new Error(error.message);
-      const n = new Map<string, number>();
-      for (const r of (data ?? []) as { list: string }[]) n.set(r.list, (n.get(r.list) ?? 0) + 1);
-      return [...n].map(([list, people]) => ({ list, people })).sort((a, b) => b.people - a.people);
+      return (data ?? []) as { list: string; people: number }[];
     },
   };
 }

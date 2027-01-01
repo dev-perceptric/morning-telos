@@ -72,6 +72,9 @@ export function checkUpload(name: string, size: number): { ok: true; kind: Uploa
   return { ok: true, kind: ext === ".pdf" ? "pdf" : "text" };
 }
 
+/** The list with a doc that was just saved, newest first. */
+export const withDoc = (docs: KnowledgeDoc[] | null, saved: KnowledgeDoc): KnowledgeDoc[] => [saved, ...(docs ?? []).filter((d) => d.id !== saved.id)];
+
 /** A doc title from a file name: no folder, no extension, dashes and underscores as spaces. */
 export function titleFromFile(name: string): string {
   const base = name.split(/[\\/]/).pop() ?? "";

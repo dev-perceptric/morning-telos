@@ -1059,6 +1059,97 @@ test("next_campaign_contacts and unsubscribe_contact: the list, minus who got it
   await assert.rejects(db.query("insert into campaign_sends (campaign_id, contact_id, workspace_id, status) values ($1, $2, $3, 'sent')", [vip, a.id, ws]), /duplicate key/);
 });
 
+test("campaign sending: one mark per person, a count that matches, and a stop that editors can press", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, editor, viewer } = await team("mail3");
+  const other = await team("mail3-other");
+  const contact = async (email: string) => (await db!.query("insert into contacts (workspace_id, email) values ($1, $2) returning id", [ws, email])).rows[0].id;
+  const a = await contact("a@x.com"), b = await contact("b@x.com"), c = await contact("c@x.com");
+  const k = (await db.query("insert into campaigns (workspace_id, subject, body, status, send_at) values ($1, 'S', 'B', 'scheduled', now()) returning id", [ws])).rows[0].id;
+  const claim = async (who: string) => (await db!.query("select claim_campaign_send($1, $2) ok", [k, who])).rows[0].ok;
+  const counts = async () => (await db!.query("select status, sent_count, failed_count from campaigns where id = $1", [k])).rows[0];
+
+  assert.equal(await claim(a), false, "not sending yet");
+  await db.query("update campaigns set status = 'sending' where id = $1", [k]);
+  // Two connections at once: one gets the person.
+  const [c1, c2] = await Promise.all([connect(dbUrl), connect(dbUrl)]);
+  try {
+    const got = await Promise.all([c1, c2].map((x) => x.query("select claim_campaign_send($1, $2) ok", [k, a]).then((r) => r.rows[0].ok)));
+    assert.deepEqual(got.sort(), [false, true]);
+  } finally {
+    await Promise.all([c1.end(), c2.end()]);
+  }
+  for (let i = 0; i < 2; i++) await db.query("select settle_campaign_send($1, $2, 'sent')", [k, a]);
+  assert.deepEqual(await counts(), { status: "sending", sent_count: 1, failed_count: 0 }, "counted once");
+  assert.equal(await claim(b), true);
+  await db.query("select settle_campaign_send($1, $2, 'failed', 'Invalid address')", [k, b]);
+  assert.deepEqual(await counts(), { status: "sending", sent_count: 1, failed_count: 1 });
+
+  // Members see who it went to, without the error. Another workspace sees nothing.
+  await as(viewer, async (q) => {
+    assert.deepEqual((await q("select status from campaign_sends where campaign_id = $1 order by status", [k])).rows, [{ status: "failed" }, { status: "sent" }]);
+    assert.equal((await q("update campaigns set status = 'canceled' where id = $1", [k])).rowCount, 0);
+    await assert.rejects(q("select error from campaign_sends"), /permission denied/);
+  });
+  await as(editor, async (q) => {
+    await assert.rejects(q("update campaign_sends set status = 'sent'"), /permission denied/);
+  });
+  await as(other.owner, async (q) => {
+    assert.equal((await q("select status from campaign_sends where campaign_id = $1", [k])).rowCount, 0);
+    assert.equal((await q("update campaigns set status = 'canceled' where id = $1", [k])).rowCount, 0);
+  });
+  await asCommit(editor, async (q) => assert.equal((await q("update campaigns set status = 'canceled' where id = $1", [k])).rowCount, 1));
+  assert.equal(await claim(c), false, "a stopped campaign sends nothing more");
+  for (const sql of ["select due_campaigns(10)", "select claim_campaign_send($1, $1)", "select settle_campaign_send($1, $1, 'sent')"]) {
+    await as(editor, async (q) => {
+      await assert.rejects(q(sql, sql.includes("$1") ? [k] : []), /permission denied/, sql);
+    });
+  }
+});
+
+test("due_campaigns: workspaces take turns, and one with an email on its way waits", async (t) => {
+  if (!db) return t.skip("no test database");
+  const busy = (await team("turns-a")).ws, calm = (await team("turns-b")).ws;
+  const add = async (ws: string, subject: string) => (await db!.query("insert into campaigns (workspace_id, subject, body, status, send_at) values ($1, $2, 'B', 'scheduled', now() - interval '1 minute') returning id", [ws, subject])).rows[0].id;
+  const a1 = await add(busy, "a1");
+  await add(busy, "a2");
+  await add(calm, "b1");
+  const due = async (n = 100) => (await db!.query("select subject from due_campaigns($1) where workspace_id in ($2, $3)", [n, busy, calm])).rows.map((r) => r.subject);
+  assert.deepEqual((await due()).slice(0, 2).sort(), ["a1", "b1"], "one from each before anyone's second");
+  await db.query("update campaigns set checked_at = now() where id = $1", [a1]);
+  assert.equal((await due())[2], "a1", "the one just checked goes last");
+  await db.query("update campaigns set status = 'sending' where id = $1", [a1]);
+  const who = (await db.query("insert into contacts (workspace_id, email) values ($1, 'z@x.com') returning id", [busy])).rows[0].id;
+  await db.query("select claim_campaign_send($1, $2)", [a1, who]);
+  assert.deepEqual(await due(), ["b1"]);
+  await db.query("update campaign_sends set at = now() - interval '11 minutes' where contact_id = $1", [who]);
+  assert.equal((await due()).length, 3);
+});
+
+test("contact_lists counts everyone who can get email, past 1,000 people, for the caller's own workspace", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, viewer } = await team("lists");
+  const other = await team("lists-other");
+  await db.query("insert into contacts (workspace_id, email, list, unsubscribed_at) select $1, 'p' || i || '@x.com', case when i <= 1100 then 'Customers' else 'VIP' end, case when i = 1 then now() end from generate_series(1, 1200) i", [ws]);
+  const sql = "select list, people from contact_lists($1)";
+  const want = [{ list: "Customers", people: 1099 }, { list: "VIP", people: 100 }];
+  await as(viewer, async (q) => assert.deepEqual((await q(sql, [ws])).rows, want));
+  await as(other.owner, async (q) => assert.deepEqual((await q(sql, [ws])).rows, []));
+  await as(null, async (q) => {
+    await assert.rejects(q(sql, [ws]), /permission denied/);
+  });
+});
+
+test("stripe_events: a finished event has a time, and nobody signed in can read it", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { owner } = await team("events");
+  await db.query("insert into stripe_events (id, type) values ('evt_rls', 'invoice.paid')");
+  assert.equal((await db.query("select done_at from stripe_events where id = 'evt_rls'")).rows[0].done_at, null);
+  await as(owner, async (q) => {
+    await assert.rejects(q("select done_at from stripe_events"), /permission denied/);
+  });
+});
+
 test("work_cache: server only, gone with its workspace", async (t) => {
   if (!db) return t.skip("no test database");
   const o = await signUp("cache1@example.com", { business: "Cache Co" });
@@ -1989,6 +2080,11 @@ test("decide_approval: editors and up decide once; viewers, strangers and other 
   await assert.rejects(decideAs(a, ws, owner, "run"), /Pick approve or deny/);
   const b = await approvalIn(ws, null);
   await assert.rejects(decideAs(b, ws, owner, "approve", [1]), /must be an object/);
+
+  // Edited details never change what the owner saw: it stays on the approval.
+  await db.query("update approvals set seen = 'abc' where id = $1", [b]);
+  const [kept] = await asService(async (q) => (await q("select seen from decide_approval($1, $2, $3, 'approve', '{}')", [b, ws, owner.id])).rows);
+  assert.equal(kept.seen, "abc");
 });
 
 test("finish_approval only finishes a decided call, as done or failed; fail_stale_approvals fails calls that never finished", async (t) => {

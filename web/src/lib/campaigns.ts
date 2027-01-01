@@ -125,6 +125,23 @@ export function cleanAddress(v: unknown): string | null {
   return a.length >= 8 && /\d/.test(a) ? a : null;
 }
 
+/** What the person reads when a campaign isn't how their page shows it any more. */
+export const CAMPAIGN_MOVED = "This campaign changed since you opened it, so nothing was saved. Take another look and try again.";
+
+/** Checks a campaign change the screen made. It saved only if a row changed: one the sender already moved on doesn't. */
+export function campaignSaved(r: { data: unknown; error: { message: string } | null }): void {
+  if (r.error) throw new Error("That didn't save. Try again.");
+  if (!Array.isArray(r.data) || !r.data.length) throw new Error(CAMPAIGN_MOVED);
+}
+
+/** The next 9 in the morning that's at least an hour away, in the person's own time zone. */
+export function nextMorning(now = Date.now()): Date {
+  const d = new Date(now);
+  d.setHours(9, 0, 0, 0);
+  if (d.getTime() < now + 3_600_000) d.setDate(d.getDate() + 1);
+  return d;
+}
+
 /** Telos's line at the top of the tab. */
 export function campaignsSummary(campaigns: readonly Pick<Campaign, "status" | "sent_count">[], contacts: number): string | null {
   const last = campaigns.find((c) => c.status === "sent");

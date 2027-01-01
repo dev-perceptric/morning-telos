@@ -1,5 +1,6 @@
 // Knowledge rules (src/lib/knowledge.ts) and reading uploaded files (src/lib/fileText.ts).
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import { decodeText, readUpload } from "../src/lib/fileText.ts";
 import {
@@ -14,6 +15,8 @@ import {
   NO_DOCS,
   titleFromFile,
   UPLOAD_MAX_BYTES,
+  withDoc,
+  type KnowledgeDoc,
 } from "../src/lib/knowledge.ts";
 
 test("cleanDoc checks title and length", () => {
@@ -161,4 +164,14 @@ test("the knowledge section names the business and wraps the docs", async () => 
   assert.match(s, /^What you know about Ana's Bakery\./);
   assert.match(s, /<knowledge>\n<doc title="About">We bake\.<\/doc>\n<\/knowledge>$/);
   assert.doesNotMatch(s, /[—–]/);
+});
+
+test("a saved doc is in the list at once, so saving a second one adds it next to the first", () => {
+  const doc = (id: string, title: string): KnowledgeDoc => ({ id, title, body: "", agent: null, source: "manual", source_url: null, updated_at: "2027-01-01T00:00:00Z" });
+  const first = withDoc(null, doc("d1", "Prices"));
+  const both = withDoc(first, doc("d2", "Opening hours"));
+  assert.deepEqual(both.map((d) => d.title), ["Opening hours", "Prices"]);
+  assert.deepEqual(withDoc(both, doc("d1", "New prices")).map((d) => d.title), ["New prices", "Opening hours"]);
+  // The editor's form belongs to the doc it has, and never to an id still on its way.
+  assert.match(readFileSync(new URL("../src/components/Knowledge.tsx", import.meta.url), "utf8"), /<DocEditor key=\{current\?\.id \?\? "new"\}/);
 });
