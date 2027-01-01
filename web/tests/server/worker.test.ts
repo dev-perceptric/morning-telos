@@ -241,6 +241,16 @@ test("a job whose last try stopped with the server is told to staff", async () =
   assert.ok(logged.includes(`Job 9 (run_routine, workspace ${WS}) stopped with the server and won't run again on its own.`), logged.join("\n"));
 });
 
+test("each tick clears old jobs, and a problem there doesn't stop the jobs", async () => {
+  let cleared = 0;
+  db.rpcs.clear_old_jobs = () => (cleared++, 0);
+  assert.equal((await call({ Authorization: `Bearer ${SECRET}` })).status, 200);
+  assert.equal(cleared, 1);
+  delete db.rpcs.clear_old_jobs;
+  db.tables.jobs = [{ id: 3, kind: "provision", workspace_id: WS, payload: {}, attempts: 0, max_attempts: 5 }];
+  assert.deepEqual(await (await call({ Authorization: `Bearer ${SECRET}` })).json(), { claimed: 1, done: 1, retry: 0, failed: 0 });
+});
+
 // ─────────────── long jobs ───────────────
 
 /** A partner that answers when the test lets it. Each waiting call lands in `waiting`. */

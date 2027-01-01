@@ -106,6 +106,19 @@ test("each worker tick queues due routines first, and a failure there doesn't st
   assert.equal(again.status, 200);
 });
 
+test("run_routine: a run that waited isn't started when someone pressed Run now meanwhile", async () => {
+  routine().last_run_at = "2026-11-16T14:20:00+00:00";
+  db.tables.jobs = [routineJob()];
+  assert.deepEqual(await (await tick()).json(), { claimed: 1, done: 1, retry: 0, failed: 0 });
+  assert.equal(db.tables.threads.length, 0);
+  assert.equal(requests.length, 0);
+  // Queuing a run marks its own minute, which doesn't count.
+  routine().last_run_at = "2026-11-16T14:00:00+00:00";
+  db.tables.jobs = [routineJob()];
+  await tick();
+  assert.equal(db.tables.threads.length, 1);
+});
+
 test("run_routine: a new chat called Routine: <title>, the instruction as the message, and Telos answers", async () => {
   db.tables.jobs = [routineJob()];
   await tick();
