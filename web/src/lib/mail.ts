@@ -55,7 +55,8 @@ export type MailThread = {
   summary: string;
   label: Label;
   draft: string | null;
-  draft_state: "none" | "ready" | "yours" | "failed";
+  /** "outdated": Telos wrote it before the thread's newest email. */
+  draft_state: "none" | "ready" | "outdated" | "yours" | "failed";
   url: string | null;
   last_at: string;
 };
@@ -415,6 +416,7 @@ export const MAIL_MESSAGES = {
 /** Where a thread's draft stands, in words. Empty when there's nothing to say. */
 export function draftWords(t: Pick<MailThread, "label" | "draft_state">, app: string): string {
   if (t.draft_state === "ready") return "Telos wrote this reply. Change anything you like, then send it.";
+  if (t.draft_state === "outdated") return "Telos wrote this before their newest email. Check that it still fits, then send it.";
   if (t.draft_state === "yours") return `You already started a draft in ${app}, so Telos left this one to you.`;
   if (t.draft_state === "failed") return MAIL_MESSAGES.failed;
   return "";

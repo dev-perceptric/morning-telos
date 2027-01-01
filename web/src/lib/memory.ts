@@ -2,7 +2,7 @@
 // or "The owner wants posts to sound warm, not salesy". The remember tool saves them; every teammate reads the newest
 // ones in its prompt. Members see each fact with where it came from on the Memory page, and delete what's wrong.
 // Pure, so the tool, the prompt, the screens and the tests share one set of rules. Table: memories in
-// supabase/014_routines_skills_memory.sql and 070_memory_every_language.sql.
+// supabase/014_routines_skills_memory.sql and 070_memory_and_mail.sql.
 
 import type Anthropic from "@anthropic-ai/sdk";
 import type { AgentKey } from "./team.ts";

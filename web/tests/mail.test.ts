@@ -5,7 +5,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { AppSetupError, reconnectText } from "../src/lib/composio/actions.ts";
 import { canCheck, canReply, draftPrompt, draftSystem, draftWords, gmailMails, LABELS, linkParts, newestByThread, openNotes, openThread, outlookMails, personOf, readDraft, readSorted, replyTarget, SORT_SCHEMA, sortPrompt, withCategory, type Mail } from "../src/lib/mail.ts";
-import { DRAFTS_PER_SYNC, LOOK_BACK_MS, MAIL_ACTIONS, MailPause, nextSyncAt, syncMailbox, writeDraft, type Box, type Known, type MailDeps, type SavedThread } from "../src/lib/mailSync.ts";
+import { SORTS_PER_SYNC, DRAFTS_PER_SYNC, LOOK_BACK_MS, MAIL_ACTIONS, MailPause, nextSyncAt, syncMailbox, writeDraft, type Box, type Known, type MailDeps, type SavedThread } from "../src/lib/mailSync.ts";
 import { parseRoute, routePath } from "../src/lib/routes.ts";
 import type { AskClaude } from "../src/lib/siteScan.ts";
 
@@ -156,7 +156,7 @@ const box = (o: Partial<Box> = {}): Box => ({ id: "b1", workspace_id: "w", user_
 
 function world(o: { answers?: Record<string, (args: Record<string, unknown>) => unknown>; labels?: Record<string, string>; known?: Record<string, Known>; ask?: AskClaude } = {}) {
   const ran: { slug: string; args: Record<string, unknown> }[] = [];
-  const saved: SavedThread[] = [];
+  const saved: (SavedThread & { keepDraft: boolean })[] = [];
   const drafts: Record<string, { draft: string | null; draft_state: string }> = {};
   const asked: string[] = [];
   const logs: string[] = [];
@@ -170,7 +170,7 @@ function world(o: { answers?: Record<string, (args: Record<string, unknown>) => 
       return {};
     },
     known: async () => new Map(Object.entries(o.known ?? {})),
-    save: async (t) => void saved.push(t),
+    save: async (t, keepDraft) => void saved.push({ ...t, keepDraft }),
     saveDraft: async (thread, d) => void (drafts[thread] = d),
     saveLabels: async () => {},
     saveVoice: async () => {},
@@ -201,6 +201,49 @@ test("Gmail: a new question is labeled To reply, saved and gets a draft in its o
   assert.deepEqual(w.ran.at(-1), { slug: "GMAIL_CREATE_EMAIL_DRAFT", args: { user_id: "me", thread_id: "t1", recipient_email: "bo@acme.com", body: "Hi Bo, it's [price]. Ana", is_html: false } });
   assert.deepEqual([w.saved[0].label, w.saved[0].person_email, w.saved[0].summary], ["reply", "bo@acme.com", "About Cake"]);
   assert.deepEqual(w.drafts.t1, { draft: "Hi Bo, it's [price]. Ana", draft_state: "ready" });
+});
+
+test("a big backlog is read newest first, a part at a time, until every email is sorted", async () => {
+  const all = Array.from({ length: 400 }, (_, i) => g({ messageId: `m${i}`, threadId: `t${i}`, subject: `S${i}`, messageTimestamp: at(i + 1) }));
+  const known: Record<string, Known> = {};
+  const PAGE = 50;
+  const answers = {
+    GMAIL_FETCH_EMAILS: (a: Record<string, unknown>) => {
+      const from = Number(a.page_token ?? 0);
+      return { messages: all.slice(from, from + PAGE), ...(from + PAGE < all.length ? { nextPageToken: String(from + PAGE) } : {}) };
+    },
+  };
+  const read = async (synced_to: string | null) => {
+    const w = world({ answers, known });
+    const out = await syncMailbox(box({ synced_to, drafts: false, organize: false }), w.deps);
+    for (const t of w.saved) known[t.external_id] = { message_id: t.message_id, label: t.label, last_at: t.last_at };
+    return { ...out, first: w.saved[0]?.external_id };
+  };
+  const before = at(600);
+  assert.deepEqual(await read(before), { sorted: SORTS_PER_SYNC, drafted: 0, syncedTo: before, first: "t0" }, "more is waiting, so the next read starts from the same place");
+  // A new email in the meantime comes first, and nothing of the backlog is skipped.
+  all.unshift(g({ messageId: "n", threadId: "n", messageTimestamp: at(0) }));
+  assert.equal((await read(before)).first, "n");
+  assert.deepEqual([(await read(before)).syncedTo, Object.keys(known).length], [new Date(NOW).toISOString(), 401]);
+});
+
+test("another email from the same person keeps the draft that's still in the thread, and marks it outdated", async () => {
+  const second = g({ messageId: "m2", messageText: "Also, chocolate please.", messageTimestamp: at(1) });
+  const known = { t1: { message_id: "m1", label: "reply", last_at: at(5), draft_state: "ready" } as Known };
+  const thread = (...more: unknown[]) => ({ GMAIL_FETCH_EMAILS: () => ({ messages: [second] }), GMAIL_FETCH_MESSAGE_BY_THREAD_ID: () => ({ messages: [g({}), second, ...more] }) });
+  const kept = world({ known, answers: thread(g({ messageId: "d", labelIds: ["DRAFT"] })) });
+  await syncMailbox(box(), kept.deps);
+  assert.equal(kept.saved[0].keepDraft, true);
+  assert.deepEqual(kept.drafts, {}, "and no second draft goes into the thread");
+  // They sent or deleted that draft in Gmail, so it's gone and a new one is written.
+  const gone = world({ known, answers: thread() });
+  await syncMailbox(box(), gone.deps);
+  assert.deepEqual([gone.saved[0].keepDraft, gone.drafts.t1.draft_state], [false, "ready"]);
+  // The thread couldn't be read: the draft stays.
+  const busy = world({ known, answers: { ...thread(), GMAIL_FETCH_MESSAGE_BY_THREAD_ID: () => Promise.reject(new Error("busy")) } });
+  await syncMailbox(box(), busy.deps);
+  assert.equal(busy.saved[0].keepDraft, true);
+  assert.match(draftWords({ label: "reply", draft_state: "outdated" }, "Gmail"), /before their newest email/);
 });
 
 test("a message already sorted costs nothing: no AI, no labels", async () => {

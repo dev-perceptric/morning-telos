@@ -36,6 +36,7 @@ const KNOWLEDGE_CHARS = 8000;
 const KEEP_MS = 90 * 24 * 3_600_000;
 const PAUSE_MS = 3_600_000;
 const MAX_ERROR = 300;
+const IDS_AT_ONCE = 20;
 
 let made: { key: string; ask: AskClaude } | null = null;
 function mailClaude(env: Env): AskClaude | null {
@@ -68,12 +69,19 @@ export function mailDeps(db: SupabaseClient, box: BoxRow, o: MailServerOpts): Ma
       return runTool(conn, slug, args, { env, fetcher: o.fetch });
     },
     known: async (threads) => {
-      const rows = must(await db.from("mail_threads").select("external_id, message_id, label, last_at").eq("mailbox_id", box.id).in("external_id", threads), "Email wasn't read") as (Known & { external_id: string })[] | null;
-      return new Map((rows ?? []).map((r) => [r.external_id, r]));
+      // A few at a time: the ids go in the address of the request, and Outlook's are long.
+      const out = new Map<string, Known>();
+      for (let i = 0; i < threads.length; i += IDS_AT_ONCE) {
+        const some = threads.slice(i, i + IDS_AT_ONCE);
+        const rows = must(await db.from("mail_threads").select("external_id, message_id, label, last_at, draft_state").eq("mailbox_id", box.id).in("external_id", some), "Email wasn't read") as (Known & { external_id: string })[] | null;
+        for (const r of rows ?? []) out.set(r.external_id, r);
+      }
+      return out;
     },
-    // A new message in the thread means the last draft no longer answers it.
-    save: async (t) => {
-      const row = { ...t, mailbox_id: box.id, workspace_id: box.workspace_id, user_id: box.user_id, draft: null, draft_state: "none", updated_at: new Date().toISOString() };
+    // A new message in the thread means the last draft may no longer answer it.
+    save: async (t, keepDraft) => {
+      const draft: { draft?: null; draft_state: string } = keepDraft ? { draft_state: "outdated" } : { draft: null, draft_state: "none" };
+      const row = { ...t, mailbox_id: box.id, workspace_id: box.workspace_id, user_id: box.user_id, ...draft, updated_at: new Date().toISOString() };
       must(await db.from("mail_threads").upsert(row, { onConflict: "mailbox_id,external_id" }), "Email wasn't saved");
     },
     saveDraft: async (thread, d) => {

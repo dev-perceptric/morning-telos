@@ -48,7 +48,10 @@ export const LOOK_BACK_MS = 3 * DAY;
 /** Read a little before the last read too: an email can show up a few minutes after its own time. */
 const OVERLAP_MS = 10 * MINUTE;
 const PAGE = 50;
-const MAX_PAGES = 3;
+/** New threads sorted in one read. The next read goes on with the rest. */
+export const SORTS_PER_SYNC = 150;
+/** No inbox gets this much email in three days, so a list that never ends stops here. */
+const MAX_PAGES = 40;
 /** Outlook's newest messages of one thread. */
 const THREAD_TOP = 25;
 const SORT_AT_ONCE = 20;
@@ -79,13 +82,14 @@ export type Box = {
 };
 
 export type SavedThread = Omit<MailThread, "id" | "draft" | "draft_state"> & { message_id: string };
-export type Known = { message_id: string; label: Label; last_at: string };
+export type Known = { message_id: string; label: Label; last_at: string; draft_state?: MailThread["draft_state"] };
 
 export type MailDeps = {
   /** Runs one of MAIL_ACTIONS on this person's own connection. */
   run: (slug: string, args: Record<string, unknown>) => Promise<unknown>;
   known: (threads: string[]) => Promise<Map<string, Known>>;
-  save: (t: SavedThread) => Promise<void>;
+  /** Saves a thread's newest message. `keepDraft`: its reply draft stays, marked outdated. Otherwise the draft goes. */
+  save: (t: SavedThread, keepDraft: boolean) => Promise<void>;
   saveDraft: (thread: string, d: { draft: string | null; draft_state: MailThread["draft_state"] }) => Promise<void>;
   saveLabels: (labels: Box["labels"]) => Promise<void>;
   saveVoice: (voice: string) => Promise<void>;
@@ -106,33 +110,41 @@ const day = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 
 const OUTLOOK_FIELDS = ["id", "conversationId", "from", "toRecipients", "subject", "bodyPreview", "receivedDateTime", "sentDateTime", "isDraft", "webLink", "categories", "replyTo"];
 
-async function pages(read: (token: string) => Promise<unknown>, take: (d: unknown) => Mail[]): Promise<Mail[]> {
-  const out: Mail[] = [];
+/** `more`: older mail is waiting that this read didn't get to. */
+type Read = { mails: Mail[]; more: boolean };
+
+/** Newest first, page by page, until the list ends or there's enough for one read. */
+async function pages(read: (token: string) => Promise<unknown>, take: (d: unknown) => Mail[], enough: (mails: Mail[]) => Promise<boolean>): Promise<Read> {
+  const mails: Mail[] = [];
   let token = "";
   for (let i = 0; i < MAX_PAGES; i++) {
     const d = await read(token);
-    out.push(...take(d));
+    mails.push(...take(d));
     token = nextPage(d);
     if (!token) break;
+    if (await enough(mails)) return { mails, more: true };
   }
-  return out;
+  return { mails, more: false };
 }
 
-/** Mail that came in or was sent since a time. */
-export async function readSince(box: Pick<Box, "toolkit" | "address">, sinceMs: number, run: MailDeps["run"]): Promise<Mail[]> {
+/** Mail that came in or was sent since a time, newest first, until `enough` says so. */
+export async function readSince(box: Pick<Box, "toolkit" | "address">, sinceMs: number, run: MailDeps["run"], enough: (mails: Mail[]) => Promise<boolean>): Promise<Read> {
   if (box.toolkit === "gmail") {
     const query = `after:${Math.floor(sinceMs / 1000)} -in:drafts -in:chats`;
     return pages(
       (page_token) => run("GMAIL_FETCH_EMAILS", { user_id: "me", query, max_results: PAGE, verbose: true, include_payload: false, ...(page_token ? { page_token } : {}) }),
       (d) => gmailMails(d, box.address),
+      enough,
     );
   }
   const folder = (name: "inbox" | "sentitems") =>
     pages(
       (page_token) => run("OUTLOOK_LIST_MESSAGES", { user_id: "me", folder: name, received_date_time_ge: new Date(sinceMs).toISOString(), orderby: ["receivedDateTime desc"], top: PAGE, select: OUTLOOK_FIELDS, ...(page_token ? { page_token } : {}) }),
       (d) => outlookMails(d, () => name === "sentitems"),
+      enough,
     );
-  return [...(await folder("inbox")), ...(await folder("sentitems"))];
+  const [inbox, sent] = [await folder("inbox"), await folder("sentitems")];
+  return { mails: [...inbox.mails, ...sent.mails], more: inbox.more || sent.more };
 }
 
 /** One thread's messages, with their text. */
@@ -234,16 +246,29 @@ export async function writeDraft(box: Box, thread: string, d: MailDeps): Promise
 
 // ─────────────── one read ───────────────
 
-/** Reads the inbox once. Returns how many threads were sorted and drafted, and where the next read starts. */
-export async function syncMailbox(box: Box, d: MailDeps): Promise<{ sorted: number; drafted: number; syncedTo: string }> {
+/**
+ * Reads the inbox once. Returns how many threads were sorted and drafted, and where the next read starts: from now, or
+ * from the same place as this one when there was more than one read can take (the saved threads are passed over).
+ */
+export async function syncMailbox(box: Box, d: MailDeps): Promise<{ sorted: number; drafted: number; syncedTo: string | null }> {
   const started = d.now();
   const last = box.synced_to ? Date.parse(box.synced_to) - OVERLAP_MS : 0;
-  const mails = newestByThread(await readSince(box, Math.max(last, started - LOOK_BACK_MS), d.run));
-  const known = mails.length ? await d.known(mails.map((m) => m.thread)) : new Map<string, Known>();
-  const fresh = mails.filter((m) => {
-    const k = known.get(m.thread);
-    return !k || (k.message_id !== m.id && Date.parse(m.at) >= Date.parse(k.last_at));
-  });
+  const known = new Map<string, Known>();
+  const asked = new Set<string>();
+  const freshOf = async (mails: Mail[]) => {
+    const top = newestByThread(mails);
+    const ask = top.map((m) => m.thread).filter((t) => !asked.has(t));
+    if (ask.length) for (const [thread, k] of await d.known(ask)) known.set(thread, k);
+    for (const t of ask) asked.add(t);
+    return top.filter((m) => {
+      const k = known.get(m.thread);
+      return !k || (k.message_id !== m.id && Date.parse(m.at) >= Date.parse(k.last_at));
+    });
+  };
+  const read = await readSince(box, Math.max(last, started - LOOK_BACK_MS), d.run, async (mails) => (await freshOf(mails)).length >= SORTS_PER_SYNC);
+  const waiting = await freshOf(read.mails);
+  const fresh = waiting.slice(0, SORTS_PER_SYNC);
+  const more = read.more || waiting.length > fresh.length;
   const sorted = await sortMails(fresh, d);
   let drafted = 0;
   for (const [i, m] of fresh.entries()) {
@@ -260,22 +285,31 @@ export async function syncMailbox(box: Box, d: MailDeps): Promise<{ sorted: numb
       }
     };
     if (box.organize) await attempt("Labeling an email", () => putLabel(box, m, label, known.get(m.thread), d));
-    await d.save({
-      external_id: m.thread,
-      message_id: m.id,
-      person_name: m.mine ? m.toName : m.fromName,
-      person_email: m.mine ? m.toEmail : m.fromEmail,
-      subject: m.subject,
-      summary,
-      label,
-      url: m.url,
-      last_at: m.at,
-    });
-    if (!box.drafts || label !== "reply" || !canReply(m) || drafted >= DRAFTS_PER_SYNC) continue;
+    // A reply we wrote stays while its draft is still in the thread. When the thread can't be read, it stays too.
+    let keepDraft = !m.mine && ["ready", "outdated"].includes(known.get(m.thread)?.draft_state ?? "");
+    if (keepDraft)
+      await attempt("Looking for a draft", async () => {
+        keepDraft = (await readThread(box, m.thread, d.run)).some((x) => x.draft);
+      });
+    await d.save(
+      {
+        external_id: m.thread,
+        message_id: m.id,
+        person_name: m.mine ? m.toName : m.fromName,
+        person_email: m.mine ? m.toEmail : m.fromEmail,
+        subject: m.subject,
+        summary,
+        label,
+        url: m.url,
+        last_at: m.at,
+      },
+      keepDraft,
+    );
+    if (keepDraft || !box.drafts || label !== "reply" || !canReply(m) || drafted >= DRAFTS_PER_SYNC) continue;
     const ok = await attempt("Drafting a reply", async () => {
       if ((await writeDraft(box, m.thread, d)).state === "ready") drafted++;
     });
     if (!ok) await d.saveDraft(m.thread, { draft: null, draft_state: "failed" });
   }
-  return { sorted: fresh.length, drafted, syncedTo: new Date(started).toISOString() };
+  return { sorted: fresh.length, drafted, syncedTo: more ? box.synced_to : new Date(started).toISOString() };
 }

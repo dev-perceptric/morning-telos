@@ -168,6 +168,43 @@ test("mailbox_sync: email is read as its owner, saved under them, metered, and t
   assert.deepEqual([m.failures, m.last_error, Boolean(m.synced_to)], [0, null, true]);
 });
 
+test("mailbox_sync: a second email keeps the reply that was ready, marked outdated, and long ids are looked up a few at a time", async () => {
+  db.tables.mailboxes.push(box());
+  db.tables.mail_threads.push({ id: "th1", mailbox_id: "b1", workspace_id: WS, user_id: ED, external_id: "t1", message_id: "m0", label: "reply", draft: "Hi Bo", draft_state: "ready", last_at: new Date(Date.now() - 600_000).toISOString() });
+  const withDraft = () => ({ messages: [...question().messages, { ...question().messages[0], messageId: "d1", labelIds: ["DRAFT"] }] });
+  answers = { GMAIL_FETCH_EMAILS: question, GMAIL_FETCH_MESSAGE_BY_THREAD_ID: withDraft };
+  await sync();
+  assert.deepEqual(db.tables.mail_threads.map((t) => [t.message_id, t.draft, t.draft_state]), [["m1", "Hi Bo", "outdated"]]);
+  assert.ok(!ran.some((r) => r.slug === "GMAIL_CREATE_EMAIL_DRAFT"));
+
+  // Every id is asked for, in requests short enough for Outlook's 150-letter ids.
+  const sizes: number[] = [];
+  const real = client();
+  const spy = {
+    from: (name: string) => {
+      const q = (real as unknown as { from: (n: string) => Record<string, (...a: unknown[]) => unknown> }).from(name);
+      const was = q.in;
+      q.in = (c: unknown, v: unknown) => (sizes.push((v as string[]).length), was(c, v));
+      return q;
+    },
+  } as unknown as SupabaseClient;
+  const ids = Array.from({ length: 45 }, (_, i) => `t${i + 1}`);
+  assert.deepEqual([...(await mailDeps(spy, box() as never, { log: () => {}, claude }).known(ids)).keys()], ["t1"]);
+  assert.deepEqual(sizes, [20, 20, 5]);
+});
+
+test("mailbox_sync: a sign-in replaced while the old one was being read stays connected", async () => {
+  db.tables.mailboxes.push(box());
+  answers = {
+    GMAIL_FETCH_EMAILS: () => {
+      db.tables.mailboxes[0] = { ...db.tables.mailboxes[0], composio_account: "ca_new" };
+      return new Error("Token has been expired or revoked.");
+    },
+  };
+  await sync();
+  assert.equal(db.tables.mailboxes[0].status, "active");
+});
+
 test("mailbox_sync: a lost sign-in asks to reconnect, a hiccup waits longer each time, no credits waits an hour", async () => {
   db.tables.mailboxes.push(box());
   answers = { GMAIL_FETCH_EMAILS: () => new Error("Token has been expired or revoked.") };
