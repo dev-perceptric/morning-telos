@@ -36,11 +36,11 @@ export default function Business() {
     <Ground tone="sand">
     <KeyboardAvoidingView behavior="padding" style={{ flex: 1 }}>
       <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1 }}>
-        <Stage tone="sand" title="What's your business called?" sub="Telos uses it in the replies it writes for you."><View style={{ alignItems: "center" }}><Figure name="sprout" tone="sand" width={200} /></View></Stage>
+        <Stage tone="sand" title="Set up your business" sub="Telos uses these details when it drafts replies for you."><View style={{ alignItems: "center" }}><Figure name="sprout" tone="sand" width={200} /></View></Stage>
         <View style={{ flexGrow: 1, backgroundColor: c.bg, paddingHorizontal: 24, paddingBottom: pad.bottom + 24, gap: 18 }}>
         {problem ? <Note tone="bad">{problem}</Note> : null}
         <Field label="Business name" value={name} onChangeText={setName} maxLength={120} textContentType="organizationName" />
-        <Field label="Website (optional)" value={site} onChangeText={setSite} keyboardType="url" autoCapitalize="none" autoCorrect={false} placeholder="yourbusiness.com" hint="Telos reads it to learn what you do." />
+        <Field label="Website (optional)" value={site} onChangeText={setSite} keyboardType="url" autoCapitalize="none" autoCorrect={false} placeholder="yourbusiness.com" hint="Telos reads your site to learn about your business." />
         <Btn kind="main" busy={busy} disabled={!name.trim()} onPress={save}>Continue</Btn>
         <Btn kind="quiet" onPress={() => void signOut()}>Sign out</Btn>
         <Btn kind="quiet" onPress={() => router.push("/delete-account")}>Delete my account</Btn>

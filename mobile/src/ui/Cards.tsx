@@ -79,7 +79,7 @@ export function AnswerCard({ card, thread, onSend, off }: { card: Answer; thread
       default:
         return (
           <>
-            <T kind="sub" tone="mute">This one is easier to use on a bigger screen.</T>
+            <T kind="sub" tone="mute">This works best on a larger screen.</T>
             <Btn small icon="out" onPress={() => void WebBrowser.openBrowserAsync(`${API}${thread ? `/chat/${thread}` : "/"}`)}>Open on the web</Btn>
           </>
         );

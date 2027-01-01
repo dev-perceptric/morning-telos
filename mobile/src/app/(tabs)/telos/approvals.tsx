@@ -12,7 +12,7 @@ export default function Waiting() {
     <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: c.group }} contentContainerStyle={{ padding: 16, gap: 16 }}>
       {error ? <View style={{ gap: 8 }}><Note tone="bad">{error}</Note><Btn onPress={() => void load()}>Try again</Btn></View> : null}
       {!rows && !error ? <Loading /> : null}
-      {rows?.length === 0 ? <Empty figure="stamp" title="All caught up">When Telos wants to send or change something, it waits here for your yes.</Empty> : null}
+      {rows?.length === 0 ? <Empty figure="stamp" title="No pending approvals">When Telos needs your approval to send or change something, the request appears here.</Empty> : null}
       {rows?.length ? <Group>{rows.map((r, i) => <Row key={r.id} first={!i} title={r.title} sub={r.why || undefined} right={<T kind="small" tone="mute">{ago(r.created_at)}</T>} onPress={() => router.push({ pathname: "/telos/approval/[id]", params: { id: String(r.id) } })} />)}</Group> : null}
     </ScrollView>
   );

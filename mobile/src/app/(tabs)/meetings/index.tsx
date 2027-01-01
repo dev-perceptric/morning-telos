@@ -46,16 +46,16 @@ export default function Meetings() {
         }} />}
         ListHeaderComponent={
           <View>
-            <Stage tone="mint" title="You talk. Telos takes notes.">
+            <Stage tone="mint" title="Meeting notes, written for you">
               <View style={{ alignItems: "center" }}><Figure name="table" tone="mint" width={290} zoom={1.3} /></View>
-              {editor ? <View style={s.record}><StageBtn icon="mic" onPress={() => router.push(unsent ? { pathname: "/record", params: { saved: "1" } } : "/record")}>{unsent ? "Finish your recording" : "Record a meeting"}</StageBtn></View> : null}
+              {editor ? <View style={s.record}><StageBtn icon="mic" onPress={() => router.push(unsent ? { pathname: "/record", params: { saved: "1" } } : "/record")}>{unsent ? "Finish your notes" : "Record a meeting"}</StageBtn></View> : null}
             </Stage>
             <View style={[s.head, { backgroundColor: c.bg }]}>
             {error ? <Note tone="bad">{error}</Note> : null}
             {unsent ? (
               <Note tone="warn">
-                <T kind="sub">{`${unsent.title || "A recording"} is waiting on this phone. Its notes aren't written yet.`}</T>
-                <Btn small onPress={() => router.push({ pathname: "/record", params: { saved: "1" } })}>Finish it</Btn>
+                <T kind="sub">{`${unsent.title || "A recording"} is saved on this phone. Its notes haven't been written yet.`}</T>
+                <Btn small onPress={() => router.push({ pathname: "/record", params: { saved: "1" } })}>Finish notes</Btn>
               </Note>
             ) : null}
             </View>
@@ -67,11 +67,11 @@ export default function Meetings() {
             <View style={{ flex: 1, gap: 3 }}>
               <T kind="strong">{item.title}</T>
               <T kind="sub" tone="mute" numberOfLines={2}>{summarySnippet(item.summary)}</T>
-              {item.todos.length ? <View style={{ paddingTop: 5 }}><Tag tone="green">{item.todos.length === 1 ? "1 to-do" : `${item.todos.length} to-dos`}</Tag></View> : null}
+              {item.todos.length ? <View style={{ paddingTop: 5 }}><Tag tone="green">{item.todos.length === 1 ? "1 action item" : `${item.todos.length} action items`}</Tag></View> : null}
             </View>
           </Pressable>
         )}
-        ListEmptyComponent={rows ? <View style={{ backgroundColor: c.bg }}><Empty title="No meetings yet">Record one in person and Telos writes the notes, the to-dos and a follow-up email.</Empty></View> : error ? undefined : <View style={{ backgroundColor: c.bg }}><Loading /></View>}
+        ListEmptyComponent={rows ? <View style={{ backgroundColor: c.bg }}><Empty title="No meetings yet">Record a meeting and Telos prepares the notes, action items and a follow-up email.</Empty></View> : error ? undefined : <View style={{ backgroundColor: c.bg }}><Loading /></View>}
       />
     </Ground>
   );

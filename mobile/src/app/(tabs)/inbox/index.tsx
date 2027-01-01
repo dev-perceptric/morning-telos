@@ -39,7 +39,7 @@ export default function InboxList() {
     return (
       <Ground tone="clay">
         <ScrollView contentContainerStyle={{ flexGrow: 1 }} refreshControl={<RefreshControl refreshing={false} onRefresh={() => void check()} />}>
-          <Stage tone="clay" title="Opening your inbox"><View style={s.hero}><Figure name="mailbox" width={300} plays={6} /></View></Stage>
+          <Stage tone="clay" title="Loading your inbox"><View style={s.hero}><Figure name="mailbox" width={300} plays={6} /></View></Stage>
           <View style={[s.pad, { flex: 1, backgroundColor: c.bg }]}>{error ? messages : null}</View>
         </ScrollView>
       </Ground>
@@ -48,13 +48,13 @@ export default function InboxList() {
     return (
       <Ground tone="clay">
         <ScrollView contentContainerStyle={{ flexGrow: 1 }}>
-          <Stage tone="clay" title="Let's open your inbox" sub={editor ? "Telos sorts new email and writes replies that sound like you." : MAIL_MESSAGES.adminsOnly}><View style={s.hero}><Figure name="mailbox" width={320} plays={4} /></View></Stage>
+          <Stage tone="clay" title="Connect your inbox" sub={editor ? "Telos sorts new email and drafts replies in your writing style." : MAIL_MESSAGES.adminsOnly}><View style={s.hero}><Figure name="mailbox" width={320} plays={4} /></View></Stage>
           <View style={[s.pad, { flex: 1, backgroundColor: c.bg }]}>
             {messages}
             {editor ? (
               <>
                 {MAIL_APPS.map((a) => <Btn key={a.id} kind={a.id === "gmail" ? "main" : "plain"} disabled={busy} onPress={() => void connect(a.id)}>{`Connect ${a.name}`}</Btn>)}
-                <T kind="small" tone="mute" style={{ textAlign: "center", paddingTop: 4 }}>Nothing goes out until you press Send. Nobody else in your workspace can see your email.</T>
+                <T kind="small" tone="mute" style={{ textAlign: "center", paddingTop: 4 }}>Nothing is sent until you press Send. Nobody else in your workspace can see your email.</T>
               </>
             ) : null}
           </View>
@@ -83,14 +83,14 @@ export default function InboxList() {
         }
         ListHeaderComponent={
           <View>
-            {threads ? <Waiting key={waiting.slice(0, MOST).map((t) => t.id).join()} threads={waiting} checked={checking ? "Checking for new email" : box.synced_at ? `Checked ${ago(box.synced_at) === "now" ? "just now" : `${ago(box.synced_at)} ago`}` : "Not checked yet"} /> : <Stage tone="clay" title="Opening your inbox"><View style={s.hero}><Figure name="mailbox" width={300} plays={6} /></View></Stage>}
+            {threads ? <Waiting key={waiting.slice(0, MOST).map((t) => t.id).join()} threads={waiting} checked={checking ? "Checking for new email" : box.synced_at ? `Checked ${ago(box.synced_at) === "now" ? "just now" : `${ago(box.synced_at)} ago`}` : "Not checked yet"} /> : <Stage tone="clay" title="Loading your inbox"><View style={s.hero}><Figure name="mailbox" width={300} plays={6} /></View></Stage>}
             <View style={{ gap: 12, paddingBottom: 8, backgroundColor: c.bg }}>
             {note || error ? <View style={s.side}>{messages}</View> : null}
             {box.last_error ? (
               <View style={s.side}>
                 <Note tone="warn">
                   <T kind="sub">{box.last_error}</T>
-                  {box.status === "reconnect" && editor ? <Btn small disabled={busy} onPress={() => void connect(box.toolkit)}>Connect again</Btn> : null}
+                  {box.status === "reconnect" && editor ? <Btn small disabled={busy} onPress={() => void connect(box.toolkit)}>Reconnect</Btn> : null}
                 </Note>
               </View>
             ) : null}
@@ -111,7 +111,7 @@ export default function InboxList() {
         renderItem={({ item }) => <Mail t={item} tagged={view === "all"} />}
         ListEmptyComponent={
           threads ? (
-            <View style={{ backgroundColor: c.bg }}><Empty title="Nothing here yet">{box.synced_at ? "New email shows up here by itself." : box.status === "active" ? "We're reading your last few days of email. It usually takes a few minutes." : "Connect your inbox again to see new email."}</Empty></View>
+            <View style={{ backgroundColor: c.bg }}><Empty title="No emails here">{box.synced_at ? "New email appears here automatically." : box.status === "active" ? "Telos is reading your last few days of email. This usually takes a few minutes." : "Reconnect your inbox to see new email."}</Empty></View>
           ) : (
             <View style={{ backgroundColor: c.bg }}><Loading /></View>
           )
@@ -129,19 +129,19 @@ function Waiting({ threads, checked }: { threads: MailThread[]; checked: string 
   const g = STAGES.clay;
   const top = threads.slice(0, MOST);
   const t = top[active];
-  const title = waitingLine(threads.map((x) => x.person_name || x.person_email));
-  if (!t) return <Stage tone="clay" title={title} sub={`Enjoy the calm. ${checked}.`}><View style={s.hero}><Figure name="sprout" width={290} /></View></Stage>;
+  const title = waitingLine(threads.length);
+  if (!t) return <Stage tone="clay" title={title} sub={`No emails need a reply. ${checked}.`}><View style={s.hero}><Figure name="sprout" width={290} /></View></Stage>;
   const ready = t.draft_state === "ready";
   return (
     <Stage tone="clay" title={title} sub={checked} marks={false}>
       <View style={{ marginTop: 4 }}><Tray width={width} active={active} onPick={setActive} onOpen={() => open(t)} cards={top.map((x) => ({ id: x.id, name: firstName(x.person_name || x.person_email), ready: x.draft_state === "ready" }))} /></View>
-      <Pressable accessibilityRole="button" accessibilityLabel={`${ready ? "Check the reply to" : "Open the email from"} ${t.person_name || t.person_email}`} onPress={() => open(t)} style={({ pressed }) => [s.pulled, { transform: [{ scale: pressed ? 0.98 : 1 }] }]}>
+      <Pressable accessibilityRole="button" accessibilityLabel={`${ready ? "Review the reply to" : "Open the email from"} ${t.person_name || t.person_email}`} onPress={() => open(t)} style={({ pressed }) => [s.pulled, { transform: [{ scale: pressed ? 0.98 : 1 }] }]}>
         <View style={{ flex: 1, gap: 1 }}>
           <T kind="strong" numberOfLines={1} style={{ color: g.fg }}>{t.person_name || t.person_email}</T>
           <T kind="sub" numberOfLines={2} style={{ color: g.sub, minHeight: 42 }}>{t.summary || t.subject}</T>
         </View>
         <View style={[s.go, { backgroundColor: g.fg }]}>
-          <T kind="sub" style={{ color: ready ? g.accent : "#fff", fontFamily: font.medium }}>{ready ? "Check reply" : "Open"}</T>
+          <T kind="sub" style={{ color: ready ? g.accent : "#fff", fontFamily: font.medium }}>{ready ? "Review reply" : "Open"}</T>
         </View>
       </Pressable>
     </Stage>

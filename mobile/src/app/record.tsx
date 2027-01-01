@@ -97,7 +97,7 @@ export default function Record() {
     }
   }
   const remove = () =>
-    Alert.alert("Delete this recording?", "It's only on this phone, so you can't get it back.", [
+    Alert.alert("Delete this recording?", "It's only saved on this phone, so this can't be undone.", [
       { text: "Cancel", style: "cancel" },
       { text: "Delete", style: "destructive", onPress: () => rec && void dropRecording(rec).finally(() => router.back()) },
     ]);
@@ -116,10 +116,10 @@ export default function Record() {
       {step === "ready" ? (
         <>
           <View style={{ flex: 1, gap: 12 }}>
-            <T kind="display" accessibilityRole="header" style={{ color: g.fg }}>Put your phone on the table</T>
-            <T style={{ color: g.sub }}>Telos listens, then writes the notes, the to-dos and a follow-up email for you to check.</T>
+            <T kind="display" accessibilityRole="header" style={{ color: g.fg }}>Record a meeting</T>
+            <T style={{ color: g.sub }}>Place your phone near the conversation. Telos prepares the notes, action items and a follow-up email for your review.</T>
             <View style={{ flex: 1, alignItems: "center", justifyContent: "center" }}><Pillars width={size} /></View>
-            <T kind="sub" style={{ color: g.sub }}>Tell everyone you&apos;re recording and make sure they&apos;re okay with it. In many places the law asks for that.</T>
+            <T kind="sub" style={{ color: g.sub }}>Please get everyone&apos;s consent before you record. Many places require it by law.</T>
             {blocked ? (
               <Note tone="bad">
                 <T kind="sub">The microphone is off for Morning Telos. You can turn it on in your phone&apos;s Settings.</T>
@@ -127,14 +127,14 @@ export default function Record() {
               </Note>
             ) : null}
           </View>
-          <StageBtn tone="clay" icon="mic" onPress={() => void start()}>Everyone&apos;s okay, start</StageBtn>
+          <StageBtn tone="clay" icon="mic" onPress={() => void start()}>I have consent, start recording</StageBtn>
         </>
       ) : null}
       {step === "on" ? (
         <>
           <View style={{ flex: 1, alignItems: "center", justifyContent: "center", gap: 6 }}>
             <T style={{ color: g.fg, fontSize: 76, lineHeight: 88, letterSpacing: -3.5, fontVariant: ["tabular-nums"] }} maxFontSizeMultiplier={1.3} accessibilityLabel={`${Math.round(state.durationMillis / MS)} seconds`}>{clock(state.durationMillis / MS)}</T>
-            <T kind="sub" style={{ color: g.sub, textAlign: "center" }}>Recording. You can lock your phone and it keeps going.</T>
+            <T kind="sub" style={{ color: g.sub, textAlign: "center" }}>Recording continues while your phone is locked.</T>
             <Pillars width={size} level={loudness(state.metering)} />
           </View>
           <StageBtn tone="clay" icon="stop" onPress={() => void stop()}>Stop</StageBtn>
@@ -143,19 +143,19 @@ export default function Record() {
       {step === "name" && rec ? (
         <>
           <View style={{ gap: 6 }}>
-            <T kind="title" accessibilityRole="header">Who did you meet?</T>
-            <T tone="mute">{`${clock(rec.seconds)} recorded. It stays on this phone until your notes are ready, then it's deleted.`}</T>
+            <T kind="title" accessibilityRole="header">Meeting details</T>
+            <T tone="mute">{`${clock(rec.seconds)} recorded. The recording stays on this phone until your notes are ready. Then it's deleted.`}</T>
           </View>
-          <Field label="Meeting name" value={title} onChangeText={setTitle} maxLength={200} placeholder="Pricing talk with Bo" />
-          <Field label="Guest emails (optional)" value={guests} onChangeText={setGuests} keyboardType="email-address" autoCapitalize="none" autoCorrect={false} placeholder="bo@shop.com, ana@shop.com" hint="Telos drafts the follow-up email to them." />
-          <Btn kind="main" icon="spark" onPress={() => void send()}>Write my notes</Btn>
+          <Field label="Meeting name" value={title} onChangeText={setTitle} maxLength={200} placeholder="Pricing discussion" />
+          <Field label="Guest emails (optional)" value={guests} onChangeText={setGuests} keyboardType="email-address" autoCapitalize="none" autoCorrect={false} placeholder="bo@shop.com, ana@shop.com" hint="Telos addresses the follow-up email to these guests." />
+          <Btn kind="main" icon="spark" onPress={() => void send()}>Create notes</Btn>
           <Btn kind="danger" icon="trash" onPress={remove}>Delete recording</Btn>
         </>
       ) : null}
       {step === "sending" ? (
         <View style={{ flex: 1, justifyContent: "center", gap: 8 }}>
           <View style={{ alignItems: "center" }}><Figure name="pen" tone="mint" width={260} plays={200} touch={false} /></View>
-          <T kind="heading" style={{ textAlign: "center" }}>{part < 1 ? `Sending, ${Math.round(part * 100)}%` : "Writing your notes"}</T>
+          <T kind="heading" style={{ textAlign: "center" }}>{part < 1 ? `Sending, ${Math.round(part * 100)}%` : "Preparing your notes"}</T>
           <T tone="mute" style={{ textAlign: "center" }}>A long meeting can take a few minutes. Keep the app open.</T>
         </View>
       ) : null}

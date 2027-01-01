@@ -25,7 +25,7 @@ import { Btn, Group, Icon, IconButton, Loading, Note, Row, T } from "@/ui/kit";
 
 type Item = { key: string; who: "me" | "telos" | "note"; text: string; cards: Card[]; bad?: boolean };
 type Saved = { id: number; role: string; content: string; meta: Record<string, unknown> | null };
-const IDEAS = ["What should I do first today?", "Sum up my last meeting", "What's on my to-do list?"];
+const IDEAS = ["What should I prioritize today?", "Summarize my last meeting", "List my open action items"];
 const TAB_BAR = 50;
 
 const toItem = (m: Saved): Item => ({ key: String(m.id), who: m.role === "user" ? "me" : m.role === "note" ? "note" : "telos", text: m.content, cards: storedCards(m.meta), bad: Boolean(m.meta?.error) });
@@ -133,7 +133,7 @@ function Chat({ opened }: { opened: string | null }) {
         options={{
           headerStyle: { backgroundColor: fresh ? g.bg : c.bg },
           headerTitleStyle: { ...size.strong, color: fresh ? "#ffffff" : c.ink },
-          headerLeft: () => <IconButton name="clock" label="Your chats" color={top} onPress={() => router.push("/telos/chats")} />,
+          headerLeft: () => <IconButton name="clock" label="Chat history" color={top} onPress={() => router.push("/telos/chats")} />,
           headerRight: () => (items?.length ? <IconButton name="pen" label="New chat" color={c.link} onPress={() => router.setParams({ thread: "", n: String(Date.now()) })} /> : null),
         }}
       />
@@ -151,14 +151,14 @@ function Chat({ opened }: { opened: string | null }) {
         {rest > 0 ? (
           <Pressable accessibilityRole="button" onPress={() => router.push("/telos/approvals")} style={({ pressed }) => [s.wait, { transform: [{ scale: pressed ? 0.98 : 1 }] }]}>
             <Figure name="stamp" tone="mint" width={64} plays={0} from={2.5} />
-            <T kind="strong" style={{ flex: 1, color: STAGES.mint.fg }}>{rest === 1 ? "1 thing needs your yes" : `${rest} things need your yes`}</T>
+            <T kind="strong" style={{ flex: 1, color: STAGES.mint.fg }}>{rest === 1 ? "1 item needs your approval" : `${rest} items need your approval`}</T>
             <Icon name="chevron" size={14} color={STAGES.mint.fg} />
           </Pressable>
         ) : null}
         {items === null && !problem ? <Loading /> : null}
         {items?.length === 0 ? (
           <View style={{ flex: 1, justifyContent: "space-between", gap: 4 }}>
-            <T kind="display" accessibilityRole="header" maxFontSizeMultiplier={1.6} style={{ color: g.fg }}>What can I take off your plate?</T>
+            <T kind="display" accessibilityRole="header" maxFontSizeMultiplier={1.6} style={{ color: g.fg }}>How can I help today?</T>
             <View style={{ alignItems: "center" }}><Figure name="bubbles" tone="ink" zoom={1.25} width={height < 740 ? 150 : 270} /></View>
             {editor ? (
               <View>
@@ -170,7 +170,7 @@ function Chat({ opened }: { opened: string | null }) {
                 ))}
               </View>
             ) : (
-              <T style={{ color: g.sub }}>You can read along here. Ask an admin to make you an editor to chat with Telos.</T>
+              <T style={{ color: g.sub }}>You have view access. Ask an admin for editor access to chat with Telos.</T>
             )}
           </View>
         ) : null}
@@ -201,7 +201,7 @@ function Chat({ opened }: { opened: string | null }) {
           </View>
         ) : null}
         {mine.length ? (
-          <Group title="Needs your yes">
+          <Group title="Needs your approval">
             {mine.map((w, i) => <Row key={w.id} first={!i} title={w.title} onPress={() => router.push({ pathname: "/telos/approval/[id]", params: { id: String(w.id) } })} />)}
           </Group>
         ) : null}

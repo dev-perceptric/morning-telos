@@ -36,7 +36,7 @@ export default function Notes() {
 
   if (problem) return <Empty title="Something went wrong" action={<Btn onPress={() => void load()}>Try again</Btn>}>{problem}</Empty>;
   if (m === undefined) return <Loading />;
-  if (m === null) return <Empty title="These notes aren't here anymore" />;
+  if (m === null) return <Empty title="These notes are no longer available" />;
   const words = [m.title, m.summary, m.todos.map((t) => `- ${todoLine(t)}`).join("\n"), m.notes].filter(Boolean).join("\n\n");
   const state = followUpState(m, ask?.status);
   return (
@@ -50,7 +50,7 @@ export default function Notes() {
         {m.summary ? <T selectable>{m.summary}</T> : null}
         {m.todos.length ? (
           <View style={{ gap: 16 }}>
-            <T kind="heading" accessibilityRole="header">To do</T>
+            <T kind="heading" accessibilityRole="header">Action items</T>
             {m.todos.map((t, i) => (
               <View key={i} style={{ flexDirection: "row", gap: 12 }}>
                 <Face name={t.who ?? t.text} id={t.who ?? "?"} size={34} />

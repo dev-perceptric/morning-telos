@@ -75,7 +75,7 @@ function Reader({ t }: { t: MailThread }) {
   }
 
   const going = toast?.thread === t.id && (toast.kind === "held" || toast.kind === "sending");
-  const words = draftWords(t, app);
+  const words = t.draft_state === "ready" ? "Drafted by Telos. Please review it before you send." : draftWords(t, app);
   const over = text.trim().length > MAX_REPLY;
   const messages = mail?.messages ?? [];
   const hidden = earlier ? 0 : Math.max(0, messages.length - SHOWN);
@@ -96,7 +96,7 @@ function Reader({ t }: { t: MailThread }) {
             <Btn small onPress={() => setTries((n) => n + 1)}>Try again</Btn>
           </Note>
         ) : null}
-        {!live ? <Note>Connect your inbox again to read the whole conversation.</Note> : !mail && !failed ? <Loading label="Opening the conversation" /> : null}
+        {!live ? <Note>Reconnect your inbox to read the full conversation.</Note> : !mail && !failed ? <Loading label="Opening the conversation" /> : null}
         {hidden ? <Btn small onPress={() => setEarlier(true)}>{hidden === 1 ? "Show 1 earlier message" : `Show ${hidden} earlier messages`}</Btn> : null}
         {messages.slice(hidden).map((m) => <Message key={m.id} m={m} />)}
         </View>
@@ -124,13 +124,13 @@ function Reader({ t }: { t: MailThread }) {
               style={[size.body, s.reply, { color: c.ink, backgroundColor: c.bg }]}
             />
             {problem ? <Note tone="bad">{problem}</Note> : null}
-            {notes ? <Note tone="warn">{`Telos left ${notes} for you to fill in. Change it first, or press Send anyway.`}</Note> : null}
+            {notes ? <Note tone="warn">{`This reply still has a blank to fill in: ${notes}. Complete it, or select Send anyway.`}</Note> : null}
             {over ? <Note tone="warn">{MAIL_MESSAGES.tooLong}</Note> : null}
-            {!text.trim() && !mail.draftThere && messages.at(-1)?.mine === false ? <Btn icon="spark" busy={writing} onPress={() => void write()}>{writing ? "Writing" : "Write a draft"}</Btn> : null}
+            {!text.trim() && !mail.draftThere && messages.at(-1)?.mine === false ? <Btn icon="spark" busy={writing} onPress={() => void write()}>{writing ? "Drafting" : "Draft a reply"}</Btn> : null}
             <StageBtn icon="send" disabled={writing || !text.trim() || over} onPress={press}>{notes ? "Send anyway" : "Send"}</StageBtn>
           </View>
         ) : live && mail && !to ? (
-          <T kind="sub" tone="mute" style={{ paddingHorizontal: 20, paddingBottom: 48 }}>{`This email can't take a reply from here. You can still answer it in ${app}.`}</T>
+          <T kind="sub" tone="mute" style={{ paddingHorizontal: 20, paddingBottom: 48 }}>{`You can't reply to this email from here. Open it in ${app} to respond.`}</T>
         ) : going ? (
           <View style={{ paddingHorizontal: 20 }}><Note>{toast.text}</Note></View>
         ) : null}

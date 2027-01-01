@@ -2,15 +2,8 @@
 const first = (name: string) => name.trim().split(/[\s@]+/)[0] || "Someone";
 export const firstName = (name: string, most = 9) => (first(name).length > most ? `${first(name).slice(0, most - 1)}…` : first(name));
 
-/** Who is waiting, as the headline of the inbox. */
-export function waitingLine(names: string[]): string {
-  const who = [...new Set(names.map((n) => firstName(n, 14)))];
-  if (!who.length) return "Nobody is waiting on you";
-  if (who.length === 1) return `${who[0]} is waiting on you`;
-  if (who.length === 2) return `${who[0]} and ${who[1]} are waiting on you`;
-  if (who.length === 3) return `${who[0]}, ${who[1]} and ${who[2]} are waiting on you`;
-  return `${who[0]}, ${who[1]} and ${who.length - 2} more are waiting on you`;
-}
+/** How many emails are waiting for an answer, as the headline of the inbox. */
+export const waitingLine = (n: number) => (n === 0 ? "You're all caught up" : n === 1 ? "1 email needs a reply" : `${n} emails need a reply`);
 
 const TINTS = ["#f7c9b6", "#a9f2c0", "#f6dd8f", "#c9d8f7", "#e6d0f2"];
 /** The same person always gets the same color. */

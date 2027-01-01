@@ -76,12 +76,8 @@ test("the server sends a connected inbox back to this app's own address", () => 
   assert.ok(readFileSync(new URL("../../web/src/app/api/apps/composio/route.ts", import.meta.url), "utf8").includes(`"${expo.scheme}://inbox"`));
 });
 
-test("the inbox headline names who is waiting", () => {
-  assert.equal(waitingLine([]), "Nobody is waiting on you");
-  assert.equal(waitingLine(["Bo Lee"]), "Bo is waiting on you");
-  assert.equal(waitingLine(["Bo Lee", "Bo Lee", "priya@shop.test"]), "Bo and priya are waiting on you");
-  assert.equal(waitingLine(["Bo", "Priya", "Sam"]), "Bo, Priya and Sam are waiting on you");
-  assert.equal(waitingLine(["Bo", "Priya", "Sam", "Ana", "Kim"]), "Bo, Priya and 3 more are waiting on you");
+test("the inbox headline counts the emails that need a reply", () => {
+  assert.deepEqual([0, 1, 3].map(waitingLine), ["You're all caught up", "1 email needs a reply", "3 emails need a reply"]);
 });
 
 test("people keep their initials and color", () => {

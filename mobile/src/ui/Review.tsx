@@ -111,7 +111,7 @@ export function Review({ ask, onDecided }: { ask: Ask; onDecided: () => void }) 
         <Figure name="stamp" tone="mint" width={200} touch={false} from={stamped ? 0.5 : now.status === "done" ? 2.5 : 0} replay={stamped} plays={stamped ? 0.42 : 0} />
       </View>
       <View style={{ padding: 18, gap: 12 }}>
-      <Tag tone={TONE[now.status]}>{STATUS_LABEL[now.status]}</Tag>
+      <Tag tone={TONE[now.status]}>{now.status === "pending" ? "Needs approval" : STATUS_LABEL[now.status]}</Tag>
       <T kind="heading">{ask.title}</T>
       {ask.why ? <T kind="sub" tone="mute">{ask.why}</T> : null}
       {editing ? <Fields value={input} path={[]} onSet={(p, v) => setInput((x) => setPath(x, p, v))} /> : <Fields value={input} path={[]} />}
@@ -119,17 +119,17 @@ export function Review({ ask, onDecided }: { ask: Ask; onDecided: () => void }) 
       {now.status === "failed" && now.result ? <Note tone="bad">{now.result}</Note> : null}
       {now.status !== "pending" ? null : can(ws.role, "approve") ? (
         <View style={{ gap: 8 }}>
-          <Btn kind="main" icon="check" busy={busy === "approve"} disabled={Boolean(busy)} onPress={() => void decide("approve")}>{editing ? "Approve with my changes" : "Approve"}</Btn>
+          <Btn kind="main" icon="check" busy={busy === "approve"} disabled={Boolean(busy)} onPress={() => void decide("approve")}>{editing ? "Approve with changes" : "Approve"}</Btn>
           <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
             <Btn small disabled={Boolean(busy)} onPress={() => {
               if (editing) setInput(ask.input ?? {});
               setEditing(!editing);
-            }}>{editing ? "Undo my changes" : "Edit"}</Btn>
-            <Btn small kind="danger" busy={busy === "deny"} disabled={Boolean(busy)} onPress={() => void decide("deny")}>Don&apos;t do it</Btn>
+            }}>{editing ? "Discard changes" : "Edit"}</Btn>
+            <Btn small kind="danger" busy={busy === "deny"} disabled={Boolean(busy)} onPress={() => void decide("deny")}>Decline</Btn>
           </View>
         </View>
       ) : (
-        <T kind="sub" tone="mute">An editor can approve this.</T>
+        <T kind="sub" tone="mute">An editor can approve this request.</T>
       )}
       </View>
     </Card>

@@ -74,7 +74,7 @@ export default function SignIn() {
   const to = email.trim().toLowerCase();
   const sendCode = () =>
     run("email", async () => {
-      if (!/^\S+@\S+\.\S+$/.test(to)) throw new Error("Enter a real email address.");
+      if (!/^\S+@\S+\.\S+$/.test(to)) throw new Error("Enter a valid email address.");
       const { error } = await sb.auth.signInWithOtp({ email: to });
       if (error) throw new Error(error.status === 429 ? "We just sent you a code. Wait a minute before asking for another." : "We couldn't send the code. Try again.");
       setCode("");
@@ -83,7 +83,7 @@ export default function SignIn() {
   const checkCode = () =>
     run("code", async () => {
       const { error } = await sb.auth.verifyOtp({ email: to, token: code.trim(), type: "email" });
-      if (error) throw new Error("That code didn't work. Check it, or ask for a new one.");
+      if (error) throw new Error("That code isn't valid. Check it, or request a new one.");
     });
   const checkPassword = () =>
     run("password", async () => {
@@ -97,7 +97,7 @@ export default function SignIn() {
     <Ground tone="clay">
     <KeyboardAvoidingView behavior="padding" style={{ flex: 1 }}>
       <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1 }}>
-        <Stage tone="clay" title={step === "code" ? "Check your email" : "Wake up to an inbox that's ready"} sub={step === "code" ? `We sent a code to ${to}. It may take a minute to arrive.` : "Telos sorts your email and writes replies that sound like you. You check them and press Send."}>
+        <Stage tone="clay" title={step === "code" ? "Check your email" : "Your inbox, organized every day"} sub={step === "code" ? `We sent a code to ${to}. It may take a minute to arrive.` : "Telos sorts your email and drafts replies in your writing style. You review each one before you send it."}>
           <View style={{ alignItems: "center" }}><Figure name={step === "code" ? "plane" : "mailbox"} width={Math.min(300, height * 0.36)} zoom={1.2} plays={4} /></View>
         </Stage>
         <View style={{ flexGrow: 1, backgroundColor: c.bg, paddingHorizontal: 24, paddingBottom: pad.bottom + 24, gap: 20 }}>

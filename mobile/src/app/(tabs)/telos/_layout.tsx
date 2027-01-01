@@ -8,9 +8,9 @@ export default function Layout() {
   return (
     <Stack screenOptions={headers(c)}>
       <Stack.Screen name="index" options={{ title: "Telos" }} />
-      <Stack.Screen name="chats" options={{ title: "Your chats" }} />
-      <Stack.Screen name="approvals" options={{ title: "Needs you" }} />
-      <Stack.Screen name="approval/[id]" options={{ title: "Check this" }} />
+      <Stack.Screen name="chats" options={{ title: "Chat history" }} />
+      <Stack.Screen name="approvals" options={{ title: "Approvals" }} />
+      <Stack.Screen name="approval/[id]" options={{ title: "Review request" }} />
     </Stack>
   );
 }
