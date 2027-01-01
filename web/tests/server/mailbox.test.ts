@@ -25,8 +25,15 @@ let composio = fakeComposio();
 /** Actions whose answer never comes back. */
 const dropped = new Set<string>();
 let answers: Record<string, (args: Record<string, unknown>) => unknown> = {};
+/** What Expo's push service was sent, and what it answers. */
+const pushed: { to: string; title: string; body: string; data: Record<string, string> }[] = [];
+let pushAnswer: () => Response = () => Response.json({ data: [] });
 const ran: { slug: string; account: string; user: string; args: Record<string, unknown> }[] = [];
 globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
+  if (String(input) === "https://exp.host/--/api/v2/push/send") {
+    pushed.push(...JSON.parse(String(init?.body)));
+    return pushAnswer();
+  }
   const slug = /\/tools\/execute\/(\w+)$/.exec(String(input))?.[1];
   if (!slug || slug === "proxy") return composio.fetch(input, init);
   const b = JSON.parse(String(init?.body)) as { connected_account_id: string; user_id: string; arguments: Record<string, unknown> };
@@ -59,6 +66,8 @@ beforeEach(() => {
   answers = {};
   dropped.clear();
   ran.length = 0;
+  pushed.length = 0;
+  pushAnswer = () => Response.json({ data: [] });
   db = fakeDb({ mailboxes: ["workspace_id", "user_id"] }, { autoId: ["mailboxes", "mail_threads"] });
   db.tables.workspaces = [{ id: WS, name: "Ana's Bakery", plan: "internal", status: "active", trial_ends_at: null, period_start: null }];
   db.tables.workspace_members = [
@@ -70,6 +79,7 @@ beforeEach(() => {
   db.tables.mail_threads = [];
   db.tables.app_connections = [];
   db.tables.knowledge_docs = [];
+  db.tables.phones = [];
   db.rpcs.ai_spend = () => 0;
   auth.db = db;
   auth.emails = new Map([[ED, "ed@telos.test"], [VIEW, "view@telos.test"], [ADMIN, "admin@telos.test"]]);
@@ -121,6 +131,18 @@ test("the way back saves the person's own inbox and leaves the workspace's app a
   await comeBack(own(), again);
   assert.deepEqual(db.tables.mailboxes.map((m) => m.composio_account), [again]);
   assert.deepEqual(composio.deleted, [id]);
+});
+
+test("connected from the iPhone app, the way back opens the app, and only for a person's own inbox", async () => {
+  const res = await post("connect", ED, { toolkit: "gmail", from: "app" });
+  const link = composio.calls.find((c) => c.path === "/api/v3.1/connected_accounts/link")!.body!;
+  assert.equal(res.status, 200);
+  const sealed = new URL(String(link.callback_url)).searchParams.get("state")!;
+  const home = async (state: string, account: string) => (await back.GET(new Request(`https://app.test/api/apps/composio?${new URLSearchParams({ state, status: "success", connected_account_id: account })}`))).headers.get("location")!;
+  assert.equal(await home(sealed, composio.addAccount(MINE, "gmail")), "morningtelos://inbox?app=connected");
+  assert.match(await home(sealed, ""), /^morningtelos:\/\/inbox\?app=error&reason=/);
+  const shared = signState(envKeyring(), { ws: WS, user: ADMIN, toolkit: "gmail", phone: true });
+  assert.match(await home(shared, ""), /^https:\/\/app\.test\/integrations\?/);
 });
 
 test("the way back refuses someone else's inbox, the workspace's own account, and a person who is a viewer now", async () => {
@@ -303,4 +325,31 @@ test("send: a limit on replies per hour", async () => {
   let last = 200;
   for (let i = 0; i <= REPLIES_PER_HOUR && last !== 429; i++) last = (await send(ED)).status;
   assert.equal(last, 429);
+});
+
+test("a reply the worker made ready is one alert on the person's own phones, and a dead phone is dropped", async () => {
+  db.tables.mailboxes.push(box());
+  db.tables.phones.push({ user_id: ED, token: "ExponentPushToken[mine]" }, { user_id: ED, token: "ExponentPushToken[old]" }, { user_id: ADMIN, token: "ExponentPushToken[boss]" });
+  db.tables.mail_threads.push({ id: "row1", mailbox_id: "b1", workspace_id: WS, user_id: ED, external_id: "t1", message_id: "m0", label: "waiting", last_at: new Date(Date.now() - 3_600_000).toISOString() });
+  answers = { GMAIL_FETCH_EMAILS: question, GMAIL_FETCH_MESSAGE_BY_THREAD_ID: question };
+  pushAnswer = () => Response.json({ data: [{ status: "ok" }, { status: "error", details: { error: "DeviceNotRegistered" } }] });
+  await sync();
+  assert.deepEqual(pushed.map((p) => p.to), ["ExponentPushToken[mine]", "ExponentPushToken[old]"]);
+  assert.deepEqual([pushed[0].title, pushed[0].body], ["Your reply to Bo is ready", "Cake"]);
+  assert.deepEqual(pushed[0].data, { ws: WS, thread: "row1" });
+  assert.deepEqual(db.tables.phones.map((p) => p.token), ["ExponentPushToken[mine]", "ExponentPushToken[boss]"]);
+});
+
+test("an alert that fails never fails the sync, and Check now sends none", async () => {
+  db.tables.mailboxes.push(box());
+  db.tables.phones.push({ user_id: ED, token: "ExponentPushToken[mine]" });
+  answers = { GMAIL_FETCH_EMAILS: question, GMAIL_FETCH_MESSAGE_BY_THREAD_ID: question };
+  pushAnswer = () => new Response("no", { status: 503 });
+  logs.length = 0;
+  assert.deepEqual(await sync(), { status: "done" });
+  assert.equal(pushed.length, 1);
+  assert.match(logs.join(), /weren't sent: Expo's push service answered 503/);
+  pushed.length = 0;
+  assert.equal((await post("check", ED, {})).status, 200);
+  assert.equal(pushed.length, 0);
 });

@@ -4615,3 +4615,40 @@ test("060 slack: members and visitors can't read, write or call any of it; each 
   // Safe to run again.
   await db.query(readFileSync(new URL("060_slack.sql", SQL_DIR), "utf8"));
 });
+
+test("065 phones: each person sees and removes only their own, and a phone follows whoever signs in on it", async (t) => {
+  if (!db) return t.skip("no test database");
+  const pho = await signUp("pho@example.com", { business: "Pho Co" });
+  const bun = await signUp("bun@example.com", { business: "Bun Co" });
+  const one = "ExponentPushToken[aaaaaaaaaaaaaaaaaaaaaa]";
+  await asCommit(pho, (q) => q("select push_register($1)", [one]));
+  await as(bun, async (q) => {
+    assert.equal((await q("select token from phones")).rows.length, 0);
+    assert.equal((await q("delete from phones where token = $1", [one])).rowCount, 0);
+  });
+  for (const sql of ["insert into phones (user_id, token) values ($1, 'ExponentPushToken[bbbbbbbbbbbb]')", "update phones set user_id = $1"]) await as(bun, async (q) => void (await assert.rejects(q(sql, [pho.id]), /permission denied/)));
+  await as(null, async (q) => void (await assert.rejects(q("select push_register($1)", [one]), /permission denied/)));
+  await as(pho, async (q) => void (await assert.rejects(q("select push_register('https://evil.test')"), /check constraint/)));
+  await asCommit(bun, (q) => q("select push_register($1)", [one]));
+  assert.deepEqual((await db.query("select user_id from phones where token = $1", [one])).rows, [{ user_id: bun.id }]);
+  for (let i = 0; i < 11; i++) await asCommit(pho, (q) => q("select push_register($1)", [`ExponentPushToken[phone-number-${i}]`]));
+  const kept = (await db.query("select token from phones where user_id = $1", [pho.id])).rows.map((r) => r.token as string);
+  assert.equal(kept.length, 10);
+  assert.ok(!kept.includes("ExponentPushToken[phone-number-0]"));
+  // Safe to run again.
+  await db.query(readFileSync(new URL("065_phones.sql", SQL_DIR), "utf8"));
+});
+
+test("deleting a member's sign-in takes their memberships, inbox and phones, and queues the inbox's sign-out", async (t) => {
+  if (!db) return t.skip("no test database");
+  const boss = await signUp("boss65@example.com", { business: "Boss Co" });
+  const ws = await wsOf(boss);
+  const left = await signUp("left65@example.com");
+  await db.query("insert into workspace_members (workspace_id, user_id, role) values ($1, $2, 'editor')", [ws, left.id]);
+  await db.query("insert into mailboxes (workspace_id, user_id, toolkit, composio_account) values ($1, $2, 'gmail', 'ca_left65')", [ws, left.id]);
+  await asCommit(left, (q) => q("select push_register('ExponentPushToken[left-phone-65]')"));
+  await db.query("delete from auth.users where id = $1", [left.id]);
+  for (const table of ["workspace_members", "mailboxes", "phones"]) assert.equal((await db.query(`select 1 from ${table} where user_id = $1`, [left.id])).rows.length, 0, table);
+  assert.equal((await db.query("select 1 from jobs where kind = 'mailbox_drop' and payload->>'account' = 'ca_left65'")).rows.length, 1);
+  assert.equal((await db.query("select 1 from workspaces where id = $1", [ws])).rows.length, 1);
+});
