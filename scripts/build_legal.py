@@ -29,7 +29,7 @@ STYLE = """<style>
 
 TERMS = """
 <p class="note">Summary, for convenience only: you own your business data, Telos acts only within your workspace, changes await your approval unless you enable Autopilot, and you may cancel or delete your workspace at any time. The full terms below govern.</p>
-<p>These Terms of Service (the "<b>Terms</b>") constitute a binding agreement between Morning Telos ("<b>Morning Telos</b>," "<b>we</b>," "<b>us</b>" or "<b>our</b>") and the person or business that accesses or uses the Services ("<b>Customer</b>," "<b>you</b>" or "<b>your</b>"). By creating an account or using the Services, you agree to be bound by these Terms. If you do not agree, you must not use the Services.</p>
+<p>These Terms of Service (the "<b>Terms</b>") constitute a binding agreement between Perceptric LLC, a Delaware limited liability company with its registered address at 16192 Coastal Highway, Lewes, Delaware 19958, United States, which operates Morning Telos ("<b>Morning Telos</b>," "<b>we</b>," "<b>us</b>" or "<b>our</b>") and the person or business that accesses or uses the Services ("<b>Customer</b>," "<b>you</b>" or "<b>your</b>"). By creating an account or using the Services, you agree to be bound by these Terms. If you do not agree, you must not use the Services.</p>
 <h2>1. Definitions</h2>
 <ul><li>"<b>Services</b>" means the Morning Telos application at chat.morningtelos.com, the website at morningtelos.com, and our related extensions, integrations and mobile applications.</li><li>"<b>Telos</b>" means the artificial intelligence assistant made available through the Services.</li><li>"<b>Workspace</b>" means the account environment created for a business within the Services, and "<b>Owner</b>" means the person who created it.</li><li>"<b>Authorized User</b>" means any person invited to a Workspace.</li><li>"<b>Customer Content</b>" means information that you or your Authorized Users submit to the Services, and the output that Telos generates for you.</li><li>"<b>Third-Party Service</b>" means any product or service that we do not operate and that you connect to, or use with, the Services.</li></ul>
 <h2>2. Eligibility and accounts</h2>
@@ -76,18 +76,22 @@ TERMS = """
 <p>Nothing in these Terms excludes or limits any liability, or any consumer right, that cannot be excluded or limited under applicable law.</p>
 <h2>14. Changes to these Terms</h2>
 <p>We may amend these Terms from time to time. We will notify the Owner by email of any material change before it takes effect. Your continued use of the Services after the effective date constitutes acceptance of the amended Terms.</p>
-<h2>15. General provisions</h2>
-<p>15.1 <b>Entire agreement.</b> These Terms constitute the entire agreement between you and us concerning the Services.</p>
-<p>15.2 <b>Severability.</b> If any provision is held unenforceable, the remaining provisions shall remain in full force and effect.</p>
-<p>15.3 <b>No waiver.</b> Our failure to enforce a provision does not constitute a waiver of it.</p>
-<p>15.4 <b>Assignment.</b> You may not assign these Terms without our prior written consent. We may assign them in connection with a merger, acquisition or sale of assets.</p>
-<h2>16. Contact</h2>
-<p>Notices and questions concerning these Terms may be sent to <a href="mailto:meet@morningtelos.com">meet@morningtelos.com</a>.</p>
+<h2>15. Governing law and disputes</h2>
+<p>15.1 <b>Informal resolution.</b> Before commencing any formal proceeding, the party raising a dispute shall give the other written notice describing the dispute and the relief sought. The parties shall attempt in good faith to resolve the dispute within 30 days after that notice.</p>
+<p>15.2 <b>Governing law.</b> These Terms, and any dispute arising out of or relating to them, are governed by the laws of the State of Delaware, without regard to its conflict of laws principles.</p>
+<p>15.3 <b>Jurisdiction.</b> Any dispute not resolved under Section 15.1 shall be brought exclusively in the state or federal courts sitting in New Castle County, Delaware, except where applicable law entitles you to bring it elsewhere.</p>
+<h2>16. General provisions</h2>
+<p>16.1 <b>Entire agreement.</b> These Terms constitute the entire agreement between you and us concerning the Services.</p>
+<p>16.2 <b>Severability.</b> If any provision is held unenforceable, the remaining provisions shall remain in full force and effect.</p>
+<p>16.3 <b>No waiver.</b> Our failure to enforce a provision does not constitute a waiver of it.</p>
+<p>16.4 <b>Assignment.</b> You may not assign these Terms without our prior written consent. We may assign them in connection with a merger, acquisition or sale of assets.</p>
+<h2>17. Contact</h2>
+<p>Notices and questions concerning these Terms may be sent to <a href="mailto:meet@morningtelos.com">meet@morningtelos.com</a>, or by mail to Perceptric LLC, 16192 Coastal Highway, Lewes, Delaware 19958, United States.</p>
 """
 
 PRIVACY = """
 <p class="note">Summary, for convenience only: we collect what we need to operate your AI assistant, we do not sell your data or train AI models on it, and you may delete it at any time. The full policy below governs.</p>
-<p>This Privacy Policy describes how Morning Telos ("<b>Morning Telos</b>," "<b>we</b>," "<b>us</b>" or "<b>our</b>") collects, uses, discloses and retains information in connection with the Morning Telos application, website, extensions, integrations and mobile applications (the "<b>Services</b>"). Capitalized terms not defined here have the meanings given in our <a href="/terms/">Terms of Service</a>.</p>
+<p>This Privacy Policy describes how Perceptric LLC, which operates Morning Telos ("<b>Morning Telos</b>," "<b>we</b>," "<b>us</b>" or "<b>our</b>") collects, uses, discloses and retains information in connection with the Morning Telos application, website, extensions, integrations and mobile applications (the "<b>Services</b>"). Capitalized terms not defined here have the meanings given in our <a href="/terms/">Terms of Service</a>.</p>
 <h2>1. Information we collect</h2>
 <ul><li><b>Account information:</b> your name, email address, business name, website and time zone.</li><li><b>Customer Content:</b> chats, knowledge documents, routines, approvals and other material you submit to the Services.</li><li><b>Email and meeting information:</b> where you use those features, as described in <a href="#email">Section 7</a> and <a href="#meetings">Section 8</a>.</li><li><b>Connected services:</b> information from third-party applications you connect, to the extent needed to perform the work you request.</li><li><b>Usage information:</b> the volume of AI usage in your Workspace, for the purposes of displaying your allowance and billing accurately.</li><li><b>Billing information:</b> your plan and payment status. Payments are processed by Stripe, and we do not receive your full card number.</li><li><b>Security information:</b> records of sign-in attempts and errors.</li></ul>
 <h2>2. How we use information</h2>
@@ -122,7 +126,7 @@ PRIVACY = """
 <h2>14. Changes to this policy</h2>
 <p>We may update this Privacy Policy from time to time. The date at the top of this page indicates when it was last revised.</p>
 <h2>15. Contact</h2>
-<p>Questions or requests concerning this Privacy Policy may be sent to <a href="mailto:meet@morningtelos.com">meet@morningtelos.com</a>.</p>
+<p>Questions or requests concerning this Privacy Policy may be sent to <a href="mailto:meet@morningtelos.com">meet@morningtelos.com</a>, or by mail to Perceptric LLC, 16192 Coastal Highway, Lewes, Delaware 19958, United States.</p>
 """
 
 
