@@ -103,7 +103,7 @@ test("the keys file gives the app time to finish and the backup its settings, an
   const file = path.join(dir, "home/.morningtelos/keys-override.yml");
   assert.equal(deploy().status, 0);
   const full = readFileSync(file, "utf8");
-  assert.match(full, /\n {2}web-new:\n {4}stop_grace_period: 2m\n/);
+  assert.match(full, /\n {2}web-new:\n {4}stop_grace_period: 30s\n/);
   assert.match(full, /\n {2}backup:\n {4}networks: \[automations\]\n/);
   assert.match(full, /\n {6}SUPABASE_SECRET_KEY: \$\{SUPABASE_SECRET_KEY:-\}\n/);
   const old = deploy({ CONFIG_EXIT: "1" });

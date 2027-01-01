@@ -388,7 +388,7 @@ test("the app hears docker's stop signal itself and gets time to finish", () => 
   const cmd = JSON.parse(/^CMD (\[.*\])$/m.exec(read("../Dockerfile"))![1]) as string[];
   assert.equal(cmd[0], "node", "npx or a shell in front would take the signal and cut the app off");
   assert.ok(existsSync(new URL(`../${cmd[1]}`, import.meta.url)), cmd[1]);
-  assert.match(service("web-new"), /\n {4}stop_grace_period: 2m\n/);
+  assert.match(service("web-new"), /\n {4}stop_grace_period: 30s\n/);
 });
 
 test("an app change still goes out when a website change follows it, whatever happened to its own run", () => {

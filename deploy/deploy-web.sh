@@ -97,7 +97,7 @@ write_keys_override() {
   { echo "# Written by deploy-web.sh on every deploy. It passes the keys GitHub sends to the app. Names only."
     echo "services:"
     echo "  $SERVICE:"
-    echo "    stop_grace_period: 2m"
+    echo "    stop_grace_period: 30s"
     echo "    environment:"
     for name in $GIVEN_NAMES $SERVER_NAMES; do printf '      %s: ${%s:-}\n' "$name" "$name"; done
     if [ "${2:-}" = backup ]; then

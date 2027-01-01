@@ -8,9 +8,10 @@ services:
     image: ghcr.io/dev-perceptric/morningtelos-web:latest
     pull_policy: always
     restart: unless-stopped
-    # A deploy waits this long for replies and jobs in progress to finish, then stops the app. New requests wait for the
-    # new version, so it isn't longer. deploy-web.sh sets the same for an older copy of this file.
-    stop_grace_period: 2m
+    # A deploy waits this long for replies and jobs in progress to finish, then stops the app. Nobody can use the app
+    # meanwhile, so it's short: a reply cut off after it gets a Retry button. deploy-web.sh sets the same for an older
+    # copy of this file.
+    stop_grace_period: 30s
     # Server-side calls to the database go straight to this VPS (Traefik), not out through public DNS.
     # A first lookup made before db.morningtelos.com existed stayed cached for an hour and broke the worker.
     extra_hosts:
