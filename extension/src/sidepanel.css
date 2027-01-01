@@ -232,8 +232,10 @@ h1,h2{font-weight:500;font-size:21px;line-height:1.2;letter-spacing:-.02em;text-
 .scroll > div > .card{margin-bottom:10px}
 .clear{min-height:60vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;color:var(--ink-3)}
 .clear h2{color:var(--ink)}
+.clear .btn{margin-top:10px}
 .big{width:48px;height:48px;border-radius:50%;background:#e6f3e7;color:var(--green);display:grid;place-items:center;margin-bottom:10px}
 .big .ico{width:24px;height:24px}
+.big.bad{background:var(--sunk);color:var(--red)}
 .card b{font-weight:600}
 .meta,.hint{font-size:12.5px;color:var(--ink-3)}
 .why{color:var(--ink-2);font-size:13.5px;margin-top:8px}

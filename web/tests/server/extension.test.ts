@@ -254,10 +254,12 @@ test("thread: one chat of the workspace, with the page and approvals on each mes
   assert.deepEqual(await res.json(), {
     title: "Menu ideas",
     messages: [
-      { id: 1, role: "user", agent: null, content: "What about this page?", error: false, page: { url: "https://a.com", title: "A" }, approvals: [] },
-      { id: 2, role: "agent", agent: "chief", content: "Looks good.", error: false, page: null, approvals: [{ id: 1, title: "Create posts" }] },
+      { id: 1, role: "user", agent: null, content: "What about this page?", error: false, stopped: false, page: { url: "https://a.com", title: "A" }, approvals: [] },
+      { id: 2, role: "agent", agent: "chief", content: "Looks good.", error: false, stopped: false, page: null, approvals: [{ id: 1, title: "Create posts" }] },
     ],
   });
+  db.tables.messages[1].meta = { stopped: true };
+  assert.equal((await (await get("thread", "viewer1", `?workspaceId=${WS}&id=${THREAD}`)).json()).messages[1].stopped, true, "a reply that was cut off says so");
   assert.equal((await get("thread", "viewer1", `?workspaceId=${WS}&id=${OTHER_THREAD}`)).status, 404, "another workspace's chat");
   assert.equal((await get("thread", "viewer1", `?workspaceId=${WS}&id=nope`)).status, 404);
   assert.equal((await get("thread", "owner2", `?workspaceId=${WS}&id=${THREAD}`)).status, 403);
