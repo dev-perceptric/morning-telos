@@ -46,6 +46,10 @@ async function liveSubscriptions(ws: BillingIds): Promise<Subscription[]> {
   }
 }
 
+/** The ones that haven't ended. A subscription marked for another workspace is never this one's to change or cancel. */
+const billing = async (workspaceId: string, ws: BillingIds) =>
+  (await liveSubscriptions(ws)).filter((s) => !gone(s.status) && (!s.metadata?.workspace_id || s.metadata.workspace_id === workspaceId));
+
 /**
  * Cancel, right away, every subscription that still bills a workspace. The delete route calls this before it deletes
  * anything, so a deleted workspace never charges again. Returns the ids it canceled, and throws when Stripe can't do
@@ -53,26 +57,48 @@ async function liveSubscriptions(ws: BillingIds): Promise<Subscription[]> {
  */
 export async function cancelPlans(workspaceId: string, ws: BillingIds): Promise<string[]> {
   if (!ws.stripe_customer_id && !ws.stripe_subscription_id) return [];
-  const live = (await liveSubscriptions(ws)).filter((s) => !gone(s.status));
-  // A subscription marked for another workspace is never this delete's to cancel.
-  const mine = live.filter((s) => !s.metadata?.workspace_id || s.metadata.workspace_id === workspaceId);
+  const mine = await billing(workspaceId, ws);
   await Promise.all(
     mine.map((s) => stripe("DELETE", `subscriptions/${s.id}`, { cancellation_details: { comment: "The workspace was deleted." } }, `cancel-${s.id}`)),
   );
   return mine.map((s) => s.id);
 }
 
+/**
+ * The subscription that bills this workspace now: the saved one, or the newest on its customer when that one has ended
+ * or was never saved. Null only when Stripe says there is none. Throws when Stripe can't be read.
+ */
+export async function liveSubscription(workspaceId: string, ws: BillingIds): Promise<Subscription | null> {
+  const mine = await billing(workspaceId, ws);
+  return mine.find((s) => s.id === ws.stripe_subscription_id) ?? mine.sort((a, b) => b.created - a.created)[0] ?? null;
+}
+
 /** When the workspace's saved subscription was made, so an older one can't replace it. 0 when it has ended. */
 async function currentCreated(subId: string) {
-  const sub = await getSubscription(subId).catch(() => null);
+  const sub = await getSubscription(subId).catch((e) => {
+    if (notInStripe(e)) return null;
+    throw e;
+  });
   return sub && !gone(sub.status) ? sub.created : 0;
 }
+
+/**
+ * Close the customer's other open plan checkouts, so only the newest can be paid. Throws when one can't be closed: it
+ * may have just been paid.
+ */
+export async function closeOldCheckouts(customer: string, keep: string): Promise<void> {
+  const { data } = await stripe<{ data: { id: string; mode: string }[] }>("GET", "checkout/sessions", { customer, status: "open", limit: LIST_LIMIT });
+  await Promise.all(data.filter((c) => c.mode === "subscription" && c.id !== keep).map((c) => closeCheckout(c.id)));
+}
+
+export const closeCheckout = (id: string) => stripe("POST", `checkout/sessions/${id}/expire`);
 
 /**
  * Write a subscription's plan, status and billing month to its workspace. Called from the webhook with the
  * subscription as Stripe has it now. Returns the workspace id, or null when no workspace matches.
  */
-export async function syncSubscription(db: SupabaseClient, sub: Subscription): Promise<string | null> {
+export async function syncSubscription(db: SupabaseClient, event: Subscription): Promise<string | null> {
+  let sub = event;
   const customer = idOf(sub.customer);
   const lookup = db.from("workspaces").select("id, plan, stripe_customer_id, stripe_subscription_id");
   const { data: ws, error: readError } = await (sub.metadata?.workspace_id ? lookup.eq("id", sub.metadata.workspace_id) : lookup.eq("stripe_customer_id", customer ?? "")).maybeSingle();
@@ -83,9 +109,15 @@ export async function syncSubscription(db: SupabaseClient, sub: Subscription): P
     console.error(`Subscription ${sub.id} is for customer ${customer}, but workspace ${ws.id} has ${ws.stripe_customer_id}. Left as it is.`);
     return null;
   }
-  const ended = gone(sub.status);
+  let ended = gone(sub.status);
   // An older subscription changing or ending never undoes the workspace's current one.
   if (ws.stripe_subscription_id && ws.stripe_subscription_id !== sub.id && (ended || sub.created < (await currentCreated(ws.stripe_subscription_id)))) return ws.id;
+  // The current one ended. If the customer has another that still bills, the workspace is on that one now.
+  const other = ended ? await liveSubscription(ws.id, { stripe_customer_id: customer, stripe_subscription_id: null }) : null;
+  if (other && other.id !== sub.id) {
+    sub = other;
+    ended = false;
+  }
   const item = sub.items.data[0];
   const match = planOfLookup(item?.price.lookup_key);
   // A price with no Morning Telos lookup key keeps the plan as it is, so nobody gets a plan they didn't pay for.

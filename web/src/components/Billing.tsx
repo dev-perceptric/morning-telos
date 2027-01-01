@@ -7,7 +7,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useState } from "react";
 import { track } from "@/lib/analytics";
-import { CREDIT_PACKS, creditsLine, effectivePlan, firstChargeAt, formatCredits, isPaidPlan, monthlyCredits, PACK_IDS, PAID_PLANS, PLANS, type CreditPack, type CreditsView, type PaidPlan, type PlanState } from "@/lib/plans";
+import { CREDIT_PACKS, creditsLine, effectivePlan, firstChargeAt, formatCredits, isPaidPlan, monthlyCredits, PACK_IDS, PAID_PLANS, planArrived, PLANS, type CreditPack, type CreditsView, type PaidPlan, type PlanState } from "@/lib/plans";
 import { KEPT_LINE, removalLine, type Removal } from "@/lib/removal";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
@@ -95,6 +95,13 @@ export function FirstCharge({ ws }: { ws: Workspace }) {
   return at ? <p className="mb-2 text-[13px] text-ink-3">You won&apos;t be charged until {longDate(at)}.</p> : null;
 }
 
+/** What the owner reads when they come back from paying. */
+const PAID = {
+  active: "Thanks! Your plan is active.",
+  soon: "Thanks! We're setting up your plan. It usually takes a few seconds.",
+  late: "Thanks for your payment! Your plan isn't showing yet. It can take a few minutes, so check back soon. There's no need to pay again.",
+};
+
 /** `embedded`: drawn inside Settings, which shows the title, so only the Manage billing button stays. */
 export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: SupabaseClient; ws: Workspace; onChanged: () => void; embedded?: boolean }) {
   const owner = ws.role === "owner";
@@ -103,11 +110,10 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
   const [error, setError] = useState("");
   const [usageError, setUsageError] = useState(false);
   const [busy, setBusy] = useState("");
-  const [done, setDone] = useState(() => {
-    const q = new URLSearchParams(window.location.search);
-    if (q.get("checkout") === "done") return "Thanks! Your plan is active.";
-    return q.get("credits") === "done" ? "Thanks! Your new credits will show here in a moment." : "";
-  });
+  const [justPaid] = useState(() => new URLSearchParams(window.location.search).get("checkout") === "done");
+  const [late, setLate] = useState(false);
+  const [done, setDone] = useState(() => (new URLSearchParams(window.location.search).get("credits") === "done" ? "Thanks! Your new credits will show here in a moment." : ""));
+  const notice = done || (justPaid ? (plan.paid ? PAID.active : late ? PAID.late : PAID.soon) : "");
 
   useEffect(() => {
     const q = new URLSearchParams(window.location.search);
@@ -120,6 +126,27 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
       live = false;
     };
   }, [sb, ws.id]);
+
+  // Back from Stripe's checkout before we've heard about the payment: look until the plan is there.
+  const waiting = justPaid && !plan.paid;
+  useEffect(() => {
+    if (!waiting) return;
+    let live = true;
+    const read = async () => {
+      if (!live) return "";
+      const u = await callApi<Usage>(sb, "/api/billing/usage", { workspaceId: ws.id });
+      if (live) setUsage(u);
+      return u.plan;
+    };
+    planArrived(read).then((here) => {
+      if (!live) return;
+      if (here) onChanged();
+      else setLate(true);
+    });
+    return () => {
+      live = false;
+    };
+  }, [sb, ws.id, waiting, onChanged]);
 
   const choose = async (p: PaidPlan) => {
     setBusy(p);
@@ -169,7 +196,7 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
           </PageHead>
         );
       })()}
-      {done ? <Notice>{done}</Notice> : null}
+      {notice ? <Notice>{notice}</Notice> : null}
       {error ? <ErrorText>{error}</ErrorText> : null}
       <div className="card pad">
         <div className="sh mb-1">

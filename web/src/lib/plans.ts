@@ -149,6 +149,23 @@ export function effectivePlan(ws: PlanFields, now = Date.now()): PlanState {
   return { plan: "expired", trial: false, daysLeft: 0, paid: false, status, aiAllowance: 0 };
 }
 
+/** How often, and how many times, Billing looks for a plan that was just paid for: about a minute. */
+const PLAN_CHECKS = 30;
+const PLAN_CHECK_MS = 2_000;
+
+/**
+ * Waits for a plan that was just paid for: Stripe tells us about it a moment after it sends the owner back. Reads the
+ * plan until it's a paid one. False when it's still not there after every try. A read that fails counts as one try.
+ */
+export async function planArrived(read: () => Promise<string>, o: { tries?: number; sleep?: (ms: number) => Promise<void> } = {}): Promise<boolean> {
+  const sleep = o.sleep ?? ((ms) => new Promise<void>((r) => setTimeout(r, ms)));
+  for (let i = o.tries ?? PLAN_CHECKS; i > 0; i--) {
+    if (isPaidPlan(await read().catch(() => null))) return true;
+    if (i > 1) await sleep(PLAN_CHECK_MS);
+  }
+  return false;
+}
+
 /** Whether the workspace ever picked a plan. One whose first payment never went through doesn't count. */
 export const hadPlan = (ws: PlanFields): boolean => isPaidPlan(ws.plan) && !ws.status?.startsWith("incomplete");
 

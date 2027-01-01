@@ -1,7 +1,8 @@
-import { customerFor, syncSubscription } from "@/lib/billing";
-import { firstChargeAt, isPaidPlan, lookupKey } from "@/lib/plans";
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { closeCheckout, closeOldCheckouts, customerFor, liveSubscription, syncSubscription } from "@/lib/billing";
+import { firstChargeAt, isPaidPlan, lookupKey, type PaidPlan } from "@/lib/plans";
 import { adminClient, requireRole } from "@/lib/serverAuth";
-import { getSubscription, originOf, priceFor, PAYMENTS_OFF, stripe, stripeReady, type Subscription } from "@/lib/stripe";
+import { originOf, priceFor, PAYMENTS_OFF, stripe, stripeReady, type Subscription } from "@/lib/stripe";
 import { routeError } from "@/lib/routeError";
 
 // Pick or change a plan. Owner only. Copied from Arrowsterr's checkout route.
@@ -24,28 +25,14 @@ export async function POST(request: Request) {
     const price = await priceFor(lookupKey(plan));
     const origin = originOf(request);
 
-    // Already paying: swap the price on the live subscription.
-    if (ws.stripe_subscription_id) {
-      const sub = await getSubscription(ws.stripe_subscription_id).catch(() => null);
-      if (sub && !["canceled", "incomplete_expired"].includes(sub.status)) {
-        const item = sub.items.data[0];
-        // A downgrade scheduled from the portal would switch the plan back at the end of the period. Picking a plan here replaces it.
-        const schedule = typeof sub.schedule === "string" ? sub.schedule : sub.schedule?.id;
-        if (schedule) await stripe("POST", `subscription_schedules/${schedule}/release`);
-        const updated = await stripe<Subscription>("POST", `subscriptions/${sub.id}`, {
-          items: [{ id: item.id, price: price.id }],
-          proration_behavior: "always_invoice",
-          cancel_at_period_end: false,
-          metadata: { workspace_id: ws.id },
-        });
-        await syncSubscription(db, updated);
-        return Response.json({ changed: true, plan });
-      }
-    }
+    // Already paying: swap the price on the live subscription. Stripe is asked, because its message about a new
+    // subscription can arrive late. When it can't answer, this stops, so nobody ends up with two.
+    const paying = await liveSubscription(ws.id, ws);
+    if (paying) return await change(db, ws.id, paying, price.id, plan);
 
     const customer = await customerFor(db, ws, auth.user.email);
     const firstCharge = firstChargeAt(ws);
-    const session = await stripe<{ url: string }>("POST", "checkout/sessions", {
+    const session = await stripe<{ id: string; url: string }>("POST", "checkout/sessions", {
       mode: "subscription",
       customer,
       client_reference_id: ws.id,
@@ -58,8 +45,31 @@ export async function POST(request: Request) {
       success_url: `${origin}/billing?checkout=done`,
       cancel_url: `${origin}/billing`,
     });
+    // Only this checkout stays open. One paid in another tab in the meantime counts: this one closes and that plan changes.
+    await closeOldCheckouts(customer, session.id);
+    const paid = await liveSubscription(ws.id, { ...ws, stripe_customer_id: customer });
+    if (paid) {
+      await closeCheckout(session.id);
+      return await change(db, ws.id, paid, price.id, plan);
+    }
     return Response.json({ url: session.url });
   } catch (e) {
     return routeError(e, "billing-checkout", "We couldn't open checkout. Try again.");
   }
+}
+
+/** Swap the price on a live subscription at once, and save the new plan. */
+async function change(db: SupabaseClient, workspaceId: string, sub: Subscription, price: string, plan: PaidPlan) {
+  const item = sub.items.data[0];
+  // A downgrade scheduled from the portal would switch the plan back at the end of the period. Picking a plan here replaces it.
+  const schedule = typeof sub.schedule === "string" ? sub.schedule : sub.schedule?.id;
+  if (schedule) await stripe("POST", `subscription_schedules/${schedule}/release`);
+  const updated = await stripe<Subscription>("POST", `subscriptions/${sub.id}`, {
+    items: [{ id: item.id, price }],
+    proration_behavior: "always_invoice",
+    cancel_at_period_end: false,
+    metadata: { workspace_id: workspaceId },
+  });
+  await syncSubscription(db, updated);
+  return Response.json({ changed: true, plan });
 }
