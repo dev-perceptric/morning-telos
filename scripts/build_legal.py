@@ -8,7 +8,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 BASE = "https://morningtelos.com"
-UPDATED = {"terms": "November 17, 2026", "privacy": "December 28, 2026"}
+UPDATED = {"terms": "November 17, 2026", "privacy": "January 1, 2027"}
 
 HOME = (SITE / "index.html").read_text()
 HEAD = HOME[:HOME.index("<main")]
@@ -66,6 +66,8 @@ PRIVACY = """
 <p>You can see and edit your information in the app, download what you've written, and delete your workspace in Settings. For anything else, email <a href="mailto:meet@morningtelos.com">meet@morningtelos.com</a>.</p>
 <h2>Cookies</h2>
 <p>The app uses one cookie to keep you logged in. Our website doesn't use tracking cookies.</p>
+<h2 id="slack">Telos in Slack</h2>
+<ul><li><b>Only if you connect it:</b> an owner or admin adds Telos to your Slack, and each person links their own account.</li><li><b>What Telos reads:</b> direct messages sent to it, messages that mention it, and replies in threads it's already part of. Claude reads those replies to tell which ones are meant for Telos. The ones that aren't stay in our server's memory for a day at most, so Telos can follow the thread, and never go in our database.</li><li><b>What we keep:</b> messages to Telos and its answers are saved as chats in your workspace. We also save your Slack's connection key, encrypted, along with the name of your Slack and the IDs of linked accounts.</li><li><b>What we don't save:</b> Slack also sends us the other messages in channels you add Telos to. We drop them, and they're never saved or sent to Claude.</li><li><b>When you disconnect:</b> we delete the connection and the account links. Your chats stay in your workspace until you delete them.</li></ul>
 <h2 id="chrome-extension">The Chrome extension</h2>
 <ul><li><b>Only on your click:</b> it reads a web page only when you click a button or a right-click item in it, never in the background.</li><li><b>What it sends:</b> what you chose to share (the page's address, title and words, text you selected, a screenshot if you asked for one, or the open email in Gmail) goes to your own workspace, where Telos uses it to answer you.</li><li><b>What we keep:</b> page text is saved with your chat, like any message, and is deleted with it. Screenshots are used for that one answer and are not stored.</li><li><b>What it never reads:</b> pages with a password box, bank and payment pages, password managers and Chrome's own pages.</li><li><b>What it never does:</b> it never clicks, submits or sends anything on a page. You send every email yourself.</li><li><b>Sign-in:</b> you sign in on chat.morningtelos.com. The extension keeps its sign-in in its own storage, and Sign out removes it.</li></ul>
 """

@@ -68,7 +68,7 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
     items: [
       { id: "account", label: "Account", icon: "user", sub: "Who you are signed in as." },
       { id: "notifications", label: "Notifications", icon: "bell", sub: "Which emails you get from us.", ownerOnly: true },
-      { id: "text", label: "Text Telos", icon: "message", sub: "Reach Telos by text or Telegram, and hear back when something needs you.", need: "chat" },
+      { id: "text", label: "Text Telos", icon: "message", sub: "Reach Telos in Slack, by text or on Telegram.", need: "chat" },
     ],
   },
   {
