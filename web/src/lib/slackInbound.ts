@@ -12,6 +12,7 @@
 import type { ChatEvent } from "./agentLoop.ts";
 import type { Role } from "./alerts.ts";
 import { channelTurn } from "./channelTurn.ts";
+import { cutText } from "./cutText.ts";
 import type { JobResult } from "./jobs.ts";
 import { BOT, linkCodeIn, SLACK_IN_PER_HOUR, SLACK_THREAD_TITLE, slackAnswer, slackWords, type SlackPlace } from "./slack.ts";
 import { fromSlack, isGone, SLACK_MAX_CHARS, type SlackBot, type SlackConfig, type Spot } from "./slackApi.ts";
@@ -20,7 +21,7 @@ import { AGENTS } from "./team.ts";
 import { linkCodeHash, splitMessage } from "./telegramApi.ts";
 
 const HOUR = 3_600_000;
-const why = (e: unknown) => String((e as Error)?.message ?? e).slice(0, 300);
+const why = (e: unknown) => cutText(String((e as Error)?.message ?? e), 300);
 
 /** A connected Slack: the workspace it belongs to and our bot in it. forget: removes this install, never a newer one. */
 export type SlackTeam = { workspace_id: string; bot_user: string; bot: SlackBot; forget: () => Promise<void> };

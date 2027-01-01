@@ -5,6 +5,7 @@
 //
 // The table and its rules are supabase/023_team_email.sql. Nothing here reads the environment: callers pass it in.
 import { checkFile, MAX_FILES, MESSAGE_MAX_BYTES } from "./attachments.ts";
+import { cutText } from "./cutText.ts";
 import { cleanText, fence, fenceAttr } from "./pageContext.ts";
 
 type Env = Record<string, string | undefined>;
@@ -215,7 +216,7 @@ const PREFIX = /^\s*((re|fwd?|aw|wg|sv|antw)\s*(\[\d+\])?\s*:\s*)+/i;
 
 /** A subject without Re:, Fwd: and the like, on one line. */
 export function cleanSubject(subject: unknown): string {
-  return String(subject ?? "").replace(/[\r\n\t]+/g, " ").replace(PREFIX, "").replace(/\s+/g, " ").trim().slice(0, 300);
+  return cutText(String(subject ?? "").replace(/[\r\n\t]+/g, " ").replace(PREFIX, "").replace(/\s+/g, " ").trim(), 300);
 }
 
 /** True when the email is a forward, so the forwarded text is the point and is kept whole. */
@@ -225,7 +226,7 @@ export const isForward = (subject: unknown) => /^\s*(fwd?|wg)\s*:/i.test(String(
 export function emailThreadTitle(subject: unknown): string {
   const one = cleanSubject(subject) || "Email to Telos";
   if (one.length <= 70) return one;
-  const cut = one.slice(0, 70);
+  const cut = cutText(one, 70);
   const space = cut.lastIndexOf(" ");
   return `${(space > 40 ? cut.slice(0, space) : cut).trim()}...`;
 }
@@ -241,7 +242,7 @@ export function routingText(subject: unknown, body: string): string {
   const lines = body.split("\n");
   const first = lines.findIndex((l) => l.trim());
   const rest = first < 0 ? "" : lines.slice(first + 1).join("\n").replace(/@(?=\w)/g, "");
-  return [cleanSubject(subject), first < 0 ? "" : lines[first], rest].filter(Boolean).join("\n").slice(0, 8000);
+  return cutText([cleanSubject(subject), first < 0 ? "" : lines[first], rest].filter(Boolean).join("\n"), 8000);
 }
 
 // ─────────────── attachments ───────────────

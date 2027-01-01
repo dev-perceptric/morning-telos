@@ -1,6 +1,7 @@
 // Running one claimed job (supabase/006_jobs.sql): pick its handler, then say how the row changes.
 // Pure: the worker route (src/app/api/worker/route.ts) claims the jobs and saves each patch.
 // Copied from Omniscient's runJobs and Arrowsterr's retry_job, with a fixed backoff instead of doubling.
+import { cutText } from "./cutText.ts";
 
 export type Job = { id: number; kind: string; workspace_id: string | null; payload: Record<string, unknown>; attempts: number; max_attempts: number };
 
@@ -17,7 +18,7 @@ export const backoffMs = (attempt: number) => BACKOFF_MS[Math.min(Math.max(1, Ma
 export type JobPatch = { done_at?: string; run_at?: string; attempts?: number; locked_until: null; last_error: string | null };
 export type JobOutcome = { outcome: "done" | "retry" | "failed"; patch: JobPatch; error?: string };
 
-const short = (s: string) => s.replace(/\s+/g, " ").trim().slice(0, 1000);
+const short = (s: string) => cutText(s.replace(/\s+/g, " ").trim(), 1000);
 
 /**
  * Runs the job's handler and returns the change to save. A handler that throws counts as a hiccup. The claim already

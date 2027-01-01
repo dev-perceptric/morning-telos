@@ -5,6 +5,7 @@
 // STOP and HELP words, quiet hours, and fitting an answer into a text.
 //
 // The tables and their rules are supabase/049_sms.sql. Nothing here reads the environment: callers pass it in.
+import { cutText } from "./cutText.ts";
 import { parseMarkdown, plainText, type Block, type Inline, type List } from "./markdown.ts";
 
 type Env = Record<string, string | undefined>;
@@ -251,7 +252,7 @@ const SENTENCE_END = /[.!?](?=\s)/g;
 /** Cuts text to at most `max` characters at the last sentence end, else the last space, with "..." when cut. */
 export function trimTo(text: string, max: number): string {
   if (text.length <= max) return text;
-  const room = text.slice(0, max - "...".length);
+  const room = cutText(text, max - "...".length);
   const ends = [...room.matchAll(SENTENCE_END)].map((m) => (m.index ?? 0) + 1);
   const lastEnd = ends.at(-1) ?? 0;
   const half = Math.floor(max / "xx".length);
@@ -274,9 +275,9 @@ export function splitText(text: string, segments = TEXT_MAX_SEGMENTS): string[] 
   if (!t) return [];
   if (segmentsOf(t).segments <= segments) return [t];
   const max = fits(t, segmentRoom(segments, segmentsOf(t).gsm), segments);
-  const head = t.slice(0, max);
+  const head = cutText(t, max);
   const at = Math.max(head.lastIndexOf("\n"), head.lastIndexOf(" "));
-  const cut = at > 0 ? at : max;
+  const cut = at > 0 ? at : head.length;
   return [t.slice(0, cut).trim(), ...splitText(t.slice(cut), segments)];
 }
 

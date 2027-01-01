@@ -4,6 +4,7 @@
 // When one person started the thread by asking the team and nobody else spoke, a reply is for the team without a check.
 // Pure: the call comes in as a function, (src/lib/quickAsk.ts). src/lib/slackServer.ts wires it.
 import type Anthropic from "@anthropic-ai/sdk";
+import { cutText } from "./cutText.ts";
 import { QUICK_MODEL, type QuickAsk, type QuickParams } from "./quickAsk.ts";
 
 /** One message in the thread. by: the Slack account that wrote it, "team" for the team's answer, null when unknown. */
@@ -44,7 +45,7 @@ const SCHEMA = {
 
 const clip = (s: string, n: number) => {
   const one = s.replace(/\s+/g, " ").trim();
-  return one.length > n ? `${one.slice(0, n - 3)}...` : one;
+  return one.length > n ? `${cutText(one, n - 3)}...` : one;
 };
 
 /** The request. People are Person 1, Person 2: who said what matters here, their names don't. */
