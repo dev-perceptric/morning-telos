@@ -16,7 +16,7 @@ import { Icon } from "./icons";
 import { MeetingDetail } from "./MeetingNotes";
 import { navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { Drawer, Empty, ErrorText, Initials, ListHead, PageHead, Section } from "./ui";
+import { Drawer, Empty, ErrorText, ListHead, PageHead, Section } from "./ui";
 
 const LIST_LIMIT = 500;
 const ITEM_LIMIT = 500;
@@ -74,7 +74,7 @@ function SpaceList({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
         {rows?.length ? <ListHead cols={["Client", "Updated"]} /> : null}
         {rows?.map((s) => (
           <button key={s.id} type="button" className="row" onClick={() => navigate(`/spaces/${s.id}`)}>
-            <Initials name={s.name} />
+            <Icon name="building" />
             <span className="main">
               <b>{s.name}</b>
               <small>{s.about || reach(s) || "No details yet"}</small>

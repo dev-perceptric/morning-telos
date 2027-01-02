@@ -150,13 +150,28 @@ button.mono-chip:hover{color:var(--ink);background:var(--sunk-2)}
 .rt-row .lhead{display:none}
 .card.list:has(.rt-row) .lhead span:last-child,.rt-row>.rt-act,.rt-row>.status{width:46px;justify-content:flex-end}
 .card.list>.rt-row{align-items:center}
-.initials,.daybox{flex:none;display:grid;place-items:center;width:36px;height:36px;font-size:12px;font-weight:600;background:var(--sunk);color:var(--ink-2);box-shadow:inset 0 0 0 1px var(--line)}
-.daybox{align-content:center;width:42px;height:42px;font-size:16px;line-height:1.1;letter-spacing:-.02em}
-.daybox small{font-size:10.5px;font-weight:500;letter-spacing:0;color:var(--clay-2)}
+.daybox{flex:none;display:grid;width:30px;font-size:18px;font-weight:600;line-height:1.15;letter-spacing:-.02em;text-align:center;color:var(--ink)}
+.daybox small{font-size:11px;font-weight:500;letter-spacing:0;color:var(--clay-2)}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
 .cols>.cols-side{grid-column:2;grid-row:1}
 .cols>:not(.cols-side){grid-column:1;grid-row:1}
 .cols .cell{width:52px;text-align:right}
+.intg-dot{--i:var(--i-check-circle);width:15px;height:15px}
+:has(>.intg-dot){flex-wrap:nowrap}
+.chan-wait span{--i:var(--i-clock);width:14px;height:14px;background:var(--clay-2)}
+.card.list>.row>.ico:first-child{color:var(--ink-3);flex:none}
+/* Tabs in a page's title bar, and the booking rules: one setting to a line. */
+.view>.ph:first-child:has(+.ph-tabs){margin-bottom:0;padding-bottom:10px}
+.view>.ph:first-child:has(+.ph-tabs):before{border-bottom:0}
+.ph-tabs{margin:0 0 28px;border-image:linear-gradient(var(--surface) calc(100% - 1px),var(--line-2) 0) fill 0/0/0 100vmax}
+.rule{display:grid;grid-template-columns:220px minmax(0,1fr);align-items:center;gap:16px;min-height:68px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.rule b{font-size:14px;font-weight:600}
+.rule>:not(b){justify-self:start}
+.rule .pick{margin:0}
+.rule-hours{display:flex;align-items:center;gap:10px;color:var(--ink-3)}
+.rule-hours .inp{width:140px}
+.rule-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:12px;padding:12px 20px;background:var(--panel)}
+.rule-foot>*{margin:0}
 /* What is waiting, under the message box on Home. */
 .glance{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-top:40px;border:1px solid var(--line-2);background:var(--surface)}
 .glance a{display:grid;gap:10px;padding:16px 18px;transition:background .15s}
@@ -185,6 +200,8 @@ button.mono-chip:hover{color:var(--ink);background:var(--sunk-2)}
   .view>.ph:first-child h1{font-size:26px}
   .subnav{margin:-18px auto 20px;padding-top:4px}
   .lhead{display:none}
+  .rule{grid-template-columns:minmax(0,1fr);gap:10px;padding:14px 16px}
+  .rule-hours .inp{width:128px}
   .cell{width:auto}
   .glance{margin-top:24px}
   .glance a{padding:14px 12px}

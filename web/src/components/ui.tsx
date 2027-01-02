@@ -83,16 +83,6 @@ export function Section({ title, num, more, className = "", children }: { title:
   );
 }
 
-/** A client or a person in a list: the first letters of their name in a square. */
-export function Initials({ name }: { name: string }) {
-  const words = name.replace(/[^\p{L}\p{N}\s]/gu, "").split(/\s+/).filter(Boolean);
-  return (
-    <span className="initials" aria-hidden="true">
-      {words.slice(0, 2).map((w) => [...w][0]).join("").toUpperCase() || "?"}
-    </span>
-  );
-}
-
 /** The names of a list's columns, over its rows. Hidden on a phone, where each row stacks. */
 export function ListHead({ cols }: { cols: string[] }) {
   return (

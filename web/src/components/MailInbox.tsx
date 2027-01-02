@@ -14,7 +14,7 @@ import { SPACE_COLUMNS, spaceFor, type Space } from "@/lib/spaces";
 import { can } from "@/lib/workspace";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
-import { Icon } from "./icons";
+import { Icon, type IconName } from "./icons";
 import { callApi, message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
 import { Drawer, Dropdown, Empty, ErrorText, Notice, PageHead, Switch } from "./ui";
@@ -26,6 +26,8 @@ const REFRESH_MS = 60_000;
 const CHECKING_MS = 5_000;
 const TAG: Partial<Record<Label, string>> = { reply: "tag clay", waiting: "tag clay", done: "tag green" };
 const appName = (id: MailApp) => MAIL_APPS.find((a) => a.id === id)!.name;
+
+const TAB_ICONS: Record<Label | "all", IconName> = { reply: "reply", waiting: "clock", meeting: "calendar", fyi: "eye", update: "bell", marketing: "megaphone", done: "tick", all: "inbox" };
 
 /** What the sign-in page came back with (/inbox?app=connected, or app=error&reason=...). */
 function backFrom(search: string): { note: string; problem: string } {
@@ -202,7 +204,7 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
             <nav className="ib-tabs" aria-label="Labels">
               {tabs.map((t) => (
                 <button key={t.v} type="button" className="ib-tab" aria-pressed={view === t.v} onClick={() => setView(t.v)}>
-                  <i style={{ background: LABELS.find((l) => l.id === t.v)?.bg }} />
+                  <Icon name={TAB_ICONS[t.v]} small />
                   {t.t}
                   <span>{t.n}</span>
                 </button>

@@ -13,7 +13,7 @@ import { HestiaInbox } from "./Inbox";
 import { Icon } from "./icons";
 import { navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { ErrorText, Initials, PageHead, Section, Switch } from "./ui";
+import { ErrorText, PageHead, Section, Switch } from "./ui";
 
 const READY_LIMIT = 50;
 const REFRESH_MS = 60_000;
@@ -86,7 +86,7 @@ export function EmailWriterPage({ sb, ws, userId, onStart, onAsk }: { sb: Supaba
         <div className="card list">
           {(ready ?? []).map((t) => (
             <button key={t.id} type="button" className="row" onClick={() => navigate(`/inbox?email=${t.id}`)}>
-              <Initials name={t.person_name || t.person_email} />
+              <Icon name="mail" />
               <span className="main">
                 <b>{t.person_name || t.person_email}</b>
                 <small className="wrap">{t.subject || "(No subject)"}</small>

@@ -74,6 +74,8 @@ const PATHS = {
   down: <path d="m7 10 5 5 5-5" />,
   up: <path d="M12 19V5M5 12l7-7 7 7" />,
   arrow: <path d="M5 12h14M13 6l6 6-6 6" />,
+  reply: <path d="M9.5 6 4 11.5 9.5 17M4.5 11.5H14a6 6 0 0 1 6 6V19" />,
+  megaphone: <path d="M4 10v4h3.5L17 18.5v-13L7.5 10H4ZM8 14l1.5 5.5h2.5L11 15.6M20 10v4" />,
   tick: <path d="M5 12.5 10 17.5 19 7" />,
   close: <path d="M6 6l12 12M18 6 6 18" />,
   alert: (

@@ -362,11 +362,25 @@ function MeetingDrawer({
 
 /** The Scheduling Assistant: meetings and invites, then the hours Telos may book in. */
 export function SchedulingPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Workspace; onAsk: (text?: string) => void }) {
+  const [tab, setTab] = useState<"calendar" | "rules">("calendar");
   return (
     <>
       <PageHead title="Scheduling Assistant" />
-      <HoraMeetings sb={sb} ws={ws} editor={can(ws.role, "chat")} onAsk={onAsk} />
-      <BookingRules sb={sb} ws={ws} admin={can(ws.role, "changeTeam")} />
+      <div className="tabs ph-tabs" role="tablist" aria-label="Scheduling Assistant">
+        <button type="button" role="tab" aria-selected={tab === "calendar"} onClick={() => setTab("calendar")}>
+          Calendar
+        </button>
+        <button type="button" role="tab" aria-selected={tab === "rules"} onClick={() => setTab("rules")}>
+          Booking rules
+        </button>
+      </div>
+      {/* Both stay on the page, so rules not saved yet are still there after a look at the calendar. */}
+      <div role="tabpanel" hidden={tab !== "calendar"}>
+        <HoraMeetings sb={sb} ws={ws} editor={can(ws.role, "chat")} onAsk={onAsk} />
+      </div>
+      <div role="tabpanel" hidden={tab !== "rules"}>
+        <BookingRules sb={sb} ws={ws} admin={can(ws.role, "changeTeam")} />
+      </div>
     </>
   );
 }
@@ -416,13 +430,9 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
   }
 
   return (
-    <section className="sec">
-      <div className="sh">
-        <h2>Booking rules</h2>
-      </div>
-      <div className="card book-r">
-        <div className="po-f">
-          <label>Days</label>
+      <div className="card list">
+        <div className="rule">
+          <b>Days</b>
           <div className="pick" role="group" aria-label="Days Telos books meetings">
             {DAY_NAMES.map((n, i) => {
               const on = rules.days.includes(i + 1);
@@ -433,18 +443,17 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
               );
             })}
           </div>
-          <div className="row3">
-            <div>
-              <label htmlFor="b-start">From</label>
-              <input id="b-start" type="time" value={rules.start} disabled={!admin} onChange={(e) => set({ start: e.target.value })} />
-            </div>
-            <div>
-              <label htmlFor="b-end">To</label>
-              <input id="b-end" type="time" value={rules.end} disabled={!admin} onChange={(e) => set({ end: e.target.value })} />
-            </div>
-            <div />
-          </div>
-          <label>Meeting length</label>
+        </div>
+        <div className="rule">
+          <b>Hours</b>
+          <span className="rule-hours">
+              <input id="b-start" className="inp" aria-label="From" type="time" value={rules.start} disabled={!admin} onChange={(e) => set({ start: e.target.value })} />
+              to
+              <input id="b-end" className="inp" aria-label="To" type="time" value={rules.end} disabled={!admin} onChange={(e) => set({ end: e.target.value })} />
+          </span>
+        </div>
+        <div className="rule">
+          <b>Meeting length</b>
           <span className="seg" role="radiogroup" aria-label="Meeting length">
             {LENGTHS.map((n) => (
               <button key={n} type="button" role="radio" aria-checked={rules.length === n} disabled={!admin} onClick={() => set({ length: n })}>
@@ -452,7 +461,9 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
               </button>
             ))}
           </span>
-          <label className="mt-3">Gap between meetings</label>
+        </div>
+        <div className="rule">
+          <b>Gap between meetings</b>
           <span className="seg" role="radiogroup" aria-label="Gap between meetings">
             {GAPS.map((n) => (
               <button key={n} type="button" role="radio" aria-checked={rules.gap === n} disabled={!admin} onClick={() => set({ gap: n })}>
@@ -461,19 +472,18 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
             ))}
           </span>
         </div>
-        {problem ? <ErrorText>{problem}</ErrorText> : null}
-        {error ? <ErrorText>{error}</ErrorText> : null}
-        {note ? <Notice>{note}</Notice> : null}
-        {admin ? (
-          <div className="po-foot">
+        <div className="rule-foot">
+          {problem ? <ErrorText>{problem}</ErrorText> : null}
+          {error ? <ErrorText>{error}</ErrorText> : null}
+          {note ? <Notice>{note}</Notice> : null}
+          {admin ? (
             <button type="button" className="btn primary sm" disabled={busy || Boolean(problem)} onClick={save}>
               Save rules
             </button>
-          </div>
-        ) : (
-          <p className="hint-s">Owners and admins can change these.</p>
-        )}
+          ) : (
+            <p className="hint-s">Owners and admins can change these.</p>
+          )}
+        </div>
       </div>
-    </section>
   );
 }
