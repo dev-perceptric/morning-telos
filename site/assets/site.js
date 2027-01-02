@@ -417,3 +417,10 @@
     });
   });
 })();
+
+// The chat with our team, on every page (chat.js).
+(() => {
+  const s = document.createElement('script');
+  s.src = '/assets/chat.js';
+  document.head.append(s);
+})();

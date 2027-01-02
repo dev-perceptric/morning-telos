@@ -41,6 +41,7 @@ const PATHS = {
       <path d="M2 10h20M6 15h4" />
     </>
   ),
+  chat: <path d="M4 5h16v11h-9l-4.5 4v-4H4Z" />,
   gear: (
     <>
       <circle cx="12" cy="12" r="3" />

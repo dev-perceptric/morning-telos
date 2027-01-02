@@ -17,6 +17,7 @@ import { routePath, wantsSignup, withoutSignup, WORK, type Route } from "@/lib/r
 import { getSupabase, signOutNow, type SupaConfig } from "@/lib/supa";
 import { cleanLink, LINK_NOTICES, readLink } from "@/lib/authLinks";
 import { cleanWebsite } from "@/lib/signup";
+import { openSupportChat, resumeSupportChat } from "@/lib/supportChat";
 import { can, inviteTokenFromPath, roleLabel } from "@/lib/workspace";
 import { effectivePlan, PLANS } from "@/lib/plans";
 import { CONNECT_KEY, connectQuery } from "@/lib/mcpConnect";
@@ -649,6 +650,7 @@ function focusComposer() {
 function WorkspaceButton({ list, ws, onPick, email, onLogout }: { list: Workspace[]; ws: Workspace; onPick: (id: string) => void; email: string; onLogout: () => void }) {
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
+  useEffect(() => resumeSupportChat({ email }), [email]);
   useEffect(() => {
     if (!open) return;
     const away = (e: MouseEvent) => !box.current?.contains(e.target as Node) && setOpen(false);
@@ -721,6 +723,17 @@ function WorkspaceButton({ list, ws, onPick, email, onLogout }: { list: Workspac
           <Icon name="card" small />
           Plans &amp; billing
         </a>
+        <button
+          type="button"
+          role="menuitem"
+          onClick={() => {
+            setOpen(false);
+            void openSupportChat({ email });
+          }}
+        >
+          <Icon name="chat" small />
+          Chat with us
+        </button>
         <div className="dd-sep" />
         <button
           type="button"
