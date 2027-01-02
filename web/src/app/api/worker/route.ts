@@ -10,7 +10,7 @@ import { goalJobHandlers } from "@/lib/goalsServer";
 import type { Handler, Job } from "@/lib/jobs";
 import { LEASE, runClaimed, type ClaimedJob } from "@/lib/jobsServer";
 import { lifecycleEmailsHandler } from "@/lib/lifecycleDb";
-import { mailJobHandlers } from "@/lib/mailServer";
+import { dropJobHandlers } from "@/lib/composio/store";
 import { meetingJobHandlers } from "@/lib/meetingServer";
 import { partnerFor, type Product } from "@/lib/partner";
 import { provision, type ServicePatch, type ServiceStatus } from "@/lib/provision";
@@ -49,8 +49,6 @@ export const dynamic = "force-dynamic";
 const CONCURRENCY = 4;
 /** No new job starts after this long, so a tick ends before the cron's own limit of 280 seconds. */
 const CLAIM_FOR_MS = 120_000;
-/** Inboxes queued per tick. Other jobs wait behind them, so it stays small. */
-const MAILBOXES = 25;
 
 type ServiceRow = { product: Product; status: ServiceStatus };
 
@@ -80,8 +78,8 @@ function handlers(db: SupabaseClient): Record<string, Handler> {
     ...slackJobHandlers(db, { client: teamClient, log: (m) => warn(m, "slack") }, appUrl()),
     // Every 30 minutes: new call transcripts in Google Meet and Zoom become meeting notes (src/lib/meetingSync.ts).
     ...meetingJobHandlers(db, { log: (m) => warn(m, "meeting_sync") }),
-    // Every 5 minutes: each person's own inbox is sorted and gets reply drafts (src/lib/mailSync.ts).
-    ...mailJobHandlers(db, { log: (m) => warn(m, "mailbox_sync") }),
+    // An app's sign-in that couldn't be removed at Composio right away (src/lib/composio/store.ts).
+    ...dropJobHandlers(),
     provision: async (job) => {
       const ws = job.workspace_id;
       if (!ws) return { status: "failed", error: "A provision job needs a workspace." };
@@ -148,10 +146,6 @@ export async function POST(request: Request) {
   // Every 30 minutes, each workspace with Google Meet or Zoom connected looks for new transcripts (supabase/048_meeting_notes.sql).
   const meetings = await db.rpc("queue_meeting_checks");
   if (meetings.error) warn(/queue_meeting_checks/.test(meetings.error.message) ? "Run supabase/048_meeting_notes.sql in Supabase." : `Meeting checks: ${meetings.error.message}`, "meeting_sync");
-
-  // Every 5 minutes, each connected inbox reads its new email, a few inboxes a tick (supabase/066_mail_sync.sql).
-  const mailboxes = await db.rpc("queue_mailbox_syncs", { p_max: MAILBOXES });
-  if (mailboxes.error) warn(mailboxes.error.message.includes("queue_mailbox_syncs") ? "Run supabase/058_mailboxes.sql in Supabase." : `Inboxes: ${mailboxes.error.message}`, "mailbox_sync");
 
   // Every 5 minutes, while any member has a text alert on, one sms_alerts job (supabase/049_sms.sql).
   const smsAlerts = await db.rpc("queue_sms_alerts");

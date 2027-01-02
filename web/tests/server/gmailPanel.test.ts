@@ -121,7 +121,7 @@ test("only Google's calls for our own add-on get in", async () => {
 test("whose panel it is comes from their Google token, and only the person who connected that Gmail sees anything", async () => {
   assert.match((await call({ person: token({ ...PERSON, aud: "999-x.apps.googleusercontent.com" }) })).card, /didn't tell us who you are/);
   assert.match((await call({ person: token(PERSON, stranger.privateKey) })).card, /didn't tell us who you are/);
-  assert.match((await call({ person: token({ ...PERSON, email: "eve@evil.test" }) })).card, /Connect this Gmail in Morning Telos first/);
+  assert.match((await call({ person: token({ ...PERSON, email: "eve@evil.test" }) })).card, /This Gmail isn't connected to Morning Telos/);
   db.tables.mailboxes.push({ ...db.tables.mailboxes[0], id: "b2", workspace_id: OTHER, user_id: "someone-else" });
   assert.match((await call()).card, /More than one person connected this Gmail/);
   assert.equal(gmailCalls, 0);

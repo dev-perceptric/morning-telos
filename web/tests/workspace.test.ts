@@ -42,7 +42,6 @@ test("which roles can do which workspace action", () => {
     viewApps: ["owner", "admin", "editor", "viewer"],
     connectApps: ["owner", "admin"],
     editMeetings: ["owner", "admin", "editor"],
-    connectInbox: ["owner", "admin", "editor"],
     editSpaces: ["owner", "admin", "editor"],
   };
   assert.deepEqual(Object.keys(expected).sort(), Object.keys(NEEDS).sort());
@@ -156,7 +155,6 @@ test("page routes", () => {
     { page: "approvals", id: 42 },
     { page: "home" },
     { page: "chats" },
-    { page: "inbox" },
     { page: "spaces", id: null },
     { page: "spaces", id: thread },
     { page: "thread", id: null },

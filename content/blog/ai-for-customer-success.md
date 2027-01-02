@@ -143,7 +143,7 @@ Tip: take out names before you share comments widely. Customers told you, and th
 
 [Morning Telos](/solutions/customer-success/) is an AI assistant for the whole company. For a customer success team, Telos keeps a Space for each customer with their emails, meetings and to-dos, writes up calls and drafts check-ins. You approve messages before customers see them. It also handles email, meetings and reports for the rest of the business, which helps when the customer success team is also half the support team.
 
-![Morning Telos inbox with customer emails sorted and a reply drafted for one of them (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
 It doesn't track clicks inside your product or produce a health score out of the box. [Vitally](https://www.vitally.io/) is a customer success platform that brings product usage, conversations and tasks together, and it's worth a look as your account list grows.
 

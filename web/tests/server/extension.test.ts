@@ -116,7 +116,7 @@ const connect = (user: string | null, origin: string | null = "https://app.test"
   ext.POST(new Request("https://app.test/api/extension/connect", { method: "POST", headers: headers(user, origin), body: "{}" }), { params: Promise.resolve({ action: "connect" }) });
 
 const space = async (user: string | null, more: Record<string, unknown> = {}, origin: string | null = OURS) => {
-  const mail = { people: [{ name: "Ana", email: "ana@anasbakery.com" }, { name: "Bo Diaz", email: "Bo@acme.com" }], subject: "Cake", thread: "t1" };
+  const mail = { people: [{ name: "Ana", email: "ana@anasbakery.com" }, { name: "Bo Diaz", email: "Bo@acme.com" }], subject: "Cake" };
   const res = await ext.POST(new Request("https://app.test/api/extension/space", { method: "POST", headers: headers(user, origin), body: JSON.stringify({ workspaceId: WS, ...mail, ...more }) }), { params: Promise.resolve({ action: "space" }) });
   return { status: res.status, cors: res.headers.get("access-control-allow-origin"), body: (await res.json()) as ExtensionSpace & { error?: string } };
 };
@@ -131,8 +131,6 @@ function withSpaces(t: TestContext) {
       { id: TODO, workspace_id: WS, space_id: SPACE, kind: "todo", title: "Send prices", body: "", who: "Ana", done: false, at: "2026-12-20" },
       { id: THEIR_TODO, workspace_id: OTHER, space_id: "s2", kind: "todo", title: "Theirs", body: "", who: null, done: false, at: "2026-12-20" },
     ],
-    mailboxes: [{ id: "b1", workspace_id: WS, user_id: "editor1", address: "ana@anasbakery.com" }],
-    mail_threads: [{ mailbox_id: "b1", external_id: "t1", label: "reply", summary: "Asks for a price.", last_at: "2026-12-25T10:00:00Z" }],
   });
   db.rpcs.space_meetings = () => [{ workspace_id: WS, title: "Call", summary: "They want 40 a week.", started_at: "2026-12-24T10:00:00Z", created_at: "2026-12-24" }];
   db.rpcs.space_leads = () => [{ workspace_id: WS, name: "Bo Diaz", next_step: "Send the quote" }];
@@ -147,8 +145,6 @@ test("space: the client's Space for an open email, for staff, from this workspac
   assert.deepEqual([status, cors], [200, OURS]);
   assert.deepEqual(body, {
     person: { name: "Bo Diaz", email: "bo@acme.com" },
-    label: "To reply",
-    summary: "Asks for a price.",
     space: { id: SPACE, name: "Acme", about: "Pastries on Mondays." },
     todos: [{ id: TODO, title: "Send prices", who: "Ana" }],
     meeting: { at: "2026-12-24T10:00:00Z", text: "They want 40 a week." },
@@ -156,19 +152,19 @@ test("space: the client's Space for an open email, for staff, from this workspac
     shared: false,
     canEdit: true,
   });
-  const none = (await space("editor1", { people: [{ name: "", email: "new@else.com" }], thread: "" })).body;
-  assert.deepEqual([none.space, none.person.email, none.summary], [null, "new@else.com", ""]);
+  const none = (await space("editor1", { people: [{ name: "", email: "new@else.com" }], })).body;
+  assert.deepEqual([none.space, none.person.email], [null, "new@else.com"]);
   assert.equal((await space("editor1", { people: ["x", null] })).status, 400);
   assert.equal((await space("owner2")).status, 403, "another workspace's owner");
   assert.equal((await space("editor1", {}, THEIRS)).status, 403, "another extension");
   assert.equal((await space(null)).status, 404);
 });
 
-test("space: adds the subject and summary once, and ticks this Space's to-dos only", async (t) => {
+test("space: adds the subject once, and ticks this Space's to-dos only", async (t) => {
   withSpaces(t);
   assert.equal((await space("editor1", { do: "share" })).body.shared, true);
   await space("editor1", { do: "share" });
-  assert.deepEqual(db.tables.space_items.filter((i) => i.kind === "email").map((i) => [i.workspace_id, i.space_id, i.title, i.body, i.who, i.at]), [[WS, SPACE, "Cake", "Asks for a price.", "Bo Diaz", "2026-12-25T10:00:00Z"]]);
+  assert.deepEqual(db.tables.space_items.filter((i) => i.kind === "email").map((i) => [i.workspace_id, i.space_id, i.title, i.body, i.who]), [[WS, SPACE, "Cake", "", "Bo Diaz"]]);
   await space("editor1", { do: "todo", todo: THEIR_TODO });
   assert.equal(db.tables.space_items.find((i) => i.id === THEIR_TODO)!.done, false);
   assert.deepEqual((await space("editor1", { do: "todo", todo: TODO })).body.todos, []);
@@ -178,7 +174,7 @@ test("space: adds the subject and summary once, and ticks this Space's to-dos on
 test("space: a viewer sees it but can't change it", async (t) => {
   withSpaces(t);
   const { body } = await space("viewer1");
-  assert.deepEqual([body.space?.name, body.canEdit, body.summary], ["Acme", false, ""], "and never another person's email summary");
+  assert.deepEqual([body.space?.name, body.canEdit], ["Acme", false]);
   const before = JSON.stringify(db.tables.space_items);
   for (const what of ["share", "todo"]) assert.equal((await space("viewer1", { do: what, todo: TODO })).status, 403);
   assert.equal(JSON.stringify(db.tables.space_items), before);

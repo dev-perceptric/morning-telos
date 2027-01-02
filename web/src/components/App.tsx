@@ -30,7 +30,6 @@ import { ThreadPage, type StartChat } from "./Chat";
 import { Home } from "./Home";
 import { Icon, Mark, type IconName } from "./icons";
 import { KnowledgeDoor } from "./KnowledgeStart";
-import { MailInboxPage } from "./MailInbox";
 import { MeetingNotesPage } from "./MeetingNotes";
 import { message, navigate, readLocal, useRoute, writeLocal } from "./nav";
 import { AutomationsPage } from "./Automations";
@@ -551,8 +550,6 @@ function Frame2({
               <SettingsPage sb={sb} ws={ws} userId={session.user.id} tab="apps" onChanged={onChanged} onGone={onGone} email={email} name={name} onLogout={logout} onAsk={ask} />
             ) : route.page === "meetings" ? (
               <MeetingNotesPage sb={sb} ws={ws} />
-            ) : route.page === "inbox" ? (
-              <MailInboxPage sb={sb} ws={ws} userId={session.user.id} />
             ) : route.page === "spaces" ? (
               <SpacesPage sb={sb} ws={ws} id={route.id} onAsk={ask} />
             ) : route.page === "billing" ? (
@@ -633,7 +630,7 @@ function Frame2({
 /** Pages that stay on screen when only the id in the address changes, so picking another item doesn't reload the page. */
 const STAY = new Set(["thread", "staff", "approvals"]);
 
-const TITLES: Record<string, string> = { home: "New chat", useCases: "Ideas", chats: "Chats", thread: "Chat", inbox: "Inbox", spaces: "Spaces", knowledge: "Knowledge", automations: "Automations", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
+const TITLES: Record<string, string> = { home: "New chat", useCases: "Ideas", chats: "Chats", thread: "Chat", spaces: "Spaces", knowledge: "Knowledge", automations: "Automations", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
 const pageTitle = (r: Route) => (r.page === "work" ? WORK[r.work].title : TITLES[r.page]);
 
 /** Put the cursor in Home's message box once Home is on screen. */
@@ -760,7 +757,6 @@ const PAGES: PaletteItem[] = [
   { label: "Knowledge", group: "Pages", path: "/knowledge", keywords: "docs" },
   { label: "Memory", group: "Pages", path: "/memory", keywords: "facts" },
   { label: "Meetings", group: "Pages", path: "/meetings", keywords: "calls notes transcript recording zoom meet follow-up" },
-  { label: "Inbox", group: "Pages", path: "/inbox", keywords: "email gmail outlook drafts replies labels" },
   { label: "Spaces", group: "Pages", path: "/spaces", keywords: "clients customers notes shared" },
   { label: "Plans & billing", group: "Pages", path: "/billing", keywords: "plan billing settings" },
   { label: "Account", group: "Pages", path: "/settings/account", keywords: "settings profile password log out" },

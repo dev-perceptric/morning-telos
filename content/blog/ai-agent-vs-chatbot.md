@@ -138,7 +138,7 @@ The price tag usually follows what's being counted, and it helps to turn it into
 
 Telos works on the agent side of this comparison. It sorts Gmail or Outlook, drafts answers from the policies you've given it and shows you each reply before it goes out. Refunds and delicate cases always come to a person.
 
-![The Morning Telos inbox with a customer question on the left and a drafted reply below it (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
 At the bike shop, Telos would draft the note to Priya and could look up her order if the shop's store app is connected. If she mentioned a club that needs 20 pairs, that becomes a sales follow-up in the same place. What it doesn't do is sit on your website as a chat bubble, so a shop that lives on live chat would pair it with a help desk.
 

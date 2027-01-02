@@ -350,7 +350,7 @@ You can keep the reason private. The reader mainly needs to know where their wor
 
 [[MANUAL]]
 
-![Telos lists the emails that need an answer, with a reply drafted for each one, in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
 ## How to Set an Out of Office Message in Gmail
 

@@ -108,7 +108,7 @@ Email is close to a tie. Both sort new messages, draft answers that sound like y
 
 Take a made-up company, Marigold Party Rentals. On Tuesday, a bride-to-be writes: "Is the white tent free on June 12, and does the price include setup?" She has probably sent the same note to two other rental companies. She's wondering who'll answer first, and whether the price will jump later.
 
-Either assistant can draft that answer. In Lindy, it lands in the drafts folder of the person whose inbox it is, and Lindy can text you when something urgent arrives. In Morning Telos, the reply waits beside the message, and the enquiry can also go in a Space for that client. The coworker who drives the van can then see what was promised.
+Either assistant can draft that answer. In Lindy, it lands in the drafts folder of the person whose inbox it is, and Lindy can text you when something urgent arrives. In Morning Telos, the reply waits in the chat for your approval, and the enquiry can also go in a Space for that client. The coworker who drives the van can then see what was promised.
 
 **Better fit:** Lindy for one person's packed inbox. Morning Telos when several people serve the same customers.
 

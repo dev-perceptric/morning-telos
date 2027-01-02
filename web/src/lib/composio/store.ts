@@ -6,8 +6,9 @@
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { isToolkit } from "./catalog.ts";
+import { composioOn, type Net } from "./composio.ts";
 import { dropAccount } from "./connect.ts";
-import type { Net } from "./composio.ts";
+import type { Handler } from "../jobs.ts";
 
 export type ConnRow = { id: string; workspace_id: string; toolkit: string; composio_account: string; status: "active" | "reconnect"; account_label: string | null; connected_by: string | null; created_at: string };
 
@@ -50,12 +51,22 @@ export async function saveConnection(db: SupabaseClient, o: { ws: string; toolki
   return { old: null };
 }
 
-/** Remove an account at Composio now. When it can't be yet, the worker keeps trying (the mailbox_drop job, src/lib/mailServer.ts). */
+/** Remove an account at Composio now. When it can't be yet, the worker keeps trying (the mailbox_drop job below). */
 export async function dropOrQueue(db: SupabaseClient, account: string, o: Net & { log?: (m: string) => void } = {}): Promise<boolean> {
   if (await dropAccount(account, o)) return true;
   const { error } = await db.from("jobs").insert({ kind: "mailbox_drop", payload: { account } });
   if (error) o.log?.(`Removing a Composio account couldn't be queued: ${error.message}`);
   return false;
+}
+
+/** The worker's mailbox_drop job: dropOrQueue asks for it, and so does deleting a saved mailbox (supabase/058_mailboxes.sql). */
+export function dropJobHandlers(o: Net = {}): Record<string, Handler> {
+  return {
+    mailbox_drop: async (job) => {
+      if (!composioOn(o.env)) return { status: "done" };
+      return (await dropAccount(String(job.payload.account), o)) ? { status: "done" } : { status: "retry", error: "Composio didn't remove a disconnected sign-in." };
+    },
+  };
 }
 
 /** Remove one of the workspace's connections here. Returns the row it removed, or null when it was gone. */
@@ -80,7 +91,7 @@ export async function markReconnect(db: SupabaseClient, ws: string, toolkit: str
  * and here. Best effort: Composio being down never stops the close. Returns how many were removed at Composio.
  */
 export async function closeApps(db: SupabaseClient, ws: string, o: Net & { log?: (m: string) => void } = {}): Promise<number> {
-  // The members' own inboxes too. Deleting one queues its sign-out at Composio (supabase/058_mailboxes.sql).
+  // Inboxes members connected before the Inbox page was removed. Deleting one queues its sign-out at Composio (supabase/058_mailboxes.sql).
   const own = await db.from("mailboxes").delete().eq("workspace_id", ws);
   if (own.error) o.log?.(`Inboxes for workspace ${ws} weren't removed at close: ${own.error.message}`);
   let rows: ConnRow[];

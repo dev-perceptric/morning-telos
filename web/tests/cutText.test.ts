@@ -7,7 +7,7 @@ import { titleRequest } from "../src/lib/chatTitle.ts";
 import { runJob } from "../src/lib/jobs.ts";
 import { capText as capDoc } from "../src/lib/knowledge.ts";
 import { capText as capPage } from "../src/lib/pageContext.ts";
-import { gmailMails, readSorted } from "../src/lib/mail.ts";
+import { gmailMails } from "../src/lib/mail.ts";
 import { routineThreadTitle } from "../src/lib/routines.ts";
 import { smsAnswer, splitText, trimTo } from "../src/lib/sms.ts";
 import { cleanSubject, emailThreadTitle, routingText } from "../src/lib/teamEmail.ts";
@@ -35,7 +35,6 @@ const cases: [string, number, (s: string) => string | string[]][] = [
   ["a Telegram message in parts", 4096, (s) => splitMessage(s)],
   ["a naming request", 1197, (s) => JSON.stringify(titleRequest({ message: s + s, reply: s }).messages)],
   ["an inbox subject", 300, (s) => gmailMails({ messages: [{ messageId: "1", threadId: "2", messageTimestamp: "2026-12-01T00:00:00Z", sender: "a@b.co", to: "c@d.co", subject: s }] }, null)[0].subject],
-  ["an inbox summary", 200, (s) => readSorted(JSON.stringify({ emails: [{ n: 1, label: "fyi", summary: s }] }), [{ mine: false }] as never)[0].summary],
 ];
 
 for (const [name, at, cut] of cases) {

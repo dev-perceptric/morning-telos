@@ -20,7 +20,7 @@ offer:
   text: Give your team one assistant with clear steps. Telos drafts, a person approves, and a new automation stays off until someone turns it on.
   points:
   - Emails and posts wait for approval
-  - Each person's inbox stays private to them
+  - Autopilot stays off until you turn it on
   - A role for each teammate
   - One flat price for the whole team
   cta: Start your free trial

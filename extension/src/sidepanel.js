@@ -738,7 +738,7 @@ async function loadSpace(what, todo) {
   }
   if (what === "todo") sp.done.add(todo);
   sp.view = r.data;
-  if (what === "share") say(`Added to ${r.data.space?.name}. Your team sees the subject and summary, never the email.`, "ok");
+  if (what === "share") say(`Added to ${r.data.space?.name}. Your team sees the subject, never the email.`, "ok");
   else render();
 }
 
@@ -758,7 +758,7 @@ function spaceView() {
       "button",
       { type: "button", id: "space", class: "space-t", "aria-expanded": open ? "true" : "false", onclick: toggle },
       h("span", { class: "mono", "aria-hidden": "true", text: [...title][0]?.toUpperCase() ?? "" }),
-      h("span", { class: "grow" }, h("b", { class: "cut", title, text: title }), h("small", { class: "cut", text: v ? [v.space ? name : who.email, v.label, count].filter(Boolean).join(" · ") : "Looking for their Space" })),
+      h("span", { class: "grow" }, h("b", { class: "cut", title, text: title }), h("small", { class: "cut", text: v ? [v.space ? name : who.email, count].filter(Boolean).join(" · ") : "Looking for their Space" })),
       icon(ICONS.down),
     ),
     h("button", { type: "button", class: "icon-btn", "aria-label": "Close", title: "Close", onclick: () => ((S.space = null), render()) }, icon(ICONS.x)),
@@ -786,7 +786,7 @@ function spaceBody(v, todos, ticked, didSome) {
   const body = h(
     "div",
     { class: "space-b" },
-    v.space ? (v.summary ? h("p", { text: v.summary }) : null) : h("p", { text: "No Space yet. Make one to keep this client's notes, to-dos and meetings together for your team." }),
+    v.space ? null : h("p", { text: "No Space yet. Make one to keep this client's notes, to-dos and meetings together for your team." }),
     todos.length ? h("div", { class: "todos" }, todos.map(row)) : didSome ? h("div", { class: "done", key: "all", enter: true }, icon(ICONS.tick), "All to-dos done") : null,
     facts.length ? h("dl", { class: "facts" }, facts.flatMap((f) => [h("dt", { text: f.label }), h("dd", { text: f.text })])) : null,
   );
@@ -797,7 +797,7 @@ function spaceBody(v, todos, ticked, didSome) {
         v.shared
           ? h("span", { class: "done", key: "shared", enter: true }, icon(ICONS.tick), "On the Space")
           : v.canEdit
-            ? btn("share", "Add to Space", () => loadSpace("share"), { cls: "primary", done: "Added", title: "Adds the subject and summary, never the email" })
+            ? btn("share", "Add to Space", () => loadSpace("share"), { cls: "primary", done: "Added", title: "Adds the subject, never the email" })
             : null,
         link(`/spaces/${v.space.id}`, "Open Space"),
       )
