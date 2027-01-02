@@ -21,7 +21,7 @@
     write();
   };
   box.addEventListener('change', write);
-  box.querySelector('.pk-x').addEventListener('click', () => { [from, to] = [to, from]; draw(); });
+  box.querySelector('button.pk-x')?.addEventListener('click', () => { [from, to] = [to, from]; draw(); });
   draw();
 })();
 

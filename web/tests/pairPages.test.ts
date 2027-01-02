@@ -12,7 +12,7 @@ const made = JSON.parse(python("print(json.dumps(b.built()))")) as Record<string
 const main = (html: string) => html.slice(html.indexOf("<main"), html.indexOf("</main>"));
 
 test("the pair pages are the ones the builder makes, in the sitemap, and linked from both apps", () => {
-  assert.ok(Object.keys(made).length >= 3);
+  assert.equal(Object.keys(made).length, 57);
   for (const [path, html] of Object.entries(made)) {
     // The menu is added to every page by build_menu.py, so only the page's own part is compared.
     assert.ok(main(read(`site/${path}/index.html`)) === main(html), `${path}: run python3 scripts/build_solutions.py and scripts/build_menu.py`);
@@ -36,7 +36,7 @@ test("each ready-made job opens the app with its whole message typed in", () => 
 });
 
 test("the build stops when a job uses something the app can't do", () => {
-  const swap = (slug: string) => `p = b.PAIRS[0]; j = p['jobs'][0]; p['jobs'][0] = (*j[:4], ['${slug}', 'SLACK_SEND_MESSAGE'])\ntry: b.check(); print('built')\nexcept AssertionError as e: print(e)`;
-  assert.match(python(swap("GMAIL_READ_MINDS")), /can't be used/);
-  assert.match(python(swap("GMAIL_FETCH_EMAILS")), /start with a trigger/);
+  const swap = (slug: string) => `j = b.PAIRS[0]['jobs'][0]; j[3][0] = (*j[3][0][:2], '${slug}')\ntry: b.check(); print('built')\nexcept AssertionError as e: print(e)`;
+  assert.match(python(swap("READ_MINDS")), /isn't one of Gmail's triggers/);
+  assert.match(python(swap("FETCH_EMAILS")), /isn't one of Gmail's triggers/);
 });
