@@ -71,7 +71,7 @@ function PasswordField({ id, text, value, onChange, autoComplete, autoFocus, met
           onMouseDown={(e) => e.preventDefault()}
           aria-label={shown ? "Hide password" : "Show password"}
           aria-pressed={shown}
-          className="absolute top-1/2 right-2 -translate-y-1/2 rounded-md px-2 py-1 text-[13px] text-ink-3 hover:bg-sunk"
+          className="absolute top-1/2 right-2 -translate-y-1/2 px-2 py-1 text-[13px] text-ink-3 hover:bg-sunk"
         >
           {shown ? "Hide" : "Show"}
         </button>
@@ -79,7 +79,7 @@ function PasswordField({ id, text, value, onChange, autoComplete, autoFocus, met
       {caps ? <p className="mt-1.5 text-[13px] text-amber">Caps Lock is on.</p> : null}
       {meter && value ? (
         <div className="mt-2 flex items-center gap-2">
-          <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-sunk">
+          <div className="h-1.5 flex-1 overflow-hidden bg-sunk">
             <div className={`h-full ${tone}`} style={{ width: `${s.score * 25}%` }} />
           </div>
           <span className="text-[12px] text-ink-3">{s.label}</span>

@@ -30,7 +30,7 @@
 .ask-menu .th-sure button{width:auto;padding:5px 10px;border:1px solid var(--line)}
 .ask-menu .th-sure button.danger{background:var(--red);border-color:var(--red);color:#fff}
 .th-note{font-size:12.5px;color:var(--ink-3);padding:6px 8px 2px;margin:0}
-.th-rename{width:100%;min-width:0;height:30px;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font:inherit;font-size:13.5px;color:var(--ink)}
+.th-rename{width:100%;min-width:0;height:30px;padding:0 8px;border:1px solid var(--line);border-radius:0;background:var(--surface);font:inherit;font-size:13.5px;color:var(--ink)}
 .rc.rc-edit{padding:0 6px;background:none;box-shadow:none}
 .th-rename.th-rename-h{flex:1;height:38px;font:500 20px/1.2 var(--serif)}
 .th-h .th-more-b{margin-left:auto}

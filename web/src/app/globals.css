@@ -11,8 +11,8 @@
 
 /* Morning Telos colors and fonts: the MorningTelos design system (warm neutrals, Claude orange, Inter like Omniscient). Same values as :root in mt.css. */
 @theme {
-  --color-bg: #ffffff;
-  --color-side: #f5f3f2;
+  --color-bg: #f5f3f2;
+  --color-side: #ffffff;
   --color-surface: #ffffff;
   --color-sunk: #f5f3f2;
   --color-sunk-2: #edecea;

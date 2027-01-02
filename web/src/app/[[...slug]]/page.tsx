@@ -13,7 +13,7 @@ export default async function Home() {
       <main className="flex min-h-screen justify-center px-4 py-16">
         <div className="flex w-full max-w-xl flex-col gap-6">
           <p className="text-[15px] font-semibold">Morning Telos</p>
-          <div className="rounded-2xl border border-line bg-surface p-6 shadow-sm">
+          <div className="border border-line bg-surface p-6">
             <h1 className="mb-3 font-serif text-[28px] leading-tight">Finish the server setup</h1>
             {missing.length ? (
               <>

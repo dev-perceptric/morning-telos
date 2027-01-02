@@ -20,8 +20,9 @@ import type { Workspace } from "./Settings";
 import { Drawer, Empty, ErrorText, PageHead } from "./ui";
 
 const LIST_LIMIT = 100;
-const TRANSCRIPT_TYPES = ".txt,.vtt,.srt,text/plain,text/vtt";
-const RECORDING_TYPES = "audio/*,video/*";
+const FILE_TYPES = ".txt,.vtt,.srt,text/plain,text/vtt,audio/*,video/*";
+/** Transcripts are read into the box. Anything else is a recording. */
+const isTranscript = (f: File) => /\.(txt|vtt|srt)$/i.test(f.name) || f.type.startsWith("text/");
 const GAP_PX = 10;
 const TEXT_PX = 180;
 
@@ -231,7 +232,6 @@ function AddNotes({ sb, wsId, onDone }: { sb: SupabaseClient; wsId: string; onDo
   const [busy, setBusy] = useState(false);
   const [problem, setProblem] = useState("");
   const fileRef = useRef<HTMLInputElement>(null);
-  const audioRef = useRef<HTMLInputElement>(null);
 
   const finished = (out: { title?: string; todos?: number; followUpApproval?: number | null }) =>
     onDone(`Notes for "${out.title ?? "your call"}" are ready, with ${out.todos ?? 0} to-dos.${out.followUpApproval ? " Telos's follow-up email is waiting for your approval." : ""}`);
@@ -286,7 +286,7 @@ function AddNotes({ sb, wsId, onDone }: { sb: SupabaseClient; wsId: string; onDo
         Transcript
       </label>
       <textarea id="mt-text" value={text} style={{ minHeight: TEXT_PX }} placeholder={"Ana: Thanks for joining.\nBo: Happy to. Can you send the price list?"} onChange={(e) => setText(e.target.value)} />
-      <p className="hint-s">Paste the transcript, or pick a .txt, .vtt or .srt file. Recordings work too. We never keep the transcript or the recording, only the notes.</p>
+      <p className="hint-s">Paste it here, or upload a transcript or recording. We only keep the notes.</p>
       {problem ? <ErrorText>{problem}</ErrorText> : null}
       <div className="po-foot" style={{ marginTop: GAP_PX }}>
         <button type="button" className="btn primary" disabled={busy || !text.trim()} onClick={fromText}>
@@ -294,35 +294,21 @@ function AddNotes({ sb, wsId, onDone }: { sb: SupabaseClient; wsId: string; onDo
         </button>
         <button type="button" className="btn" disabled={busy} onClick={() => fileRef.current?.click()}>
           <Icon name="file" small />
-          Pick a transcript file
-        </button>
-        <button type="button" className="btn" disabled={busy} onClick={() => audioRef.current?.click()}>
-          <Icon name="mic" small />
-          Upload a recording
+          Upload a file
         </button>
       </div>
       <input
         ref={fileRef}
         type="file"
         className="hidden"
-        accept={TRANSCRIPT_TYPES}
+        accept={FILE_TYPES}
         onChange={async (e) => {
           const f = e.target.files?.[0];
           if (fileRef.current) fileRef.current.value = "";
           if (!f) return;
+          if (!isTranscript(f)) return fromRecording(f);
           setText(await f.text());
           if (!title) setTitle(baseName(f.name));
-        }}
-      />
-      <input
-        ref={audioRef}
-        type="file"
-        className="hidden"
-        accept={RECORDING_TYPES}
-        onChange={(e) => {
-          const f = e.target.files?.[0];
-          if (audioRef.current) audioRef.current.value = "";
-          if (f) fromRecording(f);
         }}
       />
     </div>

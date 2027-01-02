@@ -31,3 +31,9 @@ test("the message box sits flush on the bottom (or on the phone's tab bar), so n
   assert.match(dock, /padding-bottom:/);
   assert.match(mt, /\.dock\{bottom:calc\(var\(--tab-h\) \+ env\(safe-area-inset-bottom\)\);padding-bottom:/);
 });
+
+test("the post and meeting forms style typed fields only, so hidden file pickers stay hidden", () => {
+  const mt = css("mt.css");
+  assert.doesNotMatch(mt, /\.po-f input\{[^}]*display:/);
+  assert.match(mt, /\.po-f input:not\(\[type="file"\]\)\{display:block/);
+});

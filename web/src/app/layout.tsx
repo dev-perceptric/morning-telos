@@ -3,7 +3,8 @@ import { Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 
 // Every word, headings too, like Omniscient (its src/app/layout.tsx and docs/brand.md).
-const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap" });
+// opsz gives headings Inter's display cut, which is drawn for tight, heavy setting.
+const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "swap", axes: ["opsz"] });
 // Code, keys and ids.
 const mono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"], weight: ["400", "500"], display: "swap" });
 
