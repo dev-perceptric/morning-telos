@@ -506,6 +506,7 @@ function Frame2({
             <nav className="tabs subnav" aria-label="Pages here">
               {at.tabs.map((t) => (
                 <a key={t.page} href={t.path} aria-current={at.tab === t.page ? "page" : undefined} onClick={(e) => go(e, t.path)}>
+                  <Icon name={TAB_ICONS[t.page] ?? "message"} small />
                   {t.label}
                   {t.count && chrome.pending ? <span className="count">{chrome.pending}</span> : null}
                 </a>
@@ -637,6 +638,7 @@ function Frame2({
 /** Pages that stay on screen when only the id in the address changes, so picking another item doesn't reload the page. */
 const STAY = new Set(["thread", "staff", "approvals"]);
 
+const TAB_ICONS: Record<string, IconName> = { home: "edit", chats: "message", approvals: "shield" };
 const TITLES: Record<string, string> = { home: "New chat", useCases: "Ideas", chats: "Chats", thread: "Chat", inbox: "Inbox", spaces: "Spaces", knowledge: "Knowledge", automations: "Automations", integrations: "Integrations", writer: "Email Writer", scheduling: "Scheduling Assistant", meetings: "Note Taker", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
 const pageTitle = (r: Route) => (r.page === "work" ? WORK[r.work].title : TITLES[r.page]);
 

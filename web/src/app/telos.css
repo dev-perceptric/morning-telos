@@ -165,7 +165,10 @@ button.mono-chip:hover{color:var(--ink);background:var(--sunk-2)}
 .view>.ph:first-child:has(+.ph-tabs):before{border-bottom:0}
 .ph-tabs{margin:0 0 28px;border-image:linear-gradient(var(--surface) calc(100% - 1px),var(--line-2) 0) fill 0/0/0 100vmax}
 .rule{display:grid;grid-template-columns:220px minmax(0,1fr);align-items:center;gap:16px;min-height:68px;padding:14px 20px;border-bottom:1px solid var(--line)}
-.rule b{font-size:14px;font-weight:600}
+.rule b{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.rule b .ico{color:var(--ink-3)}
+.ph-tabs button{display:inline-flex;align-items:center;gap:7px}
+.tabs :is([aria-selected="true"],[aria-current="page"]) .ico{color:var(--clay-2)}
 .rule>:not(b){justify-self:start}
 .rule .pick{margin:0}
 .rule-hours{display:flex;align-items:center;gap:10px;color:var(--ink-3)}
@@ -202,6 +205,10 @@ button.mono-chip:hover{color:var(--ink);background:var(--sunk-2)}
   .lhead{display:none}
   .rule{grid-template-columns:minmax(0,1fr);gap:10px;padding:14px 16px}
   .rule-hours .inp{width:128px}
+  .rule .pick{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;justify-self:stretch}
+  .rule .pick button{padding:0;justify-content:center;text-align:center}
+  /* No room for icons here: the count would slide off the screen. */
+  .subnav .ico{display:none}
   .cell{width:auto}
   .glance{margin-top:24px}
   .glance a{padding:14px 12px}

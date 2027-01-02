@@ -368,9 +368,11 @@ export function SchedulingPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Work
       <PageHead title="Scheduling Assistant" />
       <div className="tabs ph-tabs" role="tablist" aria-label="Scheduling Assistant">
         <button type="button" role="tab" aria-selected={tab === "calendar"} onClick={() => setTab("calendar")}>
+          <Icon name="calendar" small />
           Calendar
         </button>
         <button type="button" role="tab" aria-selected={tab === "rules"} onClick={() => setTab("rules")}>
+          <Icon name="gear" small />
           Booking rules
         </button>
       </div>
@@ -432,7 +434,10 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
   return (
       <div className="card list">
         <div className="rule">
-          <b>Days</b>
+          <b>
+            <Icon name="calendar" small />
+            Days
+          </b>
           <div className="pick" role="group" aria-label="Days Telos books meetings">
             {DAY_NAMES.map((n, i) => {
               const on = rules.days.includes(i + 1);
@@ -445,7 +450,10 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
           </div>
         </div>
         <div className="rule">
-          <b>Hours</b>
+          <b>
+            <Icon name="clock" small />
+            Hours
+          </b>
           <span className="rule-hours">
               <input id="b-start" className="inp" aria-label="From" type="time" value={rules.start} disabled={!admin} onChange={(e) => set({ start: e.target.value })} />
               to
@@ -453,7 +461,10 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
           </span>
         </div>
         <div className="rule">
-          <b>Meeting length</b>
+          <b>
+            <Icon name="timer" small />
+            Meeting length
+          </b>
           <span className="seg" role="radiogroup" aria-label="Meeting length">
             {LENGTHS.map((n) => (
               <button key={n} type="button" role="radio" aria-checked={rules.length === n} disabled={!admin} onClick={() => set({ length: n })}>
@@ -463,7 +474,10 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
           </span>
         </div>
         <div className="rule">
-          <b>Gap between meetings</b>
+          <b>
+            <Icon name="gap" small />
+            Gap between meetings
+          </b>
           <span className="seg" role="radiogroup" aria-label="Gap between meetings">
             {GAPS.map((n) => (
               <button key={n} type="button" role="radio" aria-checked={rules.gap === n} disabled={!admin} onClick={() => set({ gap: n })}>
@@ -478,6 +492,7 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
           {note ? <Notice>{note}</Notice> : null}
           {admin ? (
             <button type="button" className="btn primary sm" disabled={busy || Boolean(problem)} onClick={save}>
+              <Icon name="tick" small />
               Save rules
             </button>
           ) : (
