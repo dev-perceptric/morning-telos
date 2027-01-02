@@ -471,7 +471,7 @@ def integration(a):
     <article class="b2"><h3>It runs while you do other work.</h3>{flow(auto)}</article>
     <article class="b3 asks"><h3>Try asking</h3><ul class="scene">{asks}</ul></article>{does}</div></div></section>
 {T.block(f"How to set up your {esc(name)} AI employee", steps, "Five steps, from an empty account to a job that runs by itself. The first two happen once.", need)}{actions_block(name)}{guides_block(name)}{"" if social else ai_block(name)}{jobs(f"Good first jobs for {esc(name)}", a["jobs"] if full else GROUP_JOBS.get(a["group"], OTHER_JOBS), app=name if full else None)}{CONTROL}{faq(f"Questions about {esc(name)}", faqs)}
-  <section class="sec"><div class="wrap"><h2 class="big mid">Works well with</h2><div class="tiles">{near_tiles(name)}</div><p class="more mid"><a href="/integrations/">See all {len(ALL)} apps</a></p></div></section>
+{P.links(name)}  <section class="sec"><div class="wrap"><h2 class="big mid">Works well with</h2><div class="tiles">{near_tiles(name)}</div><p class="more mid"><a href="/integrations/">See all {len(ALL)} apps</a></p></div></section>
 {B.final(f"Connect {esc(name)} and ask one question. You&rsquo;ll see what it can do right away.")}{SCRIPTS}''' + B.FOOTER
 
 
@@ -568,10 +568,11 @@ def built():
         out |= {f"solutions/{p['slug']}": page(p, kind) for p in items}
     pages = {f"integrations/{slug_of(a['name'])}": beta_app(a) if a.get("beta") else integration(BY_APP.get(a["name"], a)) if a["chat"] else auto_app(a) for a in ALL}
     assert len(pages) == len(ALL), "two apps share an address"
-    return out | pages
+    return out | pages | P.built()
 
 
 import steps as T  # noqa: E402  (it draws with the helpers above)
+import build_pairs as P  # noqa: E402  (so does this)
 
 if __name__ == "__main__":
     out = built()

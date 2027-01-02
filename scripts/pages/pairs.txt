@@ -1,0 +1,1029 @@
+The pages about two apps working together, like Gmail and Slack. scripts/build_pairs.py reads this file and makes the pages.
+
+First come the apps, each after an @. "when" starts an automation and "do" is a step, and the picker on a page offers both:
+what it's called | the words that go in the message to Telos | Composio's name for it.
+
+Then the pages, each after a #. "auto" starts when something happens and runs by itself once it's on. "time" is a job Telos
+does on a schedule. "chat" is asked once. Each has a title | the message | its steps, with Composio's names in [brackets].
+"ask", "row" and "change" are the sample answer and what waits for approval. "own" says what the apps can do without Telos.
+
+An auto job may say "only when" only if the trigger can really filter on it. HubSpot's triggers need a HubSpot app of your
+own, monday.com's may too, and Composio's standard Slack app doesn't get new messages, so no job starts from those.
+After adding an app, run: node --no-warnings scripts/fetch_pair_slugs.mjs
+
+@ Gmail
+when: A new email matches a search | a new Gmail email matches [your search] | NEW_GMAIL_MESSAGE
+when: I send an email | I send an email from Gmail | EMAIL_SENT_TRIGGER
+do: Draft an email | draft an email in Gmail with the details | CREATE_EMAIL_DRAFT
+do: Send an email | send an email from Gmail to [name] | SEND_EMAIL
+
+@ Slack
+when: Someone adds an emoji reaction | someone reacts with [emoji] to a Slack message | MESSAGE_REACTION_ADDED
+do: Post in a channel | post the details in [channel] in Slack | SEND_MESSAGE
+do: Send me a direct message | send me a direct message in Slack | SEND_MESSAGE
+do: Schedule a message | schedule a Slack message about it for the next morning | SCHEDULE_MESSAGE
+
+@ Google Sheets
+when: A new row is added | a new row is added to [your sheet] in Google Sheets | NEW_ROWS_TRIGGER
+when: Cells in a range change | the cells in [range] of [your sheet] in Google Sheets change | CELL_RANGE_VALUES_CHANGED_TRIGGER
+do: Add a row | add a row to [your sheet] in Google Sheets | SPREADSHEETS_VALUES_APPEND
+do: Update a row | update the matching row in [your sheet] in Google Sheets | VALUES_UPDATE
+
+@ Jira
+when: An issue is created | an issue is created in Jira | ISSUE_CREATED
+when: An issue is updated | an issue is updated in Jira | ISSUE_UPDATED
+when: Someone comments on an issue | someone comments on a Jira issue | COMMENT_CREATED
+when: A sprint closes | a sprint closes in Jira | SPRINT_CLOSED
+do: Create an issue | create a Jira issue in [project] | CREATE_ISSUE
+do: Add a comment | add a comment to [issue] in Jira | ADD_COMMENT
+
+@ HubSpot
+do: Add a contact | add the person to HubSpot as a contact | CREATE_CONTACT
+do: Update a contact | update the matching contact in HubSpot | UPDATE_CONTACT
+do: Create a deal | create a deal in HubSpot | CREATE_DEAL
+
+@ GitHub
+when: A pull request opens | a pull request is opened in [repo] on GitHub | PULL_REQUEST_CREATED
+when: An issue is created | an issue is created in [repo] on GitHub | ISSUE_CREATED_TRIGGER
+do: Create an issue | create a GitHub issue in [repo] | CREATE_AN_ISSUE
+do: Comment on an issue | add a comment to [issue] on GitHub | CREATE_AN_ISSUE_COMMENT
+
+@ Google Calendar
+when: An event is added | an event is added to [calendar] in Google Calendar | GOOGLE_CALENDAR_EVENT_CREATED_TRIGGER
+when: An event is about to start | an event on [calendar] in Google Calendar is about to start | EVENT_STARTING_SOON_TRIGGER
+when: An event is canceled | an event is canceled on [calendar] in Google Calendar | EVENT_CANCELED_DELETED_TRIGGER
+do: Create an event | create an event in Google Calendar | CREATE_EVENT
+
+@ Salesforce
+when: A lead is created | a new lead is created in Salesforce | NEW_LEAD_TRIGGER
+when: A deal reaches a stage | a Salesforce opportunity moves to [stage] | NEW_OR_UPDATED_OPPORTUNITY_TRIGGER
+when: A contact is created | a new contact is created in Salesforce | NEW_CONTACT_TRIGGER
+do: Create a lead | create a lead in Salesforce | CREATE_LEAD
+do: Create a task | create a Salesforce task | CREATE_TASK
+
+@ Asana
+when: A task is created | a task is created in [project] in Asana | TASK_CREATED
+when: A task moves to a section | a task moves to [section] of [project] in Asana | TASK_MOVED_TO_SECTION
+when: Someone comments on a task | someone comments on a task in [project] in Asana | TASK_COMMENT_ADDED
+do: Create a task | create an Asana task in [project] | CREATE_A_TASK
+
+@ Zoom
+when: A recording is ready | a new Zoom cloud recording is ready | NEW_CLOUD_RECORDING_TRIGGER
+when: A meeting is created | a new Zoom meeting is created | NEW_MEETING_CREATED_TRIGGER
+
+@ Linear
+when: An issue is created | an issue is created in [team] in Linear | ISSUE_CREATED_TRIGGER
+when: An issue is updated | an issue is updated in [team] in Linear | ISSUE_UPDATED_TRIGGER
+when: A project update is posted | a project update is posted in Linear | PROJECT_UPDATE_POSTED
+do: Create an issue | create a Linear issue in [team] | CREATE_LINEAR_ISSUE
+
+@ Zendesk
+when: A ticket arrives | a new ticket arrives in Zendesk | NEW_ZENDESK_TICKET_TRIGGER
+do: Create a ticket | create a Zendesk ticket | CREATE_ZENDESK_TICKET
+
+@ Outlook
+when: An email arrives | an Outlook email arrives from [email address] | MESSAGE_TRIGGER
+when: An event is added | an event is added to my Outlook calendar | EVENT_TRIGGER
+do: Draft an email | draft an Outlook email with the details | CREATE_DRAFT
+do: Create an event | create an event in my Outlook calendar | CALENDAR_CREATE_EVENT
+
+@ Trello
+when: A card is created | a card is created on [board] in Trello | CARD_CREATED
+when: A card moves to a list | a card moves to [list] on [board] in Trello | CARD_MOVED_BETWEEN_LISTS
+when: Someone comments on a card | someone comments on a card on [board] in Trello | COMMENT_ADDED_TO_CARD
+do: Create a card | create a Trello card in [list] | ADD_CARDS
+
+@ Google Drive
+when: A file is added to a folder | a new file is added to [folder] in Google Drive | FILE_CREATED_TRIGGER
+when: Someone comments on a file | someone comments on [file] in Google Drive | COMMENT_ADDED_TRIGGER
+do: Save it as a file | save it as a file in [folder] in Google Drive | CREATE_FILE_FROM_TEXT
+
+@ Notion
+when: A page is added | a page is added to [database] in Notion | PAGE_CREATED
+when: Someone comments on a page | someone comments on [page] in Notion | COMMENT_CREATED
+when: A page's details change | the details of a page change in [database] in Notion | PAGE_PROPERTIES_UPDATED
+do: Add it to a database | add it to [database] in Notion | INSERT_ROW_DATABASE
+do: Create a page | create a page in Notion | CREATE_NOTION_PAGE
+
+@ Microsoft Teams
+when: Someone starts a post | a new post appears in [channel] in Microsoft Teams | CHANNEL_MESSAGE_CREATED
+when: Someone mentions me | I'm mentioned in [channel] in Microsoft Teams | CHANNEL_MENTION
+do: Post in a channel | post it in [channel] in Microsoft Teams | TEAMS_POST_CHANNEL_MESSAGE
+
+@ Airtable
+do: Create a record | create a record in [table] in Airtable | CREATE_RECORDS
+do: Update a record | update the matching record in [table] in Airtable | UPDATE_RECORD
+
+@ GitLab
+do: Create an issue | create a GitLab issue in [project] | CREATE_PROJECT_ISSUE
+do: Comment on an issue | add a comment to [issue] in GitLab | CREATE_ISSUE_NOTE
+
+@ monday.com
+do: Create an item | create an item on [board] in monday.com | CREATE_ITEM
+do: Post an update | post an update on [item] in monday.com | CREATE_UPDATE
+
+@ ClickUp
+when: A task is created | a task is created in [list] in ClickUp | TASK_CREATED
+when: A task's status changes | a task's status changes in [list] in ClickUp | TASK_STATUS_UPDATED
+when: Someone comments on a task | someone comments on a task in [list] in ClickUp | TASK_COMMENT_POSTED
+do: Create a task | create a ClickUp task in [list] | CREATE_TASK
+
+@ Todoist
+when: A task is added | a task is added to [project] in Todoist | NEW_TASK_CREATED
+do: Create a task | create a Todoist task in [project] | CREATE_TASK
+
+@ Dropbox
+do: Save it as a file | save it as a file in [folder] in Dropbox | UPLOAD_FILE
+do: Create a folder | create a folder for it in Dropbox | CREATE_FOLDER
+
+@ Google Docs
+when: A doc is created | a new Google Doc with [word] in its name is created | DOCUMENT_CREATED_TRIGGER
+when: A word appears in a doc | [word] first appears in [doc] in Google Docs | KEYWORD_DETECTED_TRIGGER
+do: Create a doc | create a Google Doc with the details | CREATE_DOCUMENT_MARKDOWN
+do: Add to a doc | add it to [doc] in Google Docs | INSERT_TEXT_ACTION
+
+@ Confluence
+when: A page is created | a page is created in [space] in Confluence | PAGE_CREATED_TRIGGER
+when: A blog post is published | a blog post is published in Confluence | NEW_BLOG_POST_CREATED_TRIGGER
+do: Create a page | create a page in [space] in Confluence | CREATE_PAGE
+
+@ Stripe
+when: A payment goes through | a charge succeeds in Stripe | CHARGE_SUCCEEDED
+when: An invoice payment fails | an invoice payment fails in Stripe | INVOICE_PAYMENT_FAILED
+when: A subscription starts | a new subscription starts in Stripe | CUSTOMER_SUBSCRIPTION_CREATED
+when: A charge is disputed | a customer disputes a charge in Stripe | CHARGE_DISPUTE_CREATED
+do: Create a customer | create a customer in Stripe | CREATE_CUSTOMER
+
+@ Pipedrive
+when: A deal is created | a new deal is created in Pipedrive | NEW_DEAL_TRIGGER
+when: An organization is added | a new organization is added to Pipedrive | NEW_ORGANIZATION_TRIGGER
+do: Add a person | add the person to Pipedrive | ADD_A_PERSON
+
+@ QuickBooks
+do: Create a customer | create a customer in QuickBooks | CREATE_CUSTOMER
+do: Create an invoice | create an invoice in QuickBooks | CREATE_INVOICE
+
+@ Mailchimp
+when: Someone subscribes | someone subscribes to [audience] in Mailchimp | SUBSCRIBE_TRIGGER
+when: Someone unsubscribes | someone unsubscribes from [audience] in Mailchimp | UNSUBSCRIBE_TRIGGER
+do: Add a subscriber | add the person to [audience] in Mailchimp | ADD_OR_UPDATE_LIST_MEMBER
+
+@ Eventbrite
+do: Create a draft event | create a draft event in Eventbrite | CREATE_EVENT
+
+@ Calendly
+when: Someone books a meeting | someone books a meeting in Calendly | MEETING_SCHEDULED
+when: A meeting is canceled | a meeting is canceled in Calendly | MEETING_CANCELED
+when: Someone is marked as a no-show | someone is marked as a no-show in Calendly | INVITEE_MARKED_NO_SHOW
+do: Make a booking link | create a single-use Calendly link for the person | CREATE_SINGLE_USE_SCHEDULING_LINK
+
+@ Square
+do: Create a customer | create a customer in Square | CREATE_CUSTOMER
+
+@ Typeform
+when: Someone submits a form | someone submits [form] in Typeform | NEW_RESPONSE
+do: Create a form | create a form in Typeform with it | CREATE_FORM
+
+@ Zoho CRM
+do: Create a lead | create a lead in Zoho CRM | CREATE_LEAD
+do: Create a deal | create a deal in Zoho CRM | CREATE_DEAL
+
+@ Zoho Books
+do: Create a contact | create a contact in Zoho Books | CREATE_CONTACT
+do: Add an expense | add it to Zoho Books as an expense | CREATE_EXPENSE
+
+@ Canva
+do: Fill in a template | fill in [brand template] in Canva with it | INITIATE_CANVA_DESIGN_AUTOFILL_JOB
+
+@ Facebook
+do: Publish a post | publish it on [Page] on Facebook | CREATE_POST
+
+@ Miro
+do: Add a sticky note | add a sticky note to [board] in Miro | CREATE_STICKY_NOTE_ITEM
+do: Add a card | add a card to [board] in Miro | CREATE_CARD_ITEM
+
+@ Zoho Forms
+do: Add an entry | add it to [form] in Zoho Forms | CREATE_RECORD
+
+@ Greenhouse
+do: Create a candidate | create a candidate in Greenhouse | CREATE_CANDIDATE
+
+@ Wrike
+do: Create a task | create a task in [folder] in Wrike | CREATE_TASK
+
+# Gmail + Slack
+lead: The email that matters is often sitting in one person's inbox while the team waits in Slack. Telos moves the important ones across, and turns Slack threads into emails you can send.
+auto: Post invoice emails in your billing channel | When a new Gmail email has "invoice" in the subject, post the sender and the subject in #billing in Slack. | Gmail: An email about an invoice arrives [NEW_GMAIL_MESSAGE] > Slack: Posts who sent it in #billing [SEND_MESSAGE]
+auto: Get a direct message when a key customer writes | When a new Gmail email comes from [customer's address], send me a direct message in Slack with the subject. | Gmail: Your customer writes to you [NEW_GMAIL_MESSAGE] > Slack: Sends you a direct message [SEND_MESSAGE]
+auto: Turn a Slack message into an email draft | When I react with 📧 to a Slack message, draft a Gmail email with what it says. | Slack: You react to a message with 📧 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Gmail: Saves a draft for you [CREATE_EMAIL_DRAFT]
+time: Share a list of emails that need an answer | Every weekday at 8am, find the Gmail emails that still need a reply and post a short list in #inbox in Slack. | Gmail: Finds emails nobody answered [FETCH_EMAILS] > Slack: Gets the list ready for #inbox [SEND_MESSAGE]
+chat: Write the client update from a Slack thread | Read the #northwind channel in Slack from this week and draft a Gmail update for the client. | Slack: Reads this week's messages [FETCH_CONVERSATION_HISTORY] > Gmail: Drafts the update in your voice [CREATE_EMAIL_DRAFT]
+ask: Maya | I've drafted it from 14 messages. I left out the pricing talk, because it looked internal.
+row: Slack | New launch date | Friday, March 7 | Included
+row: Slack | Logo files | Still needed from the client | Asked for
+row: Gmail | Update to Northwind | Six lines, in your voice | Draft
+change: Email to Rosa at Northwind | To = Rosa at Northwind; About = Launch date and logo files; From = Your own Gmail | Send it
+own: Slack makes a Gmail add-on, and it's handy for sending one email to a channel by hand. Telos helps when you want it to happen without anyone clicking, or when something has to be written first.
+tip: Narrow the emails with a word or a sender. Without that, every newsletter you get would land in Slack too.
+
+# Jira + Slack
+lead: Bugs get reported in Slack, then someone has to remember to write them up in Jira. Telos does the writing up, and tells the right channel when something changes.
+auto: Turn a Slack message into a Jira issue | When someone reacts with 🐞 to a Slack message, create a Jira issue in [project] with what it says. | Slack: Someone reacts with 🐞 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Jira: Creates the issue [CREATE_ISSUE]
+auto: Tell support about new issues | When an issue is created in Jira, post its title, number and priority in #support in Slack. | Jira: An issue is created [ISSUE_CREATED] > Slack: Posts it in #support [SEND_MESSAGE]
+auto: Let everyone know a sprint is done | When a sprint closes in Jira, post the sprint's name and dates in #product in Slack. | Jira: The sprint closes [SPRINT_CLOSED] > Slack: Posts the news in #product [SEND_MESSAGE]
+time: Find the issues that are stuck | Every weekday at 9am, find Jira issues that haven't moved in three days and prepare a Slack message for #engineering. | Jira: Finds issues with no change [SEARCH_ISSUES] > Slack: Gets the message ready for #engineering [SEND_MESSAGE]
+chat: Save a Slack decision on the issue | Read the #checkout channel in Slack from today and add what we decided as a comment on WEB-214 in Jira. | Slack: Reads today's messages [FETCH_CONVERSATION_HISTORY] > Jira: Prepares the comment [ADD_COMMENT]
+ask: Tom | You settled it just after lunch. Here's the comment, with who agreed to what.
+row: Slack | Keep guest checkout | Agreed by Nina and Leo | Decided
+row: Slack | Test on older phones | Leo has it by Thursday | To do
+row: Jira | Comment on WEB-214 | Four lines | Ready
+change: Comment on WEB-214 | Issue = WEB-214, guest checkout; Says = Keep guest checkout, test older phones; Runs = Once, after you say yes | Add it
+own: Atlassian makes a Jira app for Slack, and it's a good choice if all you need is alerts and a quick way to open an issue. Telos helps when someone has to read a whole channel, write it up or check on old work.
+tip: Pick one emoji for bugs and tell the team. Everyone already knows how to react to a message, so there's nothing new to learn.
+
+# HubSpot + Google Sheets
+lead: Lists come in as spreadsheets, and reports go out as spreadsheets. Telos adds the new people to HubSpot and brings your deals back to Google Sheets, so nobody has to copy and paste.
+auto: Add new rows to HubSpot as contacts | When a new row is added to [your sheet] in Google Sheets, add the person to HubSpot as a contact. | Google Sheets: Someone adds a row [NEW_ROWS_TRIGGER] > HubSpot: Creates the contact [CREATE_CONTACT]
+time: Fix phone numbers that are out of date | Every weekday at 8am, compare [your sheet] in Google Sheets with HubSpot and update the contacts whose phone number is old. | Google Sheets: Reads the phone numbers [VALUES_GET] > HubSpot: Finds the ones that differ [SEARCH_CONTACTS_BY_CRITERIA] > HubSpot: Gets the updates ready [UPDATE_CONTACT]
+time: Put this week's won deals in your report | Every Friday at 4pm, find the HubSpot deals we won this week and add them to [your sheet] in Google Sheets. | HubSpot: Finds the deals you won [SEARCH_DEALS] > Google Sheets: Gets the new rows ready [SPREADSHEETS_VALUES_APPEND]
+time: Spot deals with no next step | Every Monday at 8am, find open HubSpot deals with no activity in two weeks and list them in [your sheet] in Google Sheets. | HubSpot: Finds the deals that went silent [SEARCH_DEALS] > Google Sheets: Gets the list ready [SPREADSHEETS_VALUES_APPEND]
+chat: Check an event list before you import it | Compare the "Trade show" sheet in Google Sheets with HubSpot and tell me who's missing from HubSpot. | Google Sheets: Reads the list [VALUES_GET] > HubSpot: Looks up each person [SEARCH_CONTACTS_BY_CRITERIA] > HubSpot: Gets the new contacts ready [CREATE_CONTACT]
+ask: Ruth | There are 48 people on the list, and 31 are already in HubSpot. Two rows have no email address, so check those first.
+row: HubSpot | Already there | 31 people | Skipped
+row: HubSpot | New contacts | 15 people | Ready
+row: Google Sheets | Missing an email | Rows 12 and 40 | Your call
+change: Add 15 contacts to HubSpot | From = The Trade show sheet; Left out = 31 already there, 2 with no email; Tag = Trade show, March | Add them
+own: HubSpot can import a spreadsheet on its own, and that's the easiest way to move one big, clean list. Telos helps when the list keeps growing, has repeats in it, or has to go back the other way every week.
+tip: Give each column a clear name in the first row, like Email and Company. Telos matches them to HubSpot's fields by name.
+
+# GitHub + Slack
+lead: Pull requests wait because nobody noticed them. Telos posts the new ones where your team already talks, and turns bug reports in Slack into GitHub issues.
+auto: Ask for a review when a pull request opens | When a pull request is opened in [repo] on GitHub, post its title, author and link in #code-review in Slack. | GitHub: A pull request opens [PULL_REQUEST_CREATED] > Slack: Posts it in #code-review [SEND_MESSAGE]
+auto: Turn a bug report into a GitHub issue | When someone reacts with 🐛 to a Slack message, create a GitHub issue in [repo] with what it says. | Slack: Someone reacts with 🐛 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > GitHub: Creates the issue [CREATE_AN_ISSUE]
+auto: Flag urgent issues right away | When an issue labeled "urgent" is created in [repo] on GitHub, post it in #on-call in Slack. | GitHub: An urgent issue is created [ISSUE_CREATED_TRIGGER] > Slack: Posts it in #on-call [SEND_MESSAGE]
+time: Chase pull requests nobody has reviewed | Every weekday at 9am, find GitHub pull requests in [repo] that have waited more than two days for a review and prepare a Slack message for #code-review. | GitHub: Finds the ones still waiting [FIND_PULL_REQUESTS] > Slack: Gets the reminder ready [SEND_MESSAGE]
+chat: Write release notes your whole company can read | Read the pull requests we merged in acme/website on GitHub this week and write a plain-English update for #announcements in Slack. | GitHub: Reads what was merged [LIST_PULL_REQUESTS] > Slack: Prepares the update [SEND_MESSAGE]
+ask: Leo | I read 11 merged pull requests. Three of them change something your customers will see, so I put those first.
+row: GitHub | Faster search | Customers will notice | First
+row: GitHub | Test clean-up | Eight small changes | Summed up
+row: Slack | Post for #announcements | Five lines, no jargon | Ready
+change: Post in #announcements | Channel = #announcements; Says = Search is faster this week; From = 11 merged pull requests | Post it
+own: GitHub makes its own Slack app, and it's great for live alerts about a repo. Telos helps when someone has to read the work and explain it, or when old pull requests need a nudge.
+tip: Name the repo in your message, like acme/website. GitHub's events are set up one repo at a time.
+
+# Google Calendar + Slack
+lead: Meetings move, and the people in Slack find out last. Telos posts the changes for you, and reads your calendar when someone asks what's coming up.
+auto: Post a heads-up before a meeting starts | When an event on [calendar] in Google Calendar is about to start, post its title and link in [channel] in Slack. | Google Calendar: A meeting is about to start [EVENT_STARTING_SOON_TRIGGER] > Slack: Posts the link in your channel [SEND_MESSAGE]
+auto: Tell the team when a meeting is canceled | When an event is canceled on [calendar] in Google Calendar, post it in [channel] in Slack. | Google Calendar: A meeting is canceled [EVENT_CANCELED_DELETED_TRIGGER] > Slack: Lets the channel know [SEND_MESSAGE]
+auto: Hear about it when someone answers an invite | When a guest answers an invite on my Google Calendar, send me a direct message in Slack. | Google Calendar: A guest says yes or no [ATTENDEE_RESPONSE_CHANGED_TRIGGER] > Slack: Sends you a direct message [SEND_MESSAGE]
+time: Start the day with your schedule | Every weekday at 8am, read my Google Calendar and send me today's meetings in Slack, with any that overlap. | Google Calendar: Reads today's meetings [EVENTS_LIST] > Slack: Gets your day ready [SEND_MESSAGE]
+chat: Turn a Slack chat into a meeting | Read today's messages in #launch in Slack and set up the meeting we agreed on in Google Calendar. | Slack: Finds what you agreed [FETCH_CONVERSATION_HISTORY] > Google Calendar: Gets the invite ready [CREATE_EVENT]
+ask: Grace | You agreed on Thursday afternoon. Everyone is free at 2pm, so I picked that.
+row: Slack | Who's coming | Nina, Ben and Omar | Found
+row: Google Calendar | Thursday at 2pm | No one has a clash | Free
+row: Google Calendar | Launch check-in | 30 minutes | Ready
+change: Invite to Launch check-in | When = Thursday, 2pm to 2:30pm; Guests = Nina, Ben and Omar; Link = A new video call | Send invites
+own: Google Calendar has a Slack app that shows your meetings and sets your status, and it's worth having. Telos helps when the meeting starts as a chat, or when you want the whole week read and sorted for you.
+tip: Use a shared calendar for team posts. Your own calendar may have private events you don't want in a channel.
+
+# Salesforce + Slack
+lead: Big deals close in Salesforce while the rest of the company sits in Slack. Telos shares the wins, and keeps the records up to date from what people say.
+auto: Celebrate a closed deal | When a Salesforce opportunity moves to Closed Won, post the account and amount in #wins in Slack. | Salesforce: A deal reaches Closed Won [NEW_OR_UPDATED_OPPORTUNITY_TRIGGER] > Slack: Posts it in #wins [SEND_MESSAGE]
+auto: Share new leads with sales | When a new lead is created in Salesforce, post the name, company and source in #leads in Slack. | Salesforce: A lead comes in [NEW_LEAD_TRIGGER] > Slack: Posts it in #leads [SEND_MESSAGE]
+auto: Save a Slack message as a task | When I react with ✅ to a Slack message, create a Salesforce task with what it says. | Slack: You react with ✅ [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Salesforce: Creates the task [CREATE_TASK]
+time: See which deals need a push | Every Monday at 8am, find Salesforce opportunities that close this month and have no recent activity, and prepare a Slack message for #sales. | Salesforce: Finds the deals that went silent [RUN_SOQL_QUERY] > Slack: Gets the list ready for #sales [SEND_MESSAGE]
+chat: Update a deal from a Slack channel | Read #deal-northwind in Slack from this week and update the next step on the Northwind opportunity in Salesforce. | Slack: Reads the deal channel [FETCH_CONVERSATION_HISTORY] > Salesforce: Prepares the update [UPDATE_OPPORTUNITY]
+ask: Kate | Their legal team wants the contract by Friday. I've written that as the next step, and the close date may need to move too.
+row: Slack | Contract review | Due Friday | Found
+row: Salesforce | Next step | Send the contract to legal | Ready
+row: Salesforce | Close date | Still says this Wednesday | Your call
+change: Update to Northwind | Record = Northwind opportunity; Next step = Send the contract to legal; Was = Waiting on a demo | Update it
+own: Salesforce owns Slack, and its own app shows records and alerts in your channels. Telos helps when someone has to read the conversation and work out what to write in the record.
+tip: Use the exact stage name from your Salesforce, like Closed Won. Telos watches for that stage, so a small difference means no message.
+
+# Asana + Slack
+lead: Work gets agreed in Slack and tracked in Asana, and things slip through the gap. Telos makes the task while the chat is still fresh, and posts when it's finished.
+auto: Turn a Slack message into an Asana task | When someone reacts with 📌 to a Slack message, create an Asana task in [project] with what it says. | Slack: Someone reacts with 📌 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Asana: Creates the task [CREATE_A_TASK]
+auto: Post when a task is done | When a task moves to the Done section of [project] in Asana, post it in [channel] in Slack. | Asana: A task moves to Done [TASK_MOVED_TO_SECTION] > Slack: Posts the good news [SEND_MESSAGE]
+auto: Share comments with people outside Asana | When someone comments on a task in [project] in Asana, post the comment in [channel] in Slack. | Asana: Someone comments on a task [TASK_COMMENT_ADDED] > Slack: Posts the comment [SEND_MESSAGE]
+time: List what's late before standup | Every weekday at 9am, find overdue Asana tasks in [project] and prepare a Slack message for #standup with each owner. | Asana: Finds the late tasks [SEARCH_TASKS_IN_WORKSPACE] > Slack: Gets the list ready for #standup [SEND_MESSAGE]
+chat: Make tasks from a planning chat | Read today's messages in #website in Slack and create an Asana task for everything someone said they'd do. | Slack: Reads today's messages [FETCH_CONVERSATION_HISTORY] > Asana: Gets the tasks ready [CREATE_A_TASK]
+ask: Nina | I found four promises. One has no date, so I left it blank for you to fill in.
+row: Slack | New homepage copy | Sam said by Tuesday | Found
+row: Slack | Pick the photos | Nobody gave a date | Your call
+row: Asana | Four tasks in Website | Each with an owner | Ready
+change: Add 4 tasks to Website | Project = Website; Owners = Sam, Ava and Leo; First due = Tuesday | Add them
+own: Asana's Slack app lets you create and finish tasks from a message, which is handy one at a time. Telos helps when a whole conversation has to become tasks, or when you want the late ones gathered for you.
+tip: Asana's events are set up one project at a time, so name the project. If you have several, ask for one automation for each.
+
+# HubSpot + Slack
+lead: Sales updates live in HubSpot, but the questions about them come up in Slack. Telos answers those from your real deals, and saves what people write in Slack back to the contact.
+auto: Save a Slack message as a HubSpot note | When I react with 📝 to a Slack message, add a note in HubSpot with what it says. | Slack: You react with 📝 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > HubSpot: Saves it as a note [CREATE_NOTE]
+time: Share the week's wins | Every Friday at 4pm, find the HubSpot deals we won this week and prepare a Slack message for #wins. | HubSpot: Finds the deals you won [SEARCH_DEALS] > Slack: Gets the post ready for #wins [SEND_MESSAGE]
+time: Start Monday with the pipeline | Every Monday at 8am, add up our open HubSpot deals by stage and prepare a Slack message for #sales. | HubSpot: Adds up each stage [SEARCH_DEALS] > Slack: Gets the summary ready [SEND_MESSAGE]
+time: Hear about leads nobody has called | Every weekday at 10am, find HubSpot contacts created yesterday with no owner and send me a direct message in Slack. | HubSpot: Finds contacts with no owner [SEARCH_CONTACTS_BY_CRITERIA] > Slack: Gets your message ready [SEND_MESSAGE]
+chat: Add new contacts from a Slack channel | Read #events in Slack from today and add the people we met to HubSpot as contacts. | Slack: Reads who you met [FETCH_CONVERSATION_HISTORY] > HubSpot: Checks who's already there [SEARCH_CONTACTS_BY_CRITERIA] > HubSpot: Gets the new ones ready [CREATE_CONTACT]
+ask: Ava | The team mentioned seven people. Two are already in HubSpot, so I'd add the other five.
+row: Slack | People you met | Seven, with company names | Found
+row: HubSpot | Already contacts | Rosa and Jon | Skipped
+row: HubSpot | New contacts | Five people | Ready
+change: Add 5 contacts to HubSpot | From = #events in Slack; Left out = Rosa and Jon; Owner = You | Add them
+own: HubSpot's Slack app sends alerts about new leads and deals, and it's the best choice for instant ones. Telos helps with the jobs that need reading, adding up or tidying first.
+tip: HubSpot can't start an automation in Telos yet, so those jobs run on a schedule. Pick a time just before your team needs the answer.
+
+# Zoom + Slack
+lead: The call ends, and everyone who missed it asks what happened. Telos posts the recording in Slack and writes the recap from the Zoom transcript.
+auto: Share each recording when it's ready | When a new Zoom cloud recording is ready, post the topic and link in [channel] in Slack. | Zoom: A recording is ready [NEW_CLOUD_RECORDING_TRIGGER] > Slack: Posts the link [SEND_MESSAGE]
+auto: Tell the team about new meetings | When a new Zoom meeting is created, post its topic and time in [channel] in Slack. | Zoom: A meeting is created [NEW_MEETING_CREATED_TRIGGER] > Slack: Posts the topic and time [SEND_MESSAGE]
+time: List the week's recordings | Every Friday at 3pm, list this week's Zoom recordings and prepare a Slack message for [channel] with the links. | Zoom: Lists this week's recordings [LIST_ALL_RECORDINGS] > Slack: Gets the list ready [SEND_MESSAGE]
+chat: Write the recap nobody has time to write | Read the transcript of today's product call in Zoom and write a recap for #product in Slack. | Zoom: Reads the transcript [GET_MEETING_TRANSCRIPT] > Slack: Prepares the recap [SEND_MESSAGE]
+ask: Ben | Here's the recap. You made two decisions and left one question open, so I ended on that.
+row: Zoom | Move the beta to May | Agreed near the end | Decided
+row: Zoom | Who writes the guide? | No one picked it up | Open
+row: Slack | Recap for #product | Six short lines | Ready
+change: Post the recap in #product | Channel = #product; Covers = Two decisions, one open question; Source = Today's Zoom transcript | Post it
+own: Zoom's Slack app starts and joins calls with a quick command, so keep using it for that. Telos can't start a call. It helps with what comes after, like the recap.
+tip: Turn on cloud recording and audio transcripts in Zoom first. Telos can only share what Zoom has saved.
+
+# Linear + Slack
+lead: Your engineers live in Linear and everyone else asks in Slack. Telos turns requests into issues, and answers "is it done yet?" from the real status.
+auto: Turn a request into a Linear issue | When someone reacts with 🎫 to a Slack message, create a Linear issue in [team] with what it says. | Slack: Someone reacts with 🎫 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Linear: Creates the issue [CREATE_LINEAR_ISSUE]
+auto: Show new issues to support | When an issue is created in [team] in Linear, post its title and priority in #support in Slack. | Linear: An issue is created [ISSUE_CREATED_TRIGGER] > Slack: Posts it in #support [SEND_MESSAGE]
+auto: Share project updates with everyone | When a project update is posted in Linear, share it in #product in Slack. | Linear: Someone posts a project update [PROJECT_UPDATE_POSTED] > Slack: Shares it in #product [SEND_MESSAGE]
+time: Look at the cycle before it ends | Every Thursday at 10am, list the Linear issues still open in this cycle for [team] and prepare a Slack message for #engineering. | Linear: Lists what's still open [LIST_LINEAR_ISSUES] > Slack: Gets the message ready [SEND_MESSAGE]
+chat: File the bugs from a busy channel | Read #beta-feedback in Slack from this week and create a Linear issue for each bug we don't have yet. | Slack: Reads the feedback [FETCH_CONVERSATION_HISTORY] > Linear: Checks for the same bug [SEARCH_ISSUES] > Linear: Gets the new issues ready [CREATE_LINEAR_ISSUE]
+ask: Finn | People reported nine bugs, but five are the same login problem. That one is already in Linear.
+row: Linear | Login loop on Safari | Five reports, already filed | Skipped
+row: Slack | Other bugs | Four, each with a quote | Found
+row: Linear | New issues | Four for the Web team | Ready
+change: Create 4 Linear issues | Team = Web; Status = Triage; Each has = The quote and who said it | Create them
+own: Linear's Slack app is a quick way to file one issue and follow it. Telos helps when a full week of feedback has to be read, grouped and checked for repeats.
+tip: Linear's events work one team at a time. Name the team in your message, so the right issues show up.
+
+# Zendesk + Slack
+lead: Support knows about a problem long before the rest of the company does. Telos brings new tickets into Slack, and spots when several customers are saying the same thing.
+auto: Post new tickets for the team | When a new ticket arrives in Zendesk, post its subject and requester in #support in Slack. | Zendesk: A ticket arrives [NEW_ZENDESK_TICKET_TRIGGER] > Slack: Posts it in #support [SEND_MESSAGE]
+auto: Open a ticket from a Slack message | When someone reacts with 🆘 to a Slack message, create a Zendesk ticket with what it says. | Slack: Someone reacts with 🆘 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Zendesk: Opens the ticket [CREATE_ZENDESK_TICKET]
+time: Catch tickets that are waiting too long | Every weekday at 2pm, find Zendesk tickets that have waited more than a day for a reply and prepare a Slack message for #support. | Zendesk: Finds the ones still waiting [SEARCH_ZENDESK] > Slack: Gets the reminder ready [SEND_MESSAGE]
+time: Tell product what customers say | Every Friday at 3pm, read this week's Zendesk tickets, find the top three problems and prepare a Slack message for #product. | Zendesk: Reads the week's tickets [SEARCH_ZENDESK] > Slack: Gets the summary ready for #product [SEND_MESSAGE]
+chat: Answer a customer with the team's fix | Read what #engineering said in Slack about the export bug and draft a reply to ticket 4821 in Zendesk. | Slack: Finds the fix [FETCH_CONVERSATION_HISTORY] > Zendesk: Prepares the reply [REPLY_ZENDESK_TICKET]
+ask: Omar | Engineering fixed it this morning. I've told the customer to refresh and try once more.
+row: Slack | The cause | Files over 50 MB timed out | Found
+row: Slack | The fix | Live since 10:20 | Checked
+row: Zendesk | Reply to ticket 4821 | Four friendly lines | Ready
+change: Reply to ticket 4821 | To = The person who reported it; Says = It's fixed, please try again; Visible = To the customer | Send it
+own: Zendesk's Slack app can make tickets and send ticket alerts to a channel. Telos helps when the answer is buried in a Slack thread, or when you want to see patterns across many tickets.
+tip: If you get a lot of tickets, post only one view, like Urgent. A channel that never stops is a channel people mute.
+
+# Outlook + Slack
+lead: Half the company writes emails and the other half writes in Slack. Telos carries the important ones across, so a customer's email doesn't sit unread in Outlook.
+auto: Post contract emails in Slack | When an Outlook email arrives with "contract" in the subject, post the sender and subject in #legal in Slack. | Outlook: An email about a contract arrives [MESSAGE_TRIGGER] > Slack: Posts who sent it in #legal [SEND_MESSAGE]
+auto: Get a direct message when your boss emails | When an Outlook email arrives from [email address], send me a direct message in Slack. | Outlook: An email from that person arrives [MESSAGE_TRIGGER] > Slack: Sends you a direct message [SEND_MESSAGE]
+auto: Post new calendar events | When an event is added to my Outlook calendar, post its title and time in [channel] in Slack. | Outlook: An event is added [EVENT_TRIGGER] > Slack: Posts the title and time [SEND_MESSAGE]
+time: Read your inbox from Slack | Every weekday at 8:30am, find the Outlook emails that need an answer and send me a short list in Slack. | Outlook: Finds emails that need you [QUERY_EMAILS] > Slack: Gets your list ready [SEND_MESSAGE]
+chat: Answer an email with what the team decided | Read today's messages in #pricing in Slack and draft an Outlook email to Fabrikam with what we decided. | Slack: Finds the decision [FETCH_CONVERSATION_HISTORY] > Outlook: Drafts the email [CREATE_DRAFT]
+ask: Tom | The team agreed on 10% off for a two-year deal. I kept the reasons out of the email, since those are internal.
+row: Slack | The offer | 10% off for two years | Decided
+row: Slack | Why | Talk about margins | Left out
+row: Outlook | Email to Fabrikam | Seven lines | Draft
+change: Email to Fabrikam | To = Priya at Fabrikam; Offer = 10% off for two years; From = Your own Outlook | Send it
+own: There's an Outlook add-in that sends one email to a channel, and an Outlook calendar app for Slack. Telos helps when you want the right emails to show up by themselves, or a reply written from a chat.
+tip: Use a word from the subject line or a sender's address. Outlook can check both, so the channel only gets what you asked for.
+
+# Trello + Slack
+lead: A Trello board only works if people look at it. Telos tells your channel when a card moves, and makes cards from the things people say in Slack.
+auto: Say when a card is done | When a card moves to the Done list on [board] in Trello, post it in [channel] in Slack. | Trello: A card moves to Done [CARD_MOVED_BETWEEN_LISTS] > Slack: Posts the card's name [SEND_MESSAGE]
+auto: Make a card from a Slack message | When someone reacts with 🗂️ to a Slack message, create a Trello card in [list] with what it says. | Slack: Someone reacts with 🗂️ [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Trello: Creates the card [ADD_CARDS]
+auto: Post comments where people see them | When someone comments on a card on [board] in Trello, post the comment in [channel] in Slack. | Trello: Someone comments on a card [COMMENT_ADDED_TO_CARD] > Slack: Posts the comment [SEND_MESSAGE]
+time: See this week's due dates | Every Monday at 9am, list the Trello cards due this week on [board] and prepare a Slack message for [channel]. | Trello: Finds cards due this week [GET_BOARDS_CARDS_BY_ID_BOARD] > Slack: Gets the list ready [SEND_MESSAGE]
+chat: Clean up a brainstorm | Read today's ideas in #marketing in Slack and add a Trello card to Ideas for each one. | Slack: Reads the ideas [FETCH_CONVERSATION_HISTORY] > Trello: Gets the cards ready [ADD_CARDS]
+ask: Maya | There were eight ideas, and two were the same one in different words. I joined those into one card.
+row: Slack | Ideas shared today | Eight messages | Read
+row: Slack | Customer story video | Said twice | Joined
+row: Trello | Cards for Ideas | Seven, with names | Ready
+change: Add 7 cards to Ideas | Board = Marketing; List = Ideas; Each has = The idea and who had it | Add them
+own: Trello's Slack app lets you add a card or share one in a channel. Telos helps when a long chat has to turn into tidy cards, or when a card's move should be news.
+tip: Use the list's exact name, like Done. Telos watches cards going into that one list, so the rest of the board stays quiet.
+
+# Google Drive + Slack
+lead: The file is in Drive somewhere, and someone in Slack needs it now. Telos finds it, and posts new files where the right people will see them.
+auto: Post new files from one folder | When a new file is added to [folder] in Google Drive, post its name and link in [channel] in Slack. | Google Drive: A file lands in the folder [FILE_CREATED_TRIGGER] > Slack: Posts the name and link [SEND_MESSAGE]
+auto: Hear about new comments | When someone comments on [file] in Google Drive, send me a direct message in Slack. | Google Drive: Someone leaves a comment [COMMENT_ADDED_TRIGGER] > Slack: Sends you the comment [SEND_MESSAGE]
+auto: Spot contracts as they're saved | When a new file with "contract" in its name is added to Google Drive, post it in #legal in Slack. | Google Drive: A new contract is saved [NEW_FILE_MATCHING_QUERY_TRIGGER] > Slack: Posts it in #legal [SEND_MESSAGE]
+time: Share the week's new files | Every Friday at 3pm, list the files added to [folder] in Google Drive this week and prepare a Slack message for [channel]. | Google Drive: Lists this week's files [FIND_FILE] > Slack: Gets the list ready [SEND_MESSAGE]
+chat: Save a Slack discussion as a file | Read this week's messages in #rebrand in Slack and save a summary as a file in the Rebrand folder in Google Drive. | Slack: Reads the week [FETCH_CONVERSATION_HISTORY] > Google Drive: Prepares the file [CREATE_FILE_FROM_TEXT]
+ask: Ruth | I boiled 63 messages down to one page. The logo choice is final, but the color still isn't.
+row: Slack | Logo B | Everyone agreed on Wednesday | Decided
+row: Slack | Main color | Two people still disagree | Open
+row: Google Drive | Rebrand summary | One page | Ready
+change: Save a file in Rebrand | File = Rebrand summary; Folder = Rebrand; Shared = Same people as the folder | Save it
+own: Google Drive's Slack app shows previews and sends comment alerts to you. Telos helps when you don't know the file's name, or when you want a folder watched for the whole team.
+tip: Pick a shared folder. If you post a link to a private file, people will have to ask you for access.
+
+# Notion + Slack
+lead: Notion is where things are written down, if someone writes them down. Telos moves decisions out of Slack before they scroll away, and posts new pages so people read them.
+auto: Announce new pages | When a new page is added to [database] in Notion, post its title and link in [channel] in Slack. | Notion: A page is added [PAGE_CREATED] > Slack: Posts the title and link [SEND_MESSAGE]
+auto: Save a good answer to your wiki | When someone reacts with 📚 to a Slack message, add it to [database] in Notion. | Slack: Someone reacts with 📚 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Notion: Adds it as a page [INSERT_ROW_DATABASE]
+auto: Bring Notion comments to Slack | When someone comments on [page] in Notion, post the comment in [channel] in Slack. | Notion: Someone comments [COMMENT_CREATED] > Slack: Posts the comment [SEND_MESSAGE]
+time: List what's planned for the week | Every Monday at 9am, find the items due this week in [database] in Notion and prepare a Slack message for [channel]. | Notion: Finds what's due [QUERY_DATABASE] > Slack: Gets the list ready [SEND_MESSAGE]
+chat: Write up a decision before it's lost | Read today's messages in #hiring in Slack and write a page in Notion with what we decided and why. | Slack: Reads the discussion [FETCH_CONVERSATION_HISTORY] > Notion: Gets the page ready [CREATE_NOTION_PAGE]
+ask: Sam | You chose to hire a designer first. I wrote down the reasons too, because someone will ask in a month.
+row: Slack | Designer before engineer | Agreed by Kate and Omar | Decided
+row: Slack | Budget | Still waiting on finance | Open
+row: Notion | Hiring decision | Half a page | Ready
+change: New page in Team wiki | Title = Hire a designer first; Under = Decisions; Has = The choice, the reasons, what's open | Create it
+own: Notion's Slack app sends page updates to a channel and can save a message to a database. Telos helps when the thing worth saving is a whole conversation, and someone has to write it properly.
+tip: When you connect Notion, choose the pages Telos may see. If it can't find your database, share that page with it and try again.
+
+# Microsoft Teams + Slack
+lead: One side uses Teams and the other uses Slack, and somebody ends up copying messages. Telos can do that copying, which helps after a merger or with a client on the other app.
+auto: Copy new Teams posts to Slack | When a new post appears in [channel] in Microsoft Teams, post it in [channel] in Slack with the sender's name. | Microsoft Teams: Someone starts a post [CHANNEL_MESSAGE_CREATED] > Slack: Posts it with their name [SEND_MESSAGE]
+auto: Send a Slack message over to Teams | When someone reacts with ➡️ to a Slack message, post it in [channel] in Microsoft Teams. | Slack: Someone reacts with ➡️ [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Microsoft Teams: Posts it there [TEAMS_POST_CHANNEL_MESSAGE]
+auto: Know when you're mentioned in Teams | When I'm mentioned in [channel] in Microsoft Teams, send me a direct message in Slack. | Microsoft Teams: Someone mentions you [CHANNEL_MENTION] > Slack: Sends you a direct message [SEND_MESSAGE]
+time: Catch up on the other app | Every weekday at 4pm, read today's posts in [channel] in Microsoft Teams and send me a short summary in Slack. | Microsoft Teams: Reads today's posts [TEAMS_LIST_CHANNEL_MESSAGES] > Slack: Gets the summary ready [SEND_MESSAGE]
+chat: Give the other team an update | Read this week's messages in #migration in Slack and write an update for the Migration channel in Microsoft Teams. | Slack: Reads the week [FETCH_CONVERSATION_HISTORY] > Microsoft Teams: Prepares the post [TEAMS_POST_CHANNEL_MESSAGE]
+ask: Kate | Most of it is done. I wrote it for people who haven't seen your Slack, so I spelled out the short names.
+row: Slack | Email moved over | 212 accounts | Done
+row: Slack | Shared drives | Planned for Saturday | Next
+row: Microsoft Teams | Post for Migration | Five lines | Ready
+change: Post in Microsoft Teams | Channel = Migration; Says = Email is done, drives move Saturday; From = Your own account | Post it
+own: Slack has a Microsoft Teams app for starting Teams calls, but it doesn't carry messages between the two. Telos can, and it can also sum up one side for the other.
+tip: Telos sees new posts in a Teams channel, and replies inside a thread don't start the automation. Ask people to start a new post for news.
+
+# Airtable + Slack
+lead: Airtable holds the real list, and Slack is where people ask about it. Telos looks things up for you, and adds a record when someone mentions one in a channel.
+auto: Add a record from a Slack message | When someone reacts with ➕ to a Slack message, create a record in [table] in Airtable with what it says. | Slack: Someone reacts with ➕ [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Airtable: Creates the record [CREATE_RECORDS]
+time: Post what ships this week | Every Monday at 9am, find the records in [table] in Airtable with a launch date this week and prepare a Slack message for #launches. | Airtable: Finds this week's records [LIST_RECORDS] > Slack: Gets the post ready [SEND_MESSAGE]
+time: Find records with something missing | Every weekday at 3pm, find records in [table] in Airtable with no owner and prepare a Slack message for [channel]. | Airtable: Finds the gaps [LIST_RECORDS] > Slack: Gets the list ready [SEND_MESSAGE]
+chat: Update the table from a channel | Read #content in Slack from today and update the status of each article in Airtable. | Slack: Reads who finished what [FETCH_CONVERSATION_HISTORY] > Airtable: Matches each article [LIST_RECORDS] > Airtable: Gets the changes ready [UPDATE_RECORD]
+ask: Ava | Three articles moved today. Ben wrote "nearly there" about one, so I left that as it was.
+row: Slack | Finished today | Three articles | Found
+row: Slack | Summer guide | "Nearly there" | Left alone
+row: Airtable | Three status changes | Draft to Ready | Ready
+change: Update 3 records | Table = Articles; Status = Draft to Ready; Left alone = Summer guide | Update them
+own: Airtable can post to Slack from its own automations, and that's the way to go for instant alerts on a record. Telos helps when someone has to read a chat and work out which records to change.
+tip: Airtable can't start an automation in Telos when a record changes, so those jobs run on a schedule. Choose a time that's soon enough for your team.
+
+# GitLab + Slack
+lead: Merge requests pile up while everyone is busy in Slack. Telos gathers the ones that need a person, and opens issues from what your team reports.
+auto: Open a GitLab issue from Slack | When someone reacts with 🦊 to a Slack message, create a GitLab issue in [project] with what it says. | Slack: Someone reacts with 🦊 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > GitLab: Opens the issue [CREATE_PROJECT_ISSUE]
+time: List merge requests that need a review | Every weekday at 9am, find open GitLab merge requests in [project] and prepare a Slack message for #code-review, oldest first. | GitLab: Finds the open ones [GET_PROJECT_MERGE_REQUESTS] > Slack: Gets the list ready [SEND_MESSAGE]
+time: Look at yesterday's failed pipelines | Every weekday at 8:30am, find the GitLab pipelines that failed in [project] yesterday and prepare a Slack message for #engineering. | GitLab: Finds the failures [LIST_PROJECT_PIPELINES] > Slack: Gets the message ready [SEND_MESSAGE]
+chat: Reply on an issue with the team's answer | Read #backend in Slack from today and add what we found out as a comment on issue 318 in GitLab. | Slack: Reads today's messages [FETCH_CONVERSATION_HISTORY] > GitLab: Prepares the comment [CREATE_ISSUE_NOTE]
+ask: Leo | The slow page comes from one database call. I wrote it up with the fix Finn suggested.
+row: Slack | The cause | One slow query on orders | Found
+row: Slack | Finn's fix | Add an index | Suggested
+row: GitLab | Comment on issue 318 | Five lines | Ready
+change: Comment on issue 318 | Project = acme/shop; Says = The cause, and Finn's fix; Seen by = Everyone on the project | Add it
+own: GitLab has a Slack app that posts pushes, pipelines and merge requests as they happen, and it's the better pick for instant alerts. Telos helps when you want one sorted list, or a chat written up on the issue.
+tip: Write the project with its group, like acme/shop. Several projects can share a short name.
+
+# monday.com + Slack
+lead: The board says one thing and the chat says another. Telos updates monday.com from what people write in Slack, and brings the board to the people who never open it.
+auto: Add an item from a Slack message | When someone reacts with 📋 to a Slack message, create an item on [board] in monday.com with what it says. | Slack: Someone reacts with 📋 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > monday.com: Creates the item [CREATE_ITEM]
+time: Show who has too much on | Every Monday at 9am, count the open items per person on [board] in monday.com and prepare a Slack message for [channel]. | monday.com: Counts each person's items [ITEMS_PAGE] > Slack: Gets the message ready [SEND_MESSAGE]
+time: Point out items that are stuck | Every weekday at 2pm, find items marked Stuck on [board] in monday.com and prepare a Slack message for [channel]. | monday.com: Finds the stuck items [LIST_ITEMS_BY_COLUMN_VALUES] > Slack: Gets the list ready [SEND_MESSAGE]
+chat: Write the status update from Slack | Read #office-move in Slack from this week and post an update on the Office move item in monday.com. | Slack: Reads the week [FETCH_CONVERSATION_HISTORY] > monday.com: Prepares the update [CREATE_UPDATE]
+ask: Grace | The movers are booked, but the internet order is late. That could push the date, so I put it at the top.
+row: Slack | Internet order | Two weeks late | Risk
+row: Slack | Movers | Booked for the 14th | Done
+row: monday.com | Update on Office move | Six lines | Ready
+change: Update on Office move | Board = Operations; Leads with = The late internet order; Seen by = Everyone on the board | Post it
+own: monday.com can send Slack alerts from its own automations, so use those when a status change should ping someone. Telos helps when the update has to be written from a week of chat.
+tip: Use the board's full name from the top of its page. If two boards look alike, tell Telos which workspace it's in.
+
+# ClickUp + Slack
+lead: ClickUp knows what's due, and Slack knows what really happened. Telos keeps the two in step, so nobody has to type the same thing twice.
+auto: Turn a message into a ClickUp task | When someone reacts with 🎯 to a Slack message, create a ClickUp task in [list] with what it says. | Slack: Someone reacts with 🎯 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > ClickUp: Creates the task [CREATE_TASK]
+auto: Post status changes for a list | When a task's status changes in [list] in ClickUp, post the task and its new status in [channel] in Slack. | ClickUp: A status changes [TASK_STATUS_UPDATED] > Slack: Posts the new status [SEND_MESSAGE]
+auto: Show new requests to the team | When a task is created in [list] in ClickUp, post it in [channel] in Slack. | ClickUp: A task is created [TASK_CREATED] > Slack: Posts the task [SEND_MESSAGE]
+time: Share the hours from last week | Every Monday at 10am, add up last week's tracked time in ClickUp by person and send it to me in Slack. | ClickUp: Adds up the hours [GET_TIME_ENTRIES_IN_DATE_RANGE] > Slack: Gets your summary ready [SEND_MESSAGE]
+chat: Close the loop on a task | Read #client-acme in Slack from today and add a comment to the Acme landing page task in ClickUp with their feedback. | Slack: Reads the feedback [FETCH_CONVERSATION_HISTORY] > ClickUp: Prepares the comment [CREATE_TASK_COMMENT]
+ask: Nina | Acme likes the layout and wants a shorter headline. They also asked about a second page, which looks like new work.
+row: Slack | Shorter headline | Under eight words | To do
+row: Slack | A second page | Not in the plan | Your call
+row: ClickUp | Comment on the task | Three points | Ready
+change: Comment on Acme landing page | List = Client work; Says = What to change, and one question; Tells = Sam, who owns it | Add it
+own: ClickUp's Slack app creates tasks and shows details when you paste a link. Telos helps when feedback comes in many messages, and someone has to pull out what it means.
+tip: Choose one list. A whole workspace of status changes would fill a channel in an hour.
+
+# Google Sheets + Slack
+lead: The numbers are in a spreadsheet, and the people who need them are in Slack. Telos posts new rows as they come in, and turns the sheet into a short message anyone can read.
+auto: Post every new row | When a new row is added to [your sheet] in Google Sheets, post it in [channel] in Slack. | Google Sheets: A row is added [NEW_ROWS_TRIGGER] > Slack: Posts what's in it [SEND_MESSAGE]
+auto: Log a Slack message in a sheet | When someone reacts with 💡 to a Slack message, add a row to [your sheet] in Google Sheets with what it says. | Slack: Someone reacts with 💡 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Watch the cells that matter | When the numbers in [range] of [your sheet] in Google Sheets change, post the new ones in [channel] in Slack. | Google Sheets: A watched cell changes [CELL_RANGE_VALUES_CHANGED_TRIGGER] > Slack: Posts the new number [SEND_MESSAGE]
+time: Send the Monday numbers | Every Monday at 9am, read [your sheet] in Google Sheets, compare this week with last week and prepare a Slack message for #numbers. | Google Sheets: Compares the two weeks [VALUES_GET] > Slack: Gets the message ready [SEND_MESSAGE]
+chat: Collect the numbers people post | Read #daily-sales in Slack from this week and add each store's total to the Sales sheet in Google Sheets. | Slack: Finds each store's total [FETCH_CONVERSATION_HISTORY] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+ask: Ruth | I have 19 of the 20 totals. The Oak Street store didn't post on Wednesday.
+row: Slack | Four stores, five days | 19 totals found | Found
+row: Slack | Oak Street, Wednesday | No message that day | Missing
+row: Google Sheets | 19 new rows | In date order | Ready
+change: Add 19 rows to Sales | Sheet = Sales, this month; Missing = Oak Street, Wednesday; Changes = Nothing that's already there | Add them
+own: Slack's Workflow Builder can add a row to a sheet from a form, and it's good for that. Telos helps when the numbers are written in normal messages, or when the sheet needs explaining.
+tip: Put a name at the top of each column. Telos uses those names in the Slack message, so it's easier to read.
+
+# Todoist + Slack
+lead: Someone asks you for something in Slack, you say yes, and then you forget. Telos puts it on your Todoist list, and tells your team what you got done.
+auto: Put a message on your to-do list | When I react with ✔️ to a Slack message, create a Todoist task with what it says, due tomorrow. | Slack: You react with ✔️ [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Todoist: Adds the task [CREATE_TASK]
+auto: Show the team what's been added | When a task is added to [project] in Todoist, post it in [channel] in Slack. | Todoist: A task is added [NEW_TASK_CREATED] > Slack: Posts the task [SEND_MESSAGE]
+time: Write your standup for you | Every weekday at 9am, read what I finished in Todoist yesterday and what's due today, and prepare a Slack message for #standup. | Todoist: Reads yesterday and today [GET_ALL_TASKS] > Slack: Gets your standup ready [SEND_MESSAGE]
+chat: Find the promises you made this week | Read my messages in #ops in Slack from this week and add a Todoist task for everything I said I'd do. | Slack: Finds what you promised [FETCH_CONVERSATION_HISTORY] > Todoist: Gets the tasks ready [CREATE_TASK]
+ask: Sam | You made five promises. You've already sent the parking list, so that leaves four.
+row: Slack | Send the parking list | You shared it on Tuesday | Done
+row: Slack | Call the electrician | "I'll ring them Friday" | To do
+row: Todoist | New tasks | Four, with due dates | Ready
+change: Add 4 tasks to Todoist | Project = Work; First = Call the electrician, Friday; Skipped = The parking list | Add them
+own: Todoist's Slack app can turn one message into a task. Telos helps with the ones you forgot to save, because it can read back through the week.
+tip: Pick an emoji only you use for this. Telos watches for that emoji on messages, so a common one would fill up your list.
+
+# Dropbox + Slack
+lead: Files go into Dropbox, and then someone asks for them in Slack. Telos finds the right one and shares a link, so you can stay out of the folders.
+auto: Save a Slack message to Dropbox | When someone reacts with 💾 to a Slack message, save its text as a file in [folder] in Dropbox. | Slack: Someone reacts with 💾 [MESSAGE_REACTION_ADDED] > Slack: Reads the message [FETCH_CONVERSATION_HISTORY] > Dropbox: Saves the file [UPLOAD_FILE]
+time: Post the newest files | Every Friday at 3pm, list the files added to [folder] in Dropbox this week and prepare a Slack message for [channel]. | Dropbox: Lists this week's files [LIST_FILES_IN_FOLDER] > Slack: Gets the post ready [SEND_MESSAGE]
+time: Check that the files came in | Every weekday at 4pm, check [folder] in Dropbox for today's photos and send me a Slack message if any are missing. | Dropbox: Checks the folder [LIST_FILES_IN_FOLDER] > Slack: Gets your message ready [SEND_MESSAGE]
+chat: Get a folder ready for a new client | Read #new-clients in Slack from today and create a Dropbox folder for each client we signed. | Slack: Finds the new clients [FETCH_CONVERSATION_HISTORY] > Dropbox: Checks for a folder [SEARCH_FILE_OR_FOLDER] > Dropbox: Gets the folders ready [CREATE_FOLDER]
+ask: Ben | You signed three clients today. Lakeside already has a folder from last year, so I'd make two.
+row: Slack | Signed today | Three clients | Found
+row: Dropbox | Lakeside | Folder from last year | Skipped
+row: Dropbox | Two new folders | Under Clients | Ready
+change: Create 2 folders | Where = Clients; Names = Maple Dental and Hill & Co; Shared = With nobody yet | Create them
+own: Dropbox's Slack app shows previews and lets you share a file from Slack. Telos helps when a job touches many files, or has to happen every week.
+tip: Dropbox can't start an automation in Telos yet. If you need to hear about a file the minute it lands, use Dropbox's own Slack app.
+
+# Google Docs + Slack
+lead: The doc gets written, and then nobody reads it. Telos shares it in Slack with a short summary, and writes the first draft from a chat when there's no doc yet.
+auto: Share new docs with the team | When a new Google Doc with "proposal" in its name is created, post its title and link in #sales in Slack. | Google Docs: A new proposal is created [DOCUMENT_CREATED_TRIGGER] > Slack: Posts the title and link [SEND_MESSAGE]
+auto: Know when a doc says it's final | When the word "FINAL" first appears in [doc] in Google Docs, post a message in [channel] in Slack. | Google Docs: Someone writes FINAL [KEYWORD_DETECTED_TRIGGER] > Slack: Tells the channel [SEND_MESSAGE]
+time: Keep a log of what was decided | Every Friday at 4pm, read this week's messages in [channel] in Slack and add the decisions to [doc] in Google Docs. | Slack: Finds the decisions [FETCH_CONVERSATION_HISTORY] > Google Docs: Gets the new lines ready [INSERT_TEXT_ACTION]
+chat: Write the first draft from a thread | Read #offsite in Slack from this week and write a one-page plan in Google Docs. | Slack: Reads everyone's ideas [FETCH_CONVERSATION_HISTORY] > Google Docs: Writes the first draft [CREATE_DOCUMENT_MARKDOWN]
+ask: Maya | I've got a place, a date and a rough schedule. Nobody has talked about food yet, so I marked that.
+row: Slack | The lake house, June 12 | Most people voted for it | Decided
+row: Slack | Food | Not mentioned | Missing
+row: Google Docs | Offsite plan | One page | Ready
+change: Create Offsite plan | Doc = Offsite plan; Has = Place, date and schedule; Marked = Food is still open | Create it
+own: The Google Drive app for Slack shows doc previews and passes on comments. Telos helps when you want the doc explained in three lines, or written in the first place.
+tip: Share the doc with your team before the link goes out. Otherwise the first five replies in Slack will ask for access.
+
+# Confluence + Slack
+lead: The answer is in Confluence, but people ask in Slack because it's faster. Telos finds the page for them, and writes the missing one when there isn't any.
+auto: Announce new pages in a space | When a page is created in [space] in Confluence, post its title and link in [channel] in Slack. | Confluence: A page is created [PAGE_CREATED_TRIGGER] > Slack: Posts the title and link [SEND_MESSAGE]
+auto: Share company news | When a blog post is published in Confluence, share it in #announcements in Slack. | Confluence: A blog post goes up [NEW_BLOG_POST_CREATED_TRIGGER] > Slack: Shares it in #announcements [SEND_MESSAGE]
+time: Find pages that are out of date | Every Monday at 10am, find Confluence pages in [space] that nobody has edited in six months and prepare a Slack message for [channel]. | Confluence: Finds the old pages [CQL_SEARCH] > Slack: Gets the list ready [SEND_MESSAGE]
+chat: Write the page people keep asking for | Read #it-help in Slack from this month, find the question people ask most and write a Confluence page that answers it. | Slack: Finds the repeat question [FETCH_CONVERSATION_HISTORY] > Confluence: Looks for a page [SEARCH_CONTENT] > Confluence: Gets a new one ready [CREATE_PAGE]
+ask: Omar | Fourteen people asked how to get on the VPN from home. There's no page for it, so I wrote one from your best answer.
+row: Slack | VPN from home | Asked 14 times | Found
+row: Confluence | Existing page | Only covers the office | Old
+row: Confluence | Using the VPN at home | Six steps | Ready
+change: New page in IT Help | Title = Using the VPN at home; Space = IT Help; From = Omar's answer on the 9th | Publish it
+own: Atlassian makes a Confluence app for Slack that shows previews and page alerts. Telos helps when the page doesn't exist yet and the answer is sitting in a chat.
+tip: Name the space, like IT Help. Without one, every page anyone writes would be posted.
+
+# Stripe + Slack
+lead: Payments succeed and fail in Stripe without anyone noticing. Telos tells the right channel, so a failed invoice gets a phone call and a new customer gets a welcome.
+auto: Hear about failed payments | When an invoice payment fails in Stripe, post the customer and amount in #billing in Slack. | Stripe: An invoice payment fails [INVOICE_PAYMENT_FAILED] > Slack: Posts it in #billing [SEND_MESSAGE]
+auto: Cheer for new subscriptions | When a new subscription starts in Stripe, post the customer and plan in #wins in Slack. | Stripe: Someone subscribes [CUSTOMER_SUBSCRIPTION_CREATED] > Slack: Posts it in #wins [SEND_MESSAGE]
+auto: Act fast on a dispute | When a customer disputes a charge in Stripe, send me a direct message in Slack with the amount. | Stripe: A charge is disputed [CHARGE_DISPUTE_CREATED] > Slack: Sends you a direct message [SEND_MESSAGE]
+auto: Learn why people leave | When a subscription ends in Stripe, post the customer's name in #retention in Slack. | Stripe: A subscription ends [CUSTOMER_SUBSCRIPTION_DELETED] > Slack: Posts it in #retention [SEND_MESSAGE]
+time: Send the week's sales | Every Monday at 8am, add up last week's Stripe charges and refunds and prepare a Slack message for #numbers. | Stripe: Adds up the week [LIST_CHARGES] > Slack: Gets the message ready [SEND_MESSAGE]
+chat: Set up the customers you signed | Read #new-clients in Slack from today and create a Stripe customer for each client we signed. | Slack: Finds the new clients [FETCH_CONVERSATION_HISTORY] > Stripe: Checks who's already there [SEARCH_CUSTOMERS] > Stripe: Gets the new ones ready [CREATE_CUSTOMER]
+ask: Kate | You signed three clients. Lakeside Cafe has been a customer since last year, so that leaves two to add.
+row: Slack | Signed today | Three clients | Found
+row: Stripe | Lakeside Cafe | A customer since last year | Skipped
+row: Stripe | New customers | Two, with billing emails | Ready
+change: Create 2 customers | Names = Maple Dental and Hill & Co; Left out = Lakeside Cafe; Charges = Nothing yet | Create them
+own: Stripe has a Slack app for payment alerts. Telos helps when you want different news in different channels, or when someone has to look something up. Refunds stay in Stripe, so Telos won't send money back.
+tip: Start with failed payments and disputes. If you post every charge, a busy day will bury the ones that need you.
+
+# Airtable + Google Sheets
+lead: Your team moved to Airtable, but the client or the accountant still wants a spreadsheet. Telos keeps both, so you don't have to export a new copy every week.
+auto: Send new sheet rows to Airtable | When a new row is added to [your sheet] in Google Sheets, create a record in [table] in Airtable. | Google Sheets: Someone adds a row [NEW_ROWS_TRIGGER] > Airtable: Creates the record [CREATE_RECORDS]
+time: Refresh the client's copy | Every Friday at 3pm, read the finished records in [table] in Airtable and add the new ones to [your sheet] in Google Sheets. | Airtable: Reads what's finished [LIST_RECORDS] > Google Sheets: Gets the new rows ready [SPREADSHEETS_VALUES_APPEND]
+time: Check that the two lists agree | Every Monday at 9am, compare [table] in Airtable with [your sheet] in Google Sheets and add anything that's missing. | Airtable: Reads the table [LIST_RECORDS] > Google Sheets: Compares each row [VALUES_GET] > Google Sheets: Gets the missing rows ready [SPREADSHEETS_VALUES_APPEND]
+chat: Move a messy sheet into Airtable | Read the "Suppliers" sheet in Google Sheets, join the repeats and add the suppliers to Airtable. | Google Sheets: Reads the list [VALUES_GET] > Airtable: Gets clean records ready [CREATE_RECORDS]
+ask: Grace | There were 86 rows, but only 71 suppliers. Some were typed twice with a different phone number, so I kept the newer one.
+row: Google Sheets | Rows in the sheet | 86 | Read
+row: Google Sheets | Typed twice | 15 suppliers | Joined
+row: Airtable | New records | 71 in Suppliers | Ready
+change: Add 71 records to Airtable | Table = Suppliers; Joined = 15 repeats; Your sheet = Stays as it is | Add them
+own: Airtable can import a spreadsheet, and its paid plans can sync one in. Telos helps when the list needs cleaning first, or when rows have to go back out to a sheet.
+tip: Airtable can't start an automation in Telos when a record changes. For that direction, pick a time and let it run on a schedule.
+
+# Notion + Google Sheets
+lead: Notion is nice to read and Google Sheets is good at math. Telos moves the rows between them, so you can write in one and add up in the other.
+auto: Log new Notion pages in a sheet | When a page is added to [database] in Notion, add a row to [your sheet] in Google Sheets. | Notion: A page is added [PAGE_CREATED] > Google Sheets: Adds a row for it [SPREADSHEETS_VALUES_APPEND]
+auto: Turn sheet rows into Notion pages | When a new row is added to [your sheet] in Google Sheets, add it to [database] in Notion. | Google Sheets: A row is added [NEW_ROWS_TRIGGER] > Notion: Adds the page [INSERT_ROW_DATABASE]
+time: Put this month's spending in a sheet | On the first of each month at 9am, read last month's items in [expenses database] in Notion and add the totals to [your sheet] in Google Sheets. | Notion: Reads last month's items [QUERY_DATABASE] > Google Sheets: Gets the totals ready [SPREADSHEETS_VALUES_APPEND]
+chat: Explain a spreadsheet on a page | Read the "Q1 results" sheet in Google Sheets and write a one-page summary in Notion that anyone can follow. | Google Sheets: Reads the numbers [VALUES_GET] > Notion: Gets the page ready [CREATE_NOTION_PAGE]
+ask: Sam | Sales went up 12%, and almost all of it came from one product. I said that in the first line, since it's the part people will ask about.
+row: Google Sheets | Sales, January to March | Up 12% | Found
+row: Google Sheets | Starter kit | Most of the growth | Found
+row: Notion | Q1 in one page | Four short parts | Ready
+change: New page in Company wiki | Title = Q1 in one page; From = The Q1 results sheet; Under = Reports | Create it
+own: Notion can import a CSV file and export one, which is fine for a one-time move. Telos helps when new rows keep coming, or when somebody has to explain the numbers.
+tip: Match the column names to the property names in Notion, like Status and Owner. Telos can then see where each value goes.
+
+# Todoist + Google Sheets
+lead: A to-do list tells you what's next, and a spreadsheet shows where the time went. Telos fills in the second one from the first.
+auto: Make tasks from a shared sheet | When a new row is added to [your sheet] in Google Sheets, create a Todoist task in [project]. | Google Sheets: Someone adds a row [NEW_ROWS_TRIGGER] > Todoist: Creates the task [CREATE_TASK]
+auto: Keep a record of every task | When a task is added to [project] in Todoist, add a row to [your sheet] in Google Sheets with the date. | Todoist: A task is added [NEW_TASK_CREATED] > Google Sheets: Adds a row [SPREADSHEETS_VALUES_APPEND]
+time: Track what you finished each week | Every Friday at 5pm, list the Todoist tasks I finished this week and add them to [your sheet] in Google Sheets. | Todoist: Lists what you finished [LIST_COMPLETED_TASKS] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+chat: Load a checklist into your list | Read the "Moving house" sheet in Google Sheets and add each step to Todoist with its date. | Google Sheets: Reads the steps [VALUES_GET] > Todoist: Gets the tasks ready [CREATE_TASK]
+ask: Finn | The sheet has 24 steps. Three dates have already passed, so I set those to today.
+row: Google Sheets | Steps in the sheet | 24 | Read
+row: Google Sheets | Dates in the past | Three steps | Moved to today
+row: Todoist | New tasks | 24 in Moving house | Ready
+change: Add 24 tasks to Todoist | Project = Moving house; First = Cancel the internet, today; Last = Hand back the keys | Add them
+own: Todoist can load a project from a CSV template. Telos helps when your sheet isn't set up that way, or when you want finished tasks to go back into a sheet.
+tip: Give the sheet a column called Due. Telos puts that date on the task, and a task without a date is easy to miss.
+
+# ClickUp + Google Sheets
+lead: ClickUp has all the detail, and your client wants one simple sheet. Telos copies over the parts they need and leaves the rest behind.
+auto: Log every new task | When a task is created in [list] in ClickUp, add a row to [your sheet] in Google Sheets. | ClickUp: A task is created [TASK_CREATED] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Create tasks from a request sheet | When a new row is added to [your sheet] in Google Sheets, create a ClickUp task in [list]. | Google Sheets: A request comes in [NEW_ROWS_TRIGGER] > ClickUp: Creates the task [CREATE_TASK]
+time: Fill in the timesheet | Every Friday at 4pm, add up this week's tracked time in ClickUp by client and add it to [your sheet] in Google Sheets. | ClickUp: Adds up the hours [GET_TIME_ENTRIES_IN_DATE_RANGE] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+chat: Turn a project plan into tasks | Read the "Website plan" sheet in Google Sheets and create a ClickUp task for each row with its owner and date. | Google Sheets: Reads the plan [VALUES_GET] > ClickUp: Gets the tasks ready [CREATE_TASK]
+ask: Leo | The plan has 32 rows. Two people on it aren't in your ClickUp, so I left those tasks without an owner.
+row: Google Sheets | Rows in the plan | 32 | Read
+row: ClickUp | Owners not found | Two people | Your call
+row: ClickUp | New tasks | 32 in Website | Ready
+change: Create 32 tasks | List = Website; With an owner = 27; Without one = 5 | Create them
+own: ClickUp can import a spreadsheet and export a list. Telos helps when it has to happen again next week, or when you only want some of the columns.
+tip: Tell Telos which columns your client should see. A short sheet gets read, and a copy of all of ClickUp doesn't.
+
+# Pipedrive + Google Sheets
+lead: Leads arrive in spreadsheets from events, partners and ads. Telos puts them in Pipedrive, and sends the numbers back to the sheet your boss looks at.
+auto: Add new rows as people in Pipedrive | When a new row is added to [your sheet] in Google Sheets, add the person to Pipedrive. | Google Sheets: A lead is added [NEW_ROWS_TRIGGER] > Pipedrive: Adds the person [ADD_A_PERSON]
+auto: Log each new deal | When a new deal is created in Pipedrive, add a row to [your sheet] in Google Sheets with its name and value. | Pipedrive: A deal is created [NEW_DEAL_TRIGGER] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+time: Update the forecast | Every Monday at 8am, add up the open Pipedrive deals by expected close month and add the totals to [your sheet] in Google Sheets. | Pipedrive: Adds up each month [GET_ALL_DEALS] > Google Sheets: Gets the forecast ready [SPREADSHEETS_VALUES_APPEND]
+chat: Sort a list of leads before you call | Compare the "Webinar" sheet in Google Sheets with Pipedrive and add the people we don't have yet. | Google Sheets: Reads the list [VALUES_GET] > Pipedrive: Looks up each person [SEARCH_PERSONS] > Pipedrive: Gets the new people ready [ADD_A_PERSON]
+ask: Kate | You already know 22 of the 60. Four of them have an open deal, so call those first.
+row: Pipedrive | Already in Pipedrive | 22 people | Skipped
+row: Pipedrive | Have an open deal | Four people | Call first
+row: Pipedrive | New people | 38 | Ready
+change: Add 38 people to Pipedrive | From = The Webinar sheet; Left out = 22 you already have; Label = Webinar | Add them
+own: Pipedrive can import a spreadsheet and export your deals to one. Telos helps when leads keep coming in, or when the same report has to be made every Monday.
+tip: Include an email column. It's the surest way for Telos to tell whether someone is already in Pipedrive.
+
+# Google Calendar + Google Sheets
+lead: A calendar shows one day at a time. A sheet can show how the whole month was spent, and Telos can fill it in from your calendar.
+auto: Log every new event | When an event is added to [calendar] in Google Calendar, add a row to [your sheet] in Google Sheets. | Google Calendar: An event is added [GOOGLE_CALENDAR_EVENT_CREATED_TRIGGER] > Google Sheets: Adds a row for it [SPREADSHEETS_VALUES_APPEND]
+auto: Put sheet rows on the calendar | When a new row is added to [your sheet] in Google Sheets, create an event in [calendar] in Google Calendar. | Google Sheets: Someone adds a date [NEW_ROWS_TRIGGER] > Google Calendar: Creates the event [CREATE_EVENT]
+time: Work out your client hours | Every Friday at 5pm, add up this week's meetings in Google Calendar by client and add the hours to [your sheet] in Google Sheets. | Google Calendar: Adds up the meetings [EVENTS_LIST] > Google Sheets: Gets the hours ready [SPREADSHEETS_VALUES_APPEND]
+chat: Load a full schedule at once | Read the "Spring classes" sheet in Google Sheets and add each class to the Studio calendar in Google Calendar. | Google Sheets: Reads the schedule [VALUES_GET] > Google Calendar: Checks for clashes [EVENTS_LIST] > Google Calendar: Gets the events ready [CREATE_EVENT]
+ask: Ava | There are 18 classes, and two are in the same room at the same time on April 9. Which one should move?
+row: Google Sheets | Classes in the sheet | 18 | Read
+row: Google Calendar | April 9 at 6pm | Two classes, one room | Your call
+row: Google Calendar | Ready to add | 16 classes | Ready
+change: Add 16 events | Calendar = Studio; From = The Spring classes sheet; Waiting = Two classes on April 9 | Add them
+own: Google Calendar can import a CSV file if the columns are named its way, and it has no button to send events to a sheet. Telos does both, and it can add up the hours too.
+tip: Keep the date, start time and end time in separate columns. It saves Telos from guessing which time you meant.
+
+# Asana + Google Sheets
+lead: Your team plans in Asana, and someone upstairs wants it in a spreadsheet. Telos fills in the sheet, so nobody spends Friday copying task names.
+auto: Record finished work | When a task moves to the Done section of [project] in Asana, add a row to [your sheet] in Google Sheets. | Asana: A task moves to Done [TASK_MOVED_TO_SECTION] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Create tasks from an intake sheet | When a new row is added to [your sheet] in Google Sheets, create an Asana task in [project]. | Google Sheets: A request is added [NEW_ROWS_TRIGGER] > Asana: Creates the task [CREATE_A_TASK]
+time: Count the work on each person's plate | Every Monday at 9am, count the open Asana tasks per person in [project] and add the numbers to [your sheet] in Google Sheets. | Asana: Counts the open tasks [GET_TASKS_FROM_A_PROJECT] > Google Sheets: Gets the numbers ready [SPREADSHEETS_VALUES_APPEND]
+chat: Start a project from last year's sheet | Read the "Conference 2026" sheet in Google Sheets and create the same tasks in Asana for this year, with the dates moved. | Google Sheets: Reads last year's list [VALUES_GET] > Asana: Gets this year's tasks ready [CREATE_A_TASK]
+ask: Nina | I moved every date to this year's conference. Two would fall on a Sunday, so I put those on the Friday before.
+row: Google Sheets | Last year's tasks | 41 | Read
+row: Google Sheets | Dates on a Sunday | Two tasks | Moved
+row: Asana | New tasks | 41 in Conference | Ready
+change: Create 41 tasks | Project = Conference; First due = January 19; Owners = Left blank for you | Create them
+own: Asana can import a CSV file, and some plans can send a project's tasks to Google Sheets. Telos helps when you want a count or a summary, or when the dates need changing on the way in.
+tip: Use the section's exact name, like Done. That's the move Telos watches for, so a different name won't start it.
+
+# Trello + Google Sheets
+lead: Trello shows you where every card is today. Telos writes it down in a sheet, so you can also see what got done last month.
+auto: Log each card that's done | When a card moves to the Done list on [board] in Trello, add a row to [your sheet] in Google Sheets with the date. | Trello: A card moves to Done [CARD_MOVED_BETWEEN_LISTS] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Make cards from a sheet | When a new row is added to [your sheet] in Google Sheets, create a Trello card in [list]. | Google Sheets: A row is added [NEW_ROWS_TRIGGER] > Trello: Creates the card [ADD_CARDS]
+time: Count the cards in each list | Every Friday at 4pm, count the cards in each list on [board] in Trello and add the numbers to [your sheet] in Google Sheets. | Trello: Counts each list [GET_BOARDS_CARDS_BY_ID_BOARD] > Google Sheets: Gets the counts ready [SPREADSHEETS_VALUES_APPEND]
+chat: Fill a new board from a spreadsheet | Read the "Renovation" sheet in Google Sheets and create a Trello card for each job in To do. | Google Sheets: Reads the jobs [VALUES_GET] > Trello: Gets the cards ready [ADD_CARDS]
+ask: Tom | There are 27 jobs. Six of them say "done" in the last column, so I left those out.
+row: Google Sheets | Jobs in the sheet | 27 | Read
+row: Google Sheets | Already done | Six jobs | Left out
+row: Trello | Cards for To do | 21 | Ready
+change: Add 21 cards to To do | Board = Renovation; Left out = Six finished jobs; Dates = From the sheet | Add them
+own: Trello can export a board as a CSV file on its paid plans. Telos helps when you want the sheet to fill up over time, or when a sheet should become cards.
+tip: If your board has several finished lists, tell Telos which one counts. It watches one list, and you can ask for a second automation later.
+
+# QuickBooks + Google Sheets
+lead: The books are in QuickBooks, and the questions come from people who can't open it. Telos puts the numbers they need in a sheet, and they can look without touching your accounts.
+auto: Add new customers to QuickBooks | When a new row is added to [your sheet] in Google Sheets, create a customer in QuickBooks. | Google Sheets: A customer is added [NEW_ROWS_TRIGGER] > QuickBooks: Creates the customer [CREATE_CUSTOMER]
+time: See who owes you money | Every Monday at 8am, list the unpaid QuickBooks invoices, oldest first, and add them to [your sheet] in Google Sheets. | QuickBooks: Lists unpaid invoices [GET_AGED_RECEIVABLES_REPORT] > Google Sheets: Gets the list ready [SPREADSHEETS_VALUES_APPEND]
+time: Close the month in your own sheet | On the third of each month at 9am, read last month's profit and loss in QuickBooks and add it to [your sheet] in Google Sheets. | QuickBooks: Reads the report [GET_PROFIT_AND_LOSS_REPORT] > Google Sheets: Gets the new column ready [VALUES_UPDATE]
+chat: Write invoices from your job sheet | Read the jobs marked "Finished" in the "Jobs" sheet in Google Sheets and prepare a QuickBooks invoice for each one. | Google Sheets: Finds the finished jobs [VALUES_GET] > QuickBooks: Gets the invoices ready [CREATE_INVOICE]
+ask: Ruth | Nine jobs are finished and not billed yet. The one for Lakeside has no price, so I stopped there.
+row: Google Sheets | Finished jobs | Nine | Found
+row: Google Sheets | Lakeside Cafe | No price in the sheet | Your call
+row: QuickBooks | Invoices | Eight, $6,240 in all | Ready
+change: Create 8 invoices | Total = $6,240; Due = In 30 days; Waiting = Lakeside, no price yet | Create them
+own: QuickBooks can export its reports, and Intuit has a spreadsheet tool for Excel on some plans. Telos helps when the same report is due every week, or when a job sheet has to become invoices.
+tip: QuickBooks can't start an automation in Telos yet. Jobs that read from it run on a schedule, so choose a time after your bank feed has updated.
+
+# Mailchimp + Google Sheets
+lead: People sign up on paper, at the till or on someone's spreadsheet. Telos gets them into Mailchimp, and brings your campaign results back to a sheet.
+auto: Keep a sheet of new subscribers | When someone subscribes to [audience] in Mailchimp, add a row to [your sheet] in Google Sheets. | Mailchimp: Someone subscribes [SUBSCRIBE_TRIGGER] > Google Sheets: Adds them to the sheet [SPREADSHEETS_VALUES_APPEND]
+auto: Add sheet sign-ups to your audience | When a new row is added to [your sheet] in Google Sheets, add the person to [audience] in Mailchimp. | Google Sheets: A sign-up is added [NEW_ROWS_TRIGGER] > Mailchimp: Adds the subscriber [ADD_OR_UPDATE_LIST_MEMBER]
+auto: Note who unsubscribed | When someone unsubscribes from [audience] in Mailchimp, add them to the "Don't email" tab of [your sheet] in Google Sheets. | Mailchimp: Someone unsubscribes [UNSUBSCRIBE_TRIGGER] > Google Sheets: Adds them to the tab [SPREADSHEETS_VALUES_APPEND]
+time: Compare your campaigns | Every Monday at 9am, read last week's Mailchimp campaign results and add the opens and clicks to [your sheet] in Google Sheets. | Mailchimp: Reads the results [LIST_CAMPAIGN_REPORTS] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+chat: Clean a list before you import it | Read the "Open day" sheet in Google Sheets, fix the obvious typos and add the people who said yes to emails to Mailchimp. | Google Sheets: Reads the sign-ups [VALUES_GET] > Mailchimp: Gets the subscribers ready [ADD_OR_UPDATE_LIST_MEMBER]
+ask: Maya | Of 94 people, 80 ticked the box for emails. I fixed three addresses that ended in "gmial.com".
+row: Google Sheets | Said yes to emails | 80 of 94 people | Found
+row: Google Sheets | Typos fixed | Three addresses | Fixed
+row: Mailchimp | New subscribers | 80, tagged Open day | Ready
+change: Add 80 subscribers | Audience = Newsletter; Tag = Open day; Left out = 14 who didn't say yes | Add them
+own: Mailchimp can import a CSV file or a pasted list, which is easiest for one big upload. Telos helps when names arrive a few at a time, or when a list needs checking first.
+tip: Only add people who agreed to get your emails. A column that says yes or no makes that easy, and Telos can leave out the rest.
+
+# Salesforce + Google Sheets
+lead: Everyone has a spreadsheet that's really a copy of Salesforce, and it's always a bit old. Telos refreshes it, and puts new leads from a sheet into the right place.
+auto: Add sheet rows as leads | When a new row is added to [your sheet] in Google Sheets, create a lead in Salesforce. | Google Sheets: A lead is added [NEW_ROWS_TRIGGER] > Salesforce: Creates the lead [CREATE_LEAD]
+auto: Record every closed deal | When a Salesforce opportunity moves to Closed Won, add a row to [your sheet] in Google Sheets. | Salesforce: A deal reaches Closed Won [NEW_OR_UPDATED_OPPORTUNITY_TRIGGER] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+time: Save the pipeline each week | Every Friday at 5pm, add up the open Salesforce opportunities by stage and add a dated row to [your sheet] in Google Sheets. | Salesforce: Adds up each stage [RUN_SOQL_QUERY] > Google Sheets: Gets this week's row ready [SPREADSHEETS_VALUES_APPEND]
+chat: Check a partner's list against Salesforce | Compare the "Partner leads" sheet in Google Sheets with Salesforce and create leads for the companies we don't know. | Google Sheets: Reads the partner's list [VALUES_GET] > Salesforce: Looks up each company [SEARCH_ACCOUNTS] > Salesforce: Gets the new leads ready [CREATE_LEAD]
+ask: Ben | You already work with 17 of the 50. Two more are spelled a little differently, so I'd like you to check those.
+row: Salesforce | Already accounts | 17 companies | Skipped
+row: Salesforce | Might be the same | Contoso and Contoso Ltd | Your call
+row: Salesforce | New leads | 31 companies | Ready
+change: Create 31 leads | Source = Partner; Left out = 17 you have, 2 to check; Owner = You | Create them
+own: Google makes a Salesforce add-on for Sheets that pulls reports in and pushes changes back, and it's good for people who like to do that by hand. Telos runs the job for you and checks for repeats.
+tip: Saving one row per week is better than replacing the old numbers. In a few months you'll be able to see how the pipeline moved.
+
+# Zendesk + Google Sheets
+lead: Zendesk tells you about one ticket at a time. Telos puts them in a sheet with the reason beside each one, and then you can see what to fix first.
+auto: Log every new ticket | When a new ticket arrives in Zendesk, add a row to [your sheet] in Google Sheets. | Zendesk: A ticket arrives [NEW_ZENDESK_TICKET_TRIGGER] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Open tickets from a problem sheet | When a new row is added to [your sheet] in Google Sheets, create a Zendesk ticket. | Google Sheets: Someone writes down a problem [NEW_ROWS_TRIGGER] > Zendesk: Opens the ticket [CREATE_ZENDESK_TICKET]
+time: Group the week's tickets by reason | Every Friday at 4pm, read this week's Zendesk tickets, give each one a reason and add the counts to [your sheet] in Google Sheets. | Zendesk: Reads the week's tickets [SEARCH_ZENDESK] > Google Sheets: Gets the counts ready [SPREADSHEETS_VALUES_APPEND]
+chat: Tell customers their order is back | Read the order numbers in the "Back in stock" sheet in Google Sheets and draft a reply to each Zendesk ticket about them. | Google Sheets: Reads the orders [VALUES_GET] > Zendesk: Finds the tickets [SEARCH_ZENDESK] > Zendesk: Gets the replies ready [REPLY_ZENDESK_TICKET]
+ask: Omar | Thirteen of these customers wrote to you. One has already canceled, so they don't get a reply.
+row: Zendesk | Asked about an order | 13 tickets | Found
+row: Zendesk | Order 3307 | Canceled last week | Skipped
+row: Zendesk | Replies | 12, each with the order number | Ready
+change: Send 12 replies | To = The customers who asked; Says = It's back, and ships tomorrow; Left out = Order 3307 | Send them
+own: Zendesk can export tickets as a CSV file on some plans, and it has its own reports. Telos helps when you want the reason for each ticket, which someone has to read to find out.
+tip: Give Telos your own list of reasons, like Late order or Login. You'll get the same words each week, so the counts can be compared.
+
+# Gmail + Google Sheets
+lead: Orders, receipts and requests all land in Gmail. Telos copies the details into a sheet, so you can add them up without opening fifty emails.
+auto: Put every receipt in a sheet | When a new Gmail email has "receipt" in the subject, add the sender, subject and date to [your sheet] in Google Sheets. | Gmail: A receipt arrives [NEW_GMAIL_MESSAGE] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Draft a welcome for each new row | When a new row is added to [your sheet] in Google Sheets, draft a welcome email to that person in Gmail. | Google Sheets: A person is added [NEW_ROWS_TRIGGER] > Gmail: Saves a draft for you [CREATE_EMAIL_DRAFT]
+time: Collect the week's order emails | Every Friday at 4pm, find this week's order emails in Gmail and add the item, amount and customer to [your sheet] in Google Sheets. | Gmail: Reads this week's orders [FETCH_EMAILS] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+chat: Write to everyone who hasn't paid | Read the unpaid rows in the "Dues" sheet in Google Sheets and draft a polite Gmail reminder to each person. | Google Sheets: Finds who hasn't paid [VALUES_GET] > Gmail: Drafts the reminders [CREATE_EMAIL_DRAFT]
+ask: Grace | Eleven people still owe their dues. Tom wrote last week to say he's paying on Friday, so I left him alone.
+row: Google Sheets | Not paid yet | 11 people | Found
+row: Gmail | Tom's email | "I'll pay on Friday" | Left out
+row: Gmail | Reminders | Ten, each with the amount | Draft
+change: Send 10 reminders | To = One email each; Says = The amount and how to pay; Left out = Tom, until Friday | Send them
+own: Gmail has no button that sends emails to a sheet. People use add-ons or scripts for it, and Telos does it from a message you write in your own words.
+tip: Pick one word that's always in the subject, like receipt or order. It keeps the other emails out of your sheet.
+
+# Eventbrite + Google Sheets
+lead: Tickets sell in Eventbrite, but the seating plan, the badges and the caterer all need a list. Telos makes that list and keeps it fresh until the doors open.
+auto: Create events from a planning sheet | When a new row is added to [your sheet] in Google Sheets, create a draft event in Eventbrite. | Google Sheets: You add an event [NEW_ROWS_TRIGGER] > Eventbrite: Creates a draft event [CREATE_EVENT]
+time: Refresh the guest list each morning | Every day at 8am, read the new attendees for [event] in Eventbrite and add them to [your sheet] in Google Sheets. | Eventbrite: Reads new attendees [LIST_EVENT_ATTENDEES] > Google Sheets: Gets the new rows ready [SPREADSHEETS_VALUES_APPEND]
+time: Watch how fast tickets sell | Every Monday at 9am, read ticket sales for [event] in Eventbrite and add this week's total to [your sheet] in Google Sheets. | Eventbrite: Reads the sales [GET_SALES_REPORT] > Google Sheets: Gets this week's row ready [SPREADSHEETS_VALUES_APPEND]
+chat: Get the list ready for the caterer | Read the attendees for Spring Supper in Eventbrite and make a sheet in Google Sheets with what each person can't eat. | Eventbrite: Reads everyone's answers [LIST_EVENT_ATTENDEES] > Google Sheets: Gets the sheet ready [CREATE_GOOGLE_SHEET1]
+ask: Ava | You have 64 guests. Nine have a food need, and two of them skipped the question, so it's worth asking them.
+row: Eventbrite | Guests | 64 tickets sold | Read
+row: Eventbrite | Left it blank | Two people | Ask them
+row: Google Sheets | Food list | Nine people, by table | Ready
+change: Create the food list | Sheet = Spring Supper, food; Has = Name, table and need; Emails = Left out | Create it
+own: Eventbrite can download an attendee report as a CSV file. That's fine once, but it's out of date as soon as someone else buys a ticket. Telos reads it again for you every morning.
+tip: Eventbrite can't start an automation in Telos yet, so new sales come in on a schedule. Once a day is plenty until the week of the event.
+
+# Calendly + Google Sheets
+lead: Calendly fills your calendar and then forgets about it. Telos keeps a row for every booking, so you can see where your calls come from and who never showed up.
+auto: Log every booking | When someone books a meeting in Calendly, add their name, email and time to [your sheet] in Google Sheets. | Calendly: Someone books a time [MEETING_SCHEDULED] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Keep track of no-shows | When someone is marked as a no-show in Calendly, add them to the "No-shows" tab of [your sheet] in Google Sheets. | Calendly: You mark a no-show [INVITEE_MARKED_NO_SHOW] > Google Sheets: Adds them to the tab [SPREADSHEETS_VALUES_APPEND]
+auto: Note who canceled | When a meeting is canceled in Calendly, add the name and reason to [your sheet] in Google Sheets. | Calendly: Someone cancels [MEETING_CANCELED] > Google Sheets: Adds the reason [SPREADSHEETS_VALUES_APPEND]
+time: Count your calls each month | On the first of each month at 9am, count last month's Calendly meetings by type and add the numbers to [your sheet] in Google Sheets. | Calendly: Counts last month's meetings [LIST_SCHEDULED_EVENTS] > Google Sheets: Gets the numbers ready [SPREADSHEETS_VALUES_APPEND]
+chat: Make a booking link for each person | Read the "Interviews" sheet in Google Sheets and create a single-use Calendly link for each person. | Google Sheets: Reads the names [VALUES_GET] > Calendly: Gets the links ready [CREATE_SINGLE_USE_SCHEDULING_LINK]
+ask: Nina | There are 12 people on the list. Jon already has a time on Tuesday, so he doesn't need a link.
+row: Google Sheets | People to book | 12 | Read
+row: Calendly | Jon | Booked for Tuesday at 10am | Skipped
+row: Calendly | Links | 11, each works once | Ready
+change: Create 11 booking links | Meeting = Interview, 30 minutes; Each link = Works for one booking; Left out = Jon | Create them
+own: Calendly can export your meetings as a CSV file. Telos saves you that step by adding each booking when it happens.
+tip: If you ask questions on your booking page, tell Telos which answers to save. They're often the best clue to what the call is about.
+
+# monday.com + Google Sheets
+lead: The team works on a monday.com board, and finance works in a sheet. Telos moves the parts they share, so the two never disagree for long.
+auto: Create items from a sheet | When a new row is added to [your sheet] in Google Sheets, create an item on [board] in monday.com. | Google Sheets: A row is added [NEW_ROWS_TRIGGER] > monday.com: Creates the item [CREATE_ITEM]
+time: Send finished work to finance | Every Friday at 3pm, find the items marked Done on [board] in monday.com this week and add them to [your sheet] in Google Sheets. | monday.com: Finds what's done [LIST_ITEMS_BY_COLUMN_VALUES] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+time: Compare budget with plan | On the first of each month at 9am, add up the budget column on [board] in monday.com and add the total to [your sheet] in Google Sheets. | monday.com: Adds up the budget [ITEMS_PAGE] > Google Sheets: Gets the total ready [SPREADSHEETS_VALUES_APPEND]
+chat: Update the board from a sheet | Read the "Deliveries" sheet in Google Sheets and change the status of each order that arrived on the Orders board in monday.com. | Google Sheets: Finds what arrived [VALUES_GET] > monday.com: Matches each order [ITEMS_PAGE] > monday.com: Gets the changes ready [CHANGE_SIMPLE_COLUMN_VALUE]
+ask: Tom | Fourteen orders arrived. One of them isn't on your board at all, so I can't change it.
+row: Google Sheets | Arrived this week | 14 orders | Found
+row: monday.com | Order 2291 | Not on the board | Your call
+row: monday.com | Status changes | 13, to Delivered | Ready
+change: Change 13 items | Board = Orders; Status = Shipped to Delivered; Waiting = Order 2291 | Change them
+own: monday.com can import and export spreadsheets, and it has a Google Sheets link for adding rows. Telos helps when the two lists have to be matched up, or when you need a total.
+tip: Keep an order number or ID in both places. Names get typed in different ways, and a number doesn't.
+
+# Jira + Google Sheets
+lead: Jira is for the people doing the work. Telos makes the simple sheet for everyone else, and turns a list of bugs into issues without a form for each one.
+auto: Log new issues in a sheet | When an issue is created in [project] in Jira, add a row to [your sheet] in Google Sheets with its number and title. | Jira: An issue is created [ISSUE_CREATED] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Create issues from a test sheet | When a new row is added to [your sheet] in Google Sheets, create a Jira issue in [project]. | Google Sheets: A tester adds a bug [NEW_ROWS_TRIGGER] > Jira: Creates the issue [CREATE_ISSUE]
+time: Count what's open and closed | Every Friday at 4pm, count the Jira issues opened and closed in [project] this week and add the numbers to [your sheet] in Google Sheets. | Jira: Counts the week's issues [SEARCH_ISSUES] > Google Sheets: Gets this week's row ready [SPREADSHEETS_VALUES_APPEND]
+chat: File a list of bugs without repeats | Read the "Launch testing" sheet in Google Sheets and create Jira issues for the bugs we haven't filed yet. | Google Sheets: Reads the bugs [VALUES_GET] > Jira: Checks for the same bug [SEARCH_ISSUES] > Jira: Gets the new issues ready [CREATE_ISSUE]
+ask: Finn | The testers found 26 bugs. Seven are in Jira already, and one row just says "broken", so someone should explain it.
+row: Jira | Already filed | Seven bugs | Skipped
+row: Google Sheets | Row 19 | It only says "broken" | Ask the tester
+row: Jira | New issues | 18 in WEB | Ready
+change: Create 18 issues | Project = WEB; Type = Bug; Left out = 7 repeats and row 19 | Create them
+own: Atlassian makes a Jira add-on for Google Sheets that pulls issues in with a filter. It's good for reading. Telos can also write issues from your sheet, and it checks for repeats first.
+tip: Ask testers for two columns, what they did and what went wrong. Telos puts both in the issue, so an engineer can start right away.
+
+# Square + Google Sheets
+lead: Square knows what you sold today. Telos puts it in the sheet where you plan staff, stock and rent, so you can see the whole shop in one place.
+auto: Add regulars to your customer list | When a new row is added to [your sheet] in Google Sheets, create a customer in Square. | Google Sheets: You add a customer [NEW_ROWS_TRIGGER] > Square: Creates the customer [CREATE_CUSTOMER]
+time: Write down each day's takings | Every day at 7am, add up yesterday's Square payments and add the total to [your sheet] in Google Sheets. | Square: Adds up yesterday [LIST_PAYMENTS] > Google Sheets: Gets the row ready [SPREADSHEETS_VALUES_APPEND]
+time: See what sells on which day | Every Monday at 8am, read last week's Square orders and add the top ten items for each day to [your sheet] in Google Sheets. | Square: Reads last week's orders [SEARCH_ORDERS] > Google Sheets: Gets the list ready [SPREADSHEETS_VALUES_APPEND]
+chat: Load a list of customers | Read the "Loyalty cards" sheet in Google Sheets and add the people who aren't in Square yet. | Google Sheets: Reads the cards [VALUES_GET] > Square: Looks up each person [SEARCH_CUSTOMERS] > Square: Gets the new ones ready [CREATE_CUSTOMER]
+ask: Ruth | You have 120 cards, and 45 of those people are already in Square. Six cards have no phone or email.
+row: Square | Already customers | 45 people | Skipped
+row: Google Sheets | No phone or email | Six cards | Your call
+row: Square | New customers | 69 | Ready
+change: Add 69 customers to Square | From = The Loyalty cards sheet; Left out = 45 you have, 6 with no contact; Note = Loyalty card | Add them
+own: Square can export sales and customers as CSV files. Telos does it for you each morning, and keeps every day in the same sheet so you can compare them.
+tip: Square can't start an automation in Telos yet. Daily totals are best the next morning, because late sales and refunds are in by then.
+
+# Typeform + Google Sheets
+lead: The answers come in one by one, and someone has to make sense of them. Telos files each one in your sheet, then reads them all and tells you what people said.
+auto: Save each answer as a row | When someone submits [form] in Typeform, add their answers to [your sheet] in Google Sheets. | Typeform: Someone submits the form [NEW_RESPONSE] > Google Sheets: Adds their answers [SPREADSHEETS_VALUES_APPEND]
+time: Sum up what people wrote | Every Monday at 9am, read last week's answers to [form] in Typeform and add the main themes to [your sheet] in Google Sheets. | Typeform: Reads the answers [GET_FORM_RESPONSES] > Google Sheets: Gets the themes ready [SPREADSHEETS_VALUES_APPEND]
+time: See where people give up | On the first of each month at 9am, read the visits and finished answers for [form] in Typeform and add them to [your sheet] in Google Sheets. | Typeform: Reads visits and answers [GET_FORM_INSIGHTS] > Google Sheets: Gets the numbers ready [SPREADSHEETS_VALUES_APPEND]
+chat: Build a form from a list of questions | Read the "Survey questions" sheet in Google Sheets and create a Typeform with them. | Google Sheets: Reads the questions [VALUES_GET] > Typeform: Gets the form ready [CREATE_FORM]
+ask: Maya | There are ten questions. Numbers 4 and 7 ask nearly the same thing, so I kept the clearer one.
+row: Google Sheets | Questions | Ten in the sheet | Read
+row: Google Sheets | Questions 4 and 7 | Almost the same | Kept one
+row: Typeform | Customer survey | Nine questions | Ready
+change: Create the form | Name = Customer survey; Questions = Nine; Left out = Question 7 | Create it
+own: Typeform has its own Google Sheets connection that saves every answer, and it's free to use. If that's all you need, use it. Telos helps when someone has to read the answers, or build the form.
+tip: Use short question titles. They turn into your column names, and a long one makes the sheet hard to read.
+
+# Stripe + Google Sheets
+lead: Stripe has every payment, and your plans are in a spreadsheet. Telos adds the sales as they happen, and your sheet is ready when you sit down to plan.
+auto: Add each payment to your sheet | When a charge succeeds in Stripe, add the date, customer and amount to [your sheet] in Google Sheets. | Stripe: A payment goes through [CHARGE_SUCCEEDED] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Keep a list of failed payments | When an invoice payment fails in Stripe, add the customer and amount to the "To chase" tab of [your sheet] in Google Sheets. | Stripe: An invoice payment fails [INVOICE_PAYMENT_FAILED] > Google Sheets: Adds it to the tab [SPREADSHEETS_VALUES_APPEND]
+time: Count subscribers each month | On the first of each month at 9am, count the active Stripe subscriptions by plan and add the numbers to [your sheet] in Google Sheets. | Stripe: Counts each plan [LIST_SUBSCRIPTIONS] > Google Sheets: Gets the numbers ready [SPREADSHEETS_VALUES_APPEND]
+chat: Match payouts to your bank sheet | Compare the "Bank" sheet in Google Sheets with this month's Stripe payouts and mark the ones that arrived. | Stripe: Lists this month's payouts [LIST_PAYOUTS] > Google Sheets: Matches each deposit [VALUES_GET] > Google Sheets: Gets the marks ready [VALUES_UPDATE]
+ask: Kate | Eight of the nine payouts are in your bank. The last one left Stripe yesterday, so give it a day or two.
+row: Stripe | Payouts this month | Nine | Read
+row: Google Sheets | In the bank | Eight match to the cent | Matched
+row: Stripe | $1,310.40 | Sent yesterday | On its way
+change: Mark 8 rows as matched | Sheet = Bank, March; Column = Matched; Waiting = $1,310.40 | Mark them
+own: Stripe can export payments and payouts as CSV files, and it has its own reports. Telos helps when you want the sheet to fill in by itself, or need two lists matched up.
+tip: Decide if you want the amount before or after Stripe's fee. Say it in your message, because your bank only shows what's left after it.
+
+# Zoho CRM + Google Sheets
+lead: Your leads start in a spreadsheet, and your sales team works in Zoho CRM. Telos carries them across, and brings the totals back when it's time to report.
+auto: Add new rows as leads | When a new row is added to [your sheet] in Google Sheets, create a lead in Zoho CRM. | Google Sheets: A lead is added [NEW_ROWS_TRIGGER] > Zoho CRM: Creates the lead [CREATE_LEAD]
+time: Report on the week's deals | Every Friday at 4pm, list the Zoho CRM deals that changed this week and add them to [your sheet] in Google Sheets. | Zoho CRM: Lists the changes [SEARCH_DEALS] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+time: Find leads nobody has touched | Every Monday at 9am, find Zoho CRM leads with no activity in two weeks and list them in [your sheet] in Google Sheets. | Zoho CRM: Finds the quiet leads [SEARCH_LEADS] > Google Sheets: Gets the list ready [SPREADSHEETS_VALUES_APPEND]
+chat: Fix old phone numbers in one go | Compare the "New numbers" sheet in Google Sheets with Zoho CRM and update the leads that changed. | Google Sheets: Reads the new numbers [VALUES_GET] > Zoho CRM: Finds each lead [SEARCH_LEADS] > Zoho CRM: Gets the updates ready [UPDATE_LEAD]
+ask: Ben | Of 35 numbers, 22 are different from what's in Zoho CRM. One is missing a digit, so I didn't use it.
+row: Zoho CRM | Already correct | 12 leads | Skipped
+row: Google Sheets | Row 8 | One digit short | Your call
+row: Zoho CRM | Phone updates | 22 leads | Ready
+change: Update 22 leads | Field = Phone; From = The New numbers sheet; Left out = Row 8 | Update them
+own: Zoho CRM can import a spreadsheet and export one. Telos helps when leads trickle in all week, or when only a few fields should change.
+tip: Zoho CRM can't start an automation in Telos yet, so reports from it run on a schedule. New leads from your sheet do go in by themselves.
+
+# Zoho Books + Google Sheets
+lead: Your accounts are in Zoho Books, and half the facts behind them are in spreadsheets. Telos brings the two together when it's time to bill or report.
+auto: Add new customers to Zoho Books | When a new row is added to [your sheet] in Google Sheets, create a contact in Zoho Books. | Google Sheets: A customer is added [NEW_ROWS_TRIGGER] > Zoho Books: Creates the contact [CREATE_CONTACT]
+time: List late invoices | Every Monday at 8am, find the overdue invoices in Zoho Books and add them to [your sheet] in Google Sheets. | Zoho Books: Finds what's overdue [LIST_INVOICES] > Google Sheets: Gets the list ready [SPREADSHEETS_VALUES_APPEND]
+time: Track what you spend | On the first of each month at 9am, add up last month's Zoho Books expenses by category and add them to [your sheet] in Google Sheets. | Zoho Books: Adds up each category [LIST_EXPENSES] > Google Sheets: Gets the totals ready [SPREADSHEETS_VALUES_APPEND]
+chat: Enter a month of expenses | Read the "Van costs" sheet in Google Sheets and add this month's rows to Zoho Books as expenses. | Google Sheets: Reads the costs [VALUES_GET] > Zoho Books: Checks what's already there [LIST_EXPENSES] > Zoho Books: Gets the expenses ready [CREATE_EXPENSE]
+ask: Ruth | There are 16 costs, and the fuel from the 4th is in Zoho Books already. I'd add the other 15.
+row: Google Sheets | Costs this month | 16 rows | Read
+row: Zoho Books | Fuel on the 4th | Already entered | Skipped
+row: Zoho Books | New expenses | 15, $842.10 in all | Ready
+change: Add 15 expenses | Total = $842.10; Category = Vehicle costs; Left out = Fuel on the 4th | Add them
+own: Zoho Books can import and export spreadsheets. Telos helps when you want repeats caught first, or when the same report is due every month.
+tip: Put the date, amount and supplier in their own columns. Telos uses all three to tell if a cost has been entered before.
+
+# GitHub + Google Sheets
+lead: Not everyone who cares about the work has a GitHub account. Telos keeps a plain list in Google Sheets for them, and opens issues from the rows they add.
+auto: Log every new issue | When an issue is created in [repo] on GitHub, add its number, title and link to [your sheet] in Google Sheets. | GitHub: An issue is created [ISSUE_CREATED_TRIGGER] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Open issues from a feedback sheet | When a new row is added to [your sheet] in Google Sheets, create a GitHub issue in [repo]. | Google Sheets: Someone adds feedback [NEW_ROWS_TRIGGER] > GitHub: Creates the issue [CREATE_AN_ISSUE]
+time: List what was merged | Every Friday at 4pm, list the pull requests merged in [repo] on GitHub this week and add them to [your sheet] in Google Sheets. | GitHub: Lists what was merged [LIST_PULL_REQUESTS] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+chat: Sort a feedback list into issues | Read the "Beta feedback" sheet in Google Sheets and create GitHub issues in acme/app for the real bugs. | Google Sheets: Reads the feedback [VALUES_GET] > GitHub: Checks for the same bug [SEARCH_ISSUES] > GitHub: Gets the new issues ready [CREATE_AN_ISSUE]
+ask: Leo | Out of 40 comments, 12 are bugs and the rest are ideas or thanks. Three of the bugs are filed already.
+row: Google Sheets | Ideas and thanks | 28 comments | Left out
+row: GitHub | Already filed | Three bugs | Skipped
+row: GitHub | New issues | Nine, each with the comment | Ready
+change: Create 9 issues | Repo = acme/app; Label = beta; Left out = 3 repeats | Create them
+own: GitHub has no built-in link to Google Sheets. People write scripts for it, and with Telos you write one message.
+tip: Ask for the issue's link in the sheet. The number alone doesn't help someone who has never used GitHub.
+
+# Canva + Google Sheets
+lead: You have one design and forty names to put on it. Telos reads the names from your sheet and fills in the Canva template, so you don't have to type them one by one.
+auto: Make a design for each new row | When a new row is added to [your sheet] in Google Sheets, fill in [brand template] in Canva with it. | Google Sheets: A name is added [NEW_ROWS_TRIGGER] > Canva: Fills in the template [INITIATE_CANVA_DESIGN_AUTOFILL_JOB]
+time: Keep a list of your designs | Every Friday at 3pm, list the designs made in Canva this week and add their names and links to [your sheet] in Google Sheets. | Canva: Lists this week's designs [LIST_USER_DESIGNS] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+chat: Fill in a stack of certificates | Read the "Graduates" sheet in Google Sheets and make a certificate in Canva for each person from our template. | Google Sheets: Reads the names [VALUES_GET] > Canva: Gets the certificates ready [INITIATE_CANVA_DESIGN_AUTOFILL_JOB]
+ask: Ava | There are 38 names. One is long enough to run off the line, so look at that one before you print.
+row: Google Sheets | Graduates | 38 names | Read
+row: Google Sheets | Alexandra Montgomery-Whitfield | Might not fit | Check it
+row: Canva | Certificates | 38 from your template | Ready
+change: Make 38 certificates | Template = Course certificate; Fills in = Name, course and date; Saved in = Your Canva projects | Make them
+own: Canva has a bulk tool that can fill a design from a list, and it's good for one batch you do by hand. Telos helps when names keep coming, or when they have to be picked from a bigger sheet.
+tip: This needs a brand template with fields set up in Canva, which is only on some Canva plans. Check that first, because Telos can't add the fields for you.
+
+# Facebook + Google Sheets
+lead: You plan posts in a spreadsheet and then copy them to Facebook one by one. Telos takes them from the sheet, and writes the results next to each one.
+auto: Publish a post from your sheet | When a new row is added to [your "Approved" tab] in Google Sheets, publish it on [Page] on Facebook. | Google Sheets: You add an approved post [NEW_ROWS_TRIGGER] > Facebook: Publishes it on your Page [CREATE_POST]
+time: Record how each post did | Every Monday at 9am, read the results of last week's posts on [Page] on Facebook and add them to [your sheet] in Google Sheets. | Facebook: Reads each post's results [GET_POST_INSIGHTS] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+time: Save questions from the comments | Every weekday at 4pm, find questions in the comments on [Page] on Facebook and add them to [your sheet] in Google Sheets. | Facebook: Reads today's comments [GET_COMMENTS] > Google Sheets: Gets the questions ready [SPREADSHEETS_VALUES_APPEND]
+chat: Get next week's posts ready | Read next week's rows in the "Content plan" sheet in Google Sheets and schedule them on our Facebook Page. | Google Sheets: Reads next week's plan [VALUES_GET] > Facebook: Gets the posts ready [CREATE_POST]
+ask: Maya | Five posts are planned. Thursday's says "link to come", so I'm holding that one until you send the link.
+row: Google Sheets | Planned for next week | Five posts | Read
+row: Google Sheets | Thursday | "Link to come" | Waiting
+row: Facebook | Scheduled posts | Four, at 10am | Ready
+change: Schedule 4 posts | Page = Maple Street Bakery; Days = Monday, Tuesday, Wednesday and Friday; Waiting = Thursday | Schedule them
+own: Meta Business Suite can schedule posts and download results. Telos helps when your plan is already in a spreadsheet and you don't want to type it all again.
+tip: Use a separate tab for approved posts. Anything you add there goes live, so drafts should stay somewhere else.
+
+# Miro + Google Sheets
+lead: The workshop is over, and there are 80 sticky notes on a board. Telos types them into a sheet and groups them, which is the part nobody volunteers for.
+auto: Put sheet ideas on the board | When a new row is added to [your sheet] in Google Sheets, add a sticky note to [board] in Miro. | Google Sheets: Someone adds an idea [NEW_ROWS_TRIGGER] > Miro: Adds a sticky note [CREATE_STICKY_NOTE_ITEM]
+time: Save the board every week | Every Friday at 5pm, read the cards on [board] in Miro and add any new ones to [your sheet] in Google Sheets. | Miro: Reads the board [GET_BOARD_ITEMS] > Google Sheets: Gets the new rows ready [SPREADSHEETS_VALUES_APPEND]
+chat: Turn sticky notes into a sorted list | Read the sticky notes on the Workshop board in Miro, group them by topic and add them to the "Ideas" sheet in Google Sheets. | Miro: Reads the sticky notes [GET_BOARD_ITEMS] > Google Sheets: Gets the sorted list ready [SPREADSHEETS_VALUES_APPEND]
+ask: Sam | The 83 notes fall into five topics. The biggest is delivery times, with 29 notes.
+row: Miro | Sticky notes | 83 on the board | Read
+row: Miro | No words on them | Four notes | Left out
+row: Google Sheets | Ideas by topic | 79 rows in five groups | Ready
+change: Add 79 rows to Ideas | Columns = Topic, idea and color; Left out = Four empty notes; Your board = Stays as it is | Add them
+own: Miro can turn pasted spreadsheet rows into sticky notes, and it can export a board as a CSV file. Telos helps when the notes have to be read and grouped too.
+tip: Ask people to put one idea on each note. A note with three ideas is hard to sort, for Telos and for you.
+
+# Zoho Forms + Google Sheets
+lead: Your form collects the answers, and your team works from a spreadsheet. Telos brings them over and checks for the ones that look wrong.
+auto: Send sheet rows to a form | When a new row is added to [your sheet] in Google Sheets, add it to [form] in Zoho Forms. | Google Sheets: A paper form is typed in [NEW_ROWS_TRIGGER] > Zoho Forms: Adds the entry [CREATE_RECORD]
+time: Bring in yesterday's entries | Every weekday at 8am, read yesterday's entries in [form] in Zoho Forms and add them to [your sheet] in Google Sheets. | Zoho Forms: Reads yesterday's entries [LIST_RECORDS] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+time: Count the answers each week | Every Friday at 4pm, count this week's answers to each question in [form] in Zoho Forms and add the totals to [your sheet] in Google Sheets. | Zoho Forms: Counts the answers [LIST_RECORDS] > Google Sheets: Gets the totals ready [SPREADSHEETS_VALUES_APPEND]
+chat: Find out who hasn't filled it in | Compare the "Staff" sheet in Google Sheets with the entries in our Safety form in Zoho Forms and mark who's missing. | Zoho Forms: Reads who answered [LIST_RECORDS] > Google Sheets: Compares the names [VALUES_GET] > Google Sheets: Gets the marks ready [VALUES_UPDATE]
+ask: Omar | Of 52 people, 45 have filled it in. One entry came from "Jen", and you have two Jens.
+row: Zoho Forms | Filled it in | 44 people for sure | Matched
+row: Zoho Forms | An entry from Jen | Could be either one | Your call
+row: Google Sheets | Still missing | Seven people | Ready
+change: Mark 7 people as missing | Sheet = Staff; Column = Safety form; Waiting = Which Jen it was | Mark them
+own: Zoho Forms has its own Google Sheets connection that adds each entry as it arrives. If that's all you need, use it. Telos helps when the entries have to be checked, counted or compared with another list.
+tip: Zoho Forms can't start an automation in Telos yet, so new entries come in on a schedule. Ask for an email address on the form, because it's easier to match than a name.
+
+# Confluence + Google Sheets
+lead: The numbers are in a sheet, and the page that explains them is in Confluence. Telos updates the page when the numbers move on, so readers don't trust an old one.
+auto: Keep an index of new pages | When a page is created in [space] in Confluence, add its title, author and link to [your sheet] in Google Sheets. | Confluence: A page is created [PAGE_CREATED_TRIGGER] > Google Sheets: Adds it to the index [SPREADSHEETS_VALUES_APPEND]
+auto: Start a page for each new project | When a new row is added to [your sheet] in Google Sheets, create a page in [space] in Confluence. | Google Sheets: A project is added [NEW_ROWS_TRIGGER] > Confluence: Creates the page [CREATE_PAGE]
+time: Find pages that need a check | On the first of each month at 9am, find Confluence pages in [space] that nobody has edited for a year and list them in [your sheet] in Google Sheets. | Confluence: Finds the old pages [CQL_SEARCH] > Google Sheets: Gets the list ready [SPREADSHEETS_VALUES_APPEND]
+chat: Write the monthly report page | Read the "Support numbers" sheet in Google Sheets and write this month's report page in Confluence. | Google Sheets: Reads the numbers [VALUES_GET] > Confluence: Gets the page ready [CREATE_PAGE]
+ask: Nina | Replies got faster this month, from nine hours to six. Weekends are still slow, so I said that too.
+row: Google Sheets | Time to first reply | Nine hours to six | Better
+row: Google Sheets | Weekends | Still 14 hours | Needs work
+row: Confluence | March support report | Half a page and a table | Ready
+change: New page in Support | Title = March support report; From = The Support numbers sheet; Under = Monthly reports | Publish it
+own: Confluence can show a Google Sheet inside a page if you paste its link. Telos helps when the page has to say what the numbers mean.
+tip: Keep each month in its own tab or column. Telos can then compare it with the month before, and that's what people want to know.
+
+# Linear + Google Sheets
+lead: Linear is great if you're in it all day. For everyone who isn't, Telos keeps a simple sheet, and turns their requests into issues.
+auto: List every new issue | When an issue is created in [team] in Linear, add its title, priority and link to [your sheet] in Google Sheets. | Linear: An issue is created [ISSUE_CREATED_TRIGGER] > Google Sheets: Adds the row [SPREADSHEETS_VALUES_APPEND]
+auto: Take requests from a sheet | When a new row is added to [your sheet] in Google Sheets, create a Linear issue in [team]. | Google Sheets: Someone asks for something [NEW_ROWS_TRIGGER] > Linear: Creates the issue [CREATE_LINEAR_ISSUE]
+time: Report on every project | Every Friday at 3pm, read the progress of our Linear projects and add one line for each to [your sheet] in Google Sheets. | Linear: Reads each project [LIST_LINEAR_PROJECTS] > Google Sheets: Gets the lines ready [SPREADSHEETS_VALUES_APPEND]
+chat: Tell people what happened to their request | Compare the "Requests" sheet in Google Sheets with Linear and fill in the status of each one. | Google Sheets: Reads the requests [VALUES_GET] > Linear: Finds each issue [SEARCH_ISSUES] > Google Sheets: Gets the statuses ready [VALUES_UPDATE]
+ask: Finn | Of 30 requests, 11 are finished and nobody told the people who asked. Four never became an issue.
+row: Linear | Finished | 11 requests | Good news
+row: Linear | No issue yet | Four requests | Your call
+row: Google Sheets | Status column | 26 rows to fill in | Ready
+change: Fill in 26 statuses | Sheet = Requests; Column = Status; Left blank = Four with no issue | Fill them in
+own: Linear can sync its issues to a Google Sheet, which is good for charts. Telos helps when the sheet belongs to other people, and the two have to be matched up.
+tip: Keep the Linear issue number, like WEB-214, in the sheet. Titles change, and the number stays the same.
+
+# Greenhouse + Google Sheets
+lead: Hiring managers want to know where things stand, and they don't want to log in to find out. Telos keeps one simple sheet up to date from Greenhouse.
+auto: Add referrals as candidates | When a new row is added to [your sheet] in Google Sheets, create a candidate in Greenhouse. | Google Sheets: Someone refers a friend [NEW_ROWS_TRIGGER] > Greenhouse: Creates the candidate [CREATE_CANDIDATE]
+time: Count people at each stage | Every Monday at 9am, count the active Greenhouse applications by job and stage and add the numbers to [your sheet] in Google Sheets. | Greenhouse: Counts each stage [LIST_APPLICATIONS] > Google Sheets: Gets the numbers ready [SPREADSHEETS_VALUES_APPEND]
+time: List this week's interviews | Every Monday at 8am, list this week's Greenhouse interviews and add them to [your sheet] in Google Sheets. | Greenhouse: Lists the interviews [LIST_INTERVIEWS] > Google Sheets: Gets the list ready [SPREADSHEETS_VALUES_APPEND]
+chat: Add people from a career fair | Read the "Career fair" sheet in Google Sheets and add the people who aren't in Greenhouse yet. | Google Sheets: Reads who you met [VALUES_GET] > Greenhouse: Looks for each person [LIST_CANDIDATES] > Greenhouse: Gets the new ones ready [CREATE_CANDIDATE]
+ask: Kate | You met 33 people. Five applied before, and it's worth reading your old notes on those.
+row: Greenhouse | Applied before | Five people | Read notes
+row: Google Sheets | No email address | One person | Your call
+row: Greenhouse | New candidates | 27 | Ready
+change: Add 27 candidates | Source = Career fair; Left out = 5 you know, 1 with no email; Job = Chosen in the sheet | Add them
+own: Greenhouse can export its reports, and it can import candidates in bulk. Telos helps when you want the same small report each Monday, or a list checked for people you already know.
+tip: Share the sheet with as few people as you can, and leave out notes and scores. It has personal details in it, and a count is often enough.
+
+# Wrike + Google Sheets
+lead: Wrike runs the project, and a spreadsheet runs the budget. Telos brings the hours and dates over, so the person watching the money sees what the team sees.
+auto: Create Wrike tasks from a sheet | When a new row is added to [your sheet] in Google Sheets, create a task in [folder] in Wrike. | Google Sheets: A request is added [NEW_ROWS_TRIGGER] > Wrike: Creates the task [CREATE_TASK]
+time: Bring in the week's hours | Every Friday at 5pm, add up this week's logged time in Wrike by project and add it to [your sheet] in Google Sheets. | Wrike: Adds up the hours [GET_TIMELOGS] > Google Sheets: Gets the rows ready [SPREADSHEETS_VALUES_APPEND]
+time: Show what's running late | Every Monday at 9am, find the overdue tasks in [folder] in Wrike and add them to [your sheet] in Google Sheets. | Wrike: Finds the late tasks [GET_FOLDERS_TASKS] > Google Sheets: Gets the list ready [SPREADSHEETS_VALUES_APPEND]
+chat: Move the dates after a delay | Read the new dates in the "Schedule" sheet in Google Sheets and change them on the tasks in Wrike. | Google Sheets: Reads the new dates [VALUES_GET] > Wrike: Finds each task [GET_FOLDERS_TASKS] > Wrike: Gets the changes ready [MODIFY_TASK]
+ask: Tom | Twelve tasks move by a week. That puts the print job after the event, so please look at it first.
+row: Google Sheets | New dates | 12 tasks | Read
+row: Wrike | Print the signs | Lands after the event | Look at it
+row: Wrike | Date changes | 11 tasks | Ready
+change: Move 11 tasks | Folder = Spring event; New dates = One week later; Waiting = Print the signs | Move them
+own: Wrike can import and export Excel files. Telos helps when only the dates or hours should move, and when it has to happen every week.
+tip: Wrike can't start an automation in Telos yet, so reports from it run on a schedule. Ask for the hours late on Friday, after people have logged them.
