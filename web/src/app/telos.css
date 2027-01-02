@@ -30,6 +30,12 @@
 .ideas>:hover:not(:disabled){background:var(--sunk);box-shadow:inset 0 0 0 1px var(--line-2)}
 .ideas>a{color:var(--ink-3);box-shadow:none}
 
+/* A chat: its title stays at the top and the message box at the bottom, so only the messages move. The page's own
+   space at the bottom would push the box up at the end of a chat, so a chat has none. */
+.mainp:has(.thread){padding-top:0;padding-bottom:0}
+.thread{min-height:100dvh}
+.thread .th-h{position:sticky;top:0;z-index:20;padding:20px 0 14px;margin-bottom:12px;background:var(--bg)}
+
 /* A small label */
 .mono-chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;font:500 13px/1 var(--sans);color:var(--ink-3);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
 .mono-chip .ico{color:var(--clay-2)}
@@ -85,7 +91,9 @@ button.mono-chip:hover{color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-2)
   .au-screen{z-index:60;top:auto;width:100%;max-height:88dvh;border-left:0;border-top:1px solid var(--line);border-radius:20px 20px 0 0;padding-bottom:env(safe-area-inset-bottom);animation-name:au-up}
   .hhero{padding:28px 0 4px}
   .hhero-q{font-size:26px}
-  .au-new{padding:14px}
+  .mainp:has(.thread){padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
+  .thread{min-height:calc(100dvh - var(--tab-h) - 56px - env(safe-area-inset-bottom))}
+  .thread .th-h{position:static;padding-top:14px}
 }
 @keyframes au-up{from{transform:translateY(40px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.au-screen{animation:none}}
