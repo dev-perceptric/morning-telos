@@ -8,7 +8,7 @@
 
 import { openWith, sealWith, type Keyring } from "../sealing.ts";
 import { TOOLKITS } from "./catalog.ts";
-import { authConfigEnv, composioCall, proxyGet, type ComposioTool, type Net } from "./composio.ts";
+import { authConfigEnv, composioCall, isKeyScheme, proxyGet, type ComposioTool, type Net } from "./composio.ts";
 
 // ─────────────── the state ───────────────
 
@@ -57,16 +57,16 @@ export async function authConfigFor(t: ComposioTool, o: Net = {}): Promise<strin
   const fits = (list.items ?? []).filter((c) => c.status !== "DISABLED" && (c.toolkit?.slug ?? t.toolkit) === t.toolkit && (!c.auth_scheme || c.auth_scheme === t.scheme));
   let id: string | undefined = (t.managed ? fits.find((c) => c.is_composio_managed) : undefined)?.id ?? fits[0]?.id;
   if (!id) {
-    // An API key app needs nothing of ours: the owner gives their own key on Composio's connect page. Only OAuth with
+    // An app with a key or password needs nothing of ours: the owner gives their own on Composio's connect page. Only OAuth with
     // no app of Composio's needs our own app set up by hand.
-    const ownKey = !t.managed && t.scheme === "API_KEY";
+    const ownKey = !t.managed && isKeyScheme(t.scheme);
     if (!t.managed && !ownKey) throw new Error(`Set COMPOSIO_AUTH_CONFIG_${t.toolkit.toUpperCase()} on the server first.`);
     const made = await composioCall<{ auth_config?: { id?: string } }>("/api/v3.1/auth_configs", {
       ...o,
       method: "POST",
       body: JSON.stringify({
         toolkit: { slug: t.toolkit },
-        auth_config: ownKey ? { type: "use_custom_auth", authScheme: "API_KEY", credentials: {} } : { type: "use_composio_managed_auth" },
+        auth_config: ownKey ? { type: "use_custom_auth", authScheme: t.scheme, credentials: {} } : { type: "use_composio_managed_auth" },
       }),
     });
     id = made.auth_config?.id;

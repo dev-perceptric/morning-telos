@@ -6,32 +6,13 @@
 //              never lists one Telos refuses to run.
 //   the rest   the triggers and actions of the app's Activepieces piece, which Telos builds automations with.
 import { readFileSync, writeFileSync } from "node:fs";
+import { cleanActions as clean } from "./action_names.mjs";
 import { toolsOf } from "../web/src/lib/composio/actions.ts";
 import { ALL_APPS } from "../web/src/lib/composio/catalog.ts";
 
 const here = new URL("./pages/", import.meta.url);
 const apps = JSON.parse(readFileSync(new URL("apps.json", here), "utf8"));
 const known = new Set(ALL_APPS.map((a) => a.toolkit));
-/** The most names kept for each list. The page says how many more there are. */
-const KEEP = 60;
-
-// Words that say how the app's API works, which mean nothing to a customer.
-const HARD = /\b(schema|webhook|api|graphql|batch|bulk|odata|metadata|oauth|token|endpoint|cursor|uuid|enum|mutation|deprecated|payload|json|custom api call|raw|gid|ids?|authorize|device|pins?|schemas|devices|url unfurl|audit|whoami|who am i|beta|helper|sdk|mapping|layouts?|locales?|timezones?|current user)\b/i;
-// Deleting stays in the app itself, so a page never offers it.
-const GONE = /\b(delete|remove|cancel|void|refund|close|archive|deactivate|disable|unsubscribe|purge|dispute|payout|renew session|test auth\w*)/i;
-const clean = (found) => {
-  // "Create deal" and "Create deals" read as one.
-  const key = (t) => t.toLowerCase().replace(/ies\b/g, "y").replace(/s\b/g, "").replace(/ (a|an|the)\b/g, "");
-  const seen = new Map(), names = found.filter((n) => !GONE.test(n) || /unarchive|undelete/i.test(n));
-  for (const n of names) {
-    const t = n.replace(/\s*\((beta|legacy|v\d+|deprecated)[^)]*\)/gi, "").replace(/[_\s]+/g, " ").replace(/—/g, "-").trim();
-    if (t && t.length <= 48 && !seen.has(key(t))) seen.set(key(t), t[0].toUpperCase() + t.slice(1));
-  }
-  const all = [...seen.values()];
-  const easy = all.filter((t) => !HARD.test(t)).sort((a, b) => a.split(" ").length - b.split(" ").length || a.localeCompare(b));
-  return { n: new Set(names).size, names: easy.slice(0, KEEP) };
-};
-
 /** How a person signs in to an automation app: on its own page, or with a key, and what its help text says to do. */
 const signIn = (auth) => {
   const x = [auth].flat().filter(Boolean);
@@ -43,6 +24,7 @@ const signIn = (auth) => {
 };
 
 async function one(a) {
+  if (a.beta) return null; // scripts/fetch_catalog.mjs lists those.
   if (a.chat) {
     if (!known.has(a.id)) return null; // LinkedIn, Instagram and TikTok connect through Social accounts.
     const tools = await toolsOf(a.id);

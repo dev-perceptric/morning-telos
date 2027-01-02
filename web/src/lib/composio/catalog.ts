@@ -20,8 +20,9 @@
 import type { AgentKey } from "../team.ts";
 import type { ComposioTool } from "./composio.ts";
 import { MORE } from "./more.ts";
+import { BETA } from "./beta.ts";
 
-export type AppGroup = "mail" | "calendar" | "meetings" | "crm" | "chat" | "support" | "files" | "projects" | "books" | "sell" | "marketing" | "ads" | "data" | "code" | "design" | "forms" | "people";
+export type AppGroup = "mail" | "calendar" | "meetings" | "crm" | "chat" | "support" | "files" | "projects" | "books" | "sell" | "marketing" | "ads" | "data" | "code" | "design" | "forms" | "people" | "ai" | "other";
 
 /**
  * The Apps page's groups, in its order. `extra`: apps a teammate uses when the owner has them, never needed for the
@@ -45,6 +46,8 @@ export const GROUPS: { id: AppGroup; label: string; extra?: true }[] = [
   { id: "design", label: "Design and content", extra: true },
   { id: "forms", label: "Forms and booking", extra: true },
   { id: "people", label: "Hiring and time", extra: true },
+  { id: "ai", label: "AI tools", extra: true },
+  { id: "other", label: "More apps", extra: true },
 ];
 
 /**
@@ -79,6 +82,8 @@ export type AppEntry = ComposioTool & {
   forAgents: AgentKey[];
   /** From more.ts: its actions follow the stricter rules in kindOf, and nobody is told to connect it. */
   more?: true;
+  /** From beta.ts: nobody on our side tried it yet, so a change waits for the owner even on autopilot. Chat only. */
+  beta?: true;
   /** From more.ts: automations keep their own login for it. */
   keyed?: true;
   /**
@@ -92,7 +97,7 @@ const oauth = (toolkit: string) => ({ toolkit, scheme: "OAUTH2" as const, manage
 // Trello still signs in with OAuth 1. Composio has its own app for it too.
 const oauth1 = (toolkit: string) => ({ toolkit, scheme: "OAUTH1" as const, managed: true });
 // OAuth with no app of Composio's: connectable once COMPOSIO_AUTH_CONFIG_<TOOLKIT> names our own app's auth config.
-// Both also take an API key on Composio, but customers never paste keys (one-click sign-in only).
+// Both also take an API key on Composio, but these apps stay one-click. Apps in beta.ts may ask for a key.
 const ownApp = (toolkit: string) => ({ toolkit, scheme: "OAUTH2" as const, managed: false });
 
 const read = { kind: "read" } as const;
@@ -295,8 +300,35 @@ export const APPS: AppEntry[] = [
   { ...oauth("facebook"), name: "Facebook", group: "ads", blurb: "Read your Page and its results, and add the posts you approve.", forAgents: ["social"], actions: FACEBOOK_ACTIONS },
 ];
 
-/** Every app a customer can connect: the ones above, then the rest of Composio's one-click apps (more.ts). */
-export const ALL_APPS: AppEntry[] = [...APPS, ...MORE.map((a): AppEntry => ({ ...oauth(a.toolkit), ...a, forAgents: [], more: true }))];
+/** What the team does with an app of beta.ts, by its group. */
+const BETA_BLURB: Readonly<Record<AppGroup, string>> = {
+  mail: "Look up messages and contacts, and prepare new ones.",
+  calendar: "Check bookings and times, and add the ones you approve.",
+  meetings: "Find calls and what was said on them.",
+  crm: "Look up customers and deals, and keep them up to date.",
+  chat: "Read messages and calls, and prepare replies.",
+  support: "Read tickets, and prepare replies and updates.",
+  files: "Find files and notes, and add new ones.",
+  projects: "Follow tasks, and add or update them.",
+  books: "Look up invoices and expenses, and prepare new ones.",
+  sell: "Look up orders, products and customers.",
+  marketing: "Read results, and prepare what goes out next.",
+  ads: "Read how your ads are doing.",
+  data: "Look up numbers and records, and report on them.",
+  code: "Look things up and ask for changes.",
+  design: "Find designs and content, and prepare new ones.",
+  forms: "Read answers and sign-ups.",
+  people: "Look up people, jobs and hours.",
+  ai: "Put this tool to work from your chat.",
+  other: "Look things up, and make the changes you approve.",
+};
+
+/** Every app a customer can connect: the ones above, Composio's one-click apps (more.ts), then all the rest (beta.ts). */
+export const ALL_APPS: AppEntry[] = [
+  ...APPS,
+  ...MORE.map((a): AppEntry => ({ ...oauth(a.toolkit), ...a, forAgents: [], more: true })),
+  ...BETA.map((a): AppEntry => ({ ...a, blurb: BETA_BLURB[a.group], forAgents: [], more: true, beta: true })),
+];
 
 export const TOOLKITS: Readonly<Record<string, AppEntry>> = Object.fromEntries(ALL_APPS.map((a) => [a.toolkit, a]));
 export const isToolkit = (v: unknown): boolean => typeof v === "string" && Object.hasOwn(TOOLKITS, v);

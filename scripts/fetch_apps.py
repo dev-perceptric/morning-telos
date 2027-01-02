@@ -2,8 +2,10 @@
 """Lists every app the Integrations page shows, in scripts/pages/apps.json, with a small logo for each in
 site/img/dir/. Run it by hand when the app's lists change, then run scripts/build_solutions.py.
 
-Two kinds of apps:
+Three kinds of apps:
   chat  connects in one click on the Integrations page in the app: catalog.ts and more.ts in web/src/lib/composio.
+  beta  connects in the app too, and nobody on our side has tried it yet: scripts/pages/beta.json, from
+        scripts/fetch_catalog.mjs. An app that is also in the next list keeps that page, with its chat actions added.
   auto  connects while Telos builds an automation: the pieces our Activepieces can use (its public list), less the ones
         web/src/lib/automations refuses (BLOCKED_APPS) and the ones that need a sign-in of ours we don't have."""
 import io, json, pathlib, re, subprocess, urllib.request
@@ -11,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT, PICS = ROOT / "scripts/pages/apps.json", ROOT / "site/img/dir"
+OUT, PICS, BETA = ROOT / "scripts/pages/apps.json", ROOT / "site/img/dir", ROOT / "scripts/pages/beta.json"
 PIECES = "https://cloud.activepieces.com/api/v1/pieces"
 OURS = tuple(map(int, re.search(r"activepieces/activepieces:([\d.]+)", (ROOT / "deploy/web-compose.yml").read_text())[1].split(".")))
 BLOCKED = set(re.findall(r'"([a-z-]+)"', re.search(r"BLOCKED_APPS[^\[]*\[(.*?)\]", (ROOT / "web/src/lib/automations/flows.ts").read_text(), re.S)[1]))
@@ -21,6 +23,7 @@ SKIP = set("""activepieces ai assembled binance blockscout chess-com duckdb flow
 TEXT = {"SHORT_TEXT", "LONG_TEXT", "SECRET_TEXT", "NUMBER", "STATIC_DROPDOWN", "CHECKBOX"}
 GROUP = {"mail": "Email and chat", "chat": "Email and chat", "calendar": "Meetings and booking", "meetings": "Meetings and booking", "forms": "Meetings and booking", "crm": "Sales and CRM", "support": "Support",
          "files": "Docs and files", "projects": "Projects", "books": "Finance and stores", "sell": "Finance and stores", "marketing": "Marketing", "ads": "Marketing", "data": "Data", "code": "Engineering", "design": "Design and content", "people": "People and hiring"}
+BETA_GROUP = GROUP | {"mail": "Email and chat", "forms": "Forms and surveys", "ai": "AI tools", "other": "More apps"}
 KIND = {"SALES_AND_CRM": "Sales and CRM", "CUSTOMER_SUPPORT": "Support", "ACCOUNTING": "Finance and stores", "PAYMENT_PROCESSING": "Finance and stores", "COMMERCE": "Finance and stores", "HUMAN_RESOURCES": "People and hiring",
         "FORMS_AND_SURVEYS": "Forms and surveys", "MARKETING": "Marketing", "COMMUNICATION": "Email and chat", "ARTIFICIAL_INTELLIGENCE": "AI tools", "UNIVERSAL_AI": "AI tools", "DEVELOPER_TOOLS": "Engineering",
         "CONTENT_AND_FILES": "Docs and files", "BUSINESS_INTELLIGENCE": "Data", "PRODUCTIVITY": "Projects"}
@@ -46,6 +49,8 @@ MOVE = {n: g for g, names in {
 }.items() for n in names.split("|")}
 NAME = {"Zendesk-sell": "Zendesk Sell", "Twitter": "X (Twitter)", "GCloud Pub/Sub": "Google Pub/Sub", "Oncehub": "OnceHub", "Meetgeek": "MeetGeek", "Clicdata": "ClicData", "Telegram Bot": "Telegram", "GhostCMS": "Ghost", "Famulor AI - Voice Agent": "Famulor AI", "ClickSend SMS": "ClickSend", "Heymarket SMS": "Heymarket", "Octopush SMS": "Octopush", "Fillout Forms": "Fillout", "Dato CMS": "DatoCMS", "Line Bot": "LINE"}
 DROP = set("""Stable Dffusion web UI|Ethereum Name Service (ENS)|Chainalysis Screening API|ChainAware.AI|Pastebin|Pastefy|MCP Client|AnyHook GraphQL|AnyHook Websocket|Splitwise|Actual Budget|DIMO|AskNews|Gender API|Inbox|Microsoft Teams Bot|Jira Cloud|Jira Data Center|Jira Service Management Operations|QuickBooks Desktop (via Conductor)|Upgrade.chat|Proxycurl|LobsterMail|Mailchain|Flipando AI|Webling|Quickzu|Xquik|Sardis|0CodeKit|Wedof|Fleet|Luxury Presence|ChargeKeep|Trust|Muna|Zoo|Strale|Jungle Grid|GoodMem|Comfy.ICU|DETECTING-AI.COM|Rendex|SlashedCloud|Greip|Letmepost|Sessions.us|GuideLite|Omni""".split("|"))
+# What a beta app without a logo shows.
+PLAIN = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#8a817c" stroke-width="1.6"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><circle cx="16.5" cy="16.5" r="3.5"/></svg>\n'
 plain = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 number = lambda s: tuple(int(x) for x in re.findall(r"\d+", s)[:3])
 
@@ -82,7 +87,7 @@ def kind_of(piece):
 
 
 def chat_apps():
-    code = 'import {ALL_APPS} from "./web/src/lib/composio/catalog.ts"; console.log(JSON.stringify(ALL_APPS.filter(a=>a.managed||a.toolkit==="googlemeet").map(a=>[a.toolkit,a.name,a.group,a.blurb])))'
+    code = 'import {ALL_APPS} from "./web/src/lib/composio/catalog.ts"; console.log(JSON.stringify(ALL_APPS.filter(a=>!a.beta&&(a.managed||a.toolkit==="googlemeet")).map(a=>[a.toolkit,a.name,a.group,a.blurb])))'
     rows = json.loads(subprocess.run(["node", "--no-warnings", "--input-type=module", "-e", code], cwd=ROOT, capture_output=True, text=True, check=True).stdout)
     return [dict(name=n, id=t, group=GROUP[g], line=b, chat=True, logo=f"https://logos.composio.dev/api/{'highlevel' if t == 'highlevel_location' else 'discord' if t == 'discordbot' else t}") for t, n, g, b in rows if t != "googlemeet"]
 
@@ -102,6 +107,14 @@ def main():
             continue
         have |= {plain(p["displayName"]), plain(slug)}
         apps.append(dict(name=NAME.get(name, name), id=slug, group=MOVE.get(name) or kind_of(p), line="", chat=False, logo=p["logoUrl"], used=p["projectUsage"]))
+    by_name = {plain(a["name"]): a for a in apps} | {plain(a["id"]): a for a in apps if not a["chat"]}
+    for kit, b in json.loads(BETA.read_text()).items():
+        twin = by_name.get(plain(b["name"])) or by_name.get(plain(kit.removesuffix("_mcp")))
+        if twin:
+            if not twin["chat"]:
+                twin |= dict(kit=kit, by=b["by"])
+            continue
+        apps.append(dict(name=b["name"], id=kit, group=BETA_GROUP[b["group"]], line="", chat=b["by"] != "ours", beta=True, kit=kit, by=b["by"], logo=f"https://logos.composio.dev/api/{kit}"))
     PICS.mkdir(parents=True, exist_ok=True)
 
     def picture(a):
@@ -125,6 +138,7 @@ def main():
             return f"{stem}.webp"
         except Exception as e:
             print("no logo:", a["name"], str(e)[:80])
+            return "app.svg" if a.get("beta") else None
 
     with ThreadPoolExecutor(12) as pool:
         for a, pic in zip(apps, pool.map(picture, apps)):
@@ -141,6 +155,7 @@ def main():
         a["pic"] = a["pic"] and a["pic"].replace(".tmp.svg", ".webp")
         a.pop("logo")
     apps = [a for a in apps if a["pic"]]
+    (PICS / "app.svg").write_text(PLAIN)
     for f in {f.name for f in PICS.iterdir()} - {a["pic"] for a in apps}:
         (PICS / f).unlink()
     OUT.write_text("[\n" + ",\n".join(json.dumps(a, ensure_ascii=False) for a in apps) + "\n]\n")

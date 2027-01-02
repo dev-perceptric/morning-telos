@@ -185,7 +185,7 @@ def step(title, why, do, art, see="", fix="", copy=""):
 
 def start(app, reads, writes):
     """Finding the app and signing in: the first two steps for every app that works in chat."""
-    social = app not in S.AI_APPS
+    social = app not in S.AI_APPS and not S.NAMED[app].get("beta")
     where = "Social accounts" if social else "Integrations"
     path = "Open <b>Settings</b>, then <b>Social accounts</b>." if social else "In Telos, open <b>Settings</b>, then <b>Integrations</b>."
     ask = ASKS.get(app) or ("Google lists what Telos would like to use. Tick the boxes you\u2019re happy with, because a job can only use what you allow." if app.startswith("Google") or app == "Gmail" else

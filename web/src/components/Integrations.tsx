@@ -29,6 +29,8 @@ import { Dropdown, ErrorText, input, PageHead, to } from "./ui";
 const TOAST_MS = 6000;
 /** The longest error line the way back may show. */
 const MAX_REASON = 200;
+/** How many apps a long list shows before Show more. */
+const PAGE = 60;
 /** What Ask Telos starts the chat with. */
 export const ASK_TEXT = "What should I connect so you can help me more?";
 
@@ -88,6 +90,11 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
     setBusy("");
   };
 
+  // A new search or group starts from the top of its list again.
+  const listId = `${group} ${query}`;
+  const [more, setMore] = useState({ id: listId, n: PAGE });
+  const limit = more.id === listId ? more.n : PAGE;
+
   const filtering = query.trim() !== "" || group !== "all";
   const shown = filterTiles(TILES, query, group);
   const state = list ? stateOf(list) : null;
@@ -109,7 +116,7 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
       <div className="intg-bar">
         <label className="intg-q">
           <Icon name="search" small />
-          <input className={input} type="search" placeholder="Search apps" aria-label="Search apps" value={query} onChange={(e) => setQuery(e.target.value)} maxLength={60} />
+          <input className={input} type="search" placeholder={`Search ${TILES.length.toLocaleString("en-US")} apps`} aria-label="Search apps" value={query} onChange={(e) => setQuery(e.target.value)} maxLength={60} />
         </label>
         <Dropdown label="Filter by group" value={group} items={[{ v: "all", t: "All groups" }, ...TILE_GROUPS.map((g) => ({ v: g.id, t: g.label }))]} onChange={(v) => setGroup(v as TileGroup | "all")} />
       </div>
@@ -129,7 +136,17 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
         <>
           {sections.connected.length ? <TileRow title="Connected" n={sections.connected.length}>{sections.connected.map(tile)}</TileRow> : null}
           {sections.popular.length ? <TileRow title="Popular">{sections.popular.map(tile)}</TileRow> : null}
-          {sections.rest.length ? <TileRow title={filtering ? "Results" : "All"}>{sections.rest.map(tile)}</TileRow> : null}
+          {sections.rest.length ? <TileRow title={filtering ? "Results" : "All"} n={sections.rest.length}>{sections.rest.slice(0, limit).map(tile)}</TileRow> : null}
+          {sections.rest.length > limit ? (
+            <div className="intg-next">
+              <button type="button" className="btn" onClick={() => setMore({ id: listId, n: limit + PAGE })}>
+                Show more
+              </button>
+              <small>
+                {limit} of {sections.rest.length.toLocaleString("en-US")} apps
+              </small>
+            </div>
+          ) : null}
           {!shown.length ? <div className="card empty">No apps match. Try another word, or ask Telos.</div> : null}
         </>
       ) : null}
@@ -143,7 +160,7 @@ function TileRow({ title, n, children }: { title: string; n?: number; children: 
     <section className="intg-sec">
       <h2 className="grp-h">
         {title}
-        {n ? <span className="num">{n}</span> : null}
+        {n ? <span className="num">{n.toLocaleString("en-US")}</span> : null}
       </h2>
       <div className="intg-grid">{children}</div>
     </section>
@@ -184,6 +201,12 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
           {st === "connected" ? "Manage" : "Set up"}
         </a>
       );
+    if (st === "needs_setup" && t.beta)
+      return (
+        <a className="btn sm" href={`mailto:meet@morningtelos.com?subject=${encodeURIComponent(`Please set up ${t.name}`)}`} title="This app needs a sign-in we set up first. Email us, and we'll tell you when it's ready.">
+          Ask for it
+        </a>
+      );
     if (st === "needs_setup") return <span className="pillst off" title="This app isn't set up on our server yet.">Needs setup</span>;
     if (!p.admin) return st === "connected" ? null : <span className="pillst off">Not connected</span>;
     if (st === "reconnect")
@@ -214,6 +237,11 @@ function IntegrationTile(p: { tile: Tile; st: TileState; list: AppsList; admin: 
         )}
         <span className="intg-name">
           <b>{t.name}</b>
+          {t.beta ? (
+            <span className="pillst off" title="We haven't tried every step in this app yet. Every change waits for your approval.">
+              Beta
+            </span>
+          ) : null}
           {st === "connected" ? <span className="intg-dot" aria-label="Connected" /> : null}
           {st === "reconnect" ? <span className="pillst error">Needs you to sign in again</span> : null}
         </span>

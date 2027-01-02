@@ -8,6 +8,7 @@ import subprocess
 
 import build_agent
 import build_service as B
+import build_solutions as S
 import build_use_case as U
 from agents import JOBS as WORK
 
@@ -30,7 +31,7 @@ DESC = f"Try Telos free for {DAYS} days with only an email address. Then it's ${
 # What the price card lists: a line icon on a 24 by 24 grid, what it is, a line about it, and the apps to show.
 INCLUDED = [
     ('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.8a3.5 3.5 0 010 6.4M18 14.6c2.1.8 3.5 2.7 3.5 5.4"/>', "Your whole team", "Invite everyone you work with. There&rsquo;s no charge per person.", ()),
-    ('<path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4"/>', "650+ connected apps", "Telos works with the tools you already use.", ("Gmail", "Google Calendar", "Slack", "HubSpot", "QuickBooks", "Notion")),
+    ('<path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4"/>', f"{S.MANY}+ connected apps", "Telos works with the tools you already use.", ("Gmail", "Google Calendar", "Slack", "HubSpot", "QuickBooks", "Notion")),
     ('<path d="M13 3L5 13.5h6L10 21l9-11h-6.5z"/>', "Automations", "Regular tasks run on your schedule, or when something happens.", ()),
     ('<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>', "Your approval first", "Emails and posts wait for your okay before they go out.", ()),
     ('<path d="M4 5h16v11h-9l-4 4v-4H4z"/><path d="M8 9h8M8 12h5"/>', "Chat in the app or in Slack", "Ask for help wherever your team already talks.", ()),

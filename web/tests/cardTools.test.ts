@@ -108,8 +108,7 @@ test("show_card: a connect card names an app the business can connect here", asy
   for (const app of ["gmail", "hubspot", "social"]) assert.equal((await show({ kind: "connect", app, text: "Connect it." })).isError, undefined, app);
   const r = await show({ kind: "connect", app: "myspace", text: "Connect it." });
   assert.equal(r.isError, true);
-  // The website builders were removed with website building.
-  for (const app of ["wordpress", "framer", "shopify"]) assert.equal((await show({ kind: "connect", app, text: "Connect it." })).isError, true, app);
+  for (const app of ["wordpress", "nope"]) assert.equal((await show({ kind: "connect", app, text: "Connect it." })).isError, true, app);
   assert.match(r.content, /isn't an app/);
   assert.equal(connectable("gmail"), true);
   assert.equal(connectable("capybaroar"), false);

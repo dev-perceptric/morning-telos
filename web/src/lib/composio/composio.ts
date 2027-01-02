@@ -9,10 +9,12 @@
 // process.env), and no secret of a connected account ever comes back from Composio.
 
 /** The auth schemes Composio names (GET /api/v3.1/toolkits/<slug>). */
-export type Scheme = "OAUTH2" | "OAUTH1" | "API_KEY" | "BASIC" | "BEARER_TOKEN";
+export type Scheme = "OAUTH2" | "OAUTH1" | "DCR_OAUTH" | "API_KEY" | "BASIC" | "BEARER_TOKEN";
+/** The schemes where the owner gives their own key or password on Composio's page, so nothing of ours is needed. */
+export const isKeyScheme = (s: Scheme) => s === "API_KEY" || s === "BASIC" || s === "BEARER_TOKEN";
 /**
  * One toolkit on Composio. `managed`: Composio has its own app for it (no developer app for us to register), from
- * the toolkit's page on composio.dev (is_composio_managed). A toolkit without a managed app needs our own auth config,
+ * the toolkit's page on composio.dev (is_composio_managed), or the app registers itself (DCR_OAUTH). A toolkit without a managed app needs our own auth config,
  * set up once in Composio (our OAuth app, or an API key config for an app that only takes a key), with its id in
  * COMPOSIO_AUTH_CONFIG_<TOOLKIT>.
  */
@@ -34,8 +36,8 @@ export const authConfigEnv = (toolkit: string, e: Env = process.env) => env(`COM
  */
 export function connectable(t: ComposioTool | undefined, e: Env = process.env): boolean {
   if (!t || !composioKey(e)) return false;
-  // Composio's own app, an API key the owner gives on Composio's page, or our own app set by hand.
-  return t.managed || t.scheme === "API_KEY" || !!authConfigEnv(t.toolkit, e);
+  // Composio's own app, a key the owner gives on Composio's page, or our own app set by hand.
+  return t.managed || isKeyScheme(t.scheme) || !!authConfigEnv(t.toolkit, e);
 }
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
