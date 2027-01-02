@@ -29,7 +29,7 @@ entries:
       - Sorts your inbox and [drafts replies](/ai-employees/ai-customer-support/)
       - Writes up meetings and [books the next one](/ai-employees/ai-scheduling-assistant/)
       - Finds [quotes nobody answered](/ai-employees/ai-sales-rep/)
-      - Builds [automations](/ai-employees/ai-automation-builder/) across 650+ apps
+      - Builds [automations](/ai-employees/ai-automation-builder/) across 2,450+ apps
       - Same price when a new teammate joins
 
       **Cons**

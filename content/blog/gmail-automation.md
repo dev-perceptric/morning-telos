@@ -13,7 +13,7 @@ offer:
   text: "Tell Telos what should happen when an email arrives. It works out the steps, connects your apps and lets you test it first."
   points:
     - "Built from a plain sentence"
-    - "Links Gmail with 650+ other apps"
+    - "Links Gmail with 2,450+ other apps"
     - "Switched off until you turn it on"
     - "Included for everyone on the team"
   cta: "Start your free trial"
@@ -64,7 +64,7 @@ Gmail can already do quite a lot, so it's sensible to start there. These feature
 
 Google also has [Workspace Studio](https://support.google.com/workspace-studio/answer/16444479?hl=en), where you build flows that start with an email and carry on in Drive, Sheets or Chat. It's included with eligible Workspace editions, and your admin needs to have Gemini switched on. For a team that lives entirely in Google's apps, it may be all you need.
 
-The rest of this guide uses [Morning Telos](/ai-employees/ai-automation-builder/), an AI assistant that connects Gmail to 650+ apps. You describe the job in a chat, Telos builds it, and it stays off until you turn it on.
+The rest of this guide uses [Morning Telos](/ai-employees/ai-automation-builder/), an AI assistant that connects Gmail to 2,450+ apps. You describe the job in a chat, Telos builds it, and it stays off until you turn it on.
 
 ![An automation built from one sentence in the Morning Telos app, with three steps and a button to turn it on (example data)](/img/blog/shots/app-automation.webp)
 
@@ -74,7 +74,7 @@ Once an automation is on, its steps run by themselves. So for anything that goes
 
 ### 1. Sort new mail by what it needs
 
-Every conversation gets a label, such as To reply, Waiting or Updates, so an advisor sees the six messages from travelers before the forty from airlines.
+Telos sorts new messages into groups, such as needs a reply, waiting or updates, so an advisor sees the six messages from travelers before the forty from airlines.
 
 **Ask:** "What needs me in my inbox today?"
 

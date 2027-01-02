@@ -31,7 +31,7 @@ entries:
     - [Drafts replies to customer email](/ai-employees/ai-customer-support/)
     - [Follows up on open quotes](/ai-employees/ai-sales-rep/) and unpaid invoices
     - Learns your business from your website
-    - Connects to 650+ apps
+    - Connects to 2,450+ apps
     - Everyone on the team can use it
 
     **Cons**

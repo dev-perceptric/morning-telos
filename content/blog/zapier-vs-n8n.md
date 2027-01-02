@@ -140,7 +140,7 @@ Morning Telos is an AI assistant that a whole team shares, and building automati
 
 What happens next is where it helps most. A parent replies to ask whether the Tuesday class has space. Telos sees the email, drafts an answer, and leaves it for Inés to approve, so the conversation keeps moving after the workflow has finished.
 
-It has no custom code and can't run on your own server, and with 650+ apps it has the shortest list of the three. The price is [$59 a month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-n8n) for everyone, with 4,000 credits included.
+It has no custom code and can't run on your own server, and its list of 2,450+ apps is much shorter than Zapier's. The price is [$59 a month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-n8n) for everyone, with 4,000 credits included.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-n8n)**
 

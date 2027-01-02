@@ -184,6 +184,6 @@ One bad evening can hide a very good week, as Luis's table shows. Look at your s
 
 Speed to lead rewards small habits: one inbox, a named person for each hour, and first replies that are half written before you need them. You don't have to be instant. You just need to be helpful while the person is still looking.
 
-Start by checking your last five inquiries and writing down how long each one waited. Then, if writing the reply is what slows you down, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=speed-to-lead) and see what's waiting in your drafts.
+Start by checking your last five inquiries and writing down how long each one waited. Then, if writing the reply is what slows you down, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=speed-to-lead) and see what it drafts for the next one.
 
 Someone may be sending you a message right now. It'll be nice to surprise them.

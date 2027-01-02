@@ -13,7 +13,7 @@ faqs:
   - q: "Which is cheaper, Morning Telos or Microsoft Copilot?"
     a: "For one or two people, Copilot is. The Copilot Business add-on is $21 per user a month paid yearly, or $25.20 paid monthly, on top of Microsoft 365. Morning Telos is $59 a month for the whole team. From three people up, the Morning Telos bill is lower, although Copilot brings the Office features that it doesn't have."
   - q: "Does Morning Telos work with Outlook and Microsoft Teams?"
-    a: "Yes. Morning Telos connects to Outlook, where it sorts new mail and drafts replies for you to approve. It also connects to Microsoft Teams, Word, Excel, OneDrive, and SharePoint, among 650+ apps. Your files stay where they are, so a Microsoft 365 company can add it without moving anything."
+    a: "Yes. Morning Telos connects to Outlook, where it sorts new mail and drafts replies for you to approve. It also connects to Microsoft Teams, Word, Excel, OneDrive, and SharePoint, among 2,450+ apps. Your files stay where they are, so a Microsoft 365 company can add it without moving anything."
   - q: "Does Microsoft Copilot have a free version?"
     a: "Copilot Chat is included with eligible Microsoft 365 plans at no extra cost, along with Copilot in Outlook. It answers from the web and from files you give it. Copilot in Word, Excel, PowerPoint, and Teams needs a paid plan, which has a one-month trial that requires a credit card."
   - q: "Which is best for a small business that needs more than help with documents?"
@@ -88,7 +88,7 @@ Morning Telos is an AI assistant for companies that want customer work done acro
 - One flat price, so adding a coworker costs nothing extra
 - [Answers customer email](/ai-employees/ai-customer-support/) in Outlook or Gmail
 - Follows up on quotes nobody has replied to
-- Connects to 650+ apps, Microsoft's included
+- Connects to 2,450+ apps, Microsoft's included
 
 **Cons**
 

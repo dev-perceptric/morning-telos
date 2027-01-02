@@ -31,7 +31,7 @@ entries:
     - [Builds automations](/ai-employees/ai-automation-builder/) from a plain request
     - Stays off until you've checked it
     - Drafts the [customer emails](/ai-employees/ai-customer-support/) that follow
-    - Works with 650+ apps, including Slack and HubSpot
+    - Works with 2,450+ apps, including Slack and HubSpot
     - One price for everyone on the team
 
     **Cons**
@@ -375,7 +375,7 @@ faqs:
 - q: Can I import my n8n workflows into another tool?
   a: Not directly. n8n exports workflows as files that only n8n can read, so you'll rebuild them. That's less painful than it sounds, because many old workflows turn out to be unused. Write one sentence for each that still matters, and use those sentences as your plan, or as the prompts you give an AI builder.
 - q: Which n8n alternative does more than automation?
-  a: Morning Telos covers the most everyday work of the tools here. It builds automations, drafts replies in Gmail and Outlook, prepares meetings, and follows up on quotes for one team price, with your approval before anything goes out. If you only need fixed, high-volume data transfers, Pabbly Connect is a cheaper and more focused choice.
+  a: Morning Telos covers the most everyday work of the tools here. It builds automations, drafts replies for Gmail and Outlook, prepares meetings, and follows up on quotes for one team price, with your approval before anything goes out. If you only need fixed, high-volume data transfers, Pabbly Connect is a cheaper and more focused choice.
 offer:
   kicker: Morning Telos
   title: Say it once and let Telos build it
@@ -383,7 +383,7 @@ offer:
   points:
   - No nodes, servers, or code
   - Emails drafted alongside
-  - 650+ apps to connect
+  - 2,450+ apps to connect
   - 14-day free trial, no card
   cta: Start your free trial
 ---

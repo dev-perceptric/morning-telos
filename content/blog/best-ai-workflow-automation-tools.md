@@ -31,7 +31,7 @@ entries:
     - [Builds automations from a sentence](/ai-employees/ai-automation-builder/)
     - Test run before anything is turned on
     - Drafts the [replies and follow-ups](/ai-employees/ai-sales-rep/) too
-    - Connects to 650+ apps
+    - Connects to 2,450+ apps
     - Shows when each automation ran
 
     **Cons**

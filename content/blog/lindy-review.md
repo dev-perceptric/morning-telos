@@ -145,7 +145,7 @@ If you have two meetings a week and answer email easily, you don't need this yet
 
 ### 1. Morning Telos
 
-Morning Telos is an AI assistant that a whole company uses for one flat price. It [follows up with leads](/ai-employees/ai-sales-rep/), drafts replies in Gmail and Outlook, writes up meetings, plans social posts, and builds automations from a chat. Renata's designer could ask it about a client without adding a seat.
+Morning Telos is an AI assistant that a whole company uses for one flat price. It [follows up with leads](/ai-employees/ai-sales-rep/), drafts replies for Gmail and Outlook, writes up meetings, plans social posts, and builds automations from a chat. Renata's designer could ask it about a client without adding a seat.
 
 ![A morning plan in the Morning Telos app (example data)](/img/blog/shots/app-morning-brief.webp)
 

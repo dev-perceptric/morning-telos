@@ -385,7 +385,7 @@ faqs:
 - q: "Can I still use Claude models in another tool?"
   a: "Often, yes. Dust includes Claude among its models, and GitHub Copilot Pro can run Claude Code as an agent. Google's online Team plans for business also offer Claude models. This is useful if you like how Claude writes but want different admin controls, connections, or billing around it. Check the model list, since it changes."
 - q: "Which Claude alternative suits a business that needs more than documents?"
-  a: "Morning Telos is a good match. Telos works across more than 650 apps to sort email, prepare replies, chase quotes, and build automations, and it checks with you before anything goes out. The price is $59 a month for the whole team. If you only need answers with sources, Perplexity is the simpler tool."
+  a: "Morning Telos is a good match. Telos works across more than 2,450 apps to sort email, prepare replies, chase quotes, and build automations, and it checks with you before anything goes out. The price is $59 a month for the whole team. If you only need answers with sources, Perplexity is the simpler tool."
 offer:
   kicker: "Morning Telos"
   title: "One assistant everyone can ask"

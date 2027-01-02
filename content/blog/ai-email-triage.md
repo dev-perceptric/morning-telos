@@ -9,7 +9,7 @@ image_alt: "AI email triage, over a pixel sunrise"
 team: [irene, alexander]
 offer:
   kicker: "Morning Telos"
-  title: "Open a short To reply list instead of a full inbox"
+  title: "Start with a short list instead of a full inbox"
   text: "Telos reads new mail, finds the messages from people who need you and drafts an answer to each one."
   points:
     - "New Gmail and Outlook mail, sorted"
@@ -61,7 +61,7 @@ This is where it differs from the filters you may already have. A filter looks f
 
 ## Email Triage Labels That Work
 
-A small set of labels based on action works best, because each one tells you what to do next. Morning Telos uses these seven, and they're a good starting point for any system:
+A small set of labels based on action works best, because each one tells you what to do next. These seven are a good starting point for any system:
 
 | Label | What goes in it | When to look |
 |---|---|---|
@@ -117,7 +117,7 @@ Two limits are worth knowing. Telos works with Gmail and Outlook only, so Yahoo 
 The right choice depends on whose inbox it is and what should happen after sorting.
 
 - **You want a daily summary inside Gmail.** Gmail's [AI Inbox](https://support.google.com/mail/answer/16845247?hl=en) is a page of suggested to-dos and topics from your mail. It's in beta, for people in the US using English, and needs an eligible Google AI or Workspace plan. It looks at your Primary tab only.
-- **You want sorting and replies in your own inbox.** Morning Telos fits here, along with several tools in our [AI email assistant](/blog/best-ai-email-assistant/) list.
+- **You want sorting and drafted replies.** Morning Telos fits here, along with several tools in our [AI email assistant](/blog/best-ai-email-assistant/) list.
 - **Several people answer one address.** [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=ai-email-triage) is an AI help desk with a shared inbox. It answers routine questions from your help content, checks each answer against those sources and passes the rest to a person. Plans start at [$49 a month](https://magpiereply.com/pricing/?utm_source=morningtelos&utm_medium=blog&utm_campaign=ai-email-triage) for 300 AI conversations. For one person's private inbox, it would be the wrong tool.
 
 ## How to Test AI Email Triage
@@ -155,6 +155,6 @@ If you get fewer than 25 emails a day, or most of them come from the same few se
 
 AI email triage does the first read for you, so your attention goes to people who are waiting. Start with labels based on action, check a sample to see what it misses, and keep a person in charge of what gets sent.
 
-A useful first step is to look at your last 50 emails and count how many truly needed you. If the number is small and finding them was the tiring part, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ai-email-triage) and compare its To reply list with yours.
+A useful first step is to look at your last 50 emails and count how many truly needed you. If the number is small and finding them was the tiring part, [try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=ai-email-triage) and compare its list with yours.
 
 Here's hoping your Monday list turns out shorter than you feared.

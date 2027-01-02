@@ -12,7 +12,7 @@ offer:
   title: "Describe the job, and Telos builds the workflow"
   text: "Say what should happen and when. Telos sets up the steps across your apps, and nothing runs until you turn it on."
   points:
-    - "Connects to 650+ apps"
+    - "Connects to 2,450+ apps"
     - "Helps sales, finance, support and operations"
     - "Test each workflow before it runs"
     - "One price for your whole team"

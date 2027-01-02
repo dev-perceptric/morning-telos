@@ -12,7 +12,7 @@ offer:
   title: "Start with one job this week"
   text: "Describe a task in plain words. Telos builds the automation, and it stays off until you turn it on."
   points:
-    - "Connects to 650+ apps"
+    - "Connects to 2,450+ apps"
     - "No technical skills needed"
     - "Test each automation before it goes live"
     - "$59 a month covers your whole team"

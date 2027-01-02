@@ -153,7 +153,7 @@ Morning Telos is an AI assistant for small teams that want customer work looked 
 
 **Pros:** lower monthly price, inbox and quote follow-up from the first day, and social posts included.
 
-**Cons:** it doesn't write code or build custom apps, and it has fewer integrations than Viktor, at 650+.
+**Cons:** it doesn't write code or build custom apps, and it has fewer integrations than Viktor, at 2,450+.
 
 **Pricing:** $59/month for the whole team with 4,000 credits, after a 14-day trial with no card.
 

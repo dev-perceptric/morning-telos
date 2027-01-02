@@ -54,6 +54,9 @@ kbd{border:0;background:var(--sunk)}
 .ans,.facts,.gsteps,.chan-soon{box-shadow:none}
 .intg-tile:hover,.po-chip:not(.bad):hover{background:var(--sunk-2)}
 .intg-tile .btn:not(.primary,.ghost),.acard .aqr button,:is(.card,.acard) :is(.note-box,.kv-item,.meta-pill,.toolc,.po-chip:not(.bad),.pick button,.ans,.facts,.gsteps,.aconn-ic,.seg){background:var(--surface)}
+.aqr button{background:var(--sunk)}
+.aqr button:hover:not(:disabled){background:var(--sunk-2);border-color:transparent}
+.asum li,.alist>li{border-top-color:transparent}
 .acamp-h{background:transparent;border-bottom-color:transparent}
 .acamp{background:var(--surface)}
 :is(.card,.acard) .seg button:is([aria-checked="true"],[aria-selected="true"]){background:var(--sunk-2)}

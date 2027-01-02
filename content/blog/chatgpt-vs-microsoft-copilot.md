@@ -149,7 +149,7 @@ A short trial with real work will settle this better than any feature list. Here
 
 Recruiting has a problem that good writing alone won't fix. A candidate says yes on Monday, waits for the shift details, hears nothing, and takes another job on Thursday.
 
-Morning Telos is an AI assistant for whole teams that helps with that waiting. Telos reads new mail in Outlook, drafts the reply, books the interview, and lists who hasn't heard back. It connects to [Microsoft Teams](/integrations/microsoft-teams/), Excel, and more than 650 other apps, and every message waits for your approval.
+Morning Telos is an AI assistant for whole teams that helps with that waiting. Telos reads new mail in Outlook, drafts the reply, books the interview, and lists who hasn't heard back. It connects to [Microsoft Teams](/integrations/microsoft-teams/), Excel, and more than 2,450 other apps, and every message waits for your approval.
 
 ![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 

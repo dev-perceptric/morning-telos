@@ -36,7 +36,7 @@ entries:
 
     **Cons**
 
-    - Its 650+ apps are fewer than Zapier's, so check any unusual ones first
+    - Its 2,450+ apps are fewer than Zapier's, so check any unusual ones first
     - No phone answering or texting
 
     **Pricing**

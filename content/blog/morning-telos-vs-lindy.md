@@ -25,7 +25,7 @@ offer:
   points:
     - "One price for everyone"
     - "Replies drafted for you"
-    - "Works with 650+ apps"
+    - "Works with 2,450+ apps"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---
@@ -47,7 +47,7 @@ You'll also see what each one costs for a team of one, three, and five, plus how
 | Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-lindy) for the whole team | [$49.99/month](https://www.lindy.ai/pricing) per active user |
 | Free trial | 14 days, 1,000 credits, no card | 7 days, $50 in credits, no card |
 | Monthly credits | 4,000, shared | 5,000 per seat, pooled |
-| Connected apps | 650+ | 3,000+, plus MCP servers |
+| Connected apps | 2,450+ | 3,000+, plus MCP servers |
 | Email and calendar | Gmail and Outlook | Gmail and Outlook |
 | Phone calls | No | Yes, on paid plans |
 | Social posts | Plans, drafts, and schedules them | Helps plan and draft them |
@@ -63,7 +63,7 @@ Morning Telos is an AI assistant for small companies that want one helper across
 
 - One price covers everyone you work with
 - [Follows up with leads](/ai-employees/ai-sales-rep/) and open quotes
-- Drafts replies in Gmail and Outlook
+- Drafts replies for Gmail and Outlook
 - Plans social posts and email campaigns too
 
 **Cons**

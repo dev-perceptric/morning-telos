@@ -25,7 +25,7 @@ offer:
   points:
     - "A price you can see today"
     - "$59 a month for the whole team"
-    - "Works with 650+ apps"
+    - "Works with 2,450+ apps"
     - "14-day free trial, no card"
   cta: "Start your free trial"
 ---

@@ -18,7 +18,7 @@ entries:
     best_for_short: "Small companies with no ops person"
     price_short: "$59/month for the team"
     body: |
-      Morning Telos is an AI assistant that treats a meeting as the start of a job. Fireflies files the call in a library. Telos takes the recording, writes down the decisions, and drafts what you owe the customer. You can build an automation by describing it in a chat, such as "after each client call, post the to-dos in Slack," and it stays off until you switch it on. It connects to more than 650 apps, Fireflies included, so you can also use the two together.
+      Morning Telos is an AI assistant that treats a meeting as the start of a job. Fireflies files the call in a library. Telos takes the recording, writes down the decisions, and drafts what you owe the customer. You can build an automation by describing it in a chat, such as "after each client call, post the to-dos in Slack," and it stays off until you switch it on. It connects to more than 2,450 apps, Fireflies included, so you can also use the two together.
 
       ![An automation built from a chat in Morning Telos, still switched off (example data)](/img/blog/shots/app-automation.webp)
 
@@ -368,7 +368,7 @@ offer:
   points:
     - "To-dos and drafts after recorded calls"
     - "Automations made from a chat"
-    - "Connects to 650+ apps, Fireflies too"
+    - "Connects to 2,450+ apps, Fireflies too"
     - "14-day trial, no card needed"
   cta: "Start your free trial"
 ---

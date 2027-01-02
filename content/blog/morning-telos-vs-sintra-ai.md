@@ -49,7 +49,7 @@ This guide compares the two on setup, social posts, email, websites, and price. 
 | Monthly credits | 4,000 | 250 |
 | How it's organized | One assistant | 12 helpers, plus ones you create |
 | Team members | Whole team included | Unlimited |
-| Connected apps | 650+ | 1,000+ |
+| Connected apps | 2,450+ | 1,000+ |
 | Builds websites | No | Yes |
 | Makes video | No | Yes, including short ads |
 | Asks before publishing | Yes | Yes |
