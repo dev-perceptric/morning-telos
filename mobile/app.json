@@ -2,6 +2,7 @@
   "expo": {
     "name": "Morning Telos",
     "slug": "morning-telos",
+    "owner": "sayhallelujah",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -53,6 +54,11 @@
     "experiments": {
       "typedRoutes": false,
       "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ac0869be-0a0b-41c4-84c2-4c9887c761d4"
+      }
     }
   }
 }
