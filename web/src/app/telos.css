@@ -1,6 +1,6 @@
 /* The Morning Telos look, over mt.css: Inter, heavy tight headings, square white panels and thin lines on a warm page. Also the Automations tab and the screen that opens beside a chat. Colors and
    fonts are the tokens in mt.css. */
-:root{--screen-w:440px;--px:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='162' height='27'%3E%3Crect x='1' y='1' width='7' height='7' fill='%23d97757'/%3E%3Crect x='10' y='1' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='28' y='1' width='7' height='7' fill='%23d97757'/%3E%3Crect x='37' y='1' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='55' y='1' width='7' height='7' fill='%23d97757'/%3E%3Crect x='73' y='1' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='100' y='1' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='118' y='1' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='136' y='1' width='7' height='7' fill='%23d97757'/%3E%3Crect x='154' y='1' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='10' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='19' y='10' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='37' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='46' y='10' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='64' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='91' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='109' y='10' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='127' y='10' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='145' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='154' y='10' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='1' y='19' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='10' y='19' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='28' y='19' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='46' y='19' width='7' height='7' fill='%23d97757'/%3E%3Crect x='82' y='19' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='118' y='19' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='136' y='19' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='145' y='19' width='7' height='7' fill='%23c15f3c'/%3E%3C/svg%3E")}
+:root{--screen-w:440px;--panel:#faf9f8;--px:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='162' height='27'%3E%3Crect x='1' y='1' width='7' height='7' fill='%23d97757'/%3E%3Crect x='10' y='1' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='28' y='1' width='7' height='7' fill='%23d97757'/%3E%3Crect x='37' y='1' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='55' y='1' width='7' height='7' fill='%23d97757'/%3E%3Crect x='73' y='1' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='100' y='1' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='118' y='1' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='136' y='1' width='7' height='7' fill='%23d97757'/%3E%3Crect x='154' y='1' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='10' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='19' y='10' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='37' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='46' y='10' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='64' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='91' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='109' y='10' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='127' y='10' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='145' y='10' width='7' height='7' fill='%23d97757'/%3E%3Crect x='154' y='10' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='1' y='19' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='10' y='19' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='28' y='19' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='46' y='19' width='7' height='7' fill='%23d97757'/%3E%3Crect x='82' y='19' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='118' y='19' width='7' height='7' fill='%23c15f3c'/%3E%3Crect x='136' y='19' width='7' height='7' fill='%23f0c4b2'/%3E%3Crect x='145' y='19' width='7' height='7' fill='%23c15f3c'/%3E%3C/svg%3E")}
 
 /* Headings */
 .ph h1{font-size:34px;font-weight:600;letter-spacing:-.04em;line-height:1.05}
@@ -122,3 +122,79 @@ button.mono-chip:hover{color:var(--ink);background:var(--sunk-2)}
 }
 @keyframes au-up{from{transform:translateY(40px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.au-screen{animation:none}}
+
+/* How a page is divided. A white bar holds the page's name, or the Chief of Staff tabs. Under it, each part is a panel
+   with its name in a strip on top, and lists have named columns. */
+.mainw{overflow-x:clip}
+.view>.ph:first-child,.subnav{position:relative;z-index:0;max-width:none}
+.view>.ph:first-child{align-items:center;margin:-28px 0 28px;padding:24px 0 22px}
+.view>.ph:first-child:before{content:"";position:absolute;z-index:-1;inset:0 -100vmax;background:var(--surface);border-bottom:1px solid var(--line-2)}
+/* The tabs scroll sideways on a phone, which would cut a :before off, so their bar is a border image. */
+.subnav{border-image:linear-gradient(var(--surface) calc(100% - 1px),var(--line-2) 0) fill 0/0/0 100vmax}
+.view>.ph:first-child h1{font-size:28px}
+.subnav{margin:-28px auto 28px;padding-top:10px;width:100%;max-width:1160px}
+.view{max-width:1160px}
+.view:has(.ib){max-width:1400px}
+.sec{margin-top:24px}
+.view>.ph+.sec,.cols>.sec,.cols>div>.sec:first-child{margin-top:0}
+.sec>.sh:has(+.card),.card.pad>.sh:first-child{min-height:44px;padding:6px 8px 6px 16px;background:var(--panel)}
+.sec>.sh:has(+.card){margin:0;border:1px solid var(--line-2);border-bottom:0}
+.card.pad>.sh:first-child{margin:-18px -20px 18px;box-shadow:inset 0 0 0 1px var(--line-2)}
+.sec>.sh a{padding-right:8px}
+.sh h2 .num{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;background:var(--sunk-2);color:var(--ink-2);font-size:11.5px;font-weight:600}
+.lhead{display:flex;gap:12px;padding:9px 16px;border-bottom:1px solid var(--line-2);background:var(--panel);font-size:12px;font-weight:500;color:var(--ink-3)}
+.lhead span:first-child{flex:1}
+.lhead span:not(:first-child),.cell{flex:none;width:120px}
+.lhead+.row{border-top:0}
+.cell{font-size:13px;color:var(--ink-3)}
+.rt-row .lhead{display:none}
+.card.list:has(.rt-row) .lhead span:last-child,.rt-row>.rt-act,.rt-row>.status{width:46px;justify-content:flex-end}
+.card.list>.rt-row{align-items:center}
+.initials,.daybox{flex:none;display:grid;place-items:center;width:36px;height:36px;font-size:12px;font-weight:600;background:var(--sunk);color:var(--ink-2);box-shadow:inset 0 0 0 1px var(--line)}
+.daybox{align-content:center;width:42px;height:42px;font-size:16px;line-height:1.1;letter-spacing:-.02em}
+.daybox small{font-size:10.5px;font-weight:500;letter-spacing:0;color:var(--clay-2)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.cols>.cols-side{grid-column:2;grid-row:1}
+.cols>:not(.cols-side){grid-column:1;grid-row:1}
+.cols .cell{width:52px;text-align:right}
+/* What is waiting, under the message box on Home. */
+.glance{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin-top:40px;border:1px solid var(--line-2);background:var(--surface)}
+.glance a{display:grid;gap:10px;padding:16px 18px;transition:background .15s}
+.glance a+a{border-left:1px solid var(--line-2)}
+.glance a:hover{background:var(--panel)}
+.glance a:focus-visible{outline:2px solid var(--clay);outline-offset:-2px}
+.glance span{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-3)}
+.glance b{font-size:30px;font-weight:600;letter-spacing:-.04em;line-height:1}
+/* The side sheet: each part ruled off from the next. */
+.dw-h{background:var(--panel);border-color:var(--line-2)}
+.dw-b>.dsec+.dsec{padding-top:18px;border-top:1px solid var(--line-2)}
+.dsec>h4{font-weight:600;color:var(--ink)}
+.todo-lines{list-style:none;padding:0;border:1px solid var(--line-2)}
+.todo-lines li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px}
+.todo-lines li+li{border-top:1px solid var(--line)}
+.todo-lines small{flex:none;font-size:12.5px;color:var(--ink-3)}
+/* Settings sits apart from the features. */
+.nl[href$="/settings"],.nl[href*="/settings/"]{margin-top:17px}
+.nl[href$="/settings"]:before,.nl[href*="/settings/"]:before{content:"";position:absolute;inset:-9px 0 auto;border-top:1px solid var(--line)}
+@media (max-width:1100px){
+  .cols{grid-template-columns:minmax(0,1fr)}
+  .cols>.cols-side,.cols>:not(.cols-side){grid-column:1;grid-row:auto}
+}
+@media (max-width:900px){
+  .view>.ph:first-child{align-items:flex-start;margin:-18px 0 20px;padding:18px 0 16px}
+  .view>.ph:first-child h1{font-size:26px}
+  .subnav{margin:-18px auto 20px;padding-top:4px}
+  .lhead{display:none}
+  .cell{width:auto}
+  .glance{margin-top:24px}
+  .glance a{padding:14px 12px}
+  .glance span{font-size:12px;gap:6px}
+  .card.list>.rt-row{flex-wrap:nowrap}
+  .rt-row .au-row{flex-wrap:wrap}
+  .rt-row .au-row .main{flex:1 1 60%}
+  .rt-row .cell{flex-basis:100%}
+}
+@media (min-width:901px){
+  .set-nav{padding:16px 0;border:1px solid var(--line-2);background:var(--surface)}
+  .set-nav :is(h1,.set-title){padding:0 14px}
+}

@@ -10,14 +10,14 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { MEETING_COLUMNS, type Meeting } from "@/lib/meetingNotes";
-import { baseName, FOLLOW_UP_WORDS, followUpState, meetingMeta, summarySnippet, todoLine } from "@/lib/meetingView";
+import { baseName, FOLLOW_UP_WORDS, followUpState, meetingMeta, summarySnippet } from "@/lib/meetingView";
 import { can } from "@/lib/workspace";
 import { recall } from "@/lib/kept";
 import { useKept } from "./useKept";
 import { Icon } from "./icons";
 import { callApi, message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { Drawer, Empty, ErrorText, PageHead } from "./ui";
+import { Drawer, Empty, ErrorText, ListHead, PageHead } from "./ui";
 
 const LIST_LIMIT = 100;
 const FILE_TYPES = ".txt,.vtt,.srt,text/plain,text/vtt,audio/*,video/*";
@@ -91,16 +91,19 @@ export function MeetingNotesPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace
       {error || problem ? <ErrorText>{error || problem}</ErrorText> : null}
       <div className="card list">
         {rows?.length ? (
-          rows.map((m) => (
+          <>
+          <ListHead cols={["Meeting", "To-dos"]} />
+          {rows.map((m) => (
             <button key={m.id} type="button" className={`row${open?.id === m.id ? " picked" : ""}`} onClick={() => setOpen(m)}>
-              <span className="ki">MTG</span>
+              <DayTile iso={m.started_at ?? m.created_at} />
               <span className="main">
                 <b>{m.title}</b>
                 <small className="wrap">{summarySnippet(m.summary)}</small>
-                <small>{meetingMeta(m)}</small>
               </span>
+              <span className="cell">{m.todos.length ? <span className="tag">{m.todos.length === 1 ? "1 to-do" : `${m.todos.length} to-dos`}</span> : "None"}</span>
             </button>
-          ))
+          ))}
+          </>
         ) : null}
         {rows && !rows.length ? (
           <Empty art="table" title="No meeting notes yet">
@@ -129,6 +132,17 @@ export function MeetingNotesPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace
   );
 }
 
+/** The day of a meeting, like a page of a calendar. */
+function DayTile({ iso }: { iso: string }) {
+  const day = (o: Intl.DateTimeFormatOptions) => new Date(iso.slice(0, 10)).toLocaleDateString("en-US", { ...o, timeZone: "UTC" });
+  return (
+    <time className="daybox" dateTime={iso}>
+      <small>{day({ month: "short" })}</small>
+      {day({ day: "numeric" })}
+    </time>
+  );
+}
+
 /** One meeting's summary, to-dos, people, follow-up and notes. Also on a lead's drawer. */
 export function MeetingDetail({ m, status, editor, onDelete }: { m: Meeting; status: Status; editor: boolean; onDelete?: () => void }) {
   const [asking, setAsking] = useState(false);
@@ -142,9 +156,12 @@ export function MeetingDetail({ m, status, editor, onDelete }: { m: Meeting; sta
       <div className="dsec">
         <h4>To-dos</h4>
         {m.todos.length ? (
-          <ul className="list-disc pl-5">
+          <ul className="todo-lines">
             {m.todos.map((t, i) => (
-              <li key={i}>{todoLine(t)}</li>
+              <li key={i}>
+                <span>{t.text}</span>
+                <small>{[t.who, t.due].filter(Boolean).join(", ")}</small>
+              </li>
             ))}
           </ul>
         ) : (

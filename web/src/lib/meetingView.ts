@@ -13,7 +13,8 @@ export function todoLine(t: Todo): string {
 /** The small line under a meeting's title: its day, where it came from and its to-dos. */
 export function meetingMeta(m: Pick<Meeting, "started_at" | "created_at" | "source" | "todos">): string {
   const n = m.todos.length;
-  return [(m.started_at ?? m.created_at).slice(0, DAY_CHARS), SOURCE_WORD[m.source], n === 1 ? "1 to-do" : `${n} to-dos`].join(" · ");
+  const day = new Date((m.started_at ?? m.created_at).slice(0, DAY_CHARS)).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+  return [day, SOURCE_WORD[m.source], n === 1 ? "1 to-do" : `${n} to-dos`].join(" · ");
 }
 
 /** The summary's start, for the list. */

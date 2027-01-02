@@ -333,6 +333,7 @@ export function Home({
         </div>
       </div>
 
+      <Glance sb={sb} ws={ws} userId={userId} />
       {error ? <ErrorText>{error}</ErrorText> : null}
       {text.card ? (
         <section className="card pad mt-4 flex flex-wrap items-center gap-3">
@@ -370,6 +371,48 @@ export function Home({
         </Section>
       ) : null}
     </div>
+  );
+}
+
+const COUNT_TO = 99;
+
+/** What is waiting: changes to approve, replies to send and to-dos. Each opens its page. Hidden when nothing is. */
+function Glance({ sb, ws, userId }: { sb: SupabaseClient; ws: Workspace; userId: string }) {
+  const [n, setN] = useState<number[] | null>(null);
+  useEffect(() => {
+    let live = true;
+    (async () => {
+      const top = COUNT_TO + 1;
+      const all = await Promise.all([
+        sb.from("approvals").select("id").eq("workspace_id", ws.id).eq("status", "pending").limit(top),
+        sb.from("mail_threads").select("id").eq("workspace_id", ws.id).eq("user_id", userId).eq("label", "reply").eq("draft_state", "ready").limit(top),
+        sb.from("space_items").select("id").eq("workspace_id", ws.id).eq("kind", "todo").eq("done", false).limit(top),
+      ]);
+      // A count we couldn't read is left out, so it never shows as a zero.
+      if (live) setN(all.map((r) => (r.error ? 0 : (r.data?.length ?? 0))));
+    })();
+    return () => {
+      live = false;
+    };
+  }, [sb, ws.id, userId]);
+  const cells = [
+    { path: "/approvals", word: "To approve", icon: "shield" as const },
+    { path: "/writer", word: "Replies", icon: "mail" as const },
+    { path: "/spaces", word: "To-dos", icon: "team" as const },
+  ].flatMap((c, i) => (n?.[i] ? [{ ...c, n: n[i] }] : []));
+  if (!cells.length) return null;
+  return (
+    <nav className="glance" aria-label="Waiting for you">
+      {cells.map((c) => (
+        <a key={c.path} href={to(c.path)} onClick={(e) => go(e, c.path)}>
+          <span>
+            <Icon name={c.icon} small />
+            {c.word}
+          </span>
+          <b>{c.n > COUNT_TO ? `${COUNT_TO}+` : c.n}</b>
+        </a>
+      ))}
+    </nav>
   );
 }
 

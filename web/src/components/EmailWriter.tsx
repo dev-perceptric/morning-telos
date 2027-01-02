@@ -13,7 +13,7 @@ import { HestiaInbox } from "./Inbox";
 import { Icon } from "./icons";
 import { navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { ErrorText, PageHead, Section, Switch } from "./ui";
+import { ErrorText, Initials, PageHead, Section, Switch } from "./ui";
 
 const READY_LIMIT = 50;
 const REFRESH_MS = 60_000;
@@ -60,7 +60,10 @@ export function EmailWriterPage({ sb, ws, userId, onStart, onAsk }: { sb: Supaba
     <>
       <PageHead title="Email Writer" />
       {error ? <ErrorText>{error}</ErrorText> : null}
+      <div className={box ? "cols" : undefined}>
+      <div>
       {editor ? (
+        <Section title="New email">
         <form
           className="card pad ew-new"
           onSubmit={(e) => {
@@ -68,24 +71,28 @@ export function EmailWriterPage({ sb, ws, userId, onStart, onAsk }: { sb: Supaba
             if (ask) onStart(ask, []);
           }}
         >
-          <label htmlFor="ew-about">Write a new email</label>
+          <label className="sr" htmlFor="ew-about">
+            What should it say?
+          </label>
           <textarea id="ew-about" rows={3} maxLength={2000} value={about} onChange={(e) => setAbout(e.target.value)} placeholder="Tell Dana the quote is ready" />
           <button type="submit" className="btn primary" disabled={!ask}>
             Write it
           </button>
         </form>
+        </Section>
       ) : null}
 
       <Section title="Ready to send" num={ready?.length || undefined}>
         <div className="card list">
           {(ready ?? []).map((t) => (
             <button key={t.id} type="button" className="row" onClick={() => navigate(`/inbox?email=${t.id}`)}>
+              <Initials name={t.person_name || t.person_email} />
               <span className="main">
                 <b>{t.person_name || t.person_email}</b>
                 <small className="wrap">{t.subject || "(No subject)"}</small>
                 <small>{(t.draft ?? "").replace(/\s+/g, " ").slice(0, 140)}</small>
               </span>
-              <span className="hint-s">{ago(t.last_at)}</span>
+              <span className="cell">{ago(t.last_at)}</span>
             </button>
           ))}
           {ready === null && !error ? <div className="empty loading">Loading...</div> : null}
@@ -108,7 +115,10 @@ export function EmailWriterPage({ sb, ws, userId, onStart, onAsk }: { sb: Supaba
         </div>
       </Section>
 
+      <HestiaInbox sb={sb} ws={ws} editor={editor} onAsk={onAsk} />
+      </div>
       {box ? (
+        <div className="cols-side">
         <Section title="Your style">
           <div className="card list">
             <div className="row">
@@ -126,9 +136,9 @@ export function EmailWriterPage({ sb, ws, userId, onStart, onAsk }: { sb: Supaba
             </div>
           </div>
         </Section>
+        </div>
       ) : null}
-
-      <HestiaInbox sb={sb} ws={ws} editor={editor} onAsk={onAsk} />
+      </div>
     </>
   );
 }

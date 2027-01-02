@@ -16,7 +16,7 @@ import { Icon } from "./icons";
 import { MeetingDetail } from "./MeetingNotes";
 import { navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { Drawer, Empty, ErrorText, PageHead, Section } from "./ui";
+import { Drawer, Empty, ErrorText, Initials, ListHead, PageHead, Section } from "./ui";
 
 const LIST_LIMIT = 500;
 const ITEM_LIMIT = 500;
@@ -71,13 +71,15 @@ function SpaceList({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
       </PageHead>
       {error ? <ErrorText>{error}</ErrorText> : null}
       <div className="card list">
+        {rows?.length ? <ListHead cols={["Client", "Updated"]} /> : null}
         {rows?.map((s) => (
           <button key={s.id} type="button" className="row" onClick={() => navigate(`/spaces/${s.id}`)}>
+            <Initials name={s.name} />
             <span className="main">
               <b>{s.name}</b>
               <small>{s.about || reach(s) || "No details yet"}</small>
             </span>
-            <span className="hint-s">{ago(s.updated_at)}</span>
+            <span className="cell">{ago(s.updated_at)}</span>
           </button>
         ))}
         {rows && !rows.length ? (
@@ -234,8 +236,7 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
 
   return (
     <>
-      {back}
-      <PageHead title={space.name} sub={reach(space) || undefined}>
+      <PageHead title={space.name} sub={reach(space) || undefined} back={back}>
         <button type="button" className="btn" onClick={() => onAsk(`Catch me up on ${space.name}. `)}>
           <Icon name="message" small />
           Ask Telos
@@ -248,7 +249,13 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
         ) : null}
       </PageHead>
       {error ? <ErrorText>{error}</ErrorText> : null}
-      {space.about ? <p className="mb-5 whitespace-pre-wrap">{space.about}</p> : null}
+      <div className="cols">
+      <div className="cols-side">
+      {space.about ? (
+        <Section title="About">
+          <div className="card pad whitespace-pre-wrap">{space.about}</div>
+        </Section>
+      ) : null}
 
       <Section title="To-dos" num={open || undefined}>
         <div className="card list">
@@ -300,10 +307,12 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
         </Section>
       ) : null}
 
-      <Section title="Notes, emails and meetings">
+      </div>
+      <Section title="Activity" num={line.length || undefined}>
+        <div className="card list">
         {editor ? (
           <form
-            className="po-f mb-3"
+            className="po-f pad"
             onSubmit={async (e) => {
               e.preventDefault();
               if (note.trim() && (await add([{ kind: "note", body: note.trim() }]))) setNote("");
@@ -315,7 +324,6 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
             </button>
           </form>
         ) : null}
-        <div className="card list">
           {line.map((e) =>
             e.kind === "meeting" ? (
               <button key={e.key} type="button" className="row" onClick={() => setMeeting(e.meeting)}>
@@ -349,6 +357,7 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
           ) : null}
         </div>
       </Section>
+      </div>
 
       <Drawer open={meeting !== null} title={meeting?.title ?? "Meeting"} onClose={() => setMeeting(null)}>
         {meeting ? (

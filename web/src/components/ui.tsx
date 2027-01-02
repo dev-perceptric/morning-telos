@@ -54,10 +54,11 @@ export function Frame({ children }: { children: React.ReactNode }) {
 }
 
 /** A page's title, the line under it, and its buttons on the right. */
-export function PageHead({ title, sub, children }: { title: string; sub?: React.ReactNode; children?: React.ReactNode }) {
+export function PageHead({ title, sub, back, children }: { title: string; sub?: React.ReactNode; back?: React.ReactNode; children?: React.ReactNode }) {
   return (
     <div className="ph">
       <div className="min-w-0">
+        {back}
         <h1>{title}</h1>
         {sub ? <p>{sub}</p> : null}
       </div>
@@ -79,6 +80,27 @@ export function Section({ title, num, more, className = "", children }: { title:
       </div>
       {children}
     </section>
+  );
+}
+
+/** A client or a person in a list: the first letters of their name in a square. */
+export function Initials({ name }: { name: string }) {
+  const words = name.replace(/[^\p{L}\p{N}\s]/gu, "").split(/\s+/).filter(Boolean);
+  return (
+    <span className="initials" aria-hidden="true">
+      {words.slice(0, 2).map((w) => [...w][0]).join("").toUpperCase() || "?"}
+    </span>
+  );
+}
+
+/** The names of a list's columns, over its rows. Hidden on a phone, where each row stacks. */
+export function ListHead({ cols }: { cols: string[] }) {
+  return (
+    <div className="lhead" aria-hidden="true">
+      {cols.map((c) => (
+        <span key={c}>{c}</span>
+      ))}
+    </div>
   );
 }
 

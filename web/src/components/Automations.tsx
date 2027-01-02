@@ -20,7 +20,7 @@ import { Logos } from "./Home";
 import { Icon } from "./icons";
 import { callApi, message } from "./nav";
 import type { Workspace } from "./Settings";
-import { Drawer, Empty, ErrorText, input, label, PageHead, Switch } from "./ui";
+import { Drawer, Empty, ErrorText, ListHead, PageHead, Switch, input, label } from "./ui";
 
 type FlowRow = Flow & { lastRun: { status: string; at: string } | null };
 type Login = { id: string; externalId: string; app: string; name: string; status: string };
@@ -219,6 +219,7 @@ export function AutomationsPage({ sb, ws, onStart, onRun }: { sb: SupabaseClient
           </Empty>
         ) : null}
         {loaded && rows.length && !shown.length ? <Empty art="clock" title={view === "on" ? "Nothing is on" : "Nothing is off"} /> : null}
+        {shown.length ? <ListHead cols={["Automation", "Last run", "On"]} /> : null}
         {shown.map((r) => (
           <div key={r.ref.id} className="row rt-row">
             <button type="button" className="au-row" onClick={() => setOpen(r.ref)}>
@@ -226,8 +227,8 @@ export function AutomationsPage({ sb, ws, onStart, onRun }: { sb: SupabaseClient
               <span className="main">
                 <b className="wrap">{r.name}</b>
                 <small className="wrap">{r.what}</small>
-                <small className="wrap text-ink-4">{r.last}</small>
               </span>
+              <span className="cell">{r.last}</span>
             </button>
             {editor ? (
               <span className="rt-act">

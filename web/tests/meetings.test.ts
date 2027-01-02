@@ -509,7 +509,7 @@ test("find_meetings reads the workspace's own notes, a few at a time", async () 
 });
 
 test("the page: meta line, snippet, to-do lines, follow-up state and file names", () => {
-  assert.equal(meetingMeta(MEETING), "2026-12-18 · Zoom transcript · 1 to-do");
+  assert.equal(meetingMeta(MEETING), "Dec 18, 2026 · Zoom transcript · 1 to-do");
   const LONG = 500;
   const SNIPPET = 160;
   assert.equal(summarySnippet("x".repeat(LONG)).length, SNIPPET);

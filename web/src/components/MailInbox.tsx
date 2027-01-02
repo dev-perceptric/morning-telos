@@ -199,15 +199,16 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
             </div>
           ) : null}
           <div className={`ib${current ? " reading" : ""}`}>
+            <nav className="ib-tabs" aria-label="Labels">
+              {tabs.map((t) => (
+                <button key={t.v} type="button" className="ib-tab" aria-pressed={view === t.v} onClick={() => setView(t.v)}>
+                  <i style={{ background: LABELS.find((l) => l.id === t.v)?.bg }} />
+                  {t.t}
+                  <span>{t.n}</span>
+                </button>
+              ))}
+            </nav>
             <section className="ib-list" aria-label="Emails">
-              <div className="ib-tabs">
-                {tabs.map((t) => (
-                  <button key={t.v} type="button" className="ib-tab" aria-pressed={view === t.v} onClick={() => setView(t.v)}>
-                    {t.t}
-                    <span>{t.n}</span>
-                  </button>
-                ))}
-              </div>
               <div className="ib-rows">
                 {list.map((t) => (
                   <button key={t.id} type="button" className="ib-row" aria-current={open === t.id} onClick={() => setOpen(t.id)}>
