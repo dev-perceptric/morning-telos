@@ -158,7 +158,7 @@ If you use one for research, ask it where to look, then read the source yourself
 
 [Morning Telos](/solutions/accounting/) is an AI assistant that takes care of the email, reminders and scheduling around client work. Telos checks your list for missing documents, drafts a reminder to each client, answers status questions from your notes and offers review times from your calendar. Your team approves messages before they go out.
 
-![A sorted inbox with a reply drafted and waiting to be checked in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
 It works with Gmail, [Outlook](/integrations/outlook/) and [QuickBooks](/integrations/quickbooks/). It doesn't prepare returns, give tax advice or replace your practice management system, and the client data questions above apply to it as they do to any provider, so ask them before you connect a client inbox. The [price is $59 a month](/pricing/) for all five people at Alder & Finch, with 4,000 credits.
 

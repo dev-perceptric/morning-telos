@@ -40,7 +40,6 @@ export const NEEDS = {
   viewApps: "viewer",
   connectApps: "admin",
   editMeetings: "editor",
-  connectInbox: "editor",
   editSpaces: "editor",
 } as const satisfies Record<string, Role>;
 export type Action = keyof typeof NEEDS;

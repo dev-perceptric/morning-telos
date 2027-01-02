@@ -4,7 +4,7 @@ import type { Session } from "@supabase/supabase-js";
 import type { Role } from "@web/workspace.ts";
 import { createContext, use, useCallback, useEffect, useState, type ReactNode } from "react";
 import { forgetPhone } from "./alerts";
-import { leave } from "./hold";
+import { leave } from "./leave";
 import { sb } from "./supabase";
 
 export type Workspace = { id: string; name: string; role: Role };
@@ -101,7 +101,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       await AsyncStorage.setItem(agreedKey(userId), "yes");
       setAgreed(true);
     },
-    // A held reply goes, and this phone stops getting this person's alerts, while they can still say so.
+    // This phone stops getting this person's alerts, while they can still say so.
     signOut: () => leave(forgetPhone, () => sb.auth.signOut({ scope: "local" })),
   };
   return <Ctx value={value}>{children}</Ctx>;

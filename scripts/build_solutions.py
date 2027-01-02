@@ -128,7 +128,7 @@ def jobs(title, slugs, more=("See all jobs", "/use-cases/"), app=None):
 
 
 CONTROL = '''  <section class="promise"><div class="wrap"><h2 class="big">Your company <span class="clay">stays in control.</span></h2>
-    <ul><li>Approve work before it goes out</li><li>Give each person a role</li><li>Every inbox stays private to its owner</li></ul></div></section>
+    <ul><li>Approve work before it goes out</li><li>Give each person a role</li><li>Take Telos off autopilot anytime</li></ul></div></section>
 '''
 
 

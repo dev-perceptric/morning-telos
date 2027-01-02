@@ -10,7 +10,7 @@ team: [irene, alexander]
 offer:
   kicker: "Morning Telos"
   title: "Open a short To reply list instead of a full inbox"
-  text: "Telos reads new mail, finds the messages from people who need you and leaves a draft answer in each conversation."
+  text: "Telos reads new mail, finds the messages from people who need you and drafts an answer to each one."
   points:
     - "New Gmail and Outlook mail, sorted"
     - "A one-line summary of each message"
@@ -94,11 +94,11 @@ Look at what the list doesn't do, though. It can't know that the tenant in 4B ha
 
 ## What a To Reply List With Drafts Looks Like
 
-[Morning Telos](/ai-employees/ai-customer-support/) is an AI assistant for your whole company, and sorting email is one of the jobs it does all day. When you open its Inbox page, you see the To reply list on the left. Each row has the person's name, a one-line summary and a tag that says the reply is ready.
+[Morning Telos](/ai-employees/ai-customer-support/) is an AI assistant for your whole company, and sorting email is one of its jobs. Ask "Which emails need an answer from me?" and you get a short list with each person's name, what they need and how long they've waited. You can also have it ready every weekday at 8, so the list is there before you are.
 
-![The To reply list in the Morning Telos inbox, with a summary and a drafted answer for each email (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
-Click a row, and the original message opens with the draft beneath it. The draft uses what you've told Telos about your business, in the way you usually write. For the hot water problem, Renee's might say:
+Ask for a reply to anyone on the list, and a draft appears under it. The draft uses what you've told Telos about your business, in the way you usually write. For the hot water problem, Renee's might say:
 
 > Hi Jordan,
 >
@@ -108,7 +108,7 @@ Click a row, and the original message opens with the draft beneath it. The draft
 >
 > Renee
 
-She reads it, checks that the 10 o'clock promise is realistic and presses send. Telos never sends a drafted reply without that step. The labels and drafts also appear in Gmail or Outlook itself, so she can work from whichever she prefers.
+She reads it, checks that the 10 o'clock promise is realistic and approves it. Telos waits for that step unless she turns on autopilot, which lets it send on its own.
 
 Two limits are worth knowing. Telos works with Gmail and Outlook only, so Yahoo and iCloud addresses won't connect. And each draft uses a few of the plan's 4,000 monthly credits, so a very heavy inbox may need a larger amount.
 

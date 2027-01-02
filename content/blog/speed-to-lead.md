@@ -10,7 +10,7 @@ team: [midas, archon]
 offer:
   kicker: "Morning Telos"
   title: "A reply that's ready when the lead arrives"
-  text: "Telos reads each new inquiry in your inbox and drafts an answer from your own services and prices, so you only have to check it."
+  text: "Telos reads the new inquiries in your inbox when you ask and drafts answers from your own services and prices, so you only have to check it."
   points:
     - "New inquiries sorted from the noise"
     - "Drafts use the details they gave you"
@@ -150,11 +150,11 @@ Winning the first five minutes and vanishing for three days helps nobody. Once y
 
 ## How Telos Speeds Up Your First Reply
 
-[Morning Telos](/ai-employees/ai-sales-rep/) is an AI assistant for your whole company that connects to your email, calendar and CRM. When an inquiry lands in your inbox, Telos sorts it under To reply, sums it up in a line and drafts an answer using the services and prices you've given it. You read the draft, change what you like and send it.
+[Morning Telos](/ai-employees/ai-sales-rep/) is an AI assistant for your whole company that connects to your email, calendar and CRM. Ask Telos who's new in your inbox, or set it to check at the times you choose. It sums up each inquiry in a line and drafts an answer using the services and prices you've given it. You read the draft, change what you like and send it.
 
-![The Morning Telos inbox showing a customer's question about a job, with a reply already drafted (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
-So Luis climbs down, looks at his phone and finds the leaning branch message with an answer underneath. He checks that 8:00 is really free, and sends it. The slow part was never the reading. It was finding ten calm minutes to write.
+So Luis climbs down, asks Telos on his phone what came in, and gets the leaning branch message with an answer underneath. He checks that 8:00 is really free, and sends it. The slow part was never the reading. It was finding ten calm minutes to write.
 
 You can also ask Telos to build an automation, such as "When someone fills in our quote form, add them to HubSpot and email me." It stays off until you turn it on.
 

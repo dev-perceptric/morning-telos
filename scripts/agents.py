@@ -123,7 +123,7 @@ AGENTS = [
             ("What does it connect to?", "Gmail or Outlook for email, Zendesk for tickets, Slack for your team, and Notion or Google Drive for your docs."),
             ("What happens with refunds and complaints?", "They come straight to you, with a note on who wrote, what they want and why it needs you. You write to them yourself."),
             ("Do I approve replies first?", "Yes. Every reply comes to you for approval until you choose autopilot."),
-            ("Can it reply the moment an email arrives?", "It checks for new mail every few minutes and gets drafts ready in your Inbox. A reply goes out from there when you press Send."),
+            ("Can it reply the moment an email arrives?", "It reads your email when you ask, or at the times you choose, such as every weekday at 8. The drafts are ready for you then, and each one waits for your approval."),
         ],
         final="Ask Telos what came in overnight. It&rsquo;ll sort it, draft the easy replies and show you the ones that need you.",
     ),

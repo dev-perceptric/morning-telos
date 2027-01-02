@@ -145,7 +145,7 @@ If social media runs on volunteers, a scheduling tool can keep it orderly. [Capy
 
 ![Tomorrow's visits with one reminder email drafted in the Morning Telos app (example data)](/img/blog/shots/app-visit-reminders.webp)
 
-You can give each person a role, and every inbox stays private to its owner. The cost is [$59 a month](/pricing/) however many people you invite, with 4,000 AI credits in the plan. For Lantern, that's about the same as Ana's yearly gift each month, so it's fair to ask whether it frees up enough time to be worth it.
+You can give each person a role, so a volunteer can follow along without changing anything. The cost is [$59 a month](/pricing/) however many people you invite, with 4,000 AI credits in the plan. For Lantern, that's about the same as Ana's yearly gift each month, so it's fair to ask whether it frees up enough time to be worth it.
 
 It isn't a donor database, it doesn't issue tax receipts on its own and it doesn't take phone calls. Your "closed" box should stay closed here too, as it should with any assistant.
 

@@ -157,13 +157,12 @@ test("day 7 lists jobs to try next and offers an automation; a busy digest has n
 });
 
 test("areasDone: work saved under one key still counts for its area, by what was made", () => {
-  const none = { agents: ["chief"], approvals: [], used: [], leads: 0, campaigns: 0, meetings: 0, mailboxes: 0 };
+  const none = { agents: ["chief"], approvals: [], used: [], leads: 0, campaigns: 0, meetings: 0 };
   assert.deepEqual(areasDone(none), ["chief"], "a chat alone is no area's work");
   const made = (o: Partial<Parameters<typeof areasDone>[0]>) => areasDone({ ...none, ...o }).filter((k) => k !== "chief");
   assert.deepEqual(made({ leads: 1 }), ["sales"]);
   assert.deepEqual(made({ campaigns: 1 }), ["email"]);
   assert.deepEqual(made({ meetings: 1 }), ["forms"]);
-  assert.deepEqual(made({ mailboxes: 1 }), ["support"]);
   // Approvals, by the product and tool they run.
   const by = (product: string, tool = "X") => made({ approvals: [{ product, tool }] });
   assert.deepEqual([by("capybaroar"), by("arrowsterr"), by("hubspot"), by("googlecalendar"), by("zendesk")], [["social"], ["seo"], ["sales"], ["forms"], ["support"]]);
@@ -180,9 +179,9 @@ test("areasDone: work saved under one key still counts for its area, by what was
 });
 
 test("every tip about an area stops once that area has done work the new way", () => {
-  const none = { agents: ["chief"], approvals: [], used: [], leads: 0, campaigns: 0, meetings: 0, mailboxes: 0 };
+  const none = { agents: ["chief"], approvals: [], used: [], leads: 0, campaigns: 0, meetings: 0 };
   const work: Record<string, Partial<Parameters<typeof areasDone>[0]>> = {
-    support: { mailboxes: 1 },
+    support: { approvals: [{ product: "zendesk", tool: "X" }] },
     social: { approvals: [{ product: "capybaroar", tool: "create_posts" }] },
     forms: { meetings: 1 },
     sales: { leads: 1 },

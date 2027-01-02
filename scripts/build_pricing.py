@@ -47,7 +47,7 @@ GROWS = [
 COVERS = {
     "planning": (("A short morning brief", "Answers with your real numbers", "A weekly report on one page"), ("Google Calendar", "Gmail", "QuickBooks")),
     "sales": (("New leads that fit your business", "Follow-ups on open quotes", "Friendly invoice reminders"), ("HubSpot", "Salesforce", "Pipedrive")),
-    "support": (("An inbox sorted for you", "Replies based on your policies", "Drafts for help desk tickets"), ("Gmail", "Outlook", "Zendesk")),
+    "support": (("A list of emails to answer", "Replies based on your policies", "Drafts for help desk tickets"), ("Gmail", "Outlook", "Zendesk")),
     "scheduling": (("Open times and invites", "Reminders before each visit", "Notes from recorded Zoom calls"), ("Google Calendar", "Calendly", "Zoom")),
     "email": (("Offers, news and welcome emails", "A test to your own inbox", "Sent from your own address"), ("Gmail", "Outlook")),
     "social": (("A week of posts in your voice", "Posts scheduled for you", "A daily check on your ads"), ("Instagram", "LinkedIn", "Meta Ads")),

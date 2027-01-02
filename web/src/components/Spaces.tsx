@@ -344,7 +344,7 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
           )}
           {!line.length ? (
             <Empty title="Nothing here yet" icon="book">
-              Add a note, or share an email from your Inbox. Meetings with this client show up here on their own.
+              Add a note to start. Meetings with this client show up here on their own.
             </Empty>
           ) : null}
         </div>

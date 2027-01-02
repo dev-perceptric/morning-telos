@@ -83,7 +83,7 @@ Sintra AI is a team of 12 AI helpers for solo owners and small companies. Soshie
 
 Morning Telos is an AI assistant that keeps a small company's customer work moving. It reads your website, connects to your apps, and then drafts replies, follows up with leads, books meetings, and builds automations. Anything that goes to a customer waits for your okay.
 
-![Emails with replies ready to check in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
 **Pros**
 

@@ -3,7 +3,7 @@
 // Google draws the cards, so there's no HTML or CSS of ours. Text from an email is escaped: cards read some HTML.
 import { cleanEmail, type Meeting } from "./meetingNotes.ts";
 import type { Lead } from "./leads.ts";
-import { gmailMails, labelName, MAIL_MESSAGES, type Label, type Mail } from "./mail.ts";
+import { gmailMails, labelName, type Label, type Mail } from "./mail.ts";
 import { sortTodos, type Space, type SpaceItem } from "./spaces.ts";
 
 type J = Record<string, unknown>;
@@ -133,7 +133,7 @@ export function homeCard(l: PanelLinks, rows: HomeRow[]): Card {
     header: { title: reply.length ? `${reply.length} to reply to` : "You're all caught up", subtitle: waiting ? `Waiting to hear back on ${waiting}` : "Nobody owes you an answer" },
     sections: [
       ...(reply.length ? [{ header: "To reply", widgets: reply.slice(0, HOME_ROWS).map((r) => line({ top: r.person_name || r.person_email, text: r.subject || "(No subject)", bottom: r.draft_state === "ready" ? "Draft ready" : "", url: r.url ?? undefined })) }] : []),
-      { widgets: [words("Open an email to see that client's Space, write a reply or ask Telos."), buttons(link("Open Morning Telos", `${l.app}/inbox`))] },
+      { widgets: [words("Open an email to see that client's Space, write a reply or ask Telos."), buttons(link("Open Morning Telos", `${l.app}/`))] },
     ],
   };
 }
@@ -265,7 +265,7 @@ export function readAnswer(t: string): string {
 }
 
 export const PANEL_MESSAGES = {
-  connect: "Connect this Gmail in Morning Telos first, on the Inbox page. Then open the panel again.",
+  connect: "This Gmail isn't connected to Morning Telos.",
   shared: "More than one person connected this Gmail to Morning Telos, so the panel can't tell which of you is here.",
   signIn: "Gmail didn't tell us who you are. Remove the add-on, install it again and allow everything it asks for.",
   viewer: "Viewers can't do this. Ask an admin to make you an editor.",
@@ -274,7 +274,7 @@ export const PANEL_MESSAGES = {
   blank: (b: string) => `Fill in ${b} before you send.`,
   moved: "This thread has a newer message. Go back and read it first.",
   hasDraft: "This thread already has a draft. Open it below and send it from there.",
-  noReply: MAIL_MESSAGES.noReply,
+  noReply: "This email can't take a reply.",
   sent: (to: string) => `Sent to ${to}.`,
   saved: "Saved as a draft in this thread.",
   ask: "Type a question for Telos first.",

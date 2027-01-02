@@ -10,7 +10,7 @@ team: [irene, archon]
 offer:
   kicker: "Morning Telos"
   title: "Labels that put themselves on"
-  text: "Telos reads each new email, gives it a clear label in Gmail and drafts an answer when somebody is waiting for one."
+  text: "Telos reads your new email each morning, lists who's waiting for you and drafts the answers."
   points:
     - "Connects to the Gmail account you have"
     - "Sorts by what an email means"
@@ -27,7 +27,7 @@ faqs:
   - q: "Why did my filter miss an email?"
     a: "Usually the message didn't match every rule you typed. A filter for one address won't catch a colleague of theirs, and a filter for the word invoice won't catch a subject that says bill. Replies are also only filtered when they match the same rules. Open the filter in Settings, widen it to the whole company domain and check the results with Search first."
   - q: "What can organize Gmail for me automatically?"
-    a: "Morning Telos can, if you'd like email sorted by meaning and answered too. Telos labels each conversation in Gmail, lists the ones that need a reply and drafts those replies, for a flat $59 a month per workspace. If you're on an eligible Google plan in the US and mainly want a summary of what's important, Gmail's own AI Inbox is a convenient place to start."
+    a: "Morning Telos can, if you'd like email sorted by meaning and answered too. Telos reads your new email, lists the messages that need a reply and drafts those replies, for a flat $59 a month per workspace. If you're on an eligible Google plan in the US and mainly want a summary of what's important, Gmail's own AI Inbox is a convenient place to start."
 sources:
   - title: "Gmail Help, Create labels to organize Gmail"
     url: "https://support.google.com/mail/answer/118708?hl=en&co=GENIE.Platform%3DDesktop"
@@ -134,13 +134,13 @@ Spend ten minutes on Friday keeping the system honest. Look through your Waiting
 
 Filters are good at matching words and addresses. They can't tell that "Hi, any news?" is an upset customer, because nothing in those three words says so. That's where an assistant that reads the message helps.
 
-[Morning Telos](/integrations/gmail/) is an AI assistant that connects to Gmail and sorts each conversation by what it means. It uses seven labels: To reply, Waiting, Meetings, FYI, Updates, Marketing and Done. When a conversation changes, the label can change with it, so an email moves to Waiting after you answer and expect something back.
+[Morning Telos](/integrations/gmail/) is an AI assistant that connects to Gmail and sorts each conversation by what it means. Ask it which emails need you, and it lists the people who are waiting and what each one wants. You can have that list ready every weekday morning, so you start with the upset customer instead of the newsletters.
 
-Telos also writes a draft for messages under To reply. You read it, make any edits and send it yourself.
+Telos can also draft the replies. You read each one, make any edits and approve it before it goes out.
 
-![Three emails marked To reply in the Morning Telos inbox, with a drafted answer open (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
-Your own labels and filters stay in Gmail next to it, so Theo's Money label is exactly where he left it. One limit to know about: each person connects their own inbox, and Telos won't archive or delete mail as it sorts. You stay in charge of what goes away.
+Your own labels and filters stay in Gmail next to it, so Theo's Money label is exactly where he left it. One limit to know about: everyone in your workspace shares the Gmail account you connect, so a teammate can ask Telos about its email too. A shared address is often the best one to start with.
 
 ### When Gmail's own AI is enough
 

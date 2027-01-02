@@ -145,7 +145,7 @@ For one person, Superhuman is good value next to the flat-price tools. From two 
 
 [Morning Telos](/) is an AI assistant for your whole company that works with the email you already have. You stay in Gmail or Outlook. Telos sorts the new mail, writes drafts for the messages that need one, and looks after the follow-up, such as a quote that's been silent for a week. You approve what goes out.
 
-![The Morning Telos inbox with sorted mail and a draft ready to check (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
 It won't make you faster on the keyboard, and it isn't a mail app to replace Superhuman's. It also has no free plan after the 14-day trial. What it does offer is fewer emails that need you in the first place, and [one assistant](/ai-employees/ai-chief-of-staff/) the whole office can ask for help.
 

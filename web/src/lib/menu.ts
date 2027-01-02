@@ -1,4 +1,4 @@
-// The app's menu: Chats, Inbox, Spaces and Automations, then Settings. A place with more than one page shows them as
+// The app's menu: Chats, Spaces and Automations, then Settings. A place with more than one page shows them as
 // tabs on top (src/components/App.tsx). Every page keeps its own address, so old links and emails still work.
 import type { Route } from "./routes.ts";
 
@@ -20,7 +20,6 @@ const PLACES: MenuItem[] = [
       { page: "approvals", label: "Needs your approval", path: "/approvals", count: true },
     ],
   },
-  { id: "inbox", label: "Inbox", path: "/inbox", icon: "mail", tabs: [{ page: "inbox", label: "Inbox", path: "/inbox" }] },
   {
     id: "spaces",
     label: "Spaces",
@@ -42,7 +41,7 @@ const STAFF_PLACE: MenuItem = { id: "staff", label: "Staff", path: "/staff", ico
 export const menuFor = (staff: boolean): MenuItem[] => (staff ? [...PLACES, STAFF_PLACE] : PLACES);
 
 /** The phone's bottom bar shows these, and More holds the rest. */
-const PHONE_BAR = new Set(["chats", "inbox", "spaces", "automations"]);
+const PHONE_BAR = new Set(["chats", "spaces", "automations"]);
 export function phoneMenu(items: MenuItem[]): { bar: MenuItem[]; more: MenuItem[] } {
   return { bar: items.filter((i) => PHONE_BAR.has(i.id)), more: items.filter((i) => !PHONE_BAR.has(i.id)) };
 }

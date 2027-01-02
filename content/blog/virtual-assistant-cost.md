@@ -87,7 +87,7 @@ Boldly is a premium staffing service whose assistants have 10 to 15 years of exp
 
 An AI virtual assistant usually costs a flat fee or a set number of credits, and nobody counts the hours. A credit is a unit of AI work: small jobs use a few and larger ones use more.
 
-![The Morning Telos inbox with sorted email and a reply ready to check and send (example data)](/img/blog/shots/app-inbox.webp)
+![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
 [Morning Telos](/ai-employees/ai-chief-of-staff/) is an AI assistant for the whole company. Telos sorts Gmail or Outlook, drafts replies, books meetings, writes up meeting notes and follows up on quotes and invoices. Drafts come to you for approval first. The $59 plan has 4,000 credits a month, and busier teams can pick 10,000 for $149 or 20,000 for $295.
 

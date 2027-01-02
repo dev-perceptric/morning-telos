@@ -20,7 +20,7 @@ entries:
     body: |
       Morning Telos is an AI assistant for small companies that want the reply written and the next step done too. Telos sorts Gmail or Outlook, drafts answers, and writes up your meetings. Then it carries on into your other apps, where it can follow up on a quote, book the next call, or run a routine you described in a chat. You approve what goes out, and everyone on the team shares one flat price.
 
-      ![A sorted inbox with a reply ready to approve in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
+      ![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
 
       👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=fyxer-alternatives)**
 
