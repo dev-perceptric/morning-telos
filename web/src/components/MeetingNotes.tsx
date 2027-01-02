@@ -91,7 +91,7 @@ export function MeetingNotesPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace
       <div className="card list">
         {rows?.length ? (
           rows.map((m) => (
-            <button key={m.id} type="button" className={`row${open?.id === m.id ? " sel" : ""}`} onClick={() => setOpen(m)}>
+            <button key={m.id} type="button" className={`row${open?.id === m.id ? " picked" : ""}`} onClick={() => setOpen(m)}>
               <span className="ki">MTG</span>
               <span className="main">
                 <b>{m.title}</b>

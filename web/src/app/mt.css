@@ -129,7 +129,7 @@ kbd{font:500 11px var(--sans);color:var(--ink-4);border:1px solid var(--line);bo
 .list{overflow:hidden}
 .row{display:flex;align-items:center;gap:12px;padding:12px 16px;width:100%;border-top:1px solid var(--line);transition:background .15s}
 .row:first-child{border-top:0}
-button.row:hover,a.row:hover,.row.sel{background:var(--sunk)}
+button.row:hover,a.row:hover,.row.picked{background:var(--sunk)}
 .row .main{flex:1;min-width:0}
 .row .main b{display:block;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .row .main small{display:block;font-size:12.5px;color:var(--ink-4);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -928,7 +928,7 @@ span.lg-img{display:grid;place-items:center}
 .netpick-pic{width:32px;height:32px;border-radius:50%;object-fit:cover;flex:none}
 
 /* ---------- MorningTelos design system ----------
-   The new theme for every screen: Inter headings (ss07, ss08, no ligatures, as in Omniscient), pill buttons with a growing wash, soft rings in place of
+   The new theme for every screen: Inter headings (ss07, ss08, no ligatures, as in Omniscient), pill buttons, soft fills in place of
    borders, 16 to 24px corners and Claude orange. Unlayered on purpose, so it wins over the older rules above. */
 body{font-family:var(--sans);-moz-osx-font-smoothing:grayscale}
 ::selection{background:var(--clay);color:#fff}

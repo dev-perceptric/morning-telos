@@ -111,7 +111,7 @@ export function StaffPage({ sb, id }: { sb: SupabaseClient; id: string | null })
           <div className="card list">
             {data === null ? null : rows.length ? (
               rows.map((w) => (
-                <button key={w.id} type="button" aria-current={id === w.id ? "true" : undefined} className={`row${id === w.id ? " sel" : ""}`} onClick={() => navigate(`/staff/${w.id}`)}>
+                <button key={w.id} type="button" aria-current={id === w.id ? "true" : undefined} className={`row${id === w.id ? " picked" : ""}`} onClick={() => navigate(`/staff/${w.id}`)}>
                   <span className="main">
                     <b>{w.name}</b>
                     <small>{w.ownerEmail ?? "No owner"}</small>

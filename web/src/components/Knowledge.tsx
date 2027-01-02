@@ -135,7 +135,7 @@ export function KnowledgePage({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
             <div className="card list">
               {docs === null ? null : docs.length ? (
                 docs.map((d) => (
-                  <button key={d.id} type="button" className={`row${d.id === open ? " sel" : ""}`} onClick={() => setOpen(d.id)}>
+                  <button key={d.id} type="button" className={`row${d.id === open ? " picked" : ""}`} onClick={() => setOpen(d.id)}>
                     <span className={`ki${d.source === "website" ? " s" : d.source === "file" ? " a" : ""}`}>DOC</span>
                     <span className="main">
                       <b>{d.title}</b>

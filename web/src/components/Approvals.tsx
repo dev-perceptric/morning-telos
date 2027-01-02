@@ -304,7 +304,7 @@ export function Review({ sb, ws, ap, onDecided, compact }: { sb: SupabaseClient;
 
 function ListRow({ ap, picked, onPick }: { ap: Row; picked: boolean; onPick: () => void }) {
   return (
-    <button type="button" aria-current={picked ? "true" : undefined} className={`row${picked ? " sel" : ""}`} onClick={onPick}>
+    <button type="button" aria-current={picked ? "true" : undefined} className={`row${picked ? " picked" : ""}`} onClick={onPick}>
       <Face />
       <span className="main">
         <b>{ap.title}</b>
