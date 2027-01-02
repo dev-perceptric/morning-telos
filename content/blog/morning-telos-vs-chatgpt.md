@@ -50,7 +50,7 @@ By the end, you'll know which to pay for, and whether using both makes sense for
 | Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-chatgpt) for the whole team | Free, or [Plus at $20/month](https://chatgpt.com/pricing/) for one person |
 | Free plan or trial | 14-day free trial, no card | Free plan |
 | Who shares it | Everyone in the workspace | One person per seat |
-| Email | Sorts Gmail or Outlook and drafts replies when you ask, or on a schedule | Reads, drafts, and sends when you ask, or in a task you set up |
+| Email | Sorts Gmail or Outlook and drafts replies as mail arrives | Reads, drafts, and sends when you ask, or in a task you set up |
 | Approval | On from the start | Depends on the permission level you choose |
 | Images and voice chats | No | Yes |
 | Use in Slack | Included | Business and Enterprise plans |

@@ -144,7 +144,7 @@ In some offices, the writing is fine and the noticing is hard. Apartment 14 wrot
 
 Morning Telos is an AI assistant for small companies that looks after that everyday follow-through. Telos sorts new messages in Gmail or Outlook, drafts the replies, books meetings, and turns meeting notes into next steps. A person approves each message, so tenants hear only what you've read.
 
-![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+![A sorted inbox with a drafted reply in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
 One plan covers the whole office for $59 a month with 4,000 AI credits. For Bellweather, that's less than five Claude seats. The trade-off is clear, though: Telos won't review a 48-page contract with Claude's depth, and it doesn't pick up the phone.
 

@@ -9,9 +9,10 @@ import { Ground, Stage } from "@/ui/Stage";
 import { Btn, Icon, T, type IconName } from "@/ui/kit";
 
 const POINTS: { icon: IconName; title: string; text: string }[] = [
+  { icon: "tray", title: "Your email", text: "If you connect an inbox, new email is sent to Claude, an AI made by Anthropic, to sort it and write drafts. We keep the subject, a one-line summary, the draft and a short note on how you write. We don't keep the email itself." },
   { icon: "mic", title: "Your meetings", text: "If you record one, Deepgram transcribes the audio and Claude writes the notes. We keep the notes. We don't keep the recording." },
   { icon: "spark", title: "Your chats", text: "What you write to Telos goes to Claude so it can answer." },
-  { icon: "lock", title: "You stay in control", text: "No email is sent until you approve it." },
+  { icon: "lock", title: "You stay in control", text: "No email is sent until you press Send or approve it. Nobody else in your workspace can see your inbox." },
 ];
 
 export default function Privacy() {

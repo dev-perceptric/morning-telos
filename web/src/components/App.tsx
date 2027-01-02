@@ -24,12 +24,14 @@ import { arrangeThreads, parseView, PINS_SHOWN, RECENT_SHOWN, SORT_COLUMN, THREA
 import { ApprovalsPage } from "./Approvals";
 import { ChatsPage } from "./Chats";
 import { ConnectApp } from "./ConnectApp";
-import { GoalsNav } from "./Cards";
 import { AuthScreen, NewPassword } from "./AuthScreen";
 import { ThreadPage, type StartChat } from "./Chat";
 import { Home } from "./Home";
 import { Icon, Mark, type IconName } from "./icons";
 import { KnowledgeDoor } from "./KnowledgeStart";
+import { EmailWriterPage } from "./EmailWriter";
+import { MailInboxPage } from "./MailInbox";
+import { SchedulingPage } from "./Meetings";
 import { MeetingNotesPage } from "./MeetingNotes";
 import { message, navigate, readLocal, useRoute, writeLocal } from "./nav";
 import { AutomationsPage } from "./Automations";
@@ -462,7 +464,6 @@ function Frame2({
             </a>
           ))}
         </nav>
-        <GoalsNav sb={sb} ws={ws.id} reloadKey={`${path}:${chrome.threads[0]?.updated_at ?? ""}`} current={route.page === "thread" ? (route.id ?? null) : null} />
         <ChatLists
           sb={sb}
           ws={ws.id}
@@ -550,6 +551,12 @@ function Frame2({
               <SettingsPage sb={sb} ws={ws} userId={session.user.id} tab="apps" onChanged={onChanged} onGone={onGone} email={email} name={name} onLogout={logout} onAsk={ask} />
             ) : route.page === "meetings" ? (
               <MeetingNotesPage sb={sb} ws={ws} />
+            ) : route.page === "inbox" ? (
+              <MailInboxPage sb={sb} ws={ws} userId={session.user.id} />
+            ) : route.page === "writer" ? (
+              <EmailWriterPage sb={sb} ws={ws} userId={session.user.id} onStart={startChat} onAsk={ask} />
+            ) : route.page === "scheduling" ? (
+              <SchedulingPage sb={sb} ws={ws} onAsk={ask} />
             ) : route.page === "spaces" ? (
               <SpacesPage sb={sb} ws={ws} id={route.id} onAsk={ask} />
             ) : route.page === "billing" ? (
@@ -630,7 +637,7 @@ function Frame2({
 /** Pages that stay on screen when only the id in the address changes, so picking another item doesn't reload the page. */
 const STAY = new Set(["thread", "staff", "approvals"]);
 
-const TITLES: Record<string, string> = { home: "New chat", useCases: "Ideas", chats: "Chats", thread: "Chat", spaces: "Spaces", knowledge: "Knowledge", automations: "Automations", integrations: "Integrations", meetings: "Meetings", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
+const TITLES: Record<string, string> = { home: "New chat", useCases: "Ideas", chats: "Chats", thread: "Chat", inbox: "Inbox", spaces: "Spaces", knowledge: "Knowledge", automations: "Automations", integrations: "Integrations", writer: "Email Writer", scheduling: "Scheduling Assistant", meetings: "Note Taker", memory: "Memory", approvals: "Approvals", settings: "Settings", billing: "Billing", invite: "Invite", staff: "Staff" };
 const pageTitle = (r: Route) => (r.page === "work" ? WORK[r.work].title : TITLES[r.page]);
 
 /** Put the cursor in Home's message box once Home is on screen. */
@@ -751,12 +758,15 @@ function planLabel(ws: Workspace) {
 const PAGES: PaletteItem[] = [
   { label: "Ideas", group: "Pages", path: "/use-cases", keywords: "ideas results start" },
   { label: "Needs your approval", group: "Pages", path: "/approvals", keywords: "approvals waiting" },
-  { label: "Chats", group: "Pages", path: "/chats", keywords: "history conversations messages" },
+  { label: "Chats", group: "Pages", path: "/chats", keywords: "chief of staff history conversations messages" },
   { label: "How Telos works", group: "Pages", path: "/settings/telos", keywords: "trust autopilot pause booking settings" },
   { label: "Automations", group: "Pages", path: "/automations", keywords: "jobs routines schedules connect apps zapier flows workflows" },
   { label: "Knowledge", group: "Pages", path: "/knowledge", keywords: "docs" },
   { label: "Memory", group: "Pages", path: "/memory", keywords: "facts" },
-  { label: "Meetings", group: "Pages", path: "/meetings", keywords: "calls notes transcript recording zoom meet follow-up" },
+  { label: "Email Writer", group: "Pages", path: "/writer", keywords: "drafts replies customers voice style" },
+  { label: "Scheduling Assistant", group: "Pages", path: "/scheduling", keywords: "calendar meetings booking invites" },
+  { label: "Note Taker", group: "Pages", path: "/meetings", keywords: "meetings calls notes transcript recording zoom meet follow-up" },
+  { label: "Inbox", group: "Pages", path: "/inbox", keywords: "email gmail outlook drafts replies labels" },
   { label: "Spaces", group: "Pages", path: "/spaces", keywords: "clients customers notes shared" },
   { label: "Plans & billing", group: "Pages", path: "/billing", keywords: "plan billing settings" },
   { label: "Account", group: "Pages", path: "/settings/account", keywords: "settings profile password log out" },
@@ -776,7 +786,6 @@ function Palette({ ws, staff, threads, onClose, onNew }: { ws: Workspace; staff:
     ...(can(ws.role, "chat") ? [{ label: "New chat", group: "Actions" as const, path: "/" }] : []),
     ...PAGES,
     ...(staff ? [{ label: "Staff", group: "Pages" as const, path: "/staff", keywords: "admin workspaces customers" }] : []),
-    ...Object.entries(WORK).map(([k, w]) => ({ label: w.title, group: "Pages" as const, path: `/work/${k}`, keywords: w.sub })),
     ...threads.map((t) => ({ label: t.title || "Chat", group: "Chats" as const, path: `/chat/${t.id}` })),
   ];
   const found = paletteMatch(items, q);

@@ -151,7 +151,7 @@ Recruiting has a problem that good writing alone won't fix. A candidate says yes
 
 Morning Telos is an AI assistant for whole teams that helps with that waiting. Telos reads new mail in Outlook, drafts the reply, books the interview, and lists who hasn't heard back. It connects to [Microsoft Teams](/integrations/microsoft-teams/), Excel, and more than 2,450 other apps, and every message waits for your approval.
 
-![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+![A sorted inbox with a drafted reply in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
 For Brightwater, all twenty people would share one $59 plan with 4,000 AI credits a month. A busy team that size may need the $149 plan with 10,000 credits. It won't build Dee's Excel model or phone a candidate, so it pairs well with whichever assistant you choose here.
 

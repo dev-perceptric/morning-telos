@@ -6,7 +6,6 @@ import { randomBytes } from "node:crypto";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { TOOLS, TOOLS_PRODUCT } from "../src/lib/connectFlow.ts";
-import { finishSetup } from "../src/lib/home.ts";
 import type { Connectable, IntegrationConnect, Partner, PartnerResult, Pick, SocialConnect } from "../src/lib/partner.ts";
 import {
   cleanIds,
@@ -473,18 +472,17 @@ test("SEO tools: start seals an Arrowsterr state for the same return page; off w
 
 const src = (f: string) => readFileSync(new URL(`../src/components/${f}`, import.meta.url), "utf8");
 
-test("the chat's connect card and Home's Finish setup open our own chooser of networks", () => {
+test("the chat's connect card and Home's reconnect card open our own chooser of networks", () => {
   const cards = src("Cards.tsx");
   assert.match(cards, /card\.app === "social" \? \([\s\S]{0,200}<NetworkChooser/, "the social card shows the chooser");
   assert.match(cards, /from=\{\{ to: "chat", thread: env\.threadId/, "and says it started from this chat");
   assert.match(cards, /is connected\. Please carry on\./, "and the chat carries on");
   assert.doesNotMatch(cards, /connect-link/);
+  assert.match(src("App.tsx"), /<ConnectSocialCard sb/);
   const home = src("Home.tsx");
-  assert.match(home, /onSocial=\{\(\) => setChooser\(true\)\}/, "Finish setup's social row opens the chooser");
-  assert.match(home, /<NetworkChooserSheet[^>]*open=\{chooser\}/);
   assert.doesNotMatch(home, /connect-link|useConnect\b/);
-  assert.deepEqual(finishSetup({ canConnect: true, taught: true, socialAccounts: 0, connected: [], connectable: [], wordpress: false })[0].connect, { kind: "social" });
   const social = src("Social.tsx");
+  assert.match(social, /function ConnectSocialCard[\s\S]{0,1200}<NetworkChooserSheet[^>]*open=\{open\}/, "Home's card opens it when an account needs a new sign-in");
   assert.match(social, /function NetworkChooserSheet[\s\S]{0,400}from=\{\{ to: "home" \}\}/, "Home's sheet says it started from Home");
   assert.match(social, /openIn\(mode, from\)/, "the chooser opens a tab or goes there by the pure rule");
   assert.doesNotMatch(social, /\/api\/social\/connect-link/, "only the start route, which falls back by itself");

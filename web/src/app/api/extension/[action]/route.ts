@@ -18,7 +18,7 @@ import { NEEDS } from "@/lib/workspace";
 //     approvals  the workspace's approvals waiting for a person, newest first, for the badge and the Approvals tab.
 //     thread     one chat's messages, to show it again in the side panel.
 //     space      the Space of whoever an open Gmail email is with: opens it, adds the email's subject and summary, or
-//                ticks a to-do. Only Morning Telos staff for now, like the Spaces page.
+//                ticks a to-do. Only Morning Telos staff for now, like the Inbox and Spaces pages.
 // Reads go through the caller's own Supabase client, so row level security decides what they see, as in the app.
 // Only the extension's origin gets CORS (src/lib/cors.ts).
 export const dynamic = "force-dynamic";
@@ -65,8 +65,7 @@ export async function POST(request: Request, ctx: { params: Promise<{ action: st
 }
 
 async function space(request: Request): Promise<Response> {
-  const user = await signedInUser(request);
-  if (!isStaff(user, process.env.STAFF_EMAILS)) return json({ error: "Not found." }, 404);
+  if (!isStaff(await signedInUser(request), process.env.STAFF_EMAILS)) return json({ error: "Not found." }, 404);
   const body = ((await request.json().catch(() => null)) ?? {}) as Record<string, unknown>;
   const what: SpaceDo = body.do === "share" || body.do === "todo" ? body.do : "open";
   const { gate, client } = roleGate(request, body.workspaceId);
@@ -76,7 +75,7 @@ async function space(request: Request): Promise<Response> {
   if (what === "todo" && !UUID.test(todo)) return json({ error: "That to-do was not found." }, 404);
   try {
     const canEdit = what !== "open" || (await gate(NEEDS.editSpaces)).ok;
-    const view = await extensionSpace(client(), spaceDeps(client()), { ws: String(body.workspaceId), email: user?.email?.toLowerCase() ?? "", canEdit, do: what, todo, mail: readMail(body), now: new Date() });
+    const view = await extensionSpace(client(), spaceDeps(client()), { ws: String(body.workspaceId), userId: who.userId, canEdit, do: what, todo, mail: readMail(body), now: new Date() });
     return view ? json(view) : json({ error: "We couldn't see who this email is with." }, 400);
   } catch (e) {
     log(`Extension space failed for ${who.userId}: ${e instanceof Error ? e.message : String(e)}`);

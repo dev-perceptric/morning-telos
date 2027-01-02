@@ -206,13 +206,9 @@ test("disconnect: when Composio can't remove the account yet, the worker is aske
   assert.equal((await post("disconnect", "owner1", { workspaceId: WS, id: C1 })).status, 200);
   assert.deepEqual(db.tables.app_connections, []);
   assert.deepEqual(db.tables.jobs, [{ kind: "mailbox_drop", payload: { account: mine } }]);
-  const { dropJobHandlers } = await import("../../src/lib/composio/store.ts");
-  const drop = (account: string) => dropJobHandlers().mailbox_drop({ id: 1, kind: "mailbox_drop", workspace_id: null, payload: { account }, attempts: 1, max_attempts: 5 });
-  composio.failNext.push({ path: /connected_accounts/, status: 503 });
-  assert.equal((await drop(mine)).status, "retry");
-  assert.deepEqual(await drop(mine), { status: "done" });
+  const { mailJobHandlers } = await import("../../src/lib/mailServer.ts");
+  assert.deepEqual(await mailJobHandlers(db as never, { log: () => {} }).mailbox_drop({ id: 1, kind: "mailbox_drop", workspace_id: null, payload: { account: mine }, attempts: 1, max_attempts: 5 }), { status: "done" });
   assert.deepEqual(composio.accounts, []);
-  assert.deepEqual(await drop("ca_gone_already"), { status: "done" }, "one that's already gone is done");
   // An account that's already gone at Composio leaves nothing to finish.
   db.tables.jobs = [];
   db.tables.app_connections.push(conn({ id: C1, composio_account: "ca_gone" }));

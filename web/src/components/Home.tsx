@@ -36,7 +36,6 @@ import { Composer, useSkillRows } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, message, navigate, readLocal, writeLocal } from "./nav";
 import type { Workspace } from "./Settings";
-import { NetworkChooserSheet, NetworkMark } from "./Social";
 import { ErrorText, Section, to } from "./ui";
 
 type AppsList = {
@@ -45,12 +44,12 @@ type AppsList = {
   connections: { toolkit: string; status: string }[];
 };
 
-/** What Home needs to know about the workspace: its apps (owners and admins), its social accounts and its kind of business. */
+/** What Home needs to know about the workspace: its apps (owners and admins), whether this person connected their inbox, and its kind of business. */
 function useHomeState(sb: SupabaseClient, ws: Workspace, admin: boolean) {
   const [apps, setApps] = useState<AppsList | null>(() => recall<AppsList>(`homeApps:${ws.id}`));
   useKept(`homeApps:${ws.id}`, apps);
-  const [social, setSocial] = useState<number | null>(() => recall<number>(`homeSocial:${ws.id}`));
-  useKept(`homeSocial:${ws.id}`, social);
+  const [inbox, setInbox] = useState<boolean | null>(() => recall<boolean>(`homeInbox:${ws.id}`));
+  useKept(`homeInbox:${ws.id}`, inbox);
   const [about, setAbout] = useState(() => recall<string>(`about:${ws.id}`) ?? "");
   useKept(`about:${ws.id}`, about);
   const [taught, setTaught] = useState<boolean | null>(() => recall<boolean>(`taught:${ws.id}`));
@@ -70,10 +69,11 @@ function useHomeState(sb: SupabaseClient, ws: Workspace, admin: boolean) {
               connections: [],
             }),
         );
-    sb.from("social_channels")
-      .select("channel_id", { count: "exact", head: true })
+    // When we can't tell, don't ask for it.
+    sb.from("mailboxes")
+      .select("id", { count: "exact", head: true })
       .eq("workspace_id", ws.id)
-      .then(({ count, error }) => live && setSocial(error ? 0 : (count ?? 0)));
+      .then(({ count, error }) => live && setInbox(Boolean(error) || count !== 0));
     return () => {
       live = false;
     };
@@ -110,14 +110,14 @@ function useHomeState(sb: SupabaseClient, ws: Workspace, admin: boolean) {
       live = false;
     };
   }, [sb, ws.id]);
-  // Social accounts and apps are connected in another tab or after a redirect: look again when Home comes back.
+  // Apps are connected in another tab or after a redirect: look again when Home comes back.
   useEffect(() => {
     const again = () =>
       document.visibilityState === "visible" && setN((x) => x + 1);
     document.addEventListener("visibilitychange", again);
     return () => document.removeEventListener("visibilitychange", again);
   }, []);
-  return { apps, social, taught, industry: industryOf(`${ws.name}\n${about}`) };
+  return { apps, inbox, taught, industry: industryOf(`${ws.name}\n${about}`) };
 }
 
 export function Home({
@@ -146,9 +146,7 @@ export function Home({
   const admin = can(ws.role, "connectApps");
   const skills = useSkillRows(sb, ws.id);
   const pill = trialPill(effectivePlan(ws));
-  const { apps, social, taught, industry } = useHomeState(sb, ws, admin);
-  // Finish setup's social row opens our own chooser of networks.
-  const [chooser, setChooser] = useState(false);
+  const { apps, inbox, taught, industry } = useHomeState(sb, ws, admin);
   const [busy, setBusy] = useState("");
   const [error, setError] = useState("");
   const bannerKey = slackBannerKey(userId, ws.id);
@@ -181,11 +179,11 @@ export function Home({
   const doors: ReachDoors = { textNumber: text.number };
   const reach = reachChannels(doors);
   const rows =
-    apps && social !== null && taught !== null
+    apps && inbox !== null && taught !== null
       ? finishSetup({
           canConnect: admin,
           taught,
-          socialAccounts: social,
+          inbox,
           connected,
           connectable: apps.on ? apps.connectable : [],
         })
@@ -278,7 +276,7 @@ export function Home({
             disabled={!editor}
             placeholder={
               editor
-                ? "Answer my email, follow up with a lead, or automate a job I keep repeating"
+                ? "Plan my day, write an email, or automate a job I keep repeating"
                 : "Viewers can read chats but can't send messages."
             }
             autoFocus={editor}
@@ -348,7 +346,6 @@ export function Home({
           </a>
         </section>
       ) : null}
-      <NetworkChooserSheet sb={sb} ws={ws} open={chooser} onClose={() => setChooser(false)} />
 
       {rows.length ? (
         <Section
@@ -366,7 +363,6 @@ export function Home({
                 key={r.key}
                 row={r}
                 busy={busy}
-                onSocial={() => setChooser(true)}
                 onApp={connectApp}
               />
             ))}
@@ -387,12 +383,10 @@ function go(e: React.MouseEvent, path: string) {
 function SetupLine({
   row,
   busy,
-  onSocial,
   onApp,
 }: {
   row: SetupRow;
   busy: string;
-  onSocial: () => void;
   onApp: (toolkit: string) => void;
 }) {
   const c = row.connect;
@@ -401,10 +395,6 @@ function SetupLine({
       {row.key === "knowledge" ? (
         <span className="lg-img">
           <Icon name="book" />
-        </span>
-      ) : c.kind === "social" ? (
-        <span className="lg-img">
-          <NetworkMark network={row.logos[0]} size={26} />
         </span>
       ) : (
         // eslint-disable-next-line @next/next/no-img-element
@@ -421,16 +411,7 @@ function SetupLine({
         <small className="wrap">{row.text}</small>
       </span>
       <span className="row-act">
-        {c.kind === "social" ? (
-          <button
-            type="button"
-            className="btn sm"
-            onClick={onSocial}
-            aria-haspopup="dialog"
-          >
-            Connect
-          </button>
-        ) : c.kind === "page" ? (
+        {c.kind === "page" ? (
           <a
             className="btn sm"
             href={to(c.path)}

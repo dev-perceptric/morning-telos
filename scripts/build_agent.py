@@ -12,7 +12,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_service as bs  # noqa: E402
 import build_use_case as U  # noqa: E402
-from agents import AGENTS, JOBS  # noqa: E402
+from agents import AGENTS, FEATURES, JOBS, feature_url  # noqa: E402
 
 ROOT = bs.ROOT
 SECTION = "ai-employees"
@@ -21,8 +21,8 @@ esc = U.esc
 
 
 def job_cells(skip=None):
-    """The kinds of jobs as cells that open their pages."""
-    return "".join(f'<a class="cell" href="/{SECTION}/{s}/">{U.figure(art)}<b>{n}</b><p>{line}</p><span class="go">See how</span></a>' for k, n, line, s, art, _ in JOBS if k != skip)
+    """The features as cells that open their pages. `skip` is the folder of the page they're on."""
+    return "".join(f'<a class="cell" href="{feature_url(f)}">{U.figure(f[3])}<b>{f[1]}</b><p>{f[2]}</p><span class="go">See how</span></a>' for f in FEATURES if skip is None or f[6] != skip)
 
 
 def job_strip():
@@ -39,6 +39,7 @@ def job_strip():
 
 CSS = """
   .ag section { position: relative; }
+  .hub section[id] { scroll-margin-top: 72px; }
   .ag-sec { padding-top: 120px; }
   .ag-sec > .head { max-width: 700px; margin-bottom: 36px; }
   .ag-sec > .head .lead { margin-top: 14px; }
@@ -358,7 +359,7 @@ def page(a):
   </div></section>
   <section class="ag-sec wrap" id="more">
     <div class="split"><h2 class="big">Other jobs Telos does.</h2><p class="lead">It&rsquo;s the same assistant and the same chat, so you can ask for any of these whenever you&rsquo;re ready.</p></div>
-    <div class="cells">{job_cells(a["key"])}<a class="cell all" href="/{SECTION}/"><b>See it all in one place</b><p>Every kind of job, with examples.</p><span class="go">Open the list</span></a></div>
+    <div class="cells">{job_cells(slug)}<a class="cell all" href="/{SECTION}/"><b>See it all in one place</b><p>Every kind of job, with examples.</p><span class="go">Open the list</span></a></div>
     <div class="ag-price"><span><b>Every job is included, for ${BASE["price"]} a month.</b> Everyone at your business can use it.</span><a class="btn btn-ghost" href="/pricing/">See pricing</a></div>
   </section>
 {bs.faq_block("Common questions", a["faqs"])}{bs.final(a["final"])}""" + bs.FOOTER.replace("</body>", f'<script>{JS}</script>\n<script src="/assets/figures.js" defer></script>\n</body>')
@@ -375,16 +376,16 @@ HUB_FAQS = [
 def hub():
     """Everything Telos does on one page."""
     path = f"/{SECTION}/"
-    crumb, trail = U.crumbs([("Home", "/"), ("What Telos does", path)])
-    head = U.head_for("What Telos Does for Your Company | Morning Telos", "Telos answers email, follows up with leads, books meetings, plans posts and builds automations. See each kind of job with examples you can try.", path, [U.faq_schema(HUB_FAQS), trail])
-    rows = "".join(f'''<section class="sec{" tint" if i % 2 else ""}"><div class="wrap duo{" flip" if i % 2 else ""}"><div><h2 class="big">{n}</h2><p class="lead">{line}</p>
-      <ul class="ticks">{"".join(f'<li>{CHECK}<span><a href="/use-cases/{p["slug"]}/">{esc(p["name"])}</a></span></li>' for p in [U.BY_SLUG[x] for x in next(a["demo"] for a in AGENTS if a["key"] == k)])}</ul>
-      <p class="more"><a class="btn btn-ghost" href="/{SECTION}/{s}/">See how it works</a></p></div>{U.figure(art)}</div></section>''' for i, (k, n, line, s, art, _) in enumerate(JOBS))
+    crumb, trail = U.crumbs([("Home", "/"), ("Features", path)])
+    head = U.head_for("Features: Inbox, Notes, Scheduling and More | Morning Telos", "Telos sorts your inbox, drafts replies in your voice, takes meeting notes, books meetings, runs automations and answers questions. See all seven features.", path, [U.faq_schema(HUB_FAQS), trail])
+    rows = "".join(f'''<section class="sec{" tint" if i % 2 else ""}" id="{k}"><div class="wrap duo{" flip" if i % 2 else ""}"><div><h2 class="big">{n}</h2><p class="lead">{line}</p>
+      <ul class="ticks">{"".join(f'<li>{CHECK}<span>{x}</span></li>' for x in points)}</ul>
+      <p class="more">{f'<a class="btn btn-ghost" href="/{SECTION}/{s}/">See how it works</a>' if s else f'<a class="btn btn-ghost" href="{SIGN_UP}">Try it free</a>'}</p></div>{U.figure(art)}</div></section>''' for i, (k, n, line, art, points, _, s) in enumerate(FEATURES))
     done = window([("6 emails answered", "Drafts ready for you to send", None), ("Demo booked with Dana", "Thursday at 2 PM", None), ("3 invoice reminders written", "Ready for your approval", None), ("New automation built", "Ready for you to turn on", None)])
     return head + f"""<main id="top" class="hub">
   <section class="hero svc"><div class="wrap two"><div>{crumb}
-      <h1>One assistant <span class="clay">for every kind of work.</span></h1>
-      <p class="lead">Anyone on your team can ask Telos, and it gets to work in the apps you already use. Here&rsquo;s each kind of job, with examples you can try.</p>
+      <h1>Seven features. <span class="clay">One assistant.</span></h1>
+      <p class="lead">Telos looks after your email, your meetings and the tasks you repeat, in the apps you already use.</p>
       <div class="hero-ctas"><a class="btn btn-dark btn-lg" href="{SIGN_UP}">Start free</a><a class="btn btn-ghost btn-lg" href="/use-cases/">Browse {len(U.PAGES)} jobs</a></div>
       <p class="hero-note">All you need is an email address. Everything goes out with your yes.</p></div>
     {done}

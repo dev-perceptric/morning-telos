@@ -291,7 +291,7 @@ Bring a draft with you. People are quick to correct a wrong guess, and much slow
 
 [[MANUAL]]
 
-![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+![Telos has a reply ready for each customer email, open for a person to edit and send, in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
 ## How to Create a Customer Success Plan
 

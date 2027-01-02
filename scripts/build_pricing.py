@@ -10,7 +10,7 @@ import build_agent
 import build_service as B
 import build_solutions as S
 import build_use_case as U
-from agents import JOBS as WORK
+from agents import FEATURES, feature_url
 
 URL = "https://morningtelos.com/pricing/"
 SIGN_UP = "https://chat.morningtelos.com/#signup"
@@ -33,28 +33,14 @@ INCLUDED = [
     ('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.8a3.5 3.5 0 010 6.4M18 14.6c2.1.8 3.5 2.7 3.5 5.4"/>', "Your whole team", "Invite everyone you work with. There&rsquo;s no charge per person.", ()),
     ('<path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4"/>', f"{S.MANY}+ connected apps", "Telos works with the tools you already use.", ("Gmail", "Google Calendar", "Slack", "HubSpot", "QuickBooks", "Notion")),
     ('<path d="M13 3L5 13.5h6L10 21l9-11h-6.5z"/>', "Automations", "Regular tasks run on your schedule, or when something happens.", ()),
-    ('<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>', "Your approval first", "Emails and posts wait for your okay before they go out.", ()),
+    ('<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>', "Your approval first", "Emails and changes wait for your okay before they go out.", ()),
     ('<path d="M4 5h16v11h-9l-4 4v-4H4z"/><path d="M8 9h8M8 12h5"/>', "Chat in the app or in Slack", "Ask for help wherever your team already talks.", ()),
     ('<path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14"/>', "A memory of your business", "Share your prices, policies and tone once, and Telos keeps them in mind.", ()),
 ]
 # What grows with the size you pick: a line icon, the limit in plans.ts and what it is.
 GROWS = [
-    ('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>', "leadSearches", "lead searches a day"),
     ('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21"/>', "meetingNotes", "meetings with notes a month"),
-    ('<path d="M4 18l5-6 4 3 7-9M15 6h5v5"/>', "aiQuestions", "questions tracked in tools like ChatGPT"),
 ]
-# What each kind of work covers. The names, drawings and pages come from scripts/agents.
-COVERS = {
-    "planning": (("A short morning brief", "Answers with your real numbers", "A weekly report on one page"), ("Google Calendar", "Gmail", "QuickBooks")),
-    "sales": (("New leads that fit your business", "Follow-ups on open quotes", "Friendly invoice reminders"), ("HubSpot", "Salesforce", "Pipedrive")),
-    "support": (("A list of emails to answer", "Replies based on your policies", "Drafts for help desk tickets"), ("Gmail", "Outlook", "Zendesk")),
-    "scheduling": (("Open times and invites", "Reminders before each visit", "Notes from recorded Zoom calls"), ("Google Calendar", "Calendly", "Zoom")),
-    "email": (("Offers, news and welcome emails", "A test to your own inbox", "Sent from your own address"), ("Gmail", "Outlook")),
-    "social": (("A week of posts in your voice", "Posts scheduled for you", "A daily check on your ads"), ("Instagram", "LinkedIn", "Meta Ads")),
-    "seo": (("What your customers search for", "Whether AI tools mention you", "What to write next, with a draft"), ("Google", "ChatGPT", "Gemini")),
-    "automations": (("Built from a chat, in your words", "Tested before it goes live", "Help when a step needs attention"), ("Google Sheets", "HubSpot", "Slack")),
-}
-
 # Example chats: the kind of job, who asks, their picture, what they ask, the apps Telos opens and what comes back.
 JOBS = [
     ("Email", "Maya", "av1", "Could you reply to Rosa with two times that work for me?", ("Gmail", "Google Calendar"),
@@ -160,11 +146,11 @@ def apps_row(apps):
     return f'<div class="pr-apps">{"".join(U.logo(a) for a in apps)}</div>' if apps else ""
 
 
-def work(key, name, slug):
-    """One kind of work: its drawing, what it covers and the apps it uses."""
-    points, apps = COVERS[key]
+def work(f):
+    """One feature: its drawing, what it does and the apps it uses."""
+    key, name, _, _, points, apps, _ = f
     lis = "".join(f"<li>{B.CHECK}<span>{x}</span></li>" for x in points)
-    return f'<a class="pr-work rv" href="/ai-employees/{slug}/"><img class="pic" src="/img/menu/job-{key}.svg" alt="" width="76" height="76" loading="lazy"><h3>{name}</h3><ul>{lis}</ul>{apps_row(apps)}</a>'
+    return f'<a class="pr-work rv" href="{feature_url(f)}"><img class="pic" src="/img/menu/feature-{key}.svg" alt="" width="76" height="76" loading="lazy"><h3>{name}</h3><ul>{lis}</ul>{apps_row(apps)}</a>'
 
 
 def buy():
@@ -214,8 +200,8 @@ def page():
   </section>
   <section class="pr-sec wrap" id="features">
     <div class="split"><h2 class="big">What Telos can do for you</h2>
-    <p class="lead">Your plan includes all eight kinds of work, whichever size you choose.</p></div>
-    <div class="pr-works">{"".join(work(key, name, slug) for key, name, _, slug, _, _ in WORK)}</div>
+    <p class="lead">Your plan includes all seven features, whichever size you choose.</p></div>
+    <div class="pr-works">{"".join(map(work, FEATURES))}</div>
   </section>
   <section class="pr-sec wrap" id="credits">
     <div class="split"><h2 class="big">A few examples</h2>

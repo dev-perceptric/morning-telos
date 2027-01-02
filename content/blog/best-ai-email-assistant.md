@@ -22,7 +22,7 @@ entries:
   body: |
     Open your inbox on a Monday and the hard part is usually deciding where to start. Morning Telos sorts new mail in Gmail or Outlook, drafts replies to the messages that need one, and leaves them for you to approve. Because it also connects to your calendar and CRM (the app that holds your customer records), the same assistant can follow up on a quote or offer a meeting time. It won't answer your phone or send texts.
 
-    ![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+    ![A sorted inbox with a drafted reply in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-email-assistant)**
 

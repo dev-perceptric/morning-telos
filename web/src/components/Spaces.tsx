@@ -61,7 +61,7 @@ function SpaceList({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
 
   return (
     <>
-      <PageHead title="Spaces" sub="One page for each client, shared with everyone here: notes, to-dos, emails, meetings and leads.">
+      <PageHead title="Spaces" sub="One page for each client, shared with everyone here: notes, to-dos, emails and meetings.">
         {editor ? (
           <button type="button" className="btn primary" onClick={() => setAdding(true)}>
             <Icon name="plus" small />
@@ -82,7 +82,7 @@ function SpaceList({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
         ))}
         {rows && !rows.length ? (
           <Empty art="sprout" title="No Spaces yet">
-            Make one for each client, so anyone who picks up the phone can see the whole story. Your meetings and leads with them show up on their own.
+            Make one for each client, so anyone who picks up the phone can see the whole story. Your meetings with them show up on their own.
           </Empty>
         ) : null}
         {!rows && !error ? <div className="empty loading">Loading...</div> : null}
@@ -344,7 +344,7 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
           )}
           {!line.length ? (
             <Empty title="Nothing here yet" icon="book">
-              Add a note to start. Meetings with this client show up here on their own.
+              Add a note, or share an email from your Inbox. Meetings with this client show up here on their own.
             </Empty>
           ) : null}
         </div>

@@ -5,7 +5,7 @@
 // case's starter message (src/lib/useCases.ts), the same way Home starts one.
 
 import { useState } from "react";
-import { starterMessage, USE_CASE_GROUPS, casesIn, type UseCase, type UseCaseGroup } from "@/lib/useCases";
+import { starterMessage, IDEA_GROUPS, casesIn, type UseCase, type UseCaseGroup } from "@/lib/useCases";
 import { can } from "@/lib/workspace";
 import { Face } from "./Chat";
 import { Logos } from "./Home";
@@ -15,7 +15,7 @@ import { PageHead } from "./ui";
 export function UseCasesPage({ ws, onTry }: { ws: Workspace; onTry: (text: string) => void }) {
   const [only, setOnly] = useState<UseCaseGroup | null>(null);
   const editor = can(ws.role, "chat");
-  const groups = USE_CASE_GROUPS.filter((g) => !only || g.id === only);
+  const groups = IDEA_GROUPS.filter((g) => !only || g.id === only);
   return (
     <>
       <PageHead title="Ideas" sub="Pick a result, and Telos gets to work with your own apps." />
@@ -23,7 +23,7 @@ export function UseCasesPage({ ws, onTry }: { ws: Workspace; onTry: (text: strin
         <button type="button" className={`chip${only === null ? " on" : ""}`} aria-pressed={only === null} onClick={() => setOnly(null)}>
           All
         </button>
-        {USE_CASE_GROUPS.map((g) => (
+        {IDEA_GROUPS.map((g) => (
           <button key={g.id} type="button" className={`chip${only === g.id ? " on" : ""}`} aria-pressed={only === g.id} onClick={() => setOnly(g.id)}>
             {g.label}
           </button>

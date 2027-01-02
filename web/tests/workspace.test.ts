@@ -42,6 +42,7 @@ test("which roles can do which workspace action", () => {
     viewApps: ["owner", "admin", "editor", "viewer"],
     connectApps: ["owner", "admin"],
     editMeetings: ["owner", "admin", "editor"],
+    connectInbox: ["owner", "admin", "editor"],
     editSpaces: ["owner", "admin", "editor"],
   };
   assert.deepEqual(Object.keys(expected).sort(), Object.keys(NEEDS).sort());
@@ -155,6 +156,7 @@ test("page routes", () => {
     { page: "approvals", id: 42 },
     { page: "home" },
     { page: "chats" },
+    { page: "inbox" },
     { page: "spaces", id: null },
     { page: "spaces", id: thread },
     { page: "thread", id: null },
@@ -168,6 +170,8 @@ test("page routes", () => {
     { page: "settings", tab: "telos" },
     { page: "memory" },
     { page: "meetings" },
+    { page: "writer" },
+    { page: "scheduling" },
     { page: "settings", tab: "skills" },
     { page: "work", work: "campaigns" },
     { page: "billing" },
@@ -178,7 +182,7 @@ test("page routes", () => {
 });
 
 test("work pages: one address for each kind of work, and nothing else", () => {
-  assert.deepEqual(Object.keys(WORK), ["goals", "leads", "replies", "calendar", "campaigns", "posts", "visibility"]);
+  assert.deepEqual(Object.keys(WORK), ["goals", "leads", "campaigns", "posts", "visibility"]);
   for (const work of Object.keys(WORK) as WorkPage[]) {
     assert.deepEqual(parseRoute(`/work/${work}`), { page: "work", work });
     assert.equal(routePath({ page: "work", work }), `/work/${work}`);
@@ -194,13 +198,13 @@ test("the old team pages open where that work is now, by key and by both old nam
   const moved: [WorkPage, string[]][] = [
     ["goals", ["chief", "alexander", "athena"]],
     ["leads", ["sales", "midas", "hermes"]],
-    ["replies", ["support", "irene", "hestia"]],
-    ["calendar", ["forms", "cleo", "hora"]],
     ["campaigns", ["email", "cyrus", "iris"]],
     ["posts", ["social", "leo", "aphrodite"]],
     ["visibility", ["seo", "theseus", "artemis"]],
   ];
   for (const [work, names] of moved) for (const n of names) assert.deepEqual(parseRoute(`/team/${n}`), { page: "work", work }, n);
+  for (const n of ["support", "irene", "hestia"]) assert.deepEqual(parseRoute(`/team/${n}`), { page: "writer" }, n);
+  for (const n of ["forms", "cleo", "hora"]) assert.deepEqual(parseRoute(`/team/${n}`), { page: "scheduling" }, n);
   for (const n of ["web", "archon", "hephaestus"]) assert.deepEqual(parseRoute(`/team/${n}`), { page: "automations" }, n);
   assert.deepEqual(parseRoute("/team/Theseus/"), { page: "work", work: "visibility" }, "any case, with a slash");
   for (const n of ["zeus", "toString", "constructor"]) assert.deepEqual(parseRoute(`/team/${n}`), { page: "settings", tab: "telos" }, n);

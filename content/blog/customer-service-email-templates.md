@@ -411,7 +411,7 @@ Make leaving easy. Someone who cancels without a fight may come back, and may te
 
 [[MANUAL]]
 
-![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+![A customer's question next to a reply that Telos drafted, ready to edit and send, in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
 ## Customer Service Phrases to Swap
 

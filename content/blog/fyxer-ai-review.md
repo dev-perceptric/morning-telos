@@ -149,7 +149,7 @@ If Fyxer covers most of what you want but leaves a gap, these four are the ones 
 
 [Morning Telos](/) is an AI assistant for your whole company that works in the apps you connect. Telos sorts Gmail and Outlook, drafts replies, and writes up meetings. It also finds quotes that nobody answered, books meetings, and builds automations when you describe them in a chat. You approve work before it goes out.
 
-![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+![The Morning Telos inbox with sorted email and a drafted reply (example data)](/img/blog/shots/app-inbox.webp)
 
 **Pros:** It covers sales, support, and office jobs as well as email. Everyone on the team shares one price.
 

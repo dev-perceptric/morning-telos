@@ -1,7 +1,7 @@
 // POST /api/gmail-panel: Google calls it when someone opens the Morning Telos panel in Gmail or presses a button there
 // (src/lib/gmailPanel.ts has the cards). Every call is checked twice before anything is read: Google's own token says
 // the call came from our add-on, and the person's token says which Google account is open. That account must be the
-// Gmail in one person's saved mailbox, so the panel shows that person's workspace and nothing else.
+// Gmail one person connected on the Inbox page, so the panel shows that person's workspace and nothing else.
 // Email is read and sent with the access Gmail gives for the open email only. It sends when the person presses Send.
 import "server-only";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -31,7 +31,8 @@ import {
 } from "./gmailPanel.ts";
 import { googleKeys, readGoogleToken } from "./googleToken.ts";
 import { canReply, newestByThread, type Label } from "./mail.ts";
-import { boxOf, composeReply, mailDeps, MailPause, type BoxRow } from "./mailServer.ts";
+import { boxOf, mailDeps, type BoxRow } from "./mailServer.ts";
+import { composeReply, MailPause } from "./mailSync.ts";
 import { MODELS } from "./models.ts";
 import type { AskClaude } from "./siteScan.ts";
 import { spaceFor } from "./spaces.ts";
@@ -71,12 +72,12 @@ type Who = { box: BoxRow; role: Role };
 /** Whose panel this is, or what to tell them. */
 async function whoIs(email: string, o: PanelOpts): Promise<Who | { note: string; button: { label: string; path: string } | null }> {
   const rows = (must(await o.db.from("mailboxes").select("workspace_id, user_id, updated_at").eq("toolkit", "gmail").eq("address", email).order("updated_at", { ascending: false }), "Mailbox wasn't read") ?? []) as { workspace_id: string; user_id: string }[];
-  if (!rows.length) return { note: SAY.connect, button: null };
+  if (!rows.length) return { note: SAY.connect, button: { label: "Open Inbox", path: "/inbox" } };
   if (new Set(rows.map((r) => r.user_id)).size > 1) return { note: SAY.shared, button: null };
   const [{ workspace_id: ws, user_id: user }] = rows;
   const [box, member] = await Promise.all([boxOf(o.db, ws, user), o.db.from("workspace_members").select("role").eq("workspace_id", ws).eq("user_id", user).maybeSingle()]);
   const role = (must(member, "Role wasn't read") as { role: Role } | null)?.role;
-  return box && role ? { box, role } : { note: SAY.connect, button: null };
+  return box && role ? { box, role } : { note: SAY.connect, button: { label: "Open Inbox", path: "/inbox" } };
 }
 
 type Open = { mails: PanelMail[]; last: PanelMail; view: MessageView };
@@ -103,7 +104,7 @@ async function openThread(e: PanelEvent, who: Who, address: string, o: PanelOpts
       sorted: must(row, "Email wasn't read") as { label: Label; summary: string } | null,
       reply: mails.some((m) => m.draft) ? "draft" : canReply(last) ? "write" : "none",
       view: space ? { space, ...(await deps.open(ws, space.id)) } : null,
-      canEdit: can(who.role, "editSpaces"),
+      canEdit: can(who.role, "connectInbox") && can(who.role, "editSpaces"),
     },
   };
 }
@@ -153,7 +154,7 @@ async function press(e: PanelEvent, t: Open, who: Who, o: PanelOpts) {
   if (e.act === "todo") {
     must(await o.db.from("space_items").update({ done: true }).eq("id", e.params.id ?? "").eq("workspace_id", ws).eq("space_id", space.id).eq("kind", "todo"), "To-do wasn't saved");
   } else if (!sharedAlready(view, view.view!.items)) {
-    // The team sees the subject and the summary, never the email.
+    // The team sees the subject and the summary, never the email (the Inbox page's rule too).
     const row = { workspace_id: ws, space_id: space.id, kind: "email", title: view.subject || "(No subject)", body: (view.sorted?.summary ?? "").slice(0, MAX_ITEM), who: view.person.name || view.person.email, at: view.at, created_by: user };
     must(await o.db.from("space_items").insert(row), "Email wasn't shared");
   }

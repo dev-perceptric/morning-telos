@@ -15,6 +15,7 @@ import {
   STARTER_PACKS,
   starterMessage,
   suggestedUseCases,
+  IDEA_GROUPS,
   USE_CASE_GROUPS,
   USE_CASES,
   findUseCase,
@@ -111,19 +112,23 @@ test("starterMessage: a use case's skill is one of the System skills, and the ch
 });
 
 test("starter packs: three real use cases for each kind of business, and the default", () => {
+  const shown = new Set(IDEA_GROUPS.map((g) => g.id));
+  assert.deepEqual([...shown], ["sales", "service", "operations"]);
   const kinds = Object.keys(STARTER_PACKS);
   assert.deepEqual(kinds.sort(), ["accounting", "agencies", "clinics", "ecommerce", "fitness", "home-services", "insurance", "law", "logistics", "real-estate", "recruiting", "saas"]);
   for (const [k, ids] of Object.entries(STARTER_PACKS)) {
     assert.equal(new Set(ids).size, 3, k);
     for (const id of ids) assert.ok(findUseCase(id), `${k}: ${id}`);
+    // Nothing is suggested that the Ideas page doesn't show.
+    for (const id of ids) assert.ok(shown.has(findUseCase(id)!.group), `${k}: ${id} is off the Ideas page`);
   }
   assert.deepEqual(STARTER_PACKS.clinics.map((id) => findUseCase(id)!.title), ["Reminders and no-shows", "Review requests", "Inbox answers"]);
   assert.deepEqual(STARTER_PACKS["home-services"].map((id) => findUseCase(id)!.title), ["Speed-to-lead", "Quote follow-up", "Review requests"]);
-  assert.deepEqual(STARTER_PACKS.saas.map((id) => findUseCase(id)!.title), ["AI visibility tracker", "Content repurposer", "Competitor watch"]);
+  assert.deepEqual(STARTER_PACKS.saas.map((id) => findUseCase(id)!.title), ["Inbox answers", "Meeting prep", "Weekly business report"]);
   assert.deepEqual(STARTER_PACKS.recruiting.map((id) => findUseCase(id)!.title), ["Outreach drafts", "Inbox answers", "Weekly business report"]);
-  assert.deepEqual(suggestedUseCases(null).map((u) => u.title), ["Social media manager", "Morning brief", "AI visibility tracker"]);
+  assert.deepEqual(suggestedUseCases(null).map((u) => u.title), ["Morning brief", "Inbox answers", "Booking assistant"]);
   assert.deepEqual(suggestedUseCases(null).map((u) => u.id), DEFAULT_PACK);
-  assert.deepEqual(suggestedUseCases("law").map((u) => u.title), ["Speed-to-lead", "Booking assistant", "SEO specialist"]);
+  assert.deepEqual(suggestedUseCases("law").map((u) => u.title), ["Speed-to-lead", "Booking assistant", "Form follow-up"]);
 });
 
 test("industryOf: reads the kind of business from its own words", () => {

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the website's top menu and writes it into every page, with the homepage's footer, so they all stay the same.
-The jobs come from scripts/use_cases/, and the solutions and integrations from scripts/pages/. The drawings go to site/img/menu. Run it after adding jobs: the menu says how many
+The features come from agents.py, the jobs from scripts/use_cases/, and the solutions and integrations from scripts/pages/. The drawings go to site/img/menu. Run it after adding jobs: the menu says how many
 there are. Usage: python3 scripts/build_menu.py"""
 import html
 import pathlib
@@ -11,7 +11,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_solutions as S  # noqa: E402
 import build_use_case as U  # noqa: E402
-from agents import JOBS  # noqa: E402
+from agents import FEATURES, feature_url  # noqa: E402
 from pages.icons import icon  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -48,7 +48,7 @@ def draw():
     """The menu's drawings, still, from the same code as the moving ones (web/src/lib/figures/pages.ts)."""
     import json
     (SITE / "img/menu").mkdir(exist_ok=True)
-    wanted = [[k, U.DEPTS[k]["figure"]] for k in U.DEPTS] + [[f"job-{k}", art] for k, _, _, _, art, _ in JOBS]
+    wanted = [[k, U.DEPTS[k]["figure"]] for k in U.DEPTS] + [[f"feature-{f[0]}", f[3]] for f in FEATURES]
     subprocess.run(["node", "--no-warnings", "--input-type=module", "-e", DRAW, json.dumps(wanted)], cwd=ROOT, check=True)
 
 
@@ -66,8 +66,8 @@ def drop(label, cls, inside):
 
 def menu():
     count = len(U.PAGES)
-    jobs = "".join(item(f"/ai-employees/{s}/", pic(f"job-{k}", 44), n, short) for k, n, _, s, _, short in JOBS)
-    slack = f'''<a class="dd-slack" href="{APP}#signup"><small class="dd-h">Works in Slack too</small><span class="sl" aria-hidden="true"><span class="sl-top"><img src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy">Slack</span><span class="sl-me"><i>@Morning Telos</i> what did we earn this week?</span><span class="sl-it"><img class="dd-face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy"><span><b>Telos</b>Two people. I drafted a reminder for each one.</span></span><span class="sl-ok">2 waiting for your approval</span></span><span class="dd-go">Try it free <span class="arr">→</span></span></a>'''
+    jobs = "".join(item(feature_url(f), pic(f"feature-{f[0]}", 44), f[1], f[2]) for f in FEATURES)
+    slack = f'''<a class="dd-slack" href="{APP}#signup"><small class="dd-h">Works in Slack too</small><span class="sl" aria-hidden="true"><span class="sl-top"><img src="/img/apps/slack.svg" alt="" width="18" height="18" loading="lazy">Slack</span><span class="sl-me"><i>@Morning Telos</i> who still owes us a reply?</span><span class="sl-it"><img class="dd-face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy"><span><b>Telos</b>Two people. I drafted a reminder for each one.</span></span><span class="sl-ok">2 waiting for your approval</span></span><span class="dd-go">Try it free <span class="arr">→</span></span></a>'''
     teams = "".join(item(f"/solutions/{p['slug']}/", pic(p["slug"], 52), p["name"], p["short"], "dd-item dd-dept") for p in S.TEAMS)
     pills = lambda head, items: f'<div><small class="dd-h">{head}</small><div class="dd-pills">' + "".join(f'<a href="/solutions/{s}/">{icon(s)}{esc(n)}</a>' for s, n in items) + "</div></div>"
     named = lambda items: [(p["slug"], p["name"]) for p in items]
@@ -81,12 +81,12 @@ def menu():
     resources = f'''<div class="dd-in"><div class="dd-res">{column("Read", READ)}{column("Learn", LEARN)}{column("Help", HELP)}<a class="dd-feat" href="/integrations/"><span class="dd-wall" aria-hidden="true">{"".join(f"<i>{U.logo(n, 24)}</i>" for n in ["Slack", "Gmail", "HubSpot", "Notion", "QuickBooks", "Salesforce", "Linear", "Zoom"])}</span><b>One assistant. All your apps.</b><small>See what Telos can do in each one <span class="arr">→</span></small></a></div>
       <div class="dd-int"><div class="dd-int-h"><b>Integrations</b><a href="/integrations/">See all {len(S.ALL)} apps <span class="arr">→</span></a><form action="/integrations/#apps" role="search"><input type="search" name="q" placeholder="Search {len(S.ALL)} apps" aria-label="Search the apps"></form></div>
       <a class="dd-reach" href="/integrations/#reach"><small>Reach Telos in</small>{reach}</a><div class="dd-apps6">{apps}</div></div></div>'''
-    nav = (drop("What Telos does", "split", f'<div><small class="dd-h">One assistant, every job</small><div class="dd-grid">{jobs}</div></div>{slack}')
+    nav = (drop("Features", "split", f'<div><small class="dd-h">One assistant, seven features</small><div class="dd-grid">{jobs}</div></div>{slack}')
            + drop("Solutions", "wide", solutions) + drop("Resources", "wide", resources)
            + '<a href="/pricing/">Pricing</a>')
     fold = lambda label, inside, on="": f'<details{on}><summary>{label}</summary>{inside}</details>'
     mi = lambda url, pic_, name: f'<a class="mi" href="{url}">{pic_}<span>{esc(name)}</span></a>'
-    phone = (fold("What Telos does", "".join(mi(f"/ai-employees/{s}/", pic(f"job-{k}", 34), n) for k, n, _, s, _, _ in JOBS) + '<a class="mi all" href="/ai-employees/">See it all in one place →</a>')
+    phone = (fold("Features", "".join(mi(feature_url(f), pic(f"feature-{f[0]}", 34), f[1]) for f in FEATURES) + '<a class="mi all" href="/ai-employees/">See it all in one place →</a>')
              + fold("Solutions", "".join(mi(f"/solutions/{p['slug']}/", pic(p["slug"], 34), p["name"]) for p in S.TEAMS) + '<a class="mi all" href="/solutions/">See every solution →</a>', " open")
              + fold("Industries", "".join(mi(f"/solutions/{s}/", icon(s), n) for s, n in named(S.INDUSTRIES) + local))
              + fold("Integrations", "".join(mi(f"/integrations/{S.slug_of(n)}/", U.logo(n, 26), n) for n in ["Slack", "Gmail", "Outlook", "HubSpot", "Salesforce", "Notion", "QuickBooks"]) + '<a class="mi all" href="/integrations/">See all integrations →</a>')

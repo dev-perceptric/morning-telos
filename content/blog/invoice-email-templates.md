@@ -439,7 +439,7 @@ Take care with the bank details email. Criminals do impersonate suppliers this w
 
 [[MANUAL]]
 
-![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+![An email with a reply drafted and a Send button, in the Morning Telos app (example data)](/img/blog/shots/app-inbox.webp)
 
 ## Invoice Email Subject Lines
 

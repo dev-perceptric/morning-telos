@@ -59,7 +59,7 @@ import { STATUS_LABEL } from "@/lib/approvals";
 import { networkName, sameNetwork } from "@/lib/socialChannels";
 import { can } from "@/lib/workspace";
 import { Icon } from "./icons";
-import { callApi, message, navigate } from "./nav";
+import { callApi, message } from "./nav";
 import { NetworkChooser } from "./Social";
 import { ErrorText } from "./ui";
 import { approvedish, Done, decided, Shell, useApprovalRows, useEnv } from "./cardParts";
@@ -937,52 +937,6 @@ export function GoalPin({ sb, ws, threadId, tick, style }: { sb: SupabaseClient;
         <small>{meterText(goal.current, goal.target, goal.unit)}</small>
         <span className={`tag ${STATUS_TONE[status]}`}>{GOAL_STATUS_LABEL[status]}</span>
       </div>
-    </div>
-  );
-}
-
-// ─────────────── the Goals list in the sidebar ───────────────
-
-/** The workspace's goals under the nav, each with where it stands. Opens the goal's chat. */
-export function GoalsNav({ sb, ws, reloadKey, current }: { sb: SupabaseClient; ws: string; reloadKey: string; current: string | null }) {
-  const [list, setList] = useState<{ goal: GoalRow; status: GoalStatus }[]>([]);
-  useEffect(() => {
-    let live = true;
-    Promise.all([
-      sb.from("goals").select(GOAL_COLUMNS).eq("workspace_id", ws).in("status", ["active", "done"]).order("created_at", { ascending: false }).limit(8),
-      sb.from("approvals").select("thread_id").eq("workspace_id", ws).eq("status", "pending").limit(200),
-    ]).then(([g, a]) => {
-      if (!live || g.error) return;
-      const waiting = new Map<string, number>();
-      for (const r of (a.data ?? []) as { thread_id: string | null }[]) if (r.thread_id) waiting.set(r.thread_id, (waiting.get(r.thread_id) ?? 0) + 1);
-      const goals = ((g.data ?? []) as Record<string, unknown>[]).map(goalOf);
-      setList(goals.map((goal) => ({ goal, status: goalStatus(goal, { pending: waiting.get(goal.thread_id) ?? 0 }) })));
-    });
-    return () => {
-      live = false;
-    };
-  }, [sb, ws, reloadKey]);
-  if (!list.length) return null;
-  return (
-    <div className="grp">
-      <h6>Goals</h6>
-      {list.map(({ goal, status }) => (
-        <a
-          key={goal.id}
-          className={`rc agoal-nav${current === goal.thread_id ? " on" : ""}`}
-          href={`/chat/${goal.thread_id}`}
-          onClick={(e) => {
-            if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
-            e.preventDefault();
-            navigate(`/chat/${goal.thread_id}`);
-          }}
-        >
-          <span>
-            {goal.title} {numLabel(goal.target)} {goal.unit}
-          </span>
-          <small className={`gst ${status}`}>{GOAL_STATUS_LABEL[status]}</small>
-        </a>
-      ))}
     </div>
   );
 }

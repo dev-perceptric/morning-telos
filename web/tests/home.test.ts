@@ -35,12 +35,12 @@ test("trialPill: trial days, ended trial, nothing on paid or internal plans", ()
 });
 
 const ALL_APPS = ["gmail", "outlook", "googlecalendar", "calendly", "slack"];
-const fresh: SetupState = { canConnect: true, taught: true, socialAccounts: 0, connected: [], connectable: ALL_APPS };
+const fresh: SetupState = { canConnect: true, taught: true, inbox: false, connected: [], connectable: ALL_APPS };
 
 test("finishSetup: every row for a new workspace, in order, each with its logos and connect flow", () => {
   const rows = finishSetup(fresh);
-  assert.deepEqual(rows.map((r) => r.key), ["social", "email", "calendar"]);
-  assert.deepEqual(rows[0].connect, { kind: "social" });
+  assert.deepEqual(rows.map((r) => r.key), ["inbox", "email", "calendar"]);
+  assert.deepEqual(rows[0].connect, { kind: "page", path: "/inbox" });
   assert.deepEqual(rows[1].connect, { kind: "apps", apps: ["gmail", "outlook"] });
   assert.deepEqual(rows[2].connect, { kind: "apps", apps: ["googlecalendar", "calendly"] });
   assert.deepEqual(rows[1].logos, ["gmail", "outlook"]);
@@ -51,24 +51,24 @@ test("finishSetup: every row for a new workspace, in order, each with its logos 
 });
 
 test("finishSetup: finished rows go, and the section empties when all is done", () => {
-  assert.deepEqual(finishSetup({ ...fresh, socialAccounts: 2 }).map((r) => r.key), ["email", "calendar"]);
+  assert.deepEqual(finishSetup({ ...fresh, inbox: true }).map((r) => r.key), ["email", "calendar"]);
   // Either mail app finishes the email row, and either calendar app the calendar row.
-  assert.deepEqual(finishSetup({ ...fresh, connected: ["outlook", "calendly"] }).map((r) => r.key), ["social"]);
+  assert.deepEqual(finishSetup({ ...fresh, connected: ["outlook", "calendly"] }).map((r) => r.key), ["inbox"]);
   // Website building is gone, so a site builder isn't asked for.
-  assert.deepEqual(finishSetup({ ...fresh, socialAccounts: 1, connected: ["gmail", "googlecalendar"] }), []);
+  assert.deepEqual(finishSetup({ ...fresh, inbox: true, connected: ["gmail", "googlecalendar"] }), []);
 });
 
 test("finishSetup: teaching the team comes first, until Knowledge has a doc", () => {
   const rows = finishSetup({ ...fresh, taught: false });
-  assert.deepEqual(rows.map((r) => r.key), ["knowledge", "social", "email", "calendar"]);
+  assert.deepEqual(rows.map((r) => r.key), ["knowledge", "inbox", "email", "calendar"]);
   assert.deepEqual(rows[0].connect, { kind: "page", path: "/knowledge/start" });
   assert.deepEqual(finishSetup({ ...fresh, taught: false, canConnect: false }), []);
 });
 
 test("finishSetup: owners and admins only, and only apps this server can connect", () => {
   assert.deepEqual(finishSetup({ ...fresh, canConnect: false }), []);
-  // No app sign-in on this server: the email and calendar rows can't be done here, so they don't show.
-  assert.deepEqual(finishSetup({ ...fresh, connectable: [] }).map((r) => r.key), ["social"]);
+  // No app sign-in on this server: none of the rows can be done here, so they don't show.
+  assert.deepEqual(finishSetup({ ...fresh, connectable: [] }), []);
   const some = finishSetup({ ...fresh, connectable: ["outlook"] });
   assert.deepEqual(some.find((r) => r.key === "email")?.connect, { kind: "apps", apps: ["outlook"] });
 });

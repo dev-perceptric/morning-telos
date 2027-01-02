@@ -22,7 +22,7 @@ entries:
   body: |
     Morning Telos is an AI tool for small businesses that need everyday office work done across the whole company. Telos learns your business from your website, then works in the apps you connect. It sorts your inbox, drafts replies, follows up on quotes, books meetings, and writes invoice reminders. You read and approve what goes out. The plan has one flat price with every feature included, so adding a person doesn't add a bill.
 
-    ![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+    ![The Morning Telos inbox with sorted email and a reply ready to send (example data)](/img/blog/shots/app-inbox.webp)
 
     👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=best-ai-tools-for-small-business)**
 

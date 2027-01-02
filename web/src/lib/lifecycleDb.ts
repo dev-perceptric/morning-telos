@@ -42,10 +42,10 @@ function areaOf(product: string, tool: string): AgentKey | null {
 
 /**
  * The areas that have done any work. All new work is saved under one key ("chief"), so this goes by what was made:
- * approvals by product, search reads, leads, campaigns and meetings. Older work still has its own key.
+ * approvals by product, search reads, leads, campaigns, meetings and a connected inbox. Older work still has its own key.
  */
-export function areasDone(w: { agents: (string | null)[]; approvals: { product: string; tool: string }[]; used: string[]; leads: number; campaigns: number; meetings: number }): AgentKey[] {
-  const made = [w.used.some((u) => SEARCH_READS.test(u)) && "seo", w.leads > 0 && "sales", w.campaigns > 0 && "email", w.meetings > 0 && "forms"];
+export function areasDone(w: { agents: (string | null)[]; approvals: { product: string; tool: string }[]; used: string[]; leads: number; campaigns: number; meetings: number; mailboxes: number }): AgentKey[] {
+  const made = [w.used.some((u) => SEARCH_READS.test(u)) && "seo", w.leads > 0 && "sales", w.campaigns > 0 && "email", w.meetings > 0 && "forms", w.mailboxes > 0 && "support"];
   return [...new Set([...w.agents, ...w.approvals.map((a) => areaOf(a.product, a.tool)), ...made].filter((a): a is AgentKey => isAgentKey(a)))];
 }
 
@@ -94,7 +94,7 @@ export function lifecycleStore(db: SupabaseClient): LifecycleStore {
     },
     usage: async (ws, now): Promise<Usage> => {
       const since = new Date(now - SENT_LOOKBACK_MS).toISOString();
-      const [chats, replies, approvalAgents, routines, apps, knowledge, approvalsDone, waiting, waitingCount, sms, telegram, social, sent, leads, campaigns, meetings] = await Promise.all([
+      const [chats, replies, approvalAgents, routines, apps, knowledge, approvalsDone, waiting, waitingCount, sms, telegram, social, sent, leads, campaigns, meetings, mailboxes] = await Promise.all([
         countOf(db.from("threads").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "chats"),
         rowsOf<{ agent: string | null; meta: unknown }>(db.from("messages").select("agent, meta").eq("workspace_id", ws).eq("role", "agent").order("id", { ascending: false }).limit(1000), "replies"),
         rowsOf<{ agent: string | null; product: string; tool: string }>(db.from("approvals").select("agent, product, tool").eq("workspace_id", ws).order("id", { ascending: false }).limit(500), "approvals"),
@@ -111,11 +111,12 @@ export function lifecycleStore(db: SupabaseClient): LifecycleStore {
         countOf(db.from("leads").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "leads"),
         countOf(db.from("campaigns").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "campaigns"),
         countOf(db.from("meetings").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "meetings"),
+        countOf(db.from("mailboxes").select("id", { count: "exact", head: true }).eq("workspace_id", ws), "mailboxes"),
       ]);
       const first = waiting[0];
       return {
         chats,
-        agents: areasDone({ agents: [...replies, ...approvalAgents, ...routines].map((r) => r.agent), approvals: approvalAgents, used: replies.flatMap((r) => usedIn(r.meta)), leads, campaigns, meetings }),
+        agents: areasDone({ agents: [...replies, ...approvalAgents, ...routines].map((r) => r.agent), approvals: approvalAgents, used: replies.flatMap((r) => usedIn(r.meta)), leads, campaigns, meetings, mailboxes }),
         apps,
         knowledge,
         routines: routines.length,

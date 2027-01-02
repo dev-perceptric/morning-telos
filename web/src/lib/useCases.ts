@@ -425,6 +425,9 @@ export const isUseCaseApp = (id: string) => isAppId(id) || isSocialApp(id);
 /** The app's name, for the logo's label. */
 export const caseAppName = (id: string) => (isSocialApp(id) ? networkName(id) : appName(id));
 
+/** The groups on the Ideas page. Marketing and website work still runs when someone asks for it in a chat. */
+export const IDEA_GROUPS = USE_CASE_GROUPS.filter((g) => g.id !== "marketing" && g.id !== "website");
+
 /** The use cases in one group, or all of them in the page's order. */
 export function casesIn(group: UseCaseGroup | null): UseCase[] {
   return group ? USE_CASES.filter((u) => u.group === group) : USE_CASES;
@@ -460,20 +463,20 @@ export type Industry =
 export const STARTER_PACKS: Record<Industry, [string, string, string]> = {
   clinics: ["reminders-no-shows", "review-requests", "inbox-answers"],
   "home-services": ["speed-to-lead", "quote-follow-up", "review-requests"],
-  "real-estate": ["speed-to-lead", "social-manager", "meeting-prep"],
-  law: ["speed-to-lead", "booking-assistant", "seo-specialist"],
-  ecommerce: ["welcome-win-back", "social-manager", "inbox-answers"],
-  accounting: ["inbox-answers", "booking-assistant", "email-newsletter"],
-  fitness: ["social-manager", "review-requests", "welcome-win-back"],
+  "real-estate": ["speed-to-lead", "booking-assistant", "meeting-prep"],
+  law: ["speed-to-lead", "booking-assistant", "form-follow-up"],
+  ecommerce: ["inbox-answers", "upset-customer-alert", "weekly-report"],
+  accounting: ["inbox-answers", "booking-assistant", "reminders-no-shows"],
+  fitness: ["reminders-no-shows", "review-requests", "inbox-answers"],
   logistics: ["quote-follow-up", "inbox-answers", "weekly-report"],
   insurance: ["speed-to-lead", "quote-follow-up", "review-requests"],
   recruiting: ["outreach-drafts", "inbox-answers", "weekly-report"],
-  saas: ["ai-visibility", "content-repurposer", "competitor-watch"],
-  agencies: ["social-manager", "ai-visibility", "weekly-report"],
+  saas: ["inbox-answers", "meeting-prep", "weekly-report"],
+  agencies: ["meeting-prep", "call-follow-up", "weekly-report"],
 };
 
 /** For a business whose kind we can't tell. */
-export const DEFAULT_PACK: [string, string, string] = ["social-manager", "morning-brief", "ai-visibility"];
+export const DEFAULT_PACK: [string, string, string] = ["morning-brief", "inbox-answers", "booking-assistant"];
 
 // Words a business's own description uses, for each kind. Checked in this order, so a tie goes to the more specific
 // kind ("insurance agency" is insurance, not an agency).

@@ -17,6 +17,10 @@ export type Route =
   | { page: "integrations" }
   | { page: "memory" }
   | { page: "meetings" }
+  | { page: "inbox" }
+  // Email Writer: replies ready to send, and what Telos knows about how you write.
+  | { page: "writer" }
+  | { page: "scheduling" }
   | { page: "spaces"; id: string | null }
   | { page: "approvals"; id: number | null }
   | { page: "settings"; tab: SettingsTab }
@@ -26,12 +30,10 @@ export type Route =
   // The staff console. Its routes answer 404 to anyone who isn't staff (src/lib/staff.ts).
   | { page: "staff"; id: string | null };
 
-/** What Telos works on, each on a page that cards in the chat and search open. */
+/** Other work Telos can do. These pages have no place in the menu or search. Cards in the chat open them. */
 export const WORK = {
   goals: { title: "Goals", sub: "What you're working toward, and how it's going." },
   leads: { title: "Leads", sub: "People who might buy, and the next step with each one." },
-  replies: { title: "Customer replies", sub: "Answers Telos wrote for you. Nothing goes out until you say yes." },
-  calendar: { title: "Calendar", sub: "Your meetings, and invites waiting for your approval." },
   campaigns: { title: "Campaigns", sub: "Emails to your list. Telos writes them, and you press send." },
   posts: { title: "Posts", sub: "Your social calendar, with posts waiting for your approval." },
   visibility: { title: "Visibility", sub: "How people find you on Google and in AI answers." },
@@ -45,15 +47,15 @@ const isWork = (v: string): v is WorkPage => Object.hasOwn(WORK, v);
 const OLD_TEAM: Record<string, Route> = Object.fromEntries(
   (
     [
-      ["goals", "chief", "alexander", "athena"],
-      ["leads", "sales", "midas", "hermes"],
-      ["replies", "support", "irene", "hestia"],
-      ["calendar", "forms", "cleo", "hora"],
-      ["campaigns", "email", "cyrus", "iris"],
-      ["posts", "social", "leo", "aphrodite"],
-      ["visibility", "seo", "theseus", "artemis"],
-    ] as [WorkPage, ...string[]][]
-  ).flatMap(([work, ...names]) => names.map((n) => [n, { page: "work", work } as Route])),
+      [{ page: "work", work: "goals" }, "chief", "alexander", "athena"],
+      [{ page: "work", work: "leads" }, "sales", "midas", "hermes"],
+      [{ page: "writer" }, "support", "irene", "hestia"],
+      [{ page: "scheduling" }, "forms", "cleo", "hora"],
+      [{ page: "work", work: "campaigns" }, "email", "cyrus", "iris"],
+      [{ page: "work", work: "posts" }, "social", "leo", "aphrodite"],
+      [{ page: "work", work: "visibility" }, "seo", "theseus", "artemis"],
+    ] as [Route, ...string[]][]
+  ).flatMap(([route, ...names]) => names.map((n) => [n, route])),
 );
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -135,6 +137,8 @@ export function parseRoute(path: string): Route {
   if (p === "/settings/billing") return { page: "billing" };
   if (p === "/use-cases") return { page: "useCases" };
   if (p === "/chats") return { page: "chats" };
+  if (p === "/writer" || p === "/work/replies") return { page: "writer" };
+  if (p === "/scheduling" || p === "/work/calendar") return { page: "scheduling" };
   const work = /^\/work\/([a-z]+)$/.exec(p);
   if (work && isWork(work[1])) return { page: "work", work: work[1] };
   const old = /^\/team\/([a-z]+)$/i.exec(p)?.[1].toLowerCase();
@@ -152,6 +156,7 @@ export function parseRoute(path: string): Route {
   if (p === "/automations" || p === "/routines" || p === "/jobs") return { page: "automations" };
   if (p === "/memory") return { page: "memory" };
   if (p === "/meetings") return { page: "meetings" };
+  if (p === "/inbox") return { page: "inbox" };
   if (p === "/spaces") return { page: "spaces", id: null };
   const space = /^\/spaces\/([^/]+)$/.exec(p);
   if (space && UUID.test(space[1])) return { page: "spaces", id: space[1].toLowerCase() };
@@ -179,6 +184,9 @@ export function routePath(r: Route): string {
   if (r.page === "integrations") return "/integrations";
   if (r.page === "memory") return "/memory";
   if (r.page === "meetings") return "/meetings";
+  if (r.page === "inbox") return "/inbox";
+  if (r.page === "writer") return "/writer";
+  if (r.page === "scheduling") return "/scheduling";
   if (r.page === "spaces") return r.id ? `/spaces/${r.id}` : "/spaces";
   if (r.page === "approvals") return r.id ? `/approvals/${r.id}` : "/approvals";
   if (r.page === "staff") return r.id ? `/staff/${r.id}` : "/staff";

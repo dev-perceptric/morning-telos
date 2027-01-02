@@ -16,7 +16,7 @@ export function T({ kind = "body", tone = "ink", style, ...p }: TextProps & { ki
 const ICONS = {
   refresh: ["arrow.clockwise", "refresh"], gear: ["gearshape", "settings"], send: ["arrow.up", "arrow_upward"], stop: ["stop.fill", "stop"], mic: ["mic.fill", "mic"],
   plus: ["plus", "add"], clock: ["clock.arrow.circlepath", "history"], check: ["checkmark", "check"], chevron: ["chevron.right", "chevron_right"], out: ["arrow.up.right.square", "open_in_new"],
-  close: ["xmark", "close"], trash: ["trash", "delete"], pen: ["square.and.pencil", "edit_square"], person: ["person.2", "group"], share: ["square.and.arrow.up", "share"],
+  close: ["xmark", "close"], trash: ["trash", "delete"], pen: ["square.and.pencil", "edit_square"], tray: ["tray", "inbox"], person: ["person.2", "group"], share: ["square.and.arrow.up", "share"],
   lock: ["lock", "lock"], bell: ["bell", "notifications"], spark: ["sparkles", "auto_awesome"],
 } satisfies Record<string, [SFSymbol, AndroidSymbol]>;
 export type IconName = keyof typeof ICONS;

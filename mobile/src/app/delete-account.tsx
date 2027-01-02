@@ -40,7 +40,7 @@ export default function DeleteAccount() {
     <ScrollView automaticallyAdjustKeyboardInsets keyboardShouldPersistTaps="handled" style={{ backgroundColor: c.group }} contentContainerStyle={{ padding: 20, paddingTop: pad.top + 8, paddingBottom: pad.bottom + 24, gap: 20 }}>
       <View style={{ flexDirection: "row" }}><Btn small kind="quiet" disabled={busy} onPress={() => void close()}>Cancel</Btn></View>
       <T kind="title" accessibilityRole="header">Delete account</T>
-      <T tone="mute">{owned.length ? "You own the workspace below. It goes first, along with everything in it, for everyone who uses it. Its paid plan is canceled too." : "This deletes your sign-in and your own settings for good. Work you did in someone else's workspace stays with them."}</T>
+      <T tone="mute">{owned.length ? "You own the workspace below. It goes first, along with everything in it, for everyone who uses it. Its paid plan is canceled too." : "This deletes your sign-in, your connected inbox and your own settings for good. Work you did in someone else's workspace stays with them."}</T>
       {owned.length ? (
         owned.map((w) => <Owned key={w.id} w={w} onGone={() => setGone((g) => [...g, w.id])} />)
       ) : (

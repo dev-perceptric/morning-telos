@@ -4,17 +4,54 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { inPieces } from "../src/lib/chunks.ts";
 import { dayOnPhone } from "../src/lib/clock.ts";
-import { leave } from "../src/lib/leave.ts";
+import { beforeSignOut, holder, leave } from "../src/lib/hold.ts";
+import { inboxTitle } from "../src/lib/people.ts";
 import { setUpOnce } from "../src/lib/setup.ts";
 
 const { answered, Dropped, merge, putBack, readPage, readReply, withPart, PAGE } = await import("../src/lib/chat.ts");
 
 // ─────────────── signing out ───────────────
-test("signing out takes back this phone's alerts first, and goes on with no connection", async () => {
+const never = { set: () => 0, clear: () => {} };
+
+test("signing out sends the held reply first, while the person can still send", async () => {
   const log: string[] = [];
+  const outbox = holder<string>(async (j) => {
+    await new Promise((r) => setTimeout(r, 5));
+    log.push(j);
+    return true;
+  }, never);
+  const off = beforeSignOut(outbox.flush);
+  outbox.hold("reply");
   await leave(async () => void log.push("phone"), async () => void log.push("out"));
-  await leave(async () => { throw new Error("offline"); }, async () => void log.push("out"));
-  assert.deepEqual(log, ["phone", "out", "out"]);
+  assert.deepEqual(log, ["reply", "phone", "out"]);
+  off();
+});
+
+test("a reply that doesn't go keeps the person signed in once; the next press signs out", async () => {
+  const log: string[] = [];
+  const outbox = holder<string>(async () => false, never);
+  const off = beforeSignOut(outbox.flush);
+  outbox.hold("reply");
+  const go = () => leave(async () => { throw new Error("offline"); }, async () => void log.push("out"));
+  await assert.rejects(go(), /didn't send/);
+  assert.deepEqual(log, []);
+  await go();
+  assert.deepEqual(log, ["out"]);
+  off();
+});
+
+test("signing out waits for a reply that is already on its way", async () => {
+  const log: string[] = [];
+  let arrive = (_: boolean) => {};
+  const outbox = holder<string>(() => new Promise<boolean>((r) => (arrive = r)).then((ok) => (log.push("sent"), ok)), never);
+  const off = beforeSignOut(outbox.flush);
+  outbox.hold("reply");
+  void outbox.flush();
+  const gone = leave(async () => {}, async () => void log.push("out"));
+  arrive(true);
+  await gone;
+  assert.deepEqual(log, ["sent", "out"]);
+  off();
 });
 
 // ─────────────── setting up ───────────────
@@ -90,6 +127,13 @@ test("a sign-in saved by the version before this one still opens, and is replace
   await store.setItem("k", "new");
   assert.equal(await store.getItem("k"), "new");
   assert.equal(m.size, 2);
+});
+
+// ─────────────── the inbox headline ───────────────
+test("an inbox that didn't load never says it's all caught up", () => {
+  assert.equal(inboxTitle(0, false), "You're all caught up");
+  assert.equal(inboxTitle(0, true), "We couldn't load your inbox");
+  assert.equal(inboxTitle(2, true), "2 emails need a reply");
 });
 
 // ─────────────── chat ───────────────

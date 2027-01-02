@@ -97,7 +97,7 @@ export default function SignIn() {
     <Ground tone="clay">
     <KeyboardAvoidingView behavior="padding" style={{ flex: 1 }}>
       <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1 }}>
-        <Stage tone="clay" title={step === "code" ? "Check your email" : "Your meeting notes, written for you"} sub={step === "code" ? `We sent a code to ${to}. It may take a minute to arrive.` : "Record a meeting and Telos writes the notes. You can ask it anything about your business, too."}>
+        <Stage tone="clay" title={step === "code" ? "Check your email" : "Your inbox, organized every day"} sub={step === "code" ? `We sent a code to ${to}. It may take a minute to arrive.` : "Telos sorts your email and drafts replies in your writing style. You review each one before you send it."}>
           <View style={{ alignItems: "center" }}><Figure name={step === "code" ? "plane" : "mailbox"} width={Math.min(300, height * 0.36)} zoom={1.2} plays={4} /></View>
         </Stage>
         <View style={{ flexGrow: 1, backgroundColor: c.bg, paddingHorizontal: 24, paddingBottom: pad.bottom + 24, gap: 20 }}>

@@ -1,12 +1,13 @@
 "use client";
 
-// Telos's Calendar tab: the business's meetings, busy time and Telos's waiting invites on one calendar, one drawer for
-// any meeting, and her booking rules on the Settings tab. The data and the rules are in src/lib/formsWork.ts and
+// The Scheduling Assistant: the business's meetings, busy time and Telos's waiting invites on one calendar, one drawer for
+// any meeting, and the booking rules under it. The data and the rules are in src/lib/formsWork.ts and
 // src/lib/booking.ts.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { useEffect, useMemo, useState } from "react";
 import { ApprovalFailed, approveAll } from "@/lib/approvals";
 import { bookingProblem, cleanBooking, DAY_NAMES, GAPS, LENGTHS, type Booking } from "@/lib/booking";
+import { can } from "@/lib/workspace";
 import { fromInputs, inputsOf, sameDay, startOfDay, step, timeOf, viewDays, viewTitle, weekStart } from "@/lib/calendar";
 import { appName } from "@/lib/composio/catalog";
 import type { Meeting } from "@/lib/formsWork";
@@ -14,7 +15,7 @@ import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, decideApproval, getApi, message, navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { Drawer, ErrorText, Notice } from "./ui";
+import { Drawer, ErrorText, Notice, PageHead } from "./ui";
 
 type Data = { source: "googlecalendar" | "calendly" | null; lost: string[]; meetings: Meeting[]; summary: string | null; error?: string | null };
 
@@ -359,7 +360,18 @@ function MeetingDrawer({
   );
 }
 
-/** Telos's booking rules on her Settings tab. Owners and admins change them; everyone else sees them. */
+/** The Scheduling Assistant: meetings and invites, then the hours Telos may book in. */
+export function SchedulingPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Workspace; onAsk: (text?: string) => void }) {
+  return (
+    <>
+      <PageHead title="Scheduling Assistant" sub="Telos finds a time and writes the invite. You approve it before it goes out." />
+      <HoraMeetings sb={sb} ws={ws} editor={can(ws.role, "chat")} onAsk={onAsk} />
+      <BookingRules sb={sb} ws={ws} admin={can(ws.role, "changeTeam")} />
+    </>
+  );
+}
+
+/** Telos's booking rules, on the Scheduling Assistant. Owners and admins change them; everyone else sees them. */
 export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Workspace; admin: boolean }) {
   const [rules, setRules] = useState<Booking | null>(null);
   const [settings, setSettings] = useState<Record<string, unknown>>({});

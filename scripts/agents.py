@@ -18,6 +18,32 @@ JOBS = [
     ("automations", "Builds automations", "Turns a job you do often into one that runs itself.", "ai-automation-builder", "dominoes", "Automations"),
 ]
 
+# The seven features, in the order of the app's menu (web/src/lib/menu.ts): key (also its place on /ai-employees/), name,
+# one line, drawing, what it does in three points, the apps it uses, and its own page if it has one. The menu, the
+# homepage, the pricing page and /ai-employees/ all read this.
+FEATURES = [
+    ("chief-of-staff", "Chief of Staff", "Ask anything about your inbox, meetings and apps.", "lighthouse",
+     ("Answers from your own email, meetings and numbers", "A plan for the day, before it starts", "Jobs done in your apps, with your approval"), ("Google Calendar", "Gmail", "QuickBooks"), "ai-chief-of-staff"),
+    ("inbox", "Inbox", "Your email, sorted by what needs you.", "mailbox",
+     ("A clear label on each new email", "The ones that need an answer come first", "Each inbox stays private to its owner"), ("Gmail", "Outlook"), None),
+    ("email-writer", "Email Writer", "Replies drafted the way you write.", "pen",
+     ("Learns your style from your sent email", "Drafts wait in the thread, in your own inbox", "You read it, change it and press Send"), ("Gmail", "Outlook"), None),
+    ("note-taker", "Note Taker", "Meeting notes with the to-dos pulled out.", "book",
+     ("Notes from your recorded Zoom calls", "Each to-do, and who it belongs to", "A follow-up email, ready for your approval"), ("Zoom", "Google Calendar"), None),
+    ("scheduling-assistant", "Scheduling Assistant", "Meetings booked without the back-and-forth.", "calendar",
+     ("Open times from your real calendar", "Invites written for you to approve", "Booking hours and breaks you set"), ("Google Calendar", "Calendly"), "ai-scheduling-assistant"),
+    ("automations", "Automations", "Recurring tasks that run by themselves.", "dominoes",
+     ("Built from a chat, in your words", "Tested before it goes live", "Runs on a schedule, or when something happens"), ("Google Sheets", "HubSpot", "Slack"), "ai-automation-builder"),
+    ("spaces", "Spaces", "One shared view of every client.", "table",
+     ("Emails, meetings and to-dos in one place", "Your whole team sees the same history", "Ask a question and catch up fast"), ("Gmail", "Google Calendar", "Slack"), None),
+]
+
+
+def feature_url(f):
+    """A feature's own page, or its part of the page that lists them all."""
+    return f"/ai-employees/{f[6]}/" if f[6] else f"/ai-employees/#{f[0]}"
+
+
 AGENTS = [
     dict(
         key="planning", service_type="AI chief of staff",
@@ -123,7 +149,7 @@ AGENTS = [
             ("What does it connect to?", "Gmail or Outlook for email, Zendesk for tickets, Slack for your team, and Notion or Google Drive for your docs."),
             ("What happens with refunds and complaints?", "They come straight to you, with a note on who wrote, what they want and why it needs you. You write to them yourself."),
             ("Do I approve replies first?", "Yes. Every reply comes to you for approval until you choose autopilot."),
-            ("Can it reply the moment an email arrives?", "It reads your email when you ask, or at the times you choose, such as every weekday at 8. The drafts are ready for you then, and each one waits for your approval."),
+            ("Can it reply the moment an email arrives?", "It checks for new mail every few minutes and gets drafts ready in your Inbox. A reply goes out from there when you press Send."),
         ],
         final="Ask Telos what came in overnight. It&rsquo;ll sort it, draft the easy replies and show you the ones that need you.",
     ),

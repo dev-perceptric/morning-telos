@@ -1,16 +1,14 @@
 "use client";
 
-// The pages behind Telos's work: goals, leads, customer replies, calendar, campaigns, posts and visibility. They have
-// no place in the menu. Cards in the chat, Spaces and search open them (src/lib/routes.ts WORK).
+// The pages behind Telos's work: goals, leads, campaigns, posts and visibility. They have no place in the
+// menu or search. Cards in the chat and Spaces open them (src/lib/routes.ts WORK).
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { WORK, type WorkPage as Work } from "@/lib/routes";
 import { can } from "@/lib/workspace";
 import { IrisCampaigns } from "./Campaigns";
 import { AthenaGoals } from "./Goals";
-import { HestiaInbox } from "./Inbox";
 import { HermesLeads } from "./Leads";
-import { HoraMeetings } from "./Meetings";
 import { navigate } from "./nav";
 import { SocialPosts } from "./Posts";
 import type { Workspace } from "./Settings";
@@ -29,10 +27,6 @@ export function WorkPage({ sb, ws, work, onAsk }: { sb: SupabaseClient; ws: Work
         <AthenaGoals {...p} />
       ) : work === "leads" ? (
         <HermesLeads {...p} />
-      ) : work === "replies" ? (
-        <HestiaInbox {...p} />
-      ) : work === "calendar" ? (
-        <HoraMeetings {...p} />
       ) : work === "campaigns" ? (
         <IrisCampaigns {...p} onSettings={() => navigate("/settings/telos")} />
       ) : work === "posts" ? (

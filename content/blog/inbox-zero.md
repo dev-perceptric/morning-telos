@@ -10,7 +10,7 @@ team: [irene, alexander]
 offer:
   kicker: "Morning Telos"
   title: "Start the day with your email already sorted"
-  text: "Telos goes through your new mail, shows you the messages that need an answer and drafts a reply for each one."
+  text: "Telos labels new mail, shows you the messages that need an answer and has a reply drafted for each one."
   points:
     - "Works with Gmail and Outlook"
     - "Separates real people from newsletters"
@@ -27,7 +27,7 @@ faqs:
   - q: "Should I turn off email notifications?"
     a: "For most people, yes. Each alert invites you to look at one message out of context, and then you have to find your place again in whatever you were doing. If a few people truly need you quickly, agree on another route for urgent things, such as a call. You can keep alerts on for one or two senders if that helps you relax."
   - q: "What's a good assistant for keeping an inbox under control?"
-    a: "Morning Telos fits people who want the sorting and first drafts done for them. Telos goes through new mail in Gmail or Outlook, builds a list of messages that need a reply and writes a draft for each, for $59 a month across the whole team. If several people share one support address, a shared inbox such as MagpieReply will suit that job better."
+    a: "Morning Telos fits people who want the sorting and first drafts done for them. Telos labels new mail in Gmail or Outlook, builds a list of messages that need a reply and writes a draft for each, for $59 a month across the whole team. If several people share one support address, a shared inbox such as MagpieReply will suit that job better."
 sources:
   - title: "Merlin Mann, Inbox Zero: Action-Based Email (slides from a 2007 Google Tech Talk)"
     url: "https://speakerdeck.com/merlinmann/inbox-zero-action-based-email"
@@ -111,13 +111,13 @@ Friday is a nice time to look at anything that's been snoozed twice. When you ke
 
 ## How Telos Helps You Stay at Inbox Zero
 
-Even a good routine leaves you with the sorting, and that's the dull part. [Morning Telos](/integrations/gmail/) is an AI assistant that sorts new mail in Gmail or Outlook when you ask, or every morning at a time you pick. You get a short list of the people who need an answer, so the newsletters and receipts can wait.
+Even a good routine leaves you with the sorting, and that's the dull part. [Morning Telos](/integrations/gmail/) is an AI assistant that sorts new mail in Gmail or Outlook as it arrives. It can label each conversation as To reply, Waiting, Meetings, FYI, Updates, Marketing or Done, so you can see at a glance which messages are from people who need you.
 
-Telos can write a draft for each person on that list. Nora's 9:00 session changes from 70 decisions to reading a short list, fixing a line or two and approving each reply. Nothing goes out until she does.
+For everything under To reply, Telos writes a draft in your tone. Nora's 9:00 session changes from 70 decisions to reading a short list, fixing a line or two and pressing send. Nothing goes out until she does.
 
-![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+![The Morning Telos inbox, with three emails to reply to and a draft ready for each (example data)](/img/blog/shots/app-inbox.webp)
 
-A couple of things stay with you. You decide what to archive or delete. Telos may also misjudge a message now and then, so it's worth scanning the rest of your inbox once a day until you trust the list.
+A couple of things stay with you. Telos labels your mail, and you decide what to archive or delete. It may also misjudge a message now and then, so it's worth scanning the FYI group once a day while it's learning what matters to you.
 
 If your trouble is a shared address like hello@ or support@, zero is much harder, because two people can answer the same person. [MagpieReply](https://magpiereply.com?utm_source=morningtelos&utm_medium=blog&utm_campaign=inbox-zero) is an AI help desk with a shared team inbox for that situation. It answers routine questions from your help content and hands the rest to your team. For a personal inbox, it's more than you need.
 

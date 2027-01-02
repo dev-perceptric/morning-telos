@@ -96,8 +96,8 @@ export const CARD_LINKS = {
   pages: "/automations",
   visibility: "/work/visibility",
   posts: "/work/posts",
-  calendar: "/work/calendar",
-  inbox: "/work/replies",
+  calendar: "/scheduling",
+  inbox: "/writer",
   goals: "/work/goals",
 } as const;
 export type CardLink = keyof typeof CARD_LINKS;

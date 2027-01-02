@@ -1,6 +1,6 @@
 "use client";
 
-// Settings, Telos: turn it on or off, how it makes changes (ask first or on autopilot), when it may book meetings and
+// Settings, Telos: turn it on or off, how it makes changes (ask first or on autopilot) and
 // how campaigns go out. Saved in agent_prefs as the signed-in person, so row level security decides who may change it.
 
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -9,7 +9,6 @@ import { LEAD } from "@/lib/team";
 import { can } from "@/lib/workspace";
 import { MailingSettings } from "./Campaigns";
 import { Face } from "./Chat";
-import { BookingRules } from "./Meetings";
 import type { Workspace } from "./Settings";
 import { ErrorText, Section, Switch } from "./ui";
 
@@ -83,7 +82,6 @@ export function TelosSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
         </div>
         {admin ? null : <p className="hint-s">Owners and admins can change this.</p>}
       </Section>
-      <BookingRules sb={sb} ws={ws} admin={admin} />
       <MailingSettings sb={sb} ws={ws} admin={admin} editor={editor} />
     </>
   );

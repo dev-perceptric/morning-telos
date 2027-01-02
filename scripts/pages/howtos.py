@@ -134,7 +134,7 @@ RECIPES = [
       "After a few days, tell Telos what you keep changing, like \"I never write Best regards.\" It remembers how you like things.",
       "Telos doesn't know what you agreed on the phone. Add it in one line, and the draft will be right.",
       ["Only answer customers.", "Keep every reply under four lines.", "Suggest two times from my calendar when someone wants to meet."],
-      [("Will Telos send emails without asking?", "It drafts and waits for your approval. You choose if and when a kind of email goes on autopilot."), ("Can my teammates see my inbox?", "Everyone in your workspace shares the accounts you connect, so a teammate can ask Telos about email in this one. Many teams connect a shared address for that reason.")], "every weekday at 8am"),
+      [("Will Telos send emails without asking?", "It drafts and waits for your approval. You choose if and when a kind of email goes on autopilot."), ("Can my teammates see my inbox?", "Your inbox is private to you, even in a shared workspace.")], "every weekday at 8am"),
     R("unanswered", "Email", "How to find emails you forgot to answer in {app}", MAIL, (r"mail|message|thread", None),
       "Look at my {app} from the last 14 days. Find emails where someone asked me something and I never replied. List the most important ones first, with one line on what they need.",
       "Six slipped by. {a} is waiting on a price.",

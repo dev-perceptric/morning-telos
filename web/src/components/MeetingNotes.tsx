@@ -72,7 +72,7 @@ export function MeetingNotesPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace
 
   return (
     <>
-      <PageHead title="Meetings" sub="Notes from your calls: a short summary, the to-dos and who does them, and a follow-up email for your approval.">
+      <PageHead title="Note Taker" sub="Notes from your calls: a short summary, the to-dos and who does them, and a follow-up email for your approval.">
         {editor ? (
           <button type="button" className="btn" onClick={() => setAdding(true)}>
             <Icon name="plus" small />

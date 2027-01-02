@@ -13,7 +13,7 @@ offer:
   text: "Telos works from the apps you connect, and emails and posts wait for approval before they go out."
   points:
     - "One price covers everyone you work with"
-    - "A role for each teammate"
+    - "Each person's inbox stays private to them"
     - "Works in the app or in Slack"
     - "Free for 14 days, with no card"
   cta: "Start your free trial"
@@ -152,7 +152,7 @@ A shared assistant is usually safer, because the account belongs to the company 
 
 The first row is the one nobody sees on a report, because it's spread across personal cards. The Claude Team plan is $20 a seat if you pay yearly, and it's a lovely choice for people who write and research most of the day.
 
-[Morning Telos](/) approaches it from the work side. Telos connects to the company's email, calendar and other apps, learns your policies once, and then drafts replies, follow-ups and reports from them. Emails and posts wait for approval before they go out. Each person gets a role, and the team shares the connected apps and what Telos knows about the business.
+[Morning Telos](/) approaches it from the work side. Telos connects to the company's email, calendar and other apps, learns your policies once, and then drafts replies, follow-ups and reports from them. Emails and posts wait for approval before they go out. Each person's inbox stays private to them, while the team shares what Telos knows about the business.
 
 ![Telos in Morning Telos listing what came up in a Slack channel and what still needs an answer (example data)](/img/blog/shots/app-slack-recap.webp)
 

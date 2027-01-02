@@ -1,4 +1,4 @@
-// The app's menu: Chats, Spaces and Automations, then Settings. A place with more than one page shows them as
+// The app's menu: one place for each feature, then Settings. A place with more than one page shows them as
 // tabs on top (src/components/App.tsx). Every page keeps its own address, so old links and emails still work.
 import type { Route } from "./routes.ts";
 
@@ -8,10 +8,13 @@ export type MenuTab = { page: Page; label: string; path: string; count?: boolean
 /** One place in the menu. `icon` is a name from src/components/icons.tsx. */
 export type MenuItem = { id: string; label: string; path: string; icon: string; tabs: MenuTab[] };
 
+/** A place with one page. */
+const one = (page: Page, label: string, path: string, icon: string): MenuItem => ({ id: page, label, path, icon, tabs: [{ page, label, path }] });
+
 const PLACES: MenuItem[] = [
   {
     id: "chats",
-    label: "Chats",
+    label: "Chief of Staff",
     path: "/",
     icon: "message",
     tabs: [
@@ -20,28 +23,23 @@ const PLACES: MenuItem[] = [
       { page: "approvals", label: "Needs your approval", path: "/approvals", count: true },
     ],
   },
-  {
-    id: "spaces",
-    label: "Spaces",
-    path: "/spaces",
-    icon: "team",
-    tabs: [
-      { page: "spaces", label: "Spaces", path: "/spaces" },
-      { page: "meetings", label: "Meetings", path: "/meetings" },
-    ],
-  },
-  { id: "automations", label: "Automations", path: "/automations", icon: "bolt", tabs: [{ page: "automations", label: "Automations", path: "/automations" }] },
+  one("inbox", "Inbox", "/inbox", "mail"),
+  one("writer", "Email Writer", "/writer", "edit"),
+  one("meetings", "Note Taker", "/meetings", "mic"),
+  one("scheduling", "Scheduling Assistant", "/scheduling", "calendar"),
+  one("automations", "Automations", "/automations", "bolt"),
+  one("spaces", "Spaces", "/spaces", "team"),
   // Settings has its own list of sections. Integrations, Knowledge, Memory and Billing are some of them.
-  { id: "settings", label: "Settings", path: "/settings", icon: "gear", tabs: [{ page: "settings", label: "Settings", path: "/settings" }] },
+  one("settings", "Settings", "/settings", "gear"),
 ];
 
-const STAFF_PLACE: MenuItem = { id: "staff", label: "Staff", path: "/staff", icon: "shield", tabs: [{ page: "staff", label: "Staff", path: "/staff" }] };
+const STAFF_PLACE = one("staff", "Staff", "/staff", "shield");
 
 /** The menu this person sees. */
 export const menuFor = (staff: boolean): MenuItem[] => (staff ? [...PLACES, STAFF_PLACE] : PLACES);
 
 /** The phone's bottom bar shows these, and More holds the rest. */
-const PHONE_BAR = new Set(["chats", "spaces", "automations"]);
+const PHONE_BAR = new Set(["chats", "inbox", "writer", "automations"]);
 export function phoneMenu(items: MenuItem[]): { bar: MenuItem[]; more: MenuItem[] } {
   return { bar: items.filter((i) => PHONE_BAR.has(i.id)), more: items.filter((i) => !PHONE_BAR.has(i.id)) };
 }

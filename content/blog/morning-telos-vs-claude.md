@@ -50,7 +50,7 @@ You'll also see how to connect the two, which may turn out to be the best answer
 | Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-claude) for the whole team | Free, or [Pro at $20/month](https://claude.com/pricing) for one person |
 | Free plan or trial | 14-day free trial, no card | Free plan with usage limits |
 | Documents and slides | Reads and updates files in your connected apps | Creates and edits them with you |
-| Email | Sorts Gmail or Outlook and drafts replies when you ask, or on a schedule | Searches, drafts, and sends when you ask |
+| Email | Sorts Gmail or Outlook and drafts replies as mail arrives | Searches, drafts, and sends when you ask |
 | Approval | On from the start | Asks by default, depending on the mode you use |
 | Use in Slack | Included | Team and Enterprise plans |
 | Coding tools | No | Claude Code on paid plans |
@@ -97,7 +97,7 @@ Morning Telos learns about the company. It reads your website for your services 
 
 Claude's Gmail connector can search, draft, reply, and label messages, and it's available on every plan. You ask for something, and it helps. By default it checks with you before sending. In Auto mode it may act without asking, so choose Manual if you'd like to approve each email.
 
-Morning Telos keeps going between questions. Ask it once, and every morning it sorts the new mail, writes [drafts](/ai-employees/ai-customer-support/) for the messages that need a reply, and leaves them for you to approve. The difference is a bit like asking a friend to help with your letters and having someone who opens the post each morning.
+Morning Telos keeps going between questions. It sorts new mail as it arrives, puts [drafts](/ai-employees/ai-customer-support/) beside the messages that need a reply, and leaves them for you to approve. The difference is a bit like asking a friend to help with your letters and having someone who opens the post each morning.
 
 **Better fit:** Claude, for a delicate email you want to get exactly right. Morning Telos, for the thirty ordinary ones.
 

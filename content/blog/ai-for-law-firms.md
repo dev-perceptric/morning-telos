@@ -146,7 +146,7 @@ That can feel like being punished for efficiency. California's guidance suggests
 
 Morning Telos is an AI assistant for the whole company, and in a law firm it suits the front office. Telos sorts Gmail or Outlook, drafts replies, books meetings and follows up with inquiries that went silent. Messages wait for a person's approval, and a law firm should keep it that way.
 
-![Telos lists three emails that need an answer and drafts a reply to approve, in the Morning Telos app (example data)](/img/blog/shots/app-email-replies.webp)
+![The Morning Telos inbox with sorted emails and a drafted reply waiting to be sent (example data)](/img/blog/shots/app-inbox.webp)
 
 Our Boise firm would begin small. It would connect the intake address, leave the lawyers' own mailboxes out, and give Telos the office hours, the consultation fee and the list of questions it may ask. Morning Telos says in its [privacy policy](/privacy/) that it doesn't use customer data to train AI models. That answers one of your vendor questions, and you'd still want to go through the others before any client information is involved.
 

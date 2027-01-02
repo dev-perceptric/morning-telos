@@ -14,7 +14,7 @@ offer:
   points:
     - "No special prompts to learn"
     - "Drafts wait for your okay"
-    - "Ask in the app or in Slack"
+    - "Your inbox stays private to you"
     - "Free for 14 days, with no card"
   cta: "Start your free trial"
 faqs:

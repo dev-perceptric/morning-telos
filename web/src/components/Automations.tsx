@@ -37,7 +37,7 @@ const IDEAS = [
   { icon: "mail", title: "Sort my inbox each morning", ask: "Every weekday at 8 AM, look at my inbox and list what needs a reply." },
   { icon: "team", title: "Follow up with new leads", ask: "When a new form entry comes in, add the lead to my list and draft a reply for me." },
   { icon: "chart", title: "Send me a weekly report", ask: "Every Friday at 4 PM, write me a report on how the week went." },
-  { icon: "message", title: "Plan next week's posts", ask: "Every Thursday at 10 AM, draft 3 posts for next week and leave them for my approval." },
+  { icon: "calendar", title: "Plan my day", ask: "Every weekday at 7 AM, tell me about today's meetings and the emails to answer first." },
 ] as const;
 
 /** The app to open (?connect=gmail) or the line the way back from a sign-in page left, read once and then cleared. */

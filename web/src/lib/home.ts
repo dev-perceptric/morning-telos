@@ -89,16 +89,15 @@ export const MAIL_APPS = ["gmail", "outlook"] as const;
 export const CALENDAR_APPS = ["googlecalendar", "calendly"] as const;
 
 export type SetupRow = {
-  key: "knowledge" | "social" | "email" | "calendar";
+  key: "knowledge" | "inbox" | "email" | "calendar";
   title: string;
   text: string;
   /** App logos on the row, first one biggest. None on the Knowledge row, which has our own icon. */
   logos: string[];
   /**
-   * What Connect does: open the social accounts' connect page, open one app's sign-in (one button per app), or go
-   * to a page of the app.
+   * What Connect does: open one app's sign-in (one button per app), or go to a page of the app.
    */
-  connect: { kind: "social" } | { kind: "apps"; apps: string[] } | { kind: "page"; path: string };
+  connect: { kind: "apps"; apps: string[] } | { kind: "page"; path: string };
 };
 
 /** What Home knows about the workspace's connections. */
@@ -107,8 +106,8 @@ export type SetupState = {
   canConnect: boolean;
   /** Someone added a doc to Knowledge. The one we make from the website doesn't count. */
   taught: boolean;
-  /** Social accounts the workspace has, working or not. */
-  socialAccounts: number;
+  /** This person connected their own inbox (the Inbox page). */
+  inbox: boolean;
   /** Apps with a connection, working or waiting for a new sign-in. */
   connected: readonly string[];
   /** Apps this server can connect right now. */
@@ -123,10 +122,10 @@ export function finishSetup(s: SetupState): SetupRow[] {
   const out: SetupRow[] = [];
   if (!s.taught)
     out.push({ key: "knowledge", title: "Teach Telos your business", text: "Your prices, hours and house rules, so nobody has to guess.", logos: [], connect: { kind: "page", path: "/knowledge/start" } });
-  if (!s.socialAccounts)
-    out.push({ key: "social", title: "Connect your social accounts", text: "Instagram, Facebook, LinkedIn and more, so Telos can post for you.", logos: ["instagram", "facebook", "linkedin"], connect: { kind: "social" } });
+  if (!s.inbox && ready(MAIL_APPS).length)
+    out.push({ key: "inbox", title: "Connect your inbox", text: "Telos sorts your own email and writes your replies. Only you can see it.", logos: [...MAIL_APPS], connect: { kind: "page", path: "/inbox" } });
   if (!has(MAIL_APPS) && ready(MAIL_APPS).length)
-    out.push({ key: "email", title: "Connect your email", text: "Gmail or Outlook, so Telos can work in your inbox.", logos: [...MAIL_APPS], connect: { kind: "apps", apps: ready(MAIL_APPS) } });
+    out.push({ key: "email", title: "Connect email for your team", text: "Gmail or Outlook, for chats and automations.", logos: [...MAIL_APPS], connect: { kind: "apps", apps: ready(MAIL_APPS) } });
   if (!has(CALENDAR_APPS) && ready(CALENDAR_APPS).length)
     out.push({ key: "calendar", title: "Connect your calendar", text: "So Telos can book meetings for you.", logos: [...CALENDAR_APPS], connect: { kind: "apps", apps: ready(CALENDAR_APPS) } });
   return out;
