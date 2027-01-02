@@ -138,7 +138,7 @@ These four are worth comparing, and each one fits a different gap.
 
 ### 1. Morning Telos
 
-Morning Telos is an AI assistant that one company shares across sales, customer email, meetings, and marketing. It learns your business from your website, [follows up on open quotes](/ai-employees/ai-sales-rep/), sorts Gmail or Outlook, and builds automations between 650+ apps. You talk to one assistant for all of it.
+Morning Telos is an AI assistant that one company shares across sales, customer email, meetings, and marketing. It learns your business from your website, [follows up on open quotes](/ai-employees/ai-sales-rep/), sorts Gmail or Outlook, and builds automations between 2,450+ apps. You talk to one assistant for all of it.
 
 ![Open quotes and a follow-up draft in the Morning Telos app (example data)](/img/blog/shots/app-open-quotes.webp)
 

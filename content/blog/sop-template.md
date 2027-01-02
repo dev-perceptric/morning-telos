@@ -19,7 +19,7 @@ offer:
   text: Paste your steps into a chat with Telos. It builds the parts your apps can handle, and you test the result before switching it on.
   points:
   - Built from your own written steps
-  - Works with 650+ apps
+  - Works with 2,450+ apps
   - Off until you turn it on
   - Emails wait for your approval
   cta: Start your free trial

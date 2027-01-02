@@ -27,7 +27,7 @@ offer:
   points:
   - Replies ready to check
   - Meetings booked and written up
-  - 650+ apps to connect
+  - 2,450+ apps to connect
   - 14-day free trial, no card
   cta: Start your free trial
 ---

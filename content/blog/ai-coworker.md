@@ -114,7 +114,7 @@ Credits differ from one company to the next, so 40,000 of one isn't ten times 4,
 
 ### Morning Telos
 
-[Morning Telos](/) is an AI assistant for the whole company. Telos learns your business, connects to 650+ apps and handles email, follow-ups, meetings, reports and automations from a chat or from Slack. Each client can have a Space, where shared emails, meetings and to-dos sit together. Emails and posts wait for your approval. It doesn't answer the phone or build websites, so you'd need other tools for those.
+[Morning Telos](/) is an AI assistant for the whole company. Telos learns your business, connects to 2,450+ apps and handles email, follow-ups, meetings, reports and automations from a chat or from Slack. Each client can have a Space, where shared emails, meetings and to-dos sit together. Emails and posts wait for your approval. It doesn't answer the phone or build websites, so you'd need other tools for those.
 
 ### Viktor
 

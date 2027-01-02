@@ -31,7 +31,7 @@ entries:
     - Repeat jobs run on the days you choose
     - [Morning brief](/ai-employees/ai-chief-of-staff/) with what matters today
     - [Books meetings](/ai-employees/ai-scheduling-assistant/) and drafts reminders
-    - Drafts replies in Gmail and Outlook
+    - Drafts replies for Gmail and Outlook
     - One flat price for the whole team
 
     **Cons**

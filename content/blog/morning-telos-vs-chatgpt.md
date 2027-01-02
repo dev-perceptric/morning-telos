@@ -97,7 +97,7 @@ Morning Telos gives the workspace one assistant. An owner or admin connects the 
 
 Both can work while you're away. ChatGPT's scheduled tasks can run a prompt at a set time or respond when a new Gmail message arrives. They're flexible, and they suit someone who enjoys writing clear instructions.
 
-Morning Telos builds an [automation](/ai-employees/ai-automation-builder/) from a sentence, such as "When someone fills in our quote form, add them to HubSpot and email me." You see the steps, run a test, and turn it on yourself. It connects to [650+ apps](/integrations/), including QuickBooks, Pipedrive, and Zendesk.
+Morning Telos builds an [automation](/ai-employees/ai-automation-builder/) from a sentence, such as "When someone fills in our quote form, add them to HubSpot and email me." You see the steps, run a test, and turn it on yourself. It connects to [2,450+ apps](/integrations/), including QuickBooks, Pipedrive, and Zendesk.
 
 **Better fit:** ChatGPT, for recurring research and personal reminders. Morning Telos, for steps that pass a customer from one app to the next.
 

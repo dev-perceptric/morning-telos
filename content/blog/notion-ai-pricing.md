@@ -23,7 +23,7 @@ offer:
   title: "Help for the work outside your docs"
   text: "Telos drafts the emails, books the meetings, and follows up on quotes, then waits for your OK."
   points:
-    - "Works across 650+ business apps"
+    - "Works across 2,450+ business apps"
     - "Connects to Notion too"
     - "One flat price for the team"
     - "14-day free trial, no card"

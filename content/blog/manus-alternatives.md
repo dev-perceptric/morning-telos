@@ -28,7 +28,7 @@ entries:
       - [Follows up with leads and open quotes](/ai-employees/ai-sales-rep/)
       - [Drafts replies to customer email](/ai-employees/ai-customer-support/)
       - [Builds automations from a chat](/ai-employees/ai-automation-builder/)
-      - One assistant for the whole team, across 650+ apps
+      - One assistant for the whole team, across 2,450+ apps
       - 14-day free trial without a card
 
       **Cons**

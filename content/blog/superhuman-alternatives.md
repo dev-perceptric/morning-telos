@@ -446,4 +446,4 @@ Superhuman makes email faster, and for some people that's exactly right. If you 
 
 If you'd rather have fewer emails waiting for you at all, choose an assistant that sorts, drafts, and follows up while you do the work people pay you for.
 
-[Morning Telos](/) does that inside the inbox you already use, for $59 a month across the whole team. You could [start a free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=superhuman-alternatives) tonight, and see tomorrow what a morning looks like when the first drafts are already there.
+[Morning Telos](/) does that with the Gmail or Outlook account you already use, for $59 a month across the whole team. You could [start a free trial](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=superhuman-alternatives) tonight, and see tomorrow what a morning looks like when the first drafts are already there.

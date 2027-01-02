@@ -50,7 +50,7 @@ You'll also find the prices, how each one counts usage, and what happens on the 
 | Best for | Teams that want the job and the writing done | People who like building, and teams with unusual apps |
 | Starting price | [$59/month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=morning-telos-vs-zapier) | [From $19.99/month billed yearly](https://zapier.com/pricing) |
 | Free plan or trial | 14-day free trial, no card | Free plan with 100 tasks a month |
-| Connected apps | 650+ | 10,000+ |
+| Connected apps | 2,450+ | 10,000+ |
 | Who builds the automation | Telos, from your description | You, with AI help if you want it |
 | What the price is based on | One flat price with monthly credits | The number of tasks you run |
 | Approval before messages go out | On from the start | You add it where you want it |
@@ -95,7 +95,7 @@ Morning Telos treats the writing as part of the job. It learns your business fro
 
 Zapier wins this one comfortably. With more than 10,000 apps, it probably supports your booking system, your trade software, and the tool only your accountant uses. Paid plans add webhooks too, which let you receive data from apps that aren't on the list.
 
-Morning Telos connects to 650+ apps, including Gmail, Outlook, Google Calendar, HubSpot, Pipedrive, Salesforce, QuickBooks, Zendesk, and Slack. You can [look through the list](/integrations/) before you sign up. If one rare app runs your business, check it first, because that answer may settle the whole question.
+Morning Telos connects to 2,450+ apps, including Gmail, Outlook, Google Calendar, HubSpot, Pipedrive, Salesforce, QuickBooks, Zendesk, and Slack. You can [look through the list](/integrations/) before you sign up. If one rare app runs your business, check it first, because that answer may settle the whole question.
 
 **Better fit:** Zapier for the number of apps. Morning Telos if you mostly use the popular ones.
 

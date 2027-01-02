@@ -30,7 +30,7 @@ entries:
 
     - Sorts email and [drafts customer replies](/ai-employees/ai-customer-support/)
     - Follows up on [open quotes and leads](/ai-employees/ai-sales-rep/)
-    - Connects to 650+ apps, including Slack
+    - Connects to 2,450+ apps, including Slack
     - Learns your services and prices from your website
     - One price for the whole team
 
@@ -443,7 +443,7 @@ faqs:
 - q: "Is Claude better than ChatGPT for work?"
   a: "Claude is often the better fit for long documents, careful editing, and code. ChatGPT is broader, with image making, voice chats, and a more generous free plan for short questions. Their team seats cost the same, at $20 a month billed yearly or $25 billed monthly, so you can choose by the type of work you do."
 - q: "Which ChatGPT alternative is best for a business that needs more than chat?"
-  a: "Morning Telos is made for that. Telos connects to more than 650 apps, sorts email, drafts replies, chases open quotes, and builds automations, and you approve what goes out. The whole team shares it for $59 a month. If you mainly want finished slide decks and research projects, Manus is the narrower tool to look at."
+  a: "Morning Telos is made for that. Telos connects to more than 2,450 apps, sorts email, drafts replies, chases open quotes, and builds automations, and you approve what goes out. The whole team shares it for $59 a month. If you mainly want finished slide decks and research projects, Manus is the narrower tool to look at."
 offer:
   kicker: "Morning Telos"
   title: "Help that carries on after the chat"

@@ -12,7 +12,7 @@ offer:
   title: "Start the day with your email already sorted"
   text: "Telos goes through your new mail, shows you the messages that need an answer and drafts a reply for each one."
   points:
-    - "Works inside Gmail and Outlook"
+    - "Works with Gmail and Outlook"
     - "Separates real people from newsletters"
     - "Drafts replies in your own tone"
     - "You check and send every message"

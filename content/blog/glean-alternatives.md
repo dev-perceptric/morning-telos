@@ -28,7 +28,7 @@ entries:
 
       - One [assistant](/ai-employees/ai-chief-of-staff/) for the whole company
       - Answers can turn into [follow-ups](/ai-employees/ai-sales-rep/) and tasks
-      - Connects with 650+ apps
+      - Connects with 2,450+ apps
       - Builds [automations](/ai-employees/ai-automation-builder/) from a plain request
       - Flat price for every teammate
 
@@ -350,7 +350,7 @@ offer:
   text: "Ask Telos. It checks your connected apps, answers, and helps with the next step. You approve what goes out."
   points:
     - "One price for the whole team"
-    - "Works with 650+ apps"
+    - "Works with 2,450+ apps"
     - "No sales call needed"
     - "14-day free trial, no card"
   cta: "Start your free trial"

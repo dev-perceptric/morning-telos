@@ -10,12 +10,12 @@ team:
 - cyrus
 manual:
   title: Writing the same invoice email again?
-  text: The details change and the message barely does. Telos can fill in the client, the job and the amount, then leave the email ready for you to send from your own inbox.
+  text: The details change and the message barely does. Telos can fill in the client, the job and the amount, then have the email ready for you to approve. It goes out from your own address.
   link_text: See how Telos works with QuickBooks
   link: /integrations/quickbooks/
 offer:
   kicker: Morning Telos
-  title: Invoice emails from your own inbox
+  title: Invoice emails from your own address
   text: Tell Telos which job is finished. It can draft the invoice email with the right names and dates, and it goes from your address after you approve.
   points:
   - Drafts for deposits, final bills and receipts

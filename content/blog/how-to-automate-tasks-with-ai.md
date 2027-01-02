@@ -13,7 +13,7 @@ offer:
   text: "Tell Telos what should happen and when. It builds the steps, runs a test with you and waits for you to turn it on."
   points:
     - "Built from a chat, in your own words"
-    - "Works with 650+ apps"
+    - "Works with 2,450+ apps"
     - "Off until you switch it on"
     - "Tells you which step needs attention"
   cta: "Start your free trial"

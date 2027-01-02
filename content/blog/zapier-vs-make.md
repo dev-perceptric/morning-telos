@@ -141,7 +141,7 @@ Morning Telos is an AI assistant for the whole company that builds automations f
 
 The bigger difference shows up in the reply itself. A guest who asks "Can you do gluten free for twelve of them?" needs an answer, and a fixed template won't have one. Telos can draft it from your notes, and you approve it before it goes.
 
-There are limits. Morning Telos connects to 650+ apps, fewer than either of these, and it doesn't answer phones or send texts. It costs [$59 a month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-make) for the whole team, so it earns its price when you use it for email and follow-ups as well.
+There are limits. Morning Telos connects to 2,450+ apps, fewer than either of these, and it doesn't answer phones or send texts. It costs [$59 a month](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-make) for the whole team, so it earns its price when you use it for email and follow-ups as well.
 
 👉 **[Try Morning Telos free for 14 days](https://chat.morningtelos.com/#signup?utm_source=article&utm_medium=zapier-vs-make)**
 

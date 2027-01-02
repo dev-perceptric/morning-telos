@@ -30,7 +30,7 @@ entries:
 
     - Sorts Outlook and Gmail and drafts replies
     - [Builds automations](/ai-employees/ai-automation-builder/) from a chat
-    - Connects to 650+ apps from many companies
+    - Connects to 2,450+ apps from many companies
     - Learns your products and prices from your website
     - No charge per person
 
@@ -371,7 +371,7 @@ entries:
   best_for: "Managers who want their calendar and inbox handled from a phone."
 faqs:
 - q: "What is the best Microsoft Copilot alternative?"
-  a: "Morning Telos is our pick for companies that use a mix of apps, since it connects to Outlook, Gmail, and more than 650 others for one team price. If you're ready to leave Microsoft 365 completely, Google Workspace is the closest full swap. If you're keeping Office and want better help with documents, Claude is a lovely choice."
+  a: "Morning Telos is our pick for companies that use a mix of apps, since it connects to Outlook, Gmail, and more than 2,450 others for one team price. If you're ready to leave Microsoft 365 completely, Google Workspace is the closest full swap. If you're keeping Office and want better help with documents, Claude is a lovely choice."
 - q: "Is there a free alternative to Microsoft Copilot?"
   a: "Yes. ChatGPT, Claude, and Perplexity have free plans for individuals. Slack, Notion, ClickUp, Zapier, and ZoomMate also have free versions with limits. Before you add one, check whether you already have Copilot Chat, which comes with eligible Microsoft 365 plans at no extra cost and covers basic questions and writing."
 - q: "Can I use another AI assistant with Microsoft 365?"
@@ -385,7 +385,7 @@ offer:
   title: "Your apps, working together"
   text: "Describe a task in plain words, and Telos connects the apps involved. It also sorts email and drafts replies for you to approve."
   points:
-  - "Outlook, Teams, and 650+ more"
+  - "Outlook, Teams, and 2,450+ more"
   - "Automations from one sentence"
   - "Replies ready to check"
   - "14-day free trial, no card"

@@ -19,7 +19,7 @@ faqs:
 - q: Do Gemini and Copilot keep company data private?
   a: Both have business protections. Google says Workspace content isn't used to train its generative AI models without permission, and Microsoft's business plans include Enterprise Data Protection. Both also follow your sharing settings, so a file that's shared too widely can turn up in someone's answer. Tidy those permissions before you switch either one on.
 - q: What works if my team uses both Google and Microsoft apps?
-  a: Morning Telos suits mixed teams, because Telos connects to Gmail, Outlook, and more than 650 other apps. It sorts email, drafts replies, books meetings, and builds automations, with a person approving what goes out, for $59 a month in total. If you need help inside Excel itself, Copilot is still the better pick.
+  a: Morning Telos suits mixed teams, because Telos connects to Gmail, Outlook, and more than 2,450 other apps. It sorts email, drafts replies, books meetings, and builds automations, with a person approving what goes out, for $59 a month in total. If you need help inside Excel itself, Copilot is still the better pick.
 offer:
   kicker: Morning Telos
   title: One assistant for a mixed set of apps

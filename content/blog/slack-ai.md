@@ -24,7 +24,7 @@ offer:
   text: "Mention Telos in a channel and it can answer, draft, and follow up in your other apps. You approve what goes out."
   points:
     - "Works in the channels you have"
-    - "Connects to 650+ apps"
+    - "Connects to 2,450+ apps"
     - "$59 a month for the whole team"
     - "14-day free trial, no card"
   cta: "Start your free trial"
@@ -132,7 +132,7 @@ The client still doesn't know, though. The calendar is still wrong, and the dron
 
 ![Telos listing what a manager missed in a Slack channel and what still needs an answer (example data)](/img/blog/shots/app-slack-recap.webp)
 
-It also sorts email, writes up meetings, and runs routines in 650+ apps. It costs $59 a month for the whole team with 4,000 credits, so a company with 12 people pays the same as one with three.
+It also sorts email, writes up meetings, and runs routines in 2,450+ apps. It costs $59 a month for the whole team with 4,000 credits, so a company with 12 people pays the same as one with three.
 
 It doesn't replace Slack or its plans, and it won't add huddle notes to a free workspace. If your team only needs to catch up on messages, Slack Pro will cover you for less trouble.
 

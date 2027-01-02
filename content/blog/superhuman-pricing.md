@@ -20,7 +20,7 @@ faqs:
     a: "Morning Telos is a good fit, because one price of $59 a month covers everyone. It sorts Gmail or Outlook, drafts replies, and follows up on quotes and meetings in your other apps. If your team mainly shares one customer address and wants to write the answers together, Missive starts at $14 per person on yearly billing."
 offer:
   kicker: "Morning Telos"
-  title: "Open an inbox that's already sorted"
+  title: "Start with the emails that need you"
   text: "Telos sorts Gmail or Outlook, drafts the replies, and follows up on quotes for your whole team. You approve what goes out."
   points:
     - "Keep the email app you know"

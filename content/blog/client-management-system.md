@@ -78,7 +78,7 @@ These four take different approaches, so the right one depends on where your tim
 
 ### Morning Telos
 
-Morning Telos is an AI assistant for your whole company that keeps a Space for each client, with their notes, files and tasks together. Telos connects to email, calendars and more than 650 other apps, so it can find what a client asked for and draft the reply. People approve work before it goes out. It suits firms that are happy with their tools and tired of being the glue between them.
+Morning Telos is an AI assistant for your whole company that keeps a Space for each client, with their notes, files and tasks together. Telos connects to email, calendars and more than 2,450 other apps, so it can find what a client asked for and draft the reply. People approve work before it goes out. It suits firms that are happy with their tools and tired of being the glue between them.
 
 ![Telos answers a question about the day with visits, waiting emails and a late invoice (example data)](/img/blog/shots/app-morning-brief.webp)
 
