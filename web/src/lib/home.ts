@@ -128,7 +128,7 @@ export function finishSetup(s: SetupState): SetupRow[] {
   if (!has(MAIL_APPS) && ready(MAIL_APPS).length)
     out.push({ key: "email", title: "Connect your email", text: "Gmail or Outlook, so Telos can work in your inbox.", logos: [...MAIL_APPS], connect: { kind: "apps", apps: ready(MAIL_APPS) } });
   if (!has(CALENDAR_APPS) && ready(CALENDAR_APPS).length)
-    out.push({ key: "calendar", title: "Connect your calendar", text: "Google Calendar or Calendly, so Telos can book meetings for you.", logos: [...CALENDAR_APPS], connect: { kind: "apps", apps: ready(CALENDAR_APPS) } });
+    out.push({ key: "calendar", title: "Connect your calendar", text: "So Telos can book meetings for you.", logos: [...CALENDAR_APPS], connect: { kind: "apps", apps: ready(CALENDAR_APPS) } });
   return out;
 }
 
