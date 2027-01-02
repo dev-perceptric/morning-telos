@@ -150,7 +150,7 @@ export function AutomationsPage({ sb, ws, onStart, onRun }: { sb: SupabaseClient
 
   return (
     <>
-      <PageHead title="Automations" sub="Tell Telos about a job you keep repeating. It builds the automation, and you turn it on.">
+      <PageHead title="Automations">
         {editor && schedules && schedules.length < MAX_ROUTINES ? (
           <button type="button" className="btn" onClick={() => setAdding(true)}>
             <Icon name="plus" small />
@@ -215,7 +215,7 @@ export function AutomationsPage({ sb, ws, onStart, onRun }: { sb: SupabaseClient
         {!loaded && !error ? <div className="empty loading">Loading...</div> : null}
         {loaded && !rows.length ? (
           <Empty art="dominoes" title="No automations yet">
-            Describe one above, or pick an idea to start from.
+            Describe one above.
           </Empty>
         ) : null}
         {loaded && rows.length && !shown.length ? <Empty art="clock" title={view === "on" ? "Nothing is on" : "Nothing is off"} /> : null}
@@ -239,7 +239,7 @@ export function AutomationsPage({ sb, ws, onStart, onRun }: { sb: SupabaseClient
           </div>
         ))}
       </div>
-      {data && !data.on ? <p className="hint-s mt-4">Automations between apps aren&apos;t set up on this server yet. Schedules work now.</p> : null}
+      {data && !data.on ? <p className="hint-s mt-4">Only schedules work on this server.</p> : null}
 
       {data?.on ? (
       <section className="card pad mt-6">

@@ -81,7 +81,7 @@ export function HoraMeetings({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws
     <>
       {(data?.lost ?? []).map((t) => (
         <div key={t} className="ag-alert">
-          <span>{appName(t)} stopped working. Telos can&apos;t see new meetings until you reconnect.</span>
+          <span>{appName(t)} stopped working. Reconnect it to see new meetings.</span>
           <button type="button" className="btn sm" onClick={() => navigate("/integrations")}>
             Reconnect
           </button>
@@ -285,7 +285,7 @@ function MeetingDrawer({
       {m.status === "wait" ? (
         <p className="po-take">
           <Face size={24} />
-          <span>Telos made this invite. Nothing goes to the guests until you approve it.</span>
+          <span>Guests get this once you approve it.</span>
         </p>
       ) : null}
       {canMove ? (
@@ -364,7 +364,7 @@ function MeetingDrawer({
 export function SchedulingPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Workspace; onAsk: (text?: string) => void }) {
   return (
     <>
-      <PageHead title="Scheduling Assistant" sub="Telos finds a time and writes the invite. You approve it before it goes out." />
+      <PageHead title="Scheduling Assistant" />
       <HoraMeetings sb={sb} ws={ws} editor={can(ws.role, "chat")} onAsk={onAsk} />
       <BookingRules sb={sb} ws={ws} admin={can(ws.role, "changeTeam")} />
     </>
@@ -412,7 +412,7 @@ export function BookingRules({ sb, ws, admin }: { sb: SupabaseClient; ws: Worksp
     setBusy(false);
     if (e) return setError("That didn't save. Try again.");
     setSettings(next);
-    setNote("Saved. Telos books inside these rules from now on.");
+    setNote("Saved.");
   }
 
   return (

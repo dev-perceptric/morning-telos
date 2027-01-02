@@ -32,7 +32,7 @@ export function teamEmailAvailable(env: Env, ws: { enabled?: boolean | null } | 
 
 export const TEAM_EMAIL_MESSAGES = {
   title: "Email Telos",
-  intro: "Email or forward anything to this address. Telos answers by email, and the chat shows up here too.",
+  intro: "Email or forward anything here. Telos answers by email.",
   copy: "Copy",
   copied: "Copied",
   change: "Change address",

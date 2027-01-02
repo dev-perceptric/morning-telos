@@ -14,8 +14,8 @@ import { ErrorText, Section, Switch } from "./ui";
 
 const AUTOPILOT = 2;
 const TRUST = [
-  { v: 0, t: "Ask me first", s: "Emails, posts and other changes wait for your approval. Reading and research run right away." },
-  { v: AUTOPILOT, t: "Autopilot", s: "Changes run right away and show up in your chats. It's best once you trust how Telos works." },
+  { v: 0, t: "Ask me first", s: "Changes wait for your approval." },
+  { v: AUTOPILOT, t: "Autopilot", s: "Changes run right away." },
 ];
 
 export function TelosSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
@@ -63,7 +63,7 @@ export function TelosSettings({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
           <Face size={36} />
           <span className="main">
             <b>{pref?.enabled === false ? "Telos is paused" : "Telos is on"}</b>
-            <small className="wrap">While it&apos;s paused, Telos doesn&apos;t answer chats or run schedules. Automations between your apps have their own switch.</small>
+            <small className="wrap">Pausing stops chats and schedules.</small>
           </span>
           {admin ? <Switch on={pref?.enabled !== false} disabled={busy || !pref} label="Telos on or off" onChange={(enabled) => void save({ enabled })} /> : null}
         </div>

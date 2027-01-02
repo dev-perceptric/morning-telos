@@ -231,7 +231,7 @@ export function Review({ sb, ws, ap, onDecided, compact }: { sb: SupabaseClient;
           </span>
           <h3>{ap.title}</h3>
           <div className="rv-meta">
-            <span>{ap.tool.replace(/_/g, " ")}</span>
+            <span>{toolWords(ap.tool)}</span>
             <span>{when(ap.created_at)}</span>
             <StatusTag status={ap.status} />
           </div>
@@ -302,6 +302,9 @@ export function Review({ sb, ws, ap, onDecided, compact }: { sb: SupabaseClient;
   );
 }
 
+/** GMAIL_SEND_EMAIL reads as "Gmail send email". */
+const toolWords = (tool: string) => tool.charAt(0).toUpperCase() + tool.slice(1).toLowerCase().replaceAll("_", " ");
+
 function ListRow({ ap, picked, onPick }: { ap: Row; picked: boolean; onPick: () => void }) {
   return (
     <button type="button" aria-current={picked ? "true" : undefined} className={`row${picked ? " picked" : ""}`} onClick={onPick}>
@@ -309,7 +312,7 @@ function ListRow({ ap, picked, onPick }: { ap: Row; picked: boolean; onPick: () 
       <span className="main">
         <b>{ap.title}</b>
         <small>
-          {ap.tool.replace(/_/g, " ")}
+          {toolWords(ap.tool)}
         </small>
       </span>
       {ap.status === "pending" ? <span className="meta">{ago(ap.created_at)}</span> : <StatusTag status={ap.status} />}
@@ -351,7 +354,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
 
   return (
     <>
-      <PageHead title="Needs your approval" sub="Changes Telos prepared. Nothing runs until you approve it.">
+      <PageHead title="Needs your approval">
         <span className="seg" role="tablist" aria-label="Approvals">
           {(
             [
@@ -378,9 +381,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
       {list.rows !== null && !rows.length && !picked && !finding ? (
         // Nothing in the list: one empty card across the page, not an empty list beside an empty review pane.
         <div className="card">
-          <Empty art="stamp" title={tab === "open" ? "All caught up" : "Nothing here yet"}>
-            {tab === "open" ? "When Telos prepares a change, it shows up here." : "Approved and denied changes show up here."}
-          </Empty>
+          <Empty art="stamp" title={tab === "open" ? "All caught up" : "Nothing here yet"} />
         </div>
       ) : (
       <div className={`split${id ? " has-pick" : ""}`}>
@@ -390,7 +391,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
           ) : rows.length ? (
             rows.map((r) => <ListRow key={r.id} ap={r} picked={picked?.id === r.id} onPick={() => navigate(`/approvals/${r.id}`)} />)
           ) : (
-            <Empty title={tab === "open" ? "All caught up" : "Nothing here yet"}>{tab === "open" ? "When Telos prepares a change, it shows up here." : "Approved and denied changes show up here."}</Empty>
+            <Empty title={tab === "open" ? "All caught up" : "Nothing here yet"} />
           )}
         </div>
         <div className="card pad pane">
@@ -412,7 +413,7 @@ export function ApprovalsPage({ sb, ws, id, onDecided }: { sb: SupabaseClient; w
           ) : finding ? (
             <ReviewSkeleton />
           ) : (
-            <Empty title="Nothing to review">New changes will show up here.</Empty>
+            <Empty title="Nothing to review" />
           )}
         </div>
       </div>

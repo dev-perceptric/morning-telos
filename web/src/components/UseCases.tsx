@@ -18,7 +18,7 @@ export function UseCasesPage({ ws, onTry }: { ws: Workspace; onTry: (text: strin
   const groups = IDEA_GROUPS.filter((g) => !only || g.id === only);
   return (
     <>
-      <PageHead title="Ideas" sub="Pick a result, and Telos gets to work with your own apps." />
+      <PageHead title="Ideas" />
       <div className="chips uc-tabs" role="group" aria-label="Show">
         <button type="button" className={`chip${only === null ? " on" : ""}`} aria-pressed={only === null} onClick={() => setOnly(null)}>
           All

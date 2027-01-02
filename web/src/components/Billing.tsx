@@ -191,7 +191,7 @@ export function BillingPage({ sb, ws, onChanged, embedded = false }: { sb: Supab
         return embedded ? (
           manage ? <div className="set-act">{manage}</div> : null
         ) : (
-          <PageHead title="Billing" sub="Your plan and how many AI credits Telos has left.">
+          <PageHead title="Billing">
             {manage}
           </PageHead>
         );

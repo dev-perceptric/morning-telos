@@ -131,7 +131,7 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
       setOpen(null);
       setBox(null);
       setThreads([]);
-      setNote("Your inbox is disconnected. The labels and drafts already in it stay there.");
+      setNote("Inbox disconnected.");
     });
 
   // An email answered here leaves "To reply" at once.
@@ -143,7 +143,7 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
 
   return (
     <>
-      <PageHead title="Inbox" sub="Your own email, sorted, with replies ready for you to check and send. Only you can see this page.">
+      <PageHead title="Inbox" sub="Only you can see this.">
         {box ? (
           <>
             {live ? (
@@ -167,12 +167,12 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
         <div className="card">
           <Empty art="mailbox" title="Connect your inbox">
             {editor
-              ? "Telos sorts new email with labels and writes replies that sound like you. Nothing goes out until you press Send, and nobody else in your workspace can see your email."
+              ? "Telos sorts your email and drafts replies. You press Send."
               : MAIL_MESSAGES.adminsOnly}
           </Empty>
           {editor ? (
             <>
-              <div className="flex flex-wrap justify-center gap-3">
+              <div className="flex flex-wrap justify-center gap-3 px-5 pb-10">
                 {MAIL_APPS.map((a) => (
                   <button key={a.id} type="button" className="btn" disabled={busy} onClick={() => connect(a.id)}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -181,7 +181,6 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
                   </button>
                 ))}
               </div>
-              <p className="hint-s px-5 pb-6 pt-4 text-center">Gmail and Outlook work today. Other mail apps, like Yahoo and iCloud, aren&apos;t supported yet.</p>
             </>
           ) : null}
         </div>
@@ -222,8 +221,8 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
                   </button>
                 ))}
                 {threads && !list.length ? (
-                  <Empty title={view === "reply" && box.synced_at ? "Nobody is waiting on you" : "Nothing here yet"}>
-                    {box.synced_at ? "New email shows up here by itself." : box.status === "active" ? "We're reading your last few days of email. It usually takes a few minutes." : "Connect your inbox again to see new email."}
+                  <Empty title={view === "reply" && box.synced_at ? "All caught up" : "Nothing here yet"}>
+                    {box.synced_at ? null : box.status === "active" ? "Reading your email. Give it a few minutes." : "Connect your inbox again."}
                   </Empty>
                 ) : null}
               </div>
@@ -255,9 +254,7 @@ export function MailInboxPage({ sb, ws, userId }: { sb: SupabaseClient; ws: Work
                   onBack={() => setOpen(null)}
                 />
               ) : (
-                <Empty title="Pick an email" art="mailbox">
-                  The whole conversation opens here, with a reply box under it.
-                </Empty>
+                <Empty title="Pick an email" art="mailbox" />
               )}
             </section>
           </div>
@@ -423,7 +420,7 @@ function Reader({
             </button>
           </ErrorText>
         ) : null}
-        {!mail && !failed ? <p className="empty loading">{live ? "Opening the conversation..." : "Connect your inbox again to read the whole conversation."}</p> : null}
+        {!mail && !failed ? <p className="empty loading">{live ? "Opening the conversation..." : "Connect your inbox again to read this."}</p> : null}
         {mail?.messages.map((m) => <Message key={m.id} m={m} />)}
       </div>
       {done || (live && mail) ? (
@@ -473,7 +470,7 @@ function Reader({
             </>
           ) : live && mail && !done ? (
             <p className="hint-s">
-              This email can&apos;t take a reply from here. You can still answer it in {app}.
+              Reply to this one in {app}.
             </p>
           ) : null}
           {live ? <ShareToSpace sb={sb} ws={ws} t={t} onShared={onShared} /> : null}
@@ -518,7 +515,7 @@ function ShareToSpace({ sb, ws, t, onShared }: { sb: SupabaseClient; ws: Workspa
       <summary>Add to a Space</summary>
       {space ? (
         <>
-          <p className="hint-s">This puts the subject and the summary above on the client&apos;s Space. The email itself stays private.</p>
+          <p className="hint-s">Shares the subject and summary. The email stays private.</p>
           <div className="mt-2 flex flex-wrap items-center gap-2">
             <Dropdown label="Space" left value={space.id} onChange={setPicked} items={spaces.map((s) => ({ v: s.id, t: s.name }))} />
             <button type="button" className="btn" disabled={busy} onClick={share}>
@@ -528,7 +525,7 @@ function ShareToSpace({ sb, ws, t, onShared }: { sb: SupabaseClient; ws: Workspa
         </>
       ) : (
         <p className="hint-s">
-          Make a Space for this client first, then you can add the email to it.{" "}
+          Make a Space for this client first.{" "}
           <button type="button" className="link-u" onClick={() => navigate("/spaces")}>
             Open Spaces
           </button>
@@ -548,7 +545,7 @@ function Setup({ box, busy, editor, onChange, onDisconnect }: { box: Mailbox; bu
         <span>
           <h4>Sort my email</h4>
           <p className="hint-s">
-            New email gets a label in {app}: {LABELS.map((l) => l.name).join(", ")}. Nothing is archived or deleted.
+            Adds labels in {app}. Nothing is archived or deleted.
           </p>
         </span>
         <Switch on={box.organize} label="Sort my email" disabled={busy || !editor} onChange={(organize) => onChange({ organize })} />
@@ -556,7 +553,7 @@ function Setup({ box, busy, editor, onChange, onDisconnect }: { box: Mailbox; bu
       <div className="dsec flex items-start justify-between gap-4">
         <span>
           <h4>Write reply drafts</h4>
-          <p className="hint-s">Email that needs an answer gets a draft in its thread, written from your Knowledge in your own style. Each one uses a few AI credits, and you send it yourself.</p>
+          <p className="hint-s">In your style, a few credits each. You press Send.</p>
         </span>
         <Switch on={box.drafts} label="Write reply drafts" disabled={busy || !editor} onChange={(drafts) => onChange({ drafts })} />
       </div>
@@ -568,7 +565,7 @@ function Setup({ box, busy, editor, onChange, onDisconnect }: { box: Mailbox; bu
       ) : null}
       <div className="dsec">
         <h4>Disconnect</h4>
-        <p className="hint-s">This signs us out of {box.address ?? `your ${app}`} and clears this page. Labels and drafts already in your inbox stay.</p>
+        <p className="hint-s">Signs out of {box.address ?? app} and clears this page. Labels and drafts stay in {app}.</p>
         {asking ? (
           <span className="mt-2 inline-flex flex-wrap items-center gap-2">
             <button type="button" className="btn sm danger" disabled={busy} onClick={onDisconnect}>

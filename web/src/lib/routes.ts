@@ -33,9 +33,9 @@ export type Route =
 /** Other work Telos can do. These pages have no place in the menu or search. Cards in the chat open them. */
 export const WORK = {
   goals: { title: "Goals", sub: "What you're working toward, and how it's going." },
-  leads: { title: "Leads", sub: "People who might buy, and the next step with each one." },
-  campaigns: { title: "Campaigns", sub: "Emails to your list. Telos writes them, and you press send." },
-  posts: { title: "Posts", sub: "Your social calendar, with posts waiting for your approval." },
+  leads: { title: "Leads", sub: "People who might buy." },
+  campaigns: { title: "Campaigns", sub: "Emails to your list." },
+  posts: { title: "Posts", sub: "Your social calendar." },
   visibility: { title: "Visibility", sub: "How people find you on Google and in AI answers." },
 } as const;
 export type WorkPage = keyof typeof WORK;
@@ -69,13 +69,13 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
     items: [
       { id: "account", label: "Account", icon: "user", sub: "Who you are signed in as." },
       { id: "notifications", label: "Notifications", icon: "bell", sub: "Which emails you get from us.", ownerOnly: true },
-      { id: "text", label: "Text Telos", icon: "message", sub: "Reach Telos in Slack, by text or on Telegram.", need: "chat" },
+      { id: "text", label: "Text Telos", icon: "message", sub: "Slack, text or Telegram.", need: "chat" },
     ],
   },
   {
     label: "Telos",
     items: [
-      { id: "telos", label: "How Telos works", icon: "bolt", sub: "What Telos may do without asking you first." },
+      { id: "telos", label: "How Telos works", icon: "bolt", sub: "What Telos may do on its own." },
       { id: "knowledge", label: "Knowledge", icon: "book", sub: "What Telos knows about your business." },
       { id: "memory", label: "Memory", icon: "idea", sub: "Facts Telos picked up along the way." },
       { id: "skills", label: "Skills", icon: "file", sub: "How Telos does each job." },
@@ -84,9 +84,9 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
   {
     label: "Workspace",
     items: [
-      { id: "general", label: "General", icon: "building", sub: "Your business name, website and time zone." },
+      { id: "general", label: "General", icon: "building", sub: "Name, website and time zone." },
       { id: "brand", label: "Brand", icon: "palette", sub: "The colors and fonts Telos writes in.", need: "editSettings" },
-      { id: "members", label: "Members", icon: "team", sub: "The people in this workspace and what they can do." },
+      { id: "members", label: "Members", icon: "team", sub: "People and their roles." },
       { id: "billing", label: "Plans & billing", icon: "card", sub: "Your plan and your AI credits." },
     ],
   },
@@ -95,9 +95,9 @@ export const SETTINGS_GROUPS: { label: string; items: SettingsItem[] }[] = [
     items: [
       { id: "social", label: "Social accounts", icon: "message", sub: "The accounts Telos posts to." },
       { id: "apps", label: "Apps", icon: "grid", sub: "The tools Telos can read and work in." },
-      { id: "email", label: "Email Telos", icon: "mail", sub: "An address that sends email straight to Telos." },
+      { id: "email", label: "Email Telos", icon: "mail", sub: "Telos's own email address." },
       { id: "extension", label: "Chrome extension", icon: "puzzle", sub: "Send any web page to Telos." },
-      { id: "connected", label: "Connected apps", icon: "shield", sub: "AI apps like Claude and ChatGPT that reach Telos as you." },
+      { id: "connected", label: "Connected apps", icon: "shield", sub: "Claude, ChatGPT and other AI apps." },
     ],
   },
 ];

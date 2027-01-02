@@ -87,7 +87,7 @@ export function KnowledgePage({ sb, ws }: { sb: SupabaseClient; ws: Workspace })
 
   return (
     <>
-      <PageHead title="Knowledge" sub="What Telos knows: services, prices, voice and rules. It reads this before it acts.">
+      <PageHead title="Knowledge" sub="What Telos knows about your business.">
         {editor ? (
           <>
             {ws.website ? (

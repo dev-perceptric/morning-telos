@@ -72,7 +72,7 @@ export function MeetingNotesPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace
 
   return (
     <>
-      <PageHead title="Note Taker" sub="Notes from your calls: a short summary, the to-dos and who does them, and a follow-up email for your approval.">
+      <PageHead title="Note Taker">
         {editor ? (
           <button type="button" className="btn" onClick={() => setAdding(true)}>
             <Icon name="plus" small />
@@ -104,7 +104,7 @@ export function MeetingNotesPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace
         ) : null}
         {rows && !rows.length ? (
           <Empty art="table" title="No meeting notes yet">
-            Connect Google Meet or Zoom in Settings, Apps, and notes appear after each recorded call. Or email your notetaker&apos;s summary to Telos&apos;s address, or add a transcript here.
+            Connect Zoom or Google Meet in Settings, or add a transcript.
           </Empty>
         ) : null}
       </div>
@@ -148,7 +148,7 @@ export function MeetingDetail({ m, status, editor, onDelete }: { m: Meeting; sta
             ))}
           </ul>
         ) : (
-          <p className="hint-s">No to-dos from this call.</p>
+          <p className="hint-s">No to-dos.</p>
         )}
       </div>
       {m.attendees.length ? (
@@ -286,7 +286,7 @@ function AddNotes({ sb, wsId, onDone }: { sb: SupabaseClient; wsId: string; onDo
         Transcript
       </label>
       <textarea id="mt-text" value={text} style={{ minHeight: TEXT_PX }} placeholder={"Ana: Thanks for joining.\nBo: Happy to. Can you send the price list?"} onChange={(e) => setText(e.target.value)} />
-      <p className="hint-s">Paste it here, or upload a transcript or recording. We only keep the notes.</p>
+      <p className="hint-s">We only keep the notes.</p>
       {problem ? <ErrorText>{problem}</ErrorText> : null}
       <div className="po-foot" style={{ marginTop: GAP_PX }}>
         <button type="button" className="btn primary" disabled={busy || !text.trim()} onClick={fromText}>

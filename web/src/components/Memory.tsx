@@ -47,7 +47,7 @@ export function MemoryPage({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
 
   return (
     <>
-      <PageHead title="Memory" sub={`Facts Telos learned about ${ws.name} in chats. It uses them in every chat. Delete any that are wrong or out of date.`}>
+      <PageHead title="Memory" sub="Facts Telos learned in chats. Delete any that are wrong.">
         {rows?.length ? (
           <span className="meta-pill">
             {rows.length} of {MAX_MEMORIES} facts

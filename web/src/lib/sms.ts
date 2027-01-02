@@ -316,7 +316,7 @@ export const SMS_DISCLOSURE = "Msg & data rates may apply. Reply STOP to stop.";
 
 export const SMS_MESSAGES = {
   title: "Text Telos",
-  intro: "Text Telos from your phone and get answers back by text. You can also get a text when something needs you.",
+  intro: "Text Telos from your phone.",
   notSetUp: "Texting isn't set up yet for Morning Telos. Check back soon.",
   phone: "Your mobile number",
   sendCode: "Send code",
@@ -348,7 +348,7 @@ export const SMS_MESSAGES = {
   sendFailed: "We couldn't text that number. Check it and try again.",
   viewers: "Viewers can't text Telos. Ask the owner for editor access.",
   homeTitle: "Text Telos anytime",
-  homeText: "Ask Telos anything from your phone, and get a text when something needs you.",
+  homeText: "Ask from your phone.",
   homeCta: "Set up texting",
 } as const;
 

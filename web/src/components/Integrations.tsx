@@ -104,7 +104,7 @@ export function IntegrationsPage({ sb, ws, onAsk }: { sb: SupabaseClient; ws: Wo
 
   return (
     <div className="intg">
-      <PageHead title="Integrations" sub={admin ? "Connect the tools your business already uses. Telos reads from them, and any change waits for your approval." : "The tools Telos can read and work in. Owners and admins can connect more."}>
+      <PageHead title="Integrations" sub={admin ? "Changes wait for your approval." : "Owners and admins can connect more."}>
         {onAsk ? (
           <button type="button" className="btn" onClick={() => onAsk(ASK_TEXT)}>
             {/* eslint-disable-next-line @next/next/no-img-element */}

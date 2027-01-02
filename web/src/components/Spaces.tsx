@@ -61,7 +61,7 @@ function SpaceList({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
 
   return (
     <>
-      <PageHead title="Spaces" sub="One page for each client, shared with everyone here: notes, to-dos, emails and meetings.">
+      <PageHead title="Spaces" sub="Shared with your team.">
         {editor ? (
           <button type="button" className="btn primary" onClick={() => setAdding(true)}>
             <Icon name="plus" small />
@@ -82,7 +82,7 @@ function SpaceList({ sb, ws }: { sb: SupabaseClient; ws: Workspace }) {
         ))}
         {rows && !rows.length ? (
           <Empty art="sprout" title="No Spaces yet">
-            Make one for each client, so anyone who picks up the phone can see the whole story. Your meetings with them show up on their own.
+            Make one for each client.
           </Empty>
         ) : null}
         {!rows && !error ? <div className="empty loading">Loading...</div> : null}
@@ -129,7 +129,7 @@ function SpaceForm({ space, onSave, onDelete }: { space?: Space; onSave: (v: Spa
           Email addresses
         </label>
         <input id="sp-emails" type="text" value={f.emails} placeholder="ana@acme.com, bo@gmail.com" onChange={set("emails")} />
-        <p className="hint-s mt-2">We use the website and emails to find your meetings and leads with this client.</p>
+        <p className="hint-s mt-2">Telos uses these to find your meetings with them.</p>
       </div>
       {problem ? <ErrorText>{problem}</ErrorText> : null}
       <div className="po-foot">
@@ -153,7 +153,7 @@ function SpaceForm({ space, onSave, onDelete }: { space?: Space; onSave: (v: Spa
           )
         ) : null}
       </div>
-      {asking ? <p className="hint-s">This deletes its notes, to-dos and shared emails for everyone. Meetings and leads stay.</p> : null}
+      {asking ? <p className="hint-s">Deletes its notes, to-dos and shared emails for everyone.</p> : null}
     </form>
   );
 }
@@ -280,7 +280,7 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
               </button>
             </form>
           ) : null}
-          {!editor && !todos.length ? <Empty title="No to-dos">Nothing is waiting on this client.</Empty> : null}
+          {!editor && !todos.length ? <Empty title="No to-dos" /> : null}
         </div>
       </Section>
 
@@ -344,7 +344,7 @@ function SpacePage({ sb, ws, id, onAsk }: { sb: SupabaseClient; ws: Workspace; i
           )}
           {!line.length ? (
             <Empty title="Nothing here yet" icon="book">
-              Add a note, or share an email from your Inbox. Meetings with this client show up here on their own.
+              Add a note, or share an email from your Inbox.
             </Empty>
           ) : null}
         </div>

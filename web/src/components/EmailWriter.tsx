@@ -10,9 +10,10 @@ import { ago } from "@/lib/home";
 import { MAILBOX_COLUMNS, MAIL_COLUMNS, writeAsk, type Mailbox, type MailThread } from "@/lib/mail";
 import { can } from "@/lib/workspace";
 import { HestiaInbox } from "./Inbox";
+import { Icon } from "./icons";
 import { navigate } from "./nav";
 import type { Workspace } from "./Settings";
-import { Empty, ErrorText, PageHead, Section, Switch } from "./ui";
+import { ErrorText, PageHead, Section, Switch } from "./ui";
 
 const READY_LIMIT = 50;
 const REFRESH_MS = 60_000;
@@ -57,7 +58,7 @@ export function EmailWriterPage({ sb, ws, userId, onStart, onAsk }: { sb: Supaba
   const ask = writeAsk(about);
   return (
     <>
-      <PageHead title="Email Writer" sub="Emails that sound like you. You check each one before it goes out." />
+      <PageHead title="Email Writer" />
       {error ? <ErrorText>{error}</ErrorText> : null}
       {editor ? (
         <form
@@ -68,14 +69,14 @@ export function EmailWriterPage({ sb, ws, userId, onStart, onAsk }: { sb: Supaba
           }}
         >
           <label htmlFor="ew-about">Write a new email</label>
-          <textarea id="ew-about" rows={3} maxLength={2000} value={about} onChange={(e) => setAbout(e.target.value)} placeholder="Tell Dana the new quote is ready and ask for a call on Thursday" />
+          <textarea id="ew-about" rows={3} maxLength={2000} value={about} onChange={(e) => setAbout(e.target.value)} placeholder="Tell Dana the quote is ready" />
           <button type="submit" className="btn primary" disabled={!ask}>
             Write it
           </button>
         </form>
       ) : null}
 
-      <Section title="Replies ready to send" num={ready?.length || undefined}>
+      <Section title="Ready to send" num={ready?.length || undefined}>
         <div className="card list">
           {(ready ?? []).map((t) => (
             <button key={t.id} type="button" className="row" onClick={() => navigate(`/inbox?email=${t.id}`)}>
@@ -88,49 +89,46 @@ export function EmailWriterPage({ sb, ws, userId, onStart, onAsk }: { sb: Supaba
             </button>
           ))}
           {ready === null && !error ? <div className="empty loading">Loading...</div> : null}
-          {ready && !ready.length ? (
-            box ? (
-              <Empty art="plane" title="No replies waiting">
-                {box.status === "reconnect" ? "Your inbox signed out. Connect it again and Telos picks up where it left off." : box.drafts ? "When an email needs an answer, Telos writes one and it shows up here." : "Turn on reply drafts below, and Telos writes an answer to each email that needs one."}
-              </Empty>
-            ) : (
-              <Empty art="mailbox" title="Connect your inbox">Telos learns how you write from your sent email, then writes your replies.</Empty>
-            )
-          ) : null}
           {box === null || box?.status === "reconnect" ? (
             <div className="row">
-              <span className="main" />
-              <button type="button" className="btn sm" onClick={() => navigate("/inbox")}>
-                Open Inbox
+              <Icon name="mail" />
+              <span className="main">
+                <b>{box ? "Your inbox signed out" : "Connect your inbox"}</b>
+                <small>Telos drafts your replies</small>
+              </span>
+              <button type="button" className="btn primary sm" onClick={() => navigate("/inbox")}>
+                Connect
               </button>
+            </div>
+          ) : ready && !ready.length ? (
+            <div className="row">
+              <span className="hint-s">{box?.drafts ? "All caught up" : "Drafts are off"}</span>
             </div>
           ) : null}
         </div>
       </Section>
 
       {box ? (
-        <Section title="How Telos writes for you">
+        <Section title="Your style">
           <div className="card list">
             <div className="row">
               <span className="main">
                 <b>Write reply drafts</b>
-                <small className="wrap">Each draft uses a few AI credits. Nothing goes out until you press Send.</small>
+                <small className="wrap">A few credits each. You press Send.</small>
               </span>
               <Switch on={box.drafts} label="Write reply drafts" disabled={busy || !editor} onChange={(v) => void turn(v)} />
             </div>
             <div className="row">
               <span className="main">
-                <b>Your style</b>
-                <small className="wrap whitespace-pre-wrap">{box.voice || "Telos learns this from your sent email when it writes your first reply."}</small>
+                <b>How you write</b>
+                <small className="wrap whitespace-pre-wrap">{box.voice || "Learned from your sent email"}</small>
               </span>
             </div>
           </div>
         </Section>
       ) : null}
 
-      <Section title="Customer replies">
-        <HestiaInbox sb={sb} ws={ws} editor={editor} onAsk={onAsk} />
-      </Section>
+      <HestiaInbox sb={sb} ws={ws} editor={editor} onAsk={onAsk} />
     </>
   );
 }

@@ -12,4 +12,5 @@
 .fig .fig-fill{stroke:none}
 .pane .fig{width:190px}
 /* The drawing brings its own space. */
-.empty:has(>.fig){padding:14px 24px 40px}
+.empty:has(>.fig){padding:12px 24px 28px}
+.empty>.fig{width:150px;height:auto}

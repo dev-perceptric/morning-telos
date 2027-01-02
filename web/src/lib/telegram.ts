@@ -107,7 +107,7 @@ export const BOT = {
 
 export const TELEGRAM_MESSAGES = {
   title: "Message Telos on Telegram",
-  intro: "Connect Telegram to message Telos and get answers back there. You can also get alerts there when something needs you.",
+  intro: "Message Telos from Telegram.",
   notSetUp: "Telegram is not set up yet. Check back soon.",
   connect: "Connect Telegram",
   open: "Open Telegram",

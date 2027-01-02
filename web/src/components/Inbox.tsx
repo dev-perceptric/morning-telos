@@ -15,7 +15,7 @@ import { Face } from "./Chat";
 import { Icon } from "./icons";
 import { callApi, decideApproval, message } from "./nav";
 import type { Workspace } from "./Settings";
-import { Drawer, Empty, ErrorText, Notice } from "./ui";
+import { Drawer, Empty, ErrorText, Notice, Section } from "./ui";
 
 type Row = Parameters<typeof repliesOf>[0][number];
 const WORD: Record<Reply["status"], string> = { wait: "Waiting for your approval", sent: "Sent", failed: "Didn't send", denied: "Turned down" };
@@ -74,8 +74,10 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
   }
   const decide = (id: number, action: "approve" | "deny", input?: Record<string, unknown>) => decideApproval(sb, ws.id, id, action, input);
 
+  // Nothing to show until there's a reply.
+  if (!replies.length && !error && !note) return null;
   return (
-    <>
+    <Section title="Customer replies">
       {summary ? (
         <p className="po-sum">
           <Face size={26} />
@@ -130,9 +132,9 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
         ))}
         {rows && !list.length ? (
           view === "wait" ? (
-            <Empty art="mailbox" title="All caught up">Telos writes replies from your Knowledge and waits for your approval before anything goes to a customer.</Empty>
+            <Empty title="All caught up" />
           ) : (
-            <Empty art="plane" title="Nothing sent yet">Replies you approve show up here.</Empty>
+            <Empty title="Nothing sent yet" />
           )
         ) : null}
         {rows === null && !error ? <div className="empty loading">Loading...</div> : null}
@@ -153,7 +155,7 @@ export function HestiaInbox({ sb, ws, editor, onAsk }: { sb: SupabaseClient; ws:
           />
         ) : null}
       </Drawer>
-    </>
+    </Section>
   );
 }
 
