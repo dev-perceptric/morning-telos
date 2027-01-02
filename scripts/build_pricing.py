@@ -85,18 +85,18 @@ FAQS = [
 
 CSS = '''
   .pr-hero { padding: 72px 0 0; text-align: center; }
-  .pr-hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(40px, 5.4vw, 72px); line-height: 1.05; letter-spacing: -.03em; margin: 0 auto 18px; max-width: 15ch; text-wrap: balance; }
+  .pr-hero h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(40px, 5.4vw, 72px); line-height: 1.05; letter-spacing: -.03em; margin: 0 auto 18px; max-width: 15ch; text-wrap: balance; }
   .pr-hero .lead { margin: 0 auto; max-width: 54ch; }
   .pr-price { display: flex; align-items: baseline; gap: 8px; margin: 18px 0; color: var(--ink-3); font-size: 16px; }
   .pr-price b { font-size: 58px; font-weight: 500; letter-spacing: -.04em; line-height: 1; color: var(--ink); }
-  .pr-one { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); margin-top: 52px; border-radius: 24px; background: var(--white); border: 1.5px solid var(--clay); box-shadow: 0 30px 60px -40px rgba(138,58,28,.55); overflow: hidden; }
+  .pr-one { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); margin-top: 52px; border-radius: 0; background: var(--white); border: 1.5px solid var(--clay); box-shadow: none; overflow: hidden; }
   .pr-buy, .pr-in { padding: 40px; }
   .pr-in { position: relative; background: var(--ivory-2); }
   .pr-one h2 { font-size: 21px; font-weight: 600; }
   .pr-buy fieldset { border: 0; padding: 0; margin: 0 0 22px; min-width: 0; }
   .pr-buy legend { margin-bottom: 12px; font-size: 16px; font-weight: 600; }
-  .pr-size { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 5px; border-radius: 999px; background: var(--ivory-2); }
-  .pr-size label { position: relative; padding: 11px 6px; border-radius: 999px; text-align: center; font-size: 16px; font-weight: 500; color: var(--ink-3); cursor: pointer; transition: background .25s, color .25s, box-shadow .25s; }
+  .pr-size { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 5px; border-radius: 0; background: var(--ivory-2); }
+  .pr-size label { position: relative; padding: 11px 6px; border-radius: 0; text-align: center; font-size: 16px; font-weight: 500; color: var(--ink-3); cursor: pointer; transition: background .25s, color .25s, box-shadow .25s; }
   .pr-size input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
   .pr-size label:hover { color: var(--ink); }
   .pr-size label:has(:checked) { background: var(--ink); color: var(--white); }
@@ -112,9 +112,9 @@ CSS = '''
   @media (max-width: 1000px) { .pr-one { grid-template-columns: minmax(0, 1fr); } }
   @media (max-width: 640px) { .pr-buy, .pr-in { padding: 26px 22px; } }
   .pr-hero { text-align: left; padding: 72px 0 96px; background: var(--dots); }
-  .pr-hero h1 { font-weight: 300; letter-spacing: -.045em; line-height: 1.04; }
+  .pr-hero h1 { font-weight: 600; letter-spacing: -.045em; line-height: 1.04; }
   .pr-hero h1, .pr-hero .lead { margin: 0; max-width: none; }
-  .pr-price b { font-weight: 300; }
+  .pr-price b { font-weight: 600; }
   .pr-sec { padding-top: 96px; padding-bottom: 96px; }
   @media (max-width: 760px) { .pr-hero { padding: 40px 0 72px; } .pr-sec { padding-top: 72px; padding-bottom: 72px; } }
   .pr-grows { list-style: none; display: grid; gap: 14px; margin-top: 22px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 16px; color: var(--ink-2); }
@@ -125,11 +125,11 @@ CSS = '''
   .pr-list { margin-top: 24px; }
   .pr-list ul { list-style: none; display: grid; gap: 20px; }
   .pr-list li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; }
-  .pr-list li > svg { width: 44px; height: 44px; padding: 11px; border-radius: 12px; background: var(--white); box-shadow: var(--ring); fill: none; stroke: var(--clay-hover); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .pr-list li > svg { width: 44px; height: 44px; padding: 11px; border-radius: 0; background: var(--white); box-shadow: var(--ring); fill: none; stroke: var(--clay-hover); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
   .pr-list b { font-size: 16px; font-weight: 600; }
   .pr-list p { margin-top: 2px; color: var(--ink-3); font-size: 15px; line-height: 1.45; }
   .pr-works { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 44px; }
-  .pr-work { display: flex; flex-direction: column; padding: 24px; border-radius: 20px; background: var(--white); box-shadow: var(--ring); transition: box-shadow .2s; }
+  .pr-work { display: flex; flex-direction: column; padding: 24px; border-radius: 0; background: var(--white); box-shadow: var(--ring); transition: box-shadow .2s; }
   .pr-work:hover { box-shadow: inset 0 0 0 1.5px var(--clay); }
   .pr-work .pic { width: 76px; height: 76px; }
   .pr-work h3 { margin: 18px 0 14px; font-size: 18px; font-weight: 600; }
@@ -140,9 +140,9 @@ CSS = '''
   @media (max-width: 1000px) { .pr-works { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 560px) { .pr-works { grid-template-columns: minmax(0, 1fr); } }
   .pr-jobs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 44px; }
-  .pr-job { display: flex; flex-direction: column; padding: 28px; border-radius: 24px; background: var(--ivory-2); }
-  .pr-job h3 { margin-bottom: 18px; font-size: 26px; font-weight: 300; letter-spacing: -.03em; }
-  .pr-chat { flex: 1; display: grid; align-content: start; gap: 20px; padding: 20px; border-radius: 16px; background: var(--white); box-shadow: var(--ring); }
+  .pr-job { display: flex; flex-direction: column; padding: 28px; border-radius: 0; background: var(--ivory-2); }
+  .pr-job h3 { margin-bottom: 18px; font-size: 26px; font-weight: 600; letter-spacing: -.03em; }
+  .pr-chat { flex: 1; display: grid; align-content: start; gap: 20px; padding: 20px; border-radius: 0; background: var(--white); box-shadow: var(--ring); }
   .pr-say { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
   .pr-say > img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; }
   .pr-say b { display: block; font-size: 15px; font-weight: 600; color: var(--ink); }

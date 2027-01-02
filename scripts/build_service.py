@@ -166,22 +166,22 @@ SIG_CSS = '''
   .sig .head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; margin-bottom: 40px; }
   .dash-body { display: grid; grid-template-columns: 180px 1fr; min-height: 420px; }
   .dash-nav { border-right: 1px solid var(--line); padding: 20px 14px; display: grid; align-content: start; gap: 4px; background: var(--ivory); }
-  .dash-nav span { font-size: 14px; color: var(--ink-3); padding: 8px 12px; border-radius: 8px; opacity: 0; transform: translateX(-10px); transition: opacity .5s, transform .5s var(--ease); }
+  .dash-nav span { font-size: 14px; color: var(--ink-3); padding: 8px 12px; border-radius: 0; opacity: 0; transform: translateX(-10px); transition: opacity .5s, transform .5s var(--ease); }
   .dash-nav span.on { background: var(--white); color: var(--ink); border: 1px solid var(--line); }
   .dash.in .dash-nav span { opacity: 1; transform: none; }
   .dash-nav span:nth-child(2) { transition-delay: .05s; } .dash-nav span:nth-child(3) { transition-delay: .1s; } .dash-nav span:nth-child(4) { transition-delay: .15s; } .dash-nav span:nth-child(5) { transition-delay: .2s; } .dash-nav span:nth-child(6) { transition-delay: .25s; }
   .dash-main { padding: 22px; display: grid; gap: 16px; align-content: start; }
   .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .kpi { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--white); opacity: 0; transform: translateY(10px); transition: opacity .5s .2s, transform .6s .2s var(--ease); }
+  .kpi { border: 1px solid var(--line); border-radius: 0; padding: 14px 16px; background: var(--white); opacity: 0; transform: translateY(10px); transition: opacity .5s .2s, transform .6s .2s var(--ease); }
   .kpi:nth-child(2) { transition-delay: .3s; } .kpi:nth-child(3) { transition-delay: .4s; }
   .dash.in .kpi { opacity: 1; transform: none; }
   .kpi small, .chart small, .tbl small, .rep-chart small, .rep-list small { display: block; font-family: var(--sans); font-weight: 600; font-size: 10.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-4); margin-bottom: 8px; }
   .kpi b { font-family: var(--serif); font-weight: 500; font-size: 34px; line-height: 1; }
   .kpi em { display: block; font-style: normal; font-size: 12px; color: #3f7d4a; margin-top: 6px; }
   .dash-row { display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px; }
-  .chart, .tbl { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: var(--white); }
+  .chart, .tbl { border: 1px solid var(--line); border-radius: 0; padding: 14px 16px; background: var(--white); }
   .cbars { display: flex; align-items: end; gap: 6px; height: 130px; }
-  .cbars i { flex: 1; height: var(--h); border-radius: 4px 4px 2px 2px; background: var(--clay-soft); transform: scaleY(0); transform-origin: bottom; transition: transform .8s var(--ease) calc(.4s + var(--dl)); }
+  .cbars i { flex: 1; height: var(--h); border-radius: 0; background: var(--clay-soft); transform: scaleY(0); transform-origin: bottom; transition: transform .8s var(--ease) calc(.4s + var(--dl)); }
   .cbars i:nth-child(n+9) { background: var(--clay); }
   .dash.in .cbars i { transform: scaleY(1); }
   .tr { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 13px; opacity: 0; transform: translateX(14px); transition: opacity .5s var(--dl), transform .6s var(--ease) var(--dl); }
@@ -202,7 +202,7 @@ SIG_CSS = '''
   .rep-list ul { list-style: none; display: grid; gap: 14px; }
   .rep-list li { display: flex; gap: 12px; align-items: flex-start; opacity: 0; transform: translateY(8px); transition: opacity .5s var(--dl), transform .6s var(--ease) var(--dl); }
   .report.in .rep-list li { opacity: 1; transform: none; }
-  .rep-list .bx { width: 22px; height: 22px; border-radius: 6px; background: var(--clay); display: grid; place-items: center; flex: none; margin-top: 2px; }
+  .rep-list .bx { width: 22px; height: 22px; border-radius: 0; background: var(--clay); display: grid; place-items: center; flex: none; margin-top: 2px; }
   .rep-list li:last-child .bx { background: var(--ivory-3); }
   .rep-list .bx svg { width: 11px; height: 11px; stroke: #fff; fill: none; stroke-width: 3; }
   .rep-list li:last-child .bx svg { stroke: var(--ink-4); }

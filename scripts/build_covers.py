@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the 1200x900 cover for blog posts. Every post gets the same design: dotted paper, a pixel sunrise and a short title.
+"""Builds the 1200x900 cover for blog posts. Every post gets the same design: warm paper, a pixel sunrise and a short title.
 
 The short title comes from `cover:` in the post's front matter ("AI email assistants", two to five words).
 
@@ -15,14 +15,14 @@ SITE, CONTENT = ROOT / "site", ROOT / "content" / "blog"
 NAME = (SITE / "img" / "morningtelos.svg").read_text()
 
 PAGE = """<!doctype html><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;box-sizing:border-box}
-body{width:1200px;height:900px;overflow:hidden;position:relative;font-family:Inter,system-ui,sans-serif;color:#2e2926;background:radial-gradient(rgba(46,41,38,.16) 1.1px,transparent 1.3px) 0 0/24px 24px,#fcfbf9}
+body{width:1200px;height:900px;overflow:hidden;position:relative;font-family:Inter,system-ui,sans-serif;color:#2e2926;background:#f5f3f2}
 canvas{position:absolute;inset:0}
 .brand{position:absolute;left:72px;top:72px}
 .brand svg{display:block;height:46px}
-h1{position:absolute;left:72px;top:170px;width:1056px;font-weight:300;font-size:118px;line-height:1.03;letter-spacing:-.055em;text-wrap:balance}
+h1{position:absolute;left:72px;top:170px;width:1056px;font-weight:600;font-size:112px;line-height:1.02;letter-spacing:-.05em;text-wrap:balance}
 </style><canvas id="sun" width="1200" height="900"></canvas><div class="brand">NAME</div><h1>TITLE</h1>
 <script>
 // The sun is the same on every cover, so the random numbers start from a fixed seed.
