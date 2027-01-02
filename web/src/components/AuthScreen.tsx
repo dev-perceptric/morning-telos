@@ -332,7 +332,7 @@ export function AuthScreen({
                 required
                 value={code}
                 onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))}
-                className={`${input} text-center font-mono text-[22px] tracking-[0.3em]`}
+                className={`${input} text-center tabular-nums text-[22px] tracking-[0.3em]`}
               />
               <button type="submit" className={waiting ? btnPrimary : btnSecondary} disabled={busy || code.length < 6}>
                 {busy ? "Checking..." : "Continue"}

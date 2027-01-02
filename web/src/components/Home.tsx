@@ -323,6 +323,16 @@ export function Home({
             </div>
           ) : null}
         </div>
+        <div className="ideas" role="group" aria-label="Suggested for you">
+          {suggested.map((u) => (
+            <button key={u.id} type="button" title={u.line} disabled={!editor} onClick={() => onStart(starterMessage(u), [])}>
+              {u.title}
+            </button>
+          ))}
+          <a href={to("/use-cases")} onClick={(e) => go(e, "/use-cases")}>
+            See all
+          </a>
+        </div>
       </div>
 
       {error ? <ErrorText>{error}</ErrorText> : null}
@@ -363,31 +373,6 @@ export function Home({
           </div>
         </Section>
       ) : null}
-
-      <Section
-        title="Suggested for you"
-        more={
-          <a href={to("/use-cases")} onClick={(e) => go(e, "/use-cases")}>
-            See all
-          </a>
-        }
-      >
-        <div className="sug-grid">
-          {suggested.map((u) => (
-            <button
-              key={u.id}
-              type="button"
-              className="card sug-c"
-              disabled={!editor}
-              onClick={() => onStart(starterMessage(u), [])}
-            >
-              <b>{u.title}</b>
-              <small>{u.line}</small>
-              {u.apps.length ? <Logos ids={u.apps.slice(0, 4)} /> : null}
-            </button>
-          ))}
-        </div>
-      </Section>
     </div>
   );
 }
