@@ -1982,4 +1982,7 @@
   <url><loc>https://morningtelos.com/integrations/zoho-mail/</loc></url>
   <url><loc>https://morningtelos.com/integrations/zotero/</loc></url>
   <url><loc>https://morningtelos.com/integrations/zulip/</loc></url>
+  <url><loc>https://morningtelos.com/integrations/gmail/slack/</loc></url>
+  <url><loc>https://morningtelos.com/integrations/jira/slack/</loc></url>
+  <url><loc>https://morningtelos.com/integrations/hubspot/google-sheets/</loc></url>
 </urlset>

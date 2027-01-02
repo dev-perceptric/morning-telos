@@ -1,0 +1,100 @@
+"""The pages about two apps working together, like Gmail and Slack. scripts/build_pairs.py makes the pages.
+
+APPS: what the picker on a page offers for each app. "when" starts an automation and "do" is a step. Each one is
+(label, the words that go in the message to Telos, Composio's name for it). "chat" is a question to ask about the app.
+PAIRS: each page's own words. A job is (kind, title, message, steps, slugs). kind is "auto" (starts when something
+happens, then runs by itself once it's on), "time" (Telos does it on a schedule) or "chat" (you ask once).
+
+Composio's standard Slack app doesn't get new-message events, so no job starts from a Slack message. Reactions work.
+HubSpot's own triggers aren't tried yet, so HubSpot jobs start from the other app or from the clock.
+"""
+
+APPS = {
+    "Gmail": {"kit": "gmail",
+              "when": [("A new email matches a search", "a new Gmail email matches [your search]", "GMAIL_NEW_GMAIL_MESSAGE"),
+                       ("I send an email", "I send an email from Gmail", "GMAIL_EMAIL_SENT_TRIGGER")],
+              "do": [("Draft an email", "draft an email in Gmail with the details", "GMAIL_CREATE_EMAIL_DRAFT"),
+                     ("Send an email", "send an email from Gmail to [name]", "GMAIL_SEND_EMAIL")]},
+    "Slack": {"kit": "slack",
+              "when": [("Someone adds an emoji reaction", "someone reacts with [emoji] to a Slack message", "SLACK_REACTION_ADDED"),
+                       ("A new channel is created", "a new channel is created in Slack", "SLACK_CHANNEL_CREATED")],
+              "do": [("Post in a channel", "post the details in [channel] in Slack", "SLACK_SEND_MESSAGE"),
+                     ("Send me a direct message", "send me a direct message in Slack", "SLACK_SEND_MESSAGE"),
+                     ("Schedule a message", "schedule a Slack message about it for the next morning", "SLACK_SCHEDULE_MESSAGE")]},
+    "Jira": {"kit": "jira",
+             "when": [("An issue is created", "an issue is created in Jira", "JIRA_ISSUE_CREATED"),
+                      ("An issue is updated", "an issue is updated in Jira", "JIRA_ISSUE_UPDATED"),
+                      ("Someone comments on an issue", "someone comments on a Jira issue", "JIRA_COMMENT_CREATED"),
+                      ("A sprint closes", "a sprint closes in Jira", "JIRA_SPRINT_CLOSED")],
+             "do": [("Create an issue", "create a Jira issue in [project]", "JIRA_CREATE_ISSUE"),
+                    ("Add a comment", "add a comment to [issue] in Jira", "JIRA_ADD_COMMENT")]},
+    "HubSpot": {"kit": "hubspot", "when": [],
+                "do": [("Add a contact", "add the person to HubSpot as a contact", "HUBSPOT_CREATE_CONTACT"),
+                       ("Update a contact", "update the matching contact in HubSpot", "HUBSPOT_UPDATE_CONTACT"),
+                       ("Create a deal", "create a deal in HubSpot", "HUBSPOT_CREATE_DEAL")]},
+    "Google Sheets": {"kit": "googlesheets",
+                      "when": [("A new row is added", "a new row is added to [your sheet] in Google Sheets", "GOOGLESHEETS_NEW_ROWS_TRIGGER"),
+                               ("A row changes", "a row changes in [your sheet] in Google Sheets", "GOOGLESHEETS_SPREADSHEET_ROW_CHANGED_TRIGGER")],
+                      "do": [("Add a row", "add a row to [your sheet] in Google Sheets", "GOOGLESHEETS_SPREADSHEETS_VALUES_APPEND"),
+                             ("Update a row", "update the matching row in [your sheet] in Google Sheets", "GOOGLESHEETS_UPSERT_ROWS")]},
+}
+
+PAIRS = [
+    {"apps": ("Gmail", "Slack"),
+     "lead": "The email that matters is often sitting in one person\u2019s inbox while the team waits in Slack. Telos moves the important ones across, and turns Slack threads into emails you can send.",
+     "jobs": [
+         ("auto", "Post invoice emails in your billing channel", "When a new Gmail email has \u201cinvoice\u201d in the subject, post the sender and the subject in #billing in Slack.",
+          [("Gmail", "An email about an invoice arrives"), ("Slack", "Posts who sent it in #billing")], ["GMAIL_NEW_GMAIL_MESSAGE", "SLACK_SEND_MESSAGE"]),
+         ("auto", "Get a direct message when a key customer writes", "When a new Gmail email comes from [customer\u2019s address], send me a direct message in Slack with the subject.",
+          [("Gmail", "Your customer writes to you"), ("Slack", "Sends you a direct message")], ["GMAIL_NEW_GMAIL_MESSAGE", "SLACK_SEND_MESSAGE"]),
+         ("auto", "Turn a Slack message into an email draft", "When I react with \U0001F4E7 to a Slack message, draft a Gmail email with what it says.",
+          [("Slack", "You react to a message with \U0001F4E7"), ("Slack", "Reads the message"), ("Gmail", "Saves a draft for you")], ["SLACK_REACTION_ADDED", "SLACK_FETCH_CONVERSATION_HISTORY", "GMAIL_CREATE_EMAIL_DRAFT"]),
+         ("time", "Share a list of emails that need an answer", "Every weekday at 8am, find the Gmail emails that still need a reply and post a short list in #inbox in Slack.",
+          [("Gmail", "Finds emails nobody answered"), ("Slack", "Gets the list ready for #inbox")], ["GMAIL_FETCH_EMAILS", "SLACK_SEND_MESSAGE"]),
+         ("chat", "Write the client update from a Slack thread", "Read the #northwind channel in Slack from this week and draft a Gmail update for the client.",
+          [("Slack", "Reads this week\u2019s messages"), ("Gmail", "Drafts the update in your voice")], ["SLACK_FETCH_CONVERSATION_HISTORY", "GMAIL_CREATE_EMAIL_DRAFT"]),
+     ],
+     "chat": ("Maya", "I\u2019ve drafted it from 14 messages. I left out the pricing talk, because it looked internal.",
+              [("Slack", "New launch date", "Friday, March 7", "Included"), ("Slack", "Logo files", "Still needed from the client", "Asked for"), ("Gmail", "Update to Northwind", "Six lines, in your voice", "Draft")]),
+     "change": ("Email to Rosa at Northwind", [("To", "Rosa at Northwind"), ("About", "Launch date and logo files"), ("From", "Your own Gmail")], "Send it"),
+     "own": "Slack makes a Gmail add-on, and it\u2019s handy for sending one email to a channel by hand. Telos helps when you want it to happen without anyone clicking, or when something has to be written first.",
+     "tip": "Narrow the emails with a word or a sender. Without that, every newsletter you get would land in Slack too."},
+    {"apps": ("Jira", "Slack"),
+     "lead": "Bugs get reported in Slack, then someone has to remember to write them up in Jira. Telos does the writing up, and tells the right channel when something changes.",
+     "jobs": [
+         ("auto", "Turn a Slack message into a Jira issue", "When someone reacts with \U0001F41E to a Slack message, create a Jira issue in [project] with what it says.",
+          [("Slack", "Someone reacts with \U0001F41E"), ("Slack", "Reads the message"), ("Jira", "Creates the issue")], ["SLACK_REACTION_ADDED", "SLACK_FETCH_CONVERSATION_HISTORY", "JIRA_CREATE_ISSUE"]),
+         ("auto", "Tell support about new issues", "When an issue is created in Jira, post its title, number and priority in #support in Slack.",
+          [("Jira", "An issue is created"), ("Slack", "Posts it in #support")], ["JIRA_ISSUE_CREATED", "SLACK_SEND_MESSAGE"]),
+         ("auto", "Let everyone know a sprint is done", "When a sprint closes in Jira, post the sprint\u2019s name and dates in #product in Slack.",
+          [("Jira", "The sprint closes"), ("Slack", "Posts the news in #product")], ["JIRA_SPRINT_CLOSED", "SLACK_SEND_MESSAGE"]),
+         ("time", "Find the issues that are stuck", "Every weekday at 9am, find Jira issues that haven\u2019t moved in three days and prepare a Slack message for #engineering.",
+          [("Jira", "Finds issues with no change"), ("Slack", "Gets the message ready for #engineering")], ["JIRA_SEARCH_FOR_ISSUES_USING_JQL_POST", "SLACK_SEND_MESSAGE"]),
+         ("chat", "Save a Slack decision on the issue", "Read the #checkout channel in Slack from today and add what we decided as a comment on WEB-214 in Jira.",
+          [("Slack", "Reads today\u2019s messages"), ("Jira", "Prepares the comment")], ["SLACK_FETCH_CONVERSATION_HISTORY", "JIRA_ADD_COMMENT"]),
+     ],
+     "chat": ("Tom", "You settled it just after lunch. Here\u2019s the comment, with who agreed to what.",
+              [("Slack", "Keep guest checkout", "Agreed by Nina and Leo", "Decided"), ("Slack", "Test on older phones", "Leo has it by Thursday", "To do"), ("Jira", "Comment on WEB-214", "Four lines", "Ready")]),
+     "change": ("Comment on WEB-214", [("Issue", "WEB-214, guest checkout"), ("Says", "Keep guest checkout, test older phones"), ("Runs", "Once, after you say yes")], "Add it"),
+     "own": "Atlassian makes a Jira app for Slack, and it\u2019s a good choice if all you need is alerts and a quick way to open an issue. Telos helps when someone has to read a whole channel, write it up or check on old work.",
+     "tip": "Pick one emoji for bugs and tell the team. Everyone already knows how to react to a message, so there\u2019s nothing new to learn."},
+    {"apps": ("HubSpot", "Google Sheets"),
+     "lead": "Lists come in as spreadsheets, and reports go out as spreadsheets. Telos adds the new people to HubSpot and brings your deals back to Google Sheets, so nobody has to copy and paste.",
+     "jobs": [
+         ("auto", "Add new rows to HubSpot as contacts", "When a new row is added to [your sheet] in Google Sheets, add the person to HubSpot as a contact.",
+          [("Google Sheets", "Someone adds a row"), ("HubSpot", "Creates the contact")], ["GOOGLESHEETS_NEW_ROWS_TRIGGER", "HUBSPOT_CREATE_CONTACT"]),
+         ("auto", "Keep HubSpot right when a row changes", "When a row changes in [your sheet] in Google Sheets, update the matching contact in HubSpot.",
+          [("Google Sheets", "A phone number changes"), ("HubSpot", "Finds the contact"), ("HubSpot", "Updates the number")], ["GOOGLESHEETS_SPREADSHEET_ROW_CHANGED_TRIGGER", "HUBSPOT_SEARCH_CONTACTS_BY_CRITERIA", "HUBSPOT_UPDATE_CONTACT"]),
+         ("time", "Put this week\u2019s won deals in your report", "Every Friday at 4pm, find the HubSpot deals we won this week and add them to [your sheet] in Google Sheets.",
+          [("HubSpot", "Finds the deals you won"), ("Google Sheets", "Gets the new rows ready")], ["HUBSPOT_SEARCH_DEALS", "GOOGLESHEETS_SPREADSHEETS_VALUES_APPEND"]),
+         ("time", "Spot deals with no next step", "Every Monday at 8am, find open HubSpot deals with no activity in two weeks and list them in [your sheet] in Google Sheets.",
+          [("HubSpot", "Finds the deals that went silent"), ("Google Sheets", "Gets the list ready")], ["HUBSPOT_SEARCH_DEALS", "GOOGLESHEETS_SPREADSHEETS_VALUES_APPEND"]),
+         ("chat", "Check an event list before you import it", "Compare the \u201cTrade show\u201d sheet in Google Sheets with HubSpot and tell me who\u2019s missing from HubSpot.",
+          [("Google Sheets", "Reads the list"), ("HubSpot", "Looks up each person"), ("HubSpot", "Gets the new contacts ready")], ["GOOGLESHEETS_VALUES_GET", "HUBSPOT_SEARCH_CONTACTS_BY_CRITERIA", "HUBSPOT_CREATE_CONTACT"]),
+     ],
+     "chat": ("Ruth", "There are 48 people on the list, and 31 are already in HubSpot. Two rows have no email address, so check those first.",
+              [("HubSpot", "Already there", "31 people", "Skipped"), ("HubSpot", "New contacts", "15 people", "Ready"), ("Google Sheets", "Missing an email", "Rows 12 and 40", "Your call")]),
+     "change": ("Add 15 contacts to HubSpot", [("From", "The Trade show sheet"), ("Left out", "31 already there, 2 with no email"), ("Tag", "Trade show, March")], "Add them"),
+     "own": "HubSpot can import a spreadsheet on its own, and that\u2019s the easiest way to move one big, clean list. Telos helps when the list keeps growing, has repeats in it, or has to go back the other way every week.",
+     "tip": "Give each column a clear name in the first row, like Email and Company. Telos matches them to HubSpot\u2019s fields by name."},
+]
