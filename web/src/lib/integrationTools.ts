@@ -5,7 +5,7 @@
 
 import type { ToolDef } from "./agentLoop.ts";
 import { ALL_APPS, isToolkit } from "./composio/catalog.ts";
-import { integrationLines, moreToConnect, type IntegrationState, type Use } from "./integrations.ts";
+import { findApps, integrationLines, moreToConnect, type IntegrationState, type Use } from "./integrations.ts";
 import type { ToolSource } from "./toolRegistry.ts";
 
 export const LIST_INTEGRATIONS = "list_integrations";
@@ -37,15 +37,20 @@ export function integrationTools(deps: IntegrationToolDeps): ToolDef[] {
     definition: {
       name: LIST_INTEGRATIONS,
       description:
-        "List the business's apps: which are connected, which need the owner to sign in again, which aren't connected, and which can't be connected yet. Each app says what you can do in it (read, read and change, or none). Check it before you ask the owner to connect an app.",
+        "List the business's apps: which are connected, which need the owner to sign in again, which aren't connected, and which can't be connected yet. Each app says what you can do in it (read, read and change, or none). Check it before you ask the owner to connect an app. There are over 2,000 more apps in beta that this list leaves out: give the app's name to look one up before you say it can't be connected. In a beta app every change waits for approval.",
       input_schema: {
         type: "object",
-        properties: { only: { type: "string", enum: ["connected", "not_connected", "all"], description: "Optional. Only the connected apps, only the ones not connected yet, or all (default)." } },
+        properties: { name: { type: "string", description: "Optional. An app's name, to look up that app alone." }, only: { type: "string", enum: ["connected", "not_connected", "all"], description: "Optional. Only the connected apps, only the ones not connected yet, or all (default)." } },
       },
     },
     label: "Checking your apps",
     async run(input, ctx) {
       const s = await integrationState(ctx.workspace.id, deps);
+      const name = typeof input.name === "string" ? input.name.trim().slice(0, 60) : "";
+      if (name) {
+        const found = findApps(s, name, accessOf);
+        return { content: found.length ? JSON.stringify(found) : `No app called ${name} can be connected.` };
+      }
       const lines = integrationLines(s, (app) => accessOf(app));
       const only = input.only === "connected" || input.only === "not_connected" ? input.only : "all";
       const picked = lines.filter((l) => only === "all" || (only === "connected") === (l.status === "connected"));

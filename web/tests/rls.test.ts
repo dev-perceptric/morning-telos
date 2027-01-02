@@ -2746,15 +2746,31 @@ test("app_connections takes Shopify (020_wordpress.sql)", async (t) => {
   await assert.rejects(db.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, 'Word Press', 'ca_wp1')", [ws]), /app_connections_toolkit_check/);
 });
 
-test("app_connections takes any app's id (063_more_one_click_apps.sql), and nothing that isn't one", async (t) => {
+test("app_connections takes any app's id (073_all_apps.sql), and nothing that isn't one", async (t) => {
   if (!db) return t.skip("no test database");
   const { ws } = await team("apps-more");
   const conn = db;
   const add = (toolkit: string) => conn.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, $2, $3)", [ws, toolkit, `ca_${toolkit}`]);
-  const apps = ["notion", "googledrive", "googlesheets", "asana", "trello", "linear", "quickbooks", "metaads", "googleads", "facebook", "jira", "share_point", "dynamics365"];
+  const apps = ["notion", "googledrive", "googlesheets", "asana", "trello", "linear", "quickbooks", "metaads", "googleads", "facebook", "jira", "share_point", "dynamics365", "7shifts", "_21risk", "x".repeat(80)];
   await Promise.all(apps.map(add));
   assert.equal((await db.query("select count(*)::int n from app_connections where workspace_id = $1", [ws])).rows[0].n, apps.length);
-  for (const bad of ["Xero", "9lives", "a b", "", "x".repeat(41)]) await assert.rejects(conn.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, $2, 'ca_bad1')", [ws, bad]), /app_connections_toolkit_check/, bad);
+  for (const bad of ["Xero", "a b", "a-b", "", "x".repeat(81)]) await assert.rejects(conn.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, $2, 'ca_bad1')", [ws, bad]), /app_connections_toolkit_check/, bad);
+});
+
+test("073_all_apps.sql: a change in any app can wait for approval, and only old website builder connections are asked to sign in again", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws } = await team("apps-all");
+  const conn = db;
+  const ask = (product: string) => conn.query("insert into approvals (workspace_id, agent, product, tool, title) values ($1, 'chief', $2, 'use_app', 'x')", [ws, product]);
+  for (const app of ["7shifts", "_21risk", "agile_crm"]) await ask(app);
+  await assert.rejects(ask("Bad App"), /approvals_product_check/);
+  const add = (toolkit: string, at: string) => conn.query("insert into app_connections (workspace_id, toolkit, composio_account, updated_at) values ($1, $2, $3, $4)", [ws, toolkit, `ca_${toolkit}`, at]);
+  await add("framer", "2026-11-01");
+  await add("shopify", "2027-02-01");
+  await add("notion", "2026-11-01");
+  await conn.query(readFileSync(new URL("../supabase/073_all_apps.sql", import.meta.url), "utf8"));
+  const { rows } = await conn.query("select toolkit, status from app_connections where workspace_id = $1 order by toolkit", [ws]);
+  assert.deepEqual(rows, [{ toolkit: "framer", status: "reconnect" }, { toolkit: "notion", status: "active" }, { toolkit: "shopify", status: "active" }]);
 });
 
 // ─────────────── lifecycle emails (018_email_log.sql) ───────────────

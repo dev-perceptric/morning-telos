@@ -20,7 +20,7 @@ export type Conn = { toolkit: string; account: string; user: string };
 /** Something that won't get better by trying again: said to the agent or the person, and not retried. */
 export class AppSetupError extends Error {}
 
-const READ = new Set(["GET", "LIST", "SEARCH", "FIND", "FETCH", "RETRIEVE", "READ", "QUERY", "COUNT", "DESCRIBE", "LOOKUP", "CHECK", "VIEW", "SHOW", "PREVIEW", "LOOK", "VALIDATE", "VERIFY"]);
+export const READ = new Set(["GET", "LIST", "SEARCH", "FIND", "FETCH", "RETRIEVE", "READ", "QUERY", "COUNT", "DESCRIBE", "LOOKUP", "CHECK", "VIEW", "SHOW", "PREVIEW", "LOOK", "VALIDATE", "VERIFY"]);
 const DESTRUCTIVE = /(^|_)(DELETE|DELETES|REMOVE|DESTROY|PURGE|ERASE|WIPE|TRASH|ARCHIVE|CANCEL|REVOKE|DEACTIVATE|DISABLE|SUSPEND|BAN|KICK|LEAVE|UNSUBSCRIBE|TERMINATE|CLEAR|RESET|UNINSTALL|DROP|TRUNCATE)(_|$)/;
 // Never, in any app: LinkedIn, keys, sign-ins and hooks that could send data elsewhere, acting as someone else.
 const NEVER = /LINKEDIN|API_?KEY|TOKEN|PASSWORD|SECRET|OAUTH|CREDENTIAL|WEBHOOK|IMPERSONAT/;
@@ -28,6 +28,9 @@ const NEVER = /LINKEDIN|API_?KEY|TOKEN|PASSWORD|SECRET|OAUTH|CREDENTIAL|WEBHOOK|
 // Merging and shipping code stay in the code host. "Members" of a mailing list are fine; members of a team or a project are not. Paying by link is only a link.
 const SENSITIVE =
   /(^|_)(REFUNDS?|PAYOUTS?|TRANSFERS?|CHARGES?|CAPTURE|PAY|MICRODEPOSITS|PAYMENT_(INTENTS?|METHODS?)|PAYMENTS?(?!_LINK)|BANK|ROLES?|PERMISSIONS?|IAM|MEMBERSHIPS?|COLLABORATORS?|COLLABORATIONS?|SHARE|SHARED|SHARES|SHARING|OWNER|OWNERSHIP|ADMIN|VISIBILITY|BLOCK|UNBLOCK|DEPLOY|DEPLOYMENTS?|RUNNERS?|PROTECTION|PRUNE|PERMS|KEYS?|DOMAINS?|ACCESS)(_|$)|MERGE_(A_)?(PULL|BRANCH|MERGE)|PULLS_MERGE|(TEAM|ORG|ORGANIZATION|PROJECT|GROUP|GUILD|WORKSPACE|BOARD|CHANNEL|CHAT|THREAD|STAFF)_MEMBERS?(_|$)|MEMBERS?_(TO|FROM|FOR|IN)_(TEAM|ORG|ORGANIZATION|PROJECT|GROUP|GUILD|WORKSPACE|BOARD|CHANNEL|CHAT)/;
+// For the apps in beta.ts, too: trading and spending, and running code or a raw query, whose words could delete anything.
+const RISKY =
+  /(^|_)(BUY|SELL|TRADES?|SWAPS?|WITHDRAW|WITHDRAWALS?|DEPOSITS?|PURCHASES?|CHECKOUT|STAKE|UNSTAKE|BORROW|LEND|MINT|DONATE|WIRE|PLACE|FUND|FUNDS|SQL|GRAPHQL|SHELL|COMMANDS?|SCRIPTS?|EVAL|EVALUATE|TERMINAL|CYPHER)(_|$)|(EXECUTE|RUN)_(AN?_)?([A-Z]+_)?(CODE|QUERY|QUERIES|STATEMENTS?|MUTATION|PYTHON|JAVASCRIPT)|(ORDERS?|TRANSACTIONS?)_?(SIGN|SUBMIT|BROADCAST)|(SIGN|SUBMIT|BROADCAST|SEND)_(A_)?(TRANSACTIONS?|ORDERS?|MONEY|CRYPTO)/;
 // Words in a slug that mean a change even when Composio calls the action read-only.
 const CHANGES = /(CREATE|UPDATE|SEND|REPLY|POST|ADD|SET|EDIT|MOVE|UPLOAD|INVITE|EXECUTE|RUN|MODIFY|PATCH|PUT|INSERT|FORWARD|SCHEDULE|BOOK)/;
 
@@ -64,6 +67,7 @@ export function kindOf(toolkit: string, t: Pick<Tool, "slug" | "name" | "descrip
   // Running a report (Google Analytics) only reads.
   if ((read || /_RUN_([A-Z]+_)?REPORTS?$/.test(slug)) && tags.includes("readonlyhint")) return { kind: "read" };
   if (SENSITIVE.test(slug.slice(toolkit.length + 1))) return { kind: "blocked", why: "Moving money, sharing and changing who has access stay in the app itself." };
+  if (TOOLKITS[toolkit].beta && RISKY.test(slug.slice(toolkit.length + 1))) return { kind: "blocked", why: "Spending money and running code stay in the app itself." };
   return { kind: "write" };
 }
 

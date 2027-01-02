@@ -171,6 +171,8 @@ test("kitFor: Activepieces' name for a one-click app finds it; an app whose own 
   assert.equal(kitFor("zoho-crm", link, []), "zoho");
   assert.equal(kitFor("clickup", link, []), "clickup");
   assert.equal(kitFor("intercom", link, []), null);
+  // A beta app stays chat only.
+  for (const app of ["shopify", "agile_crm"]) assert.equal(kitFor(app, link, []), null, app);
 });
 
 test("list_apps: connected apps come first, and another business's connection never counts", async () => {

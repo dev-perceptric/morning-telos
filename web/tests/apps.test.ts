@@ -34,6 +34,7 @@ import {
 } from "../src/lib/composio/catalog.ts";
 import { composioOn, composioUser, connectable, signInGone } from "../src/lib/composio/composio.ts";
 import { accountLabel, activeAccount, authConfigFor, connectLink, dropAccount, forgetConfigs, readState, signState, STATE_TTL_MS } from "../src/lib/composio/connect.ts";
+import { BETA } from "../src/lib/composio/beta.ts";
 import { MORE as ONE_CLICK } from "../src/lib/composio/more.ts";
 import { closeApps, markReconnect, type ConnRow } from "../src/lib/composio/store.ts";
 import type { ActivityRow } from "../src/lib/productTools.ts";
@@ -69,14 +70,15 @@ test("catalog: the twenty-two apps Telos needs, with their Composio slugs, and t
   assert.deepEqual(APPS.filter((a) => a.scheme !== "OAUTH2").map((a) => [a.toolkit, a.scheme]), [["trello", "OAUTH1"]]);
   // The website builders were removed with website building (055_remove_site_builder.sql). No app is in a website group.
   assert.equal(GROUPS.some((g) => (g.id as string) === "website"), false);
-  // The database checks an app id's shape (063), and that fits every app. Connections to the removed website builders
-  // stay valid rows.
-  const sql = readFileSync(new URL("../supabase/063_more_one_click_apps.sql", import.meta.url), "utf8");
-  const shape = new RegExp(sql.match(/toolkit ~ '([^']+)'/)![1]);
-  for (const t of [...Object.keys(TOOLKITS), "framer", "shopify", "webflow", "wordpress_com"]) assert.match(t, shape);
-  for (const t of ["framer", "shopify", "wordpress", "wordpress_com"]) assert.equal(isAppId(t), false, t);
+  // The database checks an app id's shape (073), and that fits every app, for a connection and for a waiting change.
+  const sql = readFileSync(new URL("../supabase/073_all_apps.sql", import.meta.url), "utf8");
+  for (const column of ["toolkit", "product"]) {
+    const shape = new RegExp(sql.match(new RegExp(`${column} ~ '([^']+)'`))![1]);
+    for (const t of Object.keys(TOOLKITS)) assert.match(t, shape);
+  }
+  assert.equal(isAppId("wordpress"), false);
   assert.equal(isAppId("gmail"), true);
-  assert.equal(appName("framer"), "framer", "a removed app keeps its id as its name");
+  assert.equal(appName("wordpress"), "wordpress", "a removed app keeps its id as its name");
 });
 
 test("catalog: each app's own auth config can be set in .env.example (and so in web-compose.yml)", () => {
@@ -691,9 +693,9 @@ test("more apps: each lists a few real Composio actions, not deprecated; every o
 test("more apps: in their own groups on the Apps page; Telos uses them when connected and never nags to connect them", () => {
   assert.deepEqual(
     GROUPS.map((g) => g.id),
-    ["mail", "calendar", "meetings", "crm", "chat", "support", "files", "projects", "books", "sell", "marketing", "ads", "data", "code", "design", "forms", "people"],
+    ["mail", "calendar", "meetings", "crm", "chat", "support", "files", "projects", "books", "sell", "marketing", "ads", "data", "code", "design", "forms", "people", "ai", "other"],
   );
-  assert.deepEqual(GROUPS.filter((g) => g.extra).map((g) => g.label), ["Meeting notes", "Notes and files", "Projects and tasks", "Bookkeeping", "Payments and stores", "Marketing", "Ads and Facebook", "Reports and data", "Engineering", "Design and content", "Forms and booking", "Hiring and time"]);
+  assert.deepEqual(GROUPS.filter((g) => g.extra).map((g) => g.label), ["Meeting notes", "Notes and files", "Projects and tasks", "Bookkeeping", "Payments and stores", "Marketing", "Ads and Facebook", "Reports and data", "Engineering", "Design and content", "Forms and booking", "Hiring and time", "AI tools", "More apps"]);
   assert.deepEqual(MORE_APPS.map((t) => groupOf(t)), ["files", "files", "files", "projects", "projects", "projects", "books", "ads", "ads", "ads"]);
   MORE_APPS.forEach((t) => assert.equal(isExtra(t), true, t));
   ["gmail", "hubspot", "zendesk"].forEach((t) => assert.equal(isExtra(t), false, t));
@@ -760,6 +762,59 @@ test("one-click apps: one connected covers its kind, and none is ever asked for"
   assert.ok(notConnected(all, [], true).every((l) => ONE_CLICK.every((a) => !l.includes(a.name))));
   assert.ok(notConnected(all, [], true).some((l) => l.startsWith("Team chat (connect Slack ")));
   assert.ok(!notConnected(all, ["microsoft_teams"], true).some((l) => l.startsWith("Team chat")));
+});
+
+// ─────────────── the rest of Composio, in beta (beta.ts) ───────────────
+
+/** Beta apps of each way to sign in. */
+const BETA_KEY = "agile_crm";
+const betaKind = (toolkit: string, action: string, tags: string[] = []) => kindOf(toolkit, { slug: `${toolkit.toUpperCase()}_${action}`, name: action, description: "", tags }).kind;
+
+test("beta apps: over two thousand, each once and whole, marked beta; the ones that need an app of ours can't be connected yet", () => {
+  assert.ok(BETA.length > 2000, String(BETA.length));
+  for (const a of BETA) {
+    const t = TOOLKITS[a.toolkit];
+    assert.ok(t.beta && t.more && t.name && t.blurb && t.scheme, a.toolkit);
+    assert.ok(GROUPS.some((g) => g.id === a.group), a.toolkit);
+    assert.equal(connectable(t, ENV), a.managed || a.scheme !== "OAUTH2", a.toolkit);
+    assert.equal(connectable(t, { ...ENV, [`COMPOSIO_AUTH_CONFIG_${a.toolkit.toUpperCase()}`]: "ac_1" }), true, a.toolkit);
+  }
+  for (const a of [...APPS, ...ONE_CLICK]) assert.equal(TOOLKITS[a.toolkit].beta, undefined, a.toolkit);
+});
+
+test("beta apps: money, raw queries and code are blocked on top of the one-click rules", () => {
+  assert.equal(betaKind(BETA_KEY, "LIST_DEALS", ["readOnlyHint"]), "read");
+  assert.equal(betaKind(BETA_KEY, "LIST_DEALS"), "write", "unmarked, so it waits for the owner");
+  assert.equal(betaKind(BETA_KEY, "CREATE_DEAL"), "write");
+  const blocked = ["DELETE_DEAL", "BUY_STOCK", "PLACE_ORDER", "WITHDRAW_FUNDS", "SEND_TRANSACTION", "EXECUTE_SQL", "RUN_SQL_QUERY", "RUN_CODE", "EXECUTE_A_QUERY", "GET_API_KEY", "ADD_TEAM_MEMBER"];
+  blocked.forEach((a) => assert.equal(betaKind(BETA_KEY, a), "blocked", a));
+});
+
+test("beta apps: a change waits for the owner even on autopilot; a tried app's change runs", async () => {
+  const t = (slug: string) => ({ slug, name: "Create deal", description: "", input_parameters: { type: "object", properties: {} }, tags: [] });
+  const s = appSetup({ rows: [BETA_KEY, "attio"], tools: { [BETA_KEY]: [t("AGILE_CRM_CREATE_DEAL")], attio: [t("ATTIO_CREATE_DEAL")] } });
+  const c = { ...ctx(), trust: 2 as Trust };
+  const { tools } = await s.source(c);
+  const run = (app: string, action: string) => tool(tools, ACTION_TOOL).run({ app, action, arguments: {} }, c);
+  assert.ok((await run(BETA_KEY, "AGILE_CRM_CREATE_DEAL")).approval);
+  assert.equal(s.approvals.length, 1);
+  assert.equal((await run("attio", "ATTIO_CREATE_DEAL")).approval, undefined);
+  assert.equal(s.approvals.length, 1);
+});
+
+test("beta apps: each way to sign in makes the right auth config on Composio", async () => {
+  const made: Record<string, unknown>[] = [];
+  const fetcher = (async (_url: string, init: RequestInit) => {
+    if (init.method !== "POST") return Response.json({ items: [] });
+    made.push((JSON.parse(String(init.body)) as { auth_config: Record<string, unknown> }).auth_config);
+    return Response.json({ auth_config: { id: `ac_${made.length}` } });
+  }) as typeof fetch;
+  const first = (scheme: string) => TOOLKITS[BETA.find((a) => a.scheme === scheme)!.toolkit];
+  forgetConfigs();
+  for (const s of ["DCR_OAUTH", "API_KEY", "BASIC", "BEARER_TOKEN"]) await authConfigFor(first(s), { fetcher, env: ENV });
+  assert.deepEqual(made, [{ type: "use_composio_managed_auth" }, ...["API_KEY", "BASIC", "BEARER_TOKEN"].map((authScheme) => ({ type: "use_custom_auth", authScheme, credentials: {} }))]);
+  await assert.rejects(authConfigFor(TOOLKITS[BETA.find((a) => a.scheme === "OAUTH2" && !a.managed)!.toolkit], { fetcher, env: ENV }), /COMPOSIO_AUTH_CONFIG_/);
+  forgetConfigs();
 });
 
 test("appArgs: a Meta change can only pause or restart, a Google Ads batch can only update, a Facebook post never goes live at once", () => {

@@ -19,6 +19,8 @@ export type Tile = {
   blurb: string;
   group: TileGroup;
   kind: TileKind;
+  /** Nobody on our side has tried it yet (composio/beta.ts). */
+  beta?: boolean;
   /** The teammates who use it. Empty means the whole team. */
   agents: AgentKey[];
   /** Own tiles: the screen that sets it up. */
@@ -40,7 +42,7 @@ export const OWN_TILES: (Tile & { id: OwnId })[] = [
 
 /** Every tile, in catalog order, then our own ways in. */
 export const TILES: Tile[] = [
-  ...ALL_APPS.map((a): Tile => ({ id: a.toolkit, name: a.name, blurb: a.blurb, group: a.group, kind: "composio", agents: [...a.forAgents] })),
+  ...ALL_APPS.map((a): Tile => ({ id: a.toolkit, name: a.name, blurb: a.blurb, group: a.group, kind: "composio", agents: [...a.forAgents], ...(a.beta ? { beta: true } : {}) })),
   ...OWN_TILES,
 ];
 const BY_ID: Readonly<Record<string, Tile>> = Object.fromEntries(TILES.map((t) => [t.id, t]));
@@ -77,11 +79,13 @@ export function tileState(t: Tile, s: IntegrationState): TileState {
 /** True when the tile has a connection, working or waiting for a new sign-in. */
 export const hasConnection = (st: TileState) => st === "connected" || st === "reconnect";
 
-/** The tiles that match the search words (name, blurb or group) and the group picked ("all" for every group). */
+/** The tiles that match the search words (name, blurb or group) and the group picked ("all" for every group). Names that start with the search come first. */
 export function filterTiles(tiles: readonly Tile[], query: string, group: TileGroup | "all"): Tile[] {
   const words = query.toLowerCase().split(" ").filter(Boolean);
   const label = (g: TileGroup) => TILE_GROUPS.find((x) => x.id === g)?.label ?? "";
-  return tiles.filter((t) => (group === "all" || t.group === group) && words.every((w) => `${t.name} ${t.blurb} ${label(t.group)}`.toLowerCase().includes(w)));
+  const hits = tiles.filter((t) => (group === "all" || t.group === group) && words.every((w) => `${t.name} ${t.blurb} ${label(t.group)}`.toLowerCase().includes(w)));
+  const starts = (t: Tile) => words.length > 0 && t.name.toLowerCase().startsWith(words.join(" "));
+  return [...hits.filter(starts), ...hits.filter((t) => !starts(t))];
 }
 
 /**
@@ -140,5 +144,20 @@ export function integrationLines(s: IntegrationState, use: (app: string) => Use)
   });
 }
 
-/** The ids of the more.ts apps this workspace could connect now, for the agent to look through. */
-export const moreToConnect = (s: IntegrationState): string[] => TILES.filter((t) => t.kind !== "own" && TOOLKITS[t.id].more && tileState(t, s) === "ready").map((t) => t.id);
+/** The ids of the more.ts apps this workspace could connect now, for the agent to look through. The beta ones are too many to list: findApps looks those up. */
+export const moreToConnect = (s: IntegrationState): string[] => TILES.filter((t) => t.kind !== "own" && TOOLKITS[t.id].more && !t.beta && tileState(t, s) === "ready").map((t) => t.id);
+
+/** The most apps one search answers with. */
+const FOUND = 12;
+/** Apps by name, beta ones too, with their state (list_integrations with a name). */
+export function findApps(s: IntegrationState, name: string, use: (app: string) => Use): (IntegrationLine & { beta?: true })[] {
+  const flat = (v: string) => v.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const want = flat(name);
+  if (!want) return [];
+  const hits = TILES.filter((t) => t.kind === "composio" && (flat(t.name).includes(want) || flat(t.id).includes(want)));
+  hits.sort((a, b) => Number(flat(b.name) === want) - Number(flat(a.name) === want));
+  return hits.slice(0, FOUND).map((t) => {
+    const st = tileState(t, s);
+    return { app: t.id, name: t.name, group: TILE_GROUPS.find((g) => g.id === t.group)?.label ?? t.group, status: st === "open" ? "not connected" : STATUS_WORDS[st], you_can: use(t.id), ...(t.beta ? { beta: true as const } : {}) };
+  });
+}

@@ -72,12 +72,12 @@ const ALIASES: Readonly<Record<string, string>> = {
 
 /**
  * The toolkit when this app is used through the Integrations page. Null for an app Composio doesn't have, one that
- * doesn't connect on this server, one whose own login does more in automations (keyed), or one this business already logged in to for automations.
+ * doesn't connect on this server, one still in beta (chat only), one whose own login does more in automations (keyed), or one this business already logged in to for automations.
  */
 export function kitFor(app: string, link: AppLink | undefined, logins: ConnectionInfo[]): string | null {
   const name = shortName(app.trim().toLowerCase());
   const kit = toolkitOf(ALIASES[name] ?? name);
-  if (!link || !kit || TOOLKITS[kit].keyed || !link.connectable(kit) || logins.some((l) => l.app === name)) return null;
+  if (!link || !kit || TOOLKITS[kit].keyed || TOOLKITS[kit].beta || !link.connectable(kit) || logins.some((l) => l.app === name)) return null;
   return kit;
 }
 

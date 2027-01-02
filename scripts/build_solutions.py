@@ -33,8 +33,13 @@ LOCAL = [
 APPS = APPS + NEW
 # Every app Telos can connect: scripts/fetch_apps.py.
 ALL = json.loads(pathlib.Path(__file__).with_name("pages").joinpath("apps.json").read_text())
-CHAT = sum(a["chat"] for a in ALL)
-MANY = len(ALL) // 50 * 50
+# What each app outside catalog.ts and more.ts can do in chat: scripts/fetch_catalog.mjs.
+BETA = json.loads(pathlib.Path(__file__).with_name("pages").joinpath("beta.json").read_text())
+ASK_US = lambda a: a.get("by") == "ours"  # it needs a sign-in of ours first, so nobody can connect it in chat yet
+in_chat = lambda a: a["chat"] or ("kit" in a and not ASK_US(a))
+CHAT = f"{sum(map(in_chat, ALL)) // 50 * 50:,}+"
+# The number we say out loud leaves out the apps nobody can connect yet.
+MANY = f'{sum(not (a.get("beta") and ASK_US(a)) for a in ALL) // 50 * 50:,}'
 LOGO = {a["name"]: f'/img/dir/{a["pic"]}' for a in ALL} | {n: f"/img/apps/{f}.svg" for n, f in (U.LOGO | U.SEEN).items()}
 BY_APP = {a["name"]: a for a in APPS}
 assert set(U.LOGO) <= set(BY_APP) == set(SHOW), "every page has its sample screens"
@@ -177,7 +182,7 @@ def dir_app(a, first):
     """One app in the directory."""
     name = a["name"]
     words = f'{name} {a["line"]} {a["group"]}'.lower()
-    return f'<li data-g="{esc(a["group"])}" data-w="{html.escape(words)}"{" data-chat" if a["chat"] else ""}{" data-top" if first else ""}><a class="dir-a" href="/integrations/{slug_of(name)}/">{logo(name, 28)}<b>{esc(name)}</b>{BUBBLE if a["chat"] else ""}</a></li>'
+    return f'<li data-g="{esc(a["group"])}" data-w="{html.escape(words)}"{" data-chat" if in_chat(a) else ""}{" data-top" if first else ""}><a class="dir-a" href="/integrations/{slug_of(name)}/">{logo(name, 28)}<b>{esc(name)}</b>{BUBBLE if in_chat(a) else ""}</a></li>'
 
 
 FIND = '''<script>
@@ -197,7 +202,7 @@ FIND = '''<script>
     });
     more.hidden = !browsing || open;
     none.hidden = n > 0;
-    count.textContent = n === 1 ? '1 app' : n + ' apps';
+    count.textContent = n === 1 ? '1 app' : n.toLocaleString('en-US') + ' apps';
   };
   tabs.forEach(b => b.addEventListener('click', () => { group = b.dataset.g; tabs.forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); }));
   box.addEventListener('input', draw);
@@ -211,9 +216,10 @@ FIND = '''<script>
 
 
 def integrations():
-    faqs = [("How do we connect an app?", "An admin opens Integrations in Telos, picks the app and signs in. Apps you use in automations connect while Telos builds the automation, and some of those ask for a key from the app\u2019s settings. You can disconnect any of them later."),
+    faqs = [("How do we connect an app?", "An admin opens Integrations in Telos, picks the app and signs in. Apps you use in automations connect while Telos builds the automation, and some apps ask for a key from their settings. You can disconnect any of them later."),
             ("What does \"Works in chat\" mean?", f"Telos can work with those {CHAT} apps right from a chat: ask a question, or ask for a change and approve it. You can use the others in automations, which run by themselves on a schedule or when something happens."),
-            ("What if our app isn't here?", "Tell Telos what you use, and it will suggest a way. It can also work from an email or a sheet your app sends."),
+            ("What does the beta label mean?", "We haven\u2019t tried every step in that app ourselves yet. You can connect it and use it in chat today, and every change waits for your approval, even on autopilot."),
+            ("What if our app isn't here?", "A few apps need a sign-in we set up for you first, and their page shows how to ask. For anything else, tell Telos what you use, and it will suggest a way. It can also work from an email or a sheet your app sends."),
             ("Can Telos delete things?", "Deleting stays in the app itself. Telos reads, adds and updates, and each change waits for your approval until you choose autopilot."), SECURITY]
     h, crumb = head(f"AI Employee for {MANY}+ Apps: Integrations | Morning Telos", f"Telos is an AI employee for more than {MANY} apps, like Gmail, Slack, HubSpot and QuickBooks. Ask questions, hand over work and build automations by chat.", "/integrations/", [("Home", "/"), ("Integrations", "/integrations/")], faqs)
     wall = [n for n in POPULAR if n != "OpenAI"][:60]
@@ -223,21 +229,21 @@ def integrations():
     listed = [by_name[n] for n in POPULAR] + sorted((a for a in ALL if a["name"] not in POPULAR), key=lambda a: a["name"].lower())
     directory = "".join(dir_app(a, i < 48) for i, a in enumerate(listed))
     sizes = {g: sum(a["group"] == g for a in ALL) for g in dict.fromkeys(a["group"] for a in ALL)}
-    tabs = f'<button type="button" data-g="" aria-pressed="true">All <small>{len(ALL)}</small></button>' + "".join(f'<button type="button" data-g="{esc(g)}" aria-pressed="false">{esc(g)} <small>{n}</small></button>' for g, n in sizes.items())
+    tabs = f'<button type="button" data-g="" aria-pressed="true">All <small>{len(ALL):,}</small></button>' + "".join(f'<button type="button" data-g="{esc(g)}" aria-pressed="false">{esc(g)} <small>{n}</small></button>' for g, n in sizes.items())
     reach = "".join(f'<div class="so-tile">{reach_mark(k, 30)}<span><b>{n}</b><small>{l}</small></span></div>' for k, n, l in REACH)
     steps = f'''<ol class="three"><li><div class="pic" aria-hidden="true"><div class="mini">{"".join(f'<p>{logo(n, 24)}<b>{n}</b><span class="so-tag ok">Connected</span></p>' for n in ["Salesforce", "Slack", "Notion", "QuickBooks"])}</div></div><h3>Connect your apps</h3></li>
       <li><div class="pic" aria-hidden="true"><div class="mini ask"><p class="ask-t">Which deals close this month, and are their invoices ready?</p><p class="ask-b"><span>+</span><span class="go-b"><svg class="ln" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span></p></div></div><h3>Ask across all of them</h3></li>
       <li><div class="pic" aria-hidden="true"><div class="mini okc"><p>{logo("QuickBooks", 24)}<b>3 invoices ready</b></p><p><small>For Northwind, Halden &amp; Co and Kite</small></p><p class="okc-b"><span class="btn btn-dark">Approve all</span><span class="btn btn-ghost">Read them</span></p></div></div><h3>Approve the work</h3></li></ol>'''
     return h + f'''<main id="top" class="so">
-  <section class="so-top wall"><div class="wrap">{crumb}<h1>One AI employee. <span class="clay">All your apps.</span></h1><p class="lead">Connect the tools your company runs on. Telos reads them, answers from them and gets work done in them, once you say yes.</p>{ctas(("Browse the apps", "#apps"))}</div><div class="belts" aria-hidden="true">{belts}</div></section>
-  <section class="sec"><div class="wrap"><h2 class="big mid">Connect once. Then ask.</h2>{steps}</div></section>
+  <section class="so-top wall"><div class="wrap">{crumb}<h1>One AI employee. <span class="clay">All your apps.</span></h1><p class="lead">Connect the tools your company runs on. Telos reads them, answers from them and gets work done in them, once you say yes.</p>{ctas(("Browse the apps", "#apps"))}<ul class="so-ticks"><li>{TICK}Free for 14 days</li><li>{TICK}No card needed</li><li>{TICK}{MANY}+ apps</li></ul></div><div class="belts" aria-hidden="true">{belts}</div></section>
   <section class="sec so-tint" id="apps"><div class="wrap"><h2 class="big mid">{MANY}+ apps, ready to connect.</h2>
     <div class="dir-f"><input id="find" type="search" placeholder="Search, like HubSpot or invoices" aria-label="Search the apps"></div>
     <div class="dir-box"><div class="dir-tabs" role="group" aria-label="Kinds of apps">{tabs}</div>
-      <div class="dir-list"><div class="dir-bar"><span id="count" role="status">{len(ALL)} apps</span><label class="dir-sw"><input type="checkbox" id="chat-only" role="switch"><span aria-hidden="true"></span>{BUBBLE.replace(' role="img" aria-label="Works in chat"', ' aria-hidden="true"')}Works in chat</label></div>
+      <div class="dir-list"><div class="dir-bar"><span id="count" role="status">{len(ALL):,} apps</span><label class="dir-sw"><input type="checkbox" id="chat-only" role="switch"><span aria-hidden="true"></span>{BUBBLE.replace(' role="img" aria-label="Works in chat"', ' aria-hidden="true"')}Works in chat</label></div>
       <ul class="dir" id="dir">{directory}</ul>
       <p id="none" hidden>That one isn&rsquo;t here yet. Ask Telos in chat, and it will suggest a way to work with it.</p>
-      <button class="btn btn-ghost" id="more" type="button" hidden>Show all {len(ALL)} apps</button></div></div></div></section>
+      <button class="btn btn-ghost" id="more" type="button" hidden>Show all {len(ALL):,} apps</button></div></div></div></section>
+  <section class="sec"><div class="wrap"><h2 class="big mid">Connect once. Then ask.</h2>{steps}</div></section>
   <section class="sec" id="reach"><div class="wrap"><h2 class="big mid">Reach Telos from anywhere</h2><div class="tiles five">{reach}</div></div></section>
 {CONTROL}{faq("Good to know", faqs)}{B.final("Connect one app today and ask it a question. You can add the rest as you go.")}{SCRIPTS}''' + B.FOOTER.replace("</body>", FIND + "</body>")
 
@@ -268,7 +274,7 @@ ADDRESS = "https://chat.morningtelos.com/api/mcp"
 NAMED = {a["name"]: a for a in ALL}
 actions_of = lambda name: ACTIONS.get(NAMED[name]["id"]) or {}
 # Apps in chat with actions of their own also work from Claude and ChatGPT. Social accounts connect another way.
-AI_APPS = [a["name"] for a in ALL if a["chat"] and a["id"] in ACTIONS]
+AI_APPS = [a["name"] for a in ALL if a["chat"] and not a.get("beta") and a["id"] in ACTIONS]
 GUIDES = {}
 for _p in HOWTOS:
     GUIDES.setdefault(_p["app"], []).append(_p)
@@ -286,15 +292,20 @@ def action_list(title, line, x):
     return f'<div class="acts-l"><h3>{title} <small>{x["n"]}</small></h3><p>{line}</p><ul>{li(x["names"][:12])}</ul>{rest}</div>'
 
 
-def actions_block(name):
-    x = actions_of(name)
-    lists = [("Reads", "These run as soon as you ask.", x.get("read")), ("Changes", "Each one waits for your approval, until you choose autopilot.", x.get("write")),
+def actions_block(name, title=None):
+    a, x = NAMED[name], actions_of(name)
+    if "kit" in a and (a.get("beta") or not ASK_US(a)):
+        x = x | {k: BETA[a["kit"]][k] for k in ("read", "write")}
+        reads, writes = "Most run as soon as you ask. If the app doesn\u2019t mark one as safe to read, it waits for your OK.", "Each one waits for your approval, even on autopilot, while this app is in beta."
+    else:
+        reads, writes = "These run as soon as you ask.", "Each one waits for your approval, until you choose autopilot."
+    lists = [("Reads", reads, x.get("read")), ("Changes", writes, x.get("write")),
              ("Starts an automation", f"When this happens in {esc(name)}, Telos gets to work.", x.get("when")), ("Does in an automation", "Telos can use these as steps.", x.get("do"))]
     lists = [(t, l, v) for t, l, v in lists if v and v["names"]]
     if not lists:
         return ""
     n = sum(v["n"] for *_, v in lists)
-    return f'''  <section class="sec so-tint" id="actions"><div class="wrap"><h2 class="big mid">{n} {esc(name)} {"action" if n == 1 else "actions"}, ready to use</h2>
+    return f'''  <section class="sec so-tint" id="actions"><div class="wrap"><h2 class="big mid">{title or f"{n} {esc(name)} {'action' if n == 1 else 'actions'}, ready to use"}</h2>
     <div class="acts-g{" one" if len(lists) == 1 else ""}">{"".join(action_list(*l) for l in lists)}</div></div></section>
 '''
 
@@ -334,7 +345,7 @@ def near(name, n=6):
 
 
 def near_tiles(name):
-    line = lambda a: a["line"] or f'{a["group"]}, in automations'
+    line = lambda a: a["line"] or f'{a["group"]}, {"on request" if ASK_US(a) and a.get("beta") else "in beta" if a.get("beta") else "in automations"}'
     return "".join(f'<a class="so-tile" href="/integrations/{slug_of(a["name"])}/">{logo(a["name"], 34)}<span><b>{esc(a["name"])}</b><small>{esc(line(a))}</small></span></a>' for a in near(name))
 
 
@@ -375,6 +386,7 @@ def auto_app(a):
     faqs = [(f"What is {an(name)} {name} AI employee?", f"It\u2019s an AI assistant that does work with {name} for you. You describe the job in chat, and Telos builds an automation, tests it with you and runs it."),
             (f"What can Telos do with {name}?", (can or f"It uses {name} as a step in an automation. Tell Telos the job, and it says what\u2019s possible before it builds anything.")),
             (f"How do I connect {name}?", f"Ask Telos for an automation that uses {name}. It asks you to connect the app while it builds. Some apps ask for a key, which you\u2019ll find in their settings."),
+            *([(f"Can I ask about {name} in chat?", f"Yes, in beta. An owner or admin connects {name} under Integrations{' with a key' if a['by'] in KEYS else ''}, and then you can ask questions in any chat. Changes wait for your approval. Automations keep their own login for {name}.")] if in_chat(a) else []),
             ("Do I need to build the workflow myself?", "Telos builds it from your message. You see every step, try it out and turn it on when you\u2019re happy."),
             (f"Does the {name} integration cost extra?", COST_APP)]
     title = f"{name} AI Employee: Automate {name} by Chat" if len(name) < 17 else f"{name} AI Employee"
@@ -463,6 +475,89 @@ def integration(a):
 {B.final(f"Connect {esc(name)} and ask one question. You&rsquo;ll see what it can do right away.")}{SCRIPTS}''' + B.FOOTER
 
 
+KEYS = {"key": ["API key"], "bearer": ["Access token"], "basic": ["Username", "Password"]}
+# Words that make an action's name read badly as a sentence.
+ODD = re.compile(r"\b(by|for|from|with|and|or|to|in|of|on|via|me|misc|ping|v\d+|bulk|batch|info|information|details?|data|status|usage|history|health|metadata|content|test|all)\b", re.I)
+
+
+def say(n):
+    """An action's name as something a person would ask for, like "Create a deal". None when it doesn't read well."""
+    m = re.fullmatch(r"(Create|Add|Update|Send|Get|List|Find|Search|Retrieve) (?:an? |the )?([A-Za-z]+(?: [A-Za-z]+)?)", n)
+    if not m or ODD.search(m[2]):
+        return None
+    verb, what = m[1], " ".join(w if w[1:] != w[1:].lower() or len(w) < 2 else w.lower() for w in m[2].split())
+    many = what.endswith("s") and not what.endswith(("ss", "us", "is"))
+    one = f'{"an" if re.match(r"(?!uni|use|usa|eu|one)[aeiou]", what, re.I) or re.match(r"[FHLMNRSX][A-Z]", what) else "a"} {what}'
+    if verb in ("Create", "Add", "Update", "Send"):
+        return f"{verb} {what if many else one}"
+    return f"Show me the {what}" if many else None if verb in ("List", "Search") else f"Look up {one}"
+
+
+def beta_app(a):
+    """The page of an app from scripts/fetch_catalog.mjs: in beta in chat, or waiting for a sign-in of ours."""
+    name, path, x = a["name"], f"/integrations/{slug_of(a['name'])}/", BETA[a["kit"]]
+    reads, writes, by, ours = x["read"]["names"], x["write"]["names"], a["by"], ASK_US(a)
+    makes = [n for n in writes if re.search(MAKE, n, re.I)] or writes
+    n = x["read"]["n"] + x["write"]["n"]
+    can = (f"It can look things up with actions like {quoted(reads[:3])}. " if reads else "") + (f"It can also prepare changes like {quoted(makes[:3])}, and each one waits for your approval." if writes and reads else f"It can prepare changes like {quoted(makes[:3])}, and each one waits for your approval." if writes else "")
+    first = reads[0] if reads else None
+    tell = (f"It looks things up with steps like \u201c{first}\u201d" if first else "") + (", and " if first and makes else "") + (f"{'it' if first else 'It'} gets changes like \u201c{makes[0]}\u201d ready for you to approve" if makes else "")
+    tell = f"{tell}." if tell else "Ask what it can do, and it tells you what\u2019s possible."
+    lead = f"Telos can work in {name} once we\u2019ve set up the sign-in. {tell}" if ours else f"Connect {name} and ask in plain words. {tell}"
+    signs = (f"We have to set up a sign-in for {name} first. Email us, and we\u2019ll tell you when it\u2019s ready." if ours else
+             f"Open Integrations in Telos, pick {name} and paste {'your username and password' if by == 'basic' else 'a key'}. You\u2019ll usually find {'them' if by == 'basic' else 'it'} in {name}\u2019s own settings. An owner or admin does this once." if by in KEYS else
+             f"Open Integrations in Telos, pick {name} and sign in on its own page. An owner or admin does this once.")
+    faqs = [(f"What can Telos do in {name}?", can or "Ask Telos in chat, and it lists what it can do before it starts."), (f"How do I connect {name}?", signs),
+            *([] if ours else [("What does beta mean here?", f"We haven\u2019t tried every {name} step ourselves yet. It works in chat today, and every change waits for your approval, even if you use autopilot for other work.")]),
+            *([(f"Where does my {name} {'password' if by == 'basic' else 'key'} go?", f"You paste it on a secure page run by Composio, the service that holds app logins for us. Telos uses the connection and never sees the {'password' if by == 'basic' else 'key'} itself. You can disconnect it at any time.")] if by in KEYS else []),
+            ("Can Telos delete things or spend money?", f"Those stay in {name} itself. Telos refuses actions that delete, pay, trade or change who has access."),
+            (f"Does the {name} integration cost extra?", COST_APP)]
+    title = f"{name} AI Employee: Automate {name} by Chat" if len(name) < 17 else f"{name} AI Employee"
+    desc = f"Telos is an AI employee for {name}. " + (f"It works with {n} {name} actions in chat, and asks before it changes anything." if n > 1 else "Ask in chat, and approve each change before it happens.")
+    h, crumb = head(f"{title} | Morning Telos" if len(title) < 46 else title, desc[:165], path, [("Home", "/"), ("Integrations", "/integrations/"), (name, path)], faqs)
+    if ours or len(reads) < 3 or len(writes) < 3 or len(reads) + len(writes) < 15:
+        # Too little of its own to say for a search result, or not ready to connect. People reach it from the directory.
+        h = h.replace("</title>", '</title>\n<meta name="robots" content="noindex, follow">', 1)
+    top = f'<p class="so-mark" aria-hidden="true">{logo(name, 44)}</p><h1>{esc(name)} <span class="clay">AI employee</span></h1><p class="lead">{esc(lead)}</p>'
+    more = f'''  <section class="sec"><div class="wrap"><h2 class="big mid">More {esc(a["group"].lower() if a["group"] not in ("AI tools", "More apps") else a["group"]).replace("crm", "CRM").replace("More More apps", "More")} apps</h2><div class="tiles">{near_tiles(name)}</div><p class="more mid"><a href="/integrations/">See all {len(ALL):,} apps</a></p></div></section>
+'''.replace("More More apps apps", "More apps").replace("AI tools apps", "AI tools")
+    if ours:
+        mail = f"mailto:meet@morningtelos.com?subject={urllib.parse.quote(f'Please set up {name}')}"
+        return h + f'''<main id="top" class="so">
+  <section class="so-app one"><div class="wrap"><div>{crumb}{top}<div class="hero-ctas"><a class="btn btn-dark btn-lg" href="{mail}">Ask us for {esc(name)}</a><a class="btn btn-ghost btn-lg" href="/integrations/">See all apps</a></div><p class="hero-note">Needs a sign-in we set up first.</p></div></div></section>
+{actions_block(name, f"What Telos could do in {esc(name)}")}{faq(f"Questions about {esc(name)}", faqs)}
+{more}{B.final("Start with the apps that connect today, and we&rsquo;ll let you know when this one is ready.")}{SCRIPTS}''' + B.FOOTER
+    asks = [f"{s} in {name}." for s in dict.fromkeys(filter(None, map(say, reads[:20])))][:2] + [f"{s} in {name}." for s in dict.fromkeys(filter(None, map(say, makes[:20])))][:1]
+    asks = (asks + [f"Use \u201c{r}\u201d in {name} and sum up what you find." for r in reads[:2]] + [f"What can you do in {name}?", f"How could {name} save me time this week?", f"Which of my other apps work well with {name}?"])[:3]
+    who = list(FACES)[len(name) % 12]
+    rows = ([(name, reads[0], "Looked up just now", "Read")] if reads else []) + ([(name, makes[0], "Ready when you are", "Waiting for your OK")] if makes else [])
+    answer = "On it. I\u2019ll look things up first, and I\u2019ll ask before I change anything."
+    r = ROUTINES[len(name) % 3]
+    auto = (r[0], r[1], [(name, f"Uses \u201c{first}\u201d" if first else r[2]), ("Gmail", r[3]), ("Slack", "Tells you when it\u2019s ready")])
+    change = (say(makes[0]) or makes[0], [("App", name), ("Step", makes[0]), ("Runs", "Once, after you say yes")], "Approve") if makes else FOLLOW_UP
+    mark = logo(name, 28) if makes else '<img class="face" src="/img/telos.webp" alt="" width="26" height="26" loading="lazy">'
+    steps = T.start(name, reads[:1], makes[:1])
+    if by in KEYS:
+        word = "username and password" if by == "basic" else KEYS[by][0]
+        steps[0]["see"] = f"A secure page opens and asks for your {name} {word}."
+        steps[1] = T.step(f"Paste your {name} {word}", f"{esc(name)} uses {'these' if by == 'basic' else 'a key'} to let other tools in. {'' if by == 'basic' else 'Think of it as a spare key you cut for Telos, one you can take back whenever you like.'}".strip(),
+                          [f"Sign in to {esc(name)} and open its settings.", *([] if by == "basic" else ["Look for a page called API, Developers or Integrations.", "Create a key and copy it straight away. Many apps only show it once."]), "Paste it on the secure page, then press <b>Connect</b>."],
+                          T.key_form(name, KEYS[by]), f"You\u2019re back in Telos, and {name} shows as connected.", "If it doesn\u2019t work, copy it again. A missing last letter or an extra space is the usual reason. Some apps also keep keys for paid plans.")
+    steps += [T.ask_step("Ask your first question", who, asks[0], "Start with something you already know the answer to. It\u2019s the quickest way to see how well it works for you.", f"Telos answers in the chat with what it found in {name}.", "If the answer looks thin, add a date, a name or a number.")]
+    if makes:
+        steps.append(T.approve_step(name, list(FACES)[(FACES[who] + 2) % 12], change[0], change[1]))
+    need = ["A Telos account. It\u2019s free for 14 days, and you don\u2019t need a card.", f"{an(name).capitalize()} {esc(name)} account" + (" that lets you create a key." if by in ("key", "bearer") else "."), "An owner or admin role in your Telos workspace, for the first two steps."]
+    return h + f'''<main id="top" class="so">
+  <section class="so-app"><div class="wrap"><div>{crumb}{top}{ctas(("See all apps", "/integrations/"))}<p class="hero-note"><span class="so-tag warm">Beta</span> Free for 14 days. Included in every plan.</p></div>
+    <div class="scene" role="img" aria-label="{html.escape(f"Sample chat. {who} asks: {asks[0]} Telos answers: {answer}")}">{chat("", who, asks[0], answer, rows, None, True)}</div></div></section>
+{actions_block(name)}  <section class="sec"><div class="wrap"><h2 class="big mid">Ask once, or put it on repeat</h2><div class="bento">
+    <article class="b1"><h3>{"It gets the change ready." if makes else "It writes the next step."} You say yes.</h3>{approve(name, change, mark)}</article>
+    <article class="b2"><h3>It runs while you do other work.</h3>{flow(auto)}</article>
+    <article class="b3 asks"><h3>Try asking</h3><ul class="scene">{asks_list(asks, len(name))}</ul></article></div></div></section>
+{T.block(f"How to connect {esc(name)} to Telos", steps, "You connect it once. After that, anyone on your team can ask.", need)}{faq(f"Questions about {esc(name)}", faqs)}
+{more}{B.final(f"Connect {esc(name)} and ask one question. You&rsquo;ll see what it can do right away.")}{SCRIPTS}''' + B.FOOTER
+
+
 def join(items):
     return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
 
@@ -471,7 +566,7 @@ def built():
     out = {"solutions": solutions(), "integrations": integrations()}
     for kind, items in (("team", TEAMS), ("industry", INDUSTRIES), ("size", SIZES)):
         out |= {f"solutions/{p['slug']}": page(p, kind) for p in items}
-    pages = {f"integrations/{slug_of(a['name'])}": integration(BY_APP.get(a["name"], a)) if a["chat"] else auto_app(a) for a in ALL}
+    pages = {f"integrations/{slug_of(a['name'])}": beta_app(a) if a.get("beta") else integration(BY_APP.get(a["name"], a)) if a["chat"] else auto_app(a) for a in ALL}
     assert len(pages) == len(ALL), "two apps share an address"
     return out | pages
 

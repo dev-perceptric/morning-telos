@@ -89,6 +89,7 @@ a.so-tile:hover { background: var(--clay-bg); box-shadow: inset 0 0 0 1px var(--
 .belt span { display: grid; place-items: center; width: 78px; height: 78px; margin-right: 16px; border-radius: 20px; background: var(--white); box-shadow: var(--ring), 0 14px 26px -20px rgba(94,38,16,.5); }
 @keyframes so-belt { to { transform: translateX(-50%); } }
 /* every app, in one panel: the kinds on the left, the apps on the right */
+.so-ticks { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; margin-top: 20px; list-style: none; font-size: 15px; color: var(--ink-3); } .so-ticks li { display: flex; align-items: center; gap: 7px; } .so-ticks svg { width: 16px; height: 16px; fill: none; stroke: var(--clay-hover); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .dir-f { display: grid; justify-items: center; margin-top: 32px; }
 .dir-f input { width: min(560px, 100%); padding: 17px 26px; border: 1px solid var(--line-2); border-radius: 99px; background: var(--white); font: inherit; font-size: 18px; }
 .dir-f input:focus { outline: 2px solid var(--clay); outline-offset: 2px; }
@@ -104,9 +105,9 @@ a.so-tile:hover { background: var(--clay-bg); box-shadow: inset 0 0 0 1px var(--
 .dir-sw input { position: absolute; opacity: 0; }
 .dir-sw span { width: 40px; height: 24px; padding: 3px; border-radius: 99px; background: var(--line-2); transition: background .2s; } .dir-sw span::before { content: ""; display: block; width: 18px; height: 18px; border-radius: 50%; background: var(--white); transition: transform .25s var(--ease); }
 .dir-sw input:checked + span { background: var(--clay-hover); } .dir-sw input:checked + span::before { transform: translateX(16px); } .dir-sw input:focus-visible + span { outline: 2px solid var(--clay); outline-offset: 2px; }
-.dir { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 8px; list-style: none; }
-.dir li { min-width: 0; } .dir li[hidden] { display: none; }
-.dir-a { display: flex; align-items: center; gap: 13px; height: 58px; padding: 0 12px; border-radius: 14px; }
+.dir { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; padding: 1px; overflow: hidden; border-radius: 16px; background: var(--line); list-style: none; }
+.dir li { min-width: 0; background: var(--white); } .dir li[hidden] { display: none; }
+.dir-a { display: flex; align-items: center; gap: 13px; height: 58px; padding: 0 14px; }
 a.dir-a { transition: background .2s; } a.dir-a:hover { background: var(--clay-bg); }
 .dir-a img { flex: none; width: 28px; height: 28px; object-fit: contain; border-radius: 6px; }
 .dir-a b { min-width: 0; overflow: hidden; font-size: 16px; font-weight: 500; letter-spacing: -.01em; text-overflow: ellipsis; white-space: nowrap; }
@@ -225,7 +226,7 @@ a.dir-a { transition: background .2s; } a.dir-a:hover { background: var(--clay-b
   .acts-l { padding: 26px 22px 28px; } .hw-steps > li { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 0 0 60px 0; } .hw-steps > li:not(:last-child)::after { display: none; } .hw-steps > li::before { position: static; } .hw-t { padding-top: 0; } .hw-art .scene { position: relative; top: auto; min-height: 0; padding: 26px 16px; border-radius: 24px; } .hw-ready { padding: 24px 20px; } .hw-note { padding-left: 0; } .win { padding: 0 16px 18px; } .win-h { margin: 0 -16px 16px; padding: 14px 16px; flex-wrap: wrap; } .w-allow { padding-top: 26px; } .w-days span { width: 40px; } .hw-copy { flex-direction: column; align-items: stretch; padding: 18px; }
   .bento { margin-top: 36px; } .bento article { padding: 28px 16px 20px; border-radius: 26px; } .bento h3 { padding: 0 6px; } .bento .can { gap: 20px; padding: 28px 20px; } .can h3 { padding: 0; }
   .ap, .fl { padding-left: 16px; padding-right: 16px; } .ap dl div { grid-template-columns: 84px minmax(0, 1fr); } .ap-h { flex-wrap: wrap; } .asks li:nth-child(n) { margin-left: 0; }
-  .dir-list { padding: 14px 8px 20px; } .dir { grid-template-columns: 1fr 1fr; column-gap: 0; } .dir-a { gap: 10px; padding: 0 8px; } .dir-a b { font-size: 15px; } .dir-a svg { width: 14px; height: 14px; }
+  .dir-list { padding: 14px 8px 20px; } .dir { grid-template-columns: 1fr 1fr; } .dir-a { gap: 10px; padding: 0 8px; } .dir-a b { font-size: 15px; } .dir-a svg { width: 14px; height: 14px; }
   .so .jobs .cell { display: flex; padding: 20px 20px 22px; }
   .belt span { width: 62px; height: 62px; margin-right: 12px; } .belts { gap: 12px; margin-top: 44px; }
 }

@@ -8,7 +8,7 @@ import type { TeamWorkspace, ToolContext } from "../src/lib/agentLoop.ts";
 import { cardTools, CARD_RESULTS, type CardToolDeps } from "../src/lib/cardTools.ts";
 import { cardsNote, CARD_KINDS, readCard, SHOW_KINDS } from "../src/lib/cards.ts";
 import { APPS, isToolkit, TOOLKITS } from "../src/lib/composio/catalog.ts";
-import { andList, connectedNote, filterTiles, hasConnection, integrationLines, moreToConnect, OWN_TILES, POPULAR, TILE_GROUPS, tileOf, TILES, tileSections, tileState, type IntegrationState } from "../src/lib/integrations.ts";
+import { andList, connectedNote, filterTiles, findApps, hasConnection, integrationLines, moreToConnect, OWN_TILES, POPULAR, TILE_GROUPS, tileOf, TILES, tileSections, tileState, type IntegrationState } from "../src/lib/integrations.ts";
 import { integrationState, integrationToolSource, integrationTools, LIST_INTEGRATIONS, accessOf, type IntegrationToolDeps } from "../src/lib/integrationTools.ts";
 import { parseRoute, settingsPath } from "../src/lib/routes.ts";
 import { CONNECT_HELP, JOBS, ORDER, type AgentKey } from "../src/lib/team.ts";
@@ -25,7 +25,7 @@ test("tiles: every catalog app and our own ways in, once each; popular apps are 
   const ids = TILES.map((t) => t.id);
   assert.equal(new Set(ids).size, ids.length);
   for (const a of APPS) assert.ok(ids.includes(a.toolkit), a.toolkit);
-  for (const gone of ["wordpress", "framer", "shopify"]) assert.ok(!ids.includes(gone), gone);
+  for (const gone of ["wordpress", "linkedin"]) assert.ok(!ids.includes(gone), gone);
   assert.deepEqual(OWN_TILES.map((t) => t.id), ["social", "team_email", "text", "extension", "mcp"]);
   assert.equal(POPULAR.length, 11);
   for (const id of POPULAR) assert.ok(isToolkit(id), id);
@@ -104,6 +104,23 @@ test("connectedNote: names the apps, and that Telos can use them now", () => {
 });
 
 // ─────────────── list_integrations ───────────────
+
+test("findApps: looks up one app by name, beta ones too, the exact name first", () => {
+  const s = with_({ connectable: ["agile_crm"] });
+  assert.deepEqual(findApps(s, "Agile CRM", accessOf)[0], { app: "agile_crm", name: "Agile CRM", group: "CRM", status: "not connected", you_can: "read and change", beta: true });
+  assert.equal(findApps(s, "slack", accessOf)[0].app, "slack");
+  assert.ok(findApps(s, "a", accessOf).length <= 12, "a short answer");
+  assert.deepEqual(findApps(s, " ! ", accessOf), []);
+  assert.deepEqual(findApps(s, "no such app at all", accessOf), []);
+  // The long list stays out of the usual answer.
+  assert.deepEqual(moreToConnect(s), []);
+});
+
+test("list_integrations: with a name, it answers about that app alone", async () => {
+  const run = (name: string) => integrationTools(deps({ connectable: () => true }))[0].run({ name }, ctx("chief"));
+  assert.match((await run("agile crm")).content, /"app":"agile_crm".*"beta":true/);
+  assert.match((await run("no such app at all")).content, /^No app called no such app at all/);
+});
 
 test("accessOf: Telos reads and changes every app it can connect, and social; nothing else", () => {
   for (const a of APPS) assert.equal(accessOf(a.toolkit), "read and change", a.toolkit);
