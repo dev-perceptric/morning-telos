@@ -4735,6 +4735,21 @@ test("058 leaving the workspace, disconnecting or deleting the workspace signs t
   assert.deepEqual(await drops(), [{ a: "ca_editor", workspace_id: null }, { a: "ca_admin", workspace_id: null }, { a: "ca_owner", workspace_id: null }]);
 });
 
+test("074 deletes every saved inbox and its mail, queues each sign-out, and leaves the workspace's own connection", async (t) => {
+  if (!db) return t.skip("no test database");
+  const { ws, editor } = await team("mbx-wipe");
+  const box = (await db.query("insert into mailboxes (workspace_id, user_id, toolkit, composio_account) values ($1, $2, 'gmail', 'ca_wipe') returning id", [ws, editor.id])).rows[0].id as string;
+  await db.query("insert into mail_threads (mailbox_id, workspace_id, user_id, external_id, message_id, label, last_at) values ($1, $2, $3, 't1', 'm1', 'reply', now())", [box, ws, editor.id]);
+  await db.query("insert into app_connections (workspace_id, toolkit, composio_account) values ($1, 'gmail', 'ca_team_gmail')", [ws]);
+  await db.query("insert into jobs (kind, workspace_id, payload) values ('mailbox_sync', $1, jsonb_build_object('mailbox', $2::text))", [ws, box]);
+  const sql = readFileSync(new URL("../supabase/074_delete_inbox_data.sql", import.meta.url), "utf8");
+  await db.query(sql);
+  await db.query(sql);
+  for (const from of ["mailboxes", "mail_threads", "jobs where kind = 'mailbox_sync'"]) assert.equal((await db.query(`select count(*)::int n from ${from}`)).rows[0].n, 0, from);
+  assert.equal((await db.query("select 1 from jobs where kind = 'mailbox_drop' and payload ->> 'account' = 'ca_wipe'")).rows.length, 1);
+  assert.equal((await db.query("select 1 from app_connections where workspace_id = $1 and composio_account = 'ca_team_gmail'", [ws])).rows.length, 1);
+});
+
 test("058 queue_mailbox_syncs: each due inbox once, a few at a time, and none on an ended plan", async (t) => {
   if (!db) return t.skip("no test database");
   await db.query("delete from mailboxes");
